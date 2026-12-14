@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Anki & FSRS · Deutsch C1 Trainer</title>
+  <meta name="description" content="How the FSRS scheduler works, and how to use these decks in Anki with FSRS.">
+  <meta name="color-scheme" content="light dark">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="index.html"><img src="assets/img/favicon.svg" alt="">Deutsch C1</a>
+      <nav class="site-nav" aria-label="Main">
+        <a href="index.html">Home</a>
+        <a href="cards.html">Flashcards</a>
+        <a href="exercises.html">Exercises</a>
+        <a href="anki.html" aria-current="page">Anki &amp; FSRS</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap" id="main">
+    <h1>Anki &amp; FSRS</h1>
+    <p class="lead">The flashcards on this site are scheduled with FSRS, the same algorithm Anki uses. You can study here, in Anki, or both.</p>
+
+    <h2>How FSRS schedules your cards</h2>
+    <div class="panel">
+      <p>FSRS (Free Spaced Repetition Scheduler) keeps two numbers for every card: its <strong>stability</strong> (how many days until your chance of recalling it drops to 90%) and its <strong>difficulty</strong> (1 to 10). After each answer it updates both and schedules the next review for the day your predicted recall falls to your <strong>desired retention</strong>.</p>
+      <p>Rate honestly, because the model learns from your answers:</p>
+      <div class="chips">
+        <span class="chip tinted c-rose">Again: I forgot</span>
+        <span class="chip tinted c-peach">Hard: recalled with effort</span>
+        <span class="chip tinted c-mint">Good: recalled</span>
+        <span class="chip tinted c-sky">Easy: instant</span>
+      </div>
+      <p class="small muted" style="margin-top:1rem">Never press Hard for a card you forgot. That teaches the scheduler that you still know it, and the intervals grow too fast.</p>
+    </div>
+
+    <h2>Export the decks to Anki</h2>
+    <p>Each file is generated in your browser from the current deck data, so it is always up to date. Cards arrive in a deck named <code>Deutsch C1</code> with one sub-deck per topic, tagged by type and level.</p>
+    <div class="btn-row" id="exports"><span class="muted">Loading decks…</span></div>
+
+    <h3 style="margin-top:1.5rem">Import steps</h3>
+    <ol class="steps">
+      <li>In Anki choose <strong>File → Import</strong> and select the downloaded <code>.txt</code> file.</li>
+      <li>Anki reads the settings from the first lines of the file: tab-separated, HTML allowed, note type <em>Basic</em>, deck and tags taken from columns. Check that field 1 maps to <em>Front</em> and field 2 to <em>Back</em>.</li>
+      <li>Click <strong>Import</strong>. Importing a newer export later updates the cards you already have instead of duplicating them, and keeps your review history.</li>
+    </ol>
+
+    <h2>Switch on FSRS in Anki</h2>
+    <p class="muted">Needs Anki 23.10 or newer (desktop, AnkiMobile or AnkiDroid). Labels differ slightly between versions.</p>
+    <ol class="steps">
+      <li>Click the gear next to the <code>Deutsch C1</code> deck and open <strong>Options</strong>.</li>
+      <li>Find the <strong>FSRS</strong> section and turn the switch on. It applies to all your decks.</li>
+      <li>Set <strong>Desired retention</strong> to <code>0.90</code>. Higher values mean you forget less and review more; 0.85 to 0.95 is a sensible range.</li>
+      <li>Keep <strong>Learning steps</strong> short, for example <code>1m 10m</code>, and <strong>Relearning steps</strong> at <code>10m</code>. Steps of a day or longer get in the way of FSRS.</li>
+      <li>Set <strong>New cards/day</strong> to something you can keep up for weeks: 10 to 20 is plenty.</li>
+      <li>Once you have a few hundred reviews, click <strong>Optimize</strong> next to the FSRS parameters so the model fits your memory. Repeat about once a month.</li>
+    </ol>
+    <p class="notice">Progress on this site and progress in Anki are separate. Pick one as your main review tool so you do not review the same cards twice.</p>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">Unofficial study aid. Your progress is stored only in this browser.</div>
+  </footer>
+
+  <script src="assets/js/common.js"></script>
+  <script src="assets/js/fsrs.js"></script>
+  <script src="assets/js/decks.js"></script>
+  <script src="assets/js/anki.js"></script>
+</body>
+</html>
