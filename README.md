@@ -1,6 +1,6 @@
 # Deutsch C1 Trainer
 
-A calm, pastel study site for the road from German B2 to C1: flashcards scheduled with **FSRS** (the algorithm Anki uses) and gap-fill grammar exercises. Plain HTML, CSS and JavaScript; no build step, no backend, no external dependencies. Progress is stored in the browser (`localStorage`).
+A calm, pastel study site for the road from German B2 to C1: flashcards scheduled with **FSRS** (the algorithm Anki uses) and gap-fill grammar exercises. Plain HTML, CSS and JavaScript; no build step, no backend, no external dependencies. The whole interface is in German, and the cards explain every word in simple German instead of translating it. Progress is stored in the browser (`localStorage`).
 
 This is an unofficial study aid. All example sentences are original.
 
@@ -8,8 +8,8 @@ This is an unofficial study aid. All example sentences are original.
 
 | Part | Content |
 | --- | --- |
-| Flashcards | Four decks, about 700 cards, each tagged B2 or C1: verbs, adjectives and nouns with prepositions · C1 Wortschatz · Nomen-Verb-Verbindungen · German prefixes |
-| Exercises | Adjektivdeklination (type the ending) and Präpositionen (type or choose the word), in rounds of ten |
+| Flashcards | Four decks, about 700 cards, each tagged B1, B2 or C1: verbs, adjectives and nouns with prepositions · C1 Wortschatz · Nomen-Verb-Verbindungen · prefixed verbs. Every card asks you to produce something from a cue. |
+| Exercises | Adjektivdeklination (type the ending), Präpositionen (type or choose the word) and Umformungen (rewrite a clause or phrase: Nominalstil ↔ Verbalstil, Partizipialattribut ↔ Relativsatz, Passiv ↔ Passiversatz, Nomen-Verb-Verbindungen), in rounds of ten |
 | Anki & FSRS | Export of every deck for Anki, and how to switch on FSRS there |
 
 ## File tree
@@ -67,8 +67,8 @@ Add objects to `cards` in a file under `data/decks/`:
   "type": "verb-prep",
   "level": "C1",
   "front": "sich abfinden",
+  "hint": "etwas Unangenehmes akzeptieren, weil man es nicht ändern kann",
   "back": "sich abfinden mit + Dat.",
-  "translation": "to come to terms with",
   "example": "Mit dieser Entscheidung will sich die Belegschaft nicht abfinden.",
   "note": "optional extra line"
 }
@@ -78,10 +78,10 @@ Add objects to `cards` in a file under `data/decks/`:
 | --- | --- | --- |
 | `id` | yes | Unique across all decks. Never change it: saved progress is keyed by it. |
 | `type` | yes | One of the keys of the deck's `types` object (used for the filter). |
-| `level` | yes | `B2` or `C1`. |
-| `front` | yes | The prompt. Unique across all decks, because Anki matches notes on it. |
+| `level` | yes | `B1`, `B2` or `C1`. |
+| `front` | yes | The prompt. Unique across all decks, because Anki matches notes on it. In the Wortschatz and Präfixe decks it is a sentence with the word blanked out (`A___`). |
+| `hint` | no | Cue shown under the prompt: the meaning explained in simple German (no English), optionally with a question such as `bei wem? worüber?`. |
 | `back` | yes | The answer, shown large. |
-| `translation` | no | English gloss shown under the answer. |
 | `example` | no | Example sentence in German. |
 | `note` | no | Small extra line (forms, synonyms, register). |
 
@@ -95,10 +95,12 @@ Add objects to `items` in a file under `data/exercises/`:
 { "id": "adj-072", "category": "ohne", "text": "Bei schlecht{em} Wetter bleiben wir zu Hause.", "explanation": "Dativ neutrum ohne Artikel: -em." }
 ```
 
-- Gaps are written in braces. `{zur|zu}` accepts either answer and shows the first as the solution; `{-}` means the word takes no ending.
+- Gaps are written in braces. `{zur|zu}` accepts either answer and shows the first as the solution; `{-}` means the word takes no ending (the learner types a hyphen; an empty gap counts as wrong).
 - `category` is one of the keys of the set's `categories` object.
 - An optional `"choices": ["Trotz", "Dank", "Mittels"]` turns the gaps of that sentence into a drop-down list. Exactly one choice must be correct for each gap.
-- The set's `mode` is `ending` (small gap attached to the word, ending tables shown) or `word`.
+- The set's `mode` is `ending` (small gap attached to the word, ending tables shown), `word`, or `transform`. In a `transform` set every item also has a `source`: the full sentence that the gapped `text` rewrites. There the gap usually holds a whole phrase or clause, so list every rewrite you would accept; the learner can also mark an unrecognised answer as correct.
+
+Card design rule: one card asks for one thing. A word with two patterns that mean different things (`sich freuen auf` / `über`) gets two cards with a distinguishing cue; a mere variant goes into `note`.
 
 ## Using the decks in Anki
 

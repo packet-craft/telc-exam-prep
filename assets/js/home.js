@@ -14,9 +14,9 @@
     });
     var line = document.getElementById("today");
     line.textContent = review + fresh === 0
-      ? "Nothing is due right now. Enjoy the quiet."
-      : "Today: " + review + " to review and " + fresh + " new cards across " + decks.length + " decks. ";
-    if (review + fresh > 0) line.appendChild(el("a", { href: "cards.html?deck=all" }, "Study everything"));
+      ? "Im Moment ist nichts fällig. Genieß die Ruhe."
+      : "Heute: " + review + " zu wiederholen und " + fresh + " neue Karten in " + decks.length + " Stapeln. ";
+    if (review + fresh > 0) line.appendChild(el("a", { href: "cards.html?deck=all" }, "Alles lernen"));
   }).catch(function (err) { App.showError(document.getElementById("deck-tiles"), err); });
 
   App.loadJSON("data/exercises/index.json").then(function (index) {
@@ -30,10 +30,10 @@
         el("h3", { lang: "de" }, set.title),
         el("p", null, set.description),
         el("div", { class: "chips" },
-          el("span", { class: "chip tinted" }, set.items.length + " sentences"),
-          el("span", { class: "chip tinted" }, mastered + " mastered")),
+          el("span", { class: "chip tinted" }, set.items.length + " Sätze"),
+          el("span", { class: "chip tinted" }, mastered + " gemeistert")),
         el("div", { class: "btn-row" },
-          el("a", { class: "btn tinted", href: "exercises.html?set=" + encodeURIComponent(set.id) }, "Practise"))));
+          el("a", { class: "btn tinted", href: "exercises.html?set=" + encodeURIComponent(set.id) }, "Üben"))));
     });
   }).catch(function (err) { App.showError(document.getElementById("exercise-tiles"), err); });
 })();

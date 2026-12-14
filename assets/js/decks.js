@@ -92,11 +92,11 @@
     decks.forEach(function (deck) {
       deck.cards.forEach(function (card) {
         var back = "<b>" + esc(card.back) + "</b>";
-        if (card.translation) back += "<br>" + esc(card.translation);
         if (card.example) back += "<br><br><i>" + esc(card.example) + "</i>";
         if (card.note) back += "<br><small>" + esc(card.note) + "</small>";
         var tags = ["deutsch-c1", deck.id, card.type, card.level].join(" ");
-        lines.push([esc(card.front), back, tags, "Deutsch C1::" + esc(deck.title)].join("\t"));
+        var front = esc(card.front) + (card.hint ? "<br><small>" + esc(card.hint) + "</small>" : "");
+        lines.push([front, back, tags, "Deutsch C1::" + esc(deck.title)].join("\t"));
       });
     });
     return lines.join("\n") + "\n";
@@ -110,12 +110,12 @@
       el("h3", { lang: "de" }, deck.title),
       el("p", null, deck.description),
       el("div", { class: "chips" },
-        el("span", { class: "chip tinted" }, (w.due + w.learning) + " to review"),
-        el("span", { class: "chip tinted" }, w.fresh + " new today"),
-        el("span", { class: "chip tinted" }, (w.counts.total - w.counts.fresh) + " / " + w.counts.total + " started")),
+        el("span", { class: "chip tinted" }, (w.due + w.learning) + " zu wiederholen"),
+        el("span", { class: "chip tinted" }, w.fresh + " neu heute"),
+        el("span", { class: "chip tinted" }, (w.counts.total - w.counts.fresh) + " / " + w.counts.total + " begonnen")),
       el("div", { class: "btn-row" },
         el("a", { class: "btn tinted", href: "cards.html?deck=" + encodeURIComponent(deck.id) },
-          nothing ? "Open deck" : "Study")));
+          nothing ? "Stapel öffnen" : "Lernen")));
   }
 
   window.Decks = {

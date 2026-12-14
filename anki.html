@@ -1,10 +1,10 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="de">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Anki & FSRS · Deutsch C1 Trainer</title>
-  <meta name="description" content="How the FSRS scheduler works, and how to use these decks in Anki with FSRS.">
+  <meta name="description" content="Wie der FSRS-Planer funktioniert und wie du diese Stapel in Anki mit FSRS benutzt.">
   <meta name="color-scheme" content="light dark">
   <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="assets/css/style.css">
@@ -13,10 +13,10 @@
   <header class="site-header">
     <div class="wrap">
       <a class="brand" href="index.html"><img src="assets/img/favicon.svg" alt="">Deutsch C1</a>
-      <nav class="site-nav" aria-label="Main">
-        <a href="index.html">Home</a>
-        <a href="cards.html">Flashcards</a>
-        <a href="exercises.html">Exercises</a>
+      <nav class="site-nav" aria-label="Hauptnavigation">
+        <a href="index.html">Start</a>
+        <a href="cards.html">Karteikarten</a>
+        <a href="exercises.html">Übungen</a>
         <a href="anki.html" aria-current="page">Anki &amp; FSRS</a>
       </nav>
     </div>
@@ -24,47 +24,47 @@
 
   <main class="wrap" id="main">
     <h1>Anki &amp; FSRS</h1>
-    <p class="lead">The flashcards on this site are scheduled with FSRS, the same algorithm Anki uses. You can study here, in Anki, or both.</p>
+    <p class="lead">Die Karteikarten auf dieser Seite werden mit FSRS geplant, dem Algorithmus, den auch Anki benutzt. Du kannst hier lernen, in Anki oder an beiden Orten.</p>
 
-    <h2>How FSRS schedules your cards</h2>
+    <h2>So plant FSRS deine Karten</h2>
     <div class="panel">
-      <p>FSRS (Free Spaced Repetition Scheduler) keeps two numbers for every card: its <strong>stability</strong> (how many days until your chance of recalling it drops to 90%) and its <strong>difficulty</strong> (1 to 10). After each answer it updates both and schedules the next review for the day your predicted recall falls to your <strong>desired retention</strong>.</p>
-      <p>Rate honestly, because the model learns from your answers:</p>
+      <p>FSRS (Free Spaced Repetition Scheduler) merkt sich für jede Karte zwei Zahlen: die <strong>Stabilität</strong> (nach wie vielen Tagen du die Karte nur noch mit 90&nbsp;% Wahrscheinlichkeit weißt) und die <strong>Schwierigkeit</strong> (1 bis 10). Nach jeder Antwort werden beide Zahlen neu berechnet. Die Karte kommt an dem Tag wieder, an dem deine Erinnerung voraussichtlich auf die <strong>gewünschte Merkquote</strong> gefallen ist.</p>
+      <p>Bewerte ehrlich, denn das Modell lernt aus deinen Antworten:</p>
       <div class="chips">
-        <span class="chip tinted c-rose">Again: I forgot</span>
-        <span class="chip tinted c-peach">Hard: recalled with effort</span>
-        <span class="chip tinted c-mint">Good: recalled</span>
-        <span class="chip tinted c-sky">Easy: instant</span>
+        <span class="chip tinted c-rose">Nochmal: nicht gewusst</span>
+        <span class="chip tinted c-peach">Schwer: mit Mühe gewusst</span>
+        <span class="chip tinted c-mint">Gut: gewusst</span>
+        <span class="chip tinted c-sky">Einfach: sofort gewusst</span>
       </div>
-      <p class="small muted" style="margin-top:1rem">Never press Hard for a card you forgot. That teaches the scheduler that you still know it, and the intervals grow too fast.</p>
+      <p class="small muted" style="margin-top:1rem">Drücke nie „Schwer“, wenn du die Antwort nicht gewusst hast. Sonst glaubt der Planer, dass du die Karte noch kannst, und die Abstände wachsen zu schnell.</p>
     </div>
 
-    <h2>Export the decks to Anki</h2>
-    <p>Each file is generated in your browser from the current deck data, so it is always up to date. Cards arrive in a deck named <code>Deutsch C1</code> with one sub-deck per topic, tagged by type and level.</p>
-    <div class="btn-row" id="exports"><span class="muted">Loading decks…</span></div>
+    <h2>Stapel nach Anki exportieren</h2>
+    <p>Jede Datei wird in deinem Browser aus den aktuellen Karten erzeugt und ist deshalb immer auf dem neuesten Stand. Die Karten landen in einem Stapel mit dem Namen <code>Deutsch C1</code>, mit einem Unterstapel pro Thema und mit Schlagwörtern für Typ und Niveau.</p>
+    <div class="btn-row" id="exports"><span class="muted">Stapel werden geladen …</span></div>
 
-    <h3 style="margin-top:1.5rem">Import steps</h3>
+    <h3 style="margin-top:1.5rem">Importieren</h3>
     <ol class="steps">
-      <li>In Anki choose <strong>File → Import</strong> and select the downloaded <code>.txt</code> file.</li>
-      <li>Anki reads the settings from the first lines of the file: tab-separated, HTML allowed, note type <em>Basic</em>, deck and tags taken from columns. Check that field 1 maps to <em>Front</em> and field 2 to <em>Back</em>.</li>
-      <li>Click <strong>Import</strong>. Importing a newer export later updates the cards you already have instead of duplicating them, and keeps your review history.</li>
+      <li>Wähle in Anki <strong>Datei → Importieren</strong> und öffne die heruntergeladene <code>.txt</code>-Datei.</li>
+      <li>Anki liest die Einstellungen aus den ersten Zeilen der Datei: Tabulator als Trennzeichen, HTML erlaubt, Notiztyp <em>Einfach</em> (Basic), Stapel und Schlagwörter aus eigenen Spalten. Prüfe, ob Feld 1 der <em>Vorderseite</em> und Feld 2 der <em>Rückseite</em> zugeordnet ist.</li>
+      <li>Klicke auf <strong>Importieren</strong>. Wenn du später einen neueren Export importierst, werden vorhandene Karten aktualisiert und nicht verdoppelt. Dein Lernverlauf bleibt erhalten.</li>
     </ol>
 
-    <h2>Switch on FSRS in Anki</h2>
-    <p class="muted">Needs Anki 23.10 or newer (desktop, AnkiMobile or AnkiDroid). Labels differ slightly between versions.</p>
+    <h2>FSRS in Anki einschalten</h2>
+    <p class="muted">Du brauchst Anki 23.10 oder neuer (Desktop, AnkiMobile oder AnkiDroid). Die Bezeichnungen können je nach Version und Sprache etwas anders lauten; die englischen Namen stehen in Klammern.</p>
     <ol class="steps">
-      <li>Click the gear next to the <code>Deutsch C1</code> deck and open <strong>Options</strong>.</li>
-      <li>Find the <strong>FSRS</strong> section and turn the switch on. It applies to all your decks.</li>
-      <li>Set <strong>Desired retention</strong> to <code>0.90</code>. Higher values mean you forget less and review more; 0.85 to 0.95 is a sensible range.</li>
-      <li>Keep <strong>Learning steps</strong> short, for example <code>1m 10m</code>, and <strong>Relearning steps</strong> at <code>10m</code>. Steps of a day or longer get in the way of FSRS.</li>
-      <li>Set <strong>New cards/day</strong> to something you can keep up for weeks: 10 to 20 is plenty.</li>
-      <li>Once you have a few hundred reviews, click <strong>Optimize</strong> next to the FSRS parameters so the model fits your memory. Repeat about once a month.</li>
+      <li>Klicke auf das Zahnrad neben dem Stapel <code>Deutsch C1</code> und öffne die <strong>Optionen</strong> (Options).</li>
+      <li>Suche den Abschnitt <strong>FSRS</strong> und schalte ihn ein. Das gilt dann für alle deine Stapel.</li>
+      <li>Stelle die <strong>gewünschte Merkquote</strong> (Desired retention) auf <code>0.90</code>. Ein höherer Wert bedeutet: Du vergisst weniger und wiederholst mehr. Sinnvoll sind Werte zwischen 0.85 und 0.95.</li>
+      <li>Halte die <strong>Lernschritte</strong> (Learning steps) kurz, zum Beispiel <code>1m 10m</code>, und die <strong>Schritte für erneutes Lernen</strong> (Relearning steps) bei <code>10m</code>. Schritte von einem Tag oder mehr stören FSRS.</li>
+      <li>Stelle <strong>Neue Karten pro Tag</strong> (New cards/day) auf eine Zahl, die du wochenlang schaffst: 10 bis 20 sind genug.</li>
+      <li>Wenn du einige Hundert Wiederholungen gemacht hast, klicke neben den FSRS-Parametern auf <strong>Optimieren</strong> (Optimize). Dann passt sich das Modell an dein Gedächtnis an. Wiederhole das etwa einmal im Monat.</li>
     </ol>
-    <p class="notice">Progress on this site and progress in Anki are separate. Pick one as your main review tool so you do not review the same cards twice.</p>
+    <p class="notice">Der Lernstand auf dieser Seite und der Lernstand in Anki sind getrennt. Entscheide dich für ein Hauptwerkzeug, damit du dieselben Karten nicht doppelt wiederholst.</p>
   </main>
 
   <footer class="site-footer">
-    <div class="wrap">Unofficial study aid. Your progress is stored only in this browser.</div>
+    <div class="wrap">Inoffizielle Lernhilfe. Dein Lernstand wird nur in diesem Browser gespeichert.</div>
   </footer>
 
   <script src="assets/js/common.js"></script>
