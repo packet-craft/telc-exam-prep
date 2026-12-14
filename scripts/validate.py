@@ -30,9 +30,9 @@ FORBIDDEN_PREFIXES = ("reference/",)
 LINK_RE = re.compile(r"""(?:href|src)\s*=\s*["']([^"']+)["']""", re.IGNORECASE)
 GAP_RE = re.compile(r"\{([^{}]*)\}")
 COLORS = {"lavender", "mint", "peach", "sky", "rose", "butter"}
-LEVELS = {"B2", "C1"}
+LEVELS = {"B1", "B2", "C1"}
 CARD_REQUIRED = ("id", "type", "level", "front", "back")
-CARD_OPTIONAL = ("translation", "example", "note")
+CARD_OPTIONAL = ("hint", "example", "note")
 # ASCII stand-ins for umlauts that should never appear in German text.
 ASCII_UMLAUT_RE = re.compile(r"\b(fuer|ueber|koennen|moeglich|waehrend|gegenueber|grosse[nrms]?)\b", re.IGNORECASE)
 
@@ -179,8 +179,8 @@ def check_exercises(errors):
         if not isinstance(ex, dict):
             continue
         categories = check_header(path, ex, "categories", errors)
-        if ex.get("mode") not in ("ending", "word"):
-            errors.append(f"{path}: 'mode' must be 'ending' or 'word'")
+        if ex.get("mode") not in ("ending", "word", "transform"):
+            errors.append(f"{path}: 'mode' must be 'ending', 'word' or 'transform'")
         items = ex.get("items")
         if not isinstance(items, list) or not items:
             errors.append(f"{path}: 'items' must be a non-empty list")
@@ -194,6 +194,8 @@ def check_exercises(errors):
             for field in ("id", "category", "text", "explanation"):
                 if not text_ok(item.get(field)):
                     errors.append(f"{where}: '{field}' must be a non-empty string")
+            if ex.get("mode") == "transform" and not text_ok(item.get("source")):
+                errors.append(f"{where}: 'source' (the sentence to rewrite) is required in a transform set")
             if item.get("id") in seen_ids:
                 errors.append(f"{where}: id already used in {seen_ids[item.get('id')]}")
             seen_ids[item.get("id")] = path

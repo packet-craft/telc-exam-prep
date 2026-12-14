@@ -10,16 +10,16 @@
   var deckId = new URLSearchParams(location.search).get("deck");
 
   var RATINGS = [
-    { grade: 1, name: "Again", color: "rose" },
-    { grade: 2, name: "Hard", color: "peach" },
-    { grade: 3, name: "Good", color: "mint" },
-    { grade: 4, name: "Easy", color: "sky" }
+    { grade: 1, name: "Nochmal", color: "rose" },
+    { grade: 2, name: "Schwer", color: "peach" },
+    { grade: 3, name: "Gut", color: "mint" },
+    { grade: 4, name: "Einfach", color: "sky" }
   ];
 
   Decks.loadAll().then(function (decks) {
     if (!deckId) return renderList(decks);
     var chosen = deckId === "all" ? decks : decks.filter(function (d) { return d.id === deckId; });
-    if (!chosen.length) throw new Error('There is no deck called "' + deckId + '".');
+    if (!chosen.length) throw new Error('Es gibt keinen Stapel mit dem Namen „' + deckId + '“.');
     study(chosen);
   }).catch(function (err) { App.showError(app, err); });
 
@@ -32,26 +32,26 @@
     var t = Decks.today(now);
 
     app.textContent = "";
-    app.appendChild(el("h1", null, "Flashcards"));
+    app.appendChild(el("h1", null, "Karteikarten"));
     app.appendChild(el("p", { class: "lead" },
-      "Look at the prompt, answer in your head or aloud, then reveal the card and rate how well you knew it. " +
-      "FSRS decides when you see it again."));
+      "Lies die Aufgabe und die Erklärung, sag oder schreib die Antwort, dreh dann die Karte um und bewerte, wie gut du sie gewusst hast. " +
+      "FSRS entscheidet, wann du die Karte wiedersiehst."));
 
     var tiles = el("div", { class: "tiles" });
     decks.forEach(function (deck) { tiles.appendChild(Decks.tile(deck, prog, now)); });
     app.appendChild(tiles);
-    app.appendChild(el("p", null, el("a", { class: "btn primary", href: "cards.html?deck=all" }, "Study all decks together")));
+    app.appendChild(el("p", null, el("a", { class: "btn primary", href: "cards.html?deck=all" }, "Alle Stapel zusammen lernen")));
 
-    app.appendChild(el("h2", null, "Your progress"));
+    app.appendChild(el("h2", null, "Dein Lernstand"));
     app.appendChild(el("div", { class: "stats" },
-      stat(t.reviews, "answers today"),
-      stat(c.fresh, "not started"),
-      stat(c.learning, "learning"),
-      stat(c.young, "young"),
-      stat(c.mature, "mature (21+ days)"),
-      stat(c.total, "cards in total")));
+      stat(t.reviews, "Antworten heute"),
+      stat(c.fresh, "noch nicht begonnen"),
+      stat(c.learning, "im Lernen"),
+      stat(c.young, "jung"),
+      stat(c.mature, "gefestigt (ab 21 Tagen)"),
+      stat(c.total, "Karten insgesamt")));
 
-    app.appendChild(el("h2", null, "Settings"));
+    app.appendChild(el("h2", null, "Einstellungen"));
     app.appendChild(settingsPanel(decks));
   }
 
@@ -68,7 +68,7 @@
       var now = Decks.settings(); // read back: out-of-range values fall back to the defaults
       retention.value = String(Math.round(now.retention * 100));
       perDay.value = String(now.newPerDay);
-      status.textContent = "Saved.";
+      status.textContent = "Gespeichert.";
     }
     retention.addEventListener("change", save);
     perDay.addEventListener("change", save);
@@ -79,38 +79,38 @@
       file.text().then(function (text) {
         var data = JSON.parse(text);
         if (!data || typeof data.progress !== "object") throw new Error("not a backup file");
-        if (!confirm("Replace the progress in this browser with the backup from " + (data.exported || "an unknown date") + "?")) return;
+        if (!confirm("Den Lernstand in diesem Browser durch die Sicherung vom " + (data.exported || "unbekannten Datum") + " ersetzen?")) return;
         Decks.saveProgress(data.progress);
         if (data.settings) Decks.saveSettings(data.settings);
         if (data.exercises) Object.keys(data.exercises).forEach(function (k) { App.save("ex:" + k, data.exercises[k]); });
         location.reload();
-      }).catch(function () { status.textContent = "That file is not a backup from this site."; });
+      }).catch(function () { status.textContent = "Diese Datei ist keine Sicherung von dieser Seite."; });
     } });
 
     return el("div", { class: "panel" },
       el("div", { class: "fields" },
-        el("div", { class: "field" }, el("label", { for: "set-retention" }, "Desired retention (%)"), retention),
-        el("div", { class: "field" }, el("label", { for: "set-new" }, "New cards per day, per deck"), perDay),
+        el("div", { class: "field" }, el("label", { for: "set-retention" }, "Gewünschte Merkquote (%)"), retention),
+        el("div", { class: "field" }, el("label", { for: "set-new" }, "Neue Karten pro Tag und Stapel"), perDay),
         status),
       el("p", { class: "small muted" },
-        "Retention is how sure you want to be of recalling a card when it comes up. 90 is a good balance; " +
-        "a higher value means shorter intervals and more reviews. A new value applies from each card's next answer."),
+        "Die Merkquote sagt, wie sicher du eine Karte wissen möchtest, wenn sie wiederkommt. 90 ist ein guter Mittelweg; " +
+        "ein höherer Wert bedeutet kürzere Abstände und mehr Wiederholungen. Ein neuer Wert gilt für jede Karte ab ihrer nächsten Antwort."),
       el("div", { class: "btn-row" },
         el("button", { class: "btn", type: "button", onclick: function () {
           var exercises = {};
-          ["adjektivdeklination", "praepositionen"].forEach(function (k) { exercises[k] = App.load("ex:" + k, {}); });
+          ["adjektivdeklination", "praepositionen", "umformung"].forEach(function (k) { exercises[k] = App.load("ex:" + k, {}); });
           App.download("deutsch-c1-backup.json", JSON.stringify({
             app: "deutsch-c1-trainer", exported: new Date().toISOString().slice(0, 10),
             settings: Decks.settings(), progress: Decks.progress(), exercises: exercises
           }, null, 1), "application/json");
-        } }, "Download backup"),
-        el("button", { class: "btn", type: "button", onclick: function () { fileInput.click(); } }, "Restore backup"),
+        } }, "Sicherung herunterladen"),
+        el("button", { class: "btn", type: "button", onclick: function () { fileInput.click(); } }, "Sicherung einspielen"),
         fileInput,
         el("button", { class: "btn danger", type: "button", onclick: function () {
-          if (!confirm("Delete all flashcard progress in this browser? This cannot be undone.")) return;
+          if (!confirm("Den gesamten Lernstand der Karteikarten in diesem Browser löschen? Das lässt sich nicht rückgängig machen.")) return;
           App.remove("progress"); App.remove("today");
           location.reload();
-        } }, "Reset flashcard progress")));
+        } }, "Lernstand der Karteikarten löschen")));
   }
 
   // ---- Study session ---------------------------------------------------------
@@ -128,9 +128,9 @@
     var chips = el("div", { class: "chips", "aria-live": "polite" });
     var stage = el("div");
 
-    var typeSelect = single && Object.keys(single.types).length > 1 ? select("f-type", [["", "All types"]].concat(
+    var typeSelect = single && Object.keys(single.types).length > 1 ? select("f-type", [["", "Alle Typen"]].concat(
       Object.keys(single.types).map(function (k) { return [k, single.types[k]]; })), filter.type) : null;
-    var levelSelect = select("f-level", [["", "B2 and C1"], ["B2", "B2 only"], ["C1", "C1 only"]], filter.level);
+    var levelSelect = select("f-level", [["", "Alle Niveaus"], ["B1", "Nur B1"], ["B2", "Nur B2"], ["C1", "Nur C1"]], filter.level);
     function onFilter() {
       filter = { type: typeSelect ? typeSelect.value : "", level: levelSelect.value };
       App.save(filterKey, filter);
@@ -141,12 +141,12 @@
 
     app.textContent = "";
     app.appendChild(el("div", { class: "study-head" },
-      el("h1", { lang: single ? "de" : null }, single ? single.title : "All decks"),
-      el("a", { href: "cards.html", class: "small" }, "All decks and settings"),
+      el("h1", null, single ? single.title : "Alle Stapel"),
+      el("a", { href: "cards.html", class: "small" }, "Alle Stapel und Einstellungen"),
       chips));
     app.appendChild(el("div", { class: "fields" },
-      typeSelect && el("div", { class: "field" }, el("label", { for: "f-type" }, "Card type"), typeSelect),
-      el("div", { class: "field" }, el("label", { for: "f-level" }, "Level"), levelSelect)));
+      typeSelect && el("div", { class: "field" }, el("label", { for: "f-type" }, "Kartentyp"), typeSelect),
+      el("div", { class: "field" }, el("label", { for: "f-level" }, "Niveau"), levelSelect)));
     app.appendChild(stage);
 
     function select(id, options, value) {
@@ -186,9 +186,9 @@
       var now = Date.now(), p = pick(now);
       current = p.card; revealed = false;
       chips.textContent = "";
-      chips.appendChild(el("span", { class: "chip tinted c-sky" }, p.counts.fresh + " new"));
-      chips.appendChild(el("span", { class: "chip tinted c-peach" }, p.counts.learning + " learning"));
-      chips.appendChild(el("span", { class: "chip tinted c-mint" }, p.counts.due + " to review"));
+      chips.appendChild(el("span", { class: "chip tinted c-sky" }, p.counts.fresh + " neu"));
+      chips.appendChild(el("span", { class: "chip tinted c-peach" }, p.counts.learning + " im Lernen"));
+      chips.appendChild(el("span", { class: "chip tinted c-mint" }, p.counts.due + " zu wiederholen"));
       stage.textContent = "";
       if (!current) return renderDone(now);
       renderCard();
@@ -197,18 +197,19 @@
     function renderCard() {
       var card = current, deck = card.deck;
       var front = el("div", { class: "face front c-" + deck.color, role: "button", tabindex: "0",
-        "aria-label": "Show answer", onclick: reveal },
+        "aria-label": "Antwort zeigen", onclick: reveal },
         el("div", { class: "chips" },
           el("span", { class: "chip tinted" }, deck.types[card.type] || card.type),
           el("span", { class: "chip tinted" }, card.level)),
-        el("div", { class: "word", lang: "de" }, card.front));
+        el("div", { class: "word" + (card.front.length > 45 ? " long" : ""), lang: "de" }, card.front),
+        card.hint && el("div", { class: "cue" }, card.hint));
       var box = el("div", { class: "flashcard" }, front);
       var actions = el("div", { class: "actions" },
-        el("button", { class: "btn primary show-answer", type: "button", onclick: reveal }, "Show answer"));
+        el("button", { class: "btn primary show-answer", type: "button", onclick: reveal }, "Antwort zeigen"));
       stage.appendChild(box);
       stage.appendChild(actions);
-      stage.appendChild(el("p", { class: "hint" }, el("kbd", null, "Space"), " shows the answer · ",
-        el("kbd", null, "1"), "–", el("kbd", null, "4"), " rate it"));
+      stage.appendChild(el("p", { class: "hint" }, el("kbd", null, "Leertaste"), " zeigt die Antwort · ",
+        el("kbd", null, "1"), "–", el("kbd", null, "4"), " bewerten"));
     }
 
     function reveal() {
@@ -222,11 +223,10 @@
 
       box.appendChild(el("div", { class: "face back", "aria-live": "polite" },
         el("div", { class: "answer", lang: "de" }, card.back),
-        card.translation && el("div", { class: "translation" }, card.translation),
         card.example && el("p", { class: "example", lang: "de" }, card.example),
         card.note && el("p", { class: "note", lang: "de" }, card.note),
         "speechSynthesis" in window && el("button", { class: "speak", type: "button",
-          onclick: function () { speak(card.example || card.back); } }, "Listen")));
+          onclick: function () { speak(card.example || card.back); } }, "Anhören")));
 
       actions.textContent = "";
       actions.appendChild(el("div", { class: "ratings" }, RATINGS.map(function (r) {
@@ -246,7 +246,7 @@
       t.reviews += 1;
       if (wasNew) t.new[card.deck.id] = (t.new[card.deck.id] || 0) + 1;
       Decks.saveToday(t);
-      if (!Decks.saveProgress(prog)) alert("Your progress could not be saved. Is browser storage full or blocked?");
+      if (!Decks.saveProgress(prog)) alert("Dein Lernstand konnte nicht gespeichert werden. Ist der Browser-Speicher voll oder gesperrt?");
       lastId = card.id;
       if ("speechSynthesis" in window) speechSynthesis.cancel();
       nextCard();
@@ -257,17 +257,17 @@
         .filter(function (st) { return st && st.st && st.due > now; })
         .map(function (st) { return st.due; }).sort(function (a, b) { return a - b; })[0];
       var untouched = pool().some(function (c) { return !prog[c.id] || !prog[c.id].st; });
-      var message = !pool().length ? "No cards match these filters."
-        : untouched ? "You have reached today's limit for new cards. More arrive tomorrow, or raise the limit in the settings."
-        : "Every card in this selection is scheduled for later.";
+      var message = !pool().length ? "Zu diesen Filtern gibt es keine Karten."
+        : untouched ? "Du hast die heutige Grenze für neue Karten erreicht. Morgen kommen weitere, oder du erhöhst die Grenze in den Einstellungen."
+        : "Alle Karten in dieser Auswahl sind für später geplant.";
       stage.appendChild(el("div", { class: "panel done" },
         el("div", { class: "mark", "aria-hidden": "true" }, "✓"),
-        el("h2", { style: "margin-top:0" }, "Done for now"),
+        el("h2", { style: "margin-top:0" }, "Fertig für jetzt"),
         el("p", null, message),
-        upcoming && el("p", { class: "muted" }, "Next review in " + FSRS.label(upcoming, now) + "."),
+        upcoming && el("p", { class: "muted" }, "Bis zur nächsten Wiederholung: " + FSRS.label(upcoming, now) + "."),
         el("div", { class: "btn-row", style: "justify-content:center" },
-          el("a", { class: "btn", href: "cards.html" }, "Other decks"),
-          el("a", { class: "btn primary", href: "exercises.html" }, "Do an exercise"))));
+          el("a", { class: "btn", href: "cards.html" }, "Andere Stapel"),
+          el("a", { class: "btn primary", href: "exercises.html" }, "Eine Übung machen"))));
     }
 
     function speak(text) {

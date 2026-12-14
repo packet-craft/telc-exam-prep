@@ -1,6 +1,7 @@
 {
   "sets": [
     "adjektivdeklination.json",
-    "praepositionen.json"
+    "praepositionen.json",
+    "umformung.json"
   ]
 }

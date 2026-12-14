@@ -140,14 +140,14 @@
     return out;
   }
 
-  /** Short label for the wait until `due`: "1m", "10m", "3d", "2.5mo", "1.2y". */
+  /** Short German label for the wait until `due`: "1 Min.", "3 Tage", "2,5 Monate", "1,2 Jahre". */
   function label(due, now) {
     var ms = due - now;
-    if (ms < 60 * MINUTE) return Math.max(1, Math.round(ms / MINUTE)) + "m";
+    if (ms < 60 * MINUTE) return Math.max(1, Math.round(ms / MINUTE)) + " Min.";
     var days = Math.max(1, daysBetween(now, due));
-    if (days < 31) return days + "d";
-    if (days < 365) return (Math.round(days / 30.4 * 10) / 10) + "mo";
-    return (Math.round(days / 365 * 10) / 10) + "y";
+    if (days < 31) return days + (days === 1 ? " Tag" : " Tage");
+    if (days < 365) return String(Math.round(days / 30.4 * 10) / 10).replace(".", ",") + " Monate";
+    return String(Math.round(days / 365 * 10) / 10).replace(".", ",") + " Jahre";
   }
 
   window.FSRS = {

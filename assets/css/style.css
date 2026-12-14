@@ -164,9 +164,10 @@ ol.steps li { margin-bottom: 0.6rem; }
 .flashcard .face { padding: 2rem 1.5rem; text-align: center; }
 .flashcard .front { background: var(--tint); color: var(--tint-ink); min-height: 11rem; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 0.9rem; cursor: pointer; }
 .flashcard .front .word { font-family: var(--serif); font-size: clamp(1.5rem, 5vw, 2.1rem); line-height: 1.3; overflow-wrap: anywhere; }
+.flashcard .front .word.long { font-size: clamp(1.2rem, 3.6vw, 1.5rem); max-width: 36rem; }
+.flashcard .front .cue { font-size: 0.98rem; opacity: 0.85; max-width: 34rem; }
 .flashcard .back { animation: rise 0.25s ease both; }
 .flashcard .back .answer { font-family: var(--serif); font-size: clamp(1.25rem, 4vw, 1.6rem); line-height: 1.35; margin-bottom: 0.4rem; overflow-wrap: anywhere; }
-.flashcard .back .translation { color: var(--muted); margin-bottom: 1rem; }
 .flashcard .back .example { font-style: italic; max-width: 36rem; margin: 0 auto 0.5rem; }
 .flashcard .back .note { color: var(--muted); font-size: 0.9rem; margin: 0; }
 .speak { border: 0; background: none; color: var(--accent); font: inherit; font-size: 0.9rem; cursor: pointer; padding: 0.3rem 0.6rem; border-radius: 999px; }
@@ -196,7 +197,8 @@ ol.steps li { margin-bottom: 0.6rem; }
 .progress > div { height: 100%; background: var(--tint-ink); opacity: 0.55; border-radius: 999px; transition: width 0.3s ease; }
 
 .sentence { font-family: var(--serif); font-size: clamp(1.15rem, 3.4vw, 1.4rem); line-height: 2.3; margin: 0.5rem 0 1rem; }
-.gap { font: inherit; font-family: var(--sans); font-size: 0.85em; color: var(--ink); text-align: center; border: 0; border-bottom: 2px solid var(--tint-ink); border-radius: 8px 8px 0 0; background: var(--tint); padding: 0.05em 0.3em; margin: 0 0.15em; width: 6.5em; }
+.source { font-family: var(--serif); font-size: 1.05rem; color: var(--muted); margin: 0.75rem 0 0; padding-left: 0.9rem; border-left: 3px solid var(--tint); }
+.gap { font: inherit; font-family: var(--sans); font-size: 0.85em; color: var(--ink); text-align: center; border: 0; border-bottom: 2px solid var(--tint-ink); border-radius: 8px 8px 0 0; background: var(--tint); padding: 0.05em 0.3em; margin: 0 0.15em; width: 6.5em; max-width: 100%; }
 .gap.ending { width: 2.6em; margin-left: 1px; padding: 0.05em 0.1em; }
 select.gap { width: auto; text-align: left; padding: 0.2em 0.4em; }
 .gap.ok { background: var(--mint); border-color: var(--mint-ink); color: var(--mint-ink); font-weight: 700; }

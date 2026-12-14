@@ -66,13 +66,13 @@
   /** Fetch a JSON data file (path relative to the page). Rejects with a readable message. */
   function loadJSON(path) {
     return fetch(path, { cache: "no-cache" }).then(function (res) {
-      if (!res.ok) throw new Error(path + " could not be loaded (HTTP " + res.status + ").");
+      if (!res.ok) throw new Error(path + " konnte nicht geladen werden (HTTP " + res.status + ").");
       return res.json();
     }).catch(function (err) {
       var hint = location.protocol === "file:"
-        ? " You opened the page as a file. Start a local server instead: python3 -m http.server"
+        ? " Du hast die Seite als Datei geöffnet. Starte stattdessen einen lokalen Server: python3 -m http.server"
         : "";
-      throw new Error((err && err.message ? err.message : "Could not load " + path + ".") + hint);
+      throw new Error((err && err.message ? err.message : path + " konnte nicht geladen werden.") + hint);
     });
   }
 
@@ -80,7 +80,7 @@
   function showError(container, err) {
     container.textContent = "";
     container.appendChild(el("div", { class: "error", role: "alert" },
-      el("strong", null, "Something went wrong. "), err && err.message ? err.message : String(err)));
+      el("strong", null, "Etwas ist schiefgegangen. "), err && err.message ? err.message : String(err)));
   }
 
   /** Offer `text` as a file download. */
