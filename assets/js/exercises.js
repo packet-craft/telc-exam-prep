@@ -34,16 +34,7 @@
     app.appendChild(el("p", { class: "lead" },
       "Kurze Runden mit zehn Sätzen. Sätze mit Fehlern kommen zuerst wieder; nach zwei richtigen Antworten hintereinander gilt ein Satz als gemeistert."));
     var tiles = el("div", { class: "tiles" });
-    sets.forEach(function (set) {
-      tiles.appendChild(el("article", { class: "tile c-" + set.color },
-        el("h3", { lang: "de" }, set.title),
-        el("p", null, set.description),
-        el("div", { class: "chips" },
-          el("span", { class: "chip tinted" }, set.items.length + " Sätze"),
-          el("span", { class: "chip tinted" }, mastered(set, set.items) + " gemeistert")),
-        el("div", { class: "btn-row" },
-          el("a", { class: "btn tinted", href: "exercises.html?set=" + encodeURIComponent(set.id) }, "Üben"))));
-    });
+    sets.forEach(function (set) { tiles.appendChild(App.exerciseTile(set)); });
     app.appendChild(tiles);
   }
 
@@ -79,16 +70,17 @@
     function intro() {
       var list = items();
       stage.textContent = "";
-      stage.appendChild(el("div", { class: "panel" },
-        el("p", null, set.mode === "ending"
+      var done = mastered(set, list);
+      stage.appendChild(el("div", { class: "panel c-" + set.color },
+        App.meter(done, list.length, done + " von " + list.length + " Sätzen in diesem Thema gemeistert"),
+        el("p", { style: "margin-top:1rem" }, set.mode === "ending"
           ? "Tippe hinter jedes Adjektiv die fehlende Endung, zum Beispiel en. Hat das Wort keine Endung, tippe einen Bindestrich (-)."
           : set.mode === "transform"
             ? "Oben steht der Ausgangssatz, darunter derselbe Satz in anderer Form. Schreib den fehlenden Teil so, dass die Bedeutung gleich bleibt. " +
               "Oft gibt es mehrere richtige Lösungen: Wenn deine Lösung nicht erkannt wird, aber stimmt, kannst du sie selbst als richtig werten."
             : "Ergänze in jeder Lücke das fehlende Wort. Wo eine Liste erscheint, wähle daraus."),
-        el("p", { class: "muted" }, mastered(set, list) + " von " + list.length + " Sätzen in diesem Thema gemeistert."),
         el("div", { class: "btn-row" },
-          el("button", { class: "btn primary", type: "button", onclick: round }, "Runde starten"),
+          el("button", { class: "btn primary big", type: "button", onclick: round }, App.icon("play"), "Runde starten"),
           el("button", { class: "btn quiet", type: "button", onclick: function () {
             if (!confirm("Den Lernstand dieser Übung löschen?")) return;
             App.remove("ex:" + set.id); intro();
@@ -148,6 +140,7 @@
               input.after(el("span", { class: "fix" }, display(input.answers[0])));
             }
           });
+          App.cheer(App.logActivity("ex"));
           var s = streaks(set), before = s[item.id] || 0;
           s[item.id] = allRight ? before + 1 : 0;
           App.save("ex:" + set.id, s);
@@ -190,8 +183,10 @@
         var right = results.filter(function (r) { return r.right; }).length;
         var missed = results.filter(function (r) { return !r.right; });
         stage.textContent = "";
-        stage.appendChild(el("div", { class: "panel" },
-          el("h2", { style: "margin-top:0" }, right + " von " + results.length + " richtig"),
+        var share = right / results.length;
+        stage.appendChild(el("div", { class: "panel done" },
+          App.ring(right, results.length, "richtig"),
+          el("h2", null, share === 1 ? "Fehlerfrei!" : share >= 0.7 ? "Stark!" : share >= 0.4 ? "Gut dabei!" : "Dranbleiben lohnt sich"),
           el("p", { class: "muted" }, missed.length
             ? "Diese Sätze kommen in der nächsten Runde zuerst wieder:"
             : "Eine fehlerfreie Runde. Gut gemacht."),
@@ -203,7 +198,7 @@
               })),
               el("div", { class: "small muted", lang: "de" }, r.item.explanation));
           })) : null,
-          el("div", { class: "btn-row", style: "margin-top:1rem" },
+          el("div", { class: "btn-row" },
             el("button", { class: "btn primary", type: "button", onclick: round }, "Noch eine Runde"),
             el("a", { class: "btn", href: "cards.html" }, "Karteikarten"))));
       }
