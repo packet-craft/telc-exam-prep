@@ -3,7 +3,7 @@
 (function () {
   "use strict";
 
-  var DEFAULTS = { retention: 0.9, newPerDay: 10 };
+  var DEFAULTS = { retention: 0.9, newPerDay: 10, dailyGoal: 20 };
 
   /** Load every deck listed in data/decks/index.json. Each card gets a `deck` back-reference. */
   function loadAll() {
@@ -22,7 +22,8 @@
     var retention = Number(s.retention), newPerDay = Number(s.newPerDay);
     return {
       retention: retention >= 0.7 && retention <= 0.97 ? retention : DEFAULTS.retention,
-      newPerDay: newPerDay >= 0 && newPerDay <= 200 ? Math.round(newPerDay) : DEFAULTS.newPerDay
+      newPerDay: newPerDay >= 0 && newPerDay <= 200 ? Math.round(newPerDay) : DEFAULTS.newPerDay,
+      dailyGoal: App.goal()
     };
   }
   function saveSettings(s) { return App.save("settings", s); }
@@ -102,20 +103,22 @@
     return lines.join("\n") + "\n";
   }
 
-  /** A tile (pastel box) for one deck with its counts and a study link. */
+  /** A tile (pastel box) for one deck: progress bar, what is waiting, and a study button. */
   function tile(deck, prog, now) {
-    var el = App.el, w = waiting(deck, prog, now);
-    var nothing = w.due + w.learning + w.fresh === 0;
+    var el = App.el, w = waiting(deck, prog, now), c = w.counts;
+    var review = w.due + w.learning, started = c.total - c.fresh;
+    var nothing = review + w.fresh === 0;
     return el("article", { class: "tile c-" + deck.color },
-      el("h3", { lang: "de" }, deck.title),
+      el("h3", null, deck.title),
       el("p", null, deck.description),
+      App.meter(started, c.total, started + " von " + c.total + " Karten begonnen"),
       el("div", { class: "chips" },
-        el("span", { class: "chip tinted" }, (w.due + w.learning) + " zu wiederholen"),
+        el("span", { class: "chip " + (review ? "hot" : "tinted") }, review + " zu wiederholen"),
         el("span", { class: "chip tinted" }, w.fresh + " neu heute"),
-        el("span", { class: "chip tinted" }, (w.counts.total - w.counts.fresh) + " / " + w.counts.total + " begonnen")),
+        c.mature ? el("span", { class: "chip tinted" }, c.mature + " gefestigt") : null),
       el("div", { class: "btn-row" },
         el("a", { class: "btn tinted", href: "cards.html?deck=" + encodeURIComponent(deck.id) },
-          nothing ? "Stapel öffnen" : "Lernen")));
+          nothing ? "Stapel öffnen" : review ? "Wiederholen" : "Lernen")));
   }
 
   window.Decks = {

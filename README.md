@@ -10,6 +10,7 @@ This is an unofficial study aid. All example sentences are original.
 | --- | --- |
 | Flashcards | Four decks, about 700 cards, each tagged B1, B2 or C1: verbs, adjectives and nouns with prepositions · C1 Wortschatz · Nomen-Verb-Verbindungen · prefixed verbs. Every card asks you to produce something from a cue. |
 | Exercises | Adjektivdeklination (type the ending), Präpositionen (type or choose the word) and Umformungen (rewrite a clause or phrase: Nominalstil ↔ Verbalstil, Partizipialattribut ↔ Relativsatz, Passiv ↔ Passiversatz, Nomen-Verb-Verbindungen), in rounds of ten |
+| Motivation | A daily goal with a progress ring, a streak counter, a seven-day overview and milestones on the home page. Flashcard answers and exercise sentences both count. |
 | Anki & FSRS | Export of every deck for Anki, and how to switch on FSRS there |
 
 ## File tree
@@ -55,7 +56,7 @@ It checks that every JSON file parses and matches the schemas below, that ids ar
 
 `assets/js/fsrs.js` implements FSRS-5 with its default parameters. Each studied card stores a stability, a difficulty, a due time and counters. A new card goes through short same-day steps (Again 1 min, Hard 5 min, Good 10 min) and then moves to day-based reviews; the interval is the number of days until predicted recall falls to the **desired retention** (default 90 %, adjustable on the flashcard page, together with the number of new cards per day and deck). A forgotten review card returns after 5 minutes with a reduced stability.
 
-Progress lives under `localStorage` keys starting with `c1:`. The flashcard page can download and restore a backup file, which also moves progress between devices.
+Progress lives under `localStorage` keys starting with `c1:`. The key `c1:activity` holds the number of answers per day, from which the streak, the daily goal and the milestones are calculated; the daily goal (default 20 answers) is set on the flashcard page. The flashcard page can download and restore a backup file, which also moves progress between devices.
 
 ## Adding flashcards
 
