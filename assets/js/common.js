@@ -2,7 +2,7 @@
 (function () {
   "use strict";
 
-  var PREFIX = "bb2:"; // all localStorage keys start with this
+  var PREFIX = "c1:"; // all localStorage keys start with this
 
   /** Read a JSON value from localStorage; returns `fallback` if missing or unreadable. */
   function load(key, fallback) {

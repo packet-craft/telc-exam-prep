@@ -4,7 +4,7 @@
 #
 # Only the site itself is published. Project files (requirements, TODO,
 # scripts, workflows, reference material) are left out; see EXCLUDES below.
-# Until index.html exists, the workflow validates and then skips the deploy.
+# If index.html is missing, the workflow validates and then skips the deploy.
 name: Deploy to GitHub Pages
 
 on:
