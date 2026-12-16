@@ -227,6 +227,34 @@ def check_exercises(errors):
     return total
 
 
+def check_writing(errors):
+    """Writing prompts: unique ids, a known type, a title, a task and at least two guiding points."""
+    path = "data/writing/prompts.json"
+    data = load(path, errors)
+    if not isinstance(data, dict) or not isinstance(data.get("types"), dict) or not isinstance(data.get("prompts"), list):
+        errors.append(f"{path}: must contain a 'types' object and a 'prompts' list")
+        return 0
+    seen = set()
+    for i, prompt in enumerate(data["prompts"]):
+        where = f"{path}: prompt {i + 1}"
+        if not isinstance(prompt, dict):
+            errors.append(f"{where}: must be an object")
+            continue
+        pid = prompt.get("id")
+        if not text_ok(pid) or pid in seen:
+            errors.append(f"{where}: id missing or used twice")
+        seen.add(pid)
+        if prompt.get("type") not in data["types"]:
+            errors.append(f"{where}: unknown type {prompt.get('type')!r}")
+        for key in ("title", "task"):
+            if not text_ok(prompt.get(key)):
+                errors.append(f"{where}: '{key}' is missing or has stray spaces")
+        points = prompt.get("points")
+        if not isinstance(points, list) or len(points) < 2 or not all(text_ok(p) for p in points):
+            errors.append(f"{where}: 'points' must list at least two guiding questions")
+    return len(data["prompts"])
+
+
 def main():
     os.chdir(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
     files = tracked_files()
@@ -236,12 +264,13 @@ def main():
     check_links(files, errors)
     cards = check_decks(errors)
     items = check_exercises(errors)
+    prompts = check_writing(errors)
     if errors:
         print(f"{len(errors)} problem(s) found:\n")
         for e in errors:
             print("  - " + e)
         return 1
-    print(f"OK: {len(files)} files checked, {cards} flashcards, {items} exercise sentences.")
+    print(f"OK: {len(files)} files checked, {cards} flashcards, {items} exercise sentences, {prompts} writing prompts.")
     return 0
 
 

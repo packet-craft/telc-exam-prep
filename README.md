@@ -10,6 +10,8 @@ This is an unofficial study aid. All example sentences are original.
 | --- | --- |
 | Flashcards | Four decks, about 700 cards, each tagged B1, B2 or C1: verbs, adjectives and nouns with prepositions · C1 Wortschatz · Nomen-Verb-Verbindungen · prefixed verbs. Every card asks you to produce something from a cue. |
 | Exercises | Adjektivdeklination (type the ending), Präpositionen (type or choose the word) and Umformungen (rewrite a clause or phrase: Nominalstil ↔ Verbalstil, Partizipialattribut ↔ Relativsatz, Passiv ↔ Passiversatz, Nomen-Verb-Verbindungen), in rounds of ten |
+| Meine Karten | `eigene.html`: the learner adds, pastes in, edits and deletes their own cards. They are stored in the browser and behave like a fifth deck (FSRS, filters, Anki export, backup). |
+| Schreibtraining | `schreiben.html`: 30 writing tasks. Each one comes with five expressions from cards the learner has studied; the page ticks them off as they appear in the text, then asks for a self-rating against the model sentences. It does not correct the text; finished texts can be copied out for a teacher. |
 | Motivation | A daily goal with a progress ring, a streak counter, a seven-day overview and milestones on the home page. Flashcard answers and exercise sentences both count. |
 | Anki & FSRS | Export of every deck for Anki, and how to switch on FSRS there |
 
@@ -19,6 +21,8 @@ This is an unofficial study aid. All example sentences are original.
 index.html               Home: what is due today
 cards.html               Flashcards (deck list, or one deck via ?deck=nvv, or ?deck=all)
 exercises.html           Exercises (list, or one set via ?set=adjektivdeklination)
+eigene.html              Own cards: add, paste in, edit, delete
+schreiben.html           Writing training
 anki.html                FSRS explained, Anki export and setup guide
 assets/css/style.css     All styles; colours are custom properties (light and dark)
 assets/js/common.js      Shared helpers: storage, element builder, data loading, download
@@ -26,10 +30,13 @@ assets/js/fsrs.js        FSRS-5 scheduler
 assets/js/decks.js       Deck loading, progress, settings, counts, Anki export
 assets/js/cards.js       Flashcard page
 assets/js/exercises.js   Exercise page
+assets/js/mycards.js     Own cards page
+assets/js/writing.js     Writing training page
 assets/js/home.js        Home page
 assets/js/anki.js        Export buttons on the Anki page
 data/decks/              One JSON file per deck, listed in index.json
 data/exercises/          One JSON file per exercise set, listed in index.json
+data/writing/prompts.json  Writing tasks (id, type, title, task, points)
 scripts/validate.py      Data and link checks (run by CI)
 .github/workflows/       CI and GitHub Pages deployment
 ```
@@ -56,7 +63,7 @@ It checks that every JSON file parses and matches the schemas below, that ids ar
 
 `assets/js/fsrs.js` implements FSRS-5 with its default parameters. Each studied card stores a stability, a difficulty, a due time and counters. A new card goes through short same-day steps (Again 1 min, Hard 5 min, Good 10 min) and then moves to day-based reviews; the interval is the number of days until predicted recall falls to the **desired retention** (default 90 %, adjustable on the flashcard page, together with the number of new cards per day and deck). A forgotten review card returns after 5 minutes with a reduced stability.
 
-Progress lives under `localStorage` keys starting with `c1:`. The key `c1:activity` holds the number of answers per day, from which the streak, the daily goal and the milestones are calculated; the daily goal (default 20 answers) is set on the flashcard page. The flashcard page can download and restore a backup file, which also moves progress between devices.
+Progress lives under `localStorage` keys starting with `c1:`. Own cards are under `c1:mycards`, finished texts under `c1:texts` (the latest 60), the text in progress under `c1:draft`. The key `c1:activity` holds the number of answers per day, from which the streak, the daily goal and the milestones are calculated; the daily goal (default 20 answers) is set on the flashcard page. The flashcard page can download and restore a backup file, which also moves progress between devices.
 
 ## Adding flashcards
 

@@ -35,6 +35,7 @@
       "Kurze Runden mit zehn Sätzen. Sätze mit Fehlern kommen zuerst wieder; nach zwei richtigen Antworten hintereinander gilt ein Satz als gemeistert."));
     var tiles = el("div", { class: "tiles" });
     sets.forEach(function (set) { tiles.appendChild(App.exerciseTile(set)); });
+    tiles.appendChild(App.writingTile(App.load("texts", []).length));
     app.appendChild(tiles);
   }
 

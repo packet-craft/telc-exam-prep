@@ -117,12 +117,12 @@
   }
 
   // ---- Activity: daily goal, streak, week ----------------------------------------
-  // Stored as { "2026-01-31": { cards: 12, ex: 10 }, ... } under the key "activity".
+  // Stored as { "2026-01-31": { cards: 12, ex: 10, write: 10 }, ... } under the key "activity".
 
   function pad(n) { return n < 10 ? "0" + n : String(n); }
   function dayKey(d) { return d.getFullYear() + "-" + pad(d.getMonth() + 1) + "-" + pad(d.getDate()); }
   function shift(d, days) { var c = new Date(d.getFullYear(), d.getMonth(), d.getDate()); c.setDate(c.getDate() + days); return c; }
-  function count(day) { return day ? (day.cards || 0) + (day.ex || 0) : 0; }
+  function count(day) { return day ? (day.cards || 0) + (day.ex || 0) + (day.write || 0) : 0; }
 
   /** Answers the learner wants to give per day (cards and exercise sentences together). */
   function goal() {
@@ -131,20 +131,21 @@
   }
 
   /**
-   * Record one answer (kind "cards" or "ex") for today.
+   * Record `n` answers (default 1) of kind "cards", "ex" or "write" for today.
    * Returns { today, goal, reached, first }: `reached` is true for the answer that completes
    * the daily goal, `first` for the first answer of the day.
    */
-  function logActivity(kind) {
+  function logActivity(kind, n) {
+    n = n || 1;
     var log = load("activity", {}), now = new Date(), key = dayKey(now);
     var day = log[key] || {}, before = count(day), g = goal();
-    day[kind] = (day[kind] || 0) + 1;
+    day[kind] = (day[kind] || 0) + n;
     log[key] = day;
     var oldest = dayKey(shift(now, -730));
     Object.keys(log).forEach(function (k) { if (k < oldest) delete log[k]; });
     save("activity", log);
     refreshStreak();
-    return { today: before + 1, goal: g, reached: before < g && before + 1 >= g, first: before === 0 };
+    return { today: before + n, goal: g, reached: before < g && before + n >= g, first: before === 0 };
   }
 
   /**
@@ -218,6 +219,15 @@
         el("a", { class: "btn tinted", href: "exercises.html?set=" + encodeURIComponent(set.id) }, "Üben")));
   }
 
+  /** The tile that leads to the writing training. */
+  function writingTile(texts) {
+    return el("article", { class: "tile c-mint" },
+      el("h3", null, "Schreibtraining"),
+      el("p", null, "Kurze Texte schreiben und dabei Ausdrücke aus deinen Karten aktiv verwenden."),
+      el("div", { class: "chips" }, el("span", { class: "chip tinted" }, texts + (texts === 1 ? " Text geschrieben" : " Texte geschrieben"))),
+      el("div", { class: "btn-row" }, el("a", { class: "btn tinted", href: "schreiben.html" }, "Schreiben")));
+  }
+
   /** A circular progress display with a number in the middle. */
   function ring(value, max, caption) {
     var pct = max ? Math.min(100, Math.round(value / max * 100)) : 0;
@@ -249,6 +259,6 @@
     el: el, paragraphs: paragraphs,
     loadJSON: loadJSON, showError: showError, download: download,
     icon: icon, goal: goal, logActivity: logActivity, stats: stats, refreshStreak: refreshStreak,
-    meter: meter, exerciseTile: exerciseTile, ring: ring, toast: toast, cheer: cheer
+    meter: meter, exerciseTile: exerciseTile, writingTile: writingTile, ring: ring, toast: toast, cheer: cheer
   };
 })();
