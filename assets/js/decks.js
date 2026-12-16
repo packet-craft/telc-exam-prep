@@ -10,11 +10,39 @@
     return App.loadJSON("data/decks/index.json").then(function (index) {
       return Promise.all(index.decks.map(function (file) { return App.loadJSON("data/decks/" + file); }));
     }).then(function (decks) {
+      decks.push(myDeck());
       decks.forEach(function (deck) {
         deck.cards.forEach(function (card) { card.deck = deck; });
       });
       return decks;
     });
+  }
+
+  // ---- The learner's own cards ---------------------------------------------
+
+  /** Cards the learner added, stored in the browser. Same fields as the cards in data/decks/. */
+  function myCards() {
+    var list = App.load("mycards", []);
+    return Array.isArray(list) ? list.filter(function (c) { return c && c.id && c.front && c.back; }) : [];
+  }
+  function saveMyCards(list) { return App.save("mycards", list); }
+
+  /** Build a card from form or import data; keeps `id` when editing. */
+  function makeCard(data, id) {
+    var card = {
+      id: id || "my-" + Date.now().toString(36) + "-" + Math.random().toString(36).slice(2, 6),
+      type: "eigene",
+      level: ["B1", "B2", "C1"].indexOf(data.level) !== -1 ? data.level : "C1",
+      front: data.front, back: data.back
+    };
+    ["hint", "example", "note"].forEach(function (k) { if (data[k]) card[k] = data[k]; });
+    return card;
+  }
+
+  function myDeck() {
+    return { id: "eigene", custom: true, title: "Meine Karten", color: "rose",
+      description: "Deine eigenen Wörter und Ausdrücke aus Kurs, Beruf und Alltag.",
+      types: { eigene: "Eigene Karte" }, cards: myCards() };
   }
 
   function settings() {
@@ -117,14 +145,16 @@
         el("span", { class: "chip tinted" }, w.fresh + " neu heute"),
         c.mature ? el("span", { class: "chip tinted" }, c.mature + " gefestigt") : null),
       el("div", { class: "btn-row" },
-        el("a", { class: "btn tinted", href: "cards.html?deck=" + encodeURIComponent(deck.id) },
-          nothing ? "Stapel öffnen" : review ? "Wiederholen" : "Lernen")));
+        c.total ? el("a", { class: "btn tinted", href: "cards.html?deck=" + encodeURIComponent(deck.id) },
+          nothing ? "Stapel öffnen" : review ? "Wiederholen" : "Lernen") : null,
+        deck.custom ? el("a", { class: "btn" + (c.total ? "" : " tinted"), href: "eigene.html" }, c.total ? "Verwalten" : "Erste Karte anlegen") : null));
   }
 
   window.Decks = {
     loadAll: loadAll, settings: settings, saveSettings: saveSettings,
     progress: progress, saveProgress: saveProgress,
     today: today, saveToday: saveToday, newLeft: newLeft,
+    myCards: myCards, saveMyCards: saveMyCards, makeCard: makeCard,
     counts: counts, waiting: waiting, ankiExport: ankiExport, tile: tile
   };
 })();

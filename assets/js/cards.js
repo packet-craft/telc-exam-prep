@@ -40,7 +40,9 @@
     var tiles = el("div", { class: "tiles" });
     decks.forEach(function (deck) { tiles.appendChild(Decks.tile(deck, prog, now)); });
     app.appendChild(tiles);
-    app.appendChild(el("p", null, el("a", { class: "btn primary", href: "cards.html?deck=all" }, "Alle Stapel zusammen lernen")));
+    app.appendChild(el("div", { class: "btn-row" },
+      el("a", { class: "btn primary", href: "cards.html?deck=all" }, "Alle Stapel zusammen lernen"),
+      el("a", { class: "btn", href: "eigene.html" }, "Eigene Karte hinzufügen")));
 
     var s = App.stats();
     app.appendChild(el("h2", null, "Dein Lernstand"));
@@ -89,6 +91,8 @@
         Decks.saveProgress(data.progress);
         if (data.settings) Decks.saveSettings(data.settings);
         if (data.activity && typeof data.activity === "object") App.save("activity", data.activity);
+        if (Array.isArray(data.mycards)) Decks.saveMyCards(data.mycards);
+        if (Array.isArray(data.texts)) App.save("texts", data.texts);
         if (data.exercises) Object.keys(data.exercises).forEach(function (k) { App.save("ex:" + k, data.exercises[k]); });
         location.reload();
       }).catch(function () { status.textContent = "Diese Datei ist keine Sicherung von dieser Seite."; });
@@ -110,7 +114,8 @@
           ["adjektivdeklination", "praepositionen", "umformung"].forEach(function (k) { exercises[k] = App.load("ex:" + k, {}); });
           App.download("deutsch-c1-backup.json", JSON.stringify({
             app: "deutsch-c1-trainer", exported: new Date().toISOString().slice(0, 10),
-            settings: Decks.settings(), progress: Decks.progress(), exercises: exercises, activity: App.load("activity", {})
+            settings: Decks.settings(), progress: Decks.progress(), exercises: exercises, activity: App.load("activity", {}),
+            mycards: Decks.myCards(), texts: App.load("texts", [])
           }, null, 1), "application/json");
         } }, "Sicherung herunterladen"),
         el("button", { class: "btn", type: "button", onclick: function () { fileInput.click(); } }, "Sicherung einspielen"),

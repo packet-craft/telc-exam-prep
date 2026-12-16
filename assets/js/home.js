@@ -20,6 +20,8 @@
       byId("deck-tiles").appendChild(Decks.tile(deck, prog, now));
     });
     sets.forEach(function (set) { byId("exercise-tiles").appendChild(App.exerciseTile(set)); });
+    var texts = App.load("texts", []).length;
+    byId("exercise-tiles").appendChild(App.writingTile(texts));
 
     var all = [].concat.apply([], decks.map(function (d) { return d.cards; }));
     var c = Decks.counts(all, prog, now);
@@ -34,7 +36,7 @@
     hero(s, review, fresh);
     statCards(s, c);
     week(s);
-    badges(s, c, mastered, setsDone);
+    badges(s, c, mastered, setsDone, texts, Decks.myCards().length);
   }).catch(function (err) { App.showError(byId("deck-tiles"), err); });
 
   function hero(s, review, fresh) {
@@ -102,7 +104,7 @@
   }
 
   /** Milestones: [icon, colour, title, current value, target]. */
-  function badges(s, c, mastered, setsDone) {
+  function badges(s, c, mastered, setsDone, texts, own) {
     var started = c.total - c.fresh;
     var list = [
       ["play", "sky", "Erster Schritt", s.total, 1],
@@ -117,7 +119,10 @@
       ["star", "butter", "25 Karten gefestigt", c.mature, 25],
       ["star", "butter", "100 Karten gefestigt", c.mature, 100],
       ["pencil", "mint", "50 Sätze gemeistert", mastered, 50],
-      ["trophy", "rose", "Eine Übung komplett", setsDone, 1]
+      ["trophy", "rose", "Eine Übung komplett", setsDone, 1],
+      ["pencil", "mint", "Erster eigener Text", texts, 1],
+      ["pencil", "mint", "10 Texte geschrieben", texts, 10],
+      ["cards", "rose", "10 eigene Karten", own, 10]
     ];
     var box = byId("badges");
     box.textContent = "";
