@@ -3,7 +3,7 @@
 (function () {
   "use strict";
 
-  var DEFAULTS = { retention: 0.9, newPerDay: 10, dailyGoal: 20 };
+  var DEFAULTS = { retention: 0.9, newPerDay: 10 };
 
   /** Load every deck listed in data/decks/index.json. Each card gets a `deck` back-reference. */
   function loadAll() {
@@ -50,8 +50,7 @@
     var retention = Number(s.retention), newPerDay = Number(s.newPerDay);
     return {
       retention: retention >= 0.7 && retention <= 0.97 ? retention : DEFAULTS.retention,
-      newPerDay: newPerDay >= 0 && newPerDay <= 200 ? Math.round(newPerDay) : DEFAULTS.newPerDay,
-      dailyGoal: App.goal()
+      newPerDay: newPerDay >= 0 && newPerDay <= 200 ? Math.round(newPerDay) : DEFAULTS.newPerDay
     };
   }
   function saveSettings(s) { return App.save("settings", s); }

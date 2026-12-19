@@ -224,16 +224,13 @@
       targets.forEach(function (c) { if (rating[c.id] === "sicher") uses[c.id] = (uses[c.id] || 0) + 1; });
       App.save("writing-use", uses);
       App.remove("draft");
-      // A text counts toward the daily goal like a short round: one answer per twelve words, at most ten.
-      var credit = Math.min(10, Math.floor(n / 12));
-      if (credit) App.cheer(App.logActivity("write", credit));
 
       var sure = entry.targets.filter(function (t) { return t.rating === "sicher"; }).length;
       var unsure = entry.targets.filter(function (t) { return t.rating === "unsicher"; });
       stage.textContent = "";
       stage.appendChild(el("div", { class: "panel done" },
         App.ring(sure, targets.length, "sicher"),
-        el("h2", null, sure === targets.length ? "Alle Ausdrücke sicher verwendet!" : sure ? "Gut geschrieben!" : "Der Text steht. Das zählt."),
+        el("h2", null, "Text gespeichert"),
         el("p", { class: "muted" }, n + " Wörter gespeichert." + (unsure.length
           ? " Unsicher: " + unsure.map(function (t) { return t.label; }).join("; ") + " – zeig den Text jemandem, der gut Deutsch kann."
           : "")),

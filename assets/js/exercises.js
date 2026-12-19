@@ -141,7 +141,6 @@
               input.after(el("span", { class: "fix" }, display(input.answers[0])));
             }
           });
-          App.cheer(App.logActivity("ex"));
           var s = streaks(set), before = s[item.id] || 0;
           s[item.id] = allRight ? before + 1 : 0;
           App.save("ex:" + set.id, s);
@@ -184,13 +183,12 @@
         var right = results.filter(function (r) { return r.right; }).length;
         var missed = results.filter(function (r) { return !r.right; });
         stage.textContent = "";
-        var share = right / results.length;
         stage.appendChild(el("div", { class: "panel done" },
           App.ring(right, results.length, "richtig"),
-          el("h2", null, share === 1 ? "Fehlerfrei!" : share >= 0.7 ? "Stark!" : share >= 0.4 ? "Gut dabei!" : "Dranbleiben lohnt sich"),
+          el("h2", null, "Ergebnis der Runde"),
           el("p", { class: "muted" }, missed.length
             ? "Diese Sätze kommen in der nächsten Runde zuerst wieder:"
-            : "Eine fehlerfreie Runde. Gut gemacht."),
+            : "Alle Sätze dieser Runde waren richtig."),
           missed.length ? el("ul", { class: "review-list" }, missed.map(function (r) {
             return el("li", null,
               r.item.source && el("div", { class: "small muted", lang: "de" }, r.item.source),
