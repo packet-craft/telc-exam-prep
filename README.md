@@ -12,8 +12,9 @@ This is an unofficial study aid. All example sentences are original.
 | Exercises | Adjektivdeklination (type the ending), Präpositionen (type or choose the word) and Umformungen (rewrite a clause or phrase: Nominalstil ↔ Verbalstil, Partizipialattribut ↔ Relativsatz, Passiv ↔ Passiversatz, Nomen-Verb-Verbindungen), in rounds of ten |
 | Meine Karten | `eigene.html`: the learner adds, pastes in, edits and deletes their own cards. They are stored in the browser and behave like a fifth deck (FSRS, filters, Anki export, backup). |
 | Schreibtraining | `schreiben.html`: 30 writing tasks. Each one comes with five expressions from cards the learner has studied; the page ticks them off as they appear in the text, then asks for a self-rating against the model sentences. It does not correct the text; finished texts can be copied out for a teacher. |
-| Motivation | A daily goal with a progress ring, a streak counter, a seven-day overview and milestones on the home page. Flashcard answers and exercise sentences both count. |
-| Anki & FSRS | Export of every deck for Anki, and how to switch on FSRS there |
+| Lesetexte | `lesen.html`: nine essays of about 330 words (Indian architecture, food and festivals of Tamil Nadu and Kerala, patriarchy, landscapes, languages, Tamil literature, fashion, and Tamil, Malayalam and German compared). Each uses about 20 expressions from the decks; tapping a highlighted expression shows its card. After each text come 15 questions: reading comprehension, grammar and vocabulary. |
+| Motivation | A daily goal with a progress ring, a streak counter, a seven-day overview and milestones on the home page. Flashcard answers, exercise sentences, reading questions and written texts all count. |
+| Anki & FSRS | `anki.html`, linked from the home and flashcard pages: export of every deck for Anki, and how to switch on FSRS there |
 
 ## File tree
 
@@ -22,6 +23,7 @@ index.html               Home: what is due today
 cards.html               Flashcards (deck list, or one deck via ?deck=nvv, or ?deck=all)
 exercises.html           Exercises (list, or one set via ?set=adjektivdeklination)
 eigene.html              Own cards: add, paste in, edit, delete
+lesen.html               Reading texts with exercises
 schreiben.html           Writing training
 anki.html                FSRS explained, Anki export and setup guide
 assets/css/style.css     All styles; colours are custom properties (light and dark)
@@ -31,11 +33,13 @@ assets/js/decks.js       Deck loading, progress, settings, counts, Anki export
 assets/js/cards.js       Flashcard page
 assets/js/exercises.js   Exercise page
 assets/js/mycards.js     Own cards page
+assets/js/reading.js     Reading page
 assets/js/writing.js     Writing training page
 assets/js/home.js        Home page
 assets/js/anki.js        Export buttons on the Anki page
 data/decks/              One JSON file per deck, listed in index.json
 data/exercises/          One JSON file per exercise set, listed in index.json
+data/reading/*.json      One reading text per file, listed in data/reading/index.json
 data/writing/prompts.json  Writing tasks (id, type, title, task, points)
 scripts/validate.py      Data and link checks (run by CI)
 .github/workflows/       CI and GitHub Pages deployment
@@ -63,7 +67,7 @@ It checks that every JSON file parses and matches the schemas below, that ids ar
 
 `assets/js/fsrs.js` implements FSRS-5 with its default parameters. Each studied card stores a stability, a difficulty, a due time and counters. A new card goes through short same-day steps (Again 1 min, Hard 5 min, Good 10 min) and then moves to day-based reviews; the interval is the number of days until predicted recall falls to the **desired retention** (default 90 %, adjustable on the flashcard page, together with the number of new cards per day and deck). A forgotten review card returns after 5 minutes with a reduced stability.
 
-Progress lives under `localStorage` keys starting with `c1:`. Own cards are under `c1:mycards`, finished texts under `c1:texts` (the latest 60), the text in progress under `c1:draft`. The key `c1:activity` holds the number of answers per day, from which the streak, the daily goal and the milestones are calculated; the daily goal (default 20 answers) is set on the flashcard page. The flashcard page can download and restore a backup file, which also moves progress between devices.
+Progress lives under `localStorage` keys starting with `c1:`. Own cards are under `c1:mycards`, finished texts under `c1:texts` (the latest 60), reading results under `c1:reading`, the text in progress under `c1:draft`. The key `c1:activity` holds the number of answers per day, from which the streak, the daily goal and the milestones are calculated; the daily goal (default 20 answers) is set on the flashcard page. The flashcard page can download and restore a backup file, which also moves progress between devices.
 
 ## Adding flashcards
 
@@ -109,6 +113,18 @@ Add objects to `items` in a file under `data/exercises/`:
 - The set's `mode` is `ending` (small gap attached to the word, ending tables shown), `word`, or `transform`. In a `transform` set every item also has a `source`: the full sentence that the gapped `text` rewrites. There the gap usually holds a whole phrase or clause, so list every rewrite you would accept; the learner can also mark an unrecognised answer as correct.
 
 Card design rule: one card asks for one thing. A word with two patterns that mean different things (`sich freuen auf` / `über`) gets two cards with a distinguishing cue; a mere variant goes into `note`.
+
+## Adding a reading text
+
+Create `data/reading/<id>.json` and list it in `data/reading/index.json`.
+
+| Field | Meaning |
+| --- | --- |
+| `id`, `title`, `description`, `color`, `minutes` | Header; `id` equals the file name, `minutes` is the estimated time for text and questions. |
+| `text` | Paragraphs separated by a blank line. `[[wording|card-id]]` marks an expression from a flashcard; the id must exist in `data/decks/`. |
+| `comprehension` | Questions with `id`, `question`, `options` (three or more), `answer` (index of the right option) and `explanation`. Options are shown in random order. |
+| `grammar` | Gap sentences with `id`, `text` (gaps as `{answer}` or `{answer|alternative}`), `explanation`, and optionally `source` (the sentence to rewrite) or `choices`. |
+| `vocabulary` | Like `grammar`, always with `choices`, exactly one of which is right. |
 
 ## Using the decks in Anki
 

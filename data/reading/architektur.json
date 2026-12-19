@@ -1,0 +1,126 @@
+{
+  "id": "architektur",
+  "title": "Stein, Holz und Wasser: Indiens Baukunst",
+  "description": "Von den Tempeltürmen des Südens über das Taj Mahal bis zur Planstadt Chandigarh.",
+  "color": "peach",
+  "minutes": 12,
+  "text": "Wer an indische Architektur denkt, hat meist das Taj Mahal vor Augen. Dieses Bild greift [[allerdings|ws-k-001]] zu kurz, denn die Baukunst des Subkontinents [[zeichnet sich durch|c1-vp-053]] eine enorme [[Vielfalt|ws-n-040]] aus. Sie [[erstreckt sich über|c1-vp-014a]] mehr als zweitausend Jahre und über Regionen, deren Klima, Religionen und Baustoffe sich stark voneinander unterscheiden.\n\nIm Süden prägen die dravidischen Tempel das Bild. Ihr auffälligstes [[Merkmal|ws-n-017]] sind die Gopurams: hohe Tortürme, die mit unzähligen bunten Figuren bedeckt sind. Der Brihadisvara-Tempel in Thanjavur, um das Jahr 1010 unter König Rajaraja I. [[vollendet|px-113]], [[gilt als|c1-vp-049a]] Meisterwerk dieser Tradition. Sein Turm [[besteht aus|vp-015b]] Granit, [[obgleich|ws-k-013]] es in der näheren Umgebung keine Steinbrüche gibt. Im Norden [[hingegen|ws-k-007]] [[weisen|px-048]] die Tempel des Nagara-Stils geschwungene Türme auf, die an Berggipfel erinnern.\n\nMit den Mogulherrschern kamen ab dem 16. Jahrhundert persische Einflüsse ins Land. Kuppeln, Bögen und symmetrische Gärten [[zeugen von|c1-vp-055]] dieser Epoche. Ihr bekanntestes Beispiel ist das Taj Mahal in Agra, das Shah Jahan im 17. Jahrhundert als Grabmal für seine Frau Mumtaz Mahal errichten ließ.\n\nWeniger bekannt, aber ebenso [[aufschlussreich|ws-a-002]] sind Bauten, die [[sich nach|vp-055]] dem Klima richten. In den trockenen Regionen Gujarats und Rajasthans [[dienten|c1-vp-010b]] kunstvoll verzierte Stufenbrunnen als Wasserspeicher und kühler Treffpunkt. In Kerala, wo der Monsun [[beträchtliche|ws-a-006]] Regenmengen bringt, baute man traditionell mit Holz und versah die Häuser mit steilen Ziegeldächern. Das Nalukettu, ein Haus mit offenem Innenhof, [[sorgt für|vp-033]] Licht und Luft und [[schützt|vp-030]] zugleich vor Hitze.\n\nDie Kolonialzeit [[hinterließ|px-036]] Bahnhöfe und Verwaltungsgebäude, in denen sich europäische und indische Formen mischen. Nach der Unabhängigkeit entwarf der Architekt Le Corbusier die Planstadt Chandigarh, die bis heute [[umstritten|ws-a-019]] ist: Die einen bewundern den klaren Beton, die anderen vermissen den [[Bezug zu|c1-np-008a]] örtlichen Traditionen.\n\nDie indische Architekturgeschichte ist [[somit|ws-k-015]] [[keineswegs|ws-k-027]] die Geschichte eines einzigen Stils. [[Vielmehr|ws-k-022]] [[spiegelt|px-100]] sie wider, wie Menschen immer wieder neue Antworten auf Glauben, Macht und Klima gefunden haben.",
+  "comprehension": [
+    {
+      "id": "architektur-l1",
+      "question": "Warum greift das Bild vom Taj Mahal laut Text zu kurz?",
+      "options": [
+        "Weil das Taj Mahal gar kein typisch indisches Bauwerk ist.",
+        "Weil die indische Baukunst viel mehr Stile und Epochen umfasst.",
+        "Weil das Taj Mahal heute kaum noch bekannt ist."
+      ],
+      "answer": 1,
+      "explanation": "Im ersten Absatz steht: Die Baukunst zeichnet sich durch eine enorme Vielfalt aus und erstreckt sich über mehr als zweitausend Jahre."
+    },
+    {
+      "id": "architektur-l2",
+      "question": "Was ist am Turm des Brihadisvara-Tempels bemerkenswert?",
+      "options": [
+        "Er ist aus Granit gebaut, obwohl es in der Nähe keine Steinbrüche gibt.",
+        "Er wurde aus Holz gebaut, um vor dem Monsun zu schützen.",
+        "Er wurde von den Mogulherrschern errichtet."
+      ],
+      "answer": 0,
+      "explanation": "„Sein Turm besteht aus Granit, obgleich es in der näheren Umgebung keine Steinbrüche gibt.“"
+    },
+    {
+      "id": "architektur-l3",
+      "question": "Wozu dienten die Stufenbrunnen in Gujarat und Rajasthan?",
+      "options": [
+        "Als Grabmäler für Herrscherinnen.",
+        "Als Eingangstore großer Tempel.",
+        "Als Wasserspeicher und als kühler Ort, an dem man sich traf."
+      ],
+      "answer": 2,
+      "explanation": "Die Stufenbrunnen dienten „als Wasserspeicher und kühler Treffpunkt“."
+    },
+    {
+      "id": "architektur-l4",
+      "question": "Warum haben traditionelle Häuser in Kerala steile Ziegeldächer?",
+      "options": [
+        "Weil der Monsun dort sehr viel Regen bringt.",
+        "Weil es dort kaum Holz gibt.",
+        "Weil die Kolonialherren diese Bauweise vorschrieben."
+      ],
+      "answer": 0,
+      "explanation": "Der Text verbindet die Bauweise mit dem Klima: In Kerala bringt der Monsun beträchtliche Regenmengen."
+    },
+    {
+      "id": "architektur-l5",
+      "question": "Was kritisieren manche Menschen an Chandigarh?",
+      "options": [
+        "Dass die Stadt zu viele verschiedene Stile mischt.",
+        "Dass die Stadt wenig mit den Bautraditionen der Region zu tun hat.",
+        "Dass die Stadt nie fertig gebaut wurde."
+      ],
+      "answer": 1,
+      "explanation": "„Die anderen vermissen den Bezug zu örtlichen Traditionen.“"
+    }
+  ],
+  "grammar": [
+    {
+      "id": "architektur-g1",
+      "text": "Ihr auffälligst{es} Merkmal sind die hoh{en} Tortürme mit unzählig{en} bunt{en} Figuren.",
+      "explanation": "„ihr“ trägt kein Kasussignal, also: auffälligstes (Nominativ, neutrum). Nach „die“ im Plural: -en. Ohne Artikel im Dativ Plural: -en, -en."
+    },
+    {
+      "id": "architektur-g2",
+      "source": "Shah Jahan ließ das Taj Mahal im 17. Jahrhundert errichten.",
+      "text": "Das Taj Mahal {wurde} im 17. Jahrhundert unter Shah Jahan {errichtet}.",
+      "explanation": "Passiv Präteritum: wurde + Partizip II. „errichten“ ist untrennbar, das Partizip hat kein ge-."
+    },
+    {
+      "id": "architektur-g3",
+      "text": "Das Nalukettu ist ein Haus, {dessen} offener Innenhof für Licht und Luft sorgt.",
+      "explanation": "Relativpronomen im Genitiv: „das Haus“ ist neutrum, also „dessen“ (der Innenhof des Hauses)."
+    },
+    {
+      "id": "architektur-g4",
+      "text": "Die geschwungenen Türme erinnern {an} Berggipfel und zeugen {von} großem handwerklichem Können.",
+      "explanation": "erinnern an + Akk.; zeugen von + Dat."
+    },
+    {
+      "id": "architektur-g5",
+      "source": "Obgleich es in der Umgebung keine Steinbrüche gibt, besteht der Turm aus Granit.",
+      "text": "{Trotz} fehlender Steinbrüche in der Umgebung besteht der Turm aus Granit.",
+      "explanation": "Der Nebensatz mit „obgleich“ wird zu einer Angabe mit „trotz“ + Genitiv."
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "architektur-w1",
+      "text": "Die Region {zeichnet} sich durch ihre vielen Seen aus.",
+      "choices": ["zeichnet", "zeugt", "dient", "gilt"],
+      "explanation": "sich auszeichnen durch + Akk. = etwas Besonderes haben."
+    },
+    {
+      "id": "architektur-w2",
+      "text": "Die alten Briefe {zeugen} von einer engen Freundschaft.",
+      "choices": ["zeugen", "sorgen", "bestehen", "richten"],
+      "explanation": "zeugen von + Dat. = etwas zeigen, ein Zeichen für etwas sein."
+    },
+    {
+      "id": "architektur-w3",
+      "text": "Der Plan ist {umstritten}: Die einen sind begeistert, die anderen lehnen ihn ab.",
+      "choices": ["umstritten", "aufschlussreich", "beträchtlich", "vollendet"],
+      "explanation": "umstritten = es gibt verschiedene Meinungen darüber."
+    },
+    {
+      "id": "architektur-w4",
+      "text": "{Obgleich} es stark regnete, fand das Fest im Freien statt.",
+      "choices": ["Obgleich", "Hingegen", "Somit", "Vielmehr"],
+      "explanation": "obgleich = obwohl; es leitet einen Nebensatz ein, das Verb steht am Ende."
+    },
+    {
+      "id": "architektur-w5",
+      "text": "Er ist nicht faul. {Vielmehr} fehlt ihm im Moment einfach die Zeit.",
+      "choices": ["Vielmehr", "Obgleich", "Keineswegs", "Sofern"],
+      "explanation": "vielmehr = im Gegenteil, genauer gesagt; es korrigiert die vorherige Aussage."
+    }
+  ]
+}

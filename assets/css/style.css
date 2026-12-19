@@ -385,3 +385,32 @@ table.endings td.em { background: var(--butter); color: var(--butter-ink); }
   * { animation: none !important; transition: none !important; }
   .toast { opacity: 1; }
 }
+
+/* ---- Reading texts ---- */
+.reading { font-size: 1.08rem; line-height: 1.8; }
+.reading p { margin: 0 0 1.1em; max-width: 42rem; }
+.word { font: inherit; color: inherit; padding: 0 0.15em; margin: 0; border: 0; border-bottom: 2px solid var(--tint-ink); border-radius: 6px 6px 2px 2px; background: color-mix(in srgb, var(--tint) 70%, transparent); cursor: pointer; }
+.word:hover, .word.on { background: var(--tint-ink); color: var(--tint); }
+.reading.plain .word { background: none; border-bottom-color: transparent; }
+.reading.plain .word.on { background: var(--tint-ink); }
+.word-note { position: sticky; bottom: 0.75rem; z-index: 20; display: flex; align-items: flex-start; gap: 0.75rem; margin: 0.9rem 0; padding: 0.9rem 1.1rem; border: 1px solid var(--line); border-radius: var(--radius-s); background: var(--surface); box-shadow: var(--shadow); animation: rise 0.2s ease both; }
+.word-note[hidden] { display: none; }
+.word-note > div { flex: 1; min-width: 0; }
+.word-note p { margin: 0.2rem 0 0; }
+label.chip { cursor: pointer; }
+label.chip input { margin: 0 0.2rem 0 0; }
+.questions { margin: 0 0 1rem; padding-left: 1.4rem; }
+.questions li { padding: 0.6rem 0; }
+.questions li + li { border-top: 1px solid var(--line); }
+.question { font-weight: 700; margin: 0 0 0.5rem; }
+.options { display: grid; gap: 0.4rem; margin-bottom: 0.6rem; }
+.option { display: flex; align-items: flex-start; gap: 0.6rem; padding: 0.55rem 0.8rem; border: 1.5px solid var(--line); border-radius: var(--radius-s); cursor: pointer; }
+.option input { margin-top: 0.3em; flex: none; }
+.option:has(input:checked) { border-color: var(--tint-ink); background: color-mix(in srgb, var(--tint) 45%, transparent); }
+.option.ok { border-color: var(--mint-ink); background: var(--mint); color: var(--mint-ink); }
+.option.bad { border-color: var(--rose-ink); background: var(--rose); color: var(--rose-ink); }
+.sentence.small-sentence { font-size: 1.08rem; line-height: 2.2; margin: 0.4rem 0 0.6rem; }
+.questions .explain { margin-bottom: 0.2rem; }
+@media (max-width: 44rem) {
+  .word-note { bottom: 4.9rem; }
+}

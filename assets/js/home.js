@@ -9,8 +9,10 @@
     return Promise.all(index.sets.map(function (f) { return App.loadJSON("data/exercises/" + f); }));
   });
 
-  Promise.all([Decks.loadAll(), loadSets]).then(function (loaded) {
-    var decks = loaded[0], sets = loaded[1];
+  var loadReading = App.loadJSON("data/reading/index.json");
+
+  Promise.all([Decks.loadAll(), loadSets, loadReading]).then(function (loaded) {
+    var decks = loaded[0], sets = loaded[1], essays = loaded[2].texts.length;
     var now = Date.now(), prog = Decks.progress(), s = App.stats();
 
     var review = 0, fresh = 0;
@@ -21,6 +23,8 @@
     });
     sets.forEach(function (set) { byId("exercise-tiles").appendChild(App.exerciseTile(set)); });
     var texts = App.load("texts", []).length;
+    var read = Math.min(essays, Object.keys(App.load("reading", {})).length);
+    byId("exercise-tiles").appendChild(App.readingTile(read, essays));
     byId("exercise-tiles").appendChild(App.writingTile(texts));
 
     var all = [].concat.apply([], decks.map(function (d) { return d.cards; }));
@@ -36,7 +40,7 @@
     hero(s, review, fresh);
     statCards(s, c);
     week(s);
-    badges(s, c, mastered, setsDone, texts, Decks.myCards().length);
+    badges(s, c, mastered, setsDone, texts, Decks.myCards().length, read, essays);
   }).catch(function (err) { App.showError(byId("deck-tiles"), err); });
 
   function hero(s, review, fresh) {
@@ -104,7 +108,7 @@
   }
 
   /** Milestones: [icon, colour, title, current value, target]. */
-  function badges(s, c, mastered, setsDone, texts, own) {
+  function badges(s, c, mastered, setsDone, texts, own, read, essays) {
     var started = c.total - c.fresh;
     var list = [
       ["play", "sky", "Erster Schritt", s.total, 1],
@@ -122,7 +126,9 @@
       ["trophy", "rose", "Eine Übung komplett", setsDone, 1],
       ["pencil", "mint", "Erster eigener Text", texts, 1],
       ["pencil", "mint", "10 Texte geschrieben", texts, 10],
-      ["cards", "rose", "10 eigene Karten", own, 10]
+      ["cards", "rose", "10 eigene Karten", own, 10],
+      ["book", "sky", "Erster Lesetext", read, 1],
+      ["book", "sky", "Alle Lesetexte bearbeitet", read, essays]
     ];
     var box = byId("badges");
     box.textContent = "";

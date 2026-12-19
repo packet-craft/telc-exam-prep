@@ -1,0 +1,126 @@
+{
+  "id": "sprachvergleich",
+  "title": "Fern und doch ähnlich? Tamil, Malayalam und Deutsch",
+  "description": "Verb am Satzende, Kasus und zwei Arten von „wir“: was die drei Sprachen trennt und verbindet.",
+  "color": "sky",
+  "minutes": 13,
+  "text": "Auf den ersten Blick haben Tamil, Malayalam und Deutsch nichts miteinander zu tun. Deutsch ist eine indoeuropäische Sprache, [[wohingegen|ws-k-016]] Tamil und Malayalam zur dravidischen Familie [[gehören|vp-044]]. Wer sich jedoch genauer mit ihnen [[auseinandersetzt|vp-053]], [[stößt|c1-vp-026]] neben großen Unterschieden auf überraschende Ähnlichkeiten.\n\nTamil und Malayalam sind eng verwandt. Nach verbreiteter [[Auffassung|ws-n-035]] ist Malayalam vor rund tausend Jahren aus westlichen Dialekten des Tamil [[hervorgegangen|c1-vp-045]] und hat seitdem viele Wörter aus dem Sanskrit übernommen. Beide Sprachen haben eigene Schriften. Ein wichtiger Unterschied [[besteht in|c1-vp-007]] der Verbform: Im Tamil zeigt die Endung des Verbs, wer handelt; im Malayalam bleibt das Verb für alle Personen gleich. Gemeinsam ist beiden ein besonderer Laut, der oft mit „zh“ umschrieben wird. Er steckt sogar im Namen „Tamil“ und bereitet Lernenden [[erhebliche|ws-a-009]] Mühe.\n\nVergleicht man die beiden Sprachen mit dem Deutschen, fällt zuerst der Satzbau auf. In den dravidischen Sprachen steht das Verb am Satzende. Das Deutsche stellt das Verb im Hauptsatz an die zweite Stelle, im Nebensatz aber ebenfalls ans Ende: „… weil ich heute Reis koche“ [[entspricht|px-012]] in der Wortstellung ziemlich genau dem tamilischen Satz. Auch Kasus kennen alle drei Sprachen: Deutsch hat vier, Tamil nach traditioneller Zählung acht. [[Allerdings|ws-k-001]] werden sie unterschiedlich gebildet. Das Deutsche [[greift|vp-079]] dafür auf Artikel und Präpositionen zurück, während Tamil und Malayalam Endungen an das Nomen hängen. Aus „im Haus“ wird in beiden Sprachen ein einziges Wort: „vīṭṭil“.\n\nArtikel gibt es in Tamil und Malayalam nicht, und das Geschlecht der Nomen [[richtet sich|vp-055]] im Tamil nach der Bedeutung, nicht nach der Wortform. Dass ein Mädchen im Deutschen „das“ und ein Löffel „der“ ist, lässt sich für Tamilsprecher kaum [[nachvollziehen|ws-v-020]]. Dafür unterscheiden Tamil und Malayalam zwei Formen von „wir“: eine, die die angesprochene Person einschließt, und eine, die sie ausschließt. Das Deutsche [[verfügt|vp-026]] über keine solche Unterscheidung. Eine höfliche Anrede wie das deutsche „Sie“ kennen wiederum alle drei.\n\nWer mit Tamil oder Malayalam aufgewachsen ist und Deutsch lernt, kann aus diesen Parallelen [[Nutzen|c1-nv-041]] ziehen: Mit dem Verb am Ende des Nebensatzes und dem Denken in Kasus ist er bereits [[vertraut|ap-019]]. Artikel, Genus und Präpositionen [[erweisen sich|c1-vp-048]] dagegen als die größte [[Hürde|ws-n-014]], weil es in der Muttersprache nichts Vergleichbares gibt. Der Vergleich [[verdeutlicht|ws-v-026]]: Sprachen können geografisch weit voneinander entfernt sein und [[dennoch|ws-k-004]] ähnliche Lösungen finden.",
+  "comprehension": [
+    {
+      "id": "sprachvergleich-l1",
+      "question": "Wie hängen Tamil und Malayalam nach verbreiteter Auffassung zusammen?",
+      "options": [
+        "Tamil ist aus dem Malayalam entstanden.",
+        "Malayalam hat sich aus westlichen Dialekten des Tamil entwickelt.",
+        "Beide sind aus dem Sanskrit entstanden."
+      ],
+      "answer": 1,
+      "explanation": "Malayalam ist „aus westlichen Dialekten des Tamil hervorgegangen“; aus dem Sanskrit hat es nur viele Wörter übernommen."
+    },
+    {
+      "id": "sprachvergleich-l2",
+      "question": "Worin unterscheiden sich die Verben im Tamil und im Malayalam?",
+      "options": [
+        "Im Tamil zeigt die Verbendung die Person, im Malayalam nicht.",
+        "Im Malayalam steht das Verb am Satzanfang.",
+        "Im Tamil gibt es keine Verbendungen."
+      ],
+      "answer": 0,
+      "explanation": "„Im Tamil zeigt die Endung des Verbs, wer handelt; im Malayalam bleibt das Verb für alle Personen gleich.“"
+    },
+    {
+      "id": "sprachvergleich-l3",
+      "question": "Welche Ähnlichkeit im Satzbau nennt der Text?",
+      "options": [
+        "In allen drei Sprachen steht das Verb im Hauptsatz an zweiter Stelle.",
+        "In allen drei Sprachen gibt es keine feste Wortstellung.",
+        "Der deutsche Nebensatz hat das Verb am Ende, wie die Sätze im Tamil und Malayalam."
+      ],
+      "answer": 2,
+      "explanation": "Im deutschen Nebensatz steht das Verb „ebenfalls ans Ende“, das entspricht der Wortstellung im Tamil."
+    },
+    {
+      "id": "sprachvergleich-l4",
+      "question": "Wie drücken Tamil und Malayalam aus, was im Deutschen „im Haus“ heißt?",
+      "options": [
+        "Mit einer Endung am Nomen, also in einem Wort.",
+        "Mit einem Artikel und einer Präposition.",
+        "Mit zwei getrennten Wörtern nach dem Verb."
+      ],
+      "answer": 0,
+      "explanation": "Tamil und Malayalam hängen Endungen an das Nomen: Aus „im Haus“ wird ein einziges Wort."
+    },
+    {
+      "id": "sprachvergleich-l5",
+      "question": "Was fällt Menschen mit Tamil oder Malayalam als Muttersprache beim Deutschlernen besonders schwer?",
+      "options": [
+        "Die Stellung des Verbs im Nebensatz.",
+        "Artikel, Genus und Präpositionen.",
+        "Die höfliche Anrede."
+      ],
+      "answer": 1,
+      "explanation": "„Artikel, Genus und Präpositionen erweisen sich dagegen als die größte Hürde.“ Mit der Verbstellung im Nebensatz sind sie bereits vertraut."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "sprachvergleich-g1",
+      "text": "Ich bleibe zu Hause, weil ich heute Reis {koche}. Deshalb {bleibe} ich zu Hause.",
+      "explanation": "Im Nebensatz mit „weil“ steht das Verb am Ende; nach „deshalb“ im Hauptsatz steht es an zweiter Stelle."
+    },
+    {
+      "id": "sprachvergleich-g2",
+      "text": "D{as} Mädchen isst mit d{em} Löffel und legt d{en} Löffel dann auf d{en} Tisch.",
+      "explanation": "das Mädchen (neutrum, Nominativ); mit + Dativ: dem Löffel; Akkusativ maskulin: den Löffel; auf + Akkusativ (wohin?): den Tisch."
+    },
+    {
+      "id": "sprachvergleich-g3",
+      "source": "Wenn man die beiden Sprachen mit dem Deutschen vergleicht, fällt der Satzbau auf.",
+      "text": "{Beim|Bei dem} {Vergleich} der beiden Sprachen mit dem Deutschen fällt der Satzbau auf.",
+      "explanation": "Der Nebensatz wird nominal: bei + Dativ, vergleichen → der Vergleich. Die Sprachen stehen dann im Genitiv."
+    },
+    {
+      "id": "sprachvergleich-g4",
+      "text": "Das Deutsche verfügt {über} vier Kasus und greift dafür {auf} Artikel zurück.",
+      "explanation": "verfügen über + Akk.; zurückgreifen auf + Akk."
+    },
+    {
+      "id": "sprachvergleich-g5",
+      "source": "Tamilsprecher können das kaum nachvollziehen.",
+      "text": "Das {lässt} sich für Tamilsprecher kaum {nachvollziehen}.",
+      "explanation": "„sich lassen + Infinitiv“ ersetzt „können“ mit unpersönlichem oder passivem Sinn."
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "sprachvergleich-w1",
+      "text": "Ich kann deine Entscheidung gut {nachvollziehen}; ich hätte genauso gehandelt.",
+      "choices": ["nachvollziehen", "verdeutlichen", "entsprechen", "verfügen"],
+      "explanation": "nachvollziehen = verstehen, warum jemand so denkt oder handelt."
+    },
+    {
+      "id": "sprachvergleich-w2",
+      "text": "Die neue Kollegin {erwies} sich schnell als große Hilfe.",
+      "choices": ["erwies", "richtete", "stieß", "griff"],
+      "explanation": "sich erweisen als + Nom. = sich zeigen als."
+    },
+    {
+      "id": "sprachvergleich-w3",
+      "text": "Die Sprachprüfung ist für viele Bewerber die größte {Hürde}.",
+      "choices": ["Hürde", "Auffassung", "Mühe", "Lösung"],
+      "explanation": "die Hürde = ein Hindernis, das man überwinden muss."
+    },
+    {
+      "id": "sprachvergleich-w4",
+      "text": "Das Ergebnis {entspricht} genau unseren Erwartungen.",
+      "choices": ["entspricht", "verfügt", "gehört", "besteht"],
+      "explanation": "entsprechen + Dat. = mit etwas übereinstimmen, zu etwas passen."
+    },
+    {
+      "id": "sprachvergleich-w5",
+      "text": "Aus dieser Erfahrung können wir für die Zukunft {Nutzen} ziehen.",
+      "choices": ["Nutzen", "Mühe", "Kasus", "Unterschied"],
+      "explanation": "Nutzen ziehen aus + Dat. = von etwas profitieren."
+    }
+  ]
+}

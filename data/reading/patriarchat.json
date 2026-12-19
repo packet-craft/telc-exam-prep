@@ -1,0 +1,126 @@
+{
+  "id": "patriarchat",
+  "title": "Wer hat das Sagen? Patriarchat in Indien und weltweit",
+  "description": "Mitgift, Sorgearbeit und Lohnlücke: warum ungleiche Macht kein Problem „der anderen“ ist.",
+  "color": "rose",
+  "minutes": 13,
+  "text": "Als Patriarchat bezeichnet man eine Gesellschaftsordnung, in der Männer über mehr Macht, Besitz und Ansehen [[verfügen|vp-026]] als Frauen. Es wäre ein [[Vorurteil|ws-n-028]] zu glauben, dieses Problem [[beschränke sich auf|c1-vp-006]] einzelne Länder. In Indien [[tritt|c1-nv-023]] es jedoch besonders deutlich in Erscheinung.\n\nViele indische Familien sind traditionell so organisiert, dass die Frau nach der Hochzeit in das Haus des Mannes zieht und der Besitz an die Söhne weitergegeben wird. Die Mitgift ist zwar seit 1961 gesetzlich verboten; [[dennoch|ws-k-004]] wird sie vielerorts weiterhin erwartet, und ein [[Verstoß gegen|np-028]] das Gesetz bleibt oft ohne Folgen. Hinzu kommt, dass deutlich weniger Frauen als Männer einen bezahlten Beruf [[ausüben|nv-004]], während Hausarbeit und Pflege fast ausschließlich an ihnen hängen bleiben. Dieser [[Umstand|ws-n-025]] [[erschwert|ws-v-041]] es ihnen, finanziell [[unabhängig von|c1-ap-020]] Ehemann oder Familie zu werden.\n\nDas Bild ist [[allerdings|ws-k-001]] [[vielschichtig|ws-a-023]]. In Kerala gab es bei einigen Gemeinschaften, etwa den Nair, bis ins 20. Jahrhundert eine matrilineare Ordnung, in der Name und Besitz über die Mutter vererbt wurden. Heute können in Kerala fast alle Frauen lesen und schreiben. [[Gleichwohl|ws-k-006]] wäre es falsch, daraus zu [[schließen|c1-vp-015]], dort herrsche Gleichberechtigung: Auch in Kerala sind Frauen in der Politik und in Führungspositionen selten. Auf der anderen Seite bekam Indien bereits 1966 mit Indira Gandhi eine Premierministerin, Deutschland erst 2005 eine Bundeskanzlerin.\n\nEin Blick auf andere Länder [[entkräftet|ws-v-013]] ohnehin die [[Annahme|ws-n-003]], das Patriarchat sei ein Problem „der anderen“. In Deutschland verdienen Frauen pro Stunde im Durchschnitt noch immer deutlich weniger als Männer, und in der Schweiz dürfen sie erst seit 1971 auf nationaler Ebene wählen. Überall auf der Welt leisten Frauen den größten Teil der unbezahlten Sorgearbeit. Die [[Kluft|ws-n-015]] zwischen den Geschlechtern ist also kein kulturelles Sonderproblem, sondern [[beruht auf|c1-vp-005]] Strukturen, die sich über Jahrhunderte gefestigt haben.\n\nTrotzdem [[zeichnet sich|ws-v-033]] ein [[Wandel|ws-n-029]] ab. In Indien wie anderswo [[setzen sich|vp-052]] Frauenbewegungen für gleiche Rechte ein, [[wehren sich gegen|c1-vp-033]] Gewalt und [[stellen|c1-nv-002]] alte Rollenbilder in Frage. Gesetze allein reichen dafür nicht aus, [[zumal|ws-k-017]] sie nur wirken, wenn sie auch durchgesetzt werden. [[Unabdingbar|ws-a-020]] ist eine Veränderung im Alltag: in der Erziehung, bei der Verteilung der Hausarbeit und im Beruf. Dort entscheidet sich, ob Gleichberechtigung mehr ist als ein Wort auf dem Papier.",
+  "comprehension": [
+    {
+      "id": "patriarchat-l1",
+      "question": "Was sagt der Text über die Mitgift in Indien?",
+      "options": [
+        "Sie wurde 1961 eingeführt.",
+        "Sie ist verboten, wird aber oft trotzdem erwartet.",
+        "Sie ist seit dem Verbot vollständig verschwunden."
+      ],
+      "answer": 1,
+      "explanation": "Die Mitgift ist „zwar seit 1961 gesetzlich verboten; dennoch wird sie vielerorts weiterhin erwartet“."
+    },
+    {
+      "id": "patriarchat-l2",
+      "question": "Was macht es vielen Frauen schwer, finanziell unabhängig zu werden?",
+      "options": [
+        "Sie arbeiten seltener gegen Bezahlung und übernehmen fast die ganze Haus- und Pflegearbeit.",
+        "Sie dürfen kein eigenes Bankkonto haben.",
+        "Sie können meist nicht lesen und schreiben."
+      ],
+      "answer": 0,
+      "explanation": "Der zweite Absatz nennt die geringere Erwerbstätigkeit und die Hausarbeit und Pflege, die „an ihnen hängen bleiben“."
+    },
+    {
+      "id": "patriarchat-l3",
+      "question": "Warum erwähnt der Text Kerala?",
+      "options": [
+        "Als Beispiel dafür, dass dort volle Gleichberechtigung erreicht ist.",
+        "Als Beispiel für die Region mit den strengsten Mitgiftregeln.",
+        "Als Beispiel dafür, dass das Bild in Indien nicht einheitlich ist."
+      ],
+      "answer": 2,
+      "explanation": "Kerala zeigt, dass das Bild „vielschichtig“ ist: matrilineare Traditionen und hohe Bildung, aber dennoch wenige Frauen in Politik und Führung."
+    },
+    {
+      "id": "patriarchat-l4",
+      "question": "Wozu dienen die Beispiele aus Deutschland und der Schweiz?",
+      "options": [
+        "Sie zeigen, dass ungleiche Verhältnisse auch in Europa bestehen.",
+        "Sie zeigen, dass Europa das Problem bereits gelöst hat.",
+        "Sie zeigen, dass Frauen in Europa mehr verdienen als Männer."
+      ],
+      "answer": 0,
+      "explanation": "Die Beispiele entkräften „die Annahme, das Patriarchat sei ein Problem der anderen“."
+    },
+    {
+      "id": "patriarchat-l5",
+      "question": "Was ist laut Text nötig, damit sich wirklich etwas ändert?",
+      "options": [
+        "Vor allem strengere Gesetze.",
+        "Veränderungen im täglichen Leben, etwa in Erziehung, Haushalt und Beruf.",
+        "Dass Frauenbewegungen ihre Forderungen aufgeben."
+      ],
+      "answer": 1,
+      "explanation": "„Gesetze allein reichen dafür nicht aus … Unabdingbar ist eine Veränderung im Alltag.“"
+    }
+  ],
+  "grammar": [
+    {
+      "id": "patriarchat-g1",
+      "text": "Es wäre falsch zu glauben, dort {herrsche} Gleichberechtigung.",
+      "explanation": "Konjunktiv I für die Wiedergabe einer fremden Meinung: er/sie/es herrsche."
+    },
+    {
+      "id": "patriarchat-g2",
+      "text": "Viele Frauen üben kein{en} bezahlt{en} Beruf aus und übernehmen die ganz{e} unbezahlt{e} Arbeit im Haus.",
+      "explanation": "Akkusativ maskulin: keinen bezahlten Beruf. Akkusativ feminin nach „die“: die ganze unbezahlte Arbeit."
+    },
+    {
+      "id": "patriarchat-g3",
+      "source": "Die Mitgift ist verboten. Trotzdem wird sie vielerorts erwartet.",
+      "text": "{Obwohl|Obgleich|Obschon} die Mitgift verboten {ist}, wird sie vielerorts erwartet.",
+      "explanation": "Aus zwei Hauptsätzen mit „trotzdem“ wird ein Nebensatz mit „obwohl“; das Verb steht am Ende."
+    },
+    {
+      "id": "patriarchat-g4",
+      "text": "Frauenbewegungen setzen sich {für} gleiche Rechte ein und wehren sich {gegen} Gewalt.",
+      "explanation": "sich einsetzen für + Akk.; sich wehren gegen + Akk."
+    },
+    {
+      "id": "patriarchat-g5",
+      "source": "Die Kluft beruht auf Strukturen. Sie haben sich über Jahrhunderte gefestigt.",
+      "text": "Die Kluft beruht auf Strukturen, {die} sich über Jahrhunderte gefestigt {haben}.",
+      "explanation": "Relativsatz im Plural: die Strukturen, die … haben. Das konjugierte Verb steht am Ende."
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "patriarchat-w1",
+      "text": "Der Zeuge konnte den Verdacht mit neuen Beweisen {entkräften}.",
+      "choices": ["entkräften", "erschweren", "ausüben", "verfügen"],
+      "explanation": "entkräften = zeigen, dass ein Argument oder ein Verdacht nicht stimmt."
+    },
+    {
+      "id": "patriarchat-w2",
+      "text": "Der viele Schnee {erschwert} die Arbeit der Rettungskräfte.",
+      "choices": ["erschwert", "entkräftet", "beschränkt", "beruht"],
+      "explanation": "erschweren = schwieriger machen."
+    },
+    {
+      "id": "patriarchat-w3",
+      "text": "Für diese Arbeit ist absolute Genauigkeit {unabdingbar}.",
+      "choices": ["unabdingbar", "vielschichtig", "unabhängig", "gleichwohl"],
+      "explanation": "unabdingbar = unbedingt notwendig."
+    },
+    {
+      "id": "patriarchat-w4",
+      "text": "Die {Kluft} zwischen Stadt und Land wird immer größer.",
+      "choices": ["Kluft", "Annahme", "Mitgift", "Ordnung"],
+      "explanation": "die Kluft = ein tiefer Unterschied, der zwei Gruppen trennt."
+    },
+    {
+      "id": "patriarchat-w5",
+      "text": "Ich bleibe heute zu Hause, {zumal} ich ohnehin noch viel zu tun habe.",
+      "choices": ["zumal", "dennoch", "allerdings", "gleichwohl"],
+      "explanation": "zumal = besonders weil; es leitet einen Nebensatz ein (Verb am Ende)."
+    }
+  ]
+}

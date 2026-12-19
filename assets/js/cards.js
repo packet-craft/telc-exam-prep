@@ -42,7 +42,8 @@
     app.appendChild(tiles);
     app.appendChild(el("div", { class: "btn-row" },
       el("a", { class: "btn primary", href: "cards.html?deck=all" }, "Alle Stapel zusammen lernen"),
-      el("a", { class: "btn", href: "eigene.html" }, "Eigene Karte hinzufügen")));
+      el("a", { class: "btn", href: "eigene.html" }, "Eigene Karte hinzufügen"),
+      el("a", { class: "btn quiet", href: "anki.html" }, "Anki & FSRS")));
 
     var s = App.stats();
     app.appendChild(el("h2", null, "Dein Lernstand"));
@@ -93,6 +94,7 @@
         if (data.activity && typeof data.activity === "object") App.save("activity", data.activity);
         if (Array.isArray(data.mycards)) Decks.saveMyCards(data.mycards);
         if (Array.isArray(data.texts)) App.save("texts", data.texts);
+        if (data.reading && typeof data.reading === "object") App.save("reading", data.reading);
         if (data.exercises) Object.keys(data.exercises).forEach(function (k) { App.save("ex:" + k, data.exercises[k]); });
         location.reload();
       }).catch(function () { status.textContent = "Diese Datei ist keine Sicherung von dieser Seite."; });
@@ -115,7 +117,7 @@
           App.download("deutsch-c1-backup.json", JSON.stringify({
             app: "deutsch-c1-trainer", exported: new Date().toISOString().slice(0, 10),
             settings: Decks.settings(), progress: Decks.progress(), exercises: exercises, activity: App.load("activity", {}),
-            mycards: Decks.myCards(), texts: App.load("texts", [])
+            mycards: Decks.myCards(), texts: App.load("texts", []), reading: App.load("reading", {})
           }, null, 1), "application/json");
         } }, "Sicherung herunterladen"),
         el("button", { class: "btn", type: "button", onclick: function () { fileInput.click(); } }, "Sicherung einspielen"),

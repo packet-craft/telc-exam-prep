@@ -1,0 +1,126 @@
+{
+  "id": "sprachen",
+  "title": "Ein Land, viele Stimmen: Indiens Sprachen",
+  "description": "22 Sprachen in der Verfassung, zwei große Sprachfamilien und ein alter Streit um das Hindi.",
+  "color": "lavender",
+  "minutes": 13,
+  "text": "Wer in Indien von einem Bundesstaat in den nächsten reist, [[stößt|c1-vp-026]] oft auf eine völlig andere Sprache und eine andere Schrift. Die Verfassung erkennt 22 Sprachen offiziell an; bei der Volkszählung 2011 wurden insgesamt 121 Sprachen mit jeweils mehr als 10 000 Sprechern [[erfasst|px-019]]. Eine „Nationalsprache“ gibt es [[hingegen|ws-k-007]] nicht, auch wenn diese [[Annahme|ws-n-003]] weit verbreitet ist. Hindi und Englisch [[dienen|c1-vp-010b]] lediglich als Amtssprachen der Zentralregierung.\n\nDie meisten Sprachen [[gehören|vp-044]] zu zwei großen Familien. Im Norden dominieren die indoarischen Sprachen wie Hindi, Bengalisch oder Marathi, die mit den europäischen Sprachen verwandt sind. Im Süden spricht man dravidische Sprachen: Tamil, Telugu, Kannada und Malayalam. Sie [[unterscheiden sich|vp-067]] in Grammatik und Wortschatz grundlegend von denen des Nordens. Hinzu kommen kleinere Familien, etwa die tibetobirmanischen Sprachen im Nordosten. Fast jede große Sprache hat zudem ihre eigene Schrift; die meisten dieser Schriften sind aus der alten Brahmi-Schrift [[hervorgegangen|c1-vp-045]].\n\nSprache ist in Indien ein politisches Thema von großer [[Tragweite|ws-n-023]]. Seit 1956 [[richten sich|vp-055]] die Grenzen vieler Bundesstaaten nach den Sprachgebieten. Als die Zentralregierung in den 1960er-Jahren Hindi als einzige Amtssprache [[durchsetzen|px-106]] wollte, [[stieß|c1-nv-064]] sie vor allem in Tamil Nadu auf heftigen Widerstand. Die Proteste hatten [[zur Folge|nv-072]], dass Englisch seine Stellung behielt. Bis heute [[reagieren|vp-035]] viele Menschen im Süden empfindlich auf jeden Versuch, dem Hindi den [[Vorzug|c1-nv-048]] zu geben.\n\nIm Alltag ist Mehrsprachigkeit selbstverständlich. Viele Menschen sprechen zu Hause ihre Muttersprache, lernen in der Schule Englisch und eine weitere Sprache und wechseln im Gespräch mühelos hin und her. Englisch [[ermöglicht|px-015]] den [[Zugang zu|np-034]] Hochschulen und gut bezahlten Berufen. Wer es nicht beherrscht, ist im Berufsleben oft klar im Nachteil.\n\nDie großen Sprachen [[gewinnen|c1-nv-071]] durch Medien und Schule weiter an Bedeutung, [[wohingegen|ws-k-016]] viele kleine Sprachen, die nur von wenigen tausend Menschen gesprochen werden, vom Aussterben bedroht sind. Mit jeder Sprache gehen Lieder, Geschichten und Wissen über die Natur verloren. Die Vielfalt zu erhalten [[setzt|ws-v-038]] voraus, dass Kinder ihre Muttersprache auch in der Schule verwenden dürfen. Sprachliche Vielfalt ist [[demnach|ws-k-002]] kein Hindernis für die Einheit des Landes, sondern ein wesentlicher Teil seiner Identität.",
+  "comprehension": [
+    {
+      "id": "sprachen-l1",
+      "question": "Welche Aussage über Hindi stimmt mit dem Text überein?",
+      "options": [
+        "Hindi ist die Nationalsprache Indiens.",
+        "Hindi ist neben Englisch Amtssprache der Zentralregierung.",
+        "Hindi wird in allen Bundesstaaten als Muttersprache gesprochen."
+      ],
+      "answer": 1,
+      "explanation": "Eine Nationalsprache gibt es nicht; „Hindi und Englisch dienen lediglich als Amtssprachen der Zentralregierung“."
+    },
+    {
+      "id": "sprachen-l2",
+      "question": "Was haben Tamil, Telugu, Kannada und Malayalam gemeinsam?",
+      "options": [
+        "Sie gehören zur dravidischen Sprachfamilie.",
+        "Sie sind mit den europäischen Sprachen verwandt.",
+        "Sie verwenden alle dieselbe Schrift."
+      ],
+      "answer": 0,
+      "explanation": "„Im Süden spricht man dravidische Sprachen: Tamil, Telugu, Kannada und Malayalam.“ Mit den europäischen Sprachen verwandt sind die indoarischen."
+    },
+    {
+      "id": "sprachen-l3",
+      "question": "Was folgte aus den Protesten der 1960er-Jahre?",
+      "options": [
+        "Hindi wurde einzige Amtssprache.",
+        "Die Bundesstaaten wurden nach Sprachen neu geordnet.",
+        "Englisch blieb als Amtssprache erhalten."
+      ],
+      "answer": 2,
+      "explanation": "„Die Proteste hatten zur Folge, dass Englisch seine Stellung behielt.“ Die Grenzen richten sich schon seit 1956 nach den Sprachgebieten."
+    },
+    {
+      "id": "sprachen-l4",
+      "question": "Welche Rolle spielt Englisch im Alltag?",
+      "options": [
+        "Es öffnet den Weg zu Studium und guten Stellen.",
+        "Es wird fast nur noch von älteren Menschen gesprochen.",
+        "Es hat die Muttersprachen zu Hause ersetzt."
+      ],
+      "answer": 0,
+      "explanation": "„Englisch ermöglicht den Zugang zu Hochschulen und gut bezahlten Berufen.“ Zu Hause sprechen viele ihre Muttersprache."
+    },
+    {
+      "id": "sprachen-l5",
+      "question": "Was ist nach Ansicht des Textes nötig, um kleine Sprachen zu erhalten?",
+      "options": [
+        "Mehr Fernsehsendungen in den großen Sprachen.",
+        "Dass Kinder ihre Muttersprache auch in der Schule benutzen dürfen.",
+        "Eine gemeinsame Schrift für alle Sprachen."
+      ],
+      "answer": 1,
+      "explanation": "Die Vielfalt zu erhalten „setzt voraus, dass Kinder ihre Muttersprache auch in der Schule verwenden dürfen“."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "sprachen-g1",
+      "text": "Fast jede groß{e} Sprache hat ihre eigen{e} Schrift; viele klein{e} Sprachen sind bedroht.",
+      "explanation": "Nach „jede“ (Nominativ feminin): -e. Nach „ihre“ (Akkusativ feminin): -e. Nach „viele“ im Plural: -e."
+    },
+    {
+      "id": "sprachen-g2",
+      "source": "Die Zentralregierung stieß auf Widerstand, als sie Hindi durchsetzen wollte.",
+      "text": "{Beim|Bei dem} Versuch, Hindi {durchzusetzen}, stieß die Zentralregierung auf Widerstand.",
+      "explanation": "Der Nebensatz wird zu einer nominalen Angabe (bei + Dativ) mit Infinitiv: durch-zu-setzen."
+    },
+    {
+      "id": "sprachen-g3",
+      "text": "Viele kleine Sprachen, {die} nur von wenigen tausend Menschen gesprochen {werden}, sind bedroht.",
+      "explanation": "Relativsatz im Passiv: die Sprachen, die … gesprochen werden."
+    },
+    {
+      "id": "sprachen-g4",
+      "text": "Viele Menschen im Süden reagieren empfindlich {auf} solche Pläne; sie stoßen bei ihnen {auf} Widerstand.",
+      "explanation": "reagieren auf + Akk.; auf Widerstand stoßen."
+    },
+    {
+      "id": "sprachen-g5",
+      "source": "Die Sprachen des Südens unterscheiden sich von den Sprachen des Nordens.",
+      "text": "Die Sprachen des Südens unterscheiden sich von {denen} des Nordens.",
+      "explanation": "Das Demonstrativpronomen ersetzt „den Sprachen“: Dativ Plural = denen."
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "sprachen-w1",
+      "text": "Die Entscheidung hat eine große {Tragweite} für die ganze Region.",
+      "choices": ["Tragweite", "Annahme", "Stellung", "Einheit"],
+      "explanation": "die Tragweite = wie weit die Folgen von etwas reichen."
+    },
+    {
+      "id": "sprachen-w2",
+      "text": "Der Vorschlag {stieß} bei den Mitarbeitern auf Ablehnung.",
+      "choices": ["stieß", "setzte", "gewann", "diente"],
+      "explanation": "auf Ablehnung / Widerstand stoßen = abgelehnt werden."
+    },
+    {
+      "id": "sprachen-w3",
+      "text": "Ein Studium {setzt} in der Regel das Abitur voraus.",
+      "choices": ["setzt", "stößt", "richtet", "ermöglicht"],
+      "explanation": "voraussetzen = als Bedingung verlangen."
+    },
+    {
+      "id": "sprachen-w4",
+      "text": "Mein Bruder liebt die Berge, {wohingegen} ich lieber ans Meer fahre.",
+      "choices": ["wohingegen", "hingegen", "demnach", "zudem"],
+      "explanation": "wohingegen = während (Gegensatz); es leitet einen Nebensatz ein. „hingegen“ steht in einem Hauptsatz."
+    },
+    {
+      "id": "sprachen-w5",
+      "text": "Erneuerbare Energien {gewinnen} immer mehr an Bedeutung.",
+      "choices": ["gewinnen", "geben", "gehören", "reagieren"],
+      "explanation": "an Bedeutung gewinnen = wichtiger werden."
+    }
+  ]
+}
