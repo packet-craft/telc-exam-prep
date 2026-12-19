@@ -1,0 +1,126 @@
+{
+  "id": "landschaften",
+  "title": "Vom ewigen Eis zum Mangrovenwald: Indiens Landschaften",
+  "description": "Himalaya, Wüste Thar, Westghats, Backwaters und Sundarbans, und was der Monsun damit zu tun hat.",
+  "color": "sky",
+  "minutes": 12,
+  "text": "Kaum ein Land [[weist|px-048]] eine solche landschaftliche [[Vielfalt|ws-n-040]] auf wie Indien. Auf einer Fläche, die etwa neunmal so groß ist wie Deutschland, finden sich Hochgebirge, Wüsten, Regenwälder und tropische Küsten.\n\nIm Norden [[grenzt|c1-vp-044]] das Land an den Himalaya, dessen Gipfel das ganze Jahr über mit Schnee bedeckt sind. Mit 8586 Metern ist der Kangchendzönga an der Grenze zu Nepal der höchste Berg Indiens. Die Gletscher speisen große Flüsse wie den Ganges, auf deren Wasser Hunderte Millionen Menschen [[angewiesen|ap-017]] sind. Südlich des Gebirges [[erstreckt sich|c1-vp-014a]] die fruchtbare Gangesebene über Hunderte von Kilometern; sie ist eine der am dichtesten besiedelten Regionen der Erde.\n\nGanz anders der Westen: In Rajasthan liegt die Wüste Thar, wo [[es an Wasser mangelt|c1-vp-020]] und die Temperaturen im Sommer auf fast 50 Grad steigen. Im Nordosten [[hingegen|ws-k-007]] liegt Mawsynram, das als einer der regenreichsten Orte der Welt [[gilt|c1-vp-049a]]. Solche Gegensätze lassen sich auf den Monsun [[zurückführen|c1-vp-035]], der zwischen Juni und September den größten Teil des jährlichen Regens bringt, ihn aber sehr ungleich verteilt. Von ihm [[hängt|vp-014]] die Landwirtschaft bis heute in hohem Maße ab.\n\nDen Süden prägt das Hochland von Dekkan, das im Westen von den Westghats begrenzt wird. Dieses Gebirge ist [[reich an|c1-ap-018a]] seltenen Tier- und Pflanzenarten und [[zählt|vp-060]] zum Welterbe der UNESCO. An seinen Hängen wachsen Tee, Kaffee und Gewürze. Zwischen den Bergen und dem Arabischen Meer liegen die Backwaters von Kerala, ein weit verzweigtes Netz aus Lagunen, Seen und Kanälen. An der Ostküste, im Delta von Ganges und Brahmaputra, wachsen die Sundarbans: der größte Mangrovenwald der Erde und die Heimat des Bengalischen Tigers.\n\nDiese Vielfalt ist jedoch [[anfällig für|c1-ap-001]] die Folgen des Klimawandels. Die Gletscher [[gehen|px-079]] zurück, Hitzewellen [[nehmen|px-071]] zu, und der steigende Meeresspiegel bedroht die Küsten. Das [[Ausmaß|ws-n-005]] der Veränderungen ist schon heute [[erheblich|ws-a-009]]. Wie stark sie sich auf Landwirtschaft und Wasserversorgung [[auswirken|vp-051]], hängt nicht zuletzt davon ab, ob rechtzeitig [[Maßnahmen|nv-032]] ergriffen werden, um die empfindlichen Ökosysteme zu schützen. Indiens Landschaften sind [[somit|ws-k-015]] nicht nur ein Naturschatz, sondern auch eine Verantwortung.",
+  "comprehension": [
+    {
+      "id": "landschaften-l1",
+      "question": "Warum sind die Gletscher des Himalaya für so viele Menschen wichtig?",
+      "options": [
+        "Weil sie das Land vor dem Monsun schützen.",
+        "Weil aus ihnen große Flüsse wie der Ganges ihr Wasser bekommen.",
+        "Weil dort die meisten Menschen wohnen."
+      ],
+      "answer": 1,
+      "explanation": "„Die Gletscher speisen große Flüsse wie den Ganges, auf deren Wasser Hunderte Millionen Menschen angewiesen sind.“"
+    },
+    {
+      "id": "landschaften-l2",
+      "question": "Wie erklärt der Text, dass es in Indien sehr trockene und sehr regenreiche Gebiete gibt?",
+      "options": [
+        "Der Monsun verteilt den Regen sehr ungleich.",
+        "Die Wüste Thar hält die Wolken auf.",
+        "Im Nordosten regnet es das ganze Jahr über gleich viel."
+      ],
+      "answer": 0,
+      "explanation": "Die Gegensätze „lassen sich auf den Monsun zurückführen“, der den Regen „sehr ungleich verteilt“."
+    },
+    {
+      "id": "landschaften-l3",
+      "question": "Was erfährt man über die Westghats?",
+      "options": [
+        "Sie sind das höchste Gebirge Indiens.",
+        "Sie liegen an der Grenze zu Nepal.",
+        "Dort leben viele seltene Tiere und Pflanzen."
+      ],
+      "answer": 2,
+      "explanation": "Das Gebirge ist „reich an seltenen Tier- und Pflanzenarten und zählt zum Welterbe der UNESCO“."
+    },
+    {
+      "id": "landschaften-l4",
+      "question": "Wo liegen die Sundarbans?",
+      "options": [
+        "An der Ostküste, im Delta von Ganges und Brahmaputra.",
+        "Zwischen den Westghats und dem Arabischen Meer.",
+        "In der Wüste von Rajasthan."
+      ],
+      "answer": 0,
+      "explanation": "„An der Ostküste, im Delta von Ganges und Brahmaputra, wachsen die Sundarbans.“ Zwischen Bergen und Arabischem Meer liegen die Backwaters."
+    },
+    {
+      "id": "landschaften-l5",
+      "question": "Welche Aussage passt zum letzten Absatz?",
+      "options": [
+        "Der Klimawandel wird Indiens Landschaften erst in ferner Zukunft betreffen.",
+        "Die Folgen des Klimawandels sind bereits deutlich, ihr weiterer Verlauf hängt auch vom Handeln ab.",
+        "Gegen die Folgen des Klimawandels lässt sich nichts mehr tun."
+      ],
+      "answer": 1,
+      "explanation": "Das Ausmaß ist „schon heute erheblich“; wie stark die Folgen werden, hängt davon ab, „ob rechtzeitig Maßnahmen ergriffen werden“."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "landschaften-g1",
+      "text": "Mawsynram gilt als einer der regenreichst{en} Orte der Welt, und der Kangchendzönga ist der höchst{e} Berg Indiens.",
+      "explanation": "Superlativ mit Adjektivendung: Genitiv Plural nach „der“: -en; Nominativ maskulin nach „der“: -e."
+    },
+    {
+      "id": "landschaften-g2",
+      "text": "Der Ganges ist ein Fluss, auf {dessen} Wasser Millionen Menschen angewiesen sind.",
+      "explanation": "Relativpronomen im Genitiv, maskulin: das Wasser des Flusses, also „dessen“. Im Text steht „deren“, weil es dort um mehrere Flüsse geht."
+    },
+    {
+      "id": "landschaften-g3",
+      "text": "Im Norden grenzt Indien {an} den Himalaya; die Landwirtschaft hängt stark {vom|von dem} Monsun ab.",
+      "explanation": "grenzen an + Akk.; abhängen von + Dat. (von dem = vom)."
+    },
+    {
+      "id": "landschaften-g4",
+      "source": "Man kann die Gegensätze auf den Monsun zurückführen.",
+      "text": "Die Gegensätze {sind} auf den Monsun {zurückzuführen}.",
+      "explanation": "„sein + zu + Infinitiv“ ersetzt hier „man kann“. Bei trennbaren Verben steht „zu“ in der Mitte: zurückzuführen."
+    },
+    {
+      "id": "landschaften-g5",
+      "source": "Der Meeresspiegel steigt und bedroht die Küsten.",
+      "text": "Der {steigende} Meeresspiegel bedroht die Küsten.",
+      "explanation": "Partizip I als Adjektiv: steigen → steigend + Endung -e (Nominativ maskulin nach „der“)."
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "landschaften-w1",
+      "text": "Ältere Menschen sind besonders {anfällig} für Infektionen.",
+      "choices": ["anfällig", "angewiesen", "erheblich", "reich"],
+      "explanation": "anfällig für + Akk. = leicht von etwas Schlechtem betroffen."
+    },
+    {
+      "id": "landschaften-w2",
+      "text": "Ohne Auto ist man auf dem Land auf den Bus {angewiesen}.",
+      "choices": ["angewiesen", "anfällig", "begrenzt", "bedroht"],
+      "explanation": "angewiesen sein auf + Akk. = etwas unbedingt brauchen."
+    },
+    {
+      "id": "landschaften-w3",
+      "text": "Die Polizei {führt} den Unfall auf zu hohe Geschwindigkeit zurück.",
+      "choices": ["führt", "geht", "nimmt", "weist"],
+      "explanation": "etwas zurückführen auf + Akk. = etwas als Ursache nennen."
+    },
+    {
+      "id": "landschaften-w4",
+      "text": "Erst nach dem Sturm wurde das ganze {Ausmaß} der Schäden sichtbar.",
+      "choices": ["Ausmaß", "Hochland", "Netz", "Gebirge"],
+      "explanation": "das Ausmaß = wie groß oder wie stark etwas ist."
+    },
+    {
+      "id": "landschaften-w5",
+      "text": "Die Regierung muss endlich {Maßnahmen} ergreifen, um die Luft in den Städten zu verbessern.",
+      "choices": ["Maßnahmen", "Folgen", "Gegensätze", "Veränderungen"],
+      "explanation": "Maßnahmen ergreifen = etwas tun, um ein Problem zu lösen."
+    }
+  ]
+}

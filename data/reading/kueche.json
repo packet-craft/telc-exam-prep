@@ -1,0 +1,126 @@
+{
+  "id": "kueche",
+  "title": "Vom Bananenblatt: Die Küche Tamil Nadus und Keralas",
+  "description": "Idli, Dosa und Sadya, dazu ein einfaches Rezept für Thoran zum Nachkochen.",
+  "color": "butter",
+  "minutes": 12,
+  "text": "Die südindische Küche [[unterscheidet sich|vp-067]] deutlich von dem, was in europäischen Restaurants meist als „indisch“ serviert wird. Statt Weizenbrot und Sahnesaucen [[spielen|c1-nv-053]] hier Reis, Linsen, Kokosnuss und Tamarinde die wichtigste Rolle.\n\nIn Tamil Nadu [[gehören|vp-044]] Idli und Dosa zu den beliebtesten Gerichten. Beide [[basieren auf|vp-062]] einem Teig aus Reis und Urdbohnen, der über Nacht gärt. Die Gärung [[bewirkt|ws-v-010]], dass der Teig locker und leicht verdaulich wird. Dazu isst man Sambar, einen würzigen Linseneintopf mit Gemüse, und verschiedene Chutneys. Die Küche der Region Chettinad ist [[bekannt für|ap-023]] ihre Schärfe und ihre frisch gemahlenen Gewürzmischungen. Zum Abschluss darf der Filterkaffee nicht fehlen, der mit heißer Milch gemischt und schaumig serviert wird.\n\nKerala ist [[reich an|c1-ap-018a]] Kokospalmen, und das [[schlägt sich|c1-vp-022]] in fast jedem Gericht nieder: Kokosöl, Kokosmilch und geraspelte Kokosnuss sind in dieser Küche [[unerlässlich|ws-a-021]]. Zum Frühstück gibt es Puttu, gedämpfte Rollen aus Reismehl und Kokos, oder Appam, dünne Reispfannkuchen mit weicher Mitte. Höhepunkt ist das Sadya, ein Festessen, das vor allem zum Onam-Fest auf einem Bananenblatt serviert wird. Es [[setzt sich|c1-vp-037]] aus mehr als zwanzig vegetarischen Speisen zusammen und endet mit Payasam, einem süßen Dessert aus Milch. Die Reihenfolge der Speisen auf dem Blatt ist genau [[festgelegt|px-081]].\n\nEin einfaches Rezept, das sich auch in einer deutschen Küche gut [[umsetzen|ws-v-037]] lässt, ist Thoran. Dafür schneidet man Weißkohl oder grüne Bohnen sehr fein. Man erhitzt etwas Kokosöl in einer Pfanne, gibt Senfkörner hinein und wartet, bis sie aufspringen. Dann [[fügt|px-077]] man Curryblätter, eine gehackte Zwiebel, grüne Chili und etwas Kurkuma hinzu. Das Gemüse wird bei mittlerer Hitze nur wenige Minuten gegart; zum Schluss mischt man reichlich frisch geraspelte Kokosnuss unter. [[Sofern|ws-k-014]] man keine frische Kokosnuss bekommt, [[kommen|nv-003]] auch ungesüßte Kokosraspel in Frage. Das Gemüse soll bissfest bleiben – [[es kommt|c1-vp-047]] also auf die richtige Garzeit an.\n\nOb einfach oder festlich: In beiden Regionen [[legt|nv-058]] man großen Wert auf frische Zutaten, und gegessen wird traditionell mit der rechten Hand. Wer [[sich darauf einlässt|c1-vp-011]], stellt fest, dass das Essen auf diese Weise sogar intensiver schmeckt.",
+  "comprehension": [
+    {
+      "id": "kueche-l1",
+      "question": "Worin unterscheidet sich die südindische Küche von dem, was in Europa oft als „indisch“ gilt?",
+      "options": [
+        "Sie verwendet vor allem Weizenbrot und Sahnesaucen.",
+        "Sie kommt fast ohne Gewürze aus.",
+        "Ihre Grundlage sind Reis, Linsen, Kokosnuss und Tamarinde."
+      ],
+      "answer": 2,
+      "explanation": "„Statt Weizenbrot und Sahnesaucen spielen hier Reis, Linsen, Kokosnuss und Tamarinde die wichtigste Rolle.“"
+    },
+    {
+      "id": "kueche-l2",
+      "question": "Warum lässt man den Teig für Idli und Dosa über Nacht stehen?",
+      "options": [
+        "Weil er durch die Gärung locker und leichter verdaulich wird.",
+        "Weil er dadurch schärfer wird.",
+        "Weil die Urdbohnen sonst nicht weich werden."
+      ],
+      "answer": 0,
+      "explanation": "„Die Gärung bewirkt, dass der Teig locker und leicht verdaulich wird.“"
+    },
+    {
+      "id": "kueche-l3",
+      "question": "Was erfährt man über das Sadya?",
+      "options": [
+        "Es ist ein schnelles Frühstück aus Reismehl und Kokos.",
+        "Es besteht aus vielen vegetarischen Speisen in fester Reihenfolge.",
+        "Es wird vor allem in Tamil Nadu zum Erntedank gekocht."
+      ],
+      "answer": 1,
+      "explanation": "Das Sadya setzt sich aus mehr als zwanzig vegetarischen Speisen zusammen, und ihre Reihenfolge ist genau festgelegt."
+    },
+    {
+      "id": "kueche-l4",
+      "question": "Wann gibt man bei Thoran die Curryblätter in die Pfanne?",
+      "options": [
+        "Ganz am Anfang, noch vor dem Öl.",
+        "Zum Schluss, zusammen mit der Kokosnuss.",
+        "Nachdem die Senfkörner aufgesprungen sind."
+      ],
+      "answer": 2,
+      "explanation": "Erst die Senfkörner, bis sie aufspringen; „dann fügt man Curryblätter, eine gehackte Zwiebel, grüne Chili und etwas Kurkuma hinzu“."
+    },
+    {
+      "id": "kueche-l5",
+      "question": "Worauf muss man bei Thoran besonders achten?",
+      "options": [
+        "Dass das Gemüse nicht zu lange gart.",
+        "Dass man nur frische Kokosnuss verwendet.",
+        "Dass das Gemüse in große Stücke geschnitten wird."
+      ],
+      "answer": 0,
+      "explanation": "Das Gemüse soll bissfest bleiben: „Es kommt also auf die richtige Garzeit an.“ Kokosraspel sind ausdrücklich erlaubt."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "kueche-g1",
+      "text": "Zum Frühstück gibt es dünn{e} Reispfannkuchen mit weich{er} Mitte und einen würzig{en} Linseneintopf.",
+      "explanation": "Ohne Artikel im Akkusativ Plural: -e. Ohne Artikel im Dativ feminin: -er. Nach „einen“ (Akkusativ maskulin): -en."
+    },
+    {
+      "id": "kueche-g2",
+      "source": "Man gart das Gemüse nur wenige Minuten.",
+      "text": "Das Gemüse {wird} nur wenige Minuten {gegart}.",
+      "explanation": "Aus dem Satz mit „man“ wird ein Passivsatz: werden + Partizip II."
+    },
+    {
+      "id": "kueche-g3",
+      "text": "Die Küche von Chettinad ist bekannt {für} ihre Schärfe, und Kerala ist reich {an} Kokospalmen.",
+      "explanation": "bekannt für + Akk.; reich an + Dat."
+    },
+    {
+      "id": "kueche-g4",
+      "source": "Das Rezept kann man auch in einer deutschen Küche gut umsetzen.",
+      "text": "Das Rezept {lässt} {sich} auch in einer deutschen Küche gut umsetzen.",
+      "explanation": "„sich lassen + Infinitiv“ ersetzt „man kann“ oder das Passiv mit „können“."
+    },
+    {
+      "id": "kueche-g5",
+      "text": "Der Filterkaffee, {der} mit heißer Milch gemischt wird, darf am Ende nicht fehlen.",
+      "explanation": "Relativpronomen im Nominativ maskulin: der Kaffee, der …"
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "kueche-w1",
+      "text": "Der Erfolg des Projekts {basiert} auf guter Planung.",
+      "choices": ["basiert", "gehört", "bewirkt", "legt"],
+      "explanation": "basieren auf + Dat. = etwas als Grundlage haben."
+    },
+    {
+      "id": "kueche-w2",
+      "text": "Für diese Stelle {kommen} nur Bewerber mit Berufserfahrung in Frage.",
+      "choices": ["kommen", "spielen", "legen", "setzen"],
+      "explanation": "in Frage kommen = möglich oder geeignet sein."
+    },
+    {
+      "id": "kueche-w3",
+      "text": "Gute Sprachkenntnisse sind für diesen Beruf {unerlässlich}.",
+      "choices": ["unerlässlich", "festgelegt", "bekannt", "reich"],
+      "explanation": "unerlässlich = unbedingt nötig."
+    },
+    {
+      "id": "kueche-w4",
+      "text": "Die höheren Kosten {schlagen} sich in den Preisen nieder.",
+      "choices": ["schlagen", "setzen", "fügen", "lassen"],
+      "explanation": "sich niederschlagen in + Dat. = in etwas sichtbar werden."
+    },
+    {
+      "id": "kueche-w5",
+      "text": "{Sofern} das Wetter gut bleibt, essen wir heute draußen.",
+      "choices": ["Sofern", "Dafür", "Dann", "Statt"],
+      "explanation": "sofern = wenn, vorausgesetzt dass."
+    }
+  ]
+}

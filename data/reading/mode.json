@@ -1,0 +1,126 @@
+{
+  "id": "mode",
+  "title": "Mehr ist mehr: Mode und Schmuck in Indien",
+  "description": "Seidensaris, Goldschmuck und Hochzeitspracht, und warum der schlichte Kasavu-Sari trotzdem dazugehört.",
+  "color": "rose",
+  "minutes": 12,
+  "text": "In der westlichen Mode gilt häufig der [[Grundsatz|ws-n-013]] „Weniger ist mehr“. Die indische Festmode [[stellt|c1-nv-002]] ihn selbstbewusst in Frage: Leuchtende Farben, schwere Seide, Stickereien und Gold werden nicht sparsam eingesetzt, sondern großzügig miteinander kombiniert. Hinter diesem Maximalismus steht eine Haltung: Fülle bedeutet Freude, Wohlstand und Glück.\n\nAm deutlichsten [[kommt|c1-nv-005]] das bei Hochzeiten zum Ausdruck. Eine Braut in Tamil Nadu trägt meist einen Seidensari aus Kanchipuram, dessen breite Borten mit Goldfäden durchwebt sind. Die Herstellung eines solchen Saris kann mehrere Wochen dauern und [[setzt|ws-v-038]] große handwerkliche Erfahrung voraus. Im Norden [[entscheiden sich|vp-039]] Bräute häufig für eine rote Lehenga, einen bestickten Rock mit Oberteil und Schal. [[Charakteristisch für|c1-ap-007]] Rajasthan und Gujarat sind Stoffe, die in der Bandhani-Technik gefärbt oder mit kleinen Spiegeln bestickt werden. Auch Männer [[verzichten|vp-038]] bei Festen nicht auf Pracht und tragen Sherwani und Turban.\n\nZur Kleidung kommt der Schmuck: Armreifen, Ketten in mehreren Lagen, Nasenring, Stirnschmuck und Jhumkas, glockenförmige Ohrringe. Typisch für den Süden ist der sogenannte Tempelschmuck, dessen Motive sich an Götterfiguren und Tempelverzierungen [[orientieren|vp-061]]. Gold [[dient|c1-vp-010b]] dabei nicht nur als Zierde. Traditionell gehört der Schmuck, den eine Frau zur Hochzeit bekommt, ihr persönlich; er ist eine finanzielle Sicherheit, auf die sie in Notzeiten [[zurückgreifen|vp-079]] kann. Auch deshalb [[zählt|vp-060]] Indien zu den größten Goldmärkten der Welt.\n\nDas Bild wäre [[allerdings|ws-k-001]] unvollständig ohne die Gegenbeispiele. In Kerala trägt man zu Festen den Kasavu-Sari: cremeweiße Baumwolle mit einer schmalen goldenen Borte. Er [[hebt sich|c1-vp-046]] gerade durch seine Schlichtheit von der Farbenpracht anderer Regionen ab und zeigt, dass Eleganz auch mit wenig auskommt.\n\nDer Maximalismus ist nicht [[frei von|c1-ap-012]] Schattenseiten. Aufwendige Hochzeiten [[setzen|c1-nv-016]] viele Familien finanziell unter Druck, und manche nehmen hohe Schulden [[in Kauf|nv-049]], um mithalten zu können. Bei jungen Paaren [[finden|c1-nv-007]] deshalb schlichtere Feiern und geliehene Kleidung zunehmend Anklang. Zugleich [[greifen|ws-v-003]] bekannte Designer wie Sabyasachi Mukherjee traditionelle Handwerkstechniken auf und machen sie international bekannt. Für Weberinnen und Sticker, deren Handwerk lange [[an Bedeutung|c1-nv-081]] verloren hatte, ist das eine Chance. Indische Mode ist [[demnach|ws-k-002]] vieles zugleich: Kunst, Geldanlage und Ausdruck von Identität.",
+  "comprehension": [
+    {
+      "id": "mode-l1",
+      "question": "Welche Haltung steht laut Text hinter dem Maximalismus der indischen Festmode?",
+      "options": [
+        "Wer viel trägt, zeigt, dass er die westliche Mode ablehnt.",
+        "Fülle steht für Freude, Wohlstand und Glück.",
+        "Schlichte Kleidung gilt als unhöflich."
+      ],
+      "answer": 1,
+      "explanation": "„Hinter diesem Maximalismus steht eine Haltung: Fülle bedeutet Freude, Wohlstand und Glück.“"
+    },
+    {
+      "id": "mode-l2",
+      "question": "Was erfährt man über Seidensaris aus Kanchipuram?",
+      "options": [
+        "Ihre Herstellung dauert lange und verlangt viel Können.",
+        "Sie werden vor allem im Norden Indiens getragen.",
+        "Sie sind cremeweiß mit einer schmalen Borte."
+      ],
+      "answer": 0,
+      "explanation": "Die Herstellung „kann mehrere Wochen dauern und setzt große handwerkliche Erfahrung voraus“. Cremeweiß ist der Kasavu-Sari aus Kerala."
+    },
+    {
+      "id": "mode-l3",
+      "question": "Warum ist Goldschmuck für viele Frauen mehr als Zierde?",
+      "options": [
+        "Weil er religiös vorgeschrieben ist.",
+        "Weil er nach der Hochzeit der Familie des Mannes gehört.",
+        "Weil er ihnen persönlich gehört und in der Not finanziell hilft."
+      ],
+      "answer": 2,
+      "explanation": "Der Schmuck gehört der Frau persönlich und ist „eine finanzielle Sicherheit, auf die sie in Notzeiten zurückgreifen kann“."
+    },
+    {
+      "id": "mode-l4",
+      "question": "Warum erwähnt der Text den Kasavu-Sari?",
+      "options": [
+        "Als Beispiel dafür, dass es in Indien auch schlichte Festkleidung gibt.",
+        "Als Beispiel für besonders teuren Hochzeitsschmuck.",
+        "Als Beispiel für die Bandhani-Technik."
+      ],
+      "answer": 0,
+      "explanation": "Der Kasavu-Sari ist ein „Gegenbeispiel“: Er hebt sich „durch seine Schlichtheit“ ab."
+    },
+    {
+      "id": "mode-l5",
+      "question": "Welche Schattenseite des Maximalismus nennt der Text?",
+      "options": [
+        "Traditionelle Techniken werden von Designern verboten.",
+        "Teure Hochzeiten bringen viele Familien in finanzielle Schwierigkeiten.",
+        "Junge Paare wollen gar nicht mehr heiraten."
+      ],
+      "answer": 1,
+      "explanation": "„Aufwendige Hochzeiten setzen viele Familien finanziell unter Druck, und manche nehmen hohe Schulden in Kauf.“"
+    }
+  ],
+  "grammar": [
+    {
+      "id": "mode-g1",
+      "text": "Der Kasavu-Sari besteht aus cremeweiß{er} Baumwolle mit ein{er} schmal{en} golden{en} Borte.",
+      "explanation": "Ohne Artikel im Dativ feminin: -er. Nach „einer“ im Dativ feminin: -en, -en."
+    },
+    {
+      "id": "mode-g2",
+      "text": "Die Braut trägt einen Sari, {dessen} breite Borten mit Goldfäden durchwebt sind.",
+      "explanation": "Relativpronomen im Genitiv, maskulin: die Borten des Saris, also „dessen“."
+    },
+    {
+      "id": "mode-g3",
+      "source": "Stoffe, die man mit kleinen Spiegeln bestickt hat",
+      "text": "mit kleinen Spiegeln {bestickte} Stoffe",
+      "explanation": "Der Relativsatz wird zu einem Partizip II vor dem Nomen: besticken → bestickt + Endung -e (Plural ohne Artikel)."
+    },
+    {
+      "id": "mode-g4",
+      "text": "Viele Bräute entscheiden sich {für} Rot; auch Männer verzichten nicht {auf} festliche Kleidung.",
+      "explanation": "sich entscheiden für + Akk.; verzichten auf + Akk."
+    },
+    {
+      "id": "mode-g5",
+      "source": "Manche Familien machen Schulden, weil sie mithalten wollen.",
+      "text": "Manche Familien machen Schulden, {um} mithalten {zu} können.",
+      "explanation": "Zweck bei gleichem Subjekt: um … zu + Infinitiv. Das Modalverb steht am Ende: mithalten zu können."
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "mode-w1",
+      "text": "Wer billig einkauft, muss manchmal eine schlechtere Qualität in {Kauf} nehmen.",
+      "choices": ["Kauf", "Frage", "Druck", "Anklang"],
+      "explanation": "etwas in Kauf nehmen = einen Nachteil akzeptieren, um etwas anderes zu bekommen."
+    },
+    {
+      "id": "mode-w2",
+      "text": "Die neue Idee {fand} bei den Kunden sofort Anklang.",
+      "choices": ["fand", "stellte", "setzte", "griff"],
+      "explanation": "Anklang finden bei + Dat. = gefallen, gut ankommen."
+    },
+    {
+      "id": "mode-w3",
+      "text": "Im Notfall können wir auf unsere Ersparnisse {zurückgreifen}.",
+      "choices": ["zurückgreifen", "verzichten", "aufgreifen", "voraussetzen"],
+      "explanation": "zurückgreifen auf + Akk. = etwas nutzen, das als Reserve da ist."
+    },
+    {
+      "id": "mode-w4",
+      "text": "Die Lehrerin {griff} die Frage des Schülers auf und machte daraus ein Thema für die ganze Stunde.",
+      "choices": ["griff", "hob", "fand", "kam"],
+      "explanation": "aufgreifen = ein Thema oder eine Idee übernehmen und weiterführen."
+    },
+    {
+      "id": "mode-w5",
+      "text": "Das neue Gebäude {hebt} sich durch seine runde Form von den Nachbarhäusern ab.",
+      "choices": ["hebt", "stellt", "orientiert", "zählt"],
+      "explanation": "sich abheben von + Dat. = deutlich anders sein als."
+    }
+  ]
+}

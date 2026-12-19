@@ -106,6 +106,7 @@
     cards: '<rect x="3" y="7" width="14" height="13" rx="2.5"/><path d="M7 4h11a3 3 0 0 1 3 3v10"/>',
     pencil: '<path d="M4 20h4L19 9l-4-4L4 16v4zM13.5 6.5l4 4"/>',
     play: '<path d="M8 5l11 7-11 7z"/>',
+    book: '<path d="M12 6c-2-1.5-5-2-8-1.5v13c3-.5 6 0 8 1.5 2-1.5 5-2 8-1.5v-13c-3-.5-6 0-8 1.5zM12 6v13"/>',
     sound: '<path d="M4 10v4h4l5 4V6L8 10H4zM16.5 9a4 4 0 0 1 0 6"/>'
   };
 
@@ -117,12 +118,12 @@
   }
 
   // ---- Activity: daily goal, streak, week ----------------------------------------
-  // Stored as { "2026-01-31": { cards: 12, ex: 10, write: 10 }, ... } under the key "activity".
+  // Stored as { "2026-01-31": { cards: 12, ex: 10, write: 10, read: 15 }, ... } under the key "activity".
 
   function pad(n) { return n < 10 ? "0" + n : String(n); }
   function dayKey(d) { return d.getFullYear() + "-" + pad(d.getMonth() + 1) + "-" + pad(d.getDate()); }
   function shift(d, days) { var c = new Date(d.getFullYear(), d.getMonth(), d.getDate()); c.setDate(c.getDate() + days); return c; }
-  function count(day) { return day ? (day.cards || 0) + (day.ex || 0) + (day.write || 0) : 0; }
+  function count(day) { return day ? (day.cards || 0) + (day.ex || 0) + (day.write || 0) + (day.read || 0) : 0; }
 
   /** Answers the learner wants to give per day (cards and exercise sentences together). */
   function goal() {
@@ -131,7 +132,7 @@
   }
 
   /**
-   * Record `n` answers (default 1) of kind "cards", "ex" or "write" for today.
+   * Record `n` answers (default 1) of kind "cards", "ex", "write" or "read" for today.
    * Returns { today, goal, reached, first }: `reached` is true for the answer that completes
    * the daily goal, `first` for the first answer of the day.
    */
@@ -228,6 +229,15 @@
       el("div", { class: "btn-row" }, el("a", { class: "btn tinted", href: "schreiben.html" }, "Schreiben")));
   }
 
+  /** The tile that leads to the reading texts: `done` of `total` essays worked through. */
+  function readingTile(done, total) {
+    return el("article", { class: "tile c-sky" },
+      el("h3", null, "Lesetexte"),
+      el("p", null, "Texte über Indien mit Ausdrücken aus deinen Karten, dazu Aufgaben zu Leseverstehen, Grammatik und Wortschatz."),
+      meter(done, total, done + " von " + total + " Texten bearbeitet"),
+      el("div", { class: "btn-row" }, el("a", { class: "btn tinted", href: "lesen.html" }, "Lesen")));
+  }
+
   /** A circular progress display with a number in the middle. */
   function ring(value, max, caption) {
     var pct = max ? Math.min(100, Math.round(value / max * 100)) : 0;
@@ -259,6 +269,6 @@
     el: el, paragraphs: paragraphs,
     loadJSON: loadJSON, showError: showError, download: download,
     icon: icon, goal: goal, logActivity: logActivity, stats: stats, refreshStreak: refreshStreak,
-    meter: meter, exerciseTile: exerciseTile, writingTile: writingTile, ring: ring, toast: toast, cheer: cheer
+    meter: meter, exerciseTile: exerciseTile, writingTile: writingTile, readingTile: readingTile, ring: ring, toast: toast, cheer: cheer
   };
 })();

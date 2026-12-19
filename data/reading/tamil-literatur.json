@@ -1,0 +1,126 @@
+{
+  "id": "tamil-literatur",
+  "title": "Zweitausend Jahre Dichtung: Die Geschichte der tamilischen Literatur",
+  "description": "Von den Sangam-Gedichten über das Tirukkural bis zu Bharati und Perumal Murugan.",
+  "color": "lavender",
+  "minutes": 13,
+  "text": "Tamil [[zählt|vp-060]] zu den wenigen Sprachen der Welt, deren Literatur seit rund zweitausend Jahren ohne Unterbrechung weitergeschrieben wird. 2004 erklärte die indische Regierung Tamil als erste Sprache des Landes zur „klassischen Sprache“.\n\nAm Anfang steht die Sangam-Literatur. Ihre ältesten Gedichte entstanden vermutlich in den Jahrhunderten um die Zeitenwende; die genaue Datierung ist unter Fachleuten [[umstritten|ws-a-019]]. Erhalten sind mehr als zweitausend Gedichte, die sich in zwei Gruppen einteilen lassen: Akam-Gedichte [[befassen sich mit|vp-065]] der Liebe und dem inneren Erleben, Puram-Gedichte [[schildern|ws-v-022]] Krieg, Könige und das öffentliche Leben. [[Bezeichnend für|c1-ap-006]] diese Dichtung ist, dass Gefühle durch Landschaften [[zum Ausdruck|c1-nv-004]] gebracht werden: Die Berge stehen für die heimliche Begegnung der Liebenden, die Wüste für die Trennung. Aus dieser frühen Zeit stammt auch das Tolkappiyam, die älteste erhaltene Grammatik des Tamil.\n\nDas wohl berühmteste Werk ist das Tirukkural des Dichters Tiruvalluvar. Es [[besteht aus|vp-015b]] 1330 Zweizeilern über Tugend, Wohlstand und Liebe und [[richtet sich an|c1-vp-057]] Menschen aller Religionen. Bis heute [[beruft|vp-083]] man sich in Reden und im Alltag auf seine Verse. Später entstanden die großen Epen. Im Silappatikaram [[zieht|c1-nv-037]] die Heldin Kannagi den König zur Rechenschaft, der ihren Mann unschuldig hinrichten ließ.\n\nAb dem 6. Jahrhundert [[gewann|c1-nv-071]] die religiöse Bhakti-Dichtung an Bedeutung. Wandernde Dichter, die Alvars und Nayanars, besangen ihre persönliche Liebe zu Vishnu oder Shiva – in der Sprache des Volkes, nicht in Sanskrit. Im 12. Jahrhundert [[verfasste|px-027]] Kamban seine tamilische Fassung des Ramayana, die als Höhepunkt der mittelalterlichen Dichtung [[gilt|c1-vp-049a]].\n\nViele alte Texte [[gerieten|c1-nv-014]] später in Vergessenheit. Dass sie heute wieder [[zur Verfügung|c1-nv-026]] stehen, ist vor allem dem Gelehrten U. V. Swaminatha Iyer zu verdanken, der im späten 19. Jahrhundert Handschriften auf Palmblättern sammelte, miteinander verglich und drucken ließ. Seine Arbeit [[löste|ws-v-034]] eine Wiederentdeckung der klassischen Literatur aus und [[trug|vp-042]] erheblich zum Selbstbewusstsein der Tamilen bei.\n\nDie Moderne beginnt mit Subramania Bharati (1882–1921), der in einfacher, kraftvoller Sprache für die Unabhängigkeit Indiens und die Rechte der Frauen [[eintrat|px-061]]. Heutige Autoren wie Perumal Murugan [[setzen sich|vp-053]] mit Kaste und Dorfleben auseinander und werden in viele Sprachen übersetzt. Die tamilische Literatur ist [[somit|ws-k-015]] kein Museum, sondern eine lebendige Tradition.",
+  "comprehension": [
+    {
+      "id": "tamil-literatur-l1",
+      "question": "Was sagt der Text über das Alter der Sangam-Gedichte?",
+      "options": [
+        "Es ist durch Inschriften genau bekannt.",
+        "Es wird ungefähr auf die Zeit um die Zeitenwende geschätzt, ist aber nicht sicher.",
+        "Die Gedichte stammen aus dem 12. Jahrhundert."
+      ],
+      "answer": 1,
+      "explanation": "Die Gedichte entstanden „vermutlich in den Jahrhunderten um die Zeitenwende; die genaue Datierung ist unter Fachleuten umstritten“."
+    },
+    {
+      "id": "tamil-literatur-l2",
+      "question": "Worum geht es in den Puram-Gedichten?",
+      "options": [
+        "Um die Liebe und das innere Erleben.",
+        "Um die Regeln der Grammatik.",
+        "Um Krieg, Könige und das öffentliche Leben."
+      ],
+      "answer": 2,
+      "explanation": "Akam-Gedichte handeln von der Liebe, „Puram-Gedichte schildern Krieg, Könige und das öffentliche Leben“."
+    },
+    {
+      "id": "tamil-literatur-l3",
+      "question": "Welche Aufgabe haben Landschaften in der Sangam-Dichtung?",
+      "options": [
+        "Sie drücken Gefühle und Situationen der Menschen aus.",
+        "Sie beschreiben die Reisewege der Könige.",
+        "Sie dienen nur als Schmuck ohne besondere Bedeutung."
+      ],
+      "answer": 0,
+      "explanation": "Gefühle werden „durch Landschaften zum Ausdruck gebracht“: Berge für die heimliche Begegnung, die Wüste für die Trennung."
+    },
+    {
+      "id": "tamil-literatur-l4",
+      "question": "Worin besteht das Verdienst von U. V. Swaminatha Iyer?",
+      "options": [
+        "Er schrieb das Tirukkural.",
+        "Er übersetzte das Ramayana ins Tamil.",
+        "Er rettete alte Texte, indem er Handschriften sammelte und drucken ließ."
+      ],
+      "answer": 2,
+      "explanation": "Er sammelte Handschriften auf Palmblättern, verglich sie und ließ sie drucken. Das Tirukkural stammt von Tiruvalluvar, das tamilische Ramayana von Kamban."
+    },
+    {
+      "id": "tamil-literatur-l5",
+      "question": "Was verbindet Bharati und die Bhakti-Dichter laut Text?",
+      "options": [
+        "Sie schrieben in einer Sprache, die das Volk verstand.",
+        "Sie schrieben ausschließlich über Krieg.",
+        "Sie verfassten ihre Werke auf Sanskrit."
+      ],
+      "answer": 0,
+      "explanation": "Die Bhakti-Dichter sangen „in der Sprache des Volkes, nicht in Sanskrit“; Bharati schrieb „in einfacher, kraftvoller Sprache“."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "tamil-literatur-g1",
+      "text": "Tamil zählt zu den wenig{en} Sprachen, {deren} Literatur seit zweitausend Jahren weitergeschrieben wird.",
+      "explanation": "Dativ Plural nach „den“: -en. Relativpronomen im Genitiv Plural: die Literatur der Sprachen, also „deren“."
+    },
+    {
+      "id": "tamil-literatur-g2",
+      "text": "Das Tolkappiyam ist die ältest{e} erhalten{e} Grammatik des Tamil; es stammt aus ein{er} sehr früh{en} Zeit.",
+      "explanation": "Nominativ feminin nach „die“: -e, -e. „aus“ + Dativ feminin: einer frühen Zeit."
+    },
+    {
+      "id": "tamil-literatur-g3",
+      "source": "Die Dichter bringen Gefühle durch Landschaften zum Ausdruck.",
+      "text": "Gefühle {werden} durch Landschaften zum Ausdruck {gebracht}.",
+      "explanation": "Passiv Präsens im Plural: werden + Partizip II von „bringen“ (gebracht)."
+    },
+    {
+      "id": "tamil-literatur-g4",
+      "text": "Das Werk besteht {aus} 1330 Zweizeilern und richtet sich {an} Menschen aller Religionen.",
+      "explanation": "bestehen aus + Dat.; sich richten an + Akk."
+    },
+    {
+      "id": "tamil-literatur-g5",
+      "source": "Man muss es vor allem Swaminatha Iyer verdanken, dass die Texte erhalten sind.",
+      "text": "Dass die Texte erhalten sind, {ist} vor allem Swaminatha Iyer {zu} verdanken.",
+      "explanation": "„sein + zu + Infinitiv“ ersetzt „man muss“ oder „man kann“."
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "tamil-literatur-w1",
+      "text": "Die Zeugin {schilderte} der Polizei genau, was sie gesehen hatte.",
+      "choices": ["schilderte", "verfasste", "berief", "zählte"],
+      "explanation": "schildern = genau und anschaulich erzählen oder beschreiben."
+    },
+    {
+      "id": "tamil-literatur-w2",
+      "text": "Die Journalistin hat einen langen Artikel über das Thema {verfasst}.",
+      "choices": ["verfasst", "geschildert", "ausgelöst", "gezogen"],
+      "explanation": "verfassen = einen Text schreiben (formell)."
+    },
+    {
+      "id": "tamil-literatur-w3",
+      "text": "Die Nachricht {löste} im ganzen Land große Freude aus.",
+      "choices": ["löste", "trug", "trat", "zog"],
+      "explanation": "auslösen = bewirken, dass etwas plötzlich beginnt."
+    },
+    {
+      "id": "tamil-literatur-w4",
+      "text": "Wer für den Schaden verantwortlich ist, muss zur {Rechenschaft} gezogen werden.",
+      "choices": ["Rechenschaft", "Verfügung", "Vergessenheit", "Bedeutung"],
+      "explanation": "jemanden zur Rechenschaft ziehen = jemanden für sein Handeln verantwortlich machen."
+    },
+    {
+      "id": "tamil-literatur-w5",
+      "text": "Diese ruhige Art zu sprechen ist {bezeichnend} für ihn.",
+      "choices": ["bezeichnend", "umstritten", "erhalten", "vermutlich"],
+      "explanation": "bezeichnend für + Akk. = typisch für."
+    }
+  ]
+}

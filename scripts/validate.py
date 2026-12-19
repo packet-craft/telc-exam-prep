@@ -14,6 +14,9 @@ Checks, over the files tracked by git (plus new, not yet ignored files):
   5. Every exercise set in data/exercises/ matches the item schema and is
      listed in data/exercises/index.json.
 
+  6. Every reading text in data/reading/ is listed in data/reading/index.json,
+     marks only existing cards and has its three exercise blocks.
+
 The schemas are documented in README.md.
 """
 import glob
@@ -255,6 +258,96 @@ def check_writing(errors):
     return len(data["prompts"])
 
 
+MARK_RE = re.compile(r"\[\[([^\[\]|]+)\|([^\[\]|]+)\]\]")
+
+
+def check_gap_item(where, item, errors):
+    """A gap sentence as used in the reading exercises: text with {gaps}, an explanation, optional choices/source."""
+    for field in ("text", "explanation"):
+        if not text_ok(item.get(field)):
+            errors.append(f"{where}: '{field}' must be a non-empty string")
+    if "source" in item and not text_ok(item["source"]):
+        errors.append(f"{where}: 'source', when present, must be a non-empty string")
+    gaps = GAP_RE.findall(str(item.get("text", "")))
+    if not gaps:
+        errors.append(f"{where}: 'text' has no {{gap}}")
+    if any(a.strip() == "" for gap in gaps for a in gap.split("|")):
+        errors.append(f"{where}: empty answer in a gap")
+    choices = item.get("choices")
+    if choices is not None:
+        if not isinstance(choices, list) or len(choices) < 2 or len(set(choices)) != len(choices):
+            errors.append(f"{where}: 'choices' must be a list of at least two different strings")
+        else:
+            for gap in gaps:
+                if len([c for c in choices if c in [a.strip() for a in gap.split("|")]]) != 1:
+                    errors.append(f"{where}: exactly one of 'choices' must be correct for gap {{{gap}}}")
+
+
+def check_reading(errors):
+    """Reading texts: header, marked expressions that point to existing cards, and three exercise blocks."""
+    card_ids = set()
+    for path in glob.glob("data/decks/*.json"):
+        deck = load(path, errors)
+        if isinstance(deck, dict) and isinstance(deck.get("cards"), list):
+            card_ids.update(c.get("id") for c in deck["cards"] if isinstance(c, dict))
+    seen, total = set(), 0
+    for path in check_listing("data/reading", "texts", errors):
+        essay = load(path, errors)
+        if not isinstance(essay, dict):
+            continue
+        for field in ("id", "title", "description", "text"):
+            if not text_ok(essay.get(field)):
+                errors.append(f"{path}: '{field}' must be a non-empty string")
+        if essay.get("id") != os.path.splitext(os.path.basename(path))[0]:
+            errors.append(f"{path}: 'id' must equal the file name without .json")
+        if essay.get("color") not in COLORS:
+            errors.append(f"{path}: 'color' must be one of {sorted(COLORS)}")
+        if not isinstance(essay.get("minutes"), int) or essay["minutes"] < 1:
+            errors.append(f"{path}: 'minutes' must be a positive whole number")
+        text = str(essay.get("text", ""))
+        marks = MARK_RE.findall(text)
+        if len(marks) < 5:
+            errors.append(f"{path}: the text must mark at least five card expressions as [[wording|card-id]]")
+        for wording, cid in marks:
+            if cid not in card_ids:
+                errors.append(f"{path}: [[{wording}|{cid}]] points to a card that does not exist")
+        rest = MARK_RE.sub("", text)
+        if "[[" in rest or "]]" in rest or "{" in rest or "}" in rest:
+            errors.append(f"{path}: stray [[ ]] or braces in 'text'")
+        if ASCII_UMLAUT_RE.search(text):
+            errors.append(f"{path}: 'text' seems to use ae/oe/ue/ss instead of an umlaut or ß")
+        for key in ("comprehension", "grammar", "vocabulary"):
+            items = essay.get(key)
+            if not isinstance(items, list) or len(items) < 3:
+                errors.append(f"{path}: '{key}' must list at least three questions")
+                continue
+            for i, item in enumerate(items):
+                where = f"{path}: {key} {item.get('id', '#' + str(i + 1))}" if isinstance(item, dict) else f"{path}: {key} #{i + 1}"
+                if not isinstance(item, dict):
+                    errors.append(f"{where}: must be an object")
+                    continue
+                iid = item.get("id")
+                if not text_ok(iid) or iid in seen:
+                    errors.append(f"{where}: id missing or used twice")
+                seen.add(iid)
+                total += 1
+                if key == "comprehension":
+                    for field in ("question", "explanation"):
+                        if not text_ok(item.get(field)):
+                            errors.append(f"{where}: '{field}' must be a non-empty string")
+                    options = item.get("options")
+                    if not isinstance(options, list) or len(options) < 3 or len(set(options)) != len(options) \
+                            or not all(text_ok(o) for o in options):
+                        errors.append(f"{where}: 'options' must list at least three different answers")
+                    elif not isinstance(item.get("answer"), int) or not 0 <= item["answer"] < len(options):
+                        errors.append(f"{where}: 'answer' must be the index of the right option")
+                else:
+                    check_gap_item(where, item, errors)
+                    if key == "vocabulary" and "choices" not in item:
+                        errors.append(f"{where}: vocabulary questions need 'choices'")
+    return total
+
+
 def main():
     os.chdir(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
     files = tracked_files()
@@ -265,12 +358,14 @@ def main():
     cards = check_decks(errors)
     items = check_exercises(errors)
     prompts = check_writing(errors)
+    questions = check_reading(errors)
     if errors:
         print(f"{len(errors)} problem(s) found:\n")
         for e in errors:
             print("  - " + e)
         return 1
-    print(f"OK: {len(files)} files checked, {cards} flashcards, {items} exercise sentences, {prompts} writing prompts.")
+    print(f"OK: {len(files)} files checked, {cards} flashcards, {items} exercise sentences, {prompts} writing prompts, "
+          f"{questions} reading questions.")
     return 0
 
 

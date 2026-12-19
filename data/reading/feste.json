@@ -1,0 +1,126 @@
+{
+  "id": "feste",
+  "title": "Erntedank und Blumenteppiche: Feste in Tamil Nadu und Kerala",
+  "description": "Pongal, Onam, Pooram und das Neujahr im April: was gefeiert wird und warum.",
+  "color": "mint",
+  "minutes": 12,
+  "text": "Feste haben in Südindien einen hohen [[Stellenwert|ws-n-022]]. Sie gliedern das Jahr, bringen Familien zusammen und stärken den [[Zusammenhalt|ws-n-041]] ganzer Dörfer. Zwei von ihnen [[heben sich|c1-vp-046]] besonders von den übrigen ab: Pongal in Tamil Nadu und Onam in Kerala.\n\nPongal wird Mitte Januar gefeiert und dauert vier Tage. Es [[handelt sich um|vp-057]] ein Erntedankfest, bei dem man der Sonne, dem Regen und den Rindern für die Ernte dankt. Der Name [[bezieht sich auf|vp-020]] das gleichnamige Gericht: Frisch geernteter Reis wird mit Milch und Palmzucker in einem Tontopf gekocht, bis er überkocht – ein Zeichen für Überfluss. Vor den Häusern entstehen Kolams, kunstvolle Muster aus Reismehl. Der dritte Tag ist den Rindern gewidmet, die gewaschen und geschmückt werden. [[Umstritten|ws-a-019]] ist dagegen Jallikattu, ein traditioneller Wettkampf mit Stieren: Tierschützer [[üben|nv-011]] scharfe Kritik daran, während viele Tamilen an dem Brauch [[festhalten|px-082]], weil sie darin einen Teil ihrer Identität sehen.\n\nOnam fällt in den August oder September und dauert zehn Tage. Das Fest [[knüpft|c1-vp-003]] an eine Legende an: Der gerechte König Mahabali, unter dessen Herrschaft alle Menschen gleich und glücklich gewesen sein sollen, darf einmal im Jahr sein Volk besuchen. Um ihn zu empfangen, legen die Familien vor ihren Häusern Blumenteppiche, die Pookalam. Zum Fest gehören außerdem Rennen mit langen Schlangenbooten und das Sadya, ein Festessen auf dem Bananenblatt. Bemerkenswert ist, dass Onam [[weitgehend|ws-k-025]] [[unabhängig von|c1-ap-020]] der Religion gefeiert wird: Hindus, Christen und Muslime [[beteiligen sich|vp-050]] gleichermaßen an den Feierlichkeiten.\n\nDaneben gibt es zahlreiche weitere Feste. In Thrissur zieht das Tempelfest Pooram mit geschmückten Elefanten, Trommelgruppen und Feuerwerk Hunderttausende Besucher an. Zu Karthigai Deepam leuchten in Tamil Nadu Häuser und Tempel im Licht unzähliger Öllampen. Und Mitte April feiern beide Regionen ihr Neujahr: Puthandu in Tamil Nadu, Vishu in Kerala.\n\nDurch das Leben in der Stadt und die Auswanderung sind viele Bräuche einem [[Wandel|ws-n-029]] unterworfen. [[Dennoch|ws-k-004]] [[laufen|c1-nv-086]] sie kaum Gefahr, [[in Vergessenheit|c1-nv-014]] zu geraten. Wer in Chennai, Dubai oder Berlin lebt, [[sehnt sich|c1-vp-025]] an diesen Tagen nach zu Hause und feiert eben dort, wo er gerade ist. Die Feste [[tragen|vp-042]] so dazu bei, dass die Verbindung zur Heimat nicht abreißt.",
+  "comprehension": [
+    {
+      "id": "feste-l1",
+      "question": "Wofür steht bei Pongal der überkochende Reis?",
+      "options": [
+        "Für das Ende der Regenzeit.",
+        "Für Überfluss.",
+        "Für die Rückkehr eines Königs."
+      ],
+      "answer": 1,
+      "explanation": "Der Reis wird gekocht, „bis er überkocht – ein Zeichen für Überfluss“."
+    },
+    {
+      "id": "feste-l2",
+      "question": "Wie stellt der Text den Streit um Jallikattu dar?",
+      "options": [
+        "Er nennt die Kritik der Tierschützer und die Sicht vieler Tamilen.",
+        "Er fordert ein Verbot des Wettkampfs.",
+        "Er berichtet, dass der Brauch inzwischen verschwunden ist."
+      ],
+      "answer": 0,
+      "explanation": "Beide Seiten kommen vor: Tierschützer üben Kritik, viele Tamilen halten an dem Brauch fest."
+    },
+    {
+      "id": "feste-l3",
+      "question": "Warum legen Familien zu Onam Blumenteppiche vor ihre Häuser?",
+      "options": [
+        "Um den Rindern für die Ernte zu danken.",
+        "Um das neue Jahr zu begrüßen.",
+        "Um König Mahabali bei seinem jährlichen Besuch zu empfangen."
+      ],
+      "answer": 2,
+      "explanation": "„Um ihn zu empfangen, legen die Familien vor ihren Häusern Blumenteppiche.“"
+    },
+    {
+      "id": "feste-l4",
+      "question": "Was ist laut Text an Onam bemerkenswert?",
+      "options": [
+        "Dass Menschen verschiedener Religionen gemeinsam feiern.",
+        "Dass es nur in den Tempeln gefeiert wird.",
+        "Dass es das längste Fest Indiens ist."
+      ],
+      "answer": 0,
+      "explanation": "Onam wird „weitgehend unabhängig von der Religion gefeiert“: Hindus, Christen und Muslime beteiligen sich."
+    },
+    {
+      "id": "feste-l5",
+      "question": "Was geschieht mit den Bräuchen, wenn Menschen in andere Städte oder Länder ziehen?",
+      "options": [
+        "Sie werden schnell vergessen.",
+        "Sie verändern sich, werden aber am neuen Ort weiter gefeiert.",
+        "Sie dürfen im Ausland nicht gefeiert werden."
+      ],
+      "answer": 1,
+      "explanation": "Die Bräuche sind „einem Wandel unterworfen“, laufen aber „kaum Gefahr, in Vergessenheit zu geraten“."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "feste-g1",
+      "text": "Frisch geerntet{er} Reis wird in ein{em} groß{en} Tontopf gekocht.",
+      "explanation": "Ohne Artikel im Nominativ maskulin: geernteter. „in“ + Dativ (wo?): einem großen Tontopf."
+    },
+    {
+      "id": "feste-g2",
+      "text": "Mahabali ist ein König, unter {dessen} Herrschaft alle Menschen glücklich gewesen sein sollen.",
+      "explanation": "Relativpronomen im Genitiv, maskulin: die Herrschaft des Königs, also „dessen“."
+    },
+    {
+      "id": "feste-g3",
+      "source": "Die Familien legen Blumenteppiche, weil sie den König empfangen wollen.",
+      "text": "Die Familien legen Blumenteppiche, {um} den König {zu} empfangen.",
+      "explanation": "Zweck bei gleichem Subjekt: um … zu + Infinitiv."
+    },
+    {
+      "id": "feste-g4",
+      "text": "Der Name bezieht sich {auf} ein Gericht, und das Fest knüpft {an} eine alte Legende an.",
+      "explanation": "sich beziehen auf + Akk.; anknüpfen an + Akk."
+    },
+    {
+      "id": "feste-g5",
+      "source": "Man wäscht und schmückt die Rinder am dritten Tag.",
+      "text": "Die Rinder {werden} am dritten Tag gewaschen und {geschmückt}.",
+      "explanation": "Passiv Präsens im Plural: werden + Partizip II."
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "feste-w1",
+      "text": "Gesundheit hat für mich einen hohen {Stellenwert}.",
+      "choices": ["Stellenwert", "Zusammenhalt", "Wandel", "Brauch"],
+      "explanation": "einen hohen Stellenwert haben = sehr wichtig sein."
+    },
+    {
+      "id": "feste-w2",
+      "text": "Viele alte Handwerksberufe sind in {Vergessenheit} geraten.",
+      "choices": ["Vergessenheit", "Gefahr", "Kritik", "Erinnerung"],
+      "explanation": "in Vergessenheit geraten = vergessen werden."
+    },
+    {
+      "id": "feste-w3",
+      "text": "Nach dem langen Winter {sehnen} sich alle nach Sonne und Wärme.",
+      "choices": ["sehnen", "beteiligen", "beziehen", "heben"],
+      "explanation": "sich sehnen nach + Dat. = sich etwas sehr wünschen, das fehlt."
+    },
+    {
+      "id": "feste-w4",
+      "text": "Wer ohne Helm fährt, {läuft} Gefahr, sich schwer zu verletzen.",
+      "choices": ["läuft", "hält", "übt", "trägt"],
+      "explanation": "Gefahr laufen, etwas zu tun = riskieren, dass etwas Schlechtes passiert."
+    },
+    {
+      "id": "feste-w5",
+      "text": "Trotz aller Kritik {hält} die Firma an ihrem Plan fest.",
+      "choices": ["hält", "knüpft", "läuft", "hebt"],
+      "explanation": "festhalten an + Dat. = etwas nicht aufgeben."
+    }
+  ]
+}
