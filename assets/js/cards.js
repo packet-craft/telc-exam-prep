@@ -45,11 +45,8 @@
       el("a", { class: "btn", href: "eigene.html" }, "Eigene Karte hinzufügen"),
       el("a", { class: "btn quiet", href: "anki.html" }, "Anki & FSRS")));
 
-    var s = App.stats();
     app.appendChild(el("h2", null, "Dein Lernstand"));
     app.appendChild(el("div", { class: "stats" },
-      stat(s.today + " / " + s.goal, "Tagesziel heute"),
-      stat(s.streak, s.streak === 1 ? "Tag in Folge" : "Tage in Folge"),
       stat(c.fresh, "noch nicht begonnen"),
       stat(c.learning, "im Lernen"),
       stat(c.young, "jung"),
@@ -66,21 +63,17 @@
     var s = Decks.settings();
     var retention = el("input", { type: "number", id: "set-retention", min: "70", max: "97", step: "1", value: String(Math.round(s.retention * 100)) });
     var perDay = el("input", { type: "number", id: "set-new", min: "0", max: "200", step: "1", value: String(s.newPerDay) });
-    var goal = el("input", { type: "number", id: "set-goal", min: "5", max: "500", step: "5", value: String(s.dailyGoal) });
     var status = el("span", { class: "muted small", role: "status" });
 
     function save() {
-      Decks.saveSettings({ retention: Number(retention.value) / 100, newPerDay: Number(perDay.value), dailyGoal: Number(goal.value) });
+      Decks.saveSettings({ retention: Number(retention.value) / 100, newPerDay: Number(perDay.value) });
       var now = Decks.settings(); // read back: out-of-range values fall back to the defaults
       retention.value = String(Math.round(now.retention * 100));
       perDay.value = String(now.newPerDay);
-      goal.value = String(now.dailyGoal);
-      App.refreshStreak();
       status.textContent = "Gespeichert.";
     }
     retention.addEventListener("change", save);
     perDay.addEventListener("change", save);
-    goal.addEventListener("change", save);
 
     var fileInput = el("input", { type: "file", accept: "application/json,.json", hidden: true, onchange: function () {
       var file = fileInput.files[0];
@@ -91,7 +84,6 @@
         if (!confirm("Den Lernstand in diesem Browser durch die Sicherung vom " + (data.exported || "unbekannten Datum") + " ersetzen?")) return;
         Decks.saveProgress(data.progress);
         if (data.settings) Decks.saveSettings(data.settings);
-        if (data.activity && typeof data.activity === "object") App.save("activity", data.activity);
         if (Array.isArray(data.mycards)) Decks.saveMyCards(data.mycards);
         if (Array.isArray(data.texts)) App.save("texts", data.texts);
         if (data.reading && typeof data.reading === "object") App.save("reading", data.reading);
@@ -104,19 +96,17 @@
       el("div", { class: "fields" },
         el("div", { class: "field" }, el("label", { for: "set-retention" }, "Gewünschte Merkquote (%)"), retention),
         el("div", { class: "field" }, el("label", { for: "set-new" }, "Neue Karten pro Tag und Stapel"), perDay),
-        el("div", { class: "field" }, el("label", { for: "set-goal" }, "Tagesziel (Antworten)"), goal),
         status),
       el("p", { class: "small muted" },
         "Die Merkquote sagt, wie sicher du eine Karte wissen möchtest, wenn sie wiederkommt. 90 ist ein guter Mittelweg; " +
-        "ein höherer Wert bedeutet kürzere Abstände und mehr Wiederholungen. Ein neuer Wert gilt für jede Karte ab ihrer nächsten Antwort. " +
-        "Für das Tagesziel zählen Karten und Übungssätze zusammen; wähl lieber ein kleines Ziel, das du jeden Tag schaffst."),
+        "ein höherer Wert bedeutet kürzere Abstände und mehr Wiederholungen. Ein neuer Wert gilt für jede Karte ab ihrer nächsten Antwort."),
       el("div", { class: "btn-row" },
         el("button", { class: "btn", type: "button", onclick: function () {
           var exercises = {};
           ["adjektivdeklination", "praepositionen", "umformung"].forEach(function (k) { exercises[k] = App.load("ex:" + k, {}); });
           App.download("deutsch-c1-backup.json", JSON.stringify({
             app: "deutsch-c1-trainer", exported: new Date().toISOString().slice(0, 10),
-            settings: Decks.settings(), progress: Decks.progress(), exercises: exercises, activity: App.load("activity", {}),
+            settings: Decks.settings(), progress: Decks.progress(), exercises: exercises,
             mycards: Decks.myCards(), texts: App.load("texts", []), reading: App.load("reading", {})
           }, null, 1), "application/json");
         } }, "Sicherung herunterladen"),
@@ -143,18 +133,6 @@
 
     var chips = el("div", { class: "chips", "aria-live": "polite" });
     var stage = el("div", { class: "study" });
-    var sessionBar = el("div"), sessionText = el("span");
-    var sessionTrack = el("div", { class: "progress", role: "progressbar", "aria-valuemin": "0", "aria-label": "Tagesziel" }, sessionBar);
-    var session = el("div", { class: "session study" }, sessionTrack, sessionText);
-    function showSession() {
-      var s = App.stats(), full = s.today >= s.goal;
-      sessionBar.setAttribute("style", "width:" + Math.min(100, s.today / s.goal * 100) + "%");
-      sessionTrack.setAttribute("aria-valuemax", String(s.goal));
-      sessionTrack.setAttribute("aria-valuenow", String(Math.min(s.today, s.goal)));
-      session.className = "session study" + (full ? " full" : "");
-      sessionText.textContent = full ? "Tagesziel geschafft · " + s.today : s.today + " / " + s.goal + " heute";
-    }
-
     var typeSelect = single && Object.keys(single.types).length > 1 ? select("f-type", [["", "Alle Typen"]].concat(
       Object.keys(single.types).map(function (k) { return [k, single.types[k]]; })), filter.type) : null;
     var levelSelect = select("f-level", [["", "Alle Niveaus"], ["B1", "Nur B1"], ["B2", "Nur B2"], ["C1", "Nur C1"]], filter.level);
@@ -174,7 +152,6 @@
     app.appendChild(el("div", { class: "fields" },
       typeSelect && el("div", { class: "field" }, el("label", { for: "f-type" }, "Kartentyp"), typeSelect),
       el("div", { class: "field" }, el("label", { for: "f-level" }, "Niveau"), levelSelect)));
-    app.appendChild(session);
     app.appendChild(stage);
 
     function select(id, options, value) {
@@ -213,7 +190,6 @@
     function nextCard() {
       var now = Date.now(), p = pick(now);
       current = p.card; revealed = false;
-      showSession();
       chips.textContent = "";
       chips.appendChild(el("span", { class: "chip tinted c-sky" }, p.counts.fresh + " neu"));
       chips.appendChild(el("span", { class: "chip tinted c-peach" }, p.counts.learning + " im Lernen"));
@@ -275,7 +251,6 @@
       t.reviews += 1;
       if (wasNew) t.new[card.deck.id] = (t.new[card.deck.id] || 0) + 1;
       Decks.saveToday(t);
-      App.cheer(App.logActivity("cards"));
       if (!Decks.saveProgress(prog)) alert("Dein Lernstand konnte nicht gespeichert werden. Ist der Browser-Speicher voll oder gesperrt?");
       lastId = card.id;
       if ("speechSynthesis" in window) speechSynthesis.cancel();
@@ -290,13 +265,11 @@
       var message = !pool().length ? "Zu diesen Filtern gibt es keine Karten."
         : untouched ? "Du hast die heutige Grenze für neue Karten erreicht. Morgen kommen weitere, oder du erhöhst die Grenze in den Einstellungen."
         : "Alle Karten in dieser Auswahl sind für später geplant.";
-      var s = App.stats();
       stage.appendChild(el("div", { class: "panel done" },
-        s.today ? App.ring(s.today, s.goal, "heute") : el("div", { class: "mark", "aria-hidden": "true" }, App.icon("check")),
-        el("h2", null, !s.today ? "Fertig für jetzt" : s.today >= s.goal ? "Tagesziel geschafft!" : "Gut gemacht!"),
+        el("div", { class: "mark", "aria-hidden": "true" }, App.icon("check")),
+        el("h2", null, "Fertig für jetzt"),
         el("p", null, message),
         el("div", { class: "chips" },
-          s.streak ? el("span", { class: "chip tinted c-peach" }, App.icon("flame"), s.streak === 1 ? "1 Tag in Folge" : s.streak + " Tage in Folge") : null,
           upcoming ? el("span", { class: "chip" }, "Nächste Wiederholung in: " + FSRS.label(upcoming, now)) : null),
         el("div", { class: "btn-row" },
           el("a", { class: "btn", href: "cards.html" }, "Andere Stapel"),

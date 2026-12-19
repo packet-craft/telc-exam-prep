@@ -161,10 +161,9 @@
       var res = results(), old = res[essay.id];
       res[essay.id] = { best: Math.max(right, old ? old.best : 0), total: total, done: (old ? old.done : 0) + 1 };
       App.save("reading", res);
-      var share = right / total;
       summary.appendChild(el("div", { class: "panel done c-" + essay.color, style: "margin-top:1rem" },
         App.ring(right, total, "richtig"),
-        el("h2", null, share === 1 ? "Fehlerfrei!" : share >= 0.7 ? "Stark!" : share >= 0.4 ? "Gut dabei!" : "Dranbleiben lohnt sich"),
+        el("h2", null, "Ergebnis"),
         el("p", { class: "muted" }, "Die Ausdrücke aus dem Text kannst du im Schreibtraining gleich selbst verwenden."),
         el("div", { class: "btn-row" },
           el("a", { class: "btn primary", href: "lesen.html" }, "Nächster Text"),
@@ -191,7 +190,6 @@
       button.disabled = true;
       var right = checks.filter(function (check) { return check(); }).length;
       status.textContent = right + " von " + items.length + " richtig";
-      App.cheer(App.logActivity("read", items.length));
       onDone(right);
     } },
       el("h3", null, number + ". " + section.title),

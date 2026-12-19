@@ -97,12 +97,8 @@
   // ---- Icons ------------------------------------------------------------------
 
   var ICONS = {
-    flame: '<path d="M12 3c1 3 5 5 5 10a5 5 0 0 1-10 0c0-2 1-3 2-4 0 2 1 3 2 3 0-3-1-5 1-9z"/>',
     check: '<path d="M5 12.5l4.5 4.5L19 7.5"/>',
-    target: '<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/>',
-    trophy: '<path d="M8 4h8v5a4 4 0 0 1-8 0V4zM8 6H5a3 3 0 0 0 3 4M16 6h3a3 3 0 0 1-3 4M12 13v4M8 20h8"/>',
     star: '<path d="M12 3l2.7 5.6 6.1.8-4.5 4.3 1.1 6.1L12 16.9 6.6 19.8l1.1-6.1L3.2 9.4l6.1-.8z"/>',
-    lock: '<rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/>',
     cards: '<rect x="3" y="7" width="14" height="13" rx="2.5"/><path d="M7 4h11a3 3 0 0 1 3 3v10"/>',
     pencil: '<path d="M4 20h4L19 9l-4-4L4 16v4zM13.5 6.5l4 4"/>',
     play: '<path d="M8 5l11 7-11 7z"/>',
@@ -115,85 +111,6 @@
     var span = el("span", { class: "icon", "aria-hidden": "true" });
     span.innerHTML = '<svg viewBox="0 0 24 24">' + (ICONS[name] || "") + "</svg>";
     return span;
-  }
-
-  // ---- Activity: daily goal, streak, week ----------------------------------------
-  // Stored as { "2026-01-31": { cards: 12, ex: 10, write: 10, read: 15 }, ... } under the key "activity".
-
-  function pad(n) { return n < 10 ? "0" + n : String(n); }
-  function dayKey(d) { return d.getFullYear() + "-" + pad(d.getMonth() + 1) + "-" + pad(d.getDate()); }
-  function shift(d, days) { var c = new Date(d.getFullYear(), d.getMonth(), d.getDate()); c.setDate(c.getDate() + days); return c; }
-  function count(day) { return day ? (day.cards || 0) + (day.ex || 0) + (day.write || 0) + (day.read || 0) : 0; }
-
-  /** Answers the learner wants to give per day (cards and exercise sentences together). */
-  function goal() {
-    var g = Number(load("settings", {}).dailyGoal);
-    return g >= 5 && g <= 500 ? Math.round(g) : 20;
-  }
-
-  /**
-   * Record `n` answers (default 1) of kind "cards", "ex", "write" or "read" for today.
-   * Returns { today, goal, reached, first }: `reached` is true for the answer that completes
-   * the daily goal, `first` for the first answer of the day.
-   */
-  function logActivity(kind, n) {
-    n = n || 1;
-    var log = load("activity", {}), now = new Date(), key = dayKey(now);
-    var day = log[key] || {}, before = count(day), g = goal();
-    day[kind] = (day[kind] || 0) + n;
-    log[key] = day;
-    var oldest = dayKey(shift(now, -730));
-    Object.keys(log).forEach(function (k) { if (k < oldest) delete log[k]; });
-    save("activity", log);
-    refreshStreak();
-    return { today: before + n, goal: g, reached: before < g && before + n >= g, first: before === 0 };
-  }
-
-  /**
-   * Summary of the activity log.
-   *   today, goal   answers today and the daily goal
-   *   streak        days in a row with at least one answer (still alive if yesterday was the last one)
-   *   best          longest streak so far
-   *   total         all answers
-   *   goalDays      days on which the goal was reached
-   *   week          the last seven days, oldest first: { label, count, today }
-   */
-  function stats() {
-    var log = load("activity", {}), now = new Date(), g = goal();
-    var s = { today: count(log[dayKey(now)]), goal: g, streak: 0, best: 0, total: 0, goalDays: 0, week: [] };
-    var d = s.today ? now : shift(now, -1);
-    while (count(log[dayKey(d)]) > 0) { s.streak++; d = shift(d, -1); }
-    var run = 0, prev = null;
-    Object.keys(log).sort().forEach(function (k) {
-      var c = count(log[k]);
-      if (!c) return;
-      s.total += c;
-      if (c >= g) s.goalDays++;
-      var parts = k.split("-"), date = new Date(Number(parts[0]), Number(parts[1]) - 1, Number(parts[2]));
-      run = prev && dayKey(shift(prev, 1)) === k ? run + 1 : 1;
-      prev = date;
-      if (run > s.best) s.best = run;
-    });
-    var names = ["So", "Mo", "Di", "Mi", "Do", "Fr", "Sa"];
-    for (var i = 6; i >= 0; i--) {
-      var w = shift(now, -i);
-      s.week.push({ label: names[w.getDay()], count: count(log[dayKey(w)]), today: i === 0 });
-    }
-    return s;
-  }
-
-  /** The streak counter in the app bar. */
-  function refreshStreak() {
-    var pill = document.getElementById("streak-pill");
-    if (!pill) return;
-    var s = stats();
-    pill.textContent = "";
-    pill.appendChild(icon("flame"));
-    pill.appendChild(document.createTextNode(String(s.streak)));
-    pill.className = "streak-pill" + (s.today ? " on" : "");
-    pill.setAttribute("aria-label", s.streak === 1 ? "1 Tag in Folge gelernt" : s.streak + " Tage in Folge gelernt");
-    pill.setAttribute("title", s.today ? "Heute schon gelernt" : "Heute noch nicht gelernt");
-    pill.hidden = false;
   }
 
   // ---- Small UI pieces -------------------------------------------------------------
@@ -253,22 +170,11 @@
     setTimeout(function () { node.remove(); }, 3600);
   }
 
-  /** Feedback after an answer was logged: daily goal reached, or the streak continues. */
-  function cheer(result) {
-    if (result.reached) return toast("Tagesziel erreicht: " + result.goal + " Antworten. Stark!", "target");
-    if (result.first) {
-      var s = stats();
-      if (s.streak > 1) toast("Tag " + s.streak + " in Folge. Weiter so!", "flame");
-    }
-  }
-
-  document.addEventListener("DOMContentLoaded", refreshStreak);
-
   window.App = {
     load: load, save: save, remove: remove,
     el: el, paragraphs: paragraphs,
     loadJSON: loadJSON, showError: showError, download: download,
-    icon: icon, goal: goal, logActivity: logActivity, stats: stats, refreshStreak: refreshStreak,
-    meter: meter, exerciseTile: exerciseTile, writingTile: writingTile, readingTile: readingTile, ring: ring, toast: toast, cheer: cheer
+    icon: icon,
+    meter: meter, exerciseTile: exerciseTile, writingTile: writingTile, readingTile: readingTile, ring: ring, toast: toast
   };
 })();
