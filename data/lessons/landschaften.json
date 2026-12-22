@@ -1,0 +1,294 @@
+{
+  "id": "landschaften",
+  "title": "Ganz Indien in sechs Wochen?",
+  "topic": "Die Vielfalt der Landschaften Indiens",
+  "description": "Jonas plant seine erste Indienreise und will vom Himalaya bis zu den Backwaters alles sehen. Meena und Anjali streichen die Route zusammen und streiten, ob Tamil Nadu oder Kerala schöner ist.",
+  "color": "sky",
+  "grammar": "Komparativ, Superlativ und lokale Präpositionen",
+  "minutes": 125,
+  "goals": [
+    "Ich kann Landschaften beschreiben und sagen, wo genau etwas liegt.",
+    "Ich kann Orte und Regionen mit Komparativ und Superlativ vergleichen.",
+    "Ich kann in einer E-Mail eine Reiseregion empfehlen und meine Wahl begründen.",
+    "Ich spreche w stimmhaft und unterscheide es deutlich von f und v."
+  ],
+  "steps": [
+    {
+      "id": "s1",
+      "type": "story",
+      "title": "Sieben Zettel auf der Karte",
+      "minutes": 3,
+      "text": "Ein Samstag im Mai. Auf dem Boden des WG-Flurs liegt eine Indienkarte, so groß, dass Carla auf dem Weg zur Küche über den Golf von Bengalen steigen muss. Jonas kniet irgendwo bei Delhi und klebt bunte Zettel auf.\n\n„Sechs Wochen im Sommer“, sagt er, [[begeistert von|ap-031]] seinem eigenen Plan. „Zuerst der Himalaya, dann die Wüste Thar, die Gangesebene, die Westghats, die Backwaters, die Nilgiri-Berge und zum Schluss die Küste. Als Geograf muss ich das alles gesehen haben.“\n\nMeena und Anjali sehen sich an. „Du [[täuschst dich|c1-vp-029]] in den Entfernungen“, sagt Meena. „Indien [[erstreckt sich|c1-vp-014a]] von Norden nach Süden über mehr als 3000 Kilometer. Das ist weiter als von Leipzig nach Lissabon.“\n\n„Und im Juli regnet es an der Westküste in Strömen“, ergänzt Anjali. „Der Monsun fragt nicht nach deinem Reiseplan.“\n\nJonas [[sträubt sich|c1-vp-050]] noch ein wenig gegen jede Kürzung, aber das Argument mit dem Regen findet er [[einleuchtend|ws-a-008]]. Anjali zieht einen Bleistift hinter dem Ohr hervor und zeichnet eine erste, [[vorläufige|ws-a-024]] Linie von Kochi in die Berge.\n\n„Na gut“, sagt Jonas. „Aber der Himalaya bleibt drin.“",
+      "prompt": "Stell dir die Karte deines Heimatlandes vor: Welche drei Zettel würdest du für einen Gast aufkleben?"
+    },
+    {
+      "id": "s2",
+      "type": "karten",
+      "title": "Wörter für die Landkarte",
+      "minutes": 8,
+      "intro": "Mit diesen Ausdrücken beschreibt der Lesetext, wo etwas liegt, woran es fehlt und was woraus folgt. Überleg bei jeder Karte zuerst selbst, dann tippe sie an.",
+      "preview": ["c1-vp-014a", "px-048", "ap-017", "c1-vp-020", "c1-vp-035", "c1-ap-001", "ws-n-005", "nv-032"]
+    },
+    {
+      "id": "s3",
+      "type": "lesen",
+      "title": "Vom ewigen Eis zum Mangrovenwald",
+      "minutes": 15,
+      "text": "landschaften",
+      "intro": "Um zu zeigen, was er alles sehen will, liest Jonas den beiden einen Überblickstext aus seinem Geografie-Seminar vor. Meena hört genau zu, ob auch alles stimmt."
+    },
+    {
+      "id": "s4",
+      "type": "zuordnen",
+      "title": "Welche Landschaft ist das?",
+      "minutes": 3,
+      "lead": "Acht Landschaften, acht Beschreibungen. Was gehört zusammen?",
+      "pairs": [
+        ["Himalaya", "Hochgebirge im Norden, dessen Gletscher große Flüsse speisen"],
+        ["Wüste Thar", "sehr trockenes, im Sommer extrem heißes Gebiet in Rajasthan"],
+        ["Gangesebene", "fruchtbares, äußerst dicht besiedeltes Tiefland südlich des Himalaya"],
+        ["Hochland von Dekkan", "weites Plateau, das einen großen Teil Südindiens einnimmt"],
+        ["Westghats", "artenreiches Gebirge entlang der Westküste, Welterbe der UNESCO"],
+        ["Backwaters", "Netz aus Lagunen, Seen und Kanälen in Kerala"],
+        ["Nilgiri-Berge", "die „Blauen Berge“ im Westen Tamil Nadus, bekannt für Tee und kühle Luft"],
+        ["Sundarbans", "riesiger Mangrovenwald im Delta von Ganges und Brahmaputra"]
+      ]
+    },
+    {
+      "id": "s5",
+      "type": "grammatik",
+      "title": "Höher, am höchsten, der höchste Gipfel",
+      "minutes": 15,
+      "explanation": "Wer Landschaften beschreibt, vergleicht ständig: Ein Berg ist höher als ein anderer, ein Ort gilt als der regenreichste, eine Region ist so groß wie ein ganzes Land. Dafür brauchst du Komparativ und Superlativ, und zwar nicht nur hinter dem Verb, sondern auch vor dem Nomen. Dort bekommen beide zusätzlich eine Adjektivendung.\n\nGenauso wichtig ist die Frage, wo etwas liegt. Neben den Wechselpräpositionen (wo? mit Dativ, wohin? mit Akkusativ) gibt es feste Ortsangaben wie „an der Küste“ oder „im Gebirge“ und einige Präpositionen mit Genitiv, die vor allem in geschriebenen Texten vorkommen.",
+      "rules": [
+        { "rule": "Komparativ: Adjektiv + -er, Vergleich mit „als“. Gleichheit: so / genauso + Grundform + „wie“", "example": "Kerala ist grüner als Rajasthan. · Der Anamudi ist fast so hoch wie die Zugspitze." },
+        { "rule": "Superlativ hinter dem Verb: am + Adjektiv + -sten", "example": "Im Hochgebirge ist die Luft am dünnsten." },
+        { "rule": "Viele kurze Adjektive mit a, o, u bekommen einen Umlaut. Nach -d, -t, -s, -ß, -z steht im Superlativ meist -esten.", "example": "lang – länger – am längsten · kalt – kälter – am kältesten · heiß – heißer – am heißesten (aber: groß – größer – am größten)" },
+        { "rule": "Unregelmäßige Formen muss man lernen. Adjektive auf -el und -er verlieren im Komparativ das e.", "example": "gut – besser – am besten · viel – mehr – am meisten · gern – lieber – am liebsten · hoch – höher – am höchsten · nah – näher – am nächsten · dunkel – dunkler · teuer – teurer" },
+        { "rule": "Vor dem Nomen: Komparativ oder Superlativ + normale Adjektivendung", "example": "ein höherer Berg · der höchste Gipfel · in den trockensten Gebieten · mit einem schnelleren Zug" },
+        { "rule": "einer / eine / eines der + Superlativ im Genitiv Plural (immer -sten)", "example": "Mawsynram gilt als einer der regenreichsten Orte der Welt. · Die Gangesebene ist eine der fruchtbarsten Regionen Asiens." },
+        { "rule": "je + Komparativ (Nebensatz, Verb am Ende), desto + Komparativ + Verb", "example": "Je höher man steigt, desto kühler wird es." },
+        { "rule": "Wechselpräpositionen: wo? + Dativ, wohin? + Akkusativ. Feste Ortsangaben lernst du am besten als Ganzes.", "example": "Jonas fährt in die Berge. Munnar liegt in den Bergen. · an der Küste · am Meer · im Gebirge · in der Wüste · auf dem Plateau · am Fuß des Himalaya" },
+        { "rule": "Mit Genitiv: oberhalb, unterhalb, jenseits, inmitten. „entlang“ steht vor dem Nomen (Genitiv oder Dativ) oder dahinter (Akkusativ).", "example": "oberhalb der Baumgrenze · jenseits der Grenze · inmitten grüner Hügel · entlang der Küste = die Küste entlang" }
+      ],
+      "table": {
+        "caption": "Steigerung auf einen Blick",
+        "head": ["Grundform", "Komparativ", "Superlativ", "vor dem Nomen"],
+        "rows": [
+          ["hoch", "höher", "am höchsten", "ein hoher Berg, der höchste Gipfel"],
+          ["nah", "näher", "am nächsten", "die nächste Stadt"],
+          ["viel", "mehr", "am meisten", "der meiste Regen"],
+          ["groß", "größer", "am größten", "der größte Mangrovenwald"],
+          ["heiß", "heißer", "am heißesten", "der heißeste Monat"],
+          ["trocken", "trockener", "am trockensten", "das trockenste Gebiet"],
+          ["dunkel", "dunkler", "am dunkelsten", "die dunkelste Nacht"]
+        ]
+      },
+      "tip": "Nach dem Komparativ steht „als“, nach „so + Grundform“ steht „wie“. „Größer wie“ hört man im Alltag oft, in der Prüfung gilt es als Fehler. Und: „mehr“ und „weniger“ bekommen nie eine Endung (mehr Regen, mit weniger Gepäck).",
+      "lead": "Ergänze die passende Form des Adjektivs in Klammern, das Vergleichswort oder den Artikel.",
+      "items": [
+        { "text": "Kodaikanal liegt (hoch) {höher} {als} Munnar.", "explanation": "Komparativ von „hoch“ ist unregelmäßig: höher. Nach dem Komparativ steht „als“." },
+        { "text": "Der Anamudi in Kerala ist fast so hoch {wie} die Zugspitze.", "choices": ["wie", "als", "denn"], "explanation": "so + Grundform + wie. „als“ steht nur nach dem Komparativ." },
+        { "text": "In der Wüste Thar ist es im Mai und Juni am (heiß) {heißesten}.", "explanation": "Superlativ hinter dem Verb: am + -sten. Nach ß wird ein e eingeschoben: am heißesten." },
+        { "text": "Mit 8586 Metern ist der Kangchendzönga der (hoch) {höchste} Berg Indiens.", "explanation": "Superlativ vor dem Nomen: höchst- + Endung -e (Nominativ maskulin nach „der“)." },
+        { "text": "Die Gangesebene ist eine der am (dicht) {dichtesten} besiedelten Regionen der Erde.", "explanation": "Hier wird das Adverb gesteigert, das zu „besiedelt“ gehört: am dichtesten. Nach -t steht -esten." },
+        { "text": "Der Ganges zählt zu den (lang) {längsten} Flüssen Indiens.", "explanation": "lang bekommt einen Umlaut: längst-. zählen zu + Dativ Plural, nach „den“ lautet die Endung -en." },
+        { "text": "Je (hoch) {höher} man in die Nilgiri-Berge fährt, desto (kühl) {kühler} wird die Luft.", "explanation": "je + Komparativ …, desto + Komparativ. Im je-Satz steht das Verb am Ende, nach „desto + Komparativ“ folgt es sofort." },
+        { "source": "In Rajasthan regnet es wenig, in Kerala viel.", "text": "In Kerala regnet es deutlich {mehr|stärker} {als} in Rajasthan.", "explanation": "viel – mehr – am meisten. „mehr“ bleibt immer ohne Endung; nach dem Komparativ steht „als“." },
+        { "text": "Jonas möchte im Sommer in {die} Berge fahren; Munnar liegt in {den} Bergen der Westghats.", "explanation": "Wechselpräposition „in“: wohin? + Akkusativ (in die Berge), wo? + Dativ (in den Bergen)." }
+      ]
+    },
+    {
+      "id": "s6",
+      "type": "aussprache",
+      "title": "Wald, Vogel, Vase",
+      "minutes": 6,
+      "focus": "w, v und f",
+      "explanation": "Das deutsche w ist kein englisches „w“: Die Lippen werden nicht rund, sondern die oberen Zähne berühren die Unterlippe, und die Stimme klingt mit. Tamil und Malayalam haben an dieser Stelle nur einen einzigen, weicheren Laut, der zwischen beiden liegt. Deshalb klingt „Wald“ bei vielen Lernenden wie mit englischem „w“ gesprochen. Ein f kommt in beiden Sprachen nur in Lehnwörtern vor.\n\nDer Buchstabe v ist im Deutschen kein eigener Laut. In deutschen Wörtern spricht man ihn wie f (Vogel, viel, vor, Vater), in Fremdwörtern meist wie w (Vase, Vulkan, Variante, Niveau). „Wald“ und „fällt“, „Wein“ und „fein“ unterscheiden sich also nur durch die Stimme.",
+      "tip": "Für w: Leg die oberen Schneidezähne locker auf die Unterlippe und summe, bis die Lippe leicht kitzelt: wwww. Für f bleibt alles gleich, nur ohne Stimme: Es strömt bloß Luft. Zur Kontrolle legst du zwei Finger an den Kehlkopf. Bei w spürst du ein Vibrieren, bei f nicht.",
+      "items": [
+        { "text": "der Wein – fein", "note": "w mit Stimme, f ohne Stimme" },
+        { "text": "wir – vier", "note": "v in deutschen Wörtern wie f" },
+        { "text": "die Wälder – die Felder", "note": "w mit Stimme, f ohne Stimme" },
+        { "text": "der Vogel, viel, vor, der Vater", "note": "viermal v wie f" },
+        { "text": "die Vase, der Vulkan, die Variante, das Niveau", "note": "Fremdwörter: v wie w" },
+        { "text": "die Wüste, das Wasser, die Westghats, die Wolken", "note": "viermal stimmhaftes w, Lippen nicht runden" },
+        { "text": "Im Westen wachsen weite Wälder, im Flachland liegen fruchtbare Felder." },
+        { "text": "Vier Vögel fliegen vor dem Wind über den Fluss.", "note": "nur „Wind“ hat ein stimmhaftes w" },
+        { "text": "Viele Flüsse fließen von den verschneiten Bergen in die weite Ebene." },
+        { "text": "Wenn warme Winde wehen, wandern weiße Wolken westwärts.", "note": "Zungenbrecher: erst langsam, dann schneller" }
+      ]
+    },
+    {
+      "id": "s7",
+      "type": "hoeren",
+      "title": "Was muss raus?",
+      "minutes": 8,
+      "intro": "Jonas, Meena und Anjali sitzen um die Karte auf dem Flurboden. Aus sieben Zielen sollen drei werden. Alle drei reden schnell und fallen sich auch einmal ins Wort.",
+      "speakers": {
+        "J": { "name": "Jonas", "voice": "m" },
+        "M": { "name": "Meena", "voice": "f" },
+        "A": { "name": "Anjali", "voice": "f" }
+      },
+      "transcript": [
+        { "speaker": "J", "text": "So, jetzt mal ehrlich: Was muss raus? Ich hänge ja gewissermaßen an jedem einzelnen Zettel." },
+        { "speaker": "A", "text": "Die Wüste, würde ich sagen. Im Sommer ist es in Rajasthan drückend heiß, da hast du nichts davon. Heb dir die Thar lieber für den Winter auf." },
+        { "speaker": "J", "text": "Hm. Schade, aber gut, das leuchtet mir ein. Und der Himalaya? Da regnet es im Juli doch auch, oder?" },
+        { "speaker": "M", "text": "An den Südhängen schon, und zwar heftig. Aber Ladakh liegt hinter den höchsten Bergketten, da kommt vom Monsun kaum noch etwas an. Du fliegst nach Leh und bist auf einen Schlag auf 3500 Metern." },
+        { "speaker": "J", "text": "Auf einen Schlag? Das klingt eher ungesund." },
+        { "speaker": "M", "text": "Deshalb ruhst du dich die ersten zwei Tage aus, bevor du irgendwo hochsteigst. Das meine ich ernst." },
+        { "speaker": "A", "text": "Und danach kommst du zu uns in den Süden. Du landest in Kochi, fährst hinauf nach Munnar in die Westghats, wo die Teeplantagen bis an den Horizont reichen, und dann hinunter nach Alappuzha aufs Hausboot." },
+        { "speaker": "J", "text": "Bei Monsun? Du hast doch selbst gesagt, dass es an der Westküste in Strömen regnet." },
+        { "speaker": "A", "text": "Na ja, tut es auch. Aber grüner als im Juli wirst du Kerala nie sehen. Nimm halt einen Schirm mit." },
+        { "speaker": "M", "text": "Oder du fährst einfach über die Berge zu mir nach Tamil Nadu. Wir liegen im Sommer im Regenschatten der Westghats, bei uns fällt der meiste Regen erst ab Oktober. In Madurai scheint dann meistens die Sonne." },
+        { "speaker": "A", "text": "Bei vierzig Grad, das sagt sie natürlich nicht dazu." },
+        { "speaker": "M", "text": "Siebenunddreißig. Im Schnitt." },
+        { "speaker": "J", "text": "Also Ladakh, Kerala, Tamil Nadu. Drei Regionen statt sieben. Damit kann ich leben, glaube ich." },
+        { "speaker": "A", "text": "Siehst du, geht doch. Und welche von den beiden im Süden schöner ist, sagst du uns dann hinterher." },
+        { "speaker": "J", "text": "Ganz bestimmt nicht. Ich bin doch nicht lebensmüde." }
+      ],
+      "items": [
+        { "question": "Warum soll Jonas die Wüste Thar von seiner Liste streichen?", "options": ["Weil die Anreise nach Rajasthan zu lange dauert.", "Weil es dort im Sommer drückend heiß ist.", "Weil es dort im Sommer ununterbrochen regnet."], "answer": 1, "explanation": "„Im Sommer ist es in Rajasthan drückend heiß, da hast du nichts davon. Heb dir die Thar lieber für den Winter auf.“" },
+        { "question": "Weshalb eignet sich Ladakh auch im Juli als Reiseziel?", "options": ["Weil dort wegen der Höhe das ganze Jahr über Schnee liegt.", "Weil der Monsun dort erst im Oktober beginnt.", "Weil es hinter den höchsten Bergketten liegt und kaum Monsunregen abbekommt."], "answer": 2, "explanation": "„Aber Ladakh liegt hinter den höchsten Bergketten, da kommt vom Monsun kaum noch etwas an.“" },
+        { "question": "Meena rät Jonas, in Leh gleich am ersten Tag eine Bergtour zu machen.", "options": ["Richtig", "Falsch"], "answer": 1, "explanation": "„Deshalb ruhst du dich die ersten zwei Tage aus, bevor du irgendwo hochsteigst.“" },
+        { "question": "Was spricht nach Anjalis Meinung für Kerala im Juli?", "options": ["Die Landschaft ist dann so grün wie sonst nie.", "Es regnet dort im Juli kaum.", "Die Hausboote sind dann am billigsten."], "answer": 0, "explanation": "„Aber grüner als im Juli wirst du Kerala nie sehen.“ Dass es regnet, gibt sie zu: „Na ja, tut es auch.“" },
+        { "question": "Warum ist es in Tamil Nadu im Sommer trockener als in Kerala?", "options": ["Weil Tamil Nadu weiter nördlich liegt.", "Weil es im Regenschatten der Westghats liegt.", "Weil der Monsun Südindien im Sommer gar nicht erreicht."], "answer": 1, "explanation": "„Wir liegen im Sommer im Regenschatten der Westghats, bei uns fällt der meiste Regen erst ab Oktober.“" },
+        { "question": "Am Ende stehen noch drei der ursprünglich sieben Ziele auf dem Plan.", "options": ["Richtig", "Falsch"], "answer": 0, "explanation": "„Also Ladakh, Kerala, Tamil Nadu. Drei Regionen statt sieben.“" }
+      ]
+    },
+    {
+      "id": "s8",
+      "type": "luecken",
+      "title": "Wo liegt was?",
+      "minutes": 6,
+      "lead": "Ergänze in den ersten Sätzen die Adjektivendungen. Achte auf Kasus, Genus und darauf, ob ein Artikel davorsteht. In den anderen Sätzen fehlt eine Präposition.",
+      "items": [
+        { "text": "Im Norden grenzt Indien an ein gewaltig{es} Hochgebirge mit schneebedeckt{en} Gipfeln.", "explanation": "grenzen an + Akkusativ, neutrum nach „ein“: -es. mit + Dativ Plural ohne Artikel: -en." },
+        { "text": "An den steil{en} Hängen der Westghats wächst hervorragend{er} Tee.", "explanation": "Dativ Plural nach „den“: -en. Nominativ maskulin ohne Artikel: -er (der Tee)." },
+        { "text": "Die Backwaters sind ein weit verzweigt{es} Netz aus still{en} Kanälen und flach{en} Seen.", "explanation": "Nominativ neutrum nach „ein“: -es. aus + Dativ Plural ohne Artikel: -en." },
+        { "text": "Trotz groß{er} Hitze und gering{er} Niederschläge leben in der Wüste Thar erstaunlich viel{e} Menschen.", "explanation": "trotz + Genitiv ohne Artikel: feminin -er (der Hitze), Plural -er (der Niederschläge). Nominativ Plural ohne Artikel: -e." },
+        { "text": "Munnar liegt {in} den Bergen, Alappuzha {an} einem großen See und Leh {auf|in} einer Höhe von rund 3500 Metern.", "explanation": "Feste Ortsangaben: in den Bergen, an einem See (am Ufer), auf oder in einer Höhe von … Metern." },
+        { "text": "Die Westghats erstrecken sich {über} rund 1600 Kilometer, und zwar die ganze Westküste {entlang}.", "explanation": "sich erstrecken über + Akk. Steht „entlang“ hinter dem Nomen, verlangt es den Akkusativ: die Küste entlang." },
+        { "text": "Die Landwirtschaft ist {auf} den Monsun angewiesen, und in der Wüste mangelt es {an} sauberem Trinkwasser.", "explanation": "angewiesen auf + Akk.; es mangelt an + Dat." },
+        { "text": "Von Süden aus gesehen liegt Ladakh {jenseits} der höchsten Bergketten des Himalaya.", "choices": ["jenseits", "innerhalb", "anhand", "zufolge"], "explanation": "jenseits + Genitiv = auf der anderen Seite von. „innerhalb“ passt inhaltlich nicht, „anhand“ und „zufolge“ sind keine Ortsangaben." }
+      ]
+    },
+    {
+      "id": "s9",
+      "type": "story",
+      "title": "Tamil Nadu gegen Kerala",
+      "minutes": 3,
+      "text": "Eine Stunde später kleben nur noch drei Zettel auf der Karte. Die drei haben einen [[Kompromiss gefunden|nv-016]]: erst Ladakh, dann der Süden. Offen ist nur noch, wo Jonas die letzte Woche verbringt.\n\n„In Kerala natürlich“, sagt Anjali. „Wir haben die Backwaters, die Teeberge und die schöneren Strände. Außerdem können dich meine Eltern in Kochi [[unterbringen|px-111]].“\n\n„Die schöneren Strände?“ Meena zieht die Augenbrauen hoch. „Das lässt sich leicht [[widerlegen|ws-v-031]]. In Kanyakumari siehst du die Sonne morgens über dem Meer aufgehen und abends über dem Meer untergehen. Und Kodaikanal liegt höher als euer Munnar.“\n\n„Dafür steht der höchste Berg Südindiens bei uns“, sagt Anjali. „Der Anamudi. 2695 Meter.“\n\nJonas schaut von einer zur anderen. Eine [[Entscheidung für|np-020b]] den einen Bundesstaat wäre eine gegen den anderen, und er wohnt [[gewissermaßen|ws-k-026]] mit beiden unter einem Dach.\n\n„Ich teile die Woche“, sagt er schließlich. „Dreieinhalb Tage Kerala, dreieinhalb Tage Tamil Nadu.“\n\nCarla steigt mit einer Tasse Tee über den Indischen Ozean und schüttelt den Kopf. „Typisch Lehrer“, sagt sie. „Alle bekommen dieselbe Note.“",
+      "prompt": "Welche zwei Regionen deiner Heimat „streiten“ darum, welche schöner ist? Nenne für jede ein Argument mit Komparativ."
+    },
+    {
+      "id": "s10",
+      "type": "sprachbausteine",
+      "title": "Mit der Zahnradbahn in die Blauen Berge",
+      "minutes": 8,
+      "lead": "Meena schickt Jonas einen kurzen Text über die Nilgiri-Bergbahn, damit er weiß, was er in Tamil Nadu auf keinen Fall verpassen darf. Wähle für jede Lücke das passende Wort.",
+      "text": "Wer von der heißen Ebene Tamil Nadus in die Nilgiri-Berge möchte, kann den Bus nehmen. Viel schöner ist {1} die Fahrt mit der Nilgiri-Bergbahn, die seit 2005 {2} Welterbe der UNESCO zählt. Die Strecke wurde 1908 fertiggestellt und {3} sich über 46 Kilometer von Mettupalayam bis nach Udhagamandalam, das meist kurz Ooty {4} wird. Auf dem steilsten Abschnitt ist der Zug {5} eine Zahnstange angewiesen, {6} er die Steigung nicht bewältigen könnte.\n\nFür die Fahrt bergauf braucht er fast fünf Stunden, {7} er bergab deutlich schneller ist. {8} höher der Zug klettert, desto kühler wird die Luft, und an die Stelle von Palmen treten Teeplantagen und Eukalyptuswälder.\n\nDie Bahn ist so beliebt, dass die Plätze oft schon Wochen {9} Voraus ausgebucht sind. Wer keine Fahrkarte mehr bekommt, sollte sich {10} nicht allzu sehr ärgern: Auch die Straße bietet großartige Ausblicke.",
+      "gaps": [
+        { "options": ["jedoch", "sondern", "obwohl", "trotz"], "answer": 0, "explanation": "„jedoch“ ist ein Adverb und kann im Mittelfeld stehen. „sondern“ braucht eine Verneinung davor, „obwohl“ leitet einen Nebensatz ein, „trotz“ ist eine Präposition." },
+        { "options": ["im", "zum", "am", "beim"], "answer": 1, "explanation": "zählen zu + Dativ: zum Welterbe zählen." },
+        { "options": ["verläuft", "reicht", "erstreckt", "führt"], "answer": 2, "explanation": "Wegen „sich“ passt nur das reflexive Verb: sich erstrecken über + Akk. „verlaufen“, „reichen“ und „führen“ stehen hier ohne „sich“." },
+        { "options": ["geheißen", "gesagt", "gesprochen", "genannt"], "answer": 3, "explanation": "Passiv von „nennen“: Die Stadt wird Ooty genannt. „heißen“ bildet kein Passiv." },
+        { "options": ["auf", "an", "von", "für"], "answer": 0, "explanation": "angewiesen sein auf + Akk." },
+        { "options": ["mit der", "ohne die", "durch die", "für die"], "answer": 1, "explanation": "Relativsatz mit Präposition: ohne die Zahnstange könnte er die Steigung nicht bewältigen. Nur „ohne“ passt zur Verneinung im Konjunktiv II." },
+        { "options": ["indem", "sodass", "während", "falls"], "answer": 2, "explanation": "„während“ drückt hier einen Gegensatz aus: bergauf langsam, bergab schneller." },
+        { "options": ["Umso", "Desto", "So", "Je"], "answer": 3, "explanation": "je + Komparativ …, desto + Komparativ. Der Nebensatz beginnt immer mit „je“." },
+        { "options": ["im", "in", "zum", "vor"], "answer": 0, "explanation": "Feste Verbindung: im Voraus (= vorher)." },
+        { "options": ["daran", "darüber", "darauf", "dafür"], "answer": 1, "explanation": "sich ärgern über + Akk., hier als da-Wort: darüber." }
+      ]
+    },
+    {
+      "id": "s11",
+      "type": "alltag",
+      "title": "Vergleichen im Vorbeigehen",
+      "minutes": 4,
+      "text": "Vergleiche lassen sich überall üben, auch ohne Himalaya. Nimm dir für deinen nächsten Weg zur Uni, zur Arbeit oder zum Supermarkt drei kleine Aufgaben vor und sprich die Sätze leise mit.",
+      "points": [
+        "Vergleiche zwei Dinge, die du siehst: „Die Linde ist höher als das Haus daneben.“ „Die Straßenbahn ist heute genauso voll wie gestern.“",
+        "Such einen Superlativ in deiner Umgebung: das höchste Gebäude, die lauteste Kreuzung, der kürzeste Weg, die beste Bäckerei.",
+        "Beschreib genau, wo etwas liegt, und zwar mit mindestens zwei verschiedenen Präpositionen: „Der Kiosk steht zwischen der Haltestelle und dem Park, gegenüber der Apotheke.“"
+      ]
+    },
+    {
+      "id": "s12",
+      "type": "satzbau",
+      "title": "Sätze wie Landkarten",
+      "minutes": 5,
+      "lead": "Bau die Sätze zusammen. Achte darauf, wo das Verb steht und wo der Vergleich hingehört.",
+      "items": [
+        { "parts": ["Der Kangchendzönga", "ist", "mit 8586 Metern", "der höchste Berg", "Indiens."], "explanation": "Das Verb steht an Position 2. Das Genitivattribut „Indiens“ folgt direkt auf sein Nomen." },
+        { "parts": ["Je höher", "man", "in die Berge", "steigt,", "desto dünner", "wird", "die Luft."], "explanation": "Im je-Satz steht das Verb am Ende. Nach „desto + Komparativ“ folgt sofort das Verb, dann das Subjekt." },
+        { "parts": ["An der Westküste", "regnet", "es", "viel stärker", "als im Landesinneren."], "explanation": "Steht die Ortsangabe auf Position 1, folgt „es“ nach dem Verb. Der Vergleich mit „als“ steht am Satzende." },
+        { "parts": ["Die Backwaters", "liegen", "zwischen den Westghats", "und", "dem Arabischen Meer."], "explanation": "liegen (wo?) + zwischen + Dativ: zwischen den Westghats und dem Arabischen Meer." },
+        { "parts": ["Anjali", "legt", "den Bleistift", "auf die Karte,", "die", "auf dem Boden", "liegt."], "explanation": "legen (wohin?) + Akkusativ: auf die Karte. liegen (wo?) + Dativ: auf dem Boden. Im Relativsatz steht das Verb am Ende." }
+      ]
+    },
+    {
+      "id": "s13",
+      "type": "sprechen",
+      "title": "Das musst du gesehen haben",
+      "minutes": 6,
+      "task": "Jonas dreht sich zu dir um und fragt: „Und welche Landschaft darf ich auf keinen Fall verpassen?“ Stell ihm in etwa 90 Sekunden eine Landschaft vor, die du gut kennst.",
+      "points": [
+        "Wo liegt sie genau, und wie sieht es dort aus?",
+        "Vergleiche sie mit einer anderen Landschaft, zum Beispiel einer deutschen. Verwende mindestens drei Komparative oder Superlative.",
+        "Wann ist die beste Reisezeit, und warum?"
+      ],
+      "phrases": [
+        "Die Gegend liegt im Süden / an der Küste / am Fuß des …",
+        "Sie gilt als eine der schönsten Regionen …",
+        "Im Vergleich zu … ist es dort deutlich …",
+        "Je weiter man nach … fährt, desto …",
+        "Am schönsten ist es dort im …",
+        "Was mich jedes Mal wieder begeistert, ist …"
+      ],
+      "cards": ["c1-vp-014a", "c1-vp-049a", "vp-060", "ap-031", "ws-n-040"],
+      "seconds": 90
+    },
+    {
+      "id": "s14",
+      "type": "diktat",
+      "title": "Drei Sätze aus dem Reiseführer",
+      "minutes": 5,
+      "lead": "Hör genau hin: Wo klingt ein stimmhaftes w, wo ein f? Schreib die Sätze auf.",
+      "sentences": [
+        "Die Westghats erstrecken sich über viele hundert Kilometer entlang der Westküste.",
+        "Je höher man steigt, desto kühler und dünner wird die Luft.",
+        "Zwischen den Bergen und dem Meer liegt ein weit verzweigtes Netz aus Flüssen und Kanälen."
+      ]
+    },
+    {
+      "id": "s15",
+      "type": "schreiben",
+      "title": "Eine Reiseempfehlung für Carla",
+      "minutes": 25,
+      "kind": "Persönliche E-Mail mit einer Empfehlung",
+      "task": "Carla hat Feuer gefangen: Sie möchte im nächsten Jahr selbst nach Indien reisen, hat aber nur zwei Wochen Zeit. Sie bittet dich um Rat. Schreib ihr eine E-Mail und empfiehl ihr eine Region.",
+      "points": [
+        "Welche Region empfiehlst du, und was gibt es dort zu sehen?",
+        "Vergleiche sie mit einer anderen Region und begründe deine Wahl.",
+        "Nenne die beste Reisezeit und gib einen praktischen Tipp."
+      ],
+      "cards": ["np-020b", "c1-vp-049a", "ws-n-040", "ap-031", "vp-014"],
+      "words": 120,
+      "model": "Liebe Carla,\n\nwie schön, dass du nächstes Jahr selbst nach Indien fahren willst! Bei nur zwei Wochen rate ich dir zu einer Entscheidung für den Süden, denn die Wege sind dort kürzer als im Norden.\n\nAm meisten empfehle ich dir Tamil Nadu. Die Nilgiri-Berge gelten als eine der schönsten Gegenden des Landes: Oben ist es viel kühler als in der Ebene, und die Teeplantagen reichen bis an den Horizont. Von dort bist du in wenigen Stunden in Madurai, und in Kanyakumari, am südlichsten Punkt des Festlands, siehst du die Sonne über dem Meer auf- und untergehen. Von dieser Vielfalt auf engem Raum war bisher jeder Gast begeistert.\n\nDie beste Reisezeit hängt vom Monsun ab. Bei uns regnet es zwischen Oktober und Dezember am stärksten; am angenehmsten ist es im Januar und Februar. Nimm für die Berge unbedingt eine Jacke mit!\n\nSag Bescheid, wenn du Hilfe bei der Planung brauchst.\n\nLiebe Grüße\nMeena"
+    },
+    {
+      "id": "s16",
+      "type": "alltag",
+      "title": "Die Wetterkarte am Abend",
+      "minutes": 5,
+      "text": "Der Wetterbericht ist eine kleine Geografiestunde in zwei Minuten, voller Ortsangaben und Vergleiche. Schau dir heute oder morgen Abend die Wettervorhersage nach den Fernsehnachrichten an, im Fernsehen oder in einer Mediathek.",
+      "points": [
+        "Notiere drei Ortsangaben, die du hörst, zum Beispiel „im Norden“, „an den Küsten“, „in den Mittelgebirgen“, „entlang des Rheins“ oder „oberhalb von 800 Metern“.",
+        "Achte auf Vergleiche: Wo wird es am wärmsten, wo am kältesten? Wo ist es milder als gestern?",
+        "Sprich drei typische Wetterwörter nach und achte auf w und f: Wind, Wolken, Wetter, vereinzelt, Frost.",
+        "Formuliere zum Schluss einen eigenen Satz über das Wetter in deiner Heimatstadt: „In Madurai ist es heute viel wärmer als in Leipzig.“"
+      ]
+    }
+  ]
+}

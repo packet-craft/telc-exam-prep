@@ -1,0 +1,274 @@
+{
+  "id": "kueche",
+  "title": "Sambar trifft Kartoffelsalat",
+  "topic": "Rezepte und Gerichte aus Tamil Nadu, Kerala und Deutschland",
+  "description": "Die WG plant einen Kochabend: Meena kocht Sambar, Anjali macht Thoran, und Jonas ruft seine Oma an, weil er ihr Kartoffelsalat-Rezept braucht.",
+  "color": "peach",
+  "grammar": "Passiv und Passiversatz",
+  "minutes": 121,
+  "goals": [
+    "Ich kann ein Gericht und seine Zubereitung genau beschreiben.",
+    "Ich kann zwischen Passiv, „man“, „sich lassen“ und „sein + zu“ wechseln.",
+    "Ich kann ein Rezept in einer E-Mail verständlich erklären.",
+    "Ich spreche ü und ö deutlich anders als u und o."
+  ],
+  "steps": [
+    {
+      "id": "s1",
+      "type": "story",
+      "title": "Ein Topf für alle",
+      "minutes": 3,
+      "text": "Anfang November. Draußen wird es schon um fünf dunkel, und Meena spürt zum ersten Mal eine leise [[Sehnsucht nach|c1-np-015]] dem Essen ihrer Mutter. In der Mensa gibt es zum dritten Mal in dieser Woche Nudeln.\n\n„Ich habe einen [[Vorschlag für|np-021]] Samstag“, sagt sie in der WG-Küche. „Wir kochen zusammen. Jeder bringt ein Gericht von zu Hause mit.“\n\nJonas ist sofort dabei. „Dann rufe ich meine Oma an. Sie ist [[stolz auf|ap-032]] ihren Kartoffelsalat wie auf nichts sonst.“\n\nAnjali, die nach ihrem Seminar vorbeigekommen ist, lacht. „Kartoffelsalat neben Sambar? Das wird spannend. Ich mache Thoran, [[sofern|ws-k-014]] ich irgendwo in Leipzig Curryblätter finde.“\n\nCarla sucht schon nach einem großen Topf. Dabei [[stellt sich heraus|px-076]], dass die WG genau einen besitzt. „Ein Topf für alle“, sagt sie. „Dann müssen wir wohl nacheinander kochen.“\n\nMeena schreibt eine Einkaufsliste: Linsen, Tamarinde, Kokosnuss. Zum ersten Mal seit Wochen fühlt sich Leipzig ein bisschen nach Zuhause an.",
+      "prompt": "Welches Gericht würdest du zu so einem Abend mitbringen? Sag es dir einmal laut auf Deutsch."
+    },
+    {
+      "id": "s2",
+      "type": "karten",
+      "title": "Wörter für die Küche",
+      "minutes": 8,
+      "intro": "Diese Ausdrücke brauchst du gleich im Lesetext. Überleg bei jeder Karte zuerst selbst, dann tippe sie an.",
+      "preview": ["vp-062", "c1-vp-037", "c1-ap-018a", "ws-a-021", "px-077", "nv-058", "c1-vp-047", "nv-003"]
+    },
+    {
+      "id": "s3",
+      "type": "lesen",
+      "title": "Vom Bananenblatt",
+      "minutes": 15,
+      "text": "kueche",
+      "intro": "Meena hat für die WG aufgeschrieben, was die Küche ihrer Heimat ausmacht. Anjali hat den Teil über Kerala ergänzt."
+    },
+    {
+      "id": "s4",
+      "type": "zuordnen",
+      "title": "Was kommt auf den Tisch?",
+      "minutes": 3,
+      "lead": "Sieben Gerichte, sieben Beschreibungen. Was gehört zusammen?",
+      "pairs": [
+        ["Idli", "gedämpfte Küchlein aus einem Teig aus Reis und Urdbohnen"],
+        ["Sambar", "würziger Linseneintopf mit Gemüse und Tamarinde"],
+        ["Thoran", "kurz gegartes Gemüse mit geraspelter Kokosnuss"],
+        ["Payasam", "süßes Dessert aus Milch, das ein Festessen abschließt"],
+        ["Kartoffelsalat", "kalte Beilage, über deren Rezept in Deutschland gern gestritten wird"],
+        ["Abendbrot", "kalte Mahlzeit mit Brot, Käse und Wurst"],
+        ["Rouladen", "gerollte Rindfleischscheiben, gefüllt mit Speck, Zwiebeln und Gurke"]
+      ]
+    },
+    {
+      "id": "s5",
+      "type": "grammatik",
+      "title": "Passiv und seine Ersatzformen",
+      "minutes": 15,
+      "explanation": "In Rezepten, Anleitungen und Berichten ist nicht wichtig, wer etwas tut, sondern was geschieht. Dafür gibt es das Passiv und mehrere Formen, die es ersetzen können.\n\nAuf C1-Niveau solltest du zwischen diesen Formen wechseln können. Ein Text, in dem jeder Satz mit „wird … gemacht“ gebaut ist, klingt schnell eintönig.",
+      "rules": [
+        { "rule": "Vorgangspassiv: werden + Partizip II (Was geschieht?)", "example": "Das Gemüse wird nur kurz gegart. · Der Teig wurde über Nacht stehen gelassen." },
+        { "rule": "Perfekt: sein + Partizip II + worden", "example": "Das Rezept ist nie aufgeschrieben worden." },
+        { "rule": "Mit Modalverb: Modalverb + Partizip II + werden", "example": "Die Linsen müssen vorher eingeweicht werden." },
+        { "rule": "Zustandspassiv: sein + Partizip II (Was ist das Ergebnis?)", "example": "Der Tisch ist gedeckt. Die Kartoffeln sind schon geschält." },
+        { "rule": "Wer oder was? von + Dativ (Person), durch + Akkusativ (Mittel, Ursache)", "example": "Der Salat wurde von Oma Gerda zubereitet. · Der Teig wird durch die Gärung locker." },
+        { "rule": "Ersatz 1: man + Aktiv", "example": "Man gart das Gemüse nur kurz." },
+        { "rule": "Ersatz 2: sich lassen + Infinitiv (= kann … werden)", "example": "Kalte Kartoffeln lassen sich besser schneiden." },
+        { "rule": "Ersatz 3: sein + zu + Infinitiv (= muss oder kann … werden)", "example": "Die Senfkörner sind zuerst zu erhitzen." },
+        { "rule": "Ersatz 4: Adjektive auf -bar und -lich (= kann … werden)", "example": "Roggenbrot ist tagelang haltbar. Curryblätter sind im Asialaden erhältlich." }
+      ],
+      "table": {
+        "caption": "Dieselbe Aussage, drei Formen",
+        "head": ["Bedeutung", "Passiv mit Modalverb", "Ersatzform"],
+        "rows": [
+          ["Möglichkeit", "Der Salat kann am Vortag vorbereitet werden.", "Der Salat lässt sich am Vortag vorbereiten."],
+          ["Notwendigkeit", "Die Kartoffeln müssen geschält werden.", "Die Kartoffeln sind zu schälen."],
+          ["Verbot", "Der Teig darf nicht gekühlt werden.", "Der Teig ist nicht zu kühlen."],
+          ["Eigenschaft", "Das Brot kann lange gelagert werden.", "Das Brot ist lange haltbar."]
+        ]
+      },
+      "tip": "„sein + zu“ klingt nach Vorschrift (Die Hände sind zu waschen), „sich lassen“ klingt nach Möglichkeit (Das lässt sich machen).",
+      "lead": "Forme um oder ergänze. Über manchen Lücken steht der Satz, den du umformen sollst.",
+      "items": [
+        { "source": "Man schält die Kartoffeln, solange sie noch warm sind.", "text": "Die Kartoffeln {werden} {geschält}, solange sie noch warm sind.", "explanation": "Vorgangspassiv im Präsens: werden + Partizip II. Das Akkusativobjekt wird zum Subjekt." },
+        { "source": "Die Linsen muss man vorher einweichen.", "text": "Die Linsen {müssen} vorher {eingeweicht} {werden}.", "explanation": "Passiv mit Modalverb: Modalverb + Partizip II + werden. Das Modalverb richtet sich nach dem neuen Subjekt (Plural)." },
+        { "source": "Der Salat kann gut am Vortag vorbereitet werden.", "text": "Der Salat {lässt} {sich} gut am Vortag vorbereiten.", "explanation": "sich lassen + Infinitiv ersetzt das Passiv mit „können“." },
+        { "source": "Die Senfkörner müssen zuerst erhitzt werden.", "text": "Die Senfkörner {sind} zuerst {zu} erhitzen.", "explanation": "sein + zu + Infinitiv ersetzt das Passiv mit „müssen“." },
+        { "source": "Frische Curryblätter kann man kaum ersetzen.", "text": "Frische Curryblätter sind kaum {ersetzbar}.", "explanation": "Verbstamm + -bar: Etwas kann ersetzt werden." },
+        { "source": "Jemand hat den Tisch schon gedeckt.", "text": "Der Tisch {ist} schon {gedeckt}.", "explanation": "Zustandspassiv: sein + Partizip II nennt das Ergebnis einer Handlung." },
+        { "source": "Früher servierte man das Sadya nur zu Festen.", "text": "Früher {wurde} das Sadya nur zu Festen {serviert}.", "explanation": "Vorgangspassiv im Präteritum: wurde + Partizip II." },
+        { "source": "Man hat das Rezept von Generation zu Generation weitergegeben.", "text": "Das Rezept {ist} von Generation zu Generation weitergegeben {worden}.", "explanation": "Passiv im Perfekt: sein + Partizip II + worden (nicht „geworden“)." },
+        { "text": "Der Kartoffelsalat wurde {von} Oma Gerda zubereitet.", "choices": ["von", "durch", "mit"], "explanation": "Die handelnde Person steht im Passivsatz mit von + Dativ." }
+      ]
+    },
+    {
+      "id": "s6",
+      "type": "hoeren",
+      "title": "Anruf bei Oma Gerda",
+      "minutes": 8,
+      "intro": "Jonas ruft seine Großmutter in Pirna an. Sie spricht schnell und sehr bestimmt, wenn es um ihren Kartoffelsalat geht.",
+      "speakers": {
+        "J": { "name": "Jonas", "voice": "m" },
+        "O": { "name": "Oma Gerda", "voice": "f" }
+      },
+      "transcript": [
+        { "speaker": "J", "text": "Hallo Oma, hier ist Jonas. Hast du kurz Zeit? Ich brauche dein Rezept für Kartoffelsalat." },
+        { "speaker": "O", "text": "Na, das ist ja eine Überraschung! Für wen willst du denn kochen?" },
+        { "speaker": "J", "text": "Für meine WG. Wir machen am Samstag einen Kochabend, und Meena kocht etwas Südindisches." },
+        { "speaker": "O", "text": "Wie schön. Also pass auf: Du nimmst festkochende Kartoffeln, ein Kilo ungefähr. Die werden am besten schon am Vortag gekocht, und zwar in der Schale." },
+        { "speaker": "J", "text": "Am Vortag? Warum das denn?" },
+        { "speaker": "O", "text": "Weil sie sich kalt viel besser schneiden lassen. Warme Kartoffeln zerfallen dir, und dann hast du Brei statt Salat." },
+        { "speaker": "J", "text": "Okay. Und dann?" },
+        { "speaker": "O", "text": "Dann kommen Gewürzgurken dazu, ein säuerlicher Apfel, zwei hartgekochte Eier und eine Zwiebel, alles klein gewürfelt. Und ein Schuss Gurkenwasser, das ist mein Geheimnis." },
+        { "speaker": "J", "text": "Und Mayonnaise, oder?" },
+        { "speaker": "O", "text": "Ein paar Löffel, ja, aber nicht zu viel. Der Salat soll nicht darin schwimmen. Und ganz wichtig: Er muss mindestens zwei Stunden durchziehen. Vorher schmeckt er nach gar nichts." },
+        { "speaker": "J", "text": "Carla sagt, in Stuttgart macht man ihn mit Brühe und ganz ohne Mayonnaise." },
+        { "speaker": "O", "text": "Ja, ja, die Schwaben. Das kann man machen, aber dann ist es eben kein sächsischer Kartoffelsalat. Sag mal, isst deine Meena überhaupt Eier?" },
+        { "speaker": "J", "text": "Gute Frage. Ich glaube schon, aber ich frage lieber nach." },
+        { "speaker": "O", "text": "Tu das. Und bring mir etwas von dem indischen Essen mit, wenn du das nächste Mal kommst. Ich bin doch neugierig." },
+        { "speaker": "J", "text": "Versprochen. Danke, Oma!" }
+      ],
+      "items": [
+        { "question": "Warum ruft Jonas seine Großmutter an?", "options": ["Er braucht ihr Rezept für einen Kochabend in seiner WG.", "Er möchte sie zum Kochabend einladen.", "Er will wissen, wo man festkochende Kartoffeln bekommt."], "answer": 0, "explanation": "„Ich brauche dein Rezept für Kartoffelsalat.“ – „Für meine WG. Wir machen am Samstag einen Kochabend.“" },
+        { "question": "Warum sollen die Kartoffeln schon am Vortag gekocht werden?", "options": ["Weil der Salat zwei Tage durchziehen muss.", "Weil sie sich kalt besser schneiden lassen.", "Weil sie dann süßer schmecken."], "answer": 1, "explanation": "„Weil sie sich kalt viel besser schneiden lassen. Warme Kartoffeln zerfallen dir.“" },
+        { "question": "Was nennt die Großmutter ihr „Geheimnis“?", "options": ["einen säuerlichen Apfel", "besonders viel Mayonnaise", "einen Schuss Gurkenwasser"], "answer": 2, "explanation": "„Und ein Schuss Gurkenwasser, das ist mein Geheimnis.“" },
+        { "question": "Der Salat kann sofort nach der Zubereitung serviert werden.", "options": ["Richtig", "Falsch"], "answer": 1, "explanation": "„Er muss mindestens zwei Stunden durchziehen. Vorher schmeckt er nach gar nichts.“" },
+        { "question": "Wie reagiert sie auf die Variante mit Brühe?", "options": ["Sie lässt sie gelten, hält sie aber nicht für sächsischen Kartoffelsalat.", "Sie findet sie ungenießbar.", "Sie will sie beim nächsten Mal selbst ausprobieren."], "answer": 0, "explanation": "„Das kann man machen, aber dann ist es eben kein sächsischer Kartoffelsalat.“" },
+        { "question": "Worum bittet sie Jonas am Ende?", "options": ["Er soll Meena zu ihr mitbringen.", "Er soll ihr das Rezept für Sambar schicken.", "Er soll ihr etwas von dem indischen Essen mitbringen."], "answer": 2, "explanation": "„Und bring mir etwas von dem indischen Essen mit, wenn du das nächste Mal kommst.“" }
+      ]
+    },
+    {
+      "id": "s7",
+      "type": "aussprache",
+      "title": "Küche oder Kuchen?",
+      "minutes": 6,
+      "focus": "ü und u, ö und o",
+      "explanation": "Die Laute ü und ö gibt es weder im Tamil noch im Malayalam. Deshalb klingen sie bei vielen Lernenden wie u und o, oder wie i und e. Im Deutschen entscheidet der Unterschied aber über die Bedeutung: In der Küche steht ein Kuchen, nicht umgekehrt.",
+      "tip": "Für ü: Sag ein langes „i“ und forme dabei die Lippen rund wie beim „u“. Die Zunge bleibt, wo sie ist. Für ö: Sag „e“ und runde die Lippen wie beim „o“.",
+      "items": [
+        { "text": "die Küche – der Kuchen", "note": "kurzes ü, langes u" },
+        { "text": "das Gemüse – das Mus", "note": "langes ü, langes u" },
+        { "text": "die Brötchen – das Brot", "note": "langes ö, langes o" },
+        { "text": "die Köchin – der Koch", "note": "kurzes ö, kurzes o" },
+        { "text": "fünf Löffel Öl", "note": "kurzes ü, kurzes ö, langes ö" },
+        { "text": "Gewürze, Kürbis, Gurke", "note": "zweimal ü, dann u" },
+        { "text": "Die Köchin würzt das Gemüse für fünf Gäste." },
+        { "text": "Zwölf süße Brötchen zum Frühstück, bitte." },
+        { "text": "Der Koch kocht in der Küche köstliche Kuchen.", "note": "Zungenbrecher: erst langsam, dann schneller" }
+      ]
+    },
+    {
+      "id": "s8",
+      "type": "story",
+      "title": "Mayonnaise oder Brühe?",
+      "minutes": 3,
+      "text": "Samstagabend. Der eine große Topf ist seit drei Stunden im Einsatz, und in der Küche riecht es nach Curryblättern, gerösteten Senfkörnern und Gewürzgurken zugleich.\n\nCarla probiert den Kartoffelsalat und verzieht das Gesicht. „Mit Mayonnaise? Bei uns in Stuttgart wird er mit Brühe gemacht. Alles andere [[kommt|nv-003]] für mich eigentlich nicht in Frage.“\n\nJonas [[weist|ws-v-039]] die Kritik sofort zurück. „Das ist das Rezept meiner Oma. Sie hat mir gesagt, ich soll es genau [[befolgen|px-005]].“\n\n„Bei Sambar ist es ähnlich“, sagt Meena. „Jede Familie [[legt Wert auf|nv-058]] ihre eigene Mischung. [[Es kommt|c1-vp-047]] vor allem auf die Tamarinde an: zu viel, und alles schmeckt sauer.“\n\nAnjali stellt den Thoran auf den Tisch. Sie hat tatsächlich Curryblätter gefunden, in einem kleinen Laden hinter dem Hauptbahnhof.\n\nEine Stunde später [[gehört|vp-044]] der Kartoffelsalat zu den ersten Dingen, die leer sind. Carla nimmt sich den letzten Löffel. „Na gut“, sagt sie. „Aber nur, weil ein Apfel drin ist.“",
+      "prompt": "Über welches Gericht wird in deiner Familie gestritten, und worum geht es dabei?"
+    },
+    {
+      "id": "s9",
+      "type": "luecken",
+      "title": "Zutaten und Endungen",
+      "minutes": 6,
+      "lead": "In Zutatenlisten stehen Adjektive oft ohne Artikel. Dann trägt das Adjektiv die Endung des Artikels. In den anderen Sätzen fehlt eine Präposition.",
+      "items": [
+        { "text": "Für den Teig braucht man gemahlen{en} Reis, weiß{e} Linsen und etwas lauwarm{es} Wasser.", "explanation": "Ohne Artikel im Akkusativ: maskulin -en (den Reis), Plural -e (die Linsen), neutrum -es (das Wasser)." },
+        { "text": "Der Salat schmeckt am besten mit frisch{em} Schnittlauch und hartgekocht{en} Eiern.", "explanation": "mit + Dativ, ohne Artikel: maskulin -em (dem Schnittlauch), Plural -en (den Eiern)." },
+        { "text": "Trotz groß{er} Schärfe ist die Küche von Chettinad sehr beliebt.", "explanation": "trotz + Genitiv, feminin ohne Artikel: -er (der Schärfe)." },
+        { "text": "Statt frisch{er} Kokosnuss kommen auch ungesüßt{e} Kokosraspel in Frage.", "explanation": "statt + Genitiv feminin: -er. Nominativ Plural ohne Artikel: -e." },
+        { "text": "Oma Gerda legt großen Wert {auf} festkochende Kartoffeln und ist stolz {auf} ihr Rezept.", "explanation": "Wert legen auf + Akk.; stolz auf + Akk." },
+        { "text": "Das Sadya setzt sich {aus} mehr als zwanzig Speisen zusammen und endet {mit} einem süßen Dessert.", "explanation": "sich zusammensetzen aus + Dat.; enden mit + Dat." },
+        { "text": "Kerala ist reich {an} Kokospalmen, und Sachsen ist bekannt {für} seinen Kartoffelsalat.", "explanation": "reich an + Dat.; bekannt für + Akk." },
+        { "text": "Beim Kochen kommt es {auf} die Garzeit an: {Davon} hängt ab, ob das Gemüse bissfest bleibt.", "explanation": "es kommt an auf + Akk.; abhängen von + Dat., hier als da-Wort: davon." }
+      ]
+    },
+    {
+      "id": "s10",
+      "type": "sprachbausteine",
+      "title": "Abendbrot",
+      "minutes": 8,
+      "lead": "Jonas hat für Meena und Anjali einen kurzen Text über das deutsche Abendbrot herausgesucht. Wähle für jede Lücke das passende Wort.",
+      "text": "Wer zum ersten Mal bei einer deutschen Familie zu Abend isst, ist oft überrascht: Statt einer warmen Mahlzeit {1} Brot, Butter, Käse und Wurst auf dem Tisch. Das „Abendbrot“ hat eine lange Tradition, {2} bis ins 19. Jahrhundert zurückreicht. Damals aß man mittags warm, {3} körperlich schwer gearbeitet wurde, und abends genügte etwas Kaltes.\n\nBrot spielt in Deutschland {4} eine besondere Rolle: Mehr als 3000 Brotsorten sind offiziell registriert, und die deutsche Brotkultur gehört seit 2014 {5} immateriellen Kulturerbe des Landes. {6} weichem Weißbrot ist ein Roggenbrot mit Sauerteig tagelang haltbar.\n\nInzwischen ändern sich die Gewohnheiten. Viele Berufstätige essen mittags nur eine Kleinigkeit und kochen {7} abends warm. {8} bleibt das Abendbrot beliebt, nicht zuletzt, weil es schnell {9} ist und sich jeder nehmen kann, {10} er Lust hat.",
+      "gaps": [
+        { "options": ["stehen", "stellen", "setzen", "legen"], "answer": 0, "explanation": "Etwas steht auf dem Tisch (Zustand, wo?). „stellen“, „setzen“ und „legen“ beschreiben eine Handlung und brauchen ein Akkusativobjekt." },
+        { "options": ["die", "der", "deren", "das"], "answer": 0, "explanation": "Relativpronomen im Nominativ feminin: die Tradition, die … zurückreicht." },
+        { "options": ["weil", "denn", "deshalb", "wegen"], "answer": 0, "explanation": "Das Verb steht am Ende (gearbeitet wurde), also ein Nebensatz mit „weil“. Nach „denn“ stünde das Verb an Position 2." },
+        { "options": ["ohnehin", "dennoch", "hingegen", "allenfalls"], "answer": 0, "explanation": "ohnehin = sowieso. Die anderen Wörter drücken einen Gegensatz oder eine Einschränkung aus, die hier nicht passt." },
+        { "options": ["zum", "im", "am", "beim"], "answer": 0, "explanation": "gehören zu + Dativ: zum immateriellen Kulturerbe." },
+        { "options": ["Im Gegensatz zu", "Im Gegenteil", "Dagegen", "Hingegen"], "answer": 0, "explanation": "Nur „im Gegensatz zu“ kann vor einer Nominalgruppe im Dativ stehen. Die anderen drei sind Adverbien und leiten keinen Dativ ein." },
+        { "options": ["dafür", "dabei", "davon", "damit"], "answer": 0, "explanation": "dafür = als Ausgleich: mittags wenig, dafür abends warm." },
+        { "options": ["Dennoch", "Folglich", "Sonst", "Demnach"], "answer": 0, "explanation": "Gegensatz zum vorherigen Satz: Die Gewohnheiten ändern sich, dennoch bleibt das Abendbrot beliebt." },
+        { "options": ["zubereitet", "zubereiten", "zuzubereiten", "zubereitend"], "answer": 0, "explanation": "Zustandspassiv: sein + Partizip II. „Es ist schnell zubereitet.“" },
+        { "options": ["worauf", "wozu", "woran", "wofür"], "answer": 0, "explanation": "Lust haben auf + Akk., als Relativwort: worauf." }
+      ]
+    },
+    {
+      "id": "s11",
+      "type": "satzbau",
+      "title": "Rezeptsätze bauen",
+      "minutes": 5,
+      "lead": "Im Deutschen steht das konjugierte Verb an Position 2, der Rest des Prädikats ganz am Ende. Bau die Sätze zusammen.",
+      "items": [
+        { "parts": ["Die Kartoffeln", "werden", "am Vortag", "in der Schale", "gekocht."], "explanation": "werden an Position 2, das Partizip am Satzende. Die Zeitangabe steht vor der Angabe der Art und Weise." },
+        { "parts": ["Zum Schluss", "wird", "die geraspelte Kokosnuss", "untergemischt."], "explanation": "Steht eine Angabe auf Position 1, folgt das Subjekt erst nach dem Verb." },
+        { "parts": ["Die Linsen", "müssen", "über Nacht", "eingeweicht", "werden."], "explanation": "Passiv mit Modalverb: Modalverb auf Position 2, am Ende Partizip II + werden." },
+        { "parts": ["Kalte Kartoffeln", "lassen sich", "viel besser", "schneiden", "als warme."], "explanation": "sich lassen + Infinitiv. Der Vergleich mit „als“ steht im Nachfeld, also hinter dem Infinitiv." },
+        { "parts": ["Als", "die Gäste", "kamen,", "war", "der Tisch", "schon", "gedeckt."], "explanation": "Im Nebensatz steht das Verb am Ende. Danach beginnt der Hauptsatz mit dem Verb: war … gedeckt (Zustandspassiv)." }
+      ]
+    },
+    {
+      "id": "s12",
+      "type": "sprechen",
+      "title": "Mein Gericht in 90 Sekunden",
+      "minutes": 6,
+      "task": "Du sitzt mit am Tisch, und Carla fragt dich: „Und was kocht man bei dir zu Hause?“ Stell in etwa 90 Sekunden ein Gericht vor, das du gut kennst.",
+      "points": [
+        "Woraus besteht das Gericht, und woher kommt es?",
+        "Wie wird es zubereitet? Verwende mindestens drei Passivsätze oder Ersatzformen.",
+        "Wann und mit wem isst man es?"
+      ],
+      "phrases": [
+        "Das Gericht stammt aus …",
+        "Die wichtigste Zutat ist …",
+        "Zuerst wird … geschnitten, danach …",
+        "Das lässt sich gut vorbereiten.",
+        "Gegessen wird es vor allem zu …",
+        "Ohne … schmeckt es nur halb so gut."
+      ],
+      "cards": ["c1-vp-037", "vp-062", "ws-a-021", "px-077", "nv-058"],
+      "seconds": 90
+    },
+    {
+      "id": "s13",
+      "type": "diktat",
+      "title": "Drei Sätze aus dem Kochbuch",
+      "minutes": 5,
+      "sentences": [
+        "Für den Kartoffelsalat werden festkochende Kartoffeln verwendet.",
+        "Das Gemüse soll nur wenige Minuten gegart werden, damit es bissfest bleibt.",
+        "Ohne frisch geraspelte Kokosnuss schmeckt das Gericht nur halb so gut."
+      ]
+    },
+    {
+      "id": "s14",
+      "type": "schreiben",
+      "title": "Ein Rezept für Oma Gerda",
+      "minutes": 25,
+      "kind": "Persönliche E-Mail in der Sie-Form",
+      "task": "Jonas hat seiner Großmutter vom Kochabend erzählt. Jetzt möchte Frau Brandt selbst etwas Indisches ausprobieren und bittet um ein Rezept. Schreib ihr eine E-Mail.",
+      "points": [
+        "Bedank dich für ihr Rezept und sag, wie der Salat angekommen ist.",
+        "Stell ein Gericht vor und erkläre die Zubereitung Schritt für Schritt.",
+        "Gib einen Tipp, wo sie die Zutaten bekommt oder wie sie sie ersetzen kann."
+      ],
+      "cards": ["c1-vp-037", "px-077", "c1-vp-047", "nv-003", "ws-a-021"],
+      "words": 120,
+      "model": "Liebe Frau Brandt,\n\nvielen Dank noch einmal für Ihr Rezept. Ihr Kartoffelsalat war am Samstag als Erstes leer, sogar Carla hat sich nachgenommen. Wie versprochen schicke ich Ihnen ein Rezept für Thoran, ein Gemüsegericht aus Kerala.\n\nDas Gericht setzt sich aus wenigen Zutaten zusammen: fein geschnittenem Weißkohl, Kokosraspeln, Senfkörnern, einer Zwiebel und etwas Kurkuma. Zuerst wird Kokosöl in einer Pfanne erhitzt. Dann gibt man die Senfkörner hinein und wartet, bis sie aufspringen. Anschließend werden die Zwiebel und der Kohl hinzugefügt und nur wenige Minuten gegart. Dabei kommt es auf die Garzeit an: Das Gemüse soll bissfest bleiben. Zum Schluss wird die Kokosnuss untergemischt.\n\nFrische Curryblätter sind für den Geschmack eigentlich unerlässlich; sie sind in jedem Asialaden erhältlich. Statt frischer Kokosnuss kommen auch ungesüßte Kokosraspel in Frage.\n\nIch würde mich freuen, wenn Sie das Rezept ausprobieren.\n\nHerzliche Grüße\nMeena"
+    },
+    {
+      "id": "s15",
+      "type": "alltag",
+      "title": "Passiv im Supermarkt",
+      "minutes": 5,
+      "text": "Auf fast jeder Verpackung steht Passiv oder eine Ersatzform. Nimm beim nächsten Einkauf drei Produkte in die Hand und lies die Hinweise zur Zubereitung und Lagerung.",
+      "points": [
+        "Such nach Sätzen wie „Kühl und trocken lagern“, „Nach dem Öffnen im Kühlschrank aufzubewahren“ oder „Kann Spuren von Nüssen enthalten“.",
+        "Forme zwei davon im Kopf um: „Das Produkt ist kühl zu lagern“ → „Das Produkt muss kühl gelagert werden.“",
+        "Wenn du heute kochst: Sag bei drei Handgriffen laut, was gerade geschieht. „Die Zwiebel wird geschnitten.“"
+      ]
+    }
+  ]
+}

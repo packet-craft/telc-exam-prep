@@ -1,0 +1,279 @@
+{
+  "id": "patriarchat",
+  "title": "Wem gehört die Zukunft?",
+  "topic": "Patriarchat in Indien und der Welt",
+  "description": "Zum Semesterende setzt Carla Meena und Anjali auf ein Podium über Geschlechterrollen. Oma Gerda meldet sich aus dem Publikum, und danach blickt die WG auf ihr Jahr zurück.",
+  "color": "lavender",
+  "grammar": "Argumentieren: Konnektoren und ihre Präpositionen",
+  "minutes": 121,
+  "goals": [
+    "Ich kann über Geschlechterrollen in Indien und Deutschland differenziert sprechen, ohne zu vereinfachen.",
+    "Ich kann Gründe, Gegengründe, Folgen und Gegensätze mit Nebensatz, Adverb oder Präposition ausdrücken.",
+    "Ich kann in einer Stellungnahme eine These vertreten und höflich widersprechen.",
+    "Ich betone beim Argumentieren das wichtigste Wort und setze Pausen vor „aber“, „sondern“ und „dennoch“."
+  ],
+  "steps": [
+    {
+      "id": "s1",
+      "type": "story",
+      "title": "Zwei Plätze auf dem Podium",
+      "minutes": 3,
+      "text": "Ende Juli. Die letzte Klausur ist geschrieben, und auf dem Küchentisch der WG liegen zum ersten Mal seit Wochen keine Karteikarten. Dafür liegt dort ein Plakat: „Wem gehört die Zukunft? Geschlechterrollen im Vergleich“.\n\n„Donnerstag, 18 Uhr, Hörsaal 3“, sagt Carla. „Und ihr zwei sitzt auf dem Podium.“\n\nMeena verschluckt sich fast an ihrem Tee. „Wir? Ich bin doch nicht [[qualifiziert für|ap-020]] eine Podiumsdiskussion. Ich studiere Psychologie, nicht Soziologie.“\n\n„Eben“, sagt Carla. „Ich will niemanden, der Zahlen vorliest. Ich will zwei Leute, die genau hinschauen. Die [[Zuständigkeit für|np-023]] die Statistik übernehme ich.“\n\nAnjali zeichnet schon ein Podium auf die Rückseite des Plakats. „Ich [[rechne mit|vp-054]] genau einer Frage: Ist es in Indien nicht viel schlimmer? Und darauf gibt es keine kurze Antwort. Das Thema ist [[vielschichtig|ws-a-023]].“\n\n„Dann sagt ihr genau das“, meint Jonas. „Übrigens kommt Oma Gerda. Sie hat gesagt, zu dem Thema habe sie auch etwas beizutragen.“\n\nMeena seufzt und holt sich einen Stift. Wenn Oma Gerda im Publikum sitzt, sollte man [[sich Mühe geben|c1-nv-046]].",
+      "prompt": "Stell dir vor, du säßest auf diesem Podium. Mit welcher Frage aus dem Publikum würdest du rechnen?"
+    },
+    {
+      "id": "s2",
+      "type": "karten",
+      "title": "Wörter zum Argumentieren",
+      "minutes": 8,
+      "intro": "Mit diesen Ausdrücken wägt der Lesetext ab und begründet. Überleg bei jeder Karte zuerst selbst, dann tippe sie an.",
+      "preview": ["ws-n-015", "ws-v-013", "ws-a-020", "ws-a-023", "c1-vp-005", "c1-vp-033", "ws-v-033", "ws-k-017"]
+    },
+    {
+      "id": "s3",
+      "type": "lesen",
+      "title": "Wer hat das Sagen?",
+      "minutes": 15,
+      "text": "patriarchat",
+      "intro": "Zur Vorbereitung schickt Carla allen, die auf dem Podium sitzen, einen kurzen Essay. Er zeigt, warum einfache Vergleiche zwischen Ländern nicht weiterhelfen."
+    },
+    {
+      "id": "s4",
+      "type": "zuordnen",
+      "title": "Begriffe für die Diskussion",
+      "minutes": 3,
+      "lead": "Acht Begriffe, die auf dem Podium fallen werden. Welche Erklärung gehört dazu?",
+      "pairs": [
+        ["die Mitgift", "Geld oder Güter, die die Familie der Braut bei der Heirat übergibt"],
+        ["die Sorgearbeit", "Kinder betreuen, Angehörige pflegen, den Haushalt führen"],
+        ["die Lohnlücke", "Abstand zwischen dem durchschnittlichen Verdienst von Frauen und Männern"],
+        ["matrilinear", "Name und Besitz werden über die Mutter weitergegeben"],
+        ["die Teilzeit", "Arbeit mit weniger Wochenstunden als bei einer vollen Stelle"],
+        ["das Erbrecht", "Regeln dafür, wer nach einem Todesfall den Besitz bekommt"],
+        ["die Selbsthilfegruppe", "Menschen in ähnlicher Lage schließen sich zusammen und unterstützen einander"],
+        ["das Wahlrecht", "die Befugnis, bei politischen Abstimmungen die eigene Stimme abzugeben"]
+      ]
+    },
+    {
+      "id": "s5",
+      "type": "grammatik",
+      "title": "Ein Gedanke, drei Bauweisen",
+      "minutes": 15,
+      "explanation": "Wer argumentiert, verbindet Aussagen: Er nennt einen Grund, räumt einen Gegengrund ein, zieht eine Folge oder stellt zwei Dinge gegenüber. Im Deutschen lässt sich fast jede dieser Beziehungen auf drei Arten bauen: mit einem Nebensatz (obwohl), mit einem Adverb im Hauptsatz (trotzdem) oder mit einer Präposition und einem Nomen (trotz).\n\nDie Bedeutung bleibt gleich, aber die Wortstellung ändert sich jedes Mal. Der Nebensatz klingt erzählend, das Adverb setzt einen deutlichen Punkt zwischen zwei Aussagen, und die Präposition mit Nomen ist typisch für geschriebene, sachliche Texte. Auf C1-Niveau solltest du zwischen allen drei Bauweisen wechseln können.",
+      "rules": [
+        { "rule": "Subjunktion (weil, da, obwohl, sodass, während, falls, damit): Nebensatz, das konjugierte Verb steht am Ende.", "example": "Viele Frauen arbeiten in Teilzeit, weil sie den größten Teil der Sorgearbeit übernehmen." },
+        { "rule": "Konjunktion „denn“: steht zwischen zwei Hauptsätzen auf Position 0, danach normale Wortstellung mit dem Verb auf Position 2.", "example": "Ein Gesetz allein genügt nicht, denn es wirkt nur, wenn es durchgesetzt wird." },
+        { "rule": "Konjunktionaladverb (trotzdem, dennoch, folglich, infolgedessen, dagegen, hingegen): steht im Hauptsatz auf Position 1 oder im Mittelfeld; das Verb bleibt auf Position 2.", "example": "Die Mitgift ist verboten. Trotzdem wird sie vielerorts erwartet. · Sie wird trotzdem vielerorts erwartet." },
+        { "rule": "Präposition + Nomen: wegen, aufgrund, trotz, ungeachtet und infolge stehen mit dem Genitiv. Aus dem Verb des Nebensatzes wird ein Nomen.", "example": "Obwohl die Mitgift verboten ist, … → Trotz des Verbots der Mitgift … · Weil Krippenplätze fehlen, … → Wegen fehlender Krippenplätze …" },
+        { "rule": "Folge: „sodass“ leitet einen Nebensatz ein, der immer hinter dem Hauptsatz steht. „Folglich“ und „infolgedessen“ sind Adverbien, „infolge“ ist eine Präposition mit Genitiv.", "example": "Viele Mütter arbeiten in Teilzeit, sodass ihre Rente niedriger ausfällt. · Infolge der Teilzeitarbeit fällt ihre Rente niedriger aus." },
+        { "rule": "Gegensatz: während, wohingegen (Nebensatz) · dagegen, hingegen (Adverb) · im Gegensatz zu + Dativ.", "example": "Während in der DDR die meisten Frauen berufstätig waren, blieben in der Bundesrepublik viele zu Hause. · Im Gegensatz zur Bundesrepublik gab es in der DDR fast überall Krippenplätze." },
+        { "rule": "Bedingung: falls, sofern (Nebensatz) · bei + Dativ, im Falle + Genitiv.", "example": "Falls jemand gegen das Gesetz verstößt, droht eine Strafe. · Bei einem Verstoß droht eine Strafe. · Im Falle eines Verstoßes droht eine Strafe." },
+        { "rule": "Zweck: „damit“ bei verschiedenen Subjekten, „um … zu“ bei gleichem Subjekt · zu + Dativ; „zwecks“ + Genitiv nur in der Amtssprache.", "example": "Die Frauen schließen sich zusammen, um unabhängiger zu werden. · Zur Förderung von Frauen wurden Sitze in den Gemeinderäten reserviert." }
+      ],
+      "table": {
+        "caption": "Dieselbe Beziehung, drei Wortarten",
+        "head": ["Bedeutung", "Nebensatz", "Adverb", "Präposition"],
+        "rows": [
+          ["Grund", "weil, da, zumal", "nämlich (Konjunktion: denn)", "wegen, aufgrund + Gen."],
+          ["Gegengrund", "obwohl, obgleich", "trotzdem, dennoch, gleichwohl", "trotz, ungeachtet + Gen."],
+          ["Folge", "sodass", "folglich, infolgedessen, deshalb", "infolge + Gen."],
+          ["Gegensatz", "während, wohingegen", "dagegen, hingegen", "im Gegensatz zu + Dat."],
+          ["Bedingung", "falls, sofern, wenn", "sonst, andernfalls", "bei + Dat., im Falle + Gen."],
+          ["Zweck", "damit, um … zu", "dafür, dazu", "zu + Dat., zwecks + Gen."]
+        ]
+      },
+      "tip": "Schau immer zuerst auf das Verb. Steht es am Satzende, brauchst du eine Subjunktion (obwohl). Steht es direkt hinter der Lücke, brauchst du ein Adverb (trotzdem). Folgt ein Nomen im Genitiv, brauchst du eine Präposition (trotz).",
+      "lead": "Forme um oder wähle aus. Achte darauf, wo das Verb steht und ob ein Nomen folgt.",
+      "items": [
+        { "source": "Die Mitgift ist seit 1961 gesetzlich verboten. Trotzdem wird sie vielerorts erwartet.", "text": "{Trotz|Ungeachtet} des gesetzlich{en} Verbots wird die Mitgift vielerorts erwartet.", "explanation": "Vor einem Nomen steht die Präposition trotz + Genitiv. Nach „des“ endet das Adjektiv auf -en." },
+        { "source": "Viele Frauen arbeiten in Teilzeit, weil Betreuungsplätze fehlen.", "text": "{Wegen|Aufgrund} fehlend{er} Betreuungsplätze arbeiten viele Frauen in Teilzeit.", "explanation": "Grund als Präposition: wegen oder aufgrund + Genitiv. Genitiv Plural ohne Artikel: Das Partizip bekommt die Endung -er." },
+        { "text": "Gesetze allein reichen nicht aus, {denn} sie wirken nur, wenn sie durchgesetzt werden.", "choices": ["denn", "weil", "wegen", "deshalb"], "explanation": "Nach der Lücke folgt ein Hauptsatz mit dem Verb auf Position 2 (sie wirken), also „denn“. Nach „weil“ stünde das Verb am Ende, nach „deshalb“ direkt hinter dem Adverb." },
+        { "text": "Töchter erben heute nach dem Gesetz genauso wie Söhne; {dennoch} verzichten manche Frauen zugunsten ihrer Brüder auf ihren Anteil.", "choices": ["dennoch", "obwohl", "trotz", "folglich"], "explanation": "Gegengrund im Hauptsatz: Das Verb „verzichten“ steht direkt hinter der Lücke, also ein Adverb. „Obwohl“ verlangt das Verb am Ende, „trotz“ ein Nomen, und „folglich“ würde eine Folge ausdrücken." },
+        { "text": "In der DDR waren die meisten Frauen berufstätig, {während|wohingegen} in der Bundesrepublik viele Ehefrauen zu Hause blieben.", "explanation": "Gegensatz im Nebensatz: Das Verb „blieben“ steht am Ende, also eine Subjunktion wie „während“ oder „wohingegen“." },
+        { "source": "Falls jemand gegen das Gesetz verstößt, droht eine Geldstrafe.", "text": "{Bei} einem Verstoß gegen das Gesetz droht eine Geldstrafe.", "explanation": "Bedingung als Präposition: bei + Dativ (einem Verstoß). Aus dem Verb „verstoßen“ wird das Nomen „der Verstoß“." },
+        { "text": "Viele Mütter arbeiten jahrelang in Teilzeit. {Infolgedessen} fällt ihre Rente später niedriger aus.", "choices": ["Infolgedessen", "Sodass", "Infolge", "Hingegen"], "explanation": "Folge im Hauptsatz: Adverb auf Position 1, danach das Verb. „Sodass“ leitet einen Nebensatz ein, „infolge“ braucht ein Nomen im Genitiv, und „hingegen“ drückt einen Gegensatz aus." },
+        { "source": "Der Staat reserviert Sitze für Frauen. Sie sollen in den Gemeinderäten mitentscheiden.", "text": "Der Staat reserviert Sitze für Frauen, {damit} sie in den Gemeinderäten mitentscheiden.", "explanation": "Zweck mit zwei verschiedenen Subjekten (der Staat, sie): damit + Nebensatz. Das Modalverb „sollen“ entfällt, weil „damit“ die Absicht schon ausdrückt." },
+        { "text": "Das Gesetz gilt seit Jahrzehnten; die Praxis {hingegen} hat sich nur langsam verändert.", "choices": ["hingegen", "während", "trotz", "obwohl"], "explanation": "„Hingegen“ ist ein Adverb und kann direkt hinter dem Wort stehen, das dem vorigen Satz gegenübergestellt wird. Nach „während“ und „obwohl“ müsste das Verb am Ende stehen." }
+      ]
+    },
+    {
+      "id": "s6",
+      "type": "hoeren",
+      "title": "Auf dem Podium",
+      "minutes": 8,
+      "intro": "Donnerstagabend, Hörsaal 3. Die Diskussion läuft seit einer halben Stunde. Carla moderiert und stellt jetzt die Frage, mit der Anjali gerechnet hat.",
+      "speakers": {
+        "C": { "name": "Carla", "voice": "f" },
+        "M": { "name": "Meena", "voice": "f" },
+        "A": { "name": "Anjali", "voice": "f" },
+        "G": { "name": "Frau Brandt", "voice": "f" }
+      },
+      "transcript": [
+        { "speaker": "C", "text": "So, dann kommen wir zu der Frage, die vielen hier auf der Zunge liegt: Ist die Lage in Indien nicht, na ja, einfach viel schlimmer als bei uns? Meena, magst du anfangen?" },
+        { "speaker": "M", "text": "Also, ich würde die Frage gar nicht zurückweisen, ich würde sie nur anders stellen. Ja, die Mitgift ist seit 1961 verboten und wird trotzdem vielerorts erwartet. Und ja, deutlich weniger Frauen als Männer haben eine bezahlte Arbeit. Das lässt sich nicht schönreden." },
+        { "speaker": "C", "text": "Aber?" },
+        { "speaker": "M", "text": "Aber daraus zu schließen, es bewege sich nichts, wäre schlicht falsch. Töchter erben seit 2005 nach dem Gesetz genauso wie Söhne, jedenfalls in hinduistischen Familien. Und in den Gemeinderäten ist mindestens ein Drittel der Sitze für Frauen reserviert." },
+        { "speaker": "A", "text": "Darf ich da kurz einhaken? In Kerala gibt es ein Netzwerk von Selbsthilfegruppen, Kudumbashree heißt das, in dem sich Millionen Frauen zusammengeschlossen haben. Die sparen gemeinsam, vergeben kleine Kredite, betreiben Kantinen. Meine Tante ist seit Jahren dabei. Gleichwohl kocht sie abends immer noch allein für die ganze Familie. Beides stimmt eben." },
+        { "speaker": "C", "text": "Und das ist ja nun kein indisches Phänomen. Bei uns arbeitet fast jede zweite erwerbstätige Frau in Teilzeit, häufig wegen der Kinder. Da hinten gibt es eine Wortmeldung. Bitte!" },
+        { "speaker": "G", "text": "Brandt, aus Pirna. Ich habe zu DDR-Zeiten immer voll gearbeitet, wie fast alle Frauen damals. Einen Krippenplatz gab es, und kein Mensch hat gefragt, ob mein Mann einverstanden ist. Aber wer hat abends die Wäsche gemacht? Na, ich. Im Betrieb waren wir gleichberechtigt, zu Hause war davon nicht viel zu merken." },
+        { "speaker": "A", "text": "Genau das meine ich. Die Gesetze ändern sich schneller als der Feierabend." },
+        { "speaker": "C", "text": "Schöner Satz. Im Westen übrigens durfte eine Ehefrau bis 1977 nur dann berufstätig sein, wenn das mit ihren Pflichten in Ehe und Familie vereinbar war." },
+        { "speaker": "M", "text": "Deshalb finde ich Vergleiche nur sinnvoll, wenn man nicht fragt, wer schlimmer dran ist, sondern was wo geholfen hat." }
+      ],
+      "items": [
+        { "question": "Wie geht Meena mit Carlas Eingangsfrage um?", "options": ["Sie hält die Frage für unzulässig und beantwortet sie nicht.", "Sie räumt Probleme ein, möchte die Frage aber anders stellen.", "Sie stimmt der Frage ohne Einschränkung zu."], "answer": 1, "explanation": "„Ich würde die Frage gar nicht zurückweisen, ich würde sie nur anders stellen.“ Danach nennt sie die Mitgift und die geringe Erwerbstätigkeit: „Das lässt sich nicht schönreden.“" },
+        { "question": "Welche Beispiele nennt Meena dafür, dass sich etwas bewegt?", "options": ["höhere Löhne und mehr Krippenplätze", "das Ende der Mitgift im Alltag", "gleiches Erbrecht für Töchter und reservierte Sitze in den Gemeinderäten"], "answer": 2, "explanation": "„Töchter erben seit 2005 nach dem Gesetz genauso wie Söhne … Und in den Gemeinderäten ist mindestens ein Drittel der Sitze für Frauen reserviert.“" },
+        { "question": "Seit Anjalis Tante in der Selbsthilfegruppe ist, teilt sich die Familie das Kochen.", "options": ["Richtig", "Falsch"], "answer": 1, "explanation": "„Gleichwohl kocht sie abends immer noch allein für die ganze Familie.“" },
+        { "question": "Was berichtet Frau Brandt aus ihrem Berufsleben in der DDR?", "options": ["Sie arbeitete voll, die Hausarbeit blieb aber an ihr hängen.", "Sie durfte nur mit Zustimmung ihres Mannes arbeiten.", "Sie fand keinen Krippenplatz und blieb deshalb zu Hause."], "answer": 0, "explanation": "„Ich habe zu DDR-Zeiten immer voll gearbeitet … Aber wer hat abends die Wäsche gemacht? Na, ich.“" },
+        { "question": "In der Bundesrepublik war die Berufstätigkeit einer Ehefrau bis 1977 an ihre Pflichten in Ehe und Familie gebunden.", "options": ["Richtig", "Falsch"], "answer": 0, "explanation": "Carla sagt: Eine Ehefrau durfte „bis 1977 nur dann berufstätig sein, wenn das mit ihren Pflichten in Ehe und Familie vereinbar war“." },
+        { "question": "Wann hält Meena Vergleiche zwischen Ländern für sinnvoll?", "options": ["wenn sie zeigen, welches Land weiter ist", "wenn sie sich auf Zahlen beschränken", "wenn man fragt, was wo geholfen hat"], "answer": 2, "explanation": "„… wenn man nicht fragt, wer schlimmer dran ist, sondern was wo geholfen hat.“" }
+      ]
+    },
+    {
+      "id": "s7",
+      "type": "aussprache",
+      "title": "Nicht die Gesetze, sondern die Praxis",
+      "minutes": 6,
+      "focus": "Satzakzent und Pausen beim Argumentieren",
+      "explanation": "Im Tamil und im Malayalam hebt man ein Wort oft durch eine angehängte Partikel oder durch die Satzstellung hervor (im Tamil etwa -tāṉ, im Malayalam -tanne); die Silben selbst werden recht gleichmäßig gesprochen. Das Deutsche hat solche Partikeln nicht. Hier trägt allein die Stimme die Hervorhebung: Die betonte Silbe des wichtigsten Wortes wird höher, lauter und etwas länger gesprochen, alles andere läuft schneller und leiser mit.\n\nBeim Argumentieren ist das entscheidend. Bei einem Gegensatz bekommen beide Seiten einen Akzent: „Nicht die GeSETze haben sich geändert, sondern die PRAxis.“ Vor „aber“, „sondern“ und „dennoch“ steht eine kurze Pause. Am Ende einer These geht die Stimme deutlich nach unten. Bleibt sie oben, klingt die Aussage wie eine Frage.",
+      "tip": "Unterstreiche in jedem Satz genau ein Wort (bei einem Gegensatz zwei). Klopf bei der betonten Silbe leicht auf den Tisch und halte sie einen Moment länger. Atme an jeder Pause (|) kurz ein, und lass die Stimme beim letzten Wort fallen, als würdest du einen Punkt sprechen.",
+      "items": [
+        { "text": "nicht die Gesetze, sondern die Praxis", "note": "nicht die GeSETze | sondern die PRAxis" },
+        { "text": "im Betrieb gleichberechtigt, zu Hause nicht", "note": "im BeTRIEB gleichberechtigt | zu HAUse nicht" },
+        { "text": "kein indisches Problem, sondern ein weltweites", "note": "kein INdisches Problem | sondern ein WELTweites" },
+        { "text": "Das Gesetz gilt. Aber es wirkt nicht.", "note": "Das Gesetz GILT. | Aber es WIRKT nicht." },
+        { "text": "Das stimmt, aber es ist nur die halbe Wahrheit.", "note": "Das STIMMT | aber es ist nur die HALbe Wahrheit." },
+        { "text": "Die Mitgift ist verboten. Dennoch wird sie vielerorts erwartet.", "note": "Die Mitgift ist verBOten. | DENnoch | wird sie vielerorts erWARtet." },
+        { "text": "Da bin ich anderer Meinung, denn die Zahlen zeigen etwas anderes.", "note": "Da bin ich ANderer Meinung | denn die ZAHlen zeigen etwas anderes." },
+        { "text": "Gleichberechtigung beginnt im Parlament, aber sie entscheidet sich am Küchentisch.", "note": "beginnt im ParlaMENT | aber sie entscheidet sich am KÜchentisch; am Ende die Stimme senken" },
+        { "text": "Trotzdem trotzt sie trotzig jedem Vorurteil.", "note": "Zungenbrecher: Akzent auf TROTZdem, erst langsam, dann schneller" }
+      ]
+    },
+    {
+      "id": "s8",
+      "type": "luecken",
+      "title": "Endungen und Präpositionen",
+      "minutes": 6,
+      "lead": "Ergänze die Adjektivendungen und die Präpositionen. Überleg bei den Endungen zuerst: Welcher Kasus, welches Genus, steht ein Artikel davor?",
+      "items": [
+        { "text": "Trotz gleich{er} Ausbildung verdienen viele Frauen weniger als ihre männlich{en} Kollegen.", "explanation": "trotz + Genitiv, feminin ohne Artikel: -er (der Ausbildung). Nach dem Possessivartikel im Plural: -en." },
+        { "text": "Die Selbsthilfegruppe vergibt klein{e} Kredite zu niedrig{en} Zinsen.", "explanation": "Akkusativ Plural ohne Artikel: -e. zu + Dativ Plural ohne Artikel: -en." },
+        { "text": "Carla hat sich {mit} beiden Rednerinnen in Verbindung gesetzt und sie {über} den Ablauf informiert.", "explanation": "sich in Verbindung setzen mit + Dat.; informieren über + Akk." },
+        { "text": "Die Lohnlücke beruht {auf} mehreren Ursachen, und niemand sollte sich {mit} einer einzigen Erklärung begnügen.", "explanation": "beruhen auf + Dat.; sich begnügen mit + Dat." },
+        { "text": "Ein alt{es} Vorurteil lässt sich nur mit gut{en} Argumenten entkräften.", "explanation": "Nominativ neutrum nach „ein“: -es (das Vorurteil). mit + Dativ Plural ohne Artikel: -en." },
+        { "text": "In der matrilinear{en} Ordnung der Nair wurde der gesamt{e} Besitz über die Mutter vererbt.", "explanation": "Dativ feminin nach „der“: -en. Nominativ maskulin nach „der“: -e." },
+        { "text": "Die Teilzeit hat große Auswirkungen {auf} die spätere Rente, weil diese {von} den eingezahlten Beiträgen abhängt.", "explanation": "die Auswirkung auf + Akk.; abhängen von + Dat." },
+        { "text": "Oma Gerda hat wenig Verständnis {für} lang{e} Ausreden und beneidet die Jüngeren {um} ihre Möglichkeiten.", "explanation": "Verständnis haben für + Akk., Akkusativ Plural ohne Artikel: -e. jemanden beneiden um + Akk." }
+      ]
+    },
+    {
+      "id": "s9",
+      "type": "satzbau",
+      "title": "Wohin mit dem Verb?",
+      "minutes": 5,
+      "lead": "Präposition, Subjunktion, Adverb oder Konjunktion: Jedes Verbindungswort schickt das Verb an eine andere Stelle. Bau die Sätze zusammen.",
+      "items": [
+        { "parts": ["Trotz des Verbots", "wird", "die Mitgift", "vielerorts", "erwartet."], "also": [["Trotz des Verbots", "wird", "vielerorts", "die Mitgift", "erwartet."]], "explanation": "Die Präpositionalgruppe mit „trotz“ besetzt Position 1, das Verb folgt auf Position 2, das Partizip steht am Ende." },
+        { "parts": ["Obwohl", "die Löhne", "gestiegen sind,", "bleibt", "die Lücke", "bestehen."], "explanation": "Nach „obwohl“ steht das konjugierte Verb am Ende des Nebensatzes. Der Nebensatz zählt als Position 1, deshalb beginnt der Hauptsatz mit dem Verb." },
+        { "parts": ["Die Praxis", "hingegen", "hat sich", "nur langsam", "verändert."], "also": [["Die Praxis", "hat sich", "hingegen", "nur langsam", "verändert."]], "explanation": "„Hingegen“ kann zusammen mit dem betonten Satzglied vor dem Verb stehen oder im Mittelfeld hinter dem Verb." },
+        { "parts": ["Viele Frauen", "arbeiten", "in Teilzeit,", "sodass", "ihre Rente", "niedriger", "ausfällt."], "explanation": "„Sodass“ leitet einen Nebensatz ein: Das trennbare Verb steht ungetrennt am Ende (ausfällt)." },
+        { "parts": ["Sie zögert,", "denn", "sie", "rechnet", "mit Widerspruch."], "explanation": "„Denn“ steht auf Position 0. Danach folgt ein normaler Hauptsatz: Subjekt, dann das Verb auf Position 2." }
+      ]
+    },
+    {
+      "id": "s10",
+      "type": "sprachbausteine",
+      "title": "Ost und West",
+      "minutes": 8,
+      "lead": "Nach der Diskussion schreibt Carla für die Fachschaftszeitung einen kurzen Text über das, was Frau Brandt erzählt hat. Wähle für jede Lücke das passende Wort.",
+      "text": "Als Gerda Brandt ins Berufsleben eintrat, war es in der DDR selbstverständlich, dass Frauen einen Beruf {1}. Der Staat war {2} ihre Arbeitskraft angewiesen und baute Krippen und Kindergärten, {3} Mütter rasch in den Betrieb zurückkehren konnten. In der Bundesrepublik {4} galt lange das Leitbild der Hausfrau; bis 1977 war die Berufstätigkeit einer Ehefrau gesetzlich an ihre Pflichten in der Familie gebunden.\n\nGleichberechtigt waren die Frauen im Osten {5} nicht. {6} ihrer vollen Stelle blieb der Haushalt meist an ihnen hängen, und in den höchsten Ämtern des Staates waren sie kaum {7}.\n\nMehr als dreißig Jahre nach der Wiedervereinigung sind die Unterschiede noch immer sichtbar: Im Osten arbeiten Mütter häufiger in Vollzeit, {8} sie im Westen öfter eine Teilzeitstelle haben, und die Lohnlücke {9} in den östlichen Bundesländern deutlich kleiner aus. {10} lässt sich ablesen, wie lange politische Entscheidungen nachwirken.",
+      "gaps": [
+        { "options": ["verübten", "ausübten", "einübten", "ausführten"], "answer": 1, "explanation": "Feste Verbindung: einen Beruf ausüben. „Verüben“ sagt man nur von Straftaten, „einüben“ heißt trainieren, und „ausführen“ passt zu Aufträgen oder Befehlen." },
+        { "options": ["auf", "an", "von", "für"], "answer": 0, "explanation": "angewiesen sein auf + Akkusativ." },
+        { "options": ["um", "dafür", "damit", "zwecks"], "answer": 2, "explanation": "Zweck mit eigenem Subjekt (Mütter) und Verb am Ende: damit. „Um“ bräuchte einen Infinitiv mit „zu“, „zwecks“ ein Nomen im Genitiv." },
+        { "options": ["während", "hingegen", "obwohl", "trotz"], "answer": 1, "explanation": "Das Verb „galt“ folgt direkt, also ein Adverb im Hauptsatz. Nach „während“ und „obwohl“ stünde das Verb am Ende, nach „trotz“ ein Nomen." },
+        { "options": ["obwohl", "folglich", "sofern", "dennoch"], "answer": 3, "explanation": "Gegengrund zum ersten Absatz: Fast alle arbeiteten, dennoch waren sie nicht gleichberechtigt. „Folglich“ würde eine Folge ausdrücken, „obwohl“ und „sofern“ leiten Nebensätze ein." },
+        { "options": ["Trotz", "Obwohl", "Trotzdem", "Wegen"], "answer": 0, "explanation": "Vor der Nominalgruppe im Genitiv (ihrer vollen Stelle) steht die Präposition „trotz“. „Wegen“ ergäbe keinen Sinn: Die volle Stelle ist kein Grund für die Hausarbeit." },
+        { "options": ["vertretend", "vertraten", "vertreten", "vertritt"], "answer": 2, "explanation": "Zustandspassiv: sein + Partizip II. Sie waren kaum vertreten." },
+        { "options": ["dagegen", "während", "im Gegensatz", "trotzdem"], "answer": 1, "explanation": "Gegensatz im Nebensatz: Das Verb „haben“ steht am Ende, also die Subjunktion „während“. „Dagegen“ und „trotzdem“ sind Adverbien." },
+        { "options": ["macht", "stellt", "kommt", "fällt"], "answer": 3, "explanation": "ausfallen = ein bestimmtes Ergebnis haben: Die Lohnlücke fällt kleiner aus." },
+        { "options": ["Darauf", "Dafür", "Daran", "Darüber"], "answer": 2, "explanation": "etwas ablesen an + Dativ, als da-Wort: daran." }
+      ]
+    },
+    {
+      "id": "s11",
+      "type": "sprechen",
+      "title": "Stellung nehmen in zwei Minuten",
+      "minutes": 6,
+      "task": "Zum Schluss bittet Carla das Publikum um kurze Stellungnahmen zu einer These: „Gleichberechtigung entscheidet sich nicht im Gesetzbuch, sondern im Alltag.“ Du meldest dich. Nimm in etwa zwei Minuten Stellung.",
+      "points": [
+        "Sag zuerst klar, ob du der These zustimmst, teilweise zustimmst oder widersprichst.",
+        "Nenn zwei Gründe und ein Beispiel aus Indien, Deutschland oder deiner eigenen Erfahrung.",
+        "Räum ein Gegenargument ein und entkräfte es. Verwende dabei mindestens je einmal einen Nebensatz (obwohl, während), ein Adverb (dennoch, hingegen) und eine Präposition (trotz, wegen).",
+        "Schließ mit einem Satz, bei dem du die Stimme senkst."
+      ],
+      "phrases": [
+        "Ich stimme der These nur zum Teil zu, denn …",
+        "Dafür spricht vor allem, dass …",
+        "Man könnte einwenden, dass … Dennoch …",
+        "Das stimmt zwar, aber es ist nur die halbe Wahrheit.",
+        "Da bin ich anderer Meinung, zumal …",
+        "Im Gegensatz zu … / Während …, …",
+        "Daraus schließe ich, dass …",
+        "Entscheidend ist für mich letztlich …"
+      ],
+      "cards": ["ws-a-023", "c1-vp-005", "ws-k-017", "ws-v-013", "vp-052"],
+      "seconds": 120
+    },
+    {
+      "id": "s12",
+      "type": "diktat",
+      "title": "Drei Sätze vom Podium",
+      "minutes": 5,
+      "lead": "Hör genau hin, wo die Sprecherin eine Pause macht. Dort steht meistens ein Komma.",
+      "sentences": [
+        "Trotz des Verbots wird die Mitgift vielerorts noch immer erwartet.",
+        "Gesetze wirken nur, wenn sie auch durchgesetzt werden.",
+        "Im Betrieb waren wir gleichberechtigt, zu Hause dagegen blieb alles beim Alten."
+      ]
+    },
+    {
+      "id": "s13",
+      "type": "schreiben",
+      "title": "Gesetzbuch oder Küchentisch?",
+      "minutes": 25,
+      "kind": "Stellungnahme (Erörterung) für die Fachschaftszeitung",
+      "task": "Die Fachschaftszeitung sammelt nach der Podiumsdiskussion kurze Beiträge zu der Frage: „Reichen gleiche Rechte auf dem Papier aus?“ Schreib eine Stellungnahme.",
+      "points": [
+        "Führ kurz zum Thema hin und nenn deine These.",
+        "Wäge ab: Was leisten Gesetze, und wo liegen ihre Grenzen? Stütz dich auf mindestens ein Beispiel aus Indien und eines aus Deutschland.",
+        "Verbinde deine Argumente mit Konnektoren aus allen drei Gruppen (Nebensatz, Adverb, Präposition).",
+        "Zieh am Ende ein klares Fazit."
+      ],
+      "cards": ["ws-n-015", "c1-vp-005", "ws-k-006", "ws-a-020", "nv-040"],
+      "words": 130,
+      "model": "Gesetzbuch oder Küchentisch?\n\nBei der Podiumsdiskussion am Donnerstag wurde gefragt, ob gleiche Rechte auf dem Papier genügen. Meiner Ansicht nach tun sie das nicht.\n\nZunächst spricht vieles für die Bedeutung von Gesetzen. Ohne das Wahlrecht, ein gleiches Erbrecht oder das Verbot der Mitgift hätten Frauen keine Grundlage, auf die sie sich berufen könnten. In Indien wie in Deutschland wurden auf diesem Weg große Fortschritte erzielt.\n\nGleichwohl bleibt die Kluft zwischen Recht und Wirklichkeit groß. Sie beruht vor allem auf Gewohnheiten: Solange Hausarbeit und Pflege wie selbstverständlich den Frauen zufallen, arbeiten viele von ihnen in Teilzeit, sodass sie weniger verdienen und im Alter schlechter abgesichert sind. Wegen dieser ungleichen Verteilung hilft ein Gesetz allein wenig. Trotz des Verbots wird beispielsweise die Mitgift vielerorts weiterhin erwartet.\n\nUnabdingbar ist deshalb beides: klare Regeln, die auch durchgesetzt werden, und ein Alltag, in dem die Sorgearbeit geteilt wird. Gleichberechtigung beginnt im Parlament, aber sie entscheidet sich am Küchentisch.\n\nMeena Sundaram"
+    },
+    {
+      "id": "s14",
+      "type": "story",
+      "title": "Ein Jahr auf sechzig Seiten",
+      "minutes": 3,
+      "text": "Um halb neun hat Carla die Zeit um vierzig Minuten [[überzogen|px-093]], und niemand hat sich beschwert. Jetzt sitzen alle im Hof hinter dem Hörsaalgebäude, und Oma Gerda verteilt Kartoffelsalat aus einer riesigen Dose. „Für heute [[machen|nv-054]] wir Feierabend“, bestimmt sie.\n\n„Ich hatte solche Angst vor der ersten Frage“, sagt Meena. „Im Oktober hätte ich vor so vielen Leuten keinen Satz herausgebracht.“\n\n„Du hast unglaubliche [[Fortschritte gemacht|nv-040]]“, sagt Jonas.\n\n„Und du kannst inzwischen auf Tamil bis zwanzig zählen. Fast fehlerfrei.“\n\nAnjali blättert in ihrem Skizzenbuch: die WG-Küche mit dem einen Topf, Pongal im Schnee, die Felsen der Sächsischen Schweiz, heute das Podium. „Ein Jahr auf sechzig Seiten.“\n\nOma Gerda betrachtet die Zeichnungen lange. „Um so ein Jahr [[beneide|c1-vp-061]] ich euch. Den Besuch in Pirna müsst ihr aber [[nachholen|px-065]], bevor ihr alle in den Sommer verschwindet.“\n\nCarla hebt ihr Glas. „Auf die Zukunft. Wem auch immer sie gehört.“\n\nMeena lehnt sich zurück. Der Abend ist warm, irgendwo spielt jemand Gitarre, und dieses Jahr hat ihre letzten Zweifel, ob Leipzig die richtige Entscheidung war, [[zerstreut|px-031]]. Im Oktober geht es weiter.",
+      "prompt": "Blick auf dein eigenes Jahr zurück: Was kannst du heute auf Deutsch, was du vor einem Jahr noch nicht konntest? Sag es dir in drei Sätzen laut."
+    },
+    {
+      "id": "s15",
+      "type": "alltag",
+      "title": "Zuhören, wie andere streiten",
+      "minutes": 5,
+      "text": "Argumentieren lernt man am besten dort, wo wirklich diskutiert wird. Hör in dieser Woche genau hin, wie Menschen in Deutschland begründen und widersprechen: in der Mensa, im Seminar, im Radio oder in einer Diskussionssendung.",
+      "points": [
+        "Hör dir zehn Minuten einer Diskussionssendung oder eines Podcasts an und notiere drei Konnektoren, die fallen, zum Beispiel „allerdings“, „dennoch“ oder „wohingegen“.",
+        "Forme einen Satz, den du gehört hast, im Kopf um: Aus „obwohl“ wird „trotz“, aus „weil“ wird „wegen“.",
+        "Widersprich heute einmal höflich mit einem ganzen Satz: „Das stimmt zwar, aber …“ oder „Da bin ich anderer Meinung, denn …“. Betone das wichtigste Wort und mach eine kleine Pause vor „aber“.",
+        "Frag jemanden aus einer älteren Generation, wer bei ihm oder ihr zu Hause früher welche Aufgaben übernommen hat, und hör einfach zu."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,274 @@
+{
+  "id": "architektur",
+  "title": "Dein Tempel, mein Denkmal",
+  "topic": "Indische Architektur",
+  "description": "Anjali bereitet ihren Vortrag über Tempelarchitektur vor, Meena erzählt, warum sie wie ein Tempel heißt, und Jonas zeigt im Gegenzug, was Leipzig aus Stein gebaut hat.",
+  "color": "peach",
+  "grammar": "Partizipialattribute",
+  "minutes": 121,
+  "goals": [
+    "Ich kann ein Bauwerk mit Fachwörtern genau beschreiben.",
+    "Ich kann Partizipialattribute verstehen, bilden und in Relativsätze auflösen.",
+    "Ich kann einen kurzen Sachtext über ein Gebäude schreiben, das mich beeindruckt.",
+    "Ich spreche st, sp und pf ohne Hilfsvokal."
+  ],
+  "steps": [
+    {
+      "id": "s1",
+      "type": "story",
+      "title": "Zwanzig Folien zu viel",
+      "minutes": 3,
+      "text": "Mitte Juni. In der WG-Küche liegen Skizzen auf dem Tisch, auf den Stühlen und sogar auf dem Kühlschrank. Anjali ist seit Tagen mit ihrem Vortrag [[beschäftigt|ap-016]]: zwanzig Minuten über Tempelarchitektur, nächste Woche an der HTWK.\n\n„[[Es geht um|c1-vp-052]] die Frage, warum südindische Tempel so aussehen, wie sie aussehen“, erklärt sie und zeichnet dabei weiter. „Und ich habe genau zwanzig Folien zu viel.“\n\nJonas betrachtet das Foto eines mit Figuren bedeckten Torturms. „Wo steht der denn?“\n\n„In Madurai“, sagt Meena, bevor Anjali antworten kann. „Das ist der Meenakshi-Tempel. Nach ihm bin ich benannt, genauer gesagt nach seiner Göttin. Meine Großmutter hat [[dafür gesorgt|vp-033]], dass ich das nie vergesse. Jedes Mal, wenn wir an den Türmen vorbeikamen, sagte sie: ‚Schau, dein Tempel.‘“\n\n„Du hast einen eigenen Tempel?“, fragt Jonas. „Da werde ich fast [[neidisch|c1-ap-017]]. Nach mir ist in Pirna nicht einmal eine Bushaltestelle benannt.“\n\nAnjali blickt von ihrer Skizze auf. „Dann hört mir heute Abend zu. Ich brauche ein Publikum, das vor kritischen Fragen nicht [[zurückschreckt|c1-vp-036]].“\n\n„Kritische Fragen?“, ruft Carla aus dem Flur. „Ich bin dabei.“",
+      "prompt": "Welches Gebäude aus deiner Heimatstadt würdest du jemandem als Erstes zeigen? Beschreib es dir in zwei Sätzen laut auf Deutsch."
+    },
+    {
+      "id": "s2",
+      "type": "karten",
+      "title": "Wörter für Stein und Stil",
+      "minutes": 8,
+      "intro": "Mit diesen Ausdrücken beschreibt man Bauwerke und Epochen. Du triffst sie gleich im Lesetext wieder. Überleg bei jeder Karte zuerst selbst, dann tippe sie an.",
+      "preview": ["c1-vp-053", "c1-vp-055", "ws-n-017", "px-113", "vp-015b", "ws-k-013", "px-100", "c1-np-008a"]
+    },
+    {
+      "id": "s3",
+      "type": "lesen",
+      "title": "Stein, Holz und Wasser",
+      "minutes": 15,
+      "text": "architektur",
+      "intro": "Diesen Überblick hat Anjali als Einleitung für ihr Handout geschrieben. Er reicht von den Tempeltürmen des Südens bis zur Planstadt Chandigarh."
+    },
+    {
+      "id": "s4",
+      "type": "zuordnen",
+      "title": "Was ist was am Bau?",
+      "minutes": 3,
+      "lead": "Acht Fachwörter aus Indien und Deutschland, acht Erklärungen. Was gehört zusammen?",
+      "pairs": [
+        ["Gopuram", "reich verzierter Torturm am Eingang einer südindischen Tempelanlage"],
+        ["Vimana", "Turm über dem Allerheiligsten eines dravidischen Tempels"],
+        ["Mandapa", "von Säulen getragene Halle vor dem Heiligtum"],
+        ["Shikhara", "geschwungener Turm nordindischer Tempel im Nagara-Stil"],
+        ["Kuppel", "gewölbtes, oft halbkugelförmiges Dach wie beim Taj Mahal"],
+        ["Minarett", "schlanker Turm, von dem aus traditionell zum Gebet gerufen wird"],
+        ["Fachwerk", "Bauweise mit einem sichtbaren Gerüst aus Holzbalken"],
+        ["Stuck", "plastische Verzierung aus Gips an Decken und Fassaden"]
+      ]
+    },
+    {
+      "id": "s5",
+      "type": "grammatik",
+      "title": "Partizipien als Attribute",
+      "minutes": 15,
+      "explanation": "In Sachtexten über Kunst, Geschichte und Architektur wird viel Information vor das Nomen gepackt: „der im 11. Jahrhundert errichtete Tempel“. Das Partizip steht dabei wie ein Adjektiv vor dem Nomen und bekommt auch dessen Endung. Man nennt das ein Partizipialattribut.\n\nJedes Partizipialattribut lässt sich in einen Relativsatz auflösen. Beim Lesen hilft dir das, lange Nominalgruppen zu verstehen. Beim Schreiben machst du deinen Text dichter und sachlicher, wenn du umgekehrt einen Relativsatz in ein Partizipialattribut verwandelst.",
+      "rules": [
+        { "rule": "Partizip I (Infinitiv + d) + Adjektivendung: aktiv, die Handlung läuft gleichzeitig", "example": "die wartenden Besucher (= die Besucher, die warten) · ein alles überragender Turm" },
+        { "rule": "Partizip II + Adjektivendung: passiv, die Handlung ist meist abgeschlossen", "example": "der errichtete Tempel (= der Tempel, der errichtet wurde) · die bemalten Figuren" },
+        { "rule": "Partizip II von Verben mit „sein“ im Perfekt: aktiv und abgeschlossen", "example": "der eingestürzte Turm (= der Turm, der eingestürzt ist) · die angereisten Gäste" },
+        { "rule": "Erweitertes Partizipialattribut: Alle Angaben stehen zwischen Artikel und Partizip", "example": "der um 1010 unter Rajaraja I. vollendete Tempel · die mit bunten Figuren bedeckten Tortürme" },
+        { "rule": "Das Partizip wird dekliniert wie jedes Adjektiv", "example": "ein aus Holz gebautes Haus · in einem aus Holz gebauten Haus · aus Holz gebaute Häuser" },
+        { "rule": "Bei reflexiven Verben bleibt „sich“ nur beim Partizip I erhalten", "example": "die sich nach dem Klima richtende Bauweise (= die Bauweise, die sich nach dem Klima richtet)" },
+        { "rule": "Gerundivum: zu + Partizip I = etwas muss oder kann getan werden (Passiv)", "example": "die zu restaurierende Fassade (= die Fassade, die restauriert werden muss) · ein kaum zu übersehender Turm" }
+      ],
+      "table": {
+        "caption": "Dieselbe Information, zwei Formen",
+        "head": ["Form", "Partizipialattribut", "Relativsatz"],
+        "rows": [
+          ["Partizip I", "der die Stadt prägende Tempel", "der Tempel, der die Stadt prägt"],
+          ["Partizip II (Passiv)", "das im 17. Jahrhundert erbaute Grabmal", "das Grabmal, das im 17. Jahrhundert erbaut wurde"],
+          ["Partizip II (sein-Verb)", "die aus Persien gekommenen Baumeister", "die Baumeister, die aus Persien gekommen waren"],
+          ["Gerundivum", "die zu sanierenden Häuser", "die Häuser, die saniert werden müssen"]
+        ]
+      },
+      "tip": "Lesetechnik: Folgt auf einen Artikel kein Nomen, sondern eine Präposition oder ein zweiter Artikel („der im …“, „die mit den …“), dann such zuerst das Nomen am Ende der Gruppe. Direkt davor steht das Partizip. Übrigens: Im Tamil und im Malayalam steht eine solche Bestimmung ebenfalls als Partizip vor dem Nomen. Diese Bauweise ist dir also vertrauter als der deutsche Relativsatz.",
+      "lead": "Forme um oder ergänze. Über den meisten Lücken steht der Satz, den du umformen sollst. Achte auf die Adjektivendung am Partizip.",
+      "items": [
+        { "source": "Der Tempel, der im 11. Jahrhundert errichtet wurde, besteht aus Granit.", "text": "Der im 11. Jahrhundert {errichtete} Tempel besteht aus Granit.", "explanation": "Passiv und abgeschlossen: Partizip II. Nach „der“ im Nominativ maskulin hat das Partizip die Endung -e." },
+        { "source": "Die Tortürme, die mit bunten Figuren bedeckt sind, sieht man schon von Weitem.", "text": "Die mit bunten Figuren {bedeckten} Tortürme sieht man schon von Weitem.", "explanation": "Partizip II von „bedecken“ (untrennbar, ohne ge-). Nach „die“ im Plural: -en." },
+        { "source": "Vor dem Eingang stehen Besucher, die geduldig warten.", "text": "Vor dem Eingang stehen geduldig {wartende} Besucher.", "explanation": "Aktiv und gleichzeitig: Partizip I (warten + d). Nominativ Plural ohne Artikel: -e." },
+        { "source": "Ein Turm, der alle Dächer überragt, zeigt den Weg zum Tempel.", "text": "Ein alle Dächer {überragender} Turm zeigt den Weg zum Tempel.", "explanation": "Partizip I: überragen + d. „ein“ trägt kein Kasussignal, also bekommt das Partizip die Endung -er (Nominativ maskulin)." },
+        { "source": "In einem Haus, das aus Holz gebaut ist, bleibt es angenehm kühl.", "text": "In einem aus Holz {gebauten} Haus bleibt es angenehm kühl.", "explanation": "Partizip II. Nach „einem“ (Dativ) hat das Partizip die Endung -en." },
+        { "source": "Die Fassade, die restauriert werden muss, ist über hundert Jahre alt.", "text": "Die {zu} {restaurierende} Fassade ist über hundert Jahre alt.", "explanation": "Gerundivum: zu + Partizip I ersetzt das Passiv mit „müssen“. Nach „die“ im Nominativ feminin: -e." },
+        { "source": "Das von Shah Jahan in Auftrag gegebene Grabmal besteht aus weißem Marmor.", "text": "Das Grabmal, {das} von Shah Jahan in Auftrag gegeben {wurde}, besteht aus weißem Marmor.", "explanation": "Das Partizip II wird zum Passiv im Relativsatz: Relativpronomen „das“ (neutrum, Nominativ) + Partizip II + wurde." },
+        { "source": "Die Jahr für Jahr steigende Besucherzahl ist für die alten Mauern ein Problem.", "text": "Die Besucherzahl, die Jahr für Jahr {steigt}, ist für die alten Mauern ein Problem.", "explanation": "Partizip I wird zum Aktiv im Relativsatz, in derselben Zeit wie der Hauptsatz: steigt." },
+        { "text": "Der vor wenigen Jahren {eingestürzte} Turm wird jetzt wieder aufgebaut.", "choices": ["eingestürzte", "einstürzende", "einzustürzende"], "explanation": "„einstürzen“ bildet das Perfekt mit „sein“. Das Partizip II nennt hier einen abgeschlossenen Vorgang: der Turm, der eingestürzt ist." }
+      ]
+    },
+    {
+      "id": "s6",
+      "type": "hoeren",
+      "title": "Generalprobe in der Küche",
+      "minutes": 8,
+      "intro": "Anjali probt ihren Vortrag vor der WG. Jonas und Carla sind ihr Publikum und unterbrechen sie, sobald sie etwas nicht verstehen.",
+      "speakers": {
+        "A": { "name": "Anjali", "voice": "f" },
+        "J": { "name": "Jonas", "voice": "m" },
+        "C": { "name": "Carla", "voice": "f" }
+      },
+      "transcript": [
+        { "speaker": "A", "text": "Also, ihr seid jetzt mein Publikum. Unterbrecht mich ruhig, wenn etwas unklar ist. Ich fange mal an: Die dravidische Tempelarchitektur zeichnet sich durch zwei Bauteile aus, nämlich durch das Vimana und das Gopuram." },
+        { "speaker": "J", "text": "Moment, da muss ich gleich einhaken. Ist das nicht beides einfach ein Turm?" },
+        { "speaker": "A", "text": "Eben nicht. Das Vimana ist der Turm direkt über dem Allerheiligsten, also über dem Raum mit dem Götterbild. Das Gopuram dagegen ist ein Torturm, der steht am Eingang, in der Mauer." },
+        { "speaker": "C", "text": "Und welcher von beiden ist höher?" },
+        { "speaker": "A", "text": "Das kommt ganz auf die Epoche an, und genau darum geht es in meinem Vortrag. Beim Brihadisvara-Tempel in Thanjavur, der um 1010 vollendet wurde, ragt das Vimana rund sechzig Meter in die Höhe. Die Tore sind dagegen eher bescheiden." },
+        { "speaker": "J", "text": "Und in Madurai ist es umgekehrt, oder? Meena schwärmt ja dauernd von den Türmen dort." },
+        { "speaker": "A", "text": "Genau. Der Meenakshi-Tempel hat seine heutige Gestalt vor allem im 16. und 17. Jahrhundert bekommen. Da übertreffen die Tortürme das Heiligtum bei Weitem, der höchste misst über fünfzig Meter. Das eigentliche Zentrum ist von außen kaum zu sehen." },
+        { "speaker": "C", "text": "Ehrlich gesagt, das klingt ein bisschen nach Angeberei. Je später, desto größer das Tor." },
+        { "speaker": "A", "text": "Na ja, ganz so einfach ist es nicht. Die Stadt wuchs, die Tempelanlage wurde immer wieder erweitert, und jede neue Mauer bekam eben neue Tore. Die Türme zeugen also vom Wachstum der Anlage, nicht nur von der Eitelkeit der Herrscher." },
+        { "speaker": "J", "text": "Das solltest du unbedingt genau so sagen. Aber sprich bitte ein bisschen langsamer, bei den Jahreszahlen bin ich kaum mitgekommen." },
+        { "speaker": "A", "text": "Guter Hinweis. Und die Fachbegriffe schreibe ich wohl besser auf eine Folie." },
+        { "speaker": "C", "text": "Tu das. Ich habe mir bisher nur gemerkt: Tor außen, Turm innen." },
+        { "speaker": "A", "text": "Na, damit hast du immerhin das Wichtigste verstanden." }
+      ],
+      "items": [
+        { "question": "Was ist ein Vimana?", "options": ["ein Torturm in der äußeren Mauer", "der Turm über dem Raum mit dem Götterbild", "eine Halle für die Besucher"], "answer": 1, "explanation": "„Das Vimana ist der Turm direkt über dem Allerheiligsten, also über dem Raum mit dem Götterbild.“" },
+        { "question": "Wo steht ein Gopuram?", "options": ["in der Mitte der Anlage", "außerhalb der Stadt", "am Eingang, in der Mauer"], "answer": 2, "explanation": "„Das Gopuram dagegen ist ein Torturm, der steht am Eingang, in der Mauer.“" },
+        { "question": "Beim Brihadisvara-Tempel sind die Tore höher als das Vimana.", "options": ["Richtig", "Falsch"], "answer": 1, "explanation": "Dort „ragt das Vimana rund sechzig Meter in die Höhe. Die Tore sind dagegen eher bescheiden.“" },
+        { "question": "Wie erklärt Anjali die hohen Tortürme in Madurai?", "options": ["Die Anlage wurde mehrmals erweitert, und jede neue Mauer bekam neue Tore.", "Die Herrscher wollten ausschließlich ihre Macht zeigen.", "Die Türme sollten die Stadt vor Feinden schützen."], "answer": 0, "explanation": "„Die Tempelanlage wurde immer wieder erweitert, und jede neue Mauer bekam eben neue Tore.“ Die Eitelkeit der Herrscher ist für sie nur ein Teil der Erklärung." },
+        { "question": "Was rät Jonas für den Vortrag?", "options": ["Anjali soll die Jahreszahlen weglassen.", "Anjali soll mehr Fotos zeigen.", "Anjali soll langsamer sprechen."], "answer": 2, "explanation": "„Aber sprich bitte ein bisschen langsamer, bei den Jahreszahlen bin ich kaum mitgekommen.“" },
+        { "question": "Anjali will die Fachbegriffe auf eine Folie schreiben.", "options": ["Richtig", "Falsch"], "answer": 0, "explanation": "„Und die Fachbegriffe schreibe ich wohl besser auf eine Folie.“" }
+      ]
+    },
+    {
+      "id": "s7",
+      "type": "aussprache",
+      "title": "Stein auf Stein",
+      "minutes": 6,
+      "focus": "Konsonantenhäufungen und pf, sp, st",
+      "explanation": "Die Sprache der Architektur ist voller Konsonanten: Stein, Skulptur, Strebepfeiler, Schnitzwerk. Im Tamil beginnen einheimische Wörter nicht mit mehreren Konsonanten, deshalb schiebt man leicht einen kleinen Vokal ein: „Is-tein“ oder „Sa-tein“ statt „Stein“. Im Malayalam sind Konsonantengruppen zwar geläufig, aber st und sp werden dort mit einem s gesprochen.\n\nIm Deutschen gilt: Am Anfang eines Wortes oder Wortstamms spricht man st als „scht“ und sp als „schp“ (Stein, Sprache, Baustein). Im Wortinneren und am Wortende bleibt es bei „s-t“ (Fenster, Kunst). Der Laut pf existiert in beiden Sprachen nicht: Er ist ein einziger Laut, kein p mit einem f danach.",
+      "tip": "Für „scht“: Halte ein langes „sch“ und lass die Zungenspitze dann ohne Pause an den Zahndamm springen. Dazwischen darf kein Vokal zu hören sein, und auch davor nicht. Für pf: Schließ die Lippen wie beim p und öffne sie nicht ganz, sondern lass die Luft sofort zwischen Unterlippe und oberen Schneidezähnen entweichen.",
+      "items": [
+        { "text": "der Stein – die Stufe – die Stadt", "note": "st am Wortanfang: „scht“" },
+        { "text": "die Sprache – der Spiegel – die Spitze", "note": "sp am Wortanfang: „schp“" },
+        { "text": "das Fenster – die Kunst – der Palast", "note": "im Wortinneren und am Ende: „s-t“" },
+        { "text": "der Pfeiler – das Pflaster – der Kopf", "note": "pf als ein Laut, am Anfang wie am Ende" },
+        { "text": "die Skulptur – das Schnitzwerk", "note": "l-p-t und t-z-w ohne Vokal dazwischen" },
+        { "text": "der Strebepfeiler – der Baustein", "note": "„Schtr“ am Anfang, pf in der Mitte; Bau + Stein, also „scht“" },
+        { "text": "der Herbststurm", "note": "Herbst + Sturm: erst „s-t“, dann „scht“" },
+        { "text": "Die Steinmetze schlugen Stufen und Skulpturen direkt aus dem Stein." },
+        { "text": "Zwischen den Pfeilern spiegelt sich das Licht auf dem Pflaster." },
+        { "text": "Spitze Steine stützen stolz den steilen Stufenturm.", "note": "Zungenbrecher: erst langsam, dann schneller" }
+      ]
+    },
+    {
+      "id": "s8",
+      "type": "story",
+      "title": "Der Tempel von Leipzig",
+      "minutes": 3,
+      "text": "Samstag, eine Woche später. Anjalis Vortrag ist gut gelaufen, und Jonas findet, dass nun Leipzig an der Reihe ist. „Ihr habt mir eure Tempel gezeigt, jetzt zeige ich euch unseren.“\n\nDer „Tempel“ ist das Völkerschlachtdenkmal: 91 Meter dunkler Stein, 1913 eingeweiht, genau hundert Jahre nach der Schlacht, an die es erinnert. Anjali legt den Kopf in den Nacken. „Das [[zeugt|c1-vp-055]] vor allem von einer gewissen [[Neigung zur|c1-np-013]] Übertreibung.“\n\n„Sagt die Frau, die gerade über sechzig Meter hohe Tempeltürme referiert hat“, antwortet Jonas.\n\nEinige hundert Stufen später stehen sie auf der Plattform, außer Atem, aber zufrieden. Unter ihnen liegt die Stadt im Sommerlicht.\n\nAuf dem Rückweg durch die Südvorstadt bleibt Anjali vor einem Gründerzeithaus stehen und zieht ihr Skizzenbuch heraus: Stuck, Erker, hohe Fenster. „Das hier gefällt mir besser“, sagt sie. „Diese Häuser [[spiegeln|px-100]] wider, wie stolz die Stadt damals war. Und sie haben einen [[Bezug zum|c1-np-008a]] Alltag. Man wohnt darin.“\n\nMeena lacht. „Wir wohnen in so einem. Du hast unsere Stuckdecke bloß [[übersehen|px-108]], weil du immer auf dein Papier schaust.“",
+      "prompt": "Gefällt dir ein Denkmal oder ein Wohnhaus in deiner Stadt besonders gut? Woran liegt das?"
+    },
+    {
+      "id": "s9",
+      "type": "luecken",
+      "title": "Marmor, Holz und Endungen",
+      "minutes": 6,
+      "lead": "Wer Bauwerke beschreibt, braucht viele Adjektive, oft ohne Artikel. Dann trägt das Adjektiv die Endung des Artikels. In den anderen Sätzen fehlt eine Präposition.",
+      "items": [
+        { "text": "Der Meenakshi-Tempel besitzt vierzehn hoh{e} Tortürme mit unzählig{en} bunt{en} Figuren.", "explanation": "Akkusativ Plural ohne Artikel: -e. mit + Dativ Plural ohne Artikel: -en, -en." },
+        { "text": "Das Taj Mahal wurde aus weiß{em} Marmor errichtet und steht in einem symmetrisch{en} Garten.", "explanation": "aus + Dativ maskulin ohne Artikel: -em (dem Marmor). Nach „einem“ im Dativ: -en." },
+        { "text": "Trotz stark{en} Regens bleibt es unter dem steil{en} Dach eines traditionell{en} Hauses trocken.", "explanation": "trotz + Genitiv maskulin ohne Artikel: -en, denn das -s am Nomen zeigt den Kasus schon. Nach „dem“ und nach „eines“: -en." },
+        { "text": "Ein typisch{es} Merkmal der Gründerzeit sind hoh{e} Decken und reich verziert{e} Fassaden.", "explanation": "„ein“ trägt kein Kasussignal: typisches (Nominativ neutrum). Nominativ Plural ohne Artikel: -e, -e." },
+        { "text": "Die dravidischen Tempel zeichnen sich {durch} ihre Tortürme aus und zeugen {von} der Macht ihrer Erbauer.", "explanation": "sich auszeichnen durch + Akk.; zeugen von + Dat." },
+        { "text": "Das Nalukettu besteht vor allem {aus} Holz und schützt seine Bewohner {vor} Hitze und Regen.", "explanation": "bestehen aus + Dat.; schützen vor + Dat." },
+        { "text": "Das Völkerschlachtdenkmal erinnert {an} das Jahr 1813, und Jonas ist kein bisschen neidisch {auf} das Taj Mahal.", "explanation": "erinnern an + Akk.; neidisch auf + Akk." },
+        { "text": "In Anjalis Vortrag geht es {um} den Bezug der Bauweise {zum} Klima. {Darauf} geht sie besonders ausführlich ein.", "explanation": "es geht um + Akk.; der Bezug zu + Dat. (zu dem Klima = zum Klima); eingehen auf + Akk., hier als da-Wort: darauf." }
+      ]
+    },
+    {
+      "id": "s10",
+      "type": "sprachbausteine",
+      "title": "Gerettete Fassaden",
+      "minutes": 8,
+      "lead": "Jonas hat für Anjali einen kurzen Text über die Leipziger Gründerzeithäuser herausgesucht. Wähle für jede Lücke das passende Wort.",
+      "text": "Wer durch die Leipziger Südvorstadt oder das Waldstraßenviertel spaziert, dem fallen sofort die hohen, reich verzierten Fassaden {1}. Sie stammen aus der Gründerzeit, also aus den Jahrzehnten nach 1871, {2} die Stadt durch Handel, Messe und Industrie rasant wuchs. Innerhalb kurzer Zeit entstanden ganze Viertel, {3} Häuser sich durch Stuck, Erker und hohe Decken auszeichnen.\n\nNach dem Zweiten Weltkrieg blieben viele dieser Gebäude zwar stehen, wurden {4} jahrzehntelang kaum gepflegt. Ende der 1980er-Jahre war ein großer Teil der Altbauten {5} Verfall bedroht. Manche Straßenzüge sollten sogar abgerissen {6}.\n\nErst nach 1990 begann man, die Häuser nach und nach zu sanieren. Heute {7} Leipzig als eine der Städte mit den meisten erhaltenen Gründerzeithäusern in Deutschland. Die sanierten Wohnungen sind so begehrt, {8} die Mieten deutlich gestiegen sind. {9} profitieren nicht alle von dieser Entwicklung: Wer wenig verdient, ist oft gezwungen, in ein anderes Viertel {10}.",
+      "gaps": [
+        { "options": ["vor", "auf", "an", "bei"], "answer": 1, "explanation": "jemandem auffallen = von jemandem bemerkt werden. Das trennbare Präfix „auf“ steht am Satzende." },
+        { "options": ["als", "wenn", "wann", "ob"], "answer": 0, "explanation": "Ein Zeitraum in der Vergangenheit, der nicht wiederkehrt: Nebensatz mit „als“. „wenn“ stünde bei wiederholten Ereignissen, „wann“ nur in Fragen." },
+        { "options": ["dessen", "denen", "deren", "die"], "answer": 2, "explanation": "Relativpronomen im Genitiv Plural: die Viertel, deren Häuser (= die Häuser der Viertel)." },
+        { "options": ["sondern", "oder", "denn", "aber"], "answer": 3, "explanation": "zwar … aber: Die erste Aussage wird eingeräumt, die zweite schränkt sie ein. „sondern“ stünde nur nach einer Verneinung." },
+        { "options": ["vom", "am", "beim", "zum"], "answer": 0, "explanation": "von etwas bedroht sein: vom Verfall bedroht (von + Dativ)." },
+        { "options": ["worden", "werden", "wurden", "sein"], "answer": 1, "explanation": "Passiv mit Modalverb: sollten + Partizip II + werden (Infinitiv)." },
+        { "options": ["gehört", "hält", "gilt", "heißt"], "answer": 2, "explanation": "gelten als + Nominativ = allgemein so angesehen werden. „gehören“ braucht „zu“, „halten“ braucht „für“ und ein Objekt." },
+        { "options": ["damit", "dass", "als", "wie"], "answer": 1, "explanation": "so + Adjektiv, dass …: Der dass-Satz nennt die Folge." },
+        { "options": ["Obwohl", "Sondern", "Allerdings", "Zwar"], "answer": 2, "explanation": "allerdings schränkt die vorherige Aussage ein und steht als Adverb auf Position 1, danach folgt das Verb. Nach „obwohl“ stünde das Verb am Ende." },
+        { "options": ["umziehen", "zu umziehen", "umgezogen", "umzuziehen"], "answer": 3, "explanation": "gezwungen sein + Infinitiv mit zu. Bei trennbaren Verben steht „zu“ zwischen Präfix und Stamm: umzuziehen." }
+      ]
+    },
+    {
+      "id": "s11",
+      "type": "satzbau",
+      "title": "Lange Nominalgruppen bauen",
+      "minutes": 5,
+      "lead": "Im Partizipialattribut steht alles, was zum Partizip gehört, zwischen Artikel und Partizip. Erst danach kommt das Nomen. Bau die Sätze zusammen.",
+      "items": [
+        { "parts": ["Der um 1010", "vollendete Tempel", "gehört", "seit 1987", "zum Welterbe."], "explanation": "Artikel + Zeitangabe + Partizip II + Nomen bilden zusammen Position 1, dann folgt das Verb." },
+        { "parts": ["Die mit", "bunten Figuren", "bedeckten Tortürme", "sind", "schon von Weitem", "zu sehen."], "explanation": "Die Angabe „mit bunten Figuren“ gehört zum Partizip „bedeckten“ und steht deshalb davor. „zu sehen“ steht am Satzende." },
+        { "parts": ["Die vor dem Eingang", "wartenden Besucher", "ziehen", "ihre Schuhe", "aus."], "explanation": "Partizip I: Die Besucher warten gerade. Das trennbare Präfix „aus“ steht am Satzende." },
+        { "parts": ["Die zu", "restaurierende Fassade", "wird", "nächste Woche", "eingerüstet."], "explanation": "Gerundivum: zu + Partizip I (= die Fassade, die restauriert werden muss). Danach Passiv: wird … eingerüstet." },
+        { "parts": ["Das Denkmal,", "das 1913", "eingeweiht wurde,", "erinnert", "an die Völkerschlacht."], "explanation": "Hier die aufgelöste Form: Der Relativsatz steht direkt hinter dem Nomen, das Verb des Hauptsatzes folgt nach dem zweiten Komma." }
+      ]
+    },
+    {
+      "id": "s12",
+      "type": "sprechen",
+      "title": "Ein Bauwerk in 90 Sekunden",
+      "minutes": 6,
+      "task": "Nach der Generalprobe dreht Anjali den Spieß um: „Jetzt du. Welches Bauwerk sollte ich mir unbedingt ansehen?“ Stell in etwa 90 Sekunden ein Gebäude vor, das du gut kennst.",
+      "points": [
+        "Wo steht das Bauwerk, wann ist es entstanden, und woraus ist es gebaut?",
+        "Was ist sein auffälligstes Merkmal? Verwende mindestens zwei Partizipialattribute, zum Beispiel „der aus Granit errichtete Turm“.",
+        "Was verbindest du persönlich mit diesem Ort?"
+      ],
+      "phrases": [
+        "Das Bauwerk steht in … und stammt aus dem … Jahrhundert.",
+        "Errichtet wurde es unter …",
+        "Sein auffälligstes Merkmal ist …",
+        "Es besteht vor allem aus …",
+        "Besonders beeindruckend finde ich …",
+        "Wer zum ersten Mal davorsteht, …"
+      ],
+      "cards": ["c1-vp-053", "vp-015b", "c1-vp-055", "ws-n-017", "px-100"],
+      "seconds": 90
+    },
+    {
+      "id": "s13",
+      "type": "diktat",
+      "title": "Drei Sätze aus dem Handout",
+      "minutes": 5,
+      "lead": "In jedem Satz steckt ein Partizipialattribut. Hör zu und schreib mit.",
+      "sentences": [
+        "Der aus Granit errichtete Tempelturm ist rund sechzig Meter hoch.",
+        "Über dem Eingang erhebt sich ein mit bunten Figuren geschmückter Torturm.",
+        "Die frisch sanierten Gründerzeithäuser prägen das Bild der Leipziger Südvorstadt."
+      ]
+    },
+    {
+      "id": "s14",
+      "type": "schreiben",
+      "title": "Ein Bauwerk, das mich beeindruckt",
+      "minutes": 25,
+      "kind": "Kurzer Sachtext für eine Seminarbroschüre",
+      "task": "Anjalis Seminar stellt eine kleine Broschüre zusammen: „Bauwerke, die uns geprägt haben“. Auch Gäste dürfen einen Text beisteuern. Stell ein Bauwerk vor, das dich beeindruckt.",
+      "points": [
+        "Beschreib das Bauwerk: Lage, Entstehungszeit, Material und auffällige Merkmale.",
+        "Erkläre, was es über seine Zeit oder seine Erbauer verrät.",
+        "Sag, warum es dich persönlich beeindruckt."
+      ],
+      "cards": ["c1-vp-053", "px-113", "c1-vp-055", "ws-k-013", "c1-np-008a"],
+      "words": 120,
+      "model": "Der Meenakshi-Tempel in Madurai\n\nMitten in der Altstadt von Madurai liegt der der Göttin Meenakshi und ihrem Gemahl Sundareshvara geweihte Tempel. Die Anlage zeichnet sich durch ihre vierzehn Tortürme aus, die mit Tausenden bunt bemalten Figuren bedeckt sind. Der höchste von ihnen misst über fünfzig Meter und ist schon von Weitem zu sehen.\n\nObgleich die Geschichte des Heiligtums viel weiter zurückreicht, stammt seine heutige Gestalt vor allem aus dem 16. und 17. Jahrhundert. Damals ließen die Nayak-Herrscher die Anlage Schritt für Schritt erweitern; vollendet wurde sie erst nach mehreren Generationen. Die sorgfältig gearbeiteten Säulen der großen Halle zeugen vom Können der Steinmetze.\n\nBesonders beeindruckt mich, dass der Tempel kein Museum ist. Jeden Tag kommen Tausende Gläubige hierher, und rund um die Mauern wird gehandelt, gegessen und gefeiert. Der Bezug zum Alltag der Stadt ist nie verloren gegangen. Wer Madurai verstehen will, sollte hier anfangen."
+    },
+    {
+      "id": "s15",
+      "type": "alltag",
+      "title": "Partizipien im Stadtbild",
+      "minutes": 5,
+      "text": "Schilder, Bautafeln und Anzeigen sind voller Partizipien, weil sie wenig Platz haben. Achte auf deinem nächsten Weg durch die Stadt darauf, und sieh dir dabei die Häuser einmal genauer an.",
+      "points": [
+        "Such nach drei Partizipien auf Schildern oder Plakaten, zum Beispiel „Frisch gestrichen“, „Spielende Kinder“, „Durchgehend geöffnet“ oder „Zu vermietende Gewerbefläche“. Löse eines davon im Kopf in einen Relativsatz auf.",
+        "Beschreib drei Gebäude auf deinem Weg mit einem Partizipialattribut: „das frisch gestrichene Eckhaus“, „die mit Efeu bewachsene Mauer“, „der gerade entstehende Neubau“.",
+        "Wenn du an einem alten Gebäude eine Tafel findest: Lies sie und merk dir, wann und für wen das Haus gebaut wurde. Erzähl es am Abend jemandem in zwei Sätzen."
+      ]
+    }
+  ]
+}

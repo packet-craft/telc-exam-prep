@@ -1,0 +1,848 @@
+{
+  "id": "sprachvergleich",
+  "title": "Ich Tamil lerne",
+  "topic": "Tamil, Malayalam und Deutsch im Vergleich",
+  "description": "Sprachtandem am Küchentisch: Jonas lernt Tamil von Meena, Anjali mischt sich mit Malayalam ein, und alle drei entdecken, dass der deutsche Nebensatz fast südindisch gebaut ist.",
+  "color": "lavender",
+  "grammar": "Wortstellung im Satz",
+  "minutes": 126,
+  "goals": [
+    "Ich kann Unterschiede und Ähnlichkeiten zwischen meiner Muttersprache und dem Deutschen beschreiben.",
+    "Ich kann das Verb im Haupt- und im Nebensatz an die richtige Stelle setzen und das Mittelfeld ordnen.",
+    "Ich kann in einem Beitrag erklären, was mir beim Deutschlernen hilft und was mir schwerfällt.",
+    "Ich kann lange und kurze Vokale hören und deutlich unterscheiden."
+  ],
+  "steps": [
+    {
+      "id": "s1",
+      "type": "story",
+      "title": "Donnerstags um sieben",
+      "minutes": 3,
+      "text": "Mitte Dezember. Am Küchenfenster klebt ein Papierstern, und auf dem Tisch liegen Jonas’ Vokabelheft, drei Mandarinen und ein Rest Stollen von Oma Gerda. Meena und Jonas haben [[einen festen Termin vereinbart|nv-029]]: Donnerstags um sieben ist Sprachtandem. Eine halbe Stunde Tamil, eine halbe Stunde Deutsch.\n\nJonas ist [[aufgeschlossen gegenüber|c1-ap-002]] allem, was mit Sprachen zu tun hat, und [[vertieft sich|c1-vp-032]] sofort in sein Heft. „Naan Tamil padikkiren“, liest er langsam vor. „Ich Tamil lerne. Das Verb kommt also wirklich ganz am Ende?“\n\n„Immer“, sagt Meena. „Daran führt kein Weg vorbei.“\n\n„Bei uns auch“, ruft Anjali von der Fensterbank herüber, ohne von ihrem Skizzenblock aufzusehen. „Nur dass wir im Malayalam keine Personalendung brauchen. Viel praktischer.“\n\n„Du bist heute gar nicht dran“, sagt Meena.\n\n„Ich [[leiste nur einen Beitrag|nv-009]] zur Völkerverständigung.“\n\nJonas schreibt beide Sätze untereinander. Die tamilische Schrift mit ihren runden Bögen [[erweist sich|c1-vp-048]] allerdings als erste [[Hürde|ws-n-014]]: Sein „ka“ sieht aus wie eine umgefallene Brezel. Meena verkneift sich das Lachen und macht lieber ein Foto.",
+      "prompt": "Wie heißt „Ich lerne Deutsch“ in deiner Muttersprache? Sag den Satz laut und achte darauf, wo das Verb steht."
+    },
+    {
+      "id": "s2",
+      "type": "karten",
+      "title": "Wörter für den Vergleich",
+      "minutes": 8,
+      "intro": "Mit diesen Ausdrücken kannst du Sprachen vergleichen. Du brauchst sie gleich im Lesetext. Überleg bei jeder Karte zuerst selbst, dann tippe sie an.",
+      "preview": [
+        "vp-053",
+        "c1-vp-026",
+        "c1-vp-045",
+        "vp-079",
+        "vp-055",
+        "ws-v-020",
+        "c1-vp-048",
+        "ws-n-014"
+      ]
+    },
+    {
+      "id": "s3",
+      "type": "lesen",
+      "title": "Fern und doch ähnlich?",
+      "minutes": 15,
+      "text": "sprachvergleich",
+      "intro": "Nach der Tandemstunde will Jonas es genau wissen. Im Lehramtsstudium hat er gelernt, Sprachen zu vergleichen. Diesen Überblick hat er für Meena und Anjali herausgesucht."
+    },
+    {
+      "id": "s4",
+      "type": "zuordnen",
+      "title": "Fachwörter am Küchentisch",
+      "minutes": 3,
+      "lead": "Jonas wirft mit Fachwörtern um sich. Welche Erklärung gehört zu welchem Begriff?",
+      "pairs": [
+        [
+          "das Vorfeld",
+          "der Platz vor dem konjugierten Verb im Hauptsatz"
+        ],
+        [
+          "die Satzklammer",
+          "zwei Verbteile, die den mittleren Teil des Satzes einrahmen"
+        ],
+        [
+          "die Postposition",
+          "ein Wort, das wie eine Präposition wirkt, aber hinter dem Nomen steht"
+        ],
+        [
+          "das Genus",
+          "das grammatische Geschlecht eines Nomens"
+        ],
+        [
+          "der Kasus",
+          "die Form, an der man die Rolle eines Nomens im Satz erkennt"
+        ],
+        [
+          "agglutinierend",
+          "so nennt man Sprachen, die mehrere Endungen aneinanderhängen"
+        ],
+        [
+          "das Kompositum",
+          "ein Wort, das aus mehreren Wörtern zusammengesetzt ist"
+        ]
+      ]
+    },
+    {
+      "id": "s5",
+      "type": "grammatik",
+      "title": "Wortstellung: Wo steht was?",
+      "minutes": 15,
+      "explanation": "Im deutschen Satz hat das Verb einen festen Platz. Im Hauptsatz steht das konjugierte Verb an zweiter Stelle, im Nebensatz am Ende. Besteht das Prädikat aus zwei Teilen, bilden sie eine Klammer um den Rest des Satzes: die Satzklammer.\n\nTamil und Malayalam stellen das Verb grundsätzlich ans Satzende. Deshalb fühlt sich der deutsche Nebensatz für dich vermutlich vertraut an. Mehr Aufmerksamkeit brauchen der Hauptsatz und das Mittelfeld, also alles, was zwischen den beiden Verbteilen steht. Dort gilt eine übliche Reihenfolge, von der man nur abweicht, wenn man etwas betonen möchte.",
+      "rules": [
+        {
+          "rule": "Hauptsatz: Das konjugierte Verb steht auf Position 2. Davor, im Vorfeld, steht genau ein Satzglied.",
+          "example": "Jonas lernt seit Oktober Tamil. · Seit Oktober lernt Jonas Tamil."
+        },
+        {
+          "rule": "Satzklammer: Der zweite Verbteil (Partizip, Infinitiv, trennbare Vorsilbe) steht am Satzende.",
+          "example": "Meena hat ihm gestern die Schrift erklärt. · Anjali mischt sich ständig ein."
+        },
+        {
+          "rule": "Nebensatz: Das konjugierte Verb steht ganz am Ende, wie im Tamil und im Malayalam.",
+          "example": "Jonas staunt, weil das Verb im Tamil immer am Satzende steht."
+        },
+        {
+          "rule": "Steht der Nebensatz vorn, besetzt er das Vorfeld. Der Hauptsatz beginnt dann mit dem Verb.",
+          "example": "Wenn Jonas Tamil spricht, lacht Anjali."
+        },
+        {
+          "rule": "Zwei Nomen als Objekte: Dativ vor Akkusativ.",
+          "example": "Meena erklärt ihrem Mitbewohner die Regel."
+        },
+        {
+          "rule": "Pronomen stehen vor Nomen. Bei zwei Pronomen: Akkusativ vor Dativ.",
+          "example": "Meena erklärt ihm die Regel. · Meena erklärt sie ihm."
+        },
+        {
+          "rule": "Angaben im Mittelfeld meist in der Reihenfolge temporal – kausal – modal – lokal (wann? warum? wie? wo?).",
+          "example": "Jonas übt jeden Abend wegen der Prüfung konzentriert in der Küche."
+        },
+        {
+          "rule": "„nicht“ verneint den ganzen Satz: Es steht weit hinten, aber vor dem zweiten Verbteil, vor einem Adjektiv beim Verb „sein“ und vor einer Ortsangabe.",
+          "example": "Jonas versteht den Satz nicht. · Er hat ihn nicht verstanden. · Das ist nicht schwer. · Er wohnt nicht in Dresden."
+        },
+        {
+          "rule": "„nicht“ verneint nur einen Teil: Es steht direkt davor, oft folgt „sondern“.",
+          "example": "Anjali kommt nicht aus Tamil Nadu, sondern aus Kerala."
+        }
+      ],
+      "table": {
+        "caption": "Derselbe Satz, vier Möglichkeiten",
+        "head": [
+          "Vorfeld",
+          "Verb (Position 2)",
+          "Mittelfeld",
+          "Satzende"
+        ],
+        "rows": [
+          [
+            "Jonas",
+            "hat",
+            "ihr gestern ein Wörterbuch",
+            "geschenkt."
+          ],
+          [
+            "Gestern",
+            "hat",
+            "Jonas ihr ein Wörterbuch",
+            "geschenkt."
+          ],
+          [
+            "Das Wörterbuch",
+            "hat",
+            "er ihr gestern",
+            "geschenkt."
+          ],
+          [
+            "…, weil",
+            "–",
+            "er ihr gestern ein Wörterbuch",
+            "geschenkt hat."
+          ]
+        ]
+      },
+      "tip": "Wenn du mit Tamil oder Malayalam aufgewachsen bist: Bilde den Satz im Kopf zuerst als Nebensatz, das ist deine gewohnte Reihenfolge. Hol dann nur das konjugierte Verb nach vorn auf Position 2, alles andere bleibt stehen.",
+      "lead": "Forme um, ergänze oder wähle den richtigen Satz. Über manchen Lücken steht der Satz, den du umformen sollst.",
+      "items": [
+        {
+          "source": "Jonas lernt seit Oktober Tamil.",
+          "text": "Seit Oktober {lernt} {Jonas} Tamil.",
+          "explanation": "Steht die Zeitangabe im Vorfeld, bleibt das Verb auf Position 2. Das Subjekt rückt hinter das Verb."
+        },
+        {
+          "source": "Im Tamil steht das Verb am Satzende.",
+          "text": "Jonas wundert sich darüber, dass im Tamil das Verb am Satzende {steht}.",
+          "explanation": "Im Nebensatz mit „dass“ steht das konjugierte Verb ganz am Ende."
+        },
+        {
+          "source": "Anjali will sich in jedes Gespräch einmischen.",
+          "text": "Anjali {mischt} sich in jedes Gespräch {ein}.",
+          "explanation": "Satzklammer bei trennbaren Verben: Der Verbstamm steht auf Position 2, die Vorsilbe am Satzende."
+        },
+        {
+          "source": "Jonas spricht Tamil. Anjali lacht.",
+          "text": "Wenn Jonas Tamil {spricht}, {lacht} {Anjali}.",
+          "explanation": "Im Nebensatz steht das Verb am Ende. Der Nebensatz besetzt das Vorfeld, deshalb folgt im Hauptsatz sofort das Verb und erst dann das Subjekt."
+        },
+        {
+          "question": "Meena hat ihrem Mitbewohner die Regel erklärt. Wie heißt der Satz, wenn beide Objekte Pronomen sind?",
+          "options": [
+            "Meena hat ihm sie erklärt.",
+            "Meena hat sie ihm erklärt.",
+            "Meena hat erklärt sie ihm."
+          ],
+          "answer": 1,
+          "explanation": "Bei zwei Pronomen steht der Akkusativ (sie) vor dem Dativ (ihm). Das Partizip bleibt am Satzende."
+        },
+        {
+          "question": "Welcher Satz hat die übliche Reihenfolge der Angaben?",
+          "options": [
+            "Jonas übt in der Küche geduldig jeden Abend.",
+            "Jonas übt geduldig in der Küche jeden Abend.",
+            "Jonas übt jeden Abend geduldig in der Küche."
+          ],
+          "answer": 2,
+          "explanation": "temporal (jeden Abend) – modal (geduldig) – lokal (in der Küche)."
+        },
+        {
+          "question": "Welcher Satz ist richtig gebaut?",
+          "options": [
+            "Meena hat es ihrem Mitbewohner geschenkt.",
+            "Meena hat ihrem Mitbewohner es geschenkt.",
+            "Meena hat geschenkt es ihrem Mitbewohner."
+          ],
+          "answer": 0,
+          "explanation": "Pronomen stehen im Mittelfeld vor Nomen: erst „es“, dann „ihrem Mitbewohner“."
+        },
+        {
+          "question": "Welcher Satz verneint die ganze Aussage?",
+          "options": [
+            "Anjali hat nicht die tamilische Schrift gelernt.",
+            "Anjali hat die tamilische Schrift nicht gelernt.",
+            "Anjali hat die tamilische Schrift gelernt nicht."
+          ],
+          "answer": 1,
+          "explanation": "Verneint „nicht“ den ganzen Satz, steht es vor dem zweiten Verbteil. „nicht die tamilische Schrift“ verneint nur das Objekt und lässt ein „sondern …“ erwarten."
+        },
+        {
+          "text": "Meena kommt {nicht} aus Kerala, {sondern} aus Tamil Nadu.",
+          "explanation": "Hier wird nur ein Satzteil verneint: „nicht“ steht direkt davor, die Korrektur folgt mit „sondern“."
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "type": "hoeren",
+      "title": "Tandemstunde zu dritt",
+      "minutes": 8,
+      "intro": "Donnerstagabend in der WG-Küche. Meena bringt Jonas seinen ersten tamilischen Satz bei, und Anjali kann es nicht lassen, auf Malayalam dazwischenzureden.",
+      "speakers": {
+        "M": {
+          "name": "Meena",
+          "voice": "f"
+        },
+        "J": {
+          "name": "Jonas",
+          "voice": "m"
+        },
+        "A": {
+          "name": "Anjali",
+          "voice": "f"
+        }
+      },
+      "transcript": [
+        {
+          "speaker": "J",
+          "text": "So, das Heft ist offen, der Tee ist fertig. Womit fangen wir heute an?"
+        },
+        {
+          "speaker": "M",
+          "text": "Mit einem ganz einfachen Satz. „Naan Tamil padikkiren.“ Das heißt: Ich lerne Tamil."
+        },
+        {
+          "speaker": "J",
+          "text": "Naan Tamil padikkiren. Moment, wörtlich steht da also „Ich Tamil lerne“?"
+        },
+        {
+          "speaker": "M",
+          "text": "Genau. Das Verb kommt bei uns grundsätzlich zum Schluss, egal, was davor steht."
+        },
+        {
+          "speaker": "A",
+          "text": "Bei uns übrigens auch. Auf Malayalam heißt das „Njan Malayalam padikkunnu“."
+        },
+        {
+          "speaker": "J",
+          "text": "Das klingt ja fast gleich! Nur die Endung ist anders, oder?"
+        },
+        {
+          "speaker": "A",
+          "text": "Gut gehört. Und jetzt kommt das Beste: „padikkunnu“ bleibt immer gleich. Ich, du, wir, ganz egal. Bei Meena musst du dagegen für jede Person eine eigene Endung pauken."
+        },
+        {
+          "speaker": "M",
+          "text": "Na ja, das kennt er doch aus dem Deutschen. Ich lerne, du lernst, er lernt."
+        },
+        {
+          "speaker": "J",
+          "text": "Stimmt schon. Aber sagt mal, wenn das Verb bei euch immer am Ende steht, dann müsste euch der deutsche Nebensatz doch eigentlich leichtfallen?"
+        },
+        {
+          "speaker": "M",
+          "text": "Tut er auch! „Weil ich Tamil lerne“, das fühlt sich für mich völlig normal an. Schwierig ist der Hauptsatz. Ständig will ich das Verb nach hinten schieben."
+        },
+        {
+          "speaker": "A",
+          "text": "Und die Artikel, vergiss die Artikel nicht. Warum ist der Löffel männlich und die Gabel weiblich? Das konnte mir bis heute keiner erklären."
+        },
+        {
+          "speaker": "J",
+          "text": "Ich auch nicht, ehrlich gesagt. Das muss man halt mitlernen. Aber dafür habt ihr ja eure Endungen. Wie war das noch mal mit „im Haus“?"
+        },
+        {
+          "speaker": "M",
+          "text": "„Veettil“. „Veedu“ ist das Haus, und die Endung macht daraus „im Haus“."
+        },
+        {
+          "speaker": "A",
+          "text": "Bei uns genauso: „veettil“. Da sind wir uns ausnahmsweise mal einig."
+        },
+        {
+          "speaker": "J",
+          "text": "Also ein Wort statt zwei. Eigentlich ganz schön praktisch. Okay, ich versuche es mal: „Naan veettil padikkiren.“"
+        },
+        {
+          "speaker": "M",
+          "text": "Ich lerne zu Hause. Richtig! Und das Verb steht brav am Ende."
+        },
+        {
+          "speaker": "A",
+          "text": "Na bitte. Noch drei Wochen, und er bestellt in Madurai sein Essen selbst."
+        }
+      ],
+      "items": [
+        {
+          "question": "Was bedeutet der erste tamilische Satz, den Jonas lernt?",
+          "options": [
+            "Ich lerne Tamil.",
+            "Ich spreche Tamil.",
+            "Ich komme aus Tamil Nadu."
+          ],
+          "answer": 0,
+          "explanation": "„Naan Tamil padikkiren.“ Das heißt: Ich lerne Tamil."
+        },
+        {
+          "question": "Was hebt Anjali am Verb im Malayalam hervor?",
+          "options": [
+            "Es steht im Hauptsatz an zweiter Stelle.",
+            "Es hat für jede Person eine eigene Endung.",
+            "Es bleibt für alle Personen gleich."
+          ],
+          "answer": 2,
+          "explanation": "„‚padikkunnu‘ bleibt immer gleich. Ich, du, wir, ganz egal.“"
+        },
+        {
+          "question": "Meena findet den deutschen Nebensatz schwieriger als den Hauptsatz.",
+          "options": [
+            "Richtig",
+            "Falsch"
+          ],
+          "answer": 1,
+          "explanation": "Der Nebensatz fühlt sich für sie „völlig normal“ an. „Schwierig ist der Hauptsatz.“"
+        },
+        {
+          "question": "Was hat Anjali bis heute niemand erklären können?",
+          "options": [
+            "warum das Verb im Nebensatz am Ende steht",
+            "warum Löffel und Gabel verschiedene Artikel haben",
+            "warum man im Deutschen zwei Wörter für „im Haus“ braucht"
+          ],
+          "answer": 1,
+          "explanation": "„Warum ist der Löffel männlich und die Gabel weiblich? Das konnte mir bis heute keiner erklären.“"
+        },
+        {
+          "question": "Das Wort für „im Haus“ lautet im Tamil und im Malayalam gleich.",
+          "options": [
+            "Richtig",
+            "Falsch"
+          ],
+          "answer": 0,
+          "explanation": "Meena sagt „veettil“, und Anjali antwortet: „Bei uns genauso: ‚veettil‘.“"
+        },
+        {
+          "question": "Wie findet Jonas es, dass eine Endung die Präposition ersetzt?",
+          "options": [
+            "Er hält es für unnötig kompliziert.",
+            "Er findet es praktisch.",
+            "Er kann es nicht nachvollziehen."
+          ],
+          "answer": 1,
+          "explanation": "„Also ein Wort statt zwei. Eigentlich ganz schön praktisch.“"
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "type": "satzbau",
+      "title": "Hauptsätze bauen",
+      "minutes": 5,
+      "lead": "Das konjugierte Verb gehört auf Position 2, der zweite Verbteil ans Satzende. Dazwischen stehen Pronomen vor Nomen. Bau die Sätze zusammen.",
+      "items": [
+        {
+          "parts": [
+            "Im Tamil",
+            "steht",
+            "das Verb",
+            "immer",
+            "am Satzende."
+          ],
+          "also": [
+            [
+              "Im Tamil",
+              "steht",
+              "immer",
+              "das Verb",
+              "am Satzende."
+            ]
+          ],
+          "explanation": "Die Angabe „Im Tamil“ besetzt das Vorfeld, das Verb folgt auf Position 2, erst danach kommt das Subjekt."
+        },
+        {
+          "parts": [
+            "Meena",
+            "hat",
+            "ihm",
+            "die Regel",
+            "schon dreimal",
+            "erklärt."
+          ],
+          "also": [
+            [
+              "Meena",
+              "hat",
+              "ihm",
+              "schon dreimal",
+              "die Regel",
+              "erklärt."
+            ]
+          ],
+          "explanation": "Satzklammer: hat … erklärt. Das Pronomen „ihm“ steht direkt hinter dem Verb, vor dem Nomen."
+        },
+        {
+          "parts": [
+            "Gestern",
+            "hat",
+            "sie",
+            "es",
+            "ihm",
+            "geschenkt."
+          ],
+          "explanation": "Drei Pronomen im Mittelfeld: Nominativ (sie) vor Akkusativ (es) vor Dativ (ihm)."
+        },
+        {
+          "parts": [
+            "Anjali",
+            "mischt",
+            "sich",
+            "ständig",
+            "in das Gespräch",
+            "ein."
+          ],
+          "explanation": "Trennbares Verb: „mischt“ auf Position 2, „ein“ am Satzende. Das Reflexivpronomen steht gleich hinter dem Verb."
+        },
+        {
+          "parts": [
+            "Jonas",
+            "kann",
+            "das Wort",
+            "noch",
+            "nicht",
+            "richtig",
+            "aussprechen."
+          ],
+          "explanation": "Modalverb auf Position 2, Infinitiv am Ende. „nicht“ steht vor der Angabe „richtig“, auf die es sich bezieht."
+        }
+      ]
+    },
+    {
+      "id": "s8",
+      "type": "aussprache",
+      "title": "Staat oder Stadt?",
+      "minutes": 6,
+      "focus": "Lange und kurze Vokale",
+      "explanation": "Im Deutschen entscheidet die Länge eines Vokals oft über die Bedeutung: Leipzig ist eine Stadt, Sachsen ist ein Freistaat. Die gute Nachricht: Tamil und Malayalam unterscheiden ebenfalls kurze und lange Vokale. Im Tamil ist „kal“ ein Stein und „kaal“ ein Bein, „pal“ ein Zahn und „paal“ die Milch. Dein Ohr kennt den Unterschied also schon.\n\nNeu ist zweierlei. Erstens klingt der kurze Vokal im Deutschen zugleich offener und lockerer als der lange: Hör genau auf „Miete“ und „Mitte“. Zweitens verrät die Schreibung die Länge. Lang sind Vokale mit Doppelvokal (Staat, Beet), mit h (fühlen, Höhle) und das ie (Miete). Kurz ist der Vokal vor einem doppelten Konsonanten (Mitte, Hölle, Bett).",
+      "tip": "Langer Vokal: Lippen und Zunge sind gespannt, du hältst den Laut einen Moment aus. Kurzer Vokal: Der Mund ist locker, und du springst sofort auf den nächsten Konsonanten. Zieh beim Üben die Hände bei langen Vokalen auseinander und klatsch bei kurzen einmal kurz.",
+      "items": [
+        {
+          "text": "der Staat – die Stadt",
+          "note": "langes a (aa), kurzes a (dt)"
+        },
+        {
+          "text": "die Miete – die Mitte",
+          "note": "langes i (ie), kurzes i (tt)"
+        },
+        {
+          "text": "die Höhle – die Hölle",
+          "note": "langes ö (h), kurzes ö (ll)"
+        },
+        {
+          "text": "fühlen – füllen",
+          "note": "langes ü (h), kurzes ü (ll)"
+        },
+        {
+          "text": "das Beet – das Bett",
+          "note": "langes e (ee), kurzes e (tt)"
+        },
+        {
+          "text": "der Ofen – offen",
+          "note": "langes o, kurzes o (ff)"
+        },
+        {
+          "text": "Sprache, Satz, Zahl, Fall",
+          "note": "lang, kurz, lang, kurz"
+        },
+        {
+          "text": "In der Mitte des Monats zahlen wir die Miete."
+        },
+        {
+          "text": "Wir fühlen uns wohl und füllen die Tassen mit Tee."
+        },
+        {
+          "text": "Im Beet steht kein Bett, und im Bett wächst kein Beet.",
+          "note": "Zungenbrecher: erst langsam, dann schneller"
+        }
+      ]
+    },
+    {
+      "id": "s9",
+      "type": "story",
+      "title": "Weil ich heute Reis koche",
+      "minutes": 3,
+      "text": "Eine halbe Stunde später ist der Stollen aufgegessen, und die Rollen sind vertauscht. Jetzt ist Deutsch dran, und Meena stöhnt über die Wortstellung.\n\n„Schreib einfach einen Nebensatz“, sagt Jonas. „Weil ich heute Reis koche.“\n\nMeena [[übersetzt|px-086]] den Satz im Kopf ins Tamil und stutzt. „Das ist ja unsere Reihenfolge! Ich, heute, Reis, koche.“\n\n„Siehst du. Im Nebensatz [[weicht|px-039]] das Deutsche kaum von eurem Satzbau ab.“\n\n„Dann schreibe ich ab jetzt nur noch Nebensätze.“\n\n„Das kann ich gut [[nachvollziehen|ws-v-020]]“, sagt Anjali, „aber Frau Prof. Albrecht vermutlich nicht.“\n\nZum Schluss will Jonas „Tamil“ so aussprechen wie Meena, mit dem Laut am Ende, den es im Deutschen nicht gibt. Er biegt die Zunge nach hinten, und heraus kommt etwas zwischen „l“ und „r“. Anjali legt nach: „Jetzt sag dreimal schnell ‚pazham‘. Das heißt Frucht, bei Meena wie bei mir.“\n\nJonas scheitert dreimal. Dann schreibt er ein Wort in sein Heft und schiebt es über den Tisch: „Weihnachtsmarktglühweintassenpfand. Bitte sehr.“\n\nMeena zählt die Buchstaben. „Wie [[kommt|c1-nv-082]] so ein Wort überhaupt zustande?“\n\n„Man hängt einfach alles aneinander“, sagt Jonas. „Fast wie bei euch.“",
+      "prompt": "Welches deutsche Wort ist das längste, das du kennst? Und welcher Laut deiner Muttersprache ist für Deutsche am schwersten?"
+    },
+    {
+      "id": "s10",
+      "type": "luecken",
+      "title": "Endungen und Präpositionen",
+      "minutes": 6,
+      "lead": "Was Tamil und Malayalam mit Endungen am Nomen lösen, erledigen im Deutschen Artikel, Adjektivendungen und Präpositionen. Ergänze die Endung oder die Präposition.",
+      "items": [
+        {
+          "text": "Tamil ist eine sehr alt{e} Sprache mit einer eigen{en} Schrift.",
+          "explanation": "Nominativ feminin nach „eine“: -e. mit + Dativ nach „einer“: -en."
+        },
+        {
+          "text": "Im deutsch{en} Nebensatz steht das konjugiert{e} Verb am Ende.",
+          "explanation": "in + Dativ maskulin nach „im“ (= in dem): -en. Nominativ neutrum nach „das“: -e."
+        },
+        {
+          "text": "Lang{e} zusammengesetzt{e} Wörter gibt es in viel{en} Sprachen.",
+          "explanation": "es gibt + Akkusativ, Plural ohne Artikel: -e, -e. in + Dativ Plural: -en."
+        },
+        {
+          "text": "Wegen fehlend{er} Artikel in ihrer Muttersprache bereitet Meena das deutsch{e} Genus erhebliche Mühe.",
+          "explanation": "wegen + Genitiv, Plural ohne Artikel: -er. Nominativ neutrum nach „das“: -e (das Genus ist das Subjekt)."
+        },
+        {
+          "text": "Meena ist {mit} dem Verb am Satzende vertraut und kann {auf} dieses Wissen zurückgreifen.",
+          "explanation": "vertraut mit + Dat.; zurückgreifen auf + Akk."
+        },
+        {
+          "text": "Jonas ist aufgeschlossen {gegenüber} fremden Sprachen und vertieft sich gern {in} sein Vokabelheft.",
+          "explanation": "aufgeschlossen gegenüber + Dat.; sich vertiefen in + Akk."
+        },
+        {
+          "text": "Die Wortstellung richtet sich {nach} festen Regeln, {von} denen man nur selten abweicht.",
+          "explanation": "sich richten nach + Dat.; abweichen von + Dat., hier im Relativsatz: von denen."
+        },
+        {
+          "text": "Anjali stößt im Lesetext {auf} viele Fachwörter; {darüber} verschafft sie sich erst einmal einen Überblick.",
+          "explanation": "stoßen auf + Akk.; der Überblick über + Akk., hier als da-Wort: darüber."
+        }
+      ]
+    },
+    {
+      "id": "s11",
+      "type": "sprachbausteine",
+      "title": "Du oder Sie?",
+      "minutes": 8,
+      "lead": "Jonas hat für das Tandem einen kurzen Text über die Anrede geschrieben. Wähle für jede Lücke das passende Wort.",
+      "text": "Kaum eine Frage beschäftigt Deutschlernende so sehr {1} die nach der richtigen Anrede: du oder Sie? Die Wahl der Anrede {2} sich nach dem Alter, der Situation und der Beziehung zwischen den Gesprächspartnern. Unter Studierenden ist das Du üblich, {3} man Lehrende in der Regel siezt.\n\nFür Meena und Anjali ist diese Unterscheidung nichts Neues, {4} auch Tamil und Malayalam verfügen {5} eine vertraute und eine höfliche Form der Anrede. In beiden Sprachen dient die höfliche Form zugleich als Mehrzahl. {6} gibt es einen Unterschied: Im Deutschen wird das Du irgendwann ausdrücklich {7}, meist von der älteren Person. Daran mussten sich die beiden erst gewöhnen.\n\nSchwierig bleibt die Frage, {8} man wechseln darf. Jonas rät: {9} Zweifel lieber einmal zu oft siezen. Wer beim Sie bleibt, {10} ihm niemand das Du angeboten hat, macht nichts falsch.",
+      "gaps": [
+        {
+          "options": [
+            "als",
+            "wie",
+            "denn",
+            "dass"
+          ],
+          "answer": 1,
+          "explanation": "Vergleich der Gleichheit: so sehr wie. „als“ steht nur nach dem Komparativ (mehr als)."
+        },
+        {
+          "options": [
+            "richtet",
+            "hält",
+            "wendet",
+            "bezieht"
+          ],
+          "answer": 0,
+          "explanation": "sich richten nach + Dat. = von etwas abhängen. „sich halten an“, „sich wenden an“ und „sich beziehen auf“ brauchen andere Präpositionen."
+        },
+        {
+          "options": [
+            "dagegen",
+            "jedoch",
+            "wohingegen",
+            "trotzdem"
+          ],
+          "answer": 2,
+          "explanation": "Das Verb steht am Ende (siezt), also ein Nebensatz. Nur „wohingegen“ leitet einen Nebensatz ein; die anderen drei sind Adverbien und verlangen das Verb an Position 2."
+        },
+        {
+          "options": [
+            "weil",
+            "denn",
+            "da",
+            "deshalb"
+          ],
+          "answer": 1,
+          "explanation": "Nach der Lücke folgt ein Hauptsatz mit dem Verb an zweiter Stelle (verfügen). „denn“ steht auf Position 0; nach „weil“ und „da“ stünde das Verb am Ende, nach „deshalb“ sofort."
+        },
+        {
+          "options": [
+            "auf",
+            "an",
+            "mit",
+            "über"
+          ],
+          "answer": 3,
+          "explanation": "verfügen über + Akk."
+        },
+        {
+          "options": [
+            "Allerdings",
+            "Folglich",
+            "Nämlich",
+            "Sonst"
+          ],
+          "answer": 0,
+          "explanation": "„allerdings“ schränkt die Ähnlichkeit ein. „folglich“ und „sonst“ passen inhaltlich nicht, „nämlich“ kann nicht am Satzanfang stehen."
+        },
+        {
+          "options": [
+            "anbieten",
+            "anzubieten",
+            "angeboten",
+            "anbietend"
+          ],
+          "answer": 2,
+          "explanation": "Vorgangspassiv: wird + Partizip II. Das Partizip steht am Ende der Satzklammer."
+        },
+        {
+          "options": [
+            "wenn",
+            "wann",
+            "als",
+            "falls"
+          ],
+          "answer": 1,
+          "explanation": "Indirekte Frage nach dem Zeitpunkt: die Frage, wann … „wenn“, „als“ und „falls“ leiten keine indirekte Frage ein."
+        },
+        {
+          "options": [
+            "Am",
+            "Beim",
+            "Im",
+            "Zum"
+          ],
+          "answer": 2,
+          "explanation": "Feste Verbindung: im Zweifel = wenn man nicht sicher ist."
+        },
+        {
+          "options": [
+            "sobald",
+            "bevor",
+            "damit",
+            "solange"
+          ],
+          "answer": 3,
+          "explanation": "solange = während der ganzen Zeit, in der etwas (noch nicht) gilt. „sobald“ und „damit“ ergeben hier keinen Sinn, und „bevor“ steht nicht mit einer Verneinung."
+        }
+      ]
+    },
+    {
+      "id": "s12",
+      "type": "satzbau",
+      "title": "Nebensätze und Mittelfeld",
+      "minutes": 5,
+      "lead": "Jetzt wird es länger. Im Nebensatz wandert das konjugierte Verb ans Ende, und im Mittelfeld gilt: wann, warum, wie, wo.",
+      "items": [
+        {
+          "parts": [
+            "Jonas",
+            "freut sich,",
+            "weil",
+            "er",
+            "den Satz",
+            "sofort",
+            "verstanden",
+            "hat."
+          ],
+          "also": [
+            [
+              "Jonas",
+              "freut sich,",
+              "weil",
+              "er",
+              "sofort",
+              "den Satz",
+              "verstanden",
+              "hat."
+            ]
+          ],
+          "explanation": "Im Nebensatz mit „weil“ steht das konjugierte Verb (hat) ganz am Ende, hinter dem Partizip. Das Pronomen „er“ steht direkt nach der Konjunktion."
+        },
+        {
+          "parts": [
+            "Wenn",
+            "Jonas",
+            "Tamil",
+            "spricht,",
+            "muss",
+            "Anjali",
+            "jedes Mal",
+            "lachen."
+          ],
+          "explanation": "Der Nebensatz steht im Vorfeld, deshalb beginnt der Hauptsatz mit dem Verb (muss). Der Infinitiv steht am Satzende."
+        },
+        {
+          "parts": [
+            "Meena",
+            "übt",
+            "jeden Abend",
+            "wegen der Prüfung",
+            "konzentriert",
+            "in der Küche."
+          ],
+          "explanation": "Die übliche Reihenfolge der Angaben: temporal (jeden Abend) – kausal (wegen der Prüfung) – modal (konzentriert) – lokal (in der Küche)."
+        },
+        {
+          "parts": [
+            "Anjali",
+            "kommt",
+            "nicht",
+            "aus Tamil Nadu,",
+            "sondern",
+            "aus Kerala."
+          ],
+          "explanation": "„nicht“ steht direkt vor dem Satzteil, der verneint wird. Mit „sondern“ folgt die Korrektur."
+        },
+        {
+          "parts": [
+            "Meena",
+            "sagt,",
+            "dass",
+            "sie",
+            "das Verb",
+            "am liebsten",
+            "ans Ende",
+            "stellen",
+            "würde."
+          ],
+          "also": [
+            [
+              "Meena",
+              "sagt,",
+              "dass",
+              "sie",
+              "am liebsten",
+              "das Verb",
+              "ans Ende",
+              "stellen",
+              "würde."
+            ]
+          ],
+          "explanation": "Nebensatz mit „dass“: Infinitiv und konjugiertes Verb stehen am Ende, das konjugierte Verb (würde) zuletzt."
+        }
+      ]
+    },
+    {
+      "id": "s13",
+      "type": "sprechen",
+      "title": "Meine Sprache und Deutsch",
+      "minutes": 6,
+      "task": "Jonas fragt dich in der Tandemstunde: „Und wie ist das bei dir? Was ist in deiner Muttersprache ganz anders als im Deutschen, und was ist ähnlich?“ Antworte ihm in etwa 90 Sekunden.",
+      "points": [
+        "Nenne einen Unterschied, zum Beispiel bei der Wortstellung, den Artikeln oder der Schrift.",
+        "Nenne eine Ähnlichkeit, die dir beim Deutschlernen hilft.",
+        "Sag, was dir am schwersten fällt und wie du damit umgehst."
+      ],
+      "phrases": [
+        "Der größte Unterschied besteht darin, dass …",
+        "In meiner Muttersprache steht das Verb …, wohingegen …",
+        "Damit bin ich von klein auf vertraut.",
+        "Als größte Hürde erweist sich für mich …",
+        "Daraus kann ich Nutzen ziehen, denn …",
+        "Im Gegensatz zum Deutschen gibt es bei uns …"
+      ],
+      "cards": [
+        "c1-vp-007",
+        "ws-k-016",
+        "ap-019",
+        "ws-n-014",
+        "c1-nv-041"
+      ],
+      "seconds": 90
+    },
+    {
+      "id": "s14",
+      "type": "diktat",
+      "title": "Drei Sätze mit langen und kurzen Vokalen",
+      "minutes": 5,
+      "lead": "Achte beim Schreiben auf die Vokallänge: Doppelvokal, h und ie nach langen Vokalen, doppelter Konsonant nach kurzen.",
+      "sentences": [
+        "Im Hauptsatz steht das konjugierte Verb an zweiter Stelle.",
+        "Wer mit Tamil aufgewachsen ist, fühlt sich im deutschen Nebensatz sofort zu Hause.",
+        "Die Miete ist hoch, allerdings liegt die Wohnung mitten in der Stadt."
+      ]
+    },
+    {
+      "id": "s15",
+      "type": "schreiben",
+      "title": "Hilfe oder Hindernis?",
+      "minutes": 25,
+      "kind": "Beitrag für das Blog des Sprachenzentrums",
+      "task": "Das Sprachenzentrum der Universität sammelt Erfahrungsberichte zum Thema „Meine Muttersprache und Deutsch: Hilfe oder Hindernis?“. Schreib einen Beitrag.",
+      "points": [
+        "Beschreibe eine Ähnlichkeit zwischen deiner Muttersprache und dem Deutschen, die dir hilft.",
+        "Erkläre, was dir besonders schwerfällt und warum.",
+        "Gib anderen Lernenden einen Rat."
+      ],
+      "cards": [
+        "c1-vp-026",
+        "vp-079",
+        "ws-n-014",
+        "c1-vp-048",
+        "ws-k-004"
+      ],
+      "words": 120,
+      "model": "Meine Muttersprache und Deutsch: Hilfe oder Hindernis?\n\nAls ich anfing, Deutsch zu lernen, hielt ich meine Muttersprache Tamil dabei für nutzlos. Die beiden Sprachen schienen nichts gemeinsam zu haben. Inzwischen sehe ich das anders.\n\nBeim Lernen bin ich auf überraschende Ähnlichkeiten gestoßen. Im Tamil steht das Verb immer am Satzende, und genau so ist es im deutschen Nebensatz. Hier kann ich also auf mein Sprachgefühl zurückgreifen. Auch Kasus kenne ich von klein auf, nur werden sie bei uns durch Endungen ausgedrückt.\n\nAls größte Hürde erweisen sich für mich die Artikel. Im Tamil gibt es keine, und warum der Tisch männlich ist, die Tür aber weiblich, kann mir niemand erklären. Dennoch mache ich Fortschritte: Ich lerne jedes Nomen zusammen mit seinem Artikel.\n\nMein Rat an alle, die mit einer ganz anderen Sprache aufgewachsen sind: Sucht nicht nur nach den Unterschieden. Wer die Gemeinsamkeiten entdeckt, lernt leichter und mit mehr Freude.\n\nMeena S."
+    },
+    {
+      "id": "s16",
+      "type": "alltag",
+      "title": "Verben jagen",
+      "minutes": 5,
+      "text": "Überall in der Stadt hängen Sätze: an Haltestellen, in der Mensa, im Treppenhaus. Such dir heute drei davon aus und jag die Verben.",
+      "points": [
+        "Lies einen Aushang oder eine Durchsage mit: Wo steht das konjugierte Verb, wo der zweite Verbteil? „Bitte halten Sie sich während der Fahrt fest.“",
+        "Such einen Nebensatz (dass, weil, wenn) und prüfe: Steht das Verb am Ende, so wie du es aus deiner Muttersprache kennst?",
+        "Sag heute Abend einen Satz über deinen Tag zuerst in deiner Muttersprache und dann auf Deutsch. Welches Wort ist gewandert?",
+        "Achte auf drei Schildern auf doppelte Konsonanten (Mitte, Treppe, Müll) und sprich den Vokal davor bewusst kurz."
+      ]
+    }
+  ]
+}

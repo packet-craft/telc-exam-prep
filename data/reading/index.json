@@ -1,13 +1,18 @@
 {
   "texts": [
-    "architektur.json",
+    "uni-leben.json",
+    "smalltalk.json",
     "kueche.json",
-    "feste.json",
-    "landschaften.json",
-    "sprachen.json",
-    "tamil-literatur.json",
+    "kultur-deutschland.json",
     "sprachvergleich.json",
+    "sprachen.json",
+    "feste.json",
+    "natur.json",
+    "landschaften.json",
+    "architektur.json",
     "mode.json",
+    "tamil-literatur.json",
+    "psychologie.json",
     "patriarchat.json"
   ]
 }

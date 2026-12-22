@@ -1,0 +1,126 @@
+{
+  "id": "psychologie",
+  "title": "Lernen mit Plan: Was die Psychologie über Gedächtnis und Gewohnheiten weiß",
+  "description": "Vergessenskurve, verteiltes Lernen, Selbsttest und Schlaf: warum Wiederlesen wenig bringt und was stattdessen hilft.",
+  "color": "butter",
+  "minutes": 12,
+  "text": "Wer vor einer Prüfung nächtelang liest und markiert, hat am Morgen oft das Gefühl, alles zu wissen. Die Lernpsychologie hat erhebliche [[Zweifel an|c1-np-023]] dieser Methode, und ihre [[Einwände gegen|c1-np-010]] das bloße Wiederlesen sind [[stichhaltig|ws-a-016]]: Sie [[stützt sich|c1-vp-028]] auf Experimente, die seit mehr als hundert Jahren immer wieder bestätigt wurden.\n\nDen Anfang machte Hermann Ebbinghaus, der im späten 19. Jahrhundert an sich selbst untersuchte, wie schnell er sinnlose Silben wieder vergaß. Seine Vergessenskurve [[veranschaulicht|ws-v-025]], dass ein großer Teil des Gelernten schon nach kurzer Zeit verloren geht, [[es sei denn|ws-k-021]], man wiederholt es. [[Ausschlaggebend für|c1-ap-025]] das Behalten ist dabei weniger die Dauer des Lernens als seine Verteilung. [[Zieht|c1-nv-042]] man einen Vergleich zwischen zwei Lernweisen, so behält derjenige mehr, der den Stoff auf mehrere Tage verteilt, als derjenige, der ebenso lange am Stück lernt. Das [[gilt für|c1-vp-049b]] Vokabeln ebenso wie für Formeln.\n\nEbenso gut belegt ist der Nutzen des Selbsttests. Wer sich [[Fragen stellt|nv-006]] und die Antwort aus dem Gedächtnis holt, behält mehr als jemand, der denselben Abschnitt noch einmal liest. Beim Wiederlesen wirkt der Text vertraut; [[infolgedessen|ws-k-009]] [[geht|vp-064]] man davon aus, ihn zu beherrschen. Fachleute nennen das eine Illusion des Könnens. Karteikarten mit wachsenden Wiederholungsabständen sind deshalb besonders [[geeignet für|ap-005]] das Sprachenlernen, denn sie verbinden verteiltes Lernen mit Abrufübung.\n\nWarum fällt es trotzdem so schwer, danach zu handeln? Ein großer Teil des Alltags besteht aus Gewohnheiten, die an feste Auslöser gebunden sind: einen Ort, eine Uhrzeit, eine vorangehende Handlung. Wer sein Lernen auf kurze tägliche Einheiten [[umstellen|px-102]] möchte, sollte deshalb genau festlegen, wann und wo er [[an|vp-076]] seinen Karten arbeitet. Und wer aufschiebt, ist selten faul. Meist [[weicht|px-055]] er einem unangenehmen Gefühl aus, etwa der Angst vor dem Scheitern. Dann hilft es, freundlich mit sich [[umzugehen|px-088]], die Aufgabe zu zerlegen und sich selbst [[eine Frist zu setzen|nv-014]].\n\n[[Außer Frage steht|c1-nv-025]] schließlich, dass das Gehirn Ruhe braucht. Im Schlaf wird Gelerntes gefestigt; erst dann [[kommt|c1-nv-058]] die Arbeit des Tages wirklich zum Tragen. Durchlernte Nächte sind daher [[bedenklich|ws-a-005]]: Wer auf Schlaf verzichtet, [[geht|c1-nv-074]] das Risiko ein, viel zu lesen und wenig zu behalten. Die Forschung [[räumt|ws-v-012]] allerdings ein, dass keine Methode für alle gleich gut passt. Einen [[nennenswerten|ws-a-032]] Unterschied macht am Ende vor allem eines: regelmäßig anzufangen.",
+  "comprehension": [
+    {
+      "id": "psychologie-l1",
+      "question": "Worauf stützt die Lernpsychologie ihre Kritik am bloßen Wiederlesen?",
+      "options": [
+        "Auf Umfragen unter Studierenden kurz vor der Prüfung.",
+        "Auf Experimente, deren Ergebnisse seit Langem immer wieder bestätigt wurden.",
+        "Auf die persönliche Erfahrung einzelner Lehrender."
+      ],
+      "answer": 1,
+      "explanation": "„Sie stützt sich auf Experimente, die seit mehr als hundert Jahren immer wieder bestätigt wurden.“"
+    },
+    {
+      "id": "psychologie-l2",
+      "question": "Was zeigt die Vergessenskurve von Ebbinghaus?",
+      "options": [
+        "Dass sinnlose Silben leichter zu behalten sind als Vokabeln.",
+        "Dass man umso mehr behält, je länger man am Stück lernt.",
+        "Dass ohne Wiederholung schon bald ein großer Teil des Gelernten verloren geht."
+      ],
+      "answer": 2,
+      "explanation": "Die Kurve veranschaulicht, „dass ein großer Teil des Gelernten schon nach kurzer Zeit verloren geht, es sei denn, man wiederholt es“."
+    },
+    {
+      "id": "psychologie-l3",
+      "question": "Warum überschätzt man nach dem Wiederlesen leicht das eigene Wissen?",
+      "options": [
+        "Weil der Text vertraut wirkt und man deshalb glaubt, ihn zu beherrschen.",
+        "Weil man beim zweiten Lesen schneller vorankommt.",
+        "Weil man sich dabei ständig selbst Fragen stellt."
+      ],
+      "answer": 0,
+      "explanation": "„Beim Wiederlesen wirkt der Text vertraut; infolgedessen geht man davon aus, ihn zu beherrschen.“ Das ist die Illusion des Könnens."
+    },
+    {
+      "id": "psychologie-l4",
+      "question": "Wie erklärt der Text das Aufschieben?",
+      "options": [
+        "Wer aufschiebt, ist in der Regel einfach bequem.",
+        "Wer aufschiebt, geht meist einem unangenehmen Gefühl aus dem Weg.",
+        "Wer aufschiebt, hat zu viele feste Gewohnheiten."
+      ],
+      "answer": 1,
+      "explanation": "„Und wer aufschiebt, ist selten faul. Meist weicht er einem unangenehmen Gefühl aus, etwa der Angst vor dem Scheitern.“"
+    },
+    {
+      "id": "psychologie-l5",
+      "question": "Welche Einschränkung macht der Text am Ende?",
+      "options": [
+        "Schlaf ist nur in der Nacht vor der Prüfung wichtig.",
+        "Karteikarten eignen sich nur für das Sprachenlernen.",
+        "Es gibt keine Methode, die für alle Menschen gleich gut passt."
+      ],
+      "answer": 2,
+      "explanation": "„Die Forschung räumt allerdings ein, dass keine Methode für alle gleich gut passt.“"
+    }
+  ],
+  "grammar": [
+    {
+      "id": "psychologie-g1",
+      "text": "Karteikarten mit wachsend{en} Abständen verbinden verteilt{es} Lernen mit regelmäßig{er} Abrufübung.",
+      "explanation": "mit + Dativ Plural ohne Artikel: -en. Akkusativ neutrum ohne Artikel: -es (das Lernen). mit + Dativ feminin ohne Artikel: -er (der Abrufübung)."
+    },
+    {
+      "id": "psychologie-g2",
+      "source": "Man wiederholt den Stoff nicht, deshalb vergisst man ihn.",
+      "text": "Wenn man den Stoff wiederholen {würde}, {würde} man ihn nicht vergessen.",
+      "explanation": "Irreale Bedingung in der Gegenwart: Konjunktiv II in beiden Satzteilen, hier mit würde + Infinitiv. Aus „nicht wiederholen“ wird „wiederholen“ und umgekehrt."
+    },
+    {
+      "id": "psychologie-g3",
+      "text": "Die Forschung stützt sich {auf} Experimente, und {an} ihren Ergebnissen gibt es kaum Zweifel.",
+      "explanation": "sich stützen auf + Akk.; der Zweifel an + Dat."
+    },
+    {
+      "id": "psychologie-g4",
+      "source": "Er hat die Nacht durchgelernt, deshalb war er in der Prüfung müde.",
+      "text": "Wenn er die Nacht nicht durchgelernt {hätte}, {wäre} er in der Prüfung nicht müde gewesen.",
+      "explanation": "Irreale Bedingung in der Vergangenheit: hätte oder wäre + Partizip II. „lernen“ bildet das Perfekt mit haben, „sein“ mit sein."
+    },
+    {
+      "id": "psychologie-g5",
+      "text": "Wer aufschiebt, weicht meist einem unangenehm{en} Gefühl aus, etwa der Angst {vor} dem Scheitern.",
+      "explanation": "ausweichen + Dativ, nach „einem“: -en. Die Angst vor + Dat."
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "psychologie-w1",
+      "text": "Ihr Argument war so {stichhaltig}, dass niemand etwas dagegen sagen konnte.",
+      "choices": ["stichhaltig", "bedenklich", "nennenswert", "geeignet"],
+      "explanation": "stichhaltig = so gut begründet, dass es einer Prüfung standhält."
+    },
+    {
+      "id": "psychologie-w2",
+      "text": "Wir fahren morgen an die Ostsee, {es sei denn}, es regnet in Strömen.",
+      "choices": ["es sei denn", "infolgedessen", "sofern", "obwohl"],
+      "explanation": "es sei denn = außer wenn. Danach folgt ein Hauptsatz; nach „sofern“ und „obwohl“ stünde das Verb am Ende."
+    },
+    {
+      "id": "psychologie-w3",
+      "text": "Die neuen Regeln {kommen} erst im nächsten Semester zum Tragen.",
+      "choices": ["kommen", "gehen", "stehen", "ziehen"],
+      "explanation": "zum Tragen kommen = wirksam werden."
+    },
+    {
+      "id": "psychologie-w4",
+      "text": "Der Zug hatte eine Stunde Verspätung; {infolgedessen} verpasste sie ihren Anschluss.",
+      "choices": ["infolgedessen", "trotzdem", "stattdessen", "es sei denn"],
+      "explanation": "infolgedessen = als Folge davon. Die Verspätung ist die Ursache, der verpasste Anschluss die Folge."
+    },
+    {
+      "id": "psychologie-w5",
+      "text": "Der Frage nach den Kosten {wich} der Minister immer wieder aus.",
+      "choices": ["wich", "ging", "stellte", "räumte"],
+      "explanation": "ausweichen + Dat. (wich aus, ist ausgewichen) = nicht direkt antworten."
+    }
+  ]
+}

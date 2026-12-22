@@ -1,6 +1,6 @@
 # Deutsch C1 Trainer
 
-A calm, pastel study site for the road from German B2 to C1: flashcards scheduled with **FSRS** (the algorithm Anki uses) and gap-fill grammar exercises. Plain HTML, CSS and JavaScript; no build step, no backend, no external dependencies. The whole interface is in German, and the cards explain every word in simple German instead of translating it. Progress is stored in the browser (`localStorage`).
+A calm, pastel study site for the road from German B2 to C1, built around **fourteen lessons** that follow one storyline. Each lesson combines a topic, a grammar chapter, a share of the flashcards (scheduled with **FSRS**, the algorithm Anki uses) and many short, varied tasks: reading, listening, pronunciation, speaking, writing and more. Plain HTML, CSS and JavaScript; no build step, no backend, no external dependencies. The whole interface is in German, and the cards explain every word in simple German instead of translating it. Progress is stored in the browser (`localStorage`).
 
 This is an unofficial study aid. All example sentences are original.
 
@@ -8,17 +8,19 @@ This is an unofficial study aid. All example sentences are original.
 
 | Part | Content |
 | --- | --- |
+| Lessons | `lektion.html?id=…`: fourteen lessons that tell a year in the life of three students in Leipzig. Topics: university life, small talk, food of Tamil Nadu, Kerala and Germany, culture in Germany, Tamil, Malayalam and German compared, Indian languages, festivals, nature, landscapes of India, Indian architecture, maximalist fashion, Tamil literature, psychology, patriarchy. Each lesson has story scenes, its flashcards, a reading text with exercises, a grammar chapter (B2–C1), a listening text with recorded audio, Sprachbausteine, pronunciation training with a voice recorder, speaking and writing tasks, small games and something to do in daily life. The home page is the learning path. |
 | Flashcards | Four decks, about 700 cards, each tagged B1, B2 or C1: verbs, adjectives and nouns with prepositions · C1 Wortschatz · Nomen-Verb-Verbindungen · prefixed verbs. Every card asks you to produce something from a cue. |
 | Exercises | Adjektivdeklination (type the ending), Präpositionen (type or choose the word) and Umformungen (rewrite a clause or phrase: Nominalstil ↔ Verbalstil, Partizipialattribut ↔ Relativsatz, Passiv ↔ Passiversatz, Nomen-Verb-Verbindungen), in rounds of ten |
 | Meine Karten | `eigene.html`: the learner adds, pastes in, edits and deletes their own cards. They are stored in the browser and behave like a fifth deck (FSRS, filters, Anki export, backup). |
 | Schreibtraining | `schreiben.html`: 30 writing tasks. Each one comes with five expressions from cards the learner has studied; the page ticks them off as they appear in the text, then asks for a self-rating against the model sentences. It does not correct the text; finished texts can be copied out for a teacher. |
-| Lesetexte | `lesen.html`: nine essays of about 330 words (Indian architecture, food and festivals of Tamil Nadu and Kerala, patriarchy, landscapes, languages, Tamil literature, fashion, and Tamil, Malayalam and German compared). Each uses about 20 expressions from the decks; tapping a highlighted expression shows its card. After each text come 15 questions: reading comprehension, grammar and vocabulary. |
+| Lesetexte | `lesen.html`: the fourteen essays of the lessons, about 330 words each. Each uses about 20 expressions from the decks; tapping a highlighted expression shows its card. After each text come 15 questions: reading comprehension, grammar and vocabulary. |
 | Anki & FSRS | `anki.html`, linked from the home and flashcard pages: export of every deck for Anki, and how to switch on FSRS there |
 
 ## File tree
 
 ```
-index.html               Home: what is due today
+index.html               Home: the learning path (all lessons) and what is due today
+lektion.html             One lesson, step by step (?id=kueche)
 cards.html               Flashcards (deck list, or one deck via ?deck=nvv, or ?deck=all)
 exercises.html           Exercises (list, or one set via ?set=adjektivdeklination)
 eigene.html              Own cards: add, paste in, edit, delete
@@ -29,6 +31,9 @@ assets/css/style.css     All styles; colours are custom properties (light and da
 assets/js/common.js      Shared helpers: storage, element builder, data loading, download
 assets/js/fsrs.js        FSRS-5 scheduler
 assets/js/decks.js       Deck loading, progress, settings, counts, Anki export
+assets/js/tasks.js       Shared task building blocks: questions, marked texts, writing match, speech, recorder
+assets/js/lessons.js     Lesson loading, saved lesson state, learning-path tile
+assets/js/lesson.js      Lesson page: one renderer per kind of step
 assets/js/cards.js       Flashcard page
 assets/js/exercises.js   Exercise page
 assets/js/mycards.js     Own cards page
@@ -40,7 +45,11 @@ data/decks/              One JSON file per deck, listed in index.json
 data/exercises/          One JSON file per exercise set, listed in index.json
 data/reading/*.json      One reading text per file, listed in data/reading/index.json
 data/writing/prompts.json  Writing tasks (id, type, title, task, points)
+data/lessons/            One JSON file per lesson, listed in index.json in learning order
+assets/audio/lessons/    Recorded listening texts, pronunciation items and dictations (index.json lists them)
 scripts/validate.py      Data and link checks (run by CI)
+scripts/assign_lessons.py  Gives new flashcards a lesson
+scripts/generate_audio.py  Records the spoken texts with Piper
 .github/workflows/       CI and GitHub Pages deployment
 ```
 
@@ -66,7 +75,7 @@ It checks that every JSON file parses and matches the schemas below, that ids ar
 
 `assets/js/fsrs.js` implements FSRS-5 with its default parameters. Each studied card stores a stability, a difficulty, a due time and counters. A new card goes through short same-day steps (Again 1 min, Hard 5 min, Good 10 min) and then moves to day-based reviews; the interval is the number of days until predicted recall falls to the **desired retention** (default 90 %, adjustable on the flashcard page, together with the number of new cards per day and deck). A forgotten review card returns after 5 minutes with a reduced stability.
 
-Progress lives under `localStorage` keys starting with `c1:`. Own cards are under `c1:mycards`, finished texts under `c1:texts` (the latest 60), reading results under `c1:reading`, the text in progress under `c1:draft`. The flashcard page can download and restore a backup file, which also moves progress between devices.
+Progress lives under `localStorage` keys starting with `c1:`. Lesson state is under `c1:lessons`. Own cards are under `c1:mycards`, finished texts under `c1:texts` (the latest 60), reading results under `c1:reading`, the text in progress under `c1:draft`. The flashcard page can download and restore a backup file, which also moves progress between devices.
 
 ## Adding flashcards
 
@@ -90,6 +99,7 @@ Add objects to `cards` in a file under `data/decks/`:
 | `id` | yes | Unique across all decks. Never change it: saved progress is keyed by it. |
 | `type` | yes | One of the keys of the deck's `types` object (used for the filter). |
 | `level` | yes | `B1`, `B2` or `C1`. |
+| `lesson` | yes | Id of the lesson that introduces the card. Leave it out for a new card and run `python3 scripts/assign_lessons.py`. |
 | `front` | yes | The prompt. Unique across all decks, because Anki matches notes on it. In the Wortschatz and Präfixe decks it is a sentence with the word blanked out (`A___`). |
 | `hint` | no | Cue shown under the prompt: the meaning explained in simple German (no English), optionally with a question such as `bei wem? worüber?`. |
 | `back` | yes | The answer, shown large. |
@@ -124,6 +134,43 @@ Create `data/reading/<id>.json` and list it in `data/reading/index.json`.
 | `comprehension` | Questions with `id`, `question`, `options` (three or more), `answer` (index of the right option) and `explanation`. Options are shown in random order. |
 | `grammar` | Gap sentences with `id`, `text` (gaps as `{answer}` or `{answer|alternative}`), `explanation`, and optionally `source` (the sentence to rewrite) or `choices`. |
 | `vocabulary` | Like `grammar`, always with `choices`, exactly one of which is right. |
+
+## Lessons
+
+`data/lessons/<id>.json`, listed in `data/lessons/index.json` in learning order. A lesson is a storyline episode plus a sequence of short steps of different kinds; `lektion.html?id=<id>` shows one step at a time.
+
+Header: `id` (the file name), `title` (the episode), `topic`, `description`, `color`, `grammar` (short name of the grammar chapter), `minutes` (sum of the steps), `goals` (three or four sentences starting with "Ich kann …"), `steps`.
+
+Every step has `id` (unique in the lesson: `s1`, `s2`, …), `type`, `title` and `minutes`. All text is German. Two steps of the same type must not follow each other.
+
+| `type` | Fields |
+| --- | --- |
+| `story` | `text`: a scene of the storyline, paragraphs separated by a blank line; `[[wording|card-id]]` marks an expression from a card. Optional `prompt`: a question to the learner. |
+| `karten` | `intro`, `preview`: six to eight card ids of this lesson, shown as tap-to-flip cards. The step links to the FSRS session for the lesson's cards. |
+| `lesen` | `text`: id of a reading text in `data/reading/` (each text belongs to one lesson); optional `intro`. |
+| `grammatik` | `explanation` (paragraphs), `rules`: list of `{ "rule", "example" }`, optional `table` (`caption`, `head`, `rows`; the first cell of a row is its heading), optional `tip`, optional `lead`, `items`: six or more tasks (see below). |
+| `luecken` | `lead`, `items`: four or more tasks. Used for adjective endings, prepositions and vocabulary in sentences about the lesson's topic. |
+| `hoeren` | `intro` (the situation), `speakers`: `{ "A": { "name", "voice": "m" or "f" } }`, `transcript`: list of `{ "speaker", "text" }` (150 words or more, natural spoken German at C1 level), `items`: choice questions. |
+| `diktat` | `sentences`: two to four sentences to write down from listening; optional `lead`. |
+| `sprachbausteine` | `text` with numbered gaps `{1}`, `{2}`, … in order, `gaps`: one `{ "options", "answer", "explanation" }` per gap (three or four options, `answer` is the index of the right one); optional `lead`. |
+| `aussprache` | `focus` (the sounds), `explanation`, optional `tip` (how to form the sound), `items`: six or more `{ "text", "note"? }` to listen to, repeat and record. |
+| `sprechen` | `task`, `points`, `phrases` (Redemittel), `cards` (three to five card ids of this lesson), `seconds` (speaking time). |
+| `schreiben` | `kind` (text type), `task`, `points`, `cards` (five card ids of this lesson), `words` (minimum length), `model` (a model text that uses the five expressions). |
+| `zuordnen` | `lead`, `pairs`: four to eight `[left, right]` pairs. |
+| `satzbau` | `lead`, `items`: `{ "parts", "explanation", "also"? }`; `parts` are the pieces of one sentence in the right order (the page shuffles them), `also` lists other orders that are accepted. |
+| `alltag` | `text`, optional `points`: something small to do in real life. |
+
+A task in `items` is either a gap sentence (`text` with `{answer}` or `{answer|alternative}`, `explanation`, optional `source` and `choices`, as in the exercise sets) or a choice question (`question`, `options`, `answer`, `explanation`; two options for Richtig/Falsch, otherwise three).
+
+### Cards and lessons
+
+Every card has a `lesson` field. `python3 scripts/assign_lessons.py` fills it for new cards: a card marked in a lesson's reading text goes to that lesson, the others are spread evenly by deck and type. `--list <lesson>` prints a lesson's cards. The decks, card types and FSRS scheduling are unchanged; `cards.html?lesson=<id>` studies one lesson's cards, and new cards are introduced lesson by lesson.
+
+### Recorded audio
+
+`scripts/generate_audio.py` reads the listening texts, pronunciation items and dictation sentences aloud with the Piper voices and writes MP3 files to `assets/audio/lessons/`, listed in `assets/audio/lessons/index.json`. Without a recording the page uses the browser's German voice. The validator fails when a text changed after it was recorded.
+
+Saved lesson state lives under `c1:lessons` and is part of the backup file.
 
 ## Using the decks in Anki
 

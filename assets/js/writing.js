@@ -2,61 +2,19 @@
    The page checks whether each expression appears; it cannot judge whether the sentence is correct,
    so the learner rates each use and can copy the text out for a teacher.
    Storage: "draft" (text in progress), "texts" (finished texts), "writing-use" (card id -> times used).
-   Needs common.js, fsrs.js and decks.js. */
+   The matching of expressions lives in tasks.js.
+   Needs common.js, fsrs.js, decks.js and tasks.js. */
 (function () {
   "use strict";
   var el = App.el;
   var app = document.getElementById("app");
   var TARGETS = 5, MIN_WORDS = 120, KEEP = 60;
 
-  var PREFIXES = ["zurück", "zusammen", "zustande", "hinweg", "heraus", "hervor", "wieder", "wider", "hinzu", "unter",
-    "durch", "über", "fest", "nach", "auf", "aus", "bei", "ein", "her", "hin", "vor", "ab", "an", "um", "zu"];
-  var STOP = /^(sich|etwas|etw|jemandem|jemanden|jemand|jdm|jdn|der|die|das|den|dem|des|ein|eine|einen|einem|einer|dat|akk|gen|bei|mit|auf|aus|von|vor|nach|über|unter|für|gegen|durch|zum|zur|und|oder|nicht|viel|wenig|nichts|tun|sein)$/;
-
   Promise.all([Decks.loadAll(), App.loadJSON("data/writing/prompts.json")]).then(function (loaded) {
     start(loaded[0], loaded[1]);
   }).catch(function (err) { App.showError(app, err); });
 
-  // ---- Matching ----------------------------------------------------------------
-
-  /** What the learner should use: the card's answer without grammar remarks. */
-  function label(card) {
-    return card.back.split(" · ")[0].replace(/\s*\([^)]*\)/g, "").replace(/\s+/g, " ").trim();
-  }
-
-  function tokens(text) { return String(text).toLowerCase().split(/[^a-zäöüß]+/).filter(Boolean); }
-
-  function stem(word) {
-    if (word.length > 4 && /en$/.test(word)) return word.slice(0, -2);
-    if (word.length > 4 && /[ne]$/.test(word)) return word.slice(0, -1);
-    return word;
-  }
-
-  /** Does one key word of an expression occur in the text? Handles endings and separated prefixes. */
-  function wordFound(word, toks) {
-    var s = stem(word);
-    if (toks.some(function (t) { return t.indexOf(s) !== -1; })) return true;
-    return PREFIXES.some(function (p) {
-      if (word.indexOf(p) !== 0) return false;
-      var rest = stem(word.slice(p.length));
-      if (rest.length < 3) return false;
-      // "abzufinden", "abgefunden" / "findet ... ab"
-      return toks.some(function (t) { return t.indexOf(p) === 0 && t.indexOf(rest, p.length) !== -1; })
-        || (toks.indexOf(p) !== -1 && toks.some(function (t) { return t.indexOf(rest) === 0 || t.indexOf("ge" + rest) === 0; }));
-    });
-  }
-
-  /** An expression counts as used when at least half of its key words are found. */
-  function used(card, toks) {
-    var all = tokens(label(card));
-    var keys = all.filter(function (w) { return w.length >= 3 && !STOP.test(w); });
-    if (!keys.length) keys = all.filter(function (w) { return w.length >= 2; });
-    if (!keys.length) return false;
-    var hits = keys.filter(function (w) { return wordFound(w, toks); }).length;
-    // "ergreifen / treffen" are alternatives: only one of them can be in the sentence.
-    var alternatives = (label(card).match(/\//g) || []).length;
-    return hits >= Math.max(1, Math.ceil((keys.length - alternatives) / 2));
-  }
+  var label = Tasks.label, tokens = Tasks.tokens, used = Tasks.used;
 
   function countWords(text) { return tokens(text).length; }
 
@@ -296,7 +254,4 @@
     app.appendChild(history);
     renderTask(); renderWords(); renderEditor(); renderHistory();
   }
-
-  // Exposed for the test script only.
-  window.WritingMatch = { used: used, label: label, tokens: tokens };
 })();

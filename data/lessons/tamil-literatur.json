@@ -1,0 +1,279 @@
+{
+  "id": "tamil-literatur",
+  "title": "Zweitausend Jahre in zehn Minuten",
+  "topic": "Geschichte der tamilischen Literatur",
+  "description": "In der Albertina stößt Meena auf eine alte deutsche Übersetzung des Tirukkural. Kurz darauf soll sie im Literaturhaus über die tamilische Literatur sprechen, und Jonas steuert Minnesang und Goethe bei.",
+  "color": "lavender",
+  "grammar": "Konjunktiv I und die indirekte Rede",
+  "minutes": 121,
+  "goals": [
+    "Ich kann die wichtigsten Epochen und Werke der tamilischen Literatur auf Deutsch vorstellen.",
+    "Ich kann Aussagen, Fragen und Aufforderungen anderer in indirekter Rede wiedergeben.",
+    "Ich kann einen kurzen Bericht über eine Veranstaltung schreiben.",
+    "Ich spreche das h am Wortanfang hörbar, setze Vokale neu an und spreche ng als einen Laut."
+  ],
+  "steps": [
+    {
+      "id": "s1",
+      "type": "story",
+      "title": "Ein Fund im Lesesaal",
+      "minutes": 3,
+      "text": "Anfang Juli. Über der Beethovenstraße flimmert die Hitze, aber in der Albertina ist es kühl und still. Meena sucht eigentlich Literatur zur Gedächtnisforschung, denn die Prüfungen rücken näher. Stattdessen bleibt sie im Katalog an einem Titel hängen: eine deutsche Übersetzung des Tirukkural, erschienen in Leipzig, Mitte des 19. Jahrhunderts. Eine Stunde später liegt der schmale, alte Band im Lesesaal vor ihr.\n\nSie schickt Jonas ein Foto. Zehn Minuten später sitzt er neben ihr. „Du wirkst ja richtig [[erfreut über|ap-028]] ein Buch, das älter ist als meine Oma“, flüstert er.\n\n„Älter als deine Oma? Die Verse sind weit über tausend Jahre alt. Meine Großmutter [[beruft sich|vp-083]] bei jedem Streit auf sie.“\n\nAn der Information [[wendet sich|vp-023]] Meena an die Bibliothekarin, um mehr über den Band [[in Erfahrung zu bringen|c1-nv-085]]. Die Frau gibt freundlich [[Auskunft|nv-031]] und mustert sie dann neugierig. „Sie kommen aus Tamil Nadu? Das Literaturhaus plant einen Abend zum Thema ‚Literaturen der Welt‘. Dort sucht man noch jemanden, der zehn Minuten über die tamilische Literatur spricht.“\n\nMeena will ablehnen. Jonas ist schneller: „Sie macht das.“\n\n„Zweitausend Jahre in zehn Minuten“, sagt Meena draußen. „Weißt du, was du da angerichtet hast?“",
+      "prompt": "Welches Buch oder Gedicht aus deiner Sprache würdest du in Deutschland gern in einer Bibliothek finden? Nenn es dir laut und sag einen Satz dazu."
+    },
+    {
+      "id": "s2",
+      "type": "karten",
+      "title": "Wörter für die Literatur",
+      "minutes": 8,
+      "intro": "Mit diesen Ausdrücken spricht man über Bücher, Dichter und ihre Themen. Du brauchst sie gleich im Lesetext. Überleg bei jeder Karte zuerst selbst, dann tippe sie an.",
+      "preview": ["vp-065", "ws-v-022", "c1-ap-006", "c1-nv-004", "c1-vp-057", "vp-083", "c1-nv-037", "px-027"]
+    },
+    {
+      "id": "s3",
+      "type": "lesen",
+      "title": "Zweitausend Jahre Dichtung",
+      "minutes": 15,
+      "text": "tamil-literatur",
+      "intro": "Zur Vorbereitung auf den Abend im Literaturhaus hat Meena einen Überblick geschrieben. Jonas hat ihn Korrektur gelesen und nur zwei Kommas gefunden."
+    },
+    {
+      "id": "s4",
+      "type": "zuordnen",
+      "title": "Wer oder was ist das?",
+      "minutes": 3,
+      "lead": "Sieben Namen aus dem Lesetext, sieben Beschreibungen. Was gehört zusammen?",
+      "pairs": [
+        ["Sangam-Dichtung", "frühe Gedichte über Liebe und Krieg, in denen Landschaften für Gefühle stehen"],
+        ["Tolkappiyam", "älteste erhaltene Grammatik des Tamil"],
+        ["Tirukkural", "1330 Zweizeiler über Tugend, Wohlstand und Liebe"],
+        ["Silappatikaram", "Epos, in dem Kannagi einen König zur Rechenschaft zieht"],
+        ["Bhakti-Dichtung", "religiöse Lieder wandernder Dichter in der Sprache des Volkes"],
+        ["Kamban", "Verfasser einer tamilischen Fassung des Ramayana im 12. Jahrhundert"],
+        ["Subramania Bharati", "Dichter der Moderne, der für Unabhängigkeit und Frauenrechte eintrat"]
+      ]
+    },
+    {
+      "id": "s5",
+      "type": "grammatik",
+      "title": "Konjunktiv I: sagen, was andere gesagt haben",
+      "minutes": 15,
+      "explanation": "Über sehr alte Literatur weiß man vieles nur aus der Überlieferung. Wer darüber spricht, gibt also ständig wieder, was andere sagen, schreiben oder vermuten. Dafür hat das Deutsche eine eigene Form: den Konjunktiv I. Er zeigt an, dass man eine fremde Aussage wiedergibt, ohne sich dazu zu äußern, ob sie stimmt.\n\nDu findest den Konjunktiv I vor allem in Nachrichten, Zeitungsartikeln, Protokollen und wissenschaftlichen Texten. Im Alltag sagt man meist einfach „Sie sagt, dass sie später kommt“. Auf C1-Niveau solltest du die Formen sicher erkennen und in Berichten und Zusammenfassungen selbst verwenden können.",
+      "rules": [
+        { "rule": "Bildung: Verbstamm + -e, -est, -e, -en, -et, -en. Wichtig ist vor allem die 3. Person Singular: Sie endet auf -e statt auf -t.", "example": "er habe · sie komme · er könne · sie werde · er wisse" },
+        { "rule": "sein ist unregelmäßig und in allen Personen eindeutig.", "example": "ich sei · er sei · wir seien · sie seien: Meena sagt, die Verse seien sehr alt." },
+        { "rule": "Sieht der Konjunktiv I aus wie der Indikativ (oft in der 1. Person und im Plural), nimmt man den Konjunktiv II oder „würde“ + Infinitiv.", "example": "Die Dichter haben … → Er sagt, die Dichter hätten … · Viele Gäste kommen. → Sie sagt, viele Gäste kämen (würden kommen)." },
+        { "rule": "Vergangenheit: Es gibt nur eine Form, nämlich habe oder sei + Partizip II. Sie ersetzt Präteritum, Perfekt und Plusquamperfekt.", "example": "„Kamban verfasste das Epos.“ → Sie erklärt, Kamban habe das Epos verfasst. · „Viele Texte gingen verloren.“ → Viele Texte seien verloren gegangen." },
+        { "rule": "Zukunft: werde + Infinitiv. Passiv: werde + Partizip II, in der Vergangenheit sei + Partizip II + worden.", "example": "Sie sagt, das Buch werde bald erscheinen. · Es werde viel gelesen. · Es sei neu übersetzt worden." },
+        { "rule": "Indirekte Frage: Ja/Nein-Fragen mit „ob“, W-Fragen mit dem Fragewort. Das Verb steht am Ende, das Fragezeichen entfällt.", "example": "„Gibt es eine Übersetzung?“ → Er fragt, ob es eine Übersetzung gebe. · „Wer hat das geschrieben?“ → Er fragt, wer das geschrieben habe." },
+        { "rule": "Indirekte Aufforderung: „solle“ für eine Anweisung, „möge“ für eine höfliche Bitte.", "example": "„Sprechen Sie bitte lauter!“ → Man bittet sie, sie möge lauter sprechen. · „Fass dich kurz!“ → Jonas sagt, sie solle sich kurz fassen." },
+        { "rule": "Pronomen, Orts- und Zeitangaben richten sich nach der Sicht der Person, die berichtet.", "example": "Meena sagt: „Ich lese morgen hier aus meinem Text.“ → Meena sagt, sie lese am nächsten Tag dort aus ihrem Text." },
+        { "rule": "Die Redeeinleitung zeigt die Haltung: sagen, erklären, berichten (neutral) · betonen, hervorheben (Nachdruck) · behaupten (der Sprecher zweifelt) · einräumen, zugeben (jemand gesteht etwas ein).", "example": "Sie betont, das Werk sei einzigartig. · Er behauptet, er habe alles gelesen." }
+      ],
+      "table": {
+        "caption": "Konjunktiv I oder Ersatzform?",
+        "head": ["Indikativ", "Konjunktiv I", "Ersatz durch Konjunktiv II"],
+        "rows": [
+          ["er ist / sie sind", "er sei / sie seien", "nicht nötig"],
+          ["er hat", "er habe", "nicht nötig"],
+          ["sie haben", "sie haben (gleich!)", "sie hätten"],
+          ["er kommt", "er komme", "nicht nötig"],
+          ["sie kommen", "sie kommen (gleich!)", "sie kämen / würden kommen"],
+          ["er kann", "er könne", "nicht nötig"],
+          ["sie können", "sie können (gleich!)", "sie könnten"],
+          ["sie werden", "sie werden (gleich!)", "sie würden"]
+        ]
+      },
+      "tip": "Nach „laut“, „nach“ und „zufolge“ ist die Quelle schon genannt; der Indikativ genügt: „Der Legende zufolge gab es drei Dichterakademien.“ Steht dort trotzdem der Konjunktiv („habe es … gegeben“), betont der Schreiber zusätzlich seinen Abstand zur Aussage.",
+      "lead": "Gib die Aussagen in indirekter Rede wieder. Verwende den Konjunktiv I und, wo er mit dem Indikativ zusammenfällt, die Ersatzform. Über den Lücken steht die direkte Rede.",
+      "items": [
+        { "source": "Die Übersetzerin sagt: „Das Tirukkural ist erstaunlich modern.“", "text": "Die Übersetzerin sagt, das Tirukkural {sei} erstaunlich modern.", "explanation": "Konjunktiv I von „sein“, 3. Person Singular: er/sie/es sei." },
+        { "source": "Meena erklärt: „Meine Großmutter kennt Hunderte von Versen auswendig.“", "text": "Meena erklärt, {ihre} Großmutter {kenne} Hunderte von Versen auswendig.", "explanation": "Pronomenwechsel: meine → ihre. Konjunktiv I, 3. Person Singular: Stamm + -e (kenne)." },
+        { "source": "Jonas behauptet: „Die Minnesänger haben ganz ähnliche Bilder verwendet.“", "text": "Jonas behauptet, die Minnesänger {hätten} ganz ähnliche Bilder verwendet.", "explanation": "„sie haben“ sieht im Konjunktiv I aus wie der Indikativ. Deshalb Ersatz durch den Konjunktiv II: hätten." },
+        { "source": "Die Forscherin betont: „Die Sangam-Gedichte entstanden über mehrere Jahrhunderte.“", "text": "Die Forscherin betont, die Sangam-Gedichte {seien} über mehrere Jahrhunderte {entstanden}.", "explanation": "Vergangenheit in der indirekten Rede: sei/habe + Partizip II. „entstehen“ bildet das Perfekt mit „sein“; Plural: seien." },
+        { "source": "Die Moderatorin fragt: „Kann man solche Verse überhaupt übersetzen?“", "text": "Die Moderatorin fragt, {ob} man solche Verse überhaupt übersetzen {könne}.", "explanation": "Ja/Nein-Frage: indirekt mit „ob“, das Verb steht am Ende. Konjunktiv I von „können“: man könne." },
+        { "source": "Ein Zuhörer will wissen: „Wann wurde das Epos aufgeschrieben?“", "text": "Ein Zuhörer will wissen, {wann} das Epos aufgeschrieben {worden} {sei}.", "explanation": "W-Frage: Das Fragewort bleibt. Passiv in der Vergangenheit: Partizip II + worden + sei." },
+        { "source": "Die Bibliothekarin sagt zu Meena: „Kommen Sie morgen wieder!“", "text": "Die Bibliothekarin sagt, Meena {solle|möge} am nächsten Tag wiederkommen.", "explanation": "Indirekte Aufforderung mit „solle“ (Anweisung) oder „möge“ (höfliche Bitte). Aus „morgen“ wird „am nächsten Tag“." },
+        { "source": "Meena verspricht: „Ich werde nicht länger als zehn Minuten sprechen.“", "text": "Meena verspricht, {sie} {werde} nicht länger als zehn Minuten sprechen.", "explanation": "Pronomenwechsel: ich → sie. Zukunft in der indirekten Rede: werde + Infinitiv." },
+        { "text": "In alten Kommentaren heißt es, die ersten beiden Dichterakademien {seien} im Meer versunken.", "choices": ["seien", "sei", "hätten"], "explanation": "„versinken“ bildet das Perfekt mit „sein“; das Subjekt steht im Plural, also „seien“." }
+      ]
+    },
+    {
+      "id": "s6",
+      "type": "hoeren",
+      "title": "Zwei Zeilen, ein ganzer Gedanke",
+      "minutes": 8,
+      "intro": "Am Vorabend der Veranstaltung hört Meena im Radio ein Interview mit einer Übersetzerin, die ebenfalls im Literaturhaus auftreten wird. Achte darauf, was sie über ihre Arbeit sagt; die Aufgaben geben es in indirekter Rede wieder.",
+      "speakers": {
+        "M": { "name": "Moderator", "voice": "m" },
+        "L": { "name": "Susanne Lindner", "voice": "f" }
+      },
+      "transcript": [
+        { "speaker": "M", "text": "Bei mir im Studio ist heute Susanne Lindner. Sie übersetzt seit über zwanzig Jahren aus dem Tamil und ist morgen Abend im Leipziger Literaturhaus zu Gast. Frau Lindner, wie kommt man eigentlich auf Tamil?" },
+        { "speaker": "L", "text": "Ehrlich gesagt durch einen Zufall. Ich habe als Studentin ein halbes Jahr in Madurai verbracht und wollte eigentlich nur ein bisschen Alltagssprache lernen. Dann hat mir meine Vermieterin Verse aus dem Tirukkural vorgesprochen, und, na ja, da war es um mich geschehen." },
+        { "speaker": "M", "text": "Was hat Sie daran so gepackt?" },
+        { "speaker": "L", "text": "Die Knappheit. Jeder Vers hat nur zwei ganz kurze Zeilen, und trotzdem steckt ein vollständiger Gedanke darin. Im Deutschen brauche ich dafür fast immer mehr Platz." },
+        { "speaker": "M", "text": "Ist das die größte Schwierigkeit?" },
+        { "speaker": "L", "text": "Nein, gar nicht mal. Schwieriger sind die Landschaften. In den alten Liebesgedichten steht eine Berglandschaft zum Beispiel für die heimliche Begegnung, ein ausgedörrtes Ödland für die Trennung. Wer mit dieser Dichtung aufgewachsen ist, weiß das sofort. Deutschen Lesern muss ich es irgendwie mitgeben, ohne dass das Gedicht in Fußnoten untergeht." },
+        { "speaker": "M", "text": "Und wie lösen Sie das?" },
+        { "speaker": "L", "text": "Unterschiedlich. Manchmal mit einem kurzen Nachwort, manchmal vertraue ich einfach dem Bild. Bei Goethe muss man ja auch nicht jede Anspielung verstehen, um berührt zu sein." },
+        { "speaker": "M", "text": "Nun gibt es deutsche Übersetzungen ja schon länger." },
+        { "speaker": "L", "text": "Stimmt, und zwar ausgerechnet aus Leipzig. Der Missionar Karl Graul hat das Tirukkural Mitte des 19. Jahrhunderts hier herausgebracht. Seine Sprache wirkt heute natürlich etwas verstaubt, aber ich habe großen Respekt davor. Solche Texte muss eben jede Generation neu übersetzen." },
+        { "speaker": "M", "text": "Woran arbeiten Sie im Moment?" },
+        { "speaker": "L", "text": "An Erzählungen zeitgenössischer Autorinnen. Die tamilische Literatur ist ja nicht nur alt, sie ist quicklebendig. Dass davon so wenig bei uns ankommt, liegt leider oft an den Verlagen: Vielen ist das Risiko schlicht zu groß." },
+        { "speaker": "M", "text": "Dann hoffen wir, dass sich das ändert. Herzlichen Dank für das Gespräch." }
+      ],
+      "items": [
+        { "question": "Wie ist Frau Lindner zum Tamil gekommen?", "options": ["Sie sagt, sie habe die Sprache an der Universität Leipzig studiert.", "Sie erzählt, ihre Vermieterin in Madurai habe ihr Verse aus dem Tirukkural vorgesprochen.", "Sie berichtet, ein Verlag habe sie mit einer Übersetzung beauftragt."], "answer": 1, "explanation": "„Dann hat mir meine Vermieterin Verse aus dem Tirukkural vorgesprochen, und, na ja, da war es um mich geschehen.“" },
+        { "question": "Was fasziniert sie am Tirukkural?", "options": ["Dass in zwei kurzen Zeilen ein vollständiger Gedanke stecke.", "Dass die Verse sich so leicht ins Deutsche übertragen ließen.", "Dass das Werk so viele Landschaften beschreibe."], "answer": 0, "explanation": "„Die Knappheit. Jeder Vers hat nur zwei ganz kurze Zeilen, und trotzdem steckt ein vollständiger Gedanke darin.“" },
+        { "question": "Frau Lindner meint, die Länge der deutschen Fassung sei das größte Problem beim Übersetzen.", "options": ["Richtig", "Falsch"], "answer": 1, "explanation": "Auf die Frage antwortet sie: „Nein, gar nicht mal. Schwieriger sind die Landschaften.“" },
+        { "question": "Was sagt sie über die Landschaften in den alten Liebesgedichten?", "options": ["Sie seien für heutige Leser in Indien ebenso rätselhaft wie für deutsche.", "Man müsse sie in der Übersetzung durch deutsche Landschaften ersetzen.", "Sie hätten eine feste Bedeutung, die deutschen Lesern erst vermittelt werden müsse."], "answer": 2, "explanation": "„Wer mit dieser Dichtung aufgewachsen ist, weiß das sofort. Deutschen Lesern muss ich es irgendwie mitgeben.“" },
+        { "question": "Wie beurteilt sie die Übersetzung von Karl Graul?", "options": ["Die Sprache wirke veraltet, die Leistung verdiene aber Respekt.", "Sie sei bis heute unübertroffen und müsse nicht ersetzt werden.", "Sie enthalte zu viele Fußnoten."], "answer": 0, "explanation": "„Seine Sprache wirkt heute natürlich etwas verstaubt, aber ich habe großen Respekt davor.“" },
+        { "question": "Der Übersetzerin zufolge liegt es häufig an den Verlagen, dass wenig neue tamilische Literatur auf Deutsch erscheint.", "options": ["Richtig", "Falsch"], "answer": 0, "explanation": "„Dass davon so wenig bei uns ankommt, liegt leider oft an den Verlagen: Vielen ist das Risiko schlicht zu groß.“" }
+      ]
+    },
+    {
+      "id": "s7",
+      "type": "aussprache",
+      "title": "Haus oder aus?",
+      "minutes": 6,
+      "focus": "Das h, der Knacklaut und ng",
+      "explanation": "Drei Kleinigkeiten, an denen man einen Akzent schnell hört. Erstens das h: Am Anfang eines Wortes oder einer Silbe wird es deutlich gehaucht (Haus, Held, Ge-heimnis). Nach einem Vokal ist es dagegen stumm und zeigt nur, dass der Vokal lang ist (lehren, Jahr). Im Tamil ist h kein eigener Laut der ererbten Wörter; deshalb wird es im Deutschen leicht verschluckt oder an der falschen Stelle gesprochen.\n\nZweitens der Knacklaut: Beginnt ein Wort oder eine betonte Silbe mit einem Vokal, setzt die Stimme im Deutschen neu an. Tamil und Malayalam verbinden Wörter beim Sprechen fließend miteinander. Im Deutschen klingt „ein altes Epos“ aber nicht wie „einaltesepos“, sondern hat drei klare Einsätze.\n\nDrittens ng: In „singen“ oder „Dichtung“ ist ng ein einziger Laut, ohne hörbares g. Wer Malayalam spricht, kennt ihn aus Wörtern mit ങ്ങ. Im Tamil folgt auf ங meist ein g-ähnlicher Laut (ங்க), und genau dieses g rutscht dann ins Deutsche.",
+      "tip": "Für das h: Halte eine Hand vor den Mund. Bei „Haus“ spürst du warme Luft, bei „aus“ einen kleinen Stoß. Für den Knacklaut: Halte vor dem Vokal ganz kurz die Luft an, wie vor einem leisen Hüsteln. Für ng: Der hintere Zungenrücken bleibt am Gaumen, die Luft geht durch die Nase, und die Zunge löst sich nicht mit einem g.",
+      "items": [
+        { "text": "das Haus – aus", "note": "erst gehaucht, dann mit Knacklaut" },
+        { "text": "der Held – die Handschrift – das Geheimnis", "note": "h am Silbenanfang immer hörbar" },
+        { "text": "lehren – das Jahr – die Sehnsucht", "note": "Dehnungs-h: stumm, der Vokal davor ist lang" },
+        { "text": "beachten – veröffentlichen – geehrt", "note": "Knacklaut nach der Vorsilbe: be|achten, ver|öffentlichen, ge|ehrt" },
+        { "text": "das Theater – der Poet", "note": "neuer Einsatz vor dem betonten Vokal: The|ater, Po|et" },
+        { "text": "ein altes Epos", "note": "drei Einsätze, nicht verbinden: ein | altes | Epos" },
+        { "text": "die Dichtung – die Überlieferung – singen – lange", "note": "ng als ein Laut, ohne g" },
+        { "text": "In einem alten Haus entdeckte er Hunderte von Handschriften." },
+        { "text": "Die Überlieferung der Dichtung blieb lange im Dunkeln.", "note": "dreimal ng, einmal nk (Dunkeln): Dort hört man das k." },
+        { "text": "Hundert heisere Helden singen stundenlang herrliche Lieder.", "note": "Zungenbrecher: erst langsam, dann schneller" }
+      ]
+    },
+    {
+      "id": "s8",
+      "type": "story",
+      "title": "Kannagi im Literaturhaus",
+      "minutes": 3,
+      "text": "Zwei Wochen später im Literaturhaus. Etwa sechzig Stühle, alle besetzt. Meena [[zweifelt|vp-034]] seit Tagen an sich; Anjali hat ihr deshalb auf jede Karteikarte ein winziges Palmblatt gezeichnet. „Damit dir nichts [[misslingt|px-034]].“\n\nDann steht Meena am Pult und [[schildert|ws-v-022]], wie Kannagi im Epos Silappatikaram vor den König tritt und Gerechtigkeit für ihren Mann fordert. „Die Geschichte spielt in Madurai“, sagt sie, „also bei mir zu Hause. Am Ende setzt Kannagis Zorn die ganze Stadt in Brand. Meine Mutter behauptet, das merke man den Frauen dort bis heute an.“ Gelächter im Saal.\n\nIn der Fragerunde will ein älterer Herr wissen, ob sich die frühen Liebesgedichte mit dem Minnesang vergleichen ließen. Jonas, erste Reihe, kann nicht anders: Bei Walther von der Vogelweide stehe ja auch eine Linde für das heimliche Treffen der Liebenden. Die Natur bringe [[zum Ausdruck|c1-nv-004]], was niemand offen sagen dürfe. Und Goethe habe schon vor rund zweihundert Jahren von einer „Weltliteratur“ gesprochen.\n\n„Angeber“, flüstert Carla. Anjali [[nimmt|c1-nv-069]] ihn in Schutz: „Lass ihn. Er ist eben [[überzeugt von|ap-014]] seinem Fach.“\n\nAuf dem Heimweg ist Meena sehr still und sehr zufrieden.",
+      "prompt": "Jonas’ Antwort steht in indirekter Rede. Wie hat er es wörtlich gesagt? Sprich seine drei Sätze laut in direkter Rede."
+    },
+    {
+      "id": "s9",
+      "type": "luecken",
+      "title": "Alte Verse, richtige Endungen",
+      "minutes": 6,
+      "lead": "In den ersten vier Sätzen fehlen Adjektivendungen, in den anderen Präpositionen. Achte auf Kasus und Genus und darauf, ob ein Artikel vor dem Adjektiv steht.",
+      "items": [
+        { "text": "Die Sangam-Dichtung besteht aus kurz{en} Gedichten, die von heimlich{er} Liebe und groß{em} Mut erzählen.", "explanation": "Dativ ohne Artikel: Plural -en (den Gedichten), feminin -er (der Liebe), maskulin -em (dem Mut)." },
+        { "text": "Mit groß{er} Geduld verglich der Gelehrte alt{e} Handschriften und ließ sie in ein{em} klein{en} Verlag drucken.", "explanation": "mit + Dativ feminin ohne Artikel: -er. Akkusativ Plural ohne Artikel: -e. in + Dativ maskulin (wo?): einem kleinen." },
+        { "text": "Das Tirukkural ist ein schmal{es} Buch mit erstaunlich groß{er} Wirkung.", "explanation": "Nominativ neutrum nach „ein“: -es. mit + Dativ feminin ohne Artikel: -er. „erstaunlich“ ist hier Adverb und bleibt ohne Endung." },
+        { "text": "Trotz ihr{es} hoh{en} Alters wirken viele Verse wie der Rat ein{es} klug{en} Freundes.", "explanation": "trotz + Genitiv neutrum: ihres hohen Alters. Genitiv maskulin: eines klugen Freundes. Nach dem Artikelwort endet das Adjektiv im Genitiv auf -en." },
+        { "text": "Die Verse richten sich {an} Menschen aller Religionen, und viele Redner berufen sich bis heute {auf} sie.", "explanation": "sich richten an + Akk.; sich berufen auf + Akk." },
+        { "text": "Bharati trat {für} die Rechte der Frauen ein und befasste sich in seinen Gedichten {mit} der Freiheit des Landes.", "explanation": "eintreten für + Akk.; sich befassen mit + Dat." },
+        { "text": "Viele Tamilen sind {von} der Bedeutung ihrer Literatur überzeugt; bezeichnend {für} diese Haltung ist, dass schon Schulkinder Verse auswendig lernen.", "explanation": "überzeugt von + Dat.; bezeichnend für + Akk." },
+        { "text": "Dass so wenig übersetzt wird, liegt {an} den hohen Kosten. {Daraus} ergibt sich, dass viele Werke hierzulande unbekannt bleiben.", "explanation": "liegen an + Dat.; sich ergeben aus + Dat., hier als da-Wort am Satzanfang: daraus." }
+      ]
+    },
+    {
+      "id": "s10",
+      "type": "sprachbausteine",
+      "title": "Goethe und die Weltliteratur",
+      "minutes": 8,
+      "lead": "Nach dem Abend hat Jonas für Meena aufgeschrieben, was es mit Goethes „Weltliteratur“ auf sich hat. Wähle für jede Lücke das passende Wort.",
+      "text": "Als Goethe 1819 seinen „West-östlichen Divan“ veröffentlichte, war er fast siebzig Jahre alt. Angeregt {1} die Gedichte des persischen Dichters Hafis, die er in einer deutschen Übersetzung gelesen hatte, schrieb er Verse, {2} sich Orient und Okzident begegnen. Auch {3} der indischen Dichtung beschäftigte er sich: Von Kalidasas Schauspiel „Shakuntala“ war er begeistert, {4} er kein Wort Sanskrit verstand.\n\nEinige Jahre später erklärte er in einem Gespräch, Nationalliteratur {5} nicht mehr viel zu bedeuten; nun beginne die Epoche der Weltliteratur. Damit meinte er nicht, dass alle Bücher gleich seien, {6} dass die Literaturen einander wahrnehmen und voneinander lernen sollten.\n\nZu einem solchen Austausch {7} Übersetzungen entscheidend bei. Goethe war {8} überzeugt, dass das Übersetzen trotz aller Mängel zu den wichtigsten Tätigkeiten überhaupt {9}. Zweihundert Jahre später ist man in Deutschland {10} noch weit davon entfernt, die tamilische Dichtung so gut zu kennen wie die englische. Der Weg zur Weltliteratur ist mithin noch lang.",
+      "gaps": [
+        { "options": ["durch", "von", "für", "an"], "answer": 0, "explanation": "„die Gedichte“ steht im Akkusativ, also „angeregt durch“. Nach „von“ müsste der Dativ stehen (von den Gedichten)." },
+        { "options": ["in denen", "in die", "deren", "worüber"], "answer": 0, "explanation": "Relativsatz mit Präposition: Wo begegnen sie sich? In den Versen, also in + Dativ Plural: in denen." },
+        { "options": ["mit", "an", "für", "über"], "answer": 0, "explanation": "sich beschäftigen mit + Dat.: mit der indischen Dichtung." },
+        { "options": ["obwohl", "trotzdem", "dennoch", "weil"], "answer": 0, "explanation": "Das Verb steht am Ende, also ein Nebensatz; inhaltlich ein Gegensatz: obwohl. „trotzdem“ und „dennoch“ leiten Hauptsätze ein." },
+        { "options": ["habe", "sei", "werde", "hätten"], "answer": 0, "explanation": "Indirekte Rede im Konjunktiv I: „etwas hat viel zu bedeuten“ wird zu „habe … zu bedeuten“. Das Subjekt steht im Singular." },
+        { "options": ["sondern", "aber", "jedoch", "doch"], "answer": 0, "explanation": "Nach einer Verneinung, die korrigiert wird, steht „sondern“: nicht, dass …, sondern dass …" },
+        { "options": ["tragen", "bringen", "führen", "leisten"], "answer": 0, "explanation": "Feste Verbindung: zu etwas beitragen (trennbar): Übersetzungen tragen dazu bei." },
+        { "options": ["davon", "darüber", "daran", "dafür"], "answer": 0, "explanation": "überzeugt von + Dat.; vor dem dass-Satz steht das da-Wort: davon." },
+        { "options": ["gehöre", "gehören", "gelte", "bestehe"], "answer": 0, "explanation": "gehören zu + Dat.; in der indirekten Rede im Konjunktiv I, Singular (das Übersetzen): gehöre. „gelten“ verlangt „als“, „bestehen“ verlangt „aus“ oder „in“." },
+        { "options": ["allerdings", "folglich", "deshalb", "somit"], "answer": 0, "explanation": "Einschränkung gegenüber Goethes Hoffnung: allerdings. Die anderen Wörter drücken eine Folge aus." }
+      ]
+    },
+    {
+      "id": "s11",
+      "type": "satzbau",
+      "title": "Wer hat was gesagt?",
+      "minutes": 5,
+      "lead": "In der indirekten Rede ohne „dass“ steht das Verb an Position 2, mit „dass“, „ob“ oder Fragewort am Ende. Bau die Sätze zusammen.",
+      "items": [
+        { "parts": ["Jonas", "behauptet,", "die Minnesänger", "hätten", "ganz ähnliche Bilder", "verwendet."], "explanation": "Indirekte Rede ohne „dass“: Das Verb im Konjunktiv steht an Position 2, das Partizip am Ende." },
+        { "parts": ["Die Übersetzerin", "betont,", "dass", "jede Generation", "solche Texte", "neu", "übersetzen müsse."], "explanation": "Mit „dass“ steht das konjugierte Verb am Ende, hinter dem Infinitiv. Das Subjekt folgt direkt auf „dass“." },
+        { "parts": ["Ein Zuhörer", "möchte wissen,", "ob", "es", "neuere Übersetzungen", "gebe."], "explanation": "Indirekte Ja/Nein-Frage: ob + Subjekt + … + Verb am Ende." },
+        { "parts": ["Der Legende zufolge", "soll", "es", "in Madurai", "drei Dichterakademien", "gegeben haben."], "also": [["Der Legende zufolge", "soll", "es", "drei Dichterakademien", "in Madurai", "gegeben haben."]], "explanation": "„sollen“ + Infinitiv Perfekt gibt eine Behauptung anderer wieder. Auf Position 1 steht die Angabe, das Subjekt „es“ folgt nach dem Verb." },
+        { "parts": ["Meena", "sagt,", "sie", "habe", "den Band", "nur durch einen Zufall", "entdeckt."], "also": [["Meena", "sagt,", "sie", "habe", "nur durch einen Zufall", "den Band", "entdeckt."]], "explanation": "Vergangenheit in der indirekten Rede: habe an Position 2, das Partizip II am Satzende." }
+      ]
+    },
+    {
+      "id": "s12",
+      "type": "sprechen",
+      "title": "Ein Werk, das bei uns jeder kennt",
+      "minutes": 6,
+      "task": "Nach der Veranstaltung fragt dich eine Besucherin: „Und welches Buch aus Ihrer Sprache sollte ich unbedingt kennen?“ Stell in etwa 90 Sekunden ein Werk, ein Gedicht oder eine Geschichte vor.",
+      "points": [
+        "Wer hat das Werk verfasst, und aus welcher Zeit stammt es ungefähr?",
+        "Womit befasst es sich, und an wen richtet es sich?",
+        "Was sagt man bei dir zu Hause darüber? Gib mindestens zwei Aussagen in indirekter Rede wieder."
+      ],
+      "phrases": [
+        "Das Werk stammt vermutlich aus …",
+        "Es befasst sich mit …",
+        "Geschildert wird, wie …",
+        "Meine Großeltern sagen immer, das Buch sei …",
+        "Es heißt, der Dichter habe …",
+        "Bezeichnend für dieses Werk ist, dass …"
+      ],
+      "cards": ["px-027", "vp-065", "c1-vp-057", "ws-v-022", "c1-ap-006"],
+      "seconds": 90
+    },
+    {
+      "id": "s13",
+      "type": "diktat",
+      "title": "Drei Sätze aus dem Programmheft",
+      "minutes": 5,
+      "lead": "Hör genau hin: An der Verbform erkennst du, ob jemand berichtet, was andere sagen.",
+      "sentences": [
+        "Der Legende zufolge habe es in Madurai drei Dichterakademien gegeben.",
+        "Die Übersetzerin betont, jede Generation müsse die alten Verse neu entdecken.",
+        "Bharati trat in einfacher Sprache für die Freiheit und die Rechte der Frauen ein."
+      ]
+    },
+    {
+      "id": "s14",
+      "type": "schreiben",
+      "title": "Bericht für den Newsletter",
+      "minutes": 25,
+      "kind": "Veranstaltungsbericht",
+      "task": "Das Literaturhaus bittet um einen kurzen Bericht über den Abend „Literaturen der Welt“ für seinen Newsletter. Schreib ihn aus der Sicht einer Person, die im Publikum saß, und gib wieder, was die Referentin gesagt hat.",
+      "points": [
+        "Nenne Anlass, Ort und Referentin.",
+        "Gib drei oder vier Aussagen aus dem Vortrag in indirekter Rede wieder; wechsle dabei die redeeinleitenden Verben.",
+        "Berichte von einer Frage aus dem Publikum und schließ mit einem Satz, was der Abend gezeigt hat."
+      ],
+      "cards": ["px-027", "c1-vp-057", "ws-v-022", "c1-nv-004", "px-061"],
+      "words": 120,
+      "model": "Zweitausend Jahre in zehn Minuten\n\nAm vergangenen Donnerstag fand im Literaturhaus der Abend „Literaturen der Welt“ statt. Zu den Gästen gehörte die Psychologiestudentin Meena Sundaram aus Madurai, die über die tamilische Literatur sprach.\n\nZunächst stellte sie das Tirukkural vor, das der Dichter Tiruvalluvar vor weit über tausend Jahren verfasst hat. Das Werk richte sich an Menschen aller Religionen, betonte sie, und werde bis heute im Alltag zitiert. Anschließend schilderte sie die Handlung des Epos Silappatikaram, in dem eine Frau von einem König Gerechtigkeit fordert. Bezeichnend für die frühe Dichtung sei, dass Gefühle durch Landschaften zum Ausdruck gebracht würden. Zum Schluss ging sie auf Subramania Bharati ein, der schon vor mehr als hundert Jahren für die Rechte der Frauen eingetreten sei.\n\nIn der Diskussion wollte ein Zuhörer wissen, ob es neuere deutsche Übersetzungen gebe. Frau Sundaram räumte ein, davon stünden bisher nur wenige zur Verfügung.\n\nDer Abend hat gezeigt, wie viel es jenseits der bekannten Namen zu entdecken gibt."
+    },
+    {
+      "id": "s15",
+      "type": "alltag",
+      "title": "Konjunktiv-Jagd in den Nachrichten",
+      "minutes": 5,
+      "text": "Nirgends begegnet dir der Konjunktiv I so oft wie in den Nachrichten. Hör dir heute Abend eine Nachrichtensendung an oder lies zwei Meldungen auf der Website einer Tageszeitung.",
+      "points": [
+        "Notiere drei Formen wie „sei“, „habe“, „werde“ oder „könne“ und dazu, wer jeweils zitiert wird.",
+        "Achte auf die Redeeinleitung: Steht dort „sagte“, „betonte“, „behauptete“ oder „laut“ und „zufolge“? Was verrät das Verb über die Haltung?",
+        "Gib morgen einmal bewusst weiter, was dir jemand gesagt hat: „Die Dozentin hat gesagt, die Klausur sei machbar.“ Im Gespräch genügt auch der Indikativ, aber probier die Form einmal aus.",
+        "Wenn du an einer Bibliothek vorbeikommst: Frag an der Information, ob es Literatur aus deiner Sprache in deutscher Übersetzung gebe. Das ist eine indirekte Frage im echten Leben."
+      ]
+    }
+  ]
+}

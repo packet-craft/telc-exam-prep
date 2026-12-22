@@ -1,0 +1,270 @@
+{
+  "id": "sprachen",
+  "title": "Sprecht ihr nicht alle Hindi?",
+  "topic": "Indische Sprachen",
+  "description": "Meena hält ihr erstes Referat auf Deutsch: Mehrsprachigkeit in Indien. Bei der Probe in der WG stellt Carla genau die Frage, die Meena und Anjali ständig hören.",
+  "color": "sky",
+  "grammar": "Relativsätze für Fortgeschrittene",
+  "minutes": 121,
+  "goals": [
+    "Ich kann die Sprachenvielfalt Indiens sachlich und anschaulich erklären.",
+    "Ich kann Relativsätze mit dessen/deren, mit Präposition, mit wo, was und wo(r)- bilden.",
+    "Ich kann einen Kurzvortrag gliedern und auf Nachfragen aus dem Publikum reagieren.",
+    "Ich unterscheide z, stimmhaftes s, ß und sch beim Sprechen deutlich."
+  ],
+  "steps": [
+    {
+      "id": "s1",
+      "type": "story",
+      "title": "Generalprobe in der Küche",
+      "minutes": 3,
+      "text": "Anfang Januar. Die Vorlesungen haben wieder begonnen, und in drei Tagen hält Meena im Seminar von Frau Prof. Albrecht ihr erstes Referat auf Deutsch: „Mehrsprachigkeit in Indien“. Seit einer Woche [[bereitet|vp-025]] sie sich darauf vor, und die Einleitung hat sie schon viermal [[umgeschrieben|px-094]].\n\nHeute Abend ist Generalprobe in der WG-Küche. Jonas stoppt die Zeit, Anjali zeichnet nebenbei das Publikum, und Carla sitzt mit verschränkten Armen da wie eine strenge Prüferin.\n\nNach zwei Minuten hebt Carla die Hand. „Moment mal. Sprecht ihr nicht sowieso alle Hindi?“\n\nAnjali lässt den Stift sinken. „Diese [[Annahme|ws-n-003]] hören wir ungefähr einmal pro Woche. Meena und ich reden Englisch miteinander. Wer aus Indien kommt, spricht nicht [[zwangsläufig|ws-a-028]] Hindi.“\n\n„Ich hatte in der Schule Tamil und Englisch“, sagt Meena. „Hindi kann ich ungefähr so gut wie du Niederländisch.“\n\n„Dann fang genau damit an“, sagt Jonas. „Das ist ein Einstieg, bei dem alle zuhören. Und vom Ablesen würde ich dir [[abraten|vp-084]]: Sprich frei, dann [[hinterlässt|nv-057]] du einen viel besseren Eindruck.“\n\nMeena schaut auf ihre zwölf eng beschriebenen Karteikarten. Frei sprechen. Auf Deutsch. Ihr Herz klopft schon jetzt.",
+      "prompt": "Welche falsche Annahme über dein Land oder deine Sprache hörst du immer wieder? Antworte in zwei Sätzen laut auf Deutsch."
+    },
+    {
+      "id": "s2",
+      "type": "karten",
+      "title": "Wörter für das Referat",
+      "minutes": 8,
+      "intro": "Diese Ausdrücke kommen gleich im Lesetext vor. Überleg bei jeder Karte zuerst selbst, dann tippe sie an.",
+      "preview": ["ws-n-003", "c1-vp-010b", "ws-n-023", "px-106", "c1-nv-064", "nv-072", "c1-nv-048", "c1-nv-071"]
+    },
+    {
+      "id": "s3",
+      "type": "lesen",
+      "title": "Ein Land, viele Stimmen",
+      "minutes": 15,
+      "text": "sprachen",
+      "intro": "Diesen Überblick hat Meena als Handout für ihr Seminar geschrieben. Lies ihn so, als müsstest du danach selbst Fragen aus dem Publikum beantworten."
+    },
+    {
+      "id": "s4",
+      "type": "zuordnen",
+      "title": "Wo spricht man was?",
+      "minutes": 3,
+      "lead": "Seit 1956 richten sich die Grenzen vieler Bundesstaaten nach den Sprachgebieten. Welche Sprache gehört zu welcher Region?",
+      "pairs": [
+        ["Tamil", "Tamil Nadu im Südosten, mit der Hauptstadt Chennai"],
+        ["Malayalam", "Kerala, der schmale Küstenstreifen im Südwesten"],
+        ["Kannada", "Karnataka, mit der IT-Metropole Bengaluru"],
+        ["Telugu", "Andhra Pradesh und Telangana, mit der Großstadt Hyderabad"],
+        ["Marathi", "Maharashtra an der Westküste, mit der Hafenstadt Mumbai"],
+        ["Bengalisch", "Westbengalen im Osten, mit der Hauptstadt Kolkata"],
+        ["Assamesisch", "Assam im Nordosten, im Tal des Brahmaputra"]
+      ]
+    },
+    {
+      "id": "s5",
+      "type": "grammatik",
+      "title": "Relativsätze für Fortgeschrittene",
+      "minutes": 15,
+      "explanation": "Einfache Relativsätze kennst du längst: die Sprache, die ich spreche. In einem Referat oder einem Essay brauchst du aber auch die anspruchsvolleren Formen: das Relativpronomen im Genitiv, Relativsätze mit Präposition und Relativsätze, die sich nicht auf ein Nomen beziehen, sondern auf ein Wort wie „alles“ oder auf einen ganzen Satz.\n\nDie Grundregel bleibt immer gleich: Genus und Numerus kommen vom Bezugswort, der Kasus ergibt sich aus der Rolle im Relativsatz. Das Verb steht am Ende, und vor dem Relativsatz steht ein Komma.",
+      "rules": [
+        { "rule": "Genitiv: dessen (maskulin, neutrum), deren (feminin, Plural). Das folgende Nomen steht ohne Artikel.", "example": "Tamil ist eine Sprache, deren Literatur sehr alt ist. · Hindi, dessen Schrift Devanagari heißt, wird vor allem im Norden gesprochen." },
+        { "rule": "Präposition + Relativpronomen: Die Präposition bestimmt den Kasus und steht immer vor dem Pronomen.", "example": "Englisch ist die Sprache, in der wir uns unterhalten. · Das ist ein Thema, für das sich alle interessieren." },
+        { "rule": "Präposition + dessen/deren", "example": "Frau Prof. Albrecht, in deren Seminar Meena spricht, hört aufmerksam zu." },
+        { "rule": "Orte: wo, woher, wohin. Bei Städte- und Ländernamen ohne Artikel ist nur wo/woher/wohin möglich.", "example": "Madurai, wo Meena aufgewachsen ist, liegt in Tamil Nadu. · die Stadt, in der (oder: wo) sie jetzt lebt" },
+        { "rule": "was nach das, alles, etwas, nichts, vieles und nach einem Superlativ als Nomen", "example": "Alles, was sie sagt, ist belegt. · Das ist das Schwierigste, was sie je vorbereitet hat." },
+        { "rule": "was bezieht sich auf den ganzen Satz davor", "example": "Meena spricht ohne Karteikarten, was alle beeindruckt." },
+        { "rule": "wo(r)- + Präposition, wenn das Verb im Relativsatz eine Präposition verlangt und das Bezugswort „etwas“, „alles“, „nichts“ oder ein ganzer Satz ist", "example": "Das ist etwas, worüber viel gestritten wird. · Sie hat frei gesprochen, worauf sie stolz ist." },
+        { "rule": "wer …, (der) …: Aussage über alle, auf die etwas zutrifft. Bei gleichem Kasus kann „der“ wegfallen, bei verschiedenem Kasus nicht.", "example": "Wer aus Indien kommt, (der) spricht nicht zwangsläufig Hindi. · Wer kein Englisch kann, dem bleiben viele Berufe verschlossen." }
+      ],
+      "table": {
+        "caption": "Das Relativpronomen: Nur Dativ Plural und Genitiv weichen vom Artikel ab",
+        "head": ["Kasus", "maskulin", "neutrum", "feminin", "Plural"],
+        "rows": [
+          ["Nominativ", "der", "das", "die", "die"],
+          ["Akkusativ", "den", "das", "die", "die"],
+          ["Dativ", "dem", "dem", "der", "denen"],
+          ["Genitiv", "dessen", "dessen", "deren", "deren"]
+        ]
+      },
+      "tip": "„dessen“ und „deren“ richten sich nach dem Besitzer, nicht nach dem Nomen, das folgt: die Sprache, deren Wortschatz … (die Sprache → deren); der Staat, dessen Grenzen … (der Staat → dessen).",
+      "lead": "Ergänze das Relativpronomen, wenn nötig mit Präposition. Über manchen Lücken stehen zwei Sätze, die du verbinden sollst.",
+      "items": [
+        { "text": "Tamil ist eine Sprache, {deren} älteste Texte rund zweitausend Jahre alt sind.", "explanation": "Genitiv, Bezugswort feminin (die Sprache): deren. Das Nomen danach steht ohne Artikel." },
+        { "source": "Hindi ist eine Amtssprache der Union. Seine Schrift heißt Devanagari.", "text": "Hindi, {dessen} Schrift Devanagari heißt, ist eine Amtssprache der Union.", "explanation": "„seine Schrift“ wird zu „dessen Schrift“: Genitiv, Bezugswort neutrum (das Hindi)." },
+        { "text": "Englisch ist die Sprache, {in} {der} sich Meena und Anjali miteinander unterhalten.", "explanation": "sich in einer Sprache unterhalten: in + Dativ, Bezugswort feminin: in der." },
+        { "text": "Das Referat, {auf} {das} sich Meena eine Woche lang vorbereitet hat, dauert zwanzig Minuten.", "explanation": "sich vorbereiten auf + Akkusativ, Bezugswort neutrum: auf das." },
+        { "text": "Madurai, {wo} Meena aufgewachsen ist, liegt im Süden von Tamil Nadu.", "explanation": "Städtename ohne Artikel: Das Relativpronomen ist „wo“. „In dem“ ist hier nicht möglich." },
+        { "text": "Alles, {was} Meena über die Sprachpolitik sagt, hat sie sorgfältig belegt.", "explanation": "Nach „alles“ steht „was“, nicht „das“." },
+        { "text": "Die Rolle des Hindi ist etwas, {worüber} in Indien seit Jahrzehnten diskutiert wird.", "explanation": "diskutieren über + Akk.; nach „etwas“ steht wo(r)- + Präposition: worüber." },
+        { "text": "{Wer} schon zwei Sprachen spricht, {der} lernt eine dritte oft leichter.", "explanation": "wer …, der …: eine allgemeine Aussage über alle, auf die die Bedingung zutrifft. Beide stehen im Nominativ." },
+        { "source": "Frau Prof. Albrecht legt Wert auf freies Sprechen. In ihrem Seminar hält Meena das Referat.", "text": "Frau Prof. Albrecht, in {deren} Seminar Meena das Referat hält, legt Wert auf freies Sprechen.", "explanation": "„in ihrem Seminar“ wird zu „in deren Seminar“: Genitiv, Bezugswort feminin. Die Form „deren“ ändert sich nach der Präposition nicht." }
+      ]
+    },
+    {
+      "id": "s6",
+      "type": "aussprache",
+      "title": "Zwei, sieben, Sprache",
+      "minutes": 6,
+      "focus": "z, s, ß und sch",
+      "explanation": "Im Deutschen gibt es vier Zischlaute, die du auseinanderhalten musst. Der Buchstabe z klingt immer wie [ts], niemals wie das weiche englische z: Zahl, zwei, Satz. Auch die Endung -tion spricht man mit [ts]: Nation. Ein s vor einem Vokal am Wort- oder Silbenanfang ist in der Standardaussprache stimmhaft und summt: sagen, Silbe, lesen. Dagegen sind ß und ss immer stimmlos und scharf: heißen, Wissen. Am Anfang eines Wortes oder Wortstamms spricht man sp und st als „schp“ und „scht“: Sprache, Staat, verstehen.\n\nFür Sprecherinnen und Sprecher des Tamil und des Malayalam sind vor allem zwei Dinge ungewohnt: Ein stimmhaftes s gibt es in beiden Sprachen nicht als eigenen Laut, und die Verbindung [ts] am Wortanfang kommt nicht vor. Deshalb wird aus „Zahl“ leicht „Sahl“ und aus „Sonne“ ein scharfes „ßonne“.",
+      "tip": "Für z: Leg die Zungenspitze hinter die oberen Schneidezähne wie für ein t und lass sie sofort in ein scharfes s übergehen, wie am Ende des englischen Wortes „cats“. Für das stimmhafte s: Leg zwei Finger an den Kehlkopf und summ wie eine Biene. Du spürst die Vibration. Bei ß darf nichts vibrieren.",
+      "items": [
+        { "text": "die Zahl – der Saal", "note": "z = [ts], s am Wortanfang stimmhaft" },
+        { "text": "reisen – reißen", "note": "stimmhaftes s, dann stimmloses ß" },
+        { "text": "zwei, zehn, zwölf, zweiundzwanzig", "note": "immer [ts], auch vor w" },
+        { "text": "die Sprache – die Schrift – der Staat", "note": "schp, sch, scht" },
+        { "text": "der Satz – der Wortschatz – die Silbe", "note": "tz = [ts]; Silbe mit stimmhaftem s" },
+        { "text": "die Nation – die Tradition – die Präsentation", "note": "-tion = [tsjo:n]" },
+        { "text": "verstehen – aussprechen – der Bundesstaat", "note": "auch im Wortinneren scht und schp, wenn ein neuer Wortstamm beginnt" },
+        { "text": "In der Verfassung stehen zweiundzwanzig Sprachen." },
+        { "text": "Meena weiß, dass sie zu schnell spricht, sobald sie nervös ist." },
+        { "text": "Zwischen zwei Zwetschgenzweigen zwitschern zwei Schwalben.", "note": "Zungenbrecher: erst langsam, dann schneller" }
+      ]
+    },
+    {
+      "id": "s7",
+      "type": "hoeren",
+      "title": "Aus dem Referat",
+      "minutes": 8,
+      "intro": "Donnerstag, kurz nach elf, Seminarraum 2.14. Du hörst den Anfang von Meenas Referat und zwei Nachfragen: eine von ihrem Kommilitonen Tobias, eine von Frau Prof. Albrecht.",
+      "speakers": {
+        "M": { "name": "Meena", "voice": "f" },
+        "T": { "name": "Tobias", "voice": "m" },
+        "A": { "name": "Frau Prof. Albrecht", "voice": "f" }
+      },
+      "transcript": [
+        { "speaker": "M", "text": "Ich möchte mit einer Frage beginnen, die mir meine Mitbewohnerin vor ein paar Tagen gestellt hat: „Sprecht ihr in Indien nicht sowieso alle Hindi?“ Die kurze Antwort lautet: nein. Und die lange Antwort ist, na ja, mein Referat." },
+        { "speaker": "M", "text": "Zunächst ein paar Grundlagen. In der indischen Verfassung sind 22 Sprachen aufgeführt, und zwar im sogenannten Achten Anhang. Eine Nationalsprache gibt es übrigens nicht. Hindi und Englisch dienen als Amtssprachen der Union, also der Zentralregierung, und die Bundesstaaten legen ihre Amtssprachen selbst fest." },
+        { "speaker": "M", "text": "Die meisten dieser Sprachen gehören zu zwei großen Familien: den indoarischen im Norden und den dravidischen im Süden. Meine Muttersprache Tamil ist eine dravidische Sprache und wurde 2004 als erste zur „klassischen Sprache“ erklärt. Mit Hindi ist sie nicht verwandt, genauso wenig wie Deutsch mit Finnisch." },
+        { "speaker": "T", "text": "Darf ich da kurz einhaken? Wie verständigt man sich denn dann, wenn jemand aus dem Süden, sagen wir, in Delhi arbeitet?" },
+        { "speaker": "M", "text": "Gute Frage. Meistens auf Englisch, oder man lernt eben die Sprache, die vor Ort gesprochen wird. Viele Inderinnen und Inder wachsen ohnehin mit zwei oder drei Sprachen auf. Eine Freundin von mir zum Beispiel kommt aus Kerala, und wir beide reden Englisch miteinander, obwohl unsere Muttersprachen eigentlich Nachbarn sind." },
+        { "speaker": "A", "text": "Eine Nachfrage von meiner Seite, Frau Sundaram: Was bedeutet das denn aus psychologischer Sicht für die Kinder? Ist das nicht eine Überforderung?" },
+        { "speaker": "M", "text": "Diese Sorge höre ich oft. Soweit ich die Forschung kenne, spricht wenig dafür. Kinder können durchaus mehrere Sprachen gleichzeitig erwerben, vorausgesetzt, sie hören jede davon regelmäßig. Problematisch wird es eher dann, wenn die Muttersprache in der Schule gar keinen Platz hat. Darauf komme ich im letzten Teil noch zurück." },
+        { "speaker": "A", "text": "Sehr schön, da bin ich gespannt. Bitte, fahren Sie fort." }
+      ],
+      "items": [
+        { "question": "Womit beginnt Meena ihr Referat?", "options": ["mit einer Statistik zur Zahl der Sprachen", "mit einer Frage, die ihr eine Mitbewohnerin gestellt hat", "mit einem Satz auf Tamil"], "answer": 1, "explanation": "„Ich möchte mit einer Frage beginnen, die mir meine Mitbewohnerin vor ein paar Tagen gestellt hat.“" },
+        { "question": "Laut Meena ist Hindi die Nationalsprache Indiens.", "options": ["Richtig", "Falsch"], "answer": 1, "explanation": "„Eine Nationalsprache gibt es übrigens nicht. Hindi und Englisch dienen als Amtssprachen der Union.“" },
+        { "question": "Was sagt Meena über das Tamil?", "options": ["Es wurde 2004 als erste Sprache zur „klassischen Sprache“ erklärt.", "Es ist eng mit dem Hindi verwandt.", "Es ist eine der beiden Amtssprachen der Union."], "answer": 0, "explanation": "Tamil „wurde 2004 als erste zur ‚klassischen Sprache‘ erklärt“. Mit Hindi ist es nicht verwandt." },
+        { "question": "Was möchte Tobias wissen?", "options": ["warum die Bundesstaaten ihre Amtssprachen selbst festlegen", "wie viele Menschen in Delhi Tamil sprechen", "wie man sich verständigt, wenn man in einer anderen Sprachregion arbeitet"], "answer": 2, "explanation": "„Wie verständigt man sich denn dann, wenn jemand aus dem Süden, sagen wir, in Delhi arbeitet?“" },
+        { "question": "Meena und ihre Freundin aus Kerala sprechen miteinander Englisch.", "options": ["Richtig", "Falsch"], "answer": 0, "explanation": "„Wir beide reden Englisch miteinander, obwohl unsere Muttersprachen eigentlich Nachbarn sind.“" },
+        { "question": "Wie antwortet Meena auf die Frage der Professorin?", "options": ["Mehrere Sprachen überfordern Kinder nicht, sofern sie jede regelmäßig hören.", "Kinder sollten erst eine Sprache sicher beherrschen, bevor sie eine zweite lernen.", "Dazu gibt es ihres Wissens noch keine Forschung."], "answer": 0, "explanation": "„Kinder können durchaus mehrere Sprachen gleichzeitig erwerben, vorausgesetzt, sie hören jede davon regelmäßig.“" }
+      ]
+    },
+    {
+      "id": "s8",
+      "type": "satzbau",
+      "title": "Relativsätze bauen",
+      "minutes": 5,
+      "lead": "Im Relativsatz steht das konjugierte Verb am Ende, und eine Präposition steht immer vor dem Relativpronomen. Bau die Sätze zusammen.",
+      "items": [
+        { "parts": ["Tamil", "gilt als", "eine Sprache,", "deren Literatur", "sehr weit", "zurückreicht."], "explanation": "Nach „deren“ folgt das Nomen ohne Artikel. Das Verb des Relativsatzes steht am Ende." },
+        { "parts": ["Die Stadt,", "in der", "Meena", "aufgewachsen ist,", "heißt", "Madurai."], "explanation": "Der Relativsatz steht direkt hinter dem Bezugswort und ist von zwei Kommas eingeschlossen. Danach geht der Hauptsatz mit dem Verb weiter." },
+        { "parts": ["Das ist", "ein Thema,", "über das", "seit Jahrzehnten", "gestritten wird."], "explanation": "streiten über + Akk.: Die Präposition steht vor dem Relativpronomen, das Passiv „gestritten wird“ am Ende." },
+        { "parts": ["Wer", "frei spricht,", "hinterlässt", "einen guten Eindruck", "bei den Zuhörern."], "also": [["Wer", "frei spricht,", "hinterlässt", "bei den Zuhörern", "einen guten Eindruck."]], "explanation": "Der wer-Satz steht auf Position 1, deshalb folgt sofort das Verb des Hauptsatzes. „der“ kann wegfallen, weil beide im Nominativ stehen." },
+        { "parts": ["Alles,", "was", "sie", "gesagt hat,", "stand", "auf zwölf Karteikarten."], "explanation": "Nach „alles“ steht „was“. Der Relativsatz endet mit dem konjugierten Verb „hat“." }
+      ]
+    },
+    {
+      "id": "s9",
+      "type": "story",
+      "title": "Auf die Referentin!",
+      "minutes": 3,
+      "text": "Donnerstagabend. Das Referat ist vorbei, und Meena lebt noch. Der Einstieg mit Carlas Frage hat [[sich bewährt|ws-v-040]]: Der halbe Kurs hat gelacht, die andere Hälfte hat ertappt geschaut.\n\nSchwierig ist es erst danach geworden. Ein Kommilitone hat in Zweifel [[gezogen|c1-nv-083]], dass ein Land mit so vielen Sprachen überhaupt funktionieren kann. Meena hat tief Luft geholt und ruhig auf den Einwand reagiert: Die Schweiz komme mit vier Sprachen schließlich auch zurecht.\n\nFrau Prof. Albrecht war [[zufrieden mit|ap-006]] dem Vortrag. „Klar aufgebaut, frei gesprochen“, hat sie gesagt. „Nur bei den Relativsätzen dürfen Sie ruhig mutiger werden.“\n\nIn der WG hat Jonas Sekt kalt gestellt, den alkoholfreien, weil Meena morgen früh rausmuss. „Auf die Referentin!“\n\nCarla hebt ihr Glas. „Ich habe mich übrigens dazu [[durchgerungen|c1-vp-038]], etwas zu lernen. Was heißt ‚Prost‘ auf Tamil?“\n\nMeena überlegt. „Dafür haben wir eigentlich kein Wort. Bei uns sagt man eher: Iss ordentlich!“\n\nAnjali grinst und nimmt einen Stift. „Aber ich kann dir zeigen, wie man deinen Namen auf Malayalam schreibt.“ Auf der Serviette entsteht ein Wort aus lauter runden Bögen. Carla dreht es dreimal herum und hält es trotzdem falsch.",
+      "prompt": "Wie würdest du auf den Einwand antworten, ein Land mit so vielen Sprachen könne nicht funktionieren? Formuliere zwei Sätze, einen davon mit einem Relativsatz."
+    },
+    {
+      "id": "s10",
+      "type": "luecken",
+      "title": "Endungen und Präpositionen",
+      "minutes": 6,
+      "lead": "In den ersten vier Sätzen fehlen Adjektivendungen, in den anderen Präpositionen. Achte bei den Endungen darauf, ob ein Artikel vor dem Adjektiv steht.",
+      "items": [
+        { "text": "Tamil ist eine sehr alt{e} Sprache mit eigen{er} Schrift und reich{er} Literatur.", "explanation": "Nach „eine“ im Nominativ feminin: -e. mit + Dativ feminin ohne Artikel: -er (der Schrift, der Literatur)." },
+        { "text": "Trotz heftig{en} Widerstands wollte die Regierung Hindi als einzig{e} Amtssprache durchsetzen.", "explanation": "trotz + Genitiv maskulin ohne Artikel: -en, weil das Nomen selbst die Endung -s trägt. Akkusativ feminin ohne Artikel (nach „als“): -e." },
+        { "text": "Mehrsprachig{e} Kinder wechseln mit erstaunlich{er} Leichtigkeit von einer Sprache in die ander{e}.", "explanation": "Nominativ Plural ohne Artikel: -e. mit + Dativ feminin ohne Artikel: -er. Nach „die“ im Akkusativ feminin: -e." },
+        { "text": "Nach lang{em} Zögern hat sich Meena zu einem frei{en} Vortrag ohne schriftlich{e} Notizen entschlossen.", "explanation": "nach + Dativ neutrum ohne Artikel: -em. Nach „einem“ im Dativ: -en. ohne + Akkusativ Plural ohne Artikel: -e." },
+        { "text": "{An} den Protesten von 1965 waren viele Studierende beteiligt, und die Regierung musste {auf} den Druck reagieren.", "explanation": "beteiligt an + Dat.; reagieren auf + Akk." },
+        { "text": "Englisch dient {als} gemeinsame Sprache und eröffnet den Zugang {zu} vielen Berufen.", "explanation": "dienen als + Nom.; der Zugang zu + Dat." },
+        { "text": "Fachleute halten wenig {von} der Idee, nur eine Sprache zu fördern, und raten {davon} ab, kleine Sprachen aus der Schule zu verdrängen.", "explanation": "wenig halten von + Dat.; abraten von + Dat., vor einem Infinitivsatz als da-Wort: davon." },
+        { "text": "Regierung und Kritiker einigten sich schließlich {auf} einen Kompromiss; die Entscheidung {über} eine einzige Amtssprache wurde aufgeschoben.", "explanation": "sich einigen auf + Akk. (das Ergebnis); die Entscheidung über + Akk." }
+      ]
+    },
+    {
+      "id": "s11",
+      "type": "sprachbausteine",
+      "title": "Ein Geldschein, viele Schriften",
+      "minutes": 8,
+      "lead": "Anjali hat für Meenas Handout einen kurzen Kasten über die Schriften Indiens geschrieben. Wähle für jede Lücke das passende Wort.",
+      "text": "Wer einen indischen Geldschein genauer betrachtet, hält ein kleines Sprachmuseum {1} den Händen: Der Wert des Scheins ist in 17 Sprachen aufgedruckt. Fast jede dieser Sprachen hat ihre eigene Schrift, {2} Formen sich deutlich voneinander unterscheiden. Die Devanagari-Schrift des Hindi erkennt man an der waagerechten Linie über den Wörtern, {3} die Malayalam-Schrift fast nur aus runden Bögen besteht. Das wird oft damit erklärt, dass man im Süden früher auf Palmblätter schrieb, {4} bei geraden Linien leicht einrissen.\n\nTrotz dieser Unterschiede {5} die meisten indischen Schriften auf denselben Ursprung zurück: die alte Brahmi-Schrift. Im Alltag hat die Vielfalt {6} Folge, dass Schilder an Bahnhöfen meist dreisprachig sind. {7} lernen viele Kinder schon in der Grundschule zwei oder drei Alphabete.\n\nFür Reisende ist das anfangs verwirrend, doch man gewöhnt sich schnell {8}. Wer sich die Mühe macht, wenigstens ein paar Buchstaben zu {9}, wird belohnt: Plötzlich lassen sich Schilder lesen, {10} man vorher ratlos gestanden hat.",
+      "gaps": [
+        { "options": ["in", "an", "auf", "bei"], "answer": 0, "explanation": "Feste Verbindung: etwas in den Händen halten." },
+        { "options": ["deren", "dessen", "denen", "die"], "answer": 0, "explanation": "Relativpronomen im Genitiv, Bezugswort feminin (die Schrift): deren Formen." },
+        { "options": ["während", "hingegen", "jedoch", "trotzdem"], "answer": 0, "explanation": "Das Verb steht am Ende (besteht), also ein Nebensatz: „während“ drückt hier den Gegensatz aus. Die anderen drei sind Adverbien und leiten keinen Nebensatz ein." },
+        { "options": ["die", "denen", "deren", "was"], "answer": 0, "explanation": "Relativpronomen im Nominativ Plural: die Palmblätter, die … einrissen." },
+        { "options": ["gehen", "stehen", "liegen", "kommen"], "answer": 0, "explanation": "auf etwas zurückgehen = seinen Ursprung in etwas haben. „auf etwas zurückkommen“ bedeutet dagegen: ein Thema wieder aufgreifen." },
+        { "options": ["zur", "zum", "in", "auf"], "answer": 0, "explanation": "Feste Verbindung: etwas zur Folge haben." },
+        { "options": ["Demnach", "Hingegen", "Dennoch", "Stattdessen"], "answer": 0, "explanation": "demnach = also, folglich: Der Satz nennt eine Konsequenz aus der Vielfalt der Schriften, keinen Gegensatz." },
+        { "options": ["daran", "darauf", "dazu", "damit"], "answer": 0, "explanation": "sich gewöhnen an + Akk., hier als da-Wort: daran." },
+        { "options": ["entziffern", "entziffert", "entziffere", "entziffernd"], "answer": 0, "explanation": "sich die Mühe machen, etwas zu tun: zu + Infinitiv." },
+        { "options": ["vor denen", "vor die", "vor deren", "vor dessen"], "answer": 0, "explanation": "vor etwas stehen (wo?): vor + Dativ, Bezugswort im Plural: vor denen." }
+      ]
+    },
+    {
+      "id": "s12",
+      "type": "sprechen",
+      "title": "Kurzvortrag: Meine Sprachen",
+      "minutes": 6,
+      "task": "Frau Prof. Albrecht bittet nach Meenas Referat alle im Seminar um einen Kurzvortrag: „Mit welchen Sprachen sind Sie aufgewachsen?“ Sprich etwa zwei Minuten frei, mit Einleitung, Hauptteil und Schluss.",
+      "points": [
+        "Nenne dein Thema und sag in einem Satz, wie dein Vortrag aufgebaut ist.",
+        "Welche Sprachen sprichst du mit wem, und welche Rolle spielt jede davon? Verwende mindestens drei Relativsätze (die Sprache, in der …; etwas, was …).",
+        "Schließ mit einem Gedanken zur Mehrsprachigkeit und lade zu Fragen ein."
+      ],
+      "phrases": [
+        "In meinem Kurzvortrag geht es um …",
+        "Zunächst möchte ich …, anschließend gehe ich auf … ein.",
+        "Die Sprache, in der ich …, ist …",
+        "Damit komme ich zu meinem zweiten Punkt.",
+        "Was mich dabei am meisten überrascht hat, ist …",
+        "Zusammenfassend lässt sich sagen, dass …",
+        "Vielen Dank für Ihre Aufmerksamkeit. Gibt es Fragen?"
+      ],
+      "cards": ["c1-vp-010b", "np-034", "c1-nv-071", "ws-k-007", "c1-nv-048"],
+      "seconds": 120
+    },
+    {
+      "id": "s13",
+      "type": "diktat",
+      "title": "Drei Sätze aus dem Handout",
+      "minutes": 5,
+      "lead": "Achte beim Schreiben auf die Kommas vor und nach den Relativsätzen.",
+      "sentences": [
+        "Eine Nationalsprache, die im ganzen Land gesprochen wird, gibt es in Indien nicht.",
+        "Tamil ist eine Sprache, deren Literatur weit in die Vergangenheit zurückreicht.",
+        "Wer frei spricht, statt abzulesen, hinterlässt meistens einen besseren Eindruck."
+      ]
+    },
+    {
+      "id": "s14",
+      "type": "schreiben",
+      "title": "Muttersprache zuerst?",
+      "minutes": 25,
+      "kind": "Beitrag im Seminarforum (Stellungnahme)",
+      "task": "Nach dem Referat eröffnet Frau Prof. Albrecht im Online-Forum des Seminars eine Diskussion: „Sollten Kinder in den ersten Schuljahren in ihrer Muttersprache unterrichtet werden?“ Schreib einen Beitrag, in dem du Stellung nimmst.",
+      "points": [
+        "Nimm klar Stellung und begründe deine Meinung.",
+        "Geh auf ein Gegenargument ein, zum Beispiel auf die Bedeutung des Englischen.",
+        "Berichte von einer eigenen Erfahrung oder mach einen Vorschlag."
+      ],
+      "cards": ["ws-v-038", "nv-072", "ws-k-007", "np-034", "c1-nv-071"],
+      "words": 120,
+      "model": "Sehr geehrte Frau Prof. Albrecht, liebe Mitstudierende,\n\ndas Referat hat eine Frage aufgeworfen, die mich seit meiner eigenen Schulzeit beschäftigt. Ich bin überzeugt, dass Kinder in den ersten Schuljahren in ihrer Muttersprache lernen sollten. Lesen und Schreiben setzen voraus, dass man versteht, was die Lehrerin sagt. Unterricht in einer fremden Sprache hat hingegen oft zur Folge, dass Kinder nur auswendig lernen, ohne den Inhalt zu begreifen.\n\nDas heißt nicht, dass Englisch warten muss. In Indien eröffnet es den Zugang zu Hochschulen und guten Berufen, weshalb viele Eltern eine englischsprachige Schule vorziehen. Meiner Erfahrung nach lässt sich beides verbinden: An meiner Schule in Madurai haben wir zuerst auf Tamil lesen gelernt und Englisch Schritt für Schritt dazubekommen.\n\nIn einer Welt, in der Mehrsprachigkeit an Bedeutung gewinnt, wäre das ein Weg, von dem alle Kinder profitieren.\n\nMit freundlichen Grüßen\nMeena Sundaram"
+    },
+    {
+      "id": "s15",
+      "type": "alltag",
+      "title": "Relativsätze unterwegs",
+      "minutes": 5,
+      "text": "Relativsätze lassen sich überall üben, wo es etwas zu beschreiben gibt. Nutz in dieser Woche die Wege durch die Stadt, und leg dir eine Antwort auf die Hindi-Frage zurecht.",
+      "points": [
+        "In der Straßenbahn oder im Bus: Beschreib im Kopf drei Dinge mit Präposition + Relativpronomen. „Das ist die Haltestelle, an der ich immer umsteige.“ „Das ist der Laden, in dem es Curryblätter gibt.“",
+        "Erklär jemandem ein Wort aus deiner Muttersprache mit einem Relativsatz: „Kolam ist ein Muster, das man morgens vor die Haustür zeichnet.“",
+        "Bereite drei Sätze für die Frage „Sprecht ihr nicht alle Hindi?“ vor, einer davon mit „wer …, der …“. Sag sie beim nächsten Mal freundlich und ohne zu zögern."
+      ]
+    }
+  ]
+}

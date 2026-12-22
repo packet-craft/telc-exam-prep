@@ -1,0 +1,126 @@
+{
+  "id": "uni-leben",
+  "title": "Freiheit mit Fristen: Studieren in Deutschland",
+  "description": "Semester, Seminar und Sprechstunde, das akademische Viertel und die erste Hausarbeit: ein Überblick für alle, die neu an einer deutschen Hochschule sind.",
+  "color": "sky",
+  "minutes": 12,
+  "text": "Ein Studium in Deutschland ist mit großer Freiheit [[verbunden|c1-ap-021]], aber auch mit festen Regeln. Das akademische Jahr besteht aus zwei Semestern: Das Wintersemester beginnt im Oktober, das Sommersemester im April. Auf die Vorlesungszeit folgt jeweils die vorlesungsfreie Zeit, die keineswegs Ferien bedeutet. In diesen Wochen werden Praktika gemacht, Hausarbeiten geschrieben und [[Prüfungen abgelegt|nv-037]].\n\nIm Vorlesungsverzeichnis [[stehen|c1-nv-027]] verschiedene Veranstaltungen zur Wahl. In der Vorlesung [[erläutert|ws-v-014]] eine Professorin oder ein Professor die Grundlagen des Fachs, oft vor mehreren hundert Zuhörern. Im Seminar wird dagegen in kleinen Gruppen diskutiert; hier lernt man, Texte [[differenziert|ws-a-007]] zu beurteilen und die [[einschlägige|ws-a-033]] Fachliteratur zu nutzen. Für persönliche Fragen gibt es die Sprechstunde: Wer ein Referat vorbereitet, sollte früh [[Kontakt|nv-065]] mit den Lehrenden aufnehmen und mit ihnen [[Rücksprache halten|nv-051]]. Eine Besonderheit ist das akademische Viertel. Steht hinter der Uhrzeit „c. t.“ (cum tempore), beginnt die Veranstaltung eine Viertelstunde später; „s. t.“ (sine tempore) bedeutet: pünktlich.\n\nDen Stundenplan stellt man sich weitgehend selbst zusammen. Welche Module [[in Betracht kommen|c1-nv-059]], regelt die Prüfungsordnung, doch [[verantwortlich für|ap-002]] die Anmeldung zu Kursen und Prüfungen ist jede und jeder selbst. Dabei muss man genau auf die Fristen [[achten|vp-012]]; [[andernfalls|ws-k-023]] [[verfällt|px-024]] der Platz im Seminar. Diese Freiheit ist [[insofern|ws-k-010]] anspruchsvoll, als niemand kontrolliert, ob man zur Vorlesung erscheint. Bei manchen [[führt|vp-056]] das anfangs zu Unsicherheit.\n\nUngewohnt ist für viele die Hausarbeit, eine wissenschaftliche Arbeit von meist zehn bis zwanzig Seiten. Das wissenschaftliche Schreiben muss man [[sich erst aneignen|ws-v-004]]. Dazu gehört, einen eigenen [[Ansatz|ws-n-001]] zu entwickeln und alle Quellen korrekt anzugeben. Plagiate werden an deutschen Hochschulen nicht [[verharmlost|ws-v-027]]: Wer fremde Gedanken als eigene ausgibt, muss damit rechnen, dass die Arbeit als nicht bestanden gilt. Schreibwerkstätten und Tutorien sind bei den ersten Texten [[behilflich|ap-022]].\n\nZum Alltag gehört auch die Mensa, in der es mittags ein günstiges warmes Essen gibt. Vor jedem Semester [[fällt|px-043]] außerdem der Semesterbeitrag an, der an vielen Hochschulen ein Ticket für Bus und Bahn einschließt. Da der [[Bedarf an|c1-np-006]] bezahlbarem Wohnraum in Universitätsstädten groß ist, sollte man sich früh um ein Zimmer im Wohnheim [[bewerben|vp-001]]. Das [[Vorhaben|ws-n-026]], in einem fremden Land zu studieren, verlangt also viel Organisation. Belohnt wird man mit der Fähigkeit, selbstständig zu arbeiten.",
+  "comprehension": [
+    {
+      "id": "uni-leben-l1",
+      "question": "Was erfährt man über die vorlesungsfreie Zeit?",
+      "options": [
+        "Sie ist eine Ferienzeit ohne Verpflichtungen.",
+        "In diesen Wochen bleibt die Hochschule geschlossen.",
+        "Sie wird für Praktika, Hausarbeiten und Prüfungen genutzt."
+      ],
+      "answer": 2,
+      "explanation": "Die vorlesungsfreie Zeit bedeutet „keineswegs Ferien“: „In diesen Wochen werden Praktika gemacht, Hausarbeiten geschrieben und Prüfungen abgelegt.“"
+    },
+    {
+      "id": "uni-leben-l2",
+      "question": "Eine Vorlesung ist für „10 Uhr c. t.“ angekündigt. Wann beginnt sie?",
+      "options": [
+        "um Viertel nach zehn",
+        "pünktlich um zehn",
+        "um Viertel vor zehn"
+      ],
+      "answer": 0,
+      "explanation": "„Steht hinter der Uhrzeit ‚c. t.‘ (cum tempore), beginnt die Veranstaltung eine Viertelstunde später.“ Pünktlich heißt „s. t.“."
+    },
+    {
+      "id": "uni-leben-l3",
+      "question": "Wer kümmert sich um die Anmeldung zu Kursen und Prüfungen?",
+      "options": [
+        "Die Lehrenden tragen alle Teilnehmenden in ihre Listen ein.",
+        "Die Studierenden müssen sich selbst darum kümmern.",
+        "Die Prüfungsordnung sorgt für eine automatische Anmeldung."
+      ],
+      "answer": 1,
+      "explanation": "„Verantwortlich für die Anmeldung zu Kursen und Prüfungen ist jede und jeder selbst.“ Die Prüfungsordnung regelt nur, welche Module in Betracht kommen."
+    },
+    {
+      "id": "uni-leben-l4",
+      "question": "Was gehört laut Text zum wissenschaftlichen Schreiben?",
+      "options": [
+        "ein eigener Ansatz und korrekte Quellenangaben",
+        "ein Umfang von mindestens fünfzig Seiten",
+        "möglichst viele Gedanken anderer, ohne sie zu kennzeichnen"
+      ],
+      "answer": 0,
+      "explanation": "„Dazu gehört, einen eigenen Ansatz zu entwickeln und alle Quellen korrekt anzugeben.“ Fremde Gedanken als eigene auszugeben ist ein Plagiat."
+    },
+    {
+      "id": "uni-leben-l5",
+      "question": "Was sagt der Text über den Semesterbeitrag?",
+      "options": [
+        "Er wird nur einmal, zu Beginn des Studiums, gezahlt.",
+        "Er deckt die Miete für ein Zimmer im Wohnheim.",
+        "Er schließt an vielen Hochschulen ein Ticket für den Nahverkehr ein."
+      ],
+      "answer": 2,
+      "explanation": "Der Beitrag fällt „vor jedem Semester“ an und schließt „an vielen Hochschulen ein Ticket für Bus und Bahn“ ein."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "uni-leben-g1",
+      "text": "In der vorlesungsfrei{en} Zeit schreiben viele Studierende ihre erst{e} wissenschaftlich{e} Arbeit.",
+      "explanation": "Nach „der“ im Dativ feminin: -en. Nach „ihre“ im Akkusativ feminin: zweimal -e."
+    },
+    {
+      "id": "uni-leben-g2",
+      "source": "Um das Thema zu klären, sollte man früh mit den Lehrenden sprechen.",
+      "text": "{Zur} {Klärung} des Themas sollte man früh mit den Lehrenden sprechen.",
+      "explanation": "Aus „um … zu“ wird zu + Dativ: klären → die Klärung, also „zur Klärung“. Das Akkusativobjekt wird zum Genitivattribut (des Themas)."
+    },
+    {
+      "id": "uni-leben-g3",
+      "text": "Alle Studierenden sind selbst verantwortlich {für} ihre Anmeldung und müssen {auf} die Fristen achten.",
+      "explanation": "verantwortlich für + Akk.; achten auf + Akk."
+    },
+    {
+      "id": "uni-leben-g4",
+      "source": "Man gibt alle Quellen korrekt an.",
+      "text": "Die korrekt{e} {Angabe} aller Quellen ist Pflicht.",
+      "explanation": "angeben → die Angabe. Das Adverb „korrekt“ wird zum Adjektiv mit Endung (nach „die“ im Nominativ feminin: -e), das Akkusativobjekt zum Genitivattribut."
+    },
+    {
+      "id": "uni-leben-g5",
+      "text": "Die Mensa, in {der} es mittags ein warmes Essen gibt, gehört zum Alltag.",
+      "explanation": "Relativpronomen nach „in“ auf die Frage „wo?“: Dativ feminin, die Mensa → in der."
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "uni-leben-w1",
+      "text": "Mein Gutschein ist leider {verfallen}: Er war nur bis Ende September gültig.",
+      "choices": ["verfallen", "angefallen", "entgangen", "umgangen"],
+      "explanation": "verfallen = nicht mehr gültig sein, weil die Zeit vorbei ist."
+    },
+    {
+      "id": "uni-leben-w2",
+      "text": "Die Ärztin {erläuterte} dem Patienten die Ergebnisse der Untersuchung.",
+      "choices": ["erläuterte", "bewarb", "achtete", "verfiel"],
+      "explanation": "jemandem etwas erläutern = es näher erklären."
+    },
+    {
+      "id": "uni-leben-w3",
+      "text": "Bitte bestätigen Sie den Termin bis morgen; {andernfalls} vergeben wir ihn an jemand anderen.",
+      "choices": ["andernfalls", "insofern", "deshalb", "dennoch"],
+      "explanation": "andernfalls = sonst, wenn das nicht geschieht."
+    },
+    {
+      "id": "uni-leben-w4",
+      "text": "Für die Reparatur {fallen} Kosten von etwa 80 Euro an.",
+      "choices": ["fallen", "kommen", "stehen", "führen"],
+      "explanation": "anfallen = entstehen (Kosten, Arbeit, Gebühren)."
+    },
+    {
+      "id": "uni-leben-w5",
+      "text": "Für diese Stelle braucht man {einschlägige} Berufserfahrung, zum Beispiel in einer Anwaltskanzlei.",
+      "choices": ["einschlägige", "behilfliche", "verbundene", "verfallene"],
+      "explanation": "einschlägig = zu dem betreffenden Fachgebiet gehörend."
+    }
+  ]
+}

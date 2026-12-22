@@ -1,0 +1,126 @@
+{
+  "id": "natur",
+  "title": "Mehr als Bäume: Der Wald in Deutschland",
+  "description": "Warum der Wald den Deutschen so viel bedeutet, was ihm zusetzt und wie er umgebaut wird.",
+  "color": "mint",
+  "minutes": 13,
+  "text": "Rund ein Drittel der Fläche Deutschlands ist bewaldet, ein [[beachtlicher|ws-a-004]] Anteil für ein dicht besiedeltes Industrieland. Der Wald speichert Kohlendioxid, filtert das Trinkwasser und kühlt an heißen Tagen die Luft; sein [[Einfluss auf|c1-np-009]] das Klima ist kaum zu überschätzen. Zugleich sind ganze Regionen wirtschaftlich [[abhängig von|ap-003]] der Forstwirtschaft.\n\nFür viele Deutsche ist der Wald jedoch mehr als eine Ansammlung von Bäumen. Seit der Romantik gilt er als Ort der Sehnsucht: In den Märchen der Brüder Grimm und auf den Gemälden Caspar David Friedrichs ist er geheimnisvoll und tröstlich zugleich. Noch heute [[denken|vp-075]] viele bei dem Wort Erholung zuerst an einen Waldspaziergang. Wandern ist ein Volkssport, und auch das aus Japan stammende „Waldbaden“ findet Anhänger: Man [[konzentriert sich auf|vp-043]] Geräusche, Gerüche und das Licht zwischen den Blättern, [[indem|ws-k-008]] man langsam und ohne Ziel geht.\n\nDoch dem Wald geht es schlecht. Die Dürrejahre seit 2018 haben [[verheerende|ws-a-031]] Schäden hinterlassen. Die Trockenheit [[entzieht|px-011]] den Bäumen das Wasser, das sie zur Abwehr von Schädlingen brauchen; geschwächte Fichten sind kaum noch [[geschützt vor|ap-025]] dem Borkenkäfer. Dass ganze Hänge abgestorben sind, [[rührt|c1-vp-043]] auch von Entscheidungen der Vergangenheit her: Über Generationen wurden schnell wachsende Fichten in Monokulturen gepflanzt, oft an Standorten, an denen sie von Natur aus kaum vorkämen. Darin liegt ein [[Widerspruch|ws-n-031]]: Der Wald, der das Klima schützen soll, leidet selbst unter dessen Wandel.\n\nForstleute und Politik haben deshalb den Waldumbau [[in Angriff genommen|c1-nv-006]]. [[Angestrebt|px-046]] werden Mischwälder aus Buchen, Eichen, Tannen und anderen Arten, die Hitze und Stürme besser überstehen. Dabei ist [[abzuwägen|ws-v-001]], wo man pflanzt und wo man die Natur sich selbst überlässt. In den 16 Nationalparks, etwa im Bayerischen Wald oder in der Sächsischen Schweiz, hat man [[eine Entscheidung getroffen|nv-005]]: Auf großen Flächen [[nimmt|nv-048]] man von Eingriffen Abstand. Zwischen den toten Stämmen [[kommt|c1-nv-089]] dort nach wenigen Jahren junger Wald zum Vorschein.\n\nBesucher tragen ihren Teil bei, indem sie die Regeln [[einhalten|px-059]]: auf den Wegen bleiben, kein Feuer machen, nichts zurücklassen. Tafeln am Wegesrand [[weisen|vp-028]] auf gesperrte Bereiche hin, und vor einer Tour sollte man sich über die Waldbrandgefahr [[informieren|vp-011]]. Eine einfache [[Antwort auf|np-005]] die Krise gibt es nicht, [[geschweige denn|ws-k-020]] eine schnelle Lösung. Wer den Wald erhalten will, muss heute [[Verantwortung übernehmen|nv-022]] für Bäume, in deren Schatten erst die Enkel sitzen werden.",
+  "comprehension": [
+    {
+      "id": "natur-l1",
+      "question": "Welche Aufgaben des Waldes nennt der erste Absatz?",
+      "options": [
+        "Er liefert vor allem Flächen für neue Siedlungen und Industrie.",
+        "Er speichert Kohlendioxid, filtert Wasser, kühlt die Luft und liefert Holz.",
+        "Er schützt das Land in erster Linie vor Überschwemmungen."
+      ],
+      "answer": 1,
+      "explanation": "„Der Wald speichert Kohlendioxid, filtert das Trinkwasser und kühlt an heißen Tagen die Luft“; außerdem sind ganze Regionen „abhängig von der Forstwirtschaft“."
+    },
+    {
+      "id": "natur-l2",
+      "question": "Was sagt der Text über die Bedeutung des Waldes in der Kultur?",
+      "options": [
+        "Seit der Romantik gilt er als Ort der Sehnsucht, etwa in Märchen und Gemälden.",
+        "Erst das japanische „Waldbaden“ hat die Deutschen für den Wald begeistert.",
+        "In der Romantik wurde der Wald vor allem als gefährlicher Ort dargestellt."
+      ],
+      "answer": 0,
+      "explanation": "„Seit der Romantik gilt er als Ort der Sehnsucht“: Bei den Brüdern Grimm und Caspar David Friedrich ist er „geheimnisvoll und tröstlich zugleich“."
+    },
+    {
+      "id": "natur-l3",
+      "question": "Warum hat der Borkenkäfer bei den Fichten so leichtes Spiel?",
+      "options": [
+        "Weil er erst vor wenigen Jahren nach Deutschland eingeschleppt wurde.",
+        "Weil in Mischwäldern zu viele verschiedene Baumarten stehen.",
+        "Weil den Bäumen durch die Trockenheit das Wasser für die Abwehr fehlt."
+      ],
+      "answer": 2,
+      "explanation": "„Die Trockenheit entzieht den Bäumen das Wasser, das sie zur Abwehr von Schädlingen brauchen.“ Hinzu kommen die Monokulturen an ungeeigneten Standorten."
+    },
+    {
+      "id": "natur-l4",
+      "question": "Worin besteht der „Widerspruch“, von dem im dritten Absatz die Rede ist?",
+      "options": [
+        "Der Wald soll das Klima schützen und leidet zugleich selbst unter dem Klimawandel.",
+        "Die Deutschen lieben den Wald, gehen aber kaum noch wandern.",
+        "Fichten wachsen schnell, liefern aber kein brauchbares Holz."
+      ],
+      "answer": 0,
+      "explanation": "„Der Wald, der das Klima schützen soll, leidet selbst unter dessen Wandel.“"
+    },
+    {
+      "id": "natur-l5",
+      "question": "Wie geht man in den Nationalparks mit den abgestorbenen Flächen um?",
+      "options": [
+        "Man pflanzt dort möglichst schnell neue Fichten.",
+        "Man greift auf großen Flächen nicht ein und lässt den jungen Wald von selbst nachwachsen.",
+        "Man sperrt die Parks für Besucher, bis der Umbau abgeschlossen ist."
+      ],
+      "answer": 1,
+      "explanation": "„Auf großen Flächen nimmt man von Eingriffen Abstand. Zwischen den toten Stämmen kommt dort nach wenigen Jahren junger Wald zum Vorschein.“"
+    }
+  ],
+  "grammar": [
+    {
+      "id": "natur-g1",
+      "text": "Die Dürrejahre haben verheerend{e} Schäden hinterlassen, vor allem in Wäldern mit schnell wachsend{en} Fichten und trocken{em} Boden.",
+      "explanation": "Ohne Artikel im Akkusativ Plural: -e. Nach „mit“ steht der Dativ: im Plural -en (den Fichten), maskulin ohne Artikel -em (dem Boden)."
+    },
+    {
+      "id": "natur-g2",
+      "source": "Über Generationen pflanzte man schnell wachsende Fichten.",
+      "text": "Über Generationen {wurden} schnell wachsende Fichten {gepflanzt}.",
+      "explanation": "Passiv im Präteritum: wurden + Partizip II. Das Subjekt „Fichten“ steht im Plural."
+    },
+    {
+      "id": "natur-g3",
+      "text": "Geschwächte Fichten sind kaum geschützt {vor} dem Borkenkäfer, und ganze Regionen sind abhängig {von} der Forstwirtschaft.",
+      "explanation": "geschützt vor + Dat.; abhängig von + Dat."
+    },
+    {
+      "id": "natur-g4",
+      "source": "Der Wald speichert Kohlendioxid. Außerdem filtert er das Trinkwasser.",
+      "text": "Der Wald speichert {nicht} {nur} Kohlendioxid, {sondern} filtert {auch} das Trinkwasser.",
+      "explanation": "Zweiteiliger Konnektor: nicht nur …, sondern auch. Vor „sondern“ steht ein Komma."
+    },
+    {
+      "id": "natur-g5",
+      "text": "Heute pflanzt man Bäume, in {deren} Schatten erst die Enkel sitzen werden.",
+      "explanation": "Relativpronomen im Genitiv Plural: die Bäume → in deren Schatten."
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "natur-w1",
+      "text": "Der Umsatz der Firma ist im letzten Jahr um einen {beachtlichen} Betrag gestiegen.",
+      "choices": ["beachtlichen", "geschützten", "schlüssigen", "empfänglichen"],
+      "explanation": "beachtlich = ziemlich groß, bemerkenswert."
+    },
+    {
+      "id": "natur-w2",
+      "text": "Das Erdbeben hatte {verheerende} Folgen für die ganze Region.",
+      "choices": ["verheerende", "schlüssige", "empfängliche", "zurückhaltende"],
+      "explanation": "verheerend = katastrophal, zerstörerisch."
+    },
+    {
+      "id": "natur-w3",
+      "text": "Die Stadt will die Sanierung der Schulen endlich {in Angriff} nehmen.",
+      "choices": ["in Angriff", "zum Vorschein", "zur Einsicht", "in Abhilfe"],
+      "explanation": "etwas in Angriff nehmen = mit einer großen Aufgabe beginnen."
+    },
+    {
+      "id": "natur-w4",
+      "text": "Beim Aufräumen des Kellers {kamen} alte Familienfotos zum Vorschein.",
+      "choices": ["kamen", "nahmen", "zogen", "trafen"],
+      "explanation": "zum Vorschein kommen = sichtbar werden, nachdem es versteckt war."
+    },
+    {
+      "id": "natur-w5",
+      "text": "Er hat kaum Zeit zum Schlafen, {geschweige denn} für ein Hobby.",
+      "choices": ["geschweige denn", "indem", "sowohl", "es sei denn"],
+      "explanation": "geschweige denn = und erst recht nicht. Es steht nach einer verneinten oder einschränkenden Aussage."
+    }
+  ]
+}
