@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Deutsch C1 Trainer</title>
-  <meta name="description" content="Ruhiges tägliches Training für Deutsch C1: Karteikarten mit FSRS und Grammatikübungen.">
+  <meta name="description" content="Deutsch C1 in vierzehn Lektionen: Geschichten, Karteikarten mit FSRS, Grammatik, Lesen, Hören, Sprechen und Schreiben.">
   <meta name="color-scheme" content="light dark">
   <meta name="theme-color" content="#f7f5fc" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#1d1c28" media="(prefers-color-scheme: dark)">
@@ -16,7 +16,7 @@
     <div class="wrap">
       <a class="brand" href="index.html"><img src="assets/img/favicon.svg" alt="">Deutsch C1</a>
       <nav class="tabs" aria-label="Hauptnavigation">
-        <a href="index.html" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-8 9 8M5 10v10h5v-6h4v6h5V10"/></svg><span>Start</span></a>
+        <a href="index.html" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4L3 6.5v13.5l6-2.5 6 2.5 6-2.5V4l-6 2.5L9 4zM9 4v13.5M15 6.5V20"/></svg><span>Lernpfad</span></a>
         <a href="cards.html"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="7" width="14" height="13" rx="2.5"/><path d="M7 4h11a3 3 0 0 1 3 3v10"/></svg><span>Karten</span></a>
         <a href="exercises.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h4L19 9l-4-4L4 16v4zM13.5 6.5l4 4"/></svg><span>Üben</span></a>
         <a href="lesen.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6c-2-1.5-5-2-8-1.5v13c3-.5 6 0 8 1.5 2-1.5 5-2 8-1.5v-13c-3-.5-6 0-8 1.5zM12 6v13"/></svg><span>Lesen</span></a>
@@ -29,7 +29,7 @@
     <section class="hero">
       <div class="hero-text">
         <p class="eyebrow" id="greeting">Willkommen</p>
-        <h1 id="hero-title">Deutsch C1 Trainer</h1>
+        <h1 id="hero-title">Dein Lernpfad</h1>
         <p class="hero-line" id="today">Dein Lernstand wird geladen …</p>
         <div class="btn-row" id="hero-cta"></div>
       </div>
@@ -39,10 +39,13 @@
       <div class="stat-cards" id="stats"></div>
     </section>
 
-    <h2>Deine Stapel</h2>
-    <div class="tiles" id="deck-tiles"></div>
+    <h2 id="lektionen">Lektionen</h2>
+    <p class="muted">Vierzehn Lektionen erzählen ein Jahr von Meena, Anjali und Jonas in Leipzig. Jede verbindet ein Thema mit einem Grammatikkapitel, einem Teil deiner Karten und vielen kurzen, wechselnden Aufgaben. Die Reihenfolge ist ein Vorschlag, alle Lektionen sind offen.</p>
+    <ol class="path" id="path"></ol>
 
-    <h2>Üben, lesen, schreiben</h2>
+    <h2>Frei üben</h2>
+    <p class="muted">Alles aus den Lektionen gibt es auch einzeln: die Stapel, die Übungsrunden, die Lesetexte und das Schreibtraining.</p>
+    <div class="tiles" id="deck-tiles"></div>
     <div class="tiles" id="exercise-tiles"></div>
 
     <p class="muted small" style="margin-top:2.5rem">Lieber mit Anki lernen? Jeder Stapel lässt sich exportieren: <a href="anki.html">Anki &amp; FSRS einrichten</a></p>
@@ -56,6 +59,7 @@
   <script src="assets/js/common.js"></script>
   <script src="assets/js/fsrs.js"></script>
   <script src="assets/js/decks.js"></script>
+  <script src="assets/js/lessons.js"></script>
   <script src="assets/js/home.js"></script>
 </body>
 </html>

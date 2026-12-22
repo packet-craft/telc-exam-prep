@@ -1,0 +1,277 @@
+{
+  "id": "uni-leben",
+  "title": "Das akademische Viertel",
+  "topic": "Uni-Leben",
+  "description": "Oktober in Leipzig: Meena schreibt sich ein, zieht in die WG, sitzt eine halbe Stunde allein im Hörsaal und geht zum ersten Mal in eine Sprechstunde.",
+  "color": "sky",
+  "grammar": "Nominalstil und Verbalstil",
+  "minutes": 121,
+  "goals": [
+    "Ich kann erklären, wie ein Semester in Deutschland abläuft und was Sprechstunde, „c. t.“ und Hausarbeit bedeuten.",
+    "Ich kann Nebensätze in nominale Ausdrücke umformen und Nominalstil wieder auflösen.",
+    "Ich kann einer Professorin eine formelle E-Mail schreiben.",
+    "Ich betone zusammengesetzte Wörter und Fremdwörter auf der richtigen Silbe."
+  ],
+  "steps": [
+    {
+      "id": "s1",
+      "type": "story",
+      "title": "Dritter Stock, links",
+      "minutes": 3,
+      "text": "Anfang Oktober. Meena Sundaram, 24, aus Madurai, steht mit einer Mappe voller Unterlagen im Studierendensekretariat der Universität Leipzig. Die Immatrikulation dauert vier Minuten, das Warten davor zwei Stunden. Als sie den Studierendenausweis endlich in der Hand hält, [[bedankt|vp-006]] sie sich gleich dreimal bei der Sachbearbeiterin.\n\nAm Nachmittag schleppt sie zwei Koffer in den dritten Stock eines Altbaus in der Südvorstadt. Den Mietvertrag hat sie schon von Madurai aus [[abgeschlossen|nv-015]], ihre Mitbewohner kennt sie nur aus einem Videoanruf.\n\n„Du musst Meena sein!“ Jonas, 26, Lehramt Deutsch und Geografie, nimmt ihr einen Koffer ab. „Ich komme aus Pirna, das liegt bei Dresden. Wenn du Fragen zur deutschen Grammatik hast: Ich erkläre gern. Zu gern, sagt Carla.“\n\nCarla, die aus Stuttgart stammt und Soziologie studiert, schaut aus der Küche. „Er [[neigt|c1-vp-021]] zu Vorträgen. [[Gib|nv-024]] einfach Bescheid, wenn es dir zu viel wird.“\n\nAm Kühlschrank hängt ein Putzplan. Meena liest ihn zweimal: In dieser Woche ist sie [[verantwortlich für|ap-002]] das Bad. Willkommen in Deutschland, denkt sie und muss lachen.",
+      "prompt": "Erinnerst du dich an deinen ersten Tag an einem neuen Ort? Beschreib ihn laut in drei Sätzen."
+    },
+    {
+      "id": "s2",
+      "type": "karten",
+      "title": "Wörter für den Campus",
+      "minutes": 8,
+      "intro": "Diese Ausdrücke brauchst du gleich im Lesetext. Überleg bei jeder Karte zuerst selbst, dann tippe sie an.",
+      "preview": ["nv-037", "ws-v-014", "ws-a-033", "nv-051", "c1-nv-059", "px-024", "ws-k-023", "px-043"]
+    },
+    {
+      "id": "s3",
+      "type": "lesen",
+      "title": "Freiheit mit Fristen",
+      "minutes": 15,
+      "text": "uni-leben",
+      "intro": "In der Einführungswoche bekommt Meena eine Broschüre für internationale Studierende. Sie liest sie am Abend zweimal, mit Textmarker."
+    },
+    {
+      "id": "s4",
+      "type": "zuordnen",
+      "title": "Uni-Deutsch",
+      "minutes": 3,
+      "lead": "Acht Wörter, die du in der ersten Woche hörst. Was gehört zusammen?",
+      "pairs": [
+        ["die Immatrikulation", "die offizielle Einschreibung an einer Hochschule"],
+        ["die Sprechstunde", "feste Zeit, in der Lehrende einzelne Studierende beraten"],
+        ["c. t.", "Die Veranstaltung beginnt eine Viertelstunde nach der angegebenen Zeit."],
+        ["s. t.", "Die Veranstaltung beginnt genau zur angegebenen Zeit."],
+        ["die Hausarbeit", "wissenschaftlicher Text von zehn bis zwanzig Seiten"],
+        ["der Semesterbeitrag", "Summe, die alle Studierenden vor jedem Semester überweisen"],
+        ["die Kommilitonin", "eine Frau, mit der man zusammen studiert"],
+        ["das Vorlesungsverzeichnis", "Übersicht über alle Lehrveranstaltungen eines Semesters"]
+      ]
+    },
+    {
+      "id": "s5",
+      "type": "grammatik",
+      "title": "Nominalstil und Verbalstil",
+      "minutes": 15,
+      "explanation": "An der Uni begegnen dir zwei Stile. Im Gespräch und in persönlichen Texten herrscht der Verbalstil: viele Verben, viele Nebensätze. In wissenschaftlichen Texten, Prüfungsordnungen und Behördenbriefen herrscht der Nominalstil: Aus Verben und Adjektiven werden Nomen, aus Nebensätzen werden Präpositionalgruppen. Das macht Texte kürzer und dichter, aber auch schwerer zu lesen.\n\nAuf C1-Niveau brauchst du beide Richtungen. Du musst Nominalstil verstehen und im Kopf wieder „auflösen“ können, und du solltest eigene Sätze verdichten können, wenn du eine Hausarbeit oder eine formelle E-Mail schreibst.",
+      "rules": [
+        { "rule": "Verb → Nomen: oft auf -ung, als Infinitiv mit „das“ oder aus dem Verbstamm", "example": "anmelden → die Anmeldung · schreiben → das Schreiben · beginnen → der Beginn" },
+        { "rule": "Adjektiv → Nomen: -heit, -keit, -ität", "example": "unsicher → die Unsicherheit · pünktlich → die Pünktlichkeit · flexibel → die Flexibilität" },
+        { "rule": "Subjekt oder Akkusativobjekt wird zum Genitivattribut (ohne Artikel: von + Dativ)", "example": "Die Vorlesung beginnt. → der Beginn der Vorlesung · Man bewertet die Arbeit. → die Bewertung der Arbeit · Man prüft Anträge. → die Prüfung von Anträgen" },
+        { "rule": "Die Präposition des Verbs bleibt beim Nomen erhalten.", "example": "am Seminar teilnehmen → die Teilnahme am Seminar · sich um einen Platz bewerben → die Bewerbung um einen Platz" },
+        { "rule": "Das Adverb wird zum Adjektiv mit Endung.", "example": "Man prüft die Unterlagen gründlich. → die gründliche Prüfung der Unterlagen" },
+        { "rule": "Grund: weil, da → wegen, aufgrund + Genitiv", "example": "Weil sie erkrankt ist, fällt die Sprechstunde aus. → Wegen einer Erkrankung fällt die Sprechstunde aus." },
+        { "rule": "Zeit: nachdem → nach + Dativ, bevor → vor + Dativ, während → während + Genitiv", "example": "Nachdem sie sich immatrikuliert hatte, … → Nach der Immatrikulation …" },
+        { "rule": "Zweck: um … zu, damit → zu + Dativ (zur, zum)", "example": "Um sich anzumelden, braucht man ein Passwort. → Zur Anmeldung braucht man ein Passwort." },
+        { "rule": "Gegengrund und Bedingung: obwohl → trotz + Genitiv; wenn, falls → bei + Dativ", "example": "Obwohl es stark regnete, … → Trotz des starken Regens … · Falls Sie Fragen haben, … → Bei Fragen …" }
+      ],
+      "table": {
+        "caption": "Nebensatz und Präpositionalgruppe",
+        "head": ["Bedeutung", "Verbalstil: Konnektor", "Nominalstil: Präposition"],
+        "rows": [
+          ["Grund", "weil, da", "wegen, aufgrund + Genitiv"],
+          ["Zeit", "nachdem · bevor · während", "nach + Dativ · vor + Dativ · während + Genitiv"],
+          ["Zweck", "um … zu, damit", "zu + Dativ"],
+          ["Gegengrund", "obwohl", "trotz + Genitiv"],
+          ["Bedingung", "wenn, falls", "bei + Dativ"]
+        ]
+      },
+      "tip": "Zu viele Nomen hintereinander wirken steif: „die Dauer der Prüfung der Anträge der Studierenden“. Faustregel: höchstens zwei Genitive in Folge. In einer E-Mail an Lehrende genügt ein nominaler Ausdruck pro Satz.",
+      "lead": "Forme um. Über den meisten Lücken steht der Satz, den du in den anderen Stil übertragen sollst.",
+      "items": [
+        { "source": "Weil der Hörsaal renoviert wird, findet die Vorlesung online statt.", "text": "{Wegen|Aufgrund} der {Renovierung} des Hörsaals findet die Vorlesung online statt.", "explanation": "weil → wegen oder aufgrund + Genitiv. renovieren → die Renovierung; das Subjekt des Passivsatzes wird zum Genitivattribut (des Hörsaals)." },
+        { "source": "Nachdem Meena sich immatrikuliert hatte, erhielt sie ihren Studierendenausweis.", "text": "{Nach} ihrer {Immatrikulation} erhielt Meena ihren Studierendenausweis.", "explanation": "nachdem → nach + Dativ. sich immatrikulieren → die Immatrikulation; aus dem Subjekt „Meena“ wird der Possessivartikel „ihrer“." },
+        { "source": "Um sich zum Seminar anzumelden, braucht man ein Uni-Konto.", "text": "{Zur} {Anmeldung} zum Seminar braucht man ein Uni-Konto.", "explanation": "um … zu → zu + Dativ: zu der Anmeldung = zur Anmeldung. Die Präposition des Verbs bleibt: sich anmelden zu → die Anmeldung zu." },
+        { "source": "Obwohl die Frist kurz war, gab Meena die Gliederung pünktlich ab.", "text": "{Trotz} der kurz{en} Frist gab Meena die Gliederung pünktlich ab.", "explanation": "obwohl → trotz + Genitiv. Das Adjektiv rückt vor das Nomen und bekommt nach „der“ im Genitiv feminin die Endung -en." },
+        { "source": "Bevor das Semester beginnt, muss der Beitrag überwiesen werden.", "text": "{Vor} dem {Beginn|Anfang} des Semesters muss der Beitrag überwiesen werden.", "explanation": "bevor → vor + Dativ. beginnen → der Beginn; das Subjekt wird zum Genitivattribut (des Semesters)." },
+        { "source": "Falls Sie Fragen haben, wenden Sie sich bitte an das Studienbüro.", "text": "{Bei} {Fragen} wenden Sie sich bitte an das Studienbüro.", "explanation": "wenn, falls → bei + Dativ. In Briefen und Aushängen steht das Nomen dabei oft ohne Artikel: bei Fragen, bei Regen, bei Bedarf." },
+        { "source": "Wegen ihrer Erkrankung musste die Professorin die Sprechstunde absagen.", "text": "{Weil|Da} die Professorin {erkrankt|krank} war, musste sie die Sprechstunde absagen.", "explanation": "Umgekehrte Richtung: wegen + Genitiv → Nebensatz mit „weil“ oder „da“, das Verb steht am Ende. die Erkrankung → erkrankt sein." },
+        { "source": "Die Dozentin bewertet die Hausarbeiten gründlich.", "text": "Das dauert: die gründlich{e} {Bewertung} der Hausarbeiten durch die Dozentin.", "explanation": "bewerten → die Bewertung. Das Adverb wird zum Adjektiv (nach „die“ im Nominativ feminin: -e), das Akkusativobjekt zum Genitiv, und wer handelt, steht mit „durch“." },
+        { "text": "Die Teilnahme {an} der ersten Sitzung ist Pflicht.", "choices": ["an", "auf", "über"], "explanation": "Das Nomen behält die Präposition des Verbs: teilnehmen an + Dat. → die Teilnahme an + Dat." }
+      ]
+    },
+    {
+      "id": "s6",
+      "type": "hoeren",
+      "title": "In der Sprechstunde",
+      "minutes": 8,
+      "intro": "Donnerstagnachmittag. Meena klopft zum ersten Mal an die Bürotür von Frau Prof. Albrecht. Das Seminar, in das sie möchte, ist laut Online-Portal schon voll.",
+      "speakers": {
+        "M": { "name": "Meena", "voice": "f" },
+        "A": { "name": "Frau Prof. Albrecht", "voice": "f" }
+      },
+      "transcript": [
+        { "speaker": "M", "text": "Guten Tag, Frau Professor Albrecht. Entschuldigung, hätten Sie kurz Zeit? Ich bin Meena Sundaram, aus dem ersten Mastersemester." },
+        { "speaker": "A", "text": "Ach, Frau Sundaram, kommen Sie ruhig rein. Sie hatten mir ja schon geschrieben, nicht wahr? Worum geht es denn genau?" },
+        { "speaker": "M", "text": "Ich würde sehr gern an Ihrem Seminar zur interkulturellen Psychologie teilnehmen, aber im Portal steht, dass es schon voll ist." },
+        { "speaker": "A", "text": "Hm, ja, das Seminar ist tatsächlich ziemlich überlaufen. Aber wissen Sie was? Erfahrungsgemäß springen in der ersten Woche immer zwei, drei Leute ab. Ich setze Sie einfach auf die Warteliste, und am Montag gebe ich Ihnen Bescheid." },
+        { "speaker": "M", "text": "Das wäre wunderbar, vielen Dank. Und, ähm, falls es klappt: Müsste ich dann auch ein Referat halten?" },
+        { "speaker": "A", "text": "Allerdings, darum kommt bei mir niemand herum. Zur Wahl stehen im Moment noch drei Themen. Warten Sie … Heimweh bei internationalen Studierenden, dann Mehrsprachigkeit und Identität, und als Letztes Höflichkeit im Kulturvergleich." },
+        { "speaker": "M", "text": "Oh, das erste würde mich sehr interessieren. Damit habe ich sozusagen eigene Erfahrung." },
+        { "speaker": "A", "text": "Na, das passt ja. Aber achten Sie bitte darauf, dass es kein Erlebnisbericht wird. Ich erwarte schon, dass Sie sich die einschlägige Literatur ansehen. Zwei, drei Studien reichen fürs Erste." },
+        { "speaker": "M", "text": "Natürlich. Bis wann müsste ich mich denn entscheiden?" },
+        { "speaker": "A", "text": "Spätestens bis Freitag nächster Woche, andernfalls vergebe ich das Thema an jemand anderen. Das Referat selbst wäre dann Anfang Dezember dran. Und die Gliederung hätte ich gern eine Woche vorher, damit wir noch kurz Rücksprache halten können." },
+        { "speaker": "M", "text": "In Ordnung. Darf ich Ihnen die Gliederung per E-Mail schicken?" },
+        { "speaker": "A", "text": "Per E-Mail, ja, das genügt völlig. Und, Frau Sundaram: Ihr Deutsch ist wirklich gut. Trauen Sie sich ruhig, im Seminar etwas zu sagen." },
+        { "speaker": "M", "text": "Danke. Das ist, ehrlich gesagt, das Schwierigste." },
+        { "speaker": "A", "text": "Das geht am Anfang fast allen so, glauben Sie mir. Also dann, bis Montag!" }
+      ],
+      "items": [
+        { "question": "Warum kommt Meena in die Sprechstunde?", "options": ["Sie möchte in ein Seminar, das laut Portal schon voll ist.", "Sie möchte die Frist für ihr Referat verlängern.", "Sie hat die erste Sitzung des Seminars verpasst."], "answer": 0, "explanation": "„Ich würde sehr gern an Ihrem Seminar … teilnehmen, aber im Portal steht, dass es schon voll ist.“" },
+        { "question": "Was bietet die Professorin ihr an?", "options": ["Sie trägt Meena sofort als Teilnehmerin ein.", "Sie setzt Meena auf die Warteliste und meldet sich am Montag.", "Sie empfiehlt ihr, das Seminar im nächsten Semester zu besuchen."], "answer": 1, "explanation": "„Ich setze Sie einfach auf die Warteliste, und am Montag gebe ich Ihnen Bescheid.“" },
+        { "question": "Ein Referat ist in diesem Seminar freiwillig.", "options": ["Richtig", "Falsch"], "answer": 1, "explanation": "Auf Meenas Frage antwortet sie: „Allerdings, darum kommt bei mir niemand herum.“ Alle müssen ein Referat halten." },
+        { "question": "Worauf soll Meena beim Thema „Heimweh“ achten?", "options": ["Sie soll nicht nur von sich erzählen, sondern Fachliteratur heranziehen.", "Sie soll möglichst viele eigene Erlebnisse einbauen.", "Sie soll mindestens zehn Studien vorstellen."], "answer": 0, "explanation": "„Achten Sie bitte darauf, dass es kein Erlebnisbericht wird. Ich erwarte schon, dass Sie sich die einschlägige Literatur ansehen.“" },
+        { "question": "Bis wann muss sich Meena für ein Thema entscheiden?", "options": ["bis Montag", "bis Anfang Dezember", "bis Freitag nächster Woche"], "answer": 2, "explanation": "„Spätestens bis Freitag nächster Woche, andernfalls vergebe ich das Thema an jemand anderen.“ Anfang Dezember ist das Referat selbst." },
+        { "question": "Die Gliederung kann Meena eine Woche vor dem Referat per E-Mail schicken.", "options": ["Richtig", "Falsch"], "answer": 0, "explanation": "„Die Gliederung hätte ich gern eine Woche vorher.“ – „Per E-Mail, ja, das genügt völlig.“" }
+      ]
+    },
+    {
+      "id": "s7",
+      "type": "aussprache",
+      "title": "UniversiTÄT, nicht UNIversität",
+      "minutes": 6,
+      "focus": "Wortakzent in zusammengesetzten Wörtern und Fremdwörtern",
+      "explanation": "Im Tamil und im Malayalam haben die Silben eines Wortes ungefähr gleich viel Gewicht; wichtiger ist dort, ob ein Vokal kurz oder lang ist. Im Deutschen ist dagegen eine Silbe deutlich lauter, länger und höher als die anderen, und die unbetonten Silben werden kurz und schwach gesprochen. Liegt der Akzent auf der falschen Silbe, ist ein Wort schwer zu verstehen, selbst wenn jeder Laut stimmt.\n\nZwei Faustregeln helfen an der Uni. Zusammengesetzte Wörter tragen den Hauptakzent auf dem ersten Teil: VORlesungsverzeichnis. Fremdwörter auf -tät, -ion und -ie betonst du am Ende: UniversiTÄT, ImmatrikulaTION, PsycholoGIE. Bei -ik gibt es beides, da musst du den Akzent mitlernen.",
+      "tip": "Klopf bei der betonten Silbe leicht auf den Tisch und zieh sie in die Länge: U-ni-ver-si-TÄÄT. Sprich die übrigen Silben schnell und leise. Markier dir bei neuen Wörtern im Vokabelheft immer die betonte Silbe.",
+      "items": [
+        { "text": "die Sprechstunde, der Hörsaal, das Vorlesungsverzeichnis", "note": "SPRECHstunde, HÖRsaal, VORlesungsverzeichnis: Akzent auf dem ersten Teil" },
+        { "text": "der Semesterbeitrag – das Semesterticket", "note": "seMESter bleibt betont: SeMESterbeitrag, SeMESterticket" },
+        { "text": "die Universität – die Universitätsbibliothek", "note": "UniversiTÄT; auch im langen Wort liegt der Hauptakzent auf dem ersten Teil: UniversiTÄTSbibliothek" },
+        { "text": "die Immatrikulation, die Information, die Diskussion", "note": "-ion ist immer betont: ImmatrikulaTION" },
+        { "text": "die Psychologie, die Soziologie, die Geografie", "note": "-ie am Ende betont: PsycholoGIE. Aber: die STUdie, die FaMIlie" },
+        { "text": "das Seminar, die Bibliothek, der Student", "note": "letzte Silbe: SemiNAR, BiblioTHEK, StuDENT" },
+        { "text": "der Professor – die Professoren", "note": "ProFESsor, aber ProfesSOren: Im Plural wandert der Akzent." },
+        { "text": "die Mathematik, die Musik – die Grammatik, die Statistik", "note": "MathemaTIK, MuSIK, aber GramMAtik, StaTIStik" },
+        { "text": "Nach der Immatrikulation sucht die Psychologiestudentin im Vorlesungsverzeichnis ein Seminar.", "note": "ImmatrikulaTION, PsycholoGIEstudentin, VORlesungsverzeichnis, SemiNAR" },
+        { "text": "Studenten studieren Statistik, Statistiker studieren Studenten.", "note": "Zungenbrecher: StuDENten stuDIEren StaTIStik. Erst langsam, dann schneller." }
+      ]
+    },
+    {
+      "id": "s8",
+      "type": "story",
+      "title": "Neun Uhr c. t.",
+      "minutes": 3,
+      "text": "Mittwoch, die erste Vorlesung: „Einführung in die Sozialpsychologie, 9 Uhr c. t.“ Meena sitzt um Viertel vor neun im Hörsaal, ganz allein. Um neun ist noch immer niemand da. Hat sie sich im Raum geirrt? Um zehn nach neun strömen plötzlich zweihundert Studierende herein, und um Punkt Viertel nach beginnt Frau Prof. Albrecht zu sprechen. Die zwei kleinen Buchstaben hinter der Uhrzeit sind Meena [[entgangen|px-008]].\n\nMittags in der Mensa [[ärgert|vp-037]] sie sich noch immer über die verlorene halbe Stunde. Am Nebentisch zeichnet eine junge Frau die Deckenkonstruktion auf eine Serviette. Sie schaut auf. „Erste Woche? Ich bin Anjali, aus Kochi. Architektur an der HTWK, aber eure Mensa ist besser.“\n\n„Madurai“, sagt Meena. Fünf Minuten später reden beide gleichzeitig, auf Deutsch, auf Englisch und mit den Händen.\n\n„Mit dem akademischen Viertel muss man [[sich abfinden|c1-vp-001]]“, sagt Anjali. „[[Umgehen|px-089]] lässt es sich nicht. Aber Vorsicht: Beim Arzt gilt es nicht.“\n\nAm Abend erzählt Meena davon in der WG. Jonas holt tief Luft, um die lateinische Herkunft von „cum tempore“ zu [[erläutern|ws-v-014]]. Meena hebt die Hand. „Bescheid“, sagt sie. Carla lacht so laut, dass man es im Treppenhaus hört.",
+      "prompt": "Welche Regel in Deutschland hat dich am Anfang überrascht? Erzähl es dir laut, als würdest du es Anjali erzählen."
+    },
+    {
+      "id": "s9",
+      "type": "luecken",
+      "title": "Erste Woche, richtige Endung",
+      "minutes": 6,
+      "lead": "In den ersten vier Sätzen fehlen Adjektivendungen: Achte auf Artikel, Kasus und Genus. In den anderen Sätzen fehlt die Präposition, die fest zum Verb, Adjektiv oder Nomen gehört.",
+      "items": [
+        { "text": "Im erst{en} Semester besucht Meena eine einführend{e} Vorlesung und ein klein{es} Seminar.", "explanation": "Nach „im“ (in dem) im Dativ: -en. Nach „eine“ im Akkusativ feminin: -e. Nach „ein“ im Akkusativ neutrum: -es." },
+        { "text": "Die Mensa bietet jeden Tag ein günstig{es} Mittagessen mit frisch{em} Salat an.", "explanation": "Nach „ein“ im Akkusativ neutrum: -es. mit + Dativ ohne Artikel, maskulin: -em (dem Salat)." },
+        { "text": "Wegen fehlend{er} Unterlagen konnte der Antrag nicht bearbeitet werden.", "explanation": "wegen + Genitiv, Plural ohne Artikel: -er (der Unterlagen)." },
+        { "text": "Nach der lang{en} Wartezeit hält Meena endlich ihren neu{en} Studierendenausweis in der Hand.", "explanation": "Nach „der“ im Dativ feminin: -en. Nach „ihren“ im Akkusativ maskulin: -en." },
+        { "text": "Meena bedankt sich {bei} der Sachbearbeiterin {für} die schnelle Hilfe.", "explanation": "sich bedanken bei + Dat. (Person) für + Akk. (Anlass)." },
+        { "text": "Wer sich {um} einen Platz im Wohnheim bewirbt, sollte genau {auf} die Fristen achten.", "explanation": "sich bewerben um + Akk.; achten auf + Akk." },
+        { "text": "Die Tutorin ist den Erstsemestern {bei} der Anmeldung behilflich und außerdem {für} den Raumplan verantwortlich.", "explanation": "behilflich bei + Dat.; verantwortlich für + Akk." },
+        { "text": "Carla ärgert sich {über} den überfüllten Hörsaal, doch ihre Zufriedenheit {mit} dem Studium ist groß.", "explanation": "sich ärgern über + Akk.; die Zufriedenheit mit + Dat." }
+      ]
+    },
+    {
+      "id": "s10",
+      "type": "sprachbausteine",
+      "title": "Post vom Studienbüro",
+      "minutes": 8,
+      "lead": "Am Freitag bekommt Meena eine Rundmail vom Studienbüro, geschrieben im reinsten Verwaltungsdeutsch. Wähle für jede Lücke das passende Wort.",
+      "text": "Liebe Erstsemester,\n\nherzlich willkommen an unserem Institut! Damit Ihr Start gelingt, möchten wir Sie {1} einige wichtige Regelungen hinweisen. Die Anmeldung zu den Seminaren {2} bis zum 20. Oktober online vorzunehmen. Änderungen sind danach nur noch {3} Rücksprache mit dem Studienbüro möglich. Wer in der ersten Sitzung ohne Entschuldigung fehlt, {4} Platz verfällt.\n\nIn jedem Modul ist am Ende des Semesters eine Prüfung {5}. Welche Prüfungsform dabei in Betracht {6}, erfahren Sie in der ersten Sitzung. {7} einer Erkrankung reichen Sie bitte innerhalb von drei Tagen ein Attest ein; {8} gilt die Prüfung als nicht bestanden. Diese Regelung {9} auch bei Hausarbeiten Anwendung.\n\nBitte denken Sie außerdem daran, den Semesterbeitrag rechtzeitig zu überweisen. Bei verspäteter Zahlung fällt eine zusätzliche Gebühr {10}.\n\nBei Fragen sind wir Ihnen gern behilflich.\n\nIhr Studienbüro",
+      "gaps": [
+        { "options": ["auf", "an", "über", "für"], "answer": 0, "explanation": "jemanden hinweisen auf + Akk." },
+        { "options": ["ist", "hat", "wird", "kann"], "answer": 0, "explanation": "sein + zu + Infinitiv: „ist vorzunehmen“ = muss vorgenommen werden. Typisch für Verwaltungssprache." },
+        { "options": ["nach", "zu", "auf", "an"], "answer": 0, "explanation": "Feste Verbindung: nach Rücksprache mit + Dat. (= nachdem man mit jemandem gesprochen hat)." },
+        { "options": ["dessen", "deren", "dem", "seinen"], "answer": 0, "explanation": "„Wer …, dessen Platz verfällt“: Das Demonstrativpronomen im Genitiv bezieht sich auf „wer“ (maskulin Singular)." },
+        { "options": ["abzulegen", "ablegen", "abzulegend", "ablegend"], "answer": 0, "explanation": "sein + zu + Infinitiv: „ist abzulegen“ = muss abgelegt werden. Bei trennbaren Verben steht „zu“ in der Mitte. Feste Verbindung: eine Prüfung ablegen." },
+        { "options": ["kommt", "steht", "geht", "zieht"], "answer": 0, "explanation": "in Betracht kommen = möglich sein. „in Betracht ziehen“ bräuchte ein Akkusativobjekt und eine Person als Subjekt." },
+        { "options": ["Im Falle", "Falls", "Wenn", "Sofern"], "answer": 0, "explanation": "Danach folgt eine Nominalgruppe im Genitiv (einer Erkrankung), kein Nebensatz. Das geht nur mit „im Falle“." },
+        { "options": ["andernfalls", "folglich", "demnach", "insofern"], "answer": 0, "explanation": "andernfalls = sonst: Wenn kein Attest kommt, gilt die Prüfung als nicht bestanden." },
+        { "options": ["findet", "nimmt", "bringt", "stellt"], "answer": 0, "explanation": "Anwendung finden = angewendet werden." },
+        { "options": ["an", "auf", "ein", "zu"], "answer": 0, "explanation": "anfallen (trennbar) = entstehen: Es fällt eine Gebühr an." }
+      ]
+    },
+    {
+      "id": "s11",
+      "type": "satzbau",
+      "title": "Aushänge am Schwarzen Brett",
+      "minutes": 5,
+      "lead": "Fünf Mitteilungen vom Schwarzen Brett. Eine nominale Gruppe auf Position 1 zählt als ein Satzglied, direkt danach folgt das Verb.",
+      "items": [
+        { "parts": ["Wegen der großen Nachfrage", "wird", "das Seminar", "auch im Sommersemester", "angeboten."], "explanation": "Die ganze Präpositionalgruppe steht auf Position 1, dann folgt „wird“. Das Partizip steht am Satzende." },
+        { "parts": ["Zur Anmeldung", "benötigen", "Sie", "Ihre Matrikelnummer", "und ein Passwort."], "explanation": "Nach der Angabe auf Position 1 steht das Verb, das Pronomen „Sie“ folgt direkt danach." },
+        { "parts": ["Trotz der kurzen Frist", "hat", "Meena", "ihre Gliederung", "rechtzeitig", "eingereicht."], "also": [["Trotz der kurzen Frist", "hat", "Meena", "rechtzeitig", "ihre Gliederung", "eingereicht."]], "explanation": "trotz + Genitiv auf Position 1, „hat“ auf Position 2, das Partizip am Ende. Im Mittelfeld steht das Subjekt zuerst." },
+        { "parts": ["Die Bewertung", "der Hausarbeiten", "durch die Dozentin", "dauert", "vier Wochen."], "explanation": "Das Genitivattribut steht direkt hinter seinem Nomen, dann folgt „durch“ + Handelnde. Alles zusammen ist ein einziges Satzglied auf Position 1." },
+        { "parts": ["Weil", "der Hörsaal", "renoviert wird,", "findet", "die Vorlesung", "online", "statt."], "explanation": "Verbalstil: Der Nebensatz steht auf Position 1, deshalb beginnt der Hauptsatz mit dem Verb. Nominal hieße es: Wegen der Renovierung des Hörsaals …" }
+      ]
+    },
+    {
+      "id": "s12",
+      "type": "sprechen",
+      "title": "Vorstellungsrunde im Seminar",
+      "minutes": 6,
+      "task": "Erste Seminarsitzung. Frau Prof. Albrecht sagt: „Bevor wir anfangen, stellen Sie sich bitte alle kurz vor.“ Jetzt bist du an der Reihe. Sprich etwa 90 Sekunden.",
+      "points": [
+        "Wer bist du, woher kommst du, und was studierst oder lernst du?",
+        "Womit hast du schon Erfahrung, und was möchtest du dir in diesem Semester aneignen?",
+        "Welches Vorhaben hast du für die nächsten Monate? Verwende mindestens zwei nominale Ausdrücke, zum Beispiel „nach meinem Abschluss“ oder „wegen meines Interesses an …“."
+      ],
+      "phrases": [
+        "Mein Name ist …, ich komme aus …",
+        "Nach meinem Bachelor in … habe ich …",
+        "Ich habe bereits Erfahrung mit …",
+        "In diesem Semester möchte ich mir … aneignen.",
+        "Mein Vorhaben für die nächsten Monate ist …",
+        "Besonders interessiere ich mich für …"
+      ],
+      "cards": ["np-004", "ws-v-004", "ws-n-026", "vp-027"],
+      "seconds": 90
+    },
+    {
+      "id": "s13",
+      "type": "diktat",
+      "title": "Drei Sätze aus der Rundmail",
+      "minutes": 5,
+      "lead": "Hör genau hin: Wo liegt in den langen Wörtern der Akzent?",
+      "sentences": [
+        "Die Anmeldung zum Seminar ist bis Freitag vorzunehmen.",
+        "Aufgrund einer Erkrankung fällt die Sprechstunde in dieser Woche aus.",
+        "Nach der Vorlesung treffen sich die Studierenden zum Mittagessen in der Mensa."
+      ]
+    },
+    {
+      "id": "s14",
+      "type": "schreiben",
+      "title": "E-Mail an Frau Prof. Albrecht",
+      "minutes": 25,
+      "kind": "Formelle E-Mail an eine Lehrende",
+      "task": "Am Montag kommt die gute Nachricht: Du hast einen Platz im Seminar bekommen. Schreib Frau Prof. Albrecht eine formelle E-Mail und melde dich für ein Referatsthema an.",
+      "points": [
+        "Bedank dich für den Platz im Seminar.",
+        "Nenn dein Wunschthema und begründe kurz, warum es dich interessiert.",
+        "Mach einen Vorschlag für den Aufbau des Referats und bitte um einen Termin, um die Gliederung zu besprechen."
+      ],
+      "cards": ["vp-006", "nv-007", "nv-051", "ws-a-033", "nv-024"],
+      "words": 120,
+      "model": "Sehr geehrte Frau Professor Albrecht,\n\nich möchte mich herzlich bei Ihnen für den Platz in Ihrem Seminar bedanken. Über Ihre Nachricht am Montag habe ich mich sehr gefreut.\n\nWie in der Sprechstunde besprochen, würde ich gern das Referat zum Thema „Heimweh bei internationalen Studierenden“ übernehmen. Das Thema interessiert mich, weil es viele meiner Kommilitoninnen und Kommilitonen betrifft. Zur Vorbereitung habe ich bereits begonnen, die einschlägige Literatur zu sichten.\n\nFür den Aufbau möchte ich einen Vorschlag machen: Nach einer kurzen Klärung der Begriffe würde ich zwei Studien vorstellen und zum Abschluss einige Fragen für die Diskussion formulieren. Vor der Abgabe der Gliederung würde ich gern noch einmal mit Ihnen Rücksprache halten. Könnten Sie mir Bescheid geben, ob ein Termin in Ihrer nächsten Sprechstunde möglich wäre?\n\nVielen Dank im Voraus für Ihre Mühe.\n\nMit freundlichen Grüßen\nMeena Sundaram"
+    },
+    {
+      "id": "s15",
+      "type": "alltag",
+      "title": "Nominalstil zum Mitnehmen",
+      "minutes": 5,
+      "text": "Deutschland hängt voller Nominalstil: Aushänge im Treppenhaus, Schilder an Baustellen, Durchsagen am Bahnhof, Briefe von der Krankenkasse. Sammle in den nächsten zwei Tagen drei Beispiele und löse sie auf.",
+      "points": [
+        "Such nach Ausdrücken wie „Wegen einer Störung …“, „Bei Nichtbeachtung …“, „Nach Ablauf der Frist …“ oder „Zur Vermeidung von …“. Mach ein Foto oder schreib sie auf.",
+        "Forme jeden Ausdruck in einen Nebensatz um: „Wegen einer Störung im Betriebsablauf“ → „Weil der Betrieb gestört ist“.",
+        "Achte bei einer Durchsage oder in einem Gespräch auf drei lange Wörter und sprich sie leise nach: Welche Silbe ist betont? HAUPTbahnhof, VerSPÄtung, InformaTION."
+      ]
+    }
+  ]
+}

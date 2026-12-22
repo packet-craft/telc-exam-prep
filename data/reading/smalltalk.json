@@ -1,0 +1,126 @@
+{
+  "id": "smalltalk",
+  "title": "Mehr als Wetter: Small Talk in Deutschland",
+  "description": "Wozu das kleine Gespräch dient, welche Themen sicher sind und wie man es beginnt, am Laufen hält und freundlich beendet.",
+  "color": "butter",
+  "minutes": 12,
+  "text": "Viele Deutsche haben ein [[zwiespältiges|ws-a-029]] Verhältnis zum Small Talk: Sie halten ihn für oberflächlich und führen ihn trotzdem jeden Tag. Die [[Vorbehalte|ws-n-027]] beruhen auf einem Missverständnis. Das kleine Gespräch [[zielt|c1-vp-002]] nämlich gar nicht darauf ab, ein Thema gründlich zu [[erörtern|ws-v-015]] oder [[zu einem Ergebnis|nv-046]] zu kommen. Man [[spricht|vp-018]] mit Fremden über Alltägliches, um zu zeigen, dass man freundlich gesinnt und [[offen für|ap-013]] Kontakt ist. Wer im Treppenhaus zwei Sätze mit der Nachbarin wechselt, stärkt das [[Vertrauen in|c1-np-020]] die Menschen, mit denen er Tür an Tür wohnt, und das wirkt oft [[nachhaltiger|ws-a-013]], als man denkt.\n\nAls sichere Themen gelten das Wetter, der Weg zur Arbeit, das Wochenende, das Essen und der Urlaub. Es ist sogar üblich, sich gemeinsam über den verspäteten Bus oder den Dauerregen zu [[beklagen|vp-073]]; geteilter Ärger verbindet. Heikel sind dagegen Gehalt, Religion, Politik und Krankheiten. Solche Themen sollte man bei Fremden nicht von sich aus [[ansprechen|px-044]], denn sie können die Stimmung schnell [[beeinträchtigen|ws-v-005]]. Auch sehr persönliche Fragen, etwa nach Heirat oder Kinderwunsch, gelten als nicht [[angemessen|ws-a-001]].\n\nOft missverstanden wird die Frage „Wie geht’s?“. Im Vorbeigehen ist sie, [[zumindest|ws-k-018]] unter Kollegen, kaum mehr als ein Gruß, auf den ein „Gut, und selbst?“ genügt. Fragt aber jemand in Ruhe nach, ist er wirklich [[interessiert an|ap-004]] einer ehrlichen Antwort. Hinzu kommt die viel zitierte deutsche Direktheit: Ein offenes „Das sehe ich anders“ ist selten unhöflich gemeint. Wer das weiß, kann solchen Sätzen mit [[Gelassenheit|ws-n-011]] begegnen.\n\nEine [[Gratwanderung|ws-n-044]] bleibt die Anrede. Unter Studierenden, im Sportverein und in vielen jungen Unternehmen duzt man sich sofort; ältere Nachbarn, Lehrende und Behörden werden gesiezt. Im Zweifel beginnt man mit „Sie“ und [[wartet|vp-003]] darauf, dass die ältere oder ranghöhere Person das Du anbietet.\n\nEin Gespräch beginnt am leichtesten mit einer Beobachtung zur gemeinsamen Situation oder mit einem kleinen [[Anliegen|ws-n-002]]: Man [[bittet|vp-007]] um eine Auskunft oder fragt nach dem Weg. Am Laufen hält man es mit offenen Fragen und der [[Bereitschaft|c1-np-007]] zum Zuhören; wer nur von sich erzählt, [[vernachlässigt|ws-v-028]] sein Gegenüber. Stockt das Gespräch, kann man ohne Weiteres zu einem anderen Thema [[übergehen|px-104]]. Und wer [[im Begriff|c1-nv-087]] ist zu gehen, sagt das freundlich und nennt kurz einen Grund: „Ich muss leider los, aber es war schön, mit Ihnen zu sprechen.“",
+  "comprehension": [
+    {
+      "id": "smalltalk-l1",
+      "question": "Wozu dient Small Talk laut dem Text?",
+      "options": [
+        "Er soll ein Thema gründlich klären und zu einem Ergebnis führen.",
+        "Er zeigt, dass man dem anderen freundlich begegnet und offen für Kontakt ist.",
+        "Er dient dazu, möglichst viel Persönliches über Fremde zu erfahren."
+      ],
+      "answer": 1,
+      "explanation": "Man spricht über Alltägliches, „um zu zeigen, dass man freundlich gesinnt und offen für Kontakt ist“. Ein Thema zu erörtern ist gerade nicht das Ziel."
+    },
+    {
+      "id": "smalltalk-l2",
+      "question": "Welches Thema eignet sich für ein Gespräch mit Fremden?",
+      "options": [
+        "der gemeinsame Ärger über den verspäteten Bus",
+        "die Höhe des Gehalts",
+        "die Frage nach Heirat und Kinderwunsch"
+      ],
+      "answer": 0,
+      "explanation": "„Es ist sogar üblich, sich gemeinsam über den verspäteten Bus oder den Dauerregen zu beklagen; geteilter Ärger verbindet.“ Gehalt und sehr persönliche Fragen gelten als heikel."
+    },
+    {
+      "id": "smalltalk-l3",
+      "question": "Was erfährt man über die Frage „Wie geht’s?“?",
+      "options": [
+        "Sie ist in Deutschland grundsätzlich nur ein Gruß.",
+        "Man darf sie nie mit einem kurzen Satz beantworten.",
+        "Es hängt von der Situation ab, ob sie ein Gruß oder eine echte Frage ist."
+      ],
+      "answer": 2,
+      "explanation": "Im Vorbeigehen ist sie „kaum mehr als ein Gruß“. „Fragt aber jemand in Ruhe nach, ist er wirklich interessiert an einer ehrlichen Antwort.“"
+    },
+    {
+      "id": "smalltalk-l4",
+      "question": "Was empfiehlt der Text, wenn man nicht weiß, ob man duzen oder siezen soll?",
+      "options": [
+        "Man beginnt mit „Sie“ und überlässt es der älteren oder ranghöheren Person, das Du anzubieten.",
+        "Man duzt zunächst alle, weil das freundlicher wirkt.",
+        "Man vermeidet die Anrede, bis sich das Problem von selbst löst."
+      ],
+      "answer": 0,
+      "explanation": "„Im Zweifel beginnt man mit ‚Sie‘ und wartet darauf, dass die ältere oder ranghöhere Person das Du anbietet.“"
+    },
+    {
+      "id": "smalltalk-l5",
+      "question": "Wie beendet man ein Gespräch auf freundliche Weise?",
+      "options": [
+        "Man wechselt das Thema, bis das Gegenüber von selbst geht.",
+        "Man nutzt die nächste Pause und geht ohne Erklärung weiter.",
+        "Man sagt offen, dass man gehen muss, und nennt kurz einen Grund."
+      ],
+      "answer": 2,
+      "explanation": "Wer im Begriff ist zu gehen, „sagt das freundlich und nennt kurz einen Grund“. Das Thema wechselt man dagegen, wenn das Gespräch stockt."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "smalltalk-g1",
+      "text": "Ein kurz{es} Gespräch im Treppenhaus schafft gut{e} Nachbarschaft und kostet nur wenig{e} Minuten.",
+      "explanation": "Nach „ein“ im Nominativ neutrum: -es. Ohne Artikel im Akkusativ feminin: -e. Ohne Artikel im Akkusativ Plural: -e."
+    },
+    {
+      "id": "smalltalk-g2",
+      "source": "Ältere Nachbarn siezt man in der Regel.",
+      "text": "Ältere Nachbarn {werden} in der Regel {gesiezt}.",
+      "explanation": "Aus dem Satz mit „man“ wird ein Passivsatz: werden + Partizip II. Das Verb steht im Plural, weil „Nachbarn“ jetzt Subjekt ist."
+    },
+    {
+      "id": "smalltalk-g3",
+      "text": "Wer sich wirklich {für} sein Gegenüber interessiert, wartet {auf} die Antwort und bittet nicht sofort {um} das Wort.",
+      "explanation": "sich interessieren für + Akk.; warten auf + Akk.; bitten um + Akk."
+    },
+    {
+      "id": "smalltalk-g4",
+      "source": "Es ist üblich, dass man sich gemeinsam über das Wetter beklagt.",
+      "text": "Es ist üblich, {sich} gemeinsam über das Wetter {zu} {beklagen}.",
+      "explanation": "Der dass-Satz mit „man“ wird zum Infinitivsatz: Das Reflexivpronomen bleibt, das Verb steht mit „zu“ im Infinitiv am Ende."
+    },
+    {
+      "id": "smalltalk-g5",
+      "text": "Die Nachbarin, {mit} {der} man im Treppenhaus zwei Sätze gewechselt hat, grüßt beim nächsten Mal von selbst.",
+      "explanation": "Sätze wechseln mit + Dativ. Die Präposition steht vor dem Relativpronomen; Dativ feminin: mit der."
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "smalltalk-w1",
+      "text": "Der Lärm der Baustelle {beeinträchtigt} die Konzentration der Studierenden.",
+      "choices": ["beeinträchtigt", "erörtert", "bittet", "wartet"],
+      "explanation": "beeinträchtigen = negativ beeinflussen, stören."
+    },
+    {
+      "id": "smalltalk-w2",
+      "text": "Im Seminar wurde ausführlich {erörtert}, welche Folgen die Reform haben könnte.",
+      "choices": ["erörtert", "gebeten", "gewartet", "abgezielt"],
+      "explanation": "erörtern = ausführlich besprechen. Nur dieses Verb kann hier einen indirekten Fragesatz als Objekt haben."
+    },
+    {
+      "id": "smalltalk-w3",
+      "text": "Ehrlich zu sein, ohne jemanden zu verletzen, ist oft eine {Gratwanderung}.",
+      "choices": ["Gratwanderung", "Gelassenheit", "Bereitschaft", "Nachfrage"],
+      "explanation": "die Gratwanderung = ein Vorgehen, bei dem schon ein kleiner Fehler große Folgen hat."
+    },
+    {
+      "id": "smalltalk-w4",
+      "text": "Gegen den Vorschlag hatte die Mehrheit zunächst große {Vorbehalte}.",
+      "choices": ["Vorbehalte", "Anliegen", "Einblicke", "Ergebnisse"],
+      "explanation": "Vorbehalte gegen etwas haben = Bedenken haben, nicht ganz einverstanden sein."
+    },
+    {
+      "id": "smalltalk-w5",
+      "text": "Die Kampagne {zielt} darauf ab, mehr junge Leute für den Verein zu gewinnen.",
+      "choices": ["zielt", "geht", "kommt", "spricht"],
+      "explanation": "abzielen auf + Akk. = ein bestimmtes Ziel haben. Das Präfix „ab“ steht am Ende des Hauptsatzes."
+    }
+  ]
+}

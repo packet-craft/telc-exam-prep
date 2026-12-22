@@ -1,0 +1,778 @@
+{
+ "architektur/s13/0": {
+  "file": "assets/audio/lessons/architektur/s13-0.mp3",
+  "hash": "a3d6fe885f79"
+ },
+ "architektur/s13/1": {
+  "file": "assets/audio/lessons/architektur/s13-1.mp3",
+  "hash": "5c216a8d744d"
+ },
+ "architektur/s13/2": {
+  "file": "assets/audio/lessons/architektur/s13-2.mp3",
+  "hash": "202d2460f3e9"
+ },
+ "architektur/s6": {
+  "file": "assets/audio/lessons/architektur/s6.mp3",
+  "hash": "01f46c7d9aac"
+ },
+ "architektur/s7/0": {
+  "file": "assets/audio/lessons/architektur/s7-0.mp3",
+  "hash": "8f38ebebf29f"
+ },
+ "architektur/s7/1": {
+  "file": "assets/audio/lessons/architektur/s7-1.mp3",
+  "hash": "31a68502f38a"
+ },
+ "architektur/s7/2": {
+  "file": "assets/audio/lessons/architektur/s7-2.mp3",
+  "hash": "d6d7292ca44b"
+ },
+ "architektur/s7/3": {
+  "file": "assets/audio/lessons/architektur/s7-3.mp3",
+  "hash": "808feab4c763"
+ },
+ "architektur/s7/4": {
+  "file": "assets/audio/lessons/architektur/s7-4.mp3",
+  "hash": "e844abf349eb"
+ },
+ "architektur/s7/5": {
+  "file": "assets/audio/lessons/architektur/s7-5.mp3",
+  "hash": "b9c8854a4e83"
+ },
+ "architektur/s7/6": {
+  "file": "assets/audio/lessons/architektur/s7-6.mp3",
+  "hash": "97eabfec77f9"
+ },
+ "architektur/s7/7": {
+  "file": "assets/audio/lessons/architektur/s7-7.mp3",
+  "hash": "9ff43be330a8"
+ },
+ "architektur/s7/8": {
+  "file": "assets/audio/lessons/architektur/s7-8.mp3",
+  "hash": "3aba27a9e459"
+ },
+ "architektur/s7/9": {
+  "file": "assets/audio/lessons/architektur/s7-9.mp3",
+  "hash": "130fdbd0414b"
+ },
+ "feste/s13/0": {
+  "file": "assets/audio/lessons/feste/s13-0.mp3",
+  "hash": "d15de6d92148"
+ },
+ "feste/s13/1": {
+  "file": "assets/audio/lessons/feste/s13-1.mp3",
+  "hash": "977052eb88a3"
+ },
+ "feste/s13/2": {
+  "file": "assets/audio/lessons/feste/s13-2.mp3",
+  "hash": "592385b875a5"
+ },
+ "feste/s6": {
+  "file": "assets/audio/lessons/feste/s6.mp3",
+  "hash": "eb8452586ba4"
+ },
+ "feste/s7/0": {
+  "file": "assets/audio/lessons/feste/s7-0.mp3",
+  "hash": "da0579d22903"
+ },
+ "feste/s7/1": {
+  "file": "assets/audio/lessons/feste/s7-1.mp3",
+  "hash": "b8a0bd94c20d"
+ },
+ "feste/s7/2": {
+  "file": "assets/audio/lessons/feste/s7-2.mp3",
+  "hash": "caebffa9aa59"
+ },
+ "feste/s7/3": {
+  "file": "assets/audio/lessons/feste/s7-3.mp3",
+  "hash": "2092616aacd7"
+ },
+ "feste/s7/4": {
+  "file": "assets/audio/lessons/feste/s7-4.mp3",
+  "hash": "f95a033bfeef"
+ },
+ "feste/s7/5": {
+  "file": "assets/audio/lessons/feste/s7-5.mp3",
+  "hash": "b002da3f2255"
+ },
+ "feste/s7/6": {
+  "file": "assets/audio/lessons/feste/s7-6.mp3",
+  "hash": "e88c0cd0094e"
+ },
+ "feste/s7/7": {
+  "file": "assets/audio/lessons/feste/s7-7.mp3",
+  "hash": "cb34c3ed8c14"
+ },
+ "feste/s7/8": {
+  "file": "assets/audio/lessons/feste/s7-8.mp3",
+  "hash": "a4963ea884a3"
+ },
+ "feste/s7/9": {
+  "file": "assets/audio/lessons/feste/s7-9.mp3",
+  "hash": "035a71d9b04e"
+ },
+ "kueche/s13/0": {
+  "file": "assets/audio/lessons/kueche/s13-0.mp3",
+  "hash": "78883b558971"
+ },
+ "kueche/s13/1": {
+  "file": "assets/audio/lessons/kueche/s13-1.mp3",
+  "hash": "a44c5c9b72e5"
+ },
+ "kueche/s13/2": {
+  "file": "assets/audio/lessons/kueche/s13-2.mp3",
+  "hash": "0ea6bcf7cc1e"
+ },
+ "kueche/s6": {
+  "file": "assets/audio/lessons/kueche/s6.mp3",
+  "hash": "e0f45922efb8"
+ },
+ "kueche/s7/0": {
+  "file": "assets/audio/lessons/kueche/s7-0.mp3",
+  "hash": "a6c5ab76d427"
+ },
+ "kueche/s7/1": {
+  "file": "assets/audio/lessons/kueche/s7-1.mp3",
+  "hash": "681900944aa6"
+ },
+ "kueche/s7/2": {
+  "file": "assets/audio/lessons/kueche/s7-2.mp3",
+  "hash": "06af9f26f83e"
+ },
+ "kueche/s7/3": {
+  "file": "assets/audio/lessons/kueche/s7-3.mp3",
+  "hash": "cd9727074d8f"
+ },
+ "kueche/s7/4": {
+  "file": "assets/audio/lessons/kueche/s7-4.mp3",
+  "hash": "914f7a544cd0"
+ },
+ "kueche/s7/5": {
+  "file": "assets/audio/lessons/kueche/s7-5.mp3",
+  "hash": "ade0f5941c52"
+ },
+ "kueche/s7/6": {
+  "file": "assets/audio/lessons/kueche/s7-6.mp3",
+  "hash": "813cb54f5db8"
+ },
+ "kueche/s7/7": {
+  "file": "assets/audio/lessons/kueche/s7-7.mp3",
+  "hash": "0887469fcd88"
+ },
+ "kueche/s7/8": {
+  "file": "assets/audio/lessons/kueche/s7-8.mp3",
+  "hash": "6ca06bc6b51f"
+ },
+ "kultur-deutschland/s13/0": {
+  "file": "assets/audio/lessons/kultur-deutschland/s13-0.mp3",
+  "hash": "930cd934ced4"
+ },
+ "kultur-deutschland/s13/1": {
+  "file": "assets/audio/lessons/kultur-deutschland/s13-1.mp3",
+  "hash": "bb09cb204a63"
+ },
+ "kultur-deutschland/s13/2": {
+  "file": "assets/audio/lessons/kultur-deutschland/s13-2.mp3",
+  "hash": "2d4412b8d511"
+ },
+ "kultur-deutschland/s6/0": {
+  "file": "assets/audio/lessons/kultur-deutschland/s6-0.mp3",
+  "hash": "27d168991179"
+ },
+ "kultur-deutschland/s6/1": {
+  "file": "assets/audio/lessons/kultur-deutschland/s6-1.mp3",
+  "hash": "0f6fc4bf90c8"
+ },
+ "kultur-deutschland/s6/2": {
+  "file": "assets/audio/lessons/kultur-deutschland/s6-2.mp3",
+  "hash": "985be9bc7e61"
+ },
+ "kultur-deutschland/s6/3": {
+  "file": "assets/audio/lessons/kultur-deutschland/s6-3.mp3",
+  "hash": "9790888f2575"
+ },
+ "kultur-deutschland/s6/4": {
+  "file": "assets/audio/lessons/kultur-deutschland/s6-4.mp3",
+  "hash": "6c2fcfcb0064"
+ },
+ "kultur-deutschland/s6/5": {
+  "file": "assets/audio/lessons/kultur-deutschland/s6-5.mp3",
+  "hash": "0276e7d394bd"
+ },
+ "kultur-deutschland/s6/6": {
+  "file": "assets/audio/lessons/kultur-deutschland/s6-6.mp3",
+  "hash": "899de6dcf95f"
+ },
+ "kultur-deutschland/s6/7": {
+  "file": "assets/audio/lessons/kultur-deutschland/s6-7.mp3",
+  "hash": "1c0cb4fc0d23"
+ },
+ "kultur-deutschland/s6/8": {
+  "file": "assets/audio/lessons/kultur-deutschland/s6-8.mp3",
+  "hash": "60c7833998fe"
+ },
+ "kultur-deutschland/s6/9": {
+  "file": "assets/audio/lessons/kultur-deutschland/s6-9.mp3",
+  "hash": "6846b9bdcb4f"
+ },
+ "kultur-deutschland/s8": {
+  "file": "assets/audio/lessons/kultur-deutschland/s8.mp3",
+  "hash": "3bcb46028613"
+ },
+ "landschaften/s14/0": {
+  "file": "assets/audio/lessons/landschaften/s14-0.mp3",
+  "hash": "9786fadc9740"
+ },
+ "landschaften/s14/1": {
+  "file": "assets/audio/lessons/landschaften/s14-1.mp3",
+  "hash": "2d94a325e914"
+ },
+ "landschaften/s14/2": {
+  "file": "assets/audio/lessons/landschaften/s14-2.mp3",
+  "hash": "366f51350273"
+ },
+ "landschaften/s6/0": {
+  "file": "assets/audio/lessons/landschaften/s6-0.mp3",
+  "hash": "50ddb3fcc4ee"
+ },
+ "landschaften/s6/1": {
+  "file": "assets/audio/lessons/landschaften/s6-1.mp3",
+  "hash": "637ebe7c023b"
+ },
+ "landschaften/s6/2": {
+  "file": "assets/audio/lessons/landschaften/s6-2.mp3",
+  "hash": "52bf751e1148"
+ },
+ "landschaften/s6/3": {
+  "file": "assets/audio/lessons/landschaften/s6-3.mp3",
+  "hash": "d0e51381f7fe"
+ },
+ "landschaften/s6/4": {
+  "file": "assets/audio/lessons/landschaften/s6-4.mp3",
+  "hash": "db122a4c01b2"
+ },
+ "landschaften/s6/5": {
+  "file": "assets/audio/lessons/landschaften/s6-5.mp3",
+  "hash": "2d5a24513934"
+ },
+ "landschaften/s6/6": {
+  "file": "assets/audio/lessons/landschaften/s6-6.mp3",
+  "hash": "b5d9547a6552"
+ },
+ "landschaften/s6/7": {
+  "file": "assets/audio/lessons/landschaften/s6-7.mp3",
+  "hash": "bfdc9f52e629"
+ },
+ "landschaften/s6/8": {
+  "file": "assets/audio/lessons/landschaften/s6-8.mp3",
+  "hash": "ff09386b7819"
+ },
+ "landschaften/s6/9": {
+  "file": "assets/audio/lessons/landschaften/s6-9.mp3",
+  "hash": "312291b4748d"
+ },
+ "landschaften/s7": {
+  "file": "assets/audio/lessons/landschaften/s7.mp3",
+  "hash": "bfbf0c6f6b96"
+ },
+ "mode/s10/0": {
+  "file": "assets/audio/lessons/mode/s10-0.mp3",
+  "hash": "2be6e7039465"
+ },
+ "mode/s10/1": {
+  "file": "assets/audio/lessons/mode/s10-1.mp3",
+  "hash": "40c8ff8a0380"
+ },
+ "mode/s10/2": {
+  "file": "assets/audio/lessons/mode/s10-2.mp3",
+  "hash": "e1201d7101be"
+ },
+ "mode/s5": {
+  "file": "assets/audio/lessons/mode/s5.mp3",
+  "hash": "a495a70f6f34"
+ },
+ "mode/s7/0": {
+  "file": "assets/audio/lessons/mode/s7-0.mp3",
+  "hash": "9678e4df579e"
+ },
+ "mode/s7/1": {
+  "file": "assets/audio/lessons/mode/s7-1.mp3",
+  "hash": "28a0eaae05b2"
+ },
+ "mode/s7/2": {
+  "file": "assets/audio/lessons/mode/s7-2.mp3",
+  "hash": "df48f8d86c11"
+ },
+ "mode/s7/3": {
+  "file": "assets/audio/lessons/mode/s7-3.mp3",
+  "hash": "d3d9d6046347"
+ },
+ "mode/s7/4": {
+  "file": "assets/audio/lessons/mode/s7-4.mp3",
+  "hash": "257ea4eb1f91"
+ },
+ "mode/s7/5": {
+  "file": "assets/audio/lessons/mode/s7-5.mp3",
+  "hash": "462ae1a6023f"
+ },
+ "mode/s7/6": {
+  "file": "assets/audio/lessons/mode/s7-6.mp3",
+  "hash": "c0cca5f6ed80"
+ },
+ "mode/s7/7": {
+  "file": "assets/audio/lessons/mode/s7-7.mp3",
+  "hash": "71d22937f078"
+ },
+ "mode/s7/8": {
+  "file": "assets/audio/lessons/mode/s7-8.mp3",
+  "hash": "3a8b3690df1c"
+ },
+ "mode/s7/9": {
+  "file": "assets/audio/lessons/mode/s7-9.mp3",
+  "hash": "cf54bff96012"
+ },
+ "natur/s13/0": {
+  "file": "assets/audio/lessons/natur/s13-0.mp3",
+  "hash": "b3a774f5570d"
+ },
+ "natur/s13/1": {
+  "file": "assets/audio/lessons/natur/s13-1.mp3",
+  "hash": "4bfddadf28c0"
+ },
+ "natur/s13/2": {
+  "file": "assets/audio/lessons/natur/s13-2.mp3",
+  "hash": "ad1b55562183"
+ },
+ "natur/s6/0": {
+  "file": "assets/audio/lessons/natur/s6-0.mp3",
+  "hash": "fe478096954c"
+ },
+ "natur/s6/1": {
+  "file": "assets/audio/lessons/natur/s6-1.mp3",
+  "hash": "eb7121d7f58a"
+ },
+ "natur/s6/2": {
+  "file": "assets/audio/lessons/natur/s6-2.mp3",
+  "hash": "f0bb8db49d6b"
+ },
+ "natur/s6/3": {
+  "file": "assets/audio/lessons/natur/s6-3.mp3",
+  "hash": "a3f1763764a8"
+ },
+ "natur/s6/4": {
+  "file": "assets/audio/lessons/natur/s6-4.mp3",
+  "hash": "7fdbe56f05b3"
+ },
+ "natur/s6/5": {
+  "file": "assets/audio/lessons/natur/s6-5.mp3",
+  "hash": "457e8e5e210f"
+ },
+ "natur/s6/6": {
+  "file": "assets/audio/lessons/natur/s6-6.mp3",
+  "hash": "51bb29c46040"
+ },
+ "natur/s6/7": {
+  "file": "assets/audio/lessons/natur/s6-7.mp3",
+  "hash": "bef0feeac9df"
+ },
+ "natur/s6/8": {
+  "file": "assets/audio/lessons/natur/s6-8.mp3",
+  "hash": "e05b6ce2317a"
+ },
+ "natur/s6/9": {
+  "file": "assets/audio/lessons/natur/s6-9.mp3",
+  "hash": "49b288269407"
+ },
+ "natur/s7": {
+  "file": "assets/audio/lessons/natur/s7.mp3",
+  "hash": "d6eb6974947a"
+ },
+ "patriarchat/s12/0": {
+  "file": "assets/audio/lessons/patriarchat/s12-0.mp3",
+  "hash": "76b5e63bc08d"
+ },
+ "patriarchat/s12/1": {
+  "file": "assets/audio/lessons/patriarchat/s12-1.mp3",
+  "hash": "e9dfd5611f42"
+ },
+ "patriarchat/s12/2": {
+  "file": "assets/audio/lessons/patriarchat/s12-2.mp3",
+  "hash": "87f96152d49c"
+ },
+ "patriarchat/s6": {
+  "file": "assets/audio/lessons/patriarchat/s6.mp3",
+  "hash": "b32fe5ca09ac"
+ },
+ "patriarchat/s7/0": {
+  "file": "assets/audio/lessons/patriarchat/s7-0.mp3",
+  "hash": "ec47cc392fd8"
+ },
+ "patriarchat/s7/1": {
+  "file": "assets/audio/lessons/patriarchat/s7-1.mp3",
+  "hash": "871f9404814d"
+ },
+ "patriarchat/s7/2": {
+  "file": "assets/audio/lessons/patriarchat/s7-2.mp3",
+  "hash": "0a8b2c8aafc2"
+ },
+ "patriarchat/s7/3": {
+  "file": "assets/audio/lessons/patriarchat/s7-3.mp3",
+  "hash": "0df665ec3cc7"
+ },
+ "patriarchat/s7/4": {
+  "file": "assets/audio/lessons/patriarchat/s7-4.mp3",
+  "hash": "83c35f9d1454"
+ },
+ "patriarchat/s7/5": {
+  "file": "assets/audio/lessons/patriarchat/s7-5.mp3",
+  "hash": "9ed1f9a2b331"
+ },
+ "patriarchat/s7/6": {
+  "file": "assets/audio/lessons/patriarchat/s7-6.mp3",
+  "hash": "659eefd59547"
+ },
+ "patriarchat/s7/7": {
+  "file": "assets/audio/lessons/patriarchat/s7-7.mp3",
+  "hash": "dc5fd2c9b994"
+ },
+ "patriarchat/s7/8": {
+  "file": "assets/audio/lessons/patriarchat/s7-8.mp3",
+  "hash": "a69ef1e1b569"
+ },
+ "psychologie/s14/0": {
+  "file": "assets/audio/lessons/psychologie/s14-0.mp3",
+  "hash": "5bed4a3d4bf4"
+ },
+ "psychologie/s14/1": {
+  "file": "assets/audio/lessons/psychologie/s14-1.mp3",
+  "hash": "0f9a7a011e60"
+ },
+ "psychologie/s14/2": {
+  "file": "assets/audio/lessons/psychologie/s14-2.mp3",
+  "hash": "1f44846ba2a1"
+ },
+ "psychologie/s5": {
+  "file": "assets/audio/lessons/psychologie/s5.mp3",
+  "hash": "973895658d36"
+ },
+ "psychologie/s9/0": {
+  "file": "assets/audio/lessons/psychologie/s9-0.mp3",
+  "hash": "f99aff94a1a7"
+ },
+ "psychologie/s9/1": {
+  "file": "assets/audio/lessons/psychologie/s9-1.mp3",
+  "hash": "7db4ae722d35"
+ },
+ "psychologie/s9/2": {
+  "file": "assets/audio/lessons/psychologie/s9-2.mp3",
+  "hash": "26654a766494"
+ },
+ "psychologie/s9/3": {
+  "file": "assets/audio/lessons/psychologie/s9-3.mp3",
+  "hash": "d6dbce54f683"
+ },
+ "psychologie/s9/4": {
+  "file": "assets/audio/lessons/psychologie/s9-4.mp3",
+  "hash": "e1b628b7ea93"
+ },
+ "psychologie/s9/5": {
+  "file": "assets/audio/lessons/psychologie/s9-5.mp3",
+  "hash": "4d9805fa3b1d"
+ },
+ "psychologie/s9/6": {
+  "file": "assets/audio/lessons/psychologie/s9-6.mp3",
+  "hash": "9202003065b3"
+ },
+ "psychologie/s9/7": {
+  "file": "assets/audio/lessons/psychologie/s9-7.mp3",
+  "hash": "3ca5baca947f"
+ },
+ "psychologie/s9/8": {
+  "file": "assets/audio/lessons/psychologie/s9-8.mp3",
+  "hash": "ade931832507"
+ },
+ "psychologie/s9/9": {
+  "file": "assets/audio/lessons/psychologie/s9-9.mp3",
+  "hash": "9c7de13f0972"
+ },
+ "smalltalk/s13/0": {
+  "file": "assets/audio/lessons/smalltalk/s13-0.mp3",
+  "hash": "11d0e69043ed"
+ },
+ "smalltalk/s13/1": {
+  "file": "assets/audio/lessons/smalltalk/s13-1.mp3",
+  "hash": "e3dffcf8d015"
+ },
+ "smalltalk/s13/2": {
+  "file": "assets/audio/lessons/smalltalk/s13-2.mp3",
+  "hash": "673f0ea81c8a"
+ },
+ "smalltalk/s6": {
+  "file": "assets/audio/lessons/smalltalk/s6.mp3",
+  "hash": "b94c271095d3"
+ },
+ "smalltalk/s7/0": {
+  "file": "assets/audio/lessons/smalltalk/s7-0.mp3",
+  "hash": "84072b16bad9"
+ },
+ "smalltalk/s7/1": {
+  "file": "assets/audio/lessons/smalltalk/s7-1.mp3",
+  "hash": "e5389e3db870"
+ },
+ "smalltalk/s7/2": {
+  "file": "assets/audio/lessons/smalltalk/s7-2.mp3",
+  "hash": "c3ccb72a33c3"
+ },
+ "smalltalk/s7/3": {
+  "file": "assets/audio/lessons/smalltalk/s7-3.mp3",
+  "hash": "001ebb837e98"
+ },
+ "smalltalk/s7/4": {
+  "file": "assets/audio/lessons/smalltalk/s7-4.mp3",
+  "hash": "df3f3a6f2b75"
+ },
+ "smalltalk/s7/5": {
+  "file": "assets/audio/lessons/smalltalk/s7-5.mp3",
+  "hash": "3d3c2a44363d"
+ },
+ "smalltalk/s7/6": {
+  "file": "assets/audio/lessons/smalltalk/s7-6.mp3",
+  "hash": "0ba201f5ac7c"
+ },
+ "smalltalk/s7/7": {
+  "file": "assets/audio/lessons/smalltalk/s7-7.mp3",
+  "hash": "aa353b2bb28e"
+ },
+ "smalltalk/s7/8": {
+  "file": "assets/audio/lessons/smalltalk/s7-8.mp3",
+  "hash": "656f3c01d1af"
+ },
+ "smalltalk/s7/9": {
+  "file": "assets/audio/lessons/smalltalk/s7-9.mp3",
+  "hash": "7d0f4f138bcd"
+ },
+ "sprachen/s13/0": {
+  "file": "assets/audio/lessons/sprachen/s13-0.mp3",
+  "hash": "16a936b6551a"
+ },
+ "sprachen/s13/1": {
+  "file": "assets/audio/lessons/sprachen/s13-1.mp3",
+  "hash": "0f0579d79aa3"
+ },
+ "sprachen/s13/2": {
+  "file": "assets/audio/lessons/sprachen/s13-2.mp3",
+  "hash": "fce4ed4f3a97"
+ },
+ "sprachen/s6/0": {
+  "file": "assets/audio/lessons/sprachen/s6-0.mp3",
+  "hash": "08807dcc9727"
+ },
+ "sprachen/s6/1": {
+  "file": "assets/audio/lessons/sprachen/s6-1.mp3",
+  "hash": "2bd114466b28"
+ },
+ "sprachen/s6/2": {
+  "file": "assets/audio/lessons/sprachen/s6-2.mp3",
+  "hash": "2b261e5c1be9"
+ },
+ "sprachen/s6/3": {
+  "file": "assets/audio/lessons/sprachen/s6-3.mp3",
+  "hash": "6f6a6b2df7a9"
+ },
+ "sprachen/s6/4": {
+  "file": "assets/audio/lessons/sprachen/s6-4.mp3",
+  "hash": "0780bcbff226"
+ },
+ "sprachen/s6/5": {
+  "file": "assets/audio/lessons/sprachen/s6-5.mp3",
+  "hash": "1f3ec7a4a17c"
+ },
+ "sprachen/s6/6": {
+  "file": "assets/audio/lessons/sprachen/s6-6.mp3",
+  "hash": "b645bbb426e1"
+ },
+ "sprachen/s6/7": {
+  "file": "assets/audio/lessons/sprachen/s6-7.mp3",
+  "hash": "ce3958638e3c"
+ },
+ "sprachen/s6/8": {
+  "file": "assets/audio/lessons/sprachen/s6-8.mp3",
+  "hash": "9bf8b56f46eb"
+ },
+ "sprachen/s6/9": {
+  "file": "assets/audio/lessons/sprachen/s6-9.mp3",
+  "hash": "9a311a3da640"
+ },
+ "sprachen/s7": {
+  "file": "assets/audio/lessons/sprachen/s7.mp3",
+  "hash": "00d0249addbf"
+ },
+ "sprachvergleich/s14/0": {
+  "file": "assets/audio/lessons/sprachvergleich/s14-0.mp3",
+  "hash": "e00d16f90182"
+ },
+ "sprachvergleich/s14/1": {
+  "file": "assets/audio/lessons/sprachvergleich/s14-1.mp3",
+  "hash": "c93ff5ec1286"
+ },
+ "sprachvergleich/s14/2": {
+  "file": "assets/audio/lessons/sprachvergleich/s14-2.mp3",
+  "hash": "248dc07a0067"
+ },
+ "sprachvergleich/s6": {
+  "file": "assets/audio/lessons/sprachvergleich/s6.mp3",
+  "hash": "d2786960312b"
+ },
+ "sprachvergleich/s8/0": {
+  "file": "assets/audio/lessons/sprachvergleich/s8-0.mp3",
+  "hash": "95e3492d145f"
+ },
+ "sprachvergleich/s8/1": {
+  "file": "assets/audio/lessons/sprachvergleich/s8-1.mp3",
+  "hash": "7f6820ab3f6c"
+ },
+ "sprachvergleich/s8/2": {
+  "file": "assets/audio/lessons/sprachvergleich/s8-2.mp3",
+  "hash": "a1d35b502890"
+ },
+ "sprachvergleich/s8/3": {
+  "file": "assets/audio/lessons/sprachvergleich/s8-3.mp3",
+  "hash": "f4e920fef85b"
+ },
+ "sprachvergleich/s8/4": {
+  "file": "assets/audio/lessons/sprachvergleich/s8-4.mp3",
+  "hash": "d933d680ff85"
+ },
+ "sprachvergleich/s8/5": {
+  "file": "assets/audio/lessons/sprachvergleich/s8-5.mp3",
+  "hash": "d27eb98623fd"
+ },
+ "sprachvergleich/s8/6": {
+  "file": "assets/audio/lessons/sprachvergleich/s8-6.mp3",
+  "hash": "e6af3b82aa8b"
+ },
+ "sprachvergleich/s8/7": {
+  "file": "assets/audio/lessons/sprachvergleich/s8-7.mp3",
+  "hash": "16e6faf2239b"
+ },
+ "sprachvergleich/s8/8": {
+  "file": "assets/audio/lessons/sprachvergleich/s8-8.mp3",
+  "hash": "a8c164d9af0b"
+ },
+ "sprachvergleich/s8/9": {
+  "file": "assets/audio/lessons/sprachvergleich/s8-9.mp3",
+  "hash": "e23cf96fd3e8"
+ },
+ "tamil-literatur/s13/0": {
+  "file": "assets/audio/lessons/tamil-literatur/s13-0.mp3",
+  "hash": "17599e2d218e"
+ },
+ "tamil-literatur/s13/1": {
+  "file": "assets/audio/lessons/tamil-literatur/s13-1.mp3",
+  "hash": "705609ca0cfe"
+ },
+ "tamil-literatur/s13/2": {
+  "file": "assets/audio/lessons/tamil-literatur/s13-2.mp3",
+  "hash": "3012a679c854"
+ },
+ "tamil-literatur/s6": {
+  "file": "assets/audio/lessons/tamil-literatur/s6.mp3",
+  "hash": "8ed11d861ae2"
+ },
+ "tamil-literatur/s7/0": {
+  "file": "assets/audio/lessons/tamil-literatur/s7-0.mp3",
+  "hash": "e4b1cd6033fe"
+ },
+ "tamil-literatur/s7/1": {
+  "file": "assets/audio/lessons/tamil-literatur/s7-1.mp3",
+  "hash": "5314ad06c556"
+ },
+ "tamil-literatur/s7/2": {
+  "file": "assets/audio/lessons/tamil-literatur/s7-2.mp3",
+  "hash": "73bd3c92829e"
+ },
+ "tamil-literatur/s7/3": {
+  "file": "assets/audio/lessons/tamil-literatur/s7-3.mp3",
+  "hash": "03875da8bca1"
+ },
+ "tamil-literatur/s7/4": {
+  "file": "assets/audio/lessons/tamil-literatur/s7-4.mp3",
+  "hash": "7099870cd143"
+ },
+ "tamil-literatur/s7/5": {
+  "file": "assets/audio/lessons/tamil-literatur/s7-5.mp3",
+  "hash": "5a08be628c56"
+ },
+ "tamil-literatur/s7/6": {
+  "file": "assets/audio/lessons/tamil-literatur/s7-6.mp3",
+  "hash": "ab3eb221b96c"
+ },
+ "tamil-literatur/s7/7": {
+  "file": "assets/audio/lessons/tamil-literatur/s7-7.mp3",
+  "hash": "bce56001b6d5"
+ },
+ "tamil-literatur/s7/8": {
+  "file": "assets/audio/lessons/tamil-literatur/s7-8.mp3",
+  "hash": "199b90c98a20"
+ },
+ "tamil-literatur/s7/9": {
+  "file": "assets/audio/lessons/tamil-literatur/s7-9.mp3",
+  "hash": "38fa5bbcba3c"
+ },
+ "uni-leben/s13/0": {
+  "file": "assets/audio/lessons/uni-leben/s13-0.mp3",
+  "hash": "55a650c68808"
+ },
+ "uni-leben/s13/1": {
+  "file": "assets/audio/lessons/uni-leben/s13-1.mp3",
+  "hash": "cb432a0897c4"
+ },
+ "uni-leben/s13/2": {
+  "file": "assets/audio/lessons/uni-leben/s13-2.mp3",
+  "hash": "129120adb0ca"
+ },
+ "uni-leben/s6": {
+  "file": "assets/audio/lessons/uni-leben/s6.mp3",
+  "hash": "d378400f97ba"
+ },
+ "uni-leben/s7/0": {
+  "file": "assets/audio/lessons/uni-leben/s7-0.mp3",
+  "hash": "576bd8f4dc26"
+ },
+ "uni-leben/s7/1": {
+  "file": "assets/audio/lessons/uni-leben/s7-1.mp3",
+  "hash": "3dca072bffc0"
+ },
+ "uni-leben/s7/2": {
+  "file": "assets/audio/lessons/uni-leben/s7-2.mp3",
+  "hash": "2330027266fb"
+ },
+ "uni-leben/s7/3": {
+  "file": "assets/audio/lessons/uni-leben/s7-3.mp3",
+  "hash": "4c381c8164f4"
+ },
+ "uni-leben/s7/4": {
+  "file": "assets/audio/lessons/uni-leben/s7-4.mp3",
+  "hash": "e6654612a488"
+ },
+ "uni-leben/s7/5": {
+  "file": "assets/audio/lessons/uni-leben/s7-5.mp3",
+  "hash": "57e65996b6fb"
+ },
+ "uni-leben/s7/6": {
+  "file": "assets/audio/lessons/uni-leben/s7-6.mp3",
+  "hash": "0c05d03141ee"
+ },
+ "uni-leben/s7/7": {
+  "file": "assets/audio/lessons/uni-leben/s7-7.mp3",
+  "hash": "c5538db4c939"
+ },
+ "uni-leben/s7/8": {
+  "file": "assets/audio/lessons/uni-leben/s7-8.mp3",
+  "hash": "ecbf575bf8ab"
+ },
+ "uni-leben/s7/9": {
+  "file": "assets/audio/lessons/uni-leben/s7-9.mp3",
+  "hash": "3069f185bd66"
+ }
+}

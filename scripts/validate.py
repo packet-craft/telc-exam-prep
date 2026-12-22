@@ -16,10 +16,14 @@ Checks, over the files tracked by git (plus new, not yet ignored files):
 
   6. Every reading text in data/reading/ is listed in data/reading/index.json,
      marks only existing cards and has its three exercise blocks.
+  7. Every lesson in data/lessons/ is listed in data/lessons/index.json, has
+     the steps a lesson needs, and refers only to existing cards and texts;
+     every card belongs to a lesson; recorded audio matches the lesson text.
 
 The schemas are documented in README.md.
 """
 import glob
+import hashlib
 import json
 import os
 import re
@@ -34,7 +38,7 @@ LINK_RE = re.compile(r"""(?:href|src)\s*=\s*["']([^"']+)["']""", re.IGNORECASE)
 GAP_RE = re.compile(r"\{([^{}]*)\}")
 COLORS = {"lavender", "mint", "peach", "sky", "rose", "butter"}
 LEVELS = {"B1", "B2", "C1"}
-CARD_REQUIRED = ("id", "type", "level", "front", "back")
+CARD_REQUIRED = ("id", "type", "level", "front", "back", "lesson")
 CARD_OPTIONAL = ("hint", "example", "note")
 # ASCII stand-ins for umlauts that should never appear in German text.
 ASCII_UMLAUT_RE = re.compile(r"\b(fuer|ueber|koennen|moeglich|waehrend|gegenueber|grosse[nrms]?)\b", re.IGNORECASE)
@@ -283,6 +287,19 @@ def check_gap_item(where, item, errors):
                     errors.append(f"{where}: exactly one of 'choices' must be correct for gap {{{gap}}}")
 
 
+def check_choice_item(where, item, errors, least=3):
+    for field in ("question", "explanation"):
+        if not text_ok(item.get(field)):
+            errors.append(f"{where}: '{field}' must be a non-empty string")
+    options = item.get("options")
+    if not isinstance(options, list) or len(options) < least or len(set(options)) != len(options) \
+            or not all(text_ok(o) for o in options):
+        errors.append(f"{where}: 'options' must list at least {least} different answers")
+    elif not isinstance(item.get("answer"), int) or isinstance(item.get("answer"), bool) \
+            or not 0 <= item["answer"] < len(options):
+        errors.append(f"{where}: 'answer' must be the index of the right option")
+
+
 def check_reading(errors):
     """Reading texts: header, marked expressions that point to existing cards, and three exercise blocks."""
     card_ids = set()
@@ -332,20 +349,285 @@ def check_reading(errors):
                 seen.add(iid)
                 total += 1
                 if key == "comprehension":
-                    for field in ("question", "explanation"):
-                        if not text_ok(item.get(field)):
-                            errors.append(f"{where}: '{field}' must be a non-empty string")
-                    options = item.get("options")
-                    if not isinstance(options, list) or len(options) < 3 or len(set(options)) != len(options) \
-                            or not all(text_ok(o) for o in options):
-                        errors.append(f"{where}: 'options' must list at least three different answers")
-                    elif not isinstance(item.get("answer"), int) or not 0 <= item["answer"] < len(options):
-                        errors.append(f"{where}: 'answer' must be the index of the right option")
+                    check_choice_item(where, item, errors)
                 else:
                     check_gap_item(where, item, errors)
                     if key == "vocabulary" and "choices" not in item:
                         errors.append(f"{where}: vocabulary questions need 'choices'")
     return total
+
+STEP_TYPES = ("story", "karten", "lesen", "grammatik", "luecken", "hoeren", "diktat", "sprachbausteine",
+              "aussprache", "sprechen", "schreiben", "zuordnen", "satzbau", "alltag")
+# Every lesson needs at least one step of each of these kinds.
+STEP_REQUIRED = ("story", "karten", "lesen", "grammatik", "hoeren", "sprachbausteine", "aussprache",
+                 "sprechen", "schreiben", "alltag")
+NUMBERED_GAP_RE = re.compile(r"\{(\d+)\}")
+
+
+def strings(value):
+    """Every string inside a JSON value."""
+    if isinstance(value, str):
+        yield value
+    elif isinstance(value, dict):
+        for v in value.values():
+            yield from strings(v)
+    elif isinstance(value, list):
+        for v in value:
+            yield from strings(v)
+
+
+def text_list(value, least=1):
+    return isinstance(value, list) and len(value) >= least and all(text_ok(v) for v in value)
+
+
+def audio_texts(lesson):
+    """The texts of a lesson that can have a recording: key -> text. Shared with scripts/generate_audio.py."""
+    out = {}
+    for step in lesson.get("steps", []):
+        key = f"{lesson.get('id')}/{step.get('id')}"
+        if step.get("type") == "hoeren":
+            out[key] = "\n".join(f"{line.get('speaker')}: {line.get('text')}" for line in step.get("transcript", []))
+        elif step.get("type") == "aussprache":
+            for i, item in enumerate(step.get("items", [])):
+                out[f"{key}/{i}"] = item.get("text", "")
+        elif step.get("type") == "diktat":
+            for i, sentence in enumerate(step.get("sentences", [])):
+                out[f"{key}/{i}"] = sentence
+    return out
+
+
+def check_step(where, step, lesson_id, card_lesson, reading_ids, errors):
+    kind = step.get("type")
+
+    def need_text(*fields):
+        for field in fields:
+            if not text_ok(step.get(field)):
+                errors.append(f"{where}: '{field}' must be a non-empty string")
+
+    def check_cards(field, least, own=True):
+        ids = step.get(field)
+        if not isinstance(ids, list) or len(ids) < least or len(set(ids)) != len(ids):
+            errors.append(f"{where}: '{field}' must list at least {least} different card ids")
+            return
+        for cid in ids:
+            if cid not in card_lesson:
+                errors.append(f"{where}: card '{cid}' does not exist")
+            elif own and card_lesson[cid] != lesson_id:
+                errors.append(f"{where}: card '{cid}' belongs to lesson '{card_lesson[cid]}', not to this one")
+
+    def check_marks(text):
+        for wording, cid in MARK_RE.findall(text):
+            if cid not in card_lesson:
+                errors.append(f"{where}: [[{wording}|{cid}]] points to a card that does not exist")
+        rest = MARK_RE.sub("", text)
+        if "[[" in rest or "]]" in rest or "{" in rest or "}" in rest:
+            errors.append(f"{where}: stray [[ ]] or braces in 'text'")
+
+    def check_items(least, choice_least=2):
+        items = step.get("items")
+        if not isinstance(items, list) or len(items) < least:
+            errors.append(f"{where}: 'items' must list at least {least} tasks")
+            return
+        for i, item in enumerate(items):
+            w = f"{where} item {i + 1}"
+            if not isinstance(item, dict):
+                errors.append(f"{w}: must be an object")
+            elif "options" in item:
+                check_choice_item(w, item, errors, choice_least)
+            else:
+                check_gap_item(w, item, errors)
+
+    if kind == "story":
+        need_text("text")
+        check_marks(str(step.get("text", "")))
+    elif kind == "karten":
+        check_cards("preview", 4)
+    elif kind == "lesen":
+        if step.get("text") not in reading_ids:
+            errors.append(f"{where}: 'text' must name a reading text in data/reading/")
+    elif kind == "grammatik":
+        need_text("explanation")
+        rules = step.get("rules")
+        if not isinstance(rules, list) or len(rules) < 3 or not all(
+                isinstance(r, dict) and text_ok(r.get("rule")) and text_ok(r.get("example")) for r in rules):
+            errors.append(f"{where}: 'rules' must list at least three objects with 'rule' and 'example'")
+        table = step.get("table")
+        if table is not None:
+            rows = table.get("rows") if isinstance(table, dict) else None
+            if not isinstance(rows, list) or not rows or not all(text_list(r, 2) for r in rows) \
+                    or len({len(r) for r in rows}) != 1:
+                errors.append(f"{where}: 'table.rows' must be rows of equal length with at least two cells")
+            elif "head" in table and (not text_list(table["head"]) or len(table["head"]) != len(rows[0])):
+                errors.append(f"{where}: 'table.head' must have one entry per column")
+        check_items(6)
+    elif kind == "luecken":
+        check_items(4)
+    elif kind == "hoeren":
+        need_text("intro")
+        speakers = step.get("speakers")
+        if not isinstance(speakers, dict) or not speakers or not all(
+                isinstance(v, dict) and text_ok(v.get("name")) and v.get("voice") in ("m", "f") for v in speakers.values()):
+            errors.append(f"{where}: 'speakers' must map a key to an object with 'name' and 'voice' (m or f)")
+            speakers = {}
+        lines = step.get("transcript")
+        if not isinstance(lines, list) or not lines or not all(
+                isinstance(l, dict) and l.get("speaker") in speakers and text_ok(l.get("text")) for l in lines):
+            errors.append(f"{where}: 'transcript' must list objects with a known 'speaker' and a 'text'")
+        elif sum(len(l["text"].split()) for l in lines) < 150:
+            errors.append(f"{where}: the transcript is shorter than 150 words")
+        check_items(4)
+    elif kind == "diktat":
+        if not text_list(step.get("sentences"), 2):
+            errors.append(f"{where}: 'sentences' must list at least two sentences")
+    elif kind == "sprachbausteine":
+        need_text("text")
+        gaps = step.get("gaps")
+        numbers = [int(n) for n in NUMBERED_GAP_RE.findall(str(step.get("text", "")))]
+        if not isinstance(gaps, list) or len(gaps) < 6:
+            errors.append(f"{where}: 'gaps' must list at least six gaps")
+        elif numbers != list(range(1, len(gaps) + 1)):
+            errors.append(f"{where}: the text must contain the gaps {{1}} to {{{len(gaps)}}} once each, in order")
+        else:
+            for i, gap in enumerate(gaps):
+                w = f"{where} gap {i + 1}"
+                options = gap.get("options") if isinstance(gap, dict) else None
+                if not text_list(options, 3) or len(set(options)) != len(options):
+                    errors.append(f"{w}: 'options' must list at least three different words")
+                elif not isinstance(gap.get("answer"), int) or not 0 <= gap["answer"] < len(options):
+                    errors.append(f"{w}: 'answer' must be the index of the right option")
+                if not isinstance(gap, dict) or not text_ok(gap.get("explanation")):
+                    errors.append(f"{w}: 'explanation' must be a non-empty string")
+    elif kind == "aussprache":
+        need_text("focus", "explanation")
+        items = step.get("items")
+        if not isinstance(items, list) or len(items) < 6 or not all(isinstance(i, dict) and text_ok(i.get("text")) for i in items):
+            errors.append(f"{where}: 'items' must list at least six objects with a 'text'")
+    elif kind == "sprechen":
+        need_text("task")
+        if not text_list(step.get("points"), 2):
+            errors.append(f"{where}: 'points' must list at least two guiding questions")
+        if not text_list(step.get("phrases"), 3):
+            errors.append(f"{where}: 'phrases' must list at least three useful phrases")
+        check_cards("cards", 3)
+    elif kind == "schreiben":
+        need_text("task", "model")
+        if not text_list(step.get("points"), 2):
+            errors.append(f"{where}: 'points' must list at least two guiding questions")
+        check_cards("cards", 4)
+    elif kind == "zuordnen":
+        pairs = step.get("pairs")
+        if not isinstance(pairs, list) or len(pairs) < 4 or not all(text_list(p, 2) and len(p) == 2 for p in pairs):
+            errors.append(f"{where}: 'pairs' must list at least four [left, right] pairs")
+        elif len({p[0] for p in pairs}) != len(pairs) or len({p[1] for p in pairs}) != len(pairs):
+            errors.append(f"{where}: every entry of 'pairs' must be different")
+    elif kind == "satzbau":
+        items = step.get("items")
+        if not isinstance(items, list) or len(items) < 3:
+            errors.append(f"{where}: 'items' must list at least three sentences")
+        else:
+            for i, item in enumerate(items):
+                if not isinstance(item, dict) or not text_list(item.get("parts"), 3) or not text_ok(item.get("explanation")):
+                    errors.append(f"{where} item {i + 1}: needs 'parts' (three or more, in the right order) and an 'explanation'")
+                elif len(set(item["parts"])) != len(item["parts"]):
+                    errors.append(f"{where} item {i + 1}: two parts are identical, so the order would be ambiguous")
+    elif kind == "alltag":
+        need_text("text")
+
+
+def check_lessons(errors):
+    """Lessons: header, steps, references to cards and reading texts, and the card-to-lesson mapping."""
+    card_lesson = {}
+    for path in glob.glob("data/decks/*.json"):
+        deck = load(path, errors)
+        if isinstance(deck, dict) and isinstance(deck.get("cards"), list):
+            card_lesson.update((c.get("id"), c.get("lesson")) for c in deck["cards"] if isinstance(c, dict))
+    reading_ids = {os.path.splitext(os.path.basename(p))[0] for p in glob.glob("data/reading/*.json")} - {"index"}
+    lesson_ids, read_in, lessons = [], {}, []
+    for path in check_listing("data/lessons", "lessons", errors):
+        lesson = load(path, errors)
+        if not isinstance(lesson, dict):
+            continue
+        lessons.append(lesson)
+        lesson_ids.append(lesson.get("id"))
+        for field in ("id", "title", "topic", "description", "grammar"):
+            if not text_ok(lesson.get(field)):
+                errors.append(f"{path}: '{field}' must be a non-empty string")
+        if lesson.get("id") != os.path.splitext(os.path.basename(path))[0]:
+            errors.append(f"{path}: 'id' must equal the file name without .json")
+        if lesson.get("color") not in COLORS:
+            errors.append(f"{path}: 'color' must be one of {sorted(COLORS)}")
+        if not isinstance(lesson.get("minutes"), int) or lesson["minutes"] < 1:
+            errors.append(f"{path}: 'minutes' must be a positive whole number")
+        if not text_list(lesson.get("goals"), 3):
+            errors.append(f"{path}: 'goals' must list at least three learning goals")
+        for text in strings(lesson):
+            if ASCII_UMLAUT_RE.search(text):
+                errors.append(f"{path}: '{text[:40]}…' seems to use ae/oe/ue/ss instead of an umlaut or ß")
+        steps = lesson.get("steps")
+        if not isinstance(steps, list) or len(steps) < 10:
+            errors.append(f"{path}: 'steps' must list at least ten steps")
+            continue
+        seen, kinds = set(), []
+        for i, step in enumerate(steps):
+            where = f"{path}: step {step.get('id', '#' + str(i + 1))}" if isinstance(step, dict) else f"{path}: step #{i + 1}"
+            if not isinstance(step, dict):
+                errors.append(f"{where}: must be an object")
+                continue
+            sid = step.get("id")
+            if not text_ok(sid) or not re.fullmatch(r"[a-z0-9-]+", sid) or sid in seen or sid in ("start", "ende"):
+                errors.append(f"{where}: 'id' must be unique in the lesson and use only a-z, 0-9 and -")
+            seen.add(sid)
+            if not text_ok(step.get("title")):
+                errors.append(f"{where}: 'title' must be a non-empty string")
+            if "minutes" in step and (not isinstance(step["minutes"], int) or step["minutes"] < 1):
+                errors.append(f"{where}: 'minutes', when present, must be a positive whole number")
+            if step.get("type") not in STEP_TYPES:
+                errors.append(f"{where}: unknown type {step.get('type')!r}")
+                continue
+            kinds.append(step["type"])
+            check_step(where, step, lesson.get("id"), card_lesson, reading_ids, errors)
+            if step["type"] == "lesen" and step.get("text") in reading_ids:
+                if step["text"] in read_in:
+                    errors.append(f"{where}: reading text '{step['text']}' is already used in {read_in[step['text']]}")
+                read_in[step["text"]] = path
+        for kind in STEP_REQUIRED:
+            if kind not in kinds:
+                errors.append(f"{path}: the lesson has no step of type '{kind}'")
+        if any(a == b for a, b in zip(kinds, kinds[1:])):
+            errors.append(f"{path}: two steps of the same type follow each other; mix the kinds of task")
+    for text in sorted(reading_ids - set(read_in)):
+        errors.append(f"data/reading/{text}.json: not used by any lesson")
+    per_lesson = {}
+    for cid, lesson in card_lesson.items():
+        if lesson not in lesson_ids:
+            errors.append(f"card {cid}: lesson '{lesson}' does not exist (run scripts/assign_lessons.py)")
+        per_lesson[lesson] = per_lesson.get(lesson, 0) + 1
+    for lid in lesson_ids:
+        if per_lesson.get(lid, 0) < 20:
+            errors.append(f"data/lessons/{lid}.json: only {per_lesson.get(lid, 0)} cards belong to this lesson")
+    check_audio(lessons, errors)
+    return len(lessons)
+
+
+def check_audio(lessons, errors):
+    """Recordings listed in assets/audio/lessons/index.json must exist and match the text they were made from."""
+    path = "assets/audio/lessons/index.json"
+    if not os.path.exists(path):
+        return
+    manifest = load(path, errors)
+    if not isinstance(manifest, dict):
+        errors.append(f"{path}: must be an object")
+        return
+    texts = {}
+    for lesson in lessons:
+        texts.update(audio_texts(lesson))
+    for key, entry in manifest.items():
+        if not isinstance(entry, dict) or not text_ok(entry.get("file")) or not os.path.exists(entry["file"]):
+            errors.append(f"{path}: '{key}' names a missing audio file")
+        elif key not in texts:
+            errors.append(f"{path}: '{key}' has a recording but no such text exists any more")
+        elif entry.get("hash") != hashlib.sha1(texts[key].encode("utf-8")).hexdigest()[:12]:
+            errors.append(f"{path}: the text of '{key}' changed after it was recorded (run scripts/generate_audio.py)")
 
 
 def main():
@@ -359,13 +641,14 @@ def main():
     items = check_exercises(errors)
     prompts = check_writing(errors)
     questions = check_reading(errors)
+    lessons = check_lessons(errors)
     if errors:
         print(f"{len(errors)} problem(s) found:\n")
         for e in errors:
             print("  - " + e)
         return 1
     print(f"OK: {len(files)} files checked, {cards} flashcards, {items} exercise sentences, {prompts} writing prompts, "
-          f"{questions} reading questions.")
+          f"{questions} reading questions, {lessons} lessons.")
     return 0
 
 

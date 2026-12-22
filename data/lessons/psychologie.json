@@ -1,0 +1,288 @@
+{
+  "id": "psychologie",
+  "title": "Alles gelb markiert",
+  "topic": "Psychologie",
+  "description": "Prüfungsphase in der WG: Meena merkt, dass sie beim Lernen alles falsch macht, was sie in der Lernpsychologie gelernt hat, und stellt einen Lernplan für alle auf. Carla hält dagegen.",
+  "color": "butter",
+  "grammar": "Konjunktiv II: Irreales in Gegenwart und Vergangenheit",
+  "minutes": 125,
+  "goals": [
+    "Ich kann erklären, was die Psychologie über Lernen, Vergessen und Gewohnheiten weiß.",
+    "Ich kann mit dem Konjunktiv II über Irreales sprechen: Bedingungen, Wünsche, Vergleiche und verpasste Gelegenheiten.",
+    "Ich kann Ratschläge höflich formulieren und auf Einwände eingehen.",
+    "Ich betone trennbare und untrennbare Verben und Fremdwörter an der richtigen Stelle."
+  ],
+  "steps": [
+    {
+      "id": "s1",
+      "type": "story",
+      "title": "Zwei Uhr nachts",
+      "minutes": 3,
+      "text": "Mitte Juli. In Leipzig ist es heiß, und in der WG ist es so still wie sonst nur an Sonntagen. Prüfungsphase. Jonas lernt Klimazonen, Carla liest Bourdieu, und Anjali hat ihr Modell auf dem Küchentisch aufgebaut, weil es im Wohnheim zu warm ist.\n\nMeena sitzt seit sieben Stunden über ihrem Skript zur Lernpsychologie. Es ist zwei Uhr nachts, und fast jede Zeile ist inzwischen gelb markiert.\n\n„Du [[machst|nv-023]] schon wieder Überstunden“, sagt Anjali und zeichnet weiter. „Was steht denn da so Wichtiges?“\n\nMeena liest vor: „Wiederlesen und Markieren erzeugen lediglich eine Illusion des Könnens.“ Sie legt den Stift weg. „Hätte ich das bloß im April gelesen!“\n\n„Du hast es im April gelesen“, sagt Anjali. „Da war es auch schon gelb.“\n\nMeena muss [[einräumen|ws-v-012]], dass das stimmt. Sie hat sich auf Lernpsychologie [[spezialisiert|vp-045]] und macht selbst alles falsch: aufschieben, Nachtschichten, kein einziger Selbsttest. Ein echter [[Zwiespalt|ws-n-032]], findet sie. Als ob eine Zahnärztin jeden Abend mit Schokolade ins Bett ginge.\n\n„Ab morgen [[stelle|px-102]] ich auf einen richtigen Lernplan um“, sagt sie. „Für die ganze WG.“\n\n„[[Es sei denn|ws-k-021]], du schiebst es auf“, sagt Anjali.",
+      "prompt": "Was weißt du über gutes Lernen und machst es trotzdem anders? Sag es dir einmal laut auf Deutsch."
+    },
+    {
+      "id": "s2",
+      "type": "karten",
+      "title": "Wörter für die Lernpsychologie",
+      "minutes": 8,
+      "intro": "Diese Ausdrücke brauchst du gleich im Lesetext. Überleg bei jeder Karte zuerst selbst, dann tippe sie an. Genau dieses Abrufen ist übrigens das, worum es in dieser Lektion geht.",
+      "preview": ["c1-np-023", "ws-a-016", "c1-vp-028", "ws-v-025", "c1-ap-025", "px-055", "c1-nv-058", "ws-a-032"]
+    },
+    {
+      "id": "s3",
+      "type": "lesen",
+      "title": "Lernen mit Plan",
+      "minutes": 15,
+      "text": "psychologie",
+      "intro": "Am nächsten Morgen fasst Meena für die WG zusammen, was in ihrem gelben Skript eigentlich steht. Diesmal schreibt sie es aus dem Gedächtnis auf."
+    },
+    {
+      "id": "s4",
+      "type": "zuordnen",
+      "title": "Sieben Begriffe aus Meenas Skript",
+      "minutes": 3,
+      "lead": "Welche Erklärung gehört zu welchem Begriff?",
+      "pairs": [
+        ["die Vergessenskurve", "zeigt, wie schnell Gelerntes ohne Wiederholung verloren geht"],
+        ["verteiltes Lernen", "denselben Stoff in Abständen über mehrere Tage wiederholen"],
+        ["die Abrufübung", "sich selbst abfragen, statt den Text noch einmal zu lesen"],
+        ["die Illusion des Könnens", "das trügerische Gefühl, etwas zu beherrschen, nur weil es vertraut wirkt"],
+        ["der Auslöser", "Ort, Uhrzeit oder Handlung, die eine Gewohnheit in Gang setzt"],
+        ["die Prokrastination", "eine Aufgabe vor sich herschieben, obwohl man weiß, dass man sich damit schadet"],
+        ["die Nachtschicht", "bis zum Morgen am Schreibtisch sitzen und auf Schlaf verzichten"]
+      ]
+    },
+    {
+      "id": "s5",
+      "type": "hoeren",
+      "title": "Lernen ohne Nachtschicht",
+      "minutes": 8,
+      "intro": "Beim Frühstück läuft in der WG-Küche der Campus-Podcast. Der Moderator spricht mit einer Lernpsychologin über die Prüfungszeit. Achte auch darauf, wo die beiden den Konjunktiv II verwenden.",
+      "speakers": {
+        "M": { "name": "Moderator", "voice": "m" },
+        "L": { "name": "Katrin Lindner", "voice": "f" }
+      },
+      "transcript": [
+        { "speaker": "M", "text": "Herzlich willkommen bei „Kopfsache“, dem Campus-Podcast. Es ist Prüfungszeit, und die Bibliothek ist nachts voller als tagsüber. Bei mir ist die Lernpsychologin Katrin Lindner. Frau Lindner, Hand aufs Herz: Haben Sie als Studentin Nachtschichten gemacht?" },
+        { "speaker": "L", "text": "Na klar, und zwar reichlich. Ich habe so getan, als ob Schlaf Zeitverschwendung wäre. Hätte ich damals gewusst, was ich heute weiß, hätte ich mir einiges erspart." },
+        { "speaker": "M", "text": "Was wissen Sie denn heute?" },
+        { "speaker": "L", "text": "Dass das Gehirn nachts sozusagen aufräumt. Was man tagsüber gelernt hat, wird im Schlaf gefestigt. Wer durchmacht, liest also viel und behält wenig." },
+        { "speaker": "M", "text": "Aber mal ehrlich: Wenn die Prüfung übermorgen ist, hilft mir das auch nicht mehr." },
+        { "speaker": "L", "text": "Doch, ein bisschen schon. Hören Sie auf, alles noch einmal zu lesen. Klappen Sie das Skript zu und schreiben Sie auf, was Sie noch wissen. Das fühlt sich furchtbar an, ich weiß, aber genau dieses Suchen im Kopf bringt etwas." },
+        { "speaker": "M", "text": "Und das Markieren? Meine Skripte waren immer wunderschön bunt." },
+        { "speaker": "L", "text": "Meine auch! Das schadet nicht, nützt aber eben kaum. Man hat hinterher nur das Gefühl, fleißig gewesen zu sein." },
+        { "speaker": "M", "text": "Viele fangen ja gar nicht erst an. Was raten Sie Leuten, die alles vor sich herschieben?" },
+        { "speaker": "L", "text": "Machen Sie den Anfang lächerlich klein. Also nicht „heute lerne ich Statistik“, sondern „wenn ich meinen Kaffee ausgetrunken habe, löse ich eine einzige Aufgabe“. Meistens bleibt man dann sowieso dran." },
+        { "speaker": "M", "text": "Und wenn nicht?" },
+        { "speaker": "L", "text": "Dann haben Sie immerhin eine Aufgabe mehr gelöst als gestern. An Ihrer Stelle würde ich übrigens das Handy in ein anderes Zimmer bringen. Nicht umdrehen, nicht leise stellen, wegbringen." },
+        { "speaker": "M", "text": "Das war deutlich. Vielen Dank, Frau Lindner, und allen da draußen: Schlafen Sie gut!" }
+      ],
+      "items": [
+        { "question": "Wie hat Frau Lindner als Studentin gelernt?", "options": ["Sie hat oft nachts gelernt und Schlaf für Zeitverschwendung gehalten.", "Sie hat von Anfang an auf ausreichend Schlaf geachtet.", "Sie hat nur tagsüber in der Bibliothek gelernt."], "answer": 0, "explanation": "„Na klar, und zwar reichlich. Ich habe so getan, als ob Schlaf Zeitverschwendung wäre.“" },
+        { "question": "Was geschieht nach ihren Worten im Schlaf?", "options": ["Das Gehirn schaltet vollständig ab.", "Das am Tag Gelernte wird gefestigt.", "Man lernt im Schlaf neue Inhalte dazu."], "answer": 1, "explanation": "„Was man tagsüber gelernt hat, wird im Schlaf gefestigt.“" },
+        { "question": "Was empfiehlt sie, wenn die Prüfung schon übermorgen ist?", "options": ["Das ganze Skript noch einmal gründlich zu lesen.", "Die wichtigsten Stellen farbig zu markieren.", "Das Skript zu schließen und aus dem Gedächtnis aufzuschreiben, was man weiß."], "answer": 2, "explanation": "„Klappen Sie das Skript zu und schreiben Sie auf, was Sie noch wissen.“" },
+        { "question": "Frau Lindner hat ihre Skripte früher selbst bunt markiert.", "options": ["Richtig", "Falsch"], "answer": 0, "explanation": "Der Moderator sagt, seine Skripte seien immer bunt gewesen, und sie antwortet: „Meine auch!“" },
+        { "question": "Was rät sie Menschen, die alles vor sich herschieben?", "options": ["Sich für den ganzen Tag ein großes Ziel vorzunehmen.", "Mit einem sehr kleinen Schritt anzufangen, der an einen festen Moment geknüpft ist.", "Erst dann anzufangen, wenn sie wirklich Lust haben."], "answer": 1, "explanation": "„Machen Sie den Anfang lächerlich klein“: nach dem Kaffee eine einzige Aufgabe lösen." },
+        { "question": "Nach Frau Lindners Meinung genügt es, das Handy beim Lernen umzudrehen.", "options": ["Richtig", "Falsch"], "answer": 1, "explanation": "„Nicht umdrehen, nicht leise stellen, wegbringen.“ Das Handy soll in ein anderes Zimmer." }
+      ]
+    },
+    {
+      "id": "s6",
+      "type": "grammatik",
+      "title": "Konjunktiv II: Was wäre, wenn …?",
+      "minutes": 15,
+      "explanation": "Mit dem Konjunktiv II sprichst du über das, was nicht wirklich ist: über Bedingungen, die nicht erfüllt sind, über Wünsche, über verpasste Gelegenheiten und über Vergleiche, die nicht stimmen. Frau Lindner sagt im Podcast: „Hätte ich damals gewusst, was ich heute weiß, hätte ich mir einiges erspart.“ Sie hat es damals eben nicht gewusst.\n\nWichtig ist der Unterschied zwischen Gegenwart und Vergangenheit. Für die Gegenwart nimmst du meist würde + Infinitiv, bei haben, sein, den Modalverben und einigen häufigen Verben die eigene Form (hätte, wäre, könnte, müsste, wüsste, käme, ginge). Für die Vergangenheit gibt es nur eine einzige Form: hätte oder wäre + Partizip II.",
+      "rules": [
+        { "rule": "Irreale Bedingung in der Gegenwart: wenn + Konjunktiv II, im Hauptsatz ebenfalls Konjunktiv II", "example": "Wenn ich mehr Zeit hätte, würde ich jeden Tag zwanzig Karten wiederholen." },
+        { "rule": "Irreale Bedingung in der Vergangenheit: hätte oder wäre + Partizip II", "example": "Wenn ich früher angefangen hätte, wäre ich gestern um elf ins Bett gegangen." },
+        { "rule": "Vergangenheit mit Modalverb: hätte + Infinitiv + Modalverb im Infinitiv", "example": "Ich hätte mich selbst abfragen sollen. · Sie hätte früher anfangen können." },
+        { "rule": "Bedingungssatz ohne „wenn“: Das Verb steht auf Position 1.", "example": "Hätte ich das gewusst, hätte ich anders gelernt. · Wäre er früher aufgestanden, hätte er den Bus nicht verpasst." },
+        { "rule": "Irrealer Wunsch: Wenn … doch / nur / bloß + Konjunktiv II, oder mit dem Verb am Anfang", "example": "Wenn ich doch nur schlafen könnte! · Hätte ich bloß nicht alles gelb markiert!" },
+        { "rule": "Irrealer Vergleich: als ob / als wenn + Verb am Ende; nach bloßem „als“ folgt das Verb sofort", "example": "Carla tut so, als ob sie ausgeschlafen wäre. · Carla tut so, als wäre sie ausgeschlafen." },
+        { "rule": "Höflicher Ratschlag: An deiner / Ihrer Stelle würde ich …; Du solltest / könntest …", "example": "An deiner Stelle würde ich das Handy in ein anderes Zimmer bringen." }
+      ],
+      "table": {
+        "caption": "Gegenwart und Vergangenheit im Vergleich",
+        "head": ["Form", "Gegenwart", "Vergangenheit"],
+        "rows": [
+          ["Bedingung mit haben", "Wenn ich Zeit hätte, würde ich schlafen.", "Wenn ich Zeit gehabt hätte, hätte ich geschlafen."],
+          ["Bedingung mit sein", "Wenn sie hier wäre, käme sie mit.", "Wenn sie hier gewesen wäre, wäre sie mitgekommen."],
+          ["Modalverb", "Ich müsste mehr wiederholen.", "Ich hätte mehr wiederholen müssen."],
+          ["Wunsch", "Wenn ich doch nur wach wäre!", "Wäre ich bloß früher aufgestanden!"],
+          ["Vergleich", "Er tut so, als ob er alles wüsste.", "Er tut so, als ob er alles gelesen hätte."]
+        ]
+      },
+      "tip": "Sag nicht „wenn ich haben würde“ oder „wenn ich sein würde“, sondern „wenn ich hätte“ und „wenn ich wäre“. Und merk dir für die Vergangenheit: Ob Perfekt, Präteritum oder Plusquamperfekt, im Konjunktiv II wird daraus immer hätte / wäre + Partizip II.",
+      "lead": "Forme um oder ergänze. Über den meisten Lücken steht, was wirklich geschehen ist; du schreibst, was anders hätte sein können.",
+      "items": [
+        { "source": "Ich habe keine Zeit, deshalb wiederhole ich die Karten nicht.", "text": "Wenn ich Zeit {hätte}, {würde} ich die Karten wiederholen.", "explanation": "Irreale Bedingung in der Gegenwart: im wenn-Satz „hätte“ (nicht „haben würde“), im Hauptsatz würde + Infinitiv." },
+        { "source": "Meena hat zu spät angefangen, deshalb musste sie nachts lernen.", "text": "Wenn Meena früher angefangen {hätte}, {hätte} sie nicht nachts lernen {müssen}.", "explanation": "Vergangenheit: hätte + Partizip II. Mit Modalverb: hätte + Infinitiv + Modalverb im Infinitiv (hätte lernen müssen)." },
+        { "source": "Jonas ist spät ins Bett gegangen und war in der Prüfung müde.", "text": "Wenn Jonas früher ins Bett gegangen {wäre}, {wäre} er in der Prüfung nicht müde gewesen.", "explanation": "„gehen“ und „sein“ bilden das Perfekt mit sein, also im Konjunktiv II der Vergangenheit: wäre + Partizip II." },
+        { "source": "Es war ein Fehler, dass ich mich nicht selbst abgefragt habe.", "text": "Ich {hätte} mich selbst abfragen {sollen|müssen}.", "explanation": "Verpasste Gelegenheit: hätte + Infinitiv + sollen (oder müssen). Das Modalverb steht im Infinitiv, nicht als Partizip." },
+        { "source": "Leider habe ich das ganze Skript gelb markiert.", "text": "{Hätte} ich bloß nicht das ganze Skript gelb markiert!", "explanation": "Irrealer Wunsch in der Vergangenheit ohne „wenn“: Das Verb im Konjunktiv II steht am Anfang, dazu „bloß“, „nur“ oder „doch“." },
+        { "source": "Carla ist nicht ausgeschlafen, aber sie tut so.", "text": "Carla tut so, als ob sie ausgeschlafen {wäre}.", "explanation": "Irrealer Vergleich mit „als ob“: Das Verb steht am Ende und im Konjunktiv II." },
+        { "source": "Er hat das Buch nicht gelesen, aber er redet so.", "text": "Er redet, als {hätte} er das ganze Buch gelesen.", "explanation": "Nach bloßem „als“ folgt das konjugierte Verb sofort. Vergangenheit: hätte + Partizip II." },
+        { "source": "Wenn ich das gewusst hätte, hätte ich anders gelernt.", "text": "{Hätte} ich das gewusst, {hätte} ich anders gelernt.", "explanation": "Bedingungssatz ohne „wenn“: Das Verb rückt auf Position 1. Der Hauptsatz beginnt danach wie gewohnt mit dem Verb." },
+        { "text": "An deiner Stelle {würde} ich das Handy in ein anderes Zimmer bringen.", "choices": ["würde", "wäre", "hätte"], "explanation": "Ratschlag: An deiner Stelle würde ich + Infinitiv. „wäre“ und „hätte“ brauchen in dieser Bedeutung ein Partizip II, keinen Infinitiv." }
+      ]
+    },
+    {
+      "id": "s7",
+      "type": "alltag",
+      "title": "Dreimal „Hätte ich doch …“",
+      "minutes": 4,
+      "text": "Kurze Pause vom Bildschirm. Steh auf, hol dir ein Glas Wasser und denk dabei an deine letzte Woche. Sag laut drei Sätze über Dinge, die du gern anders gemacht hättest. Es dürfen ruhig Kleinigkeiten sein.",
+      "points": [
+        "Ein Satz mit haben: „Hätte ich doch am Montag einen Schirm mitgenommen!“",
+        "Ein Satz mit sein: „Wäre ich bloß früher ins Bett gegangen!“",
+        "Ein Satz mit Modalverb: „Ich hätte meine Mutter anrufen sollen.“",
+        "Wenn du heute Abend mit jemandem auf Deutsch sprichst: Frag einmal „Was würdest du an meiner Stelle tun?“ und hör genau zu, wie die Antwort gebaut ist."
+      ]
+    },
+    {
+      "id": "s8",
+      "type": "story",
+      "title": "Der Plan am Kühlschrank",
+      "minutes": 3,
+      "text": "Am nächsten Morgen hängt ein großes Blatt am Kühlschrank. „WG-Lernplan“ steht darüber, in vier Farben.\n\n„Von acht bis zwölf lernen wir in Blöcken von fünfundzwanzig Minuten“, erklärt Meena. „Abends fragen wir uns gegenseitig ab, und um elf ist Schluss. Schlaf ist [[ausschlaggebend für|c1-ap-025]] das Gedächtnis.“\n\nCarla verschränkt die Arme. „Ich habe einen [[Einwand gegen|c1-np-010]] deinen Plan. Genauer gesagt drei. Erstens lerne ich nachts am besten. Zweitens [[gilt|c1-vp-049b]], was im Labor herauskommt, noch lange nicht für mich. Und drittens bin ich mit dem Wort ‚Schluss‘ nicht [[einverstanden|ap-011]].“\n\n„Wenn du nachts wirklich am besten lernen würdest, hättest du gestern nicht um drei Uhr Nudeln gekocht“, sagt Jonas.\n\nMeena [[weicht|px-055]] dem Streit nicht aus. „Du musst nicht mitmachen. Aber an deiner Stelle würde ich es eine Woche lang ausprobieren. Als Experiment.“\n\n„Mit Kontrollgruppe?“, fragt Carla.\n\n„Wenn du nicht mitmachst, bist du die Kontrollgruppe.“\n\nCarla lacht und [[besteht|vp-015a]] nur noch auf einer Änderung: Kaffee gilt nicht als Pause, sondern als Grundrecht. Meena schreibt es in Grün dazu.\n\nAm Abend fragt Jonas sie Vokabeln ab. Auf Tamil.",
+      "prompt": "Wer hat recht, Meena oder Carla? Was würdest du an Carlas Stelle tun?"
+    },
+    {
+      "id": "s9",
+      "type": "aussprache",
+      "title": "ÜBERsetzen oder überSETZen?",
+      "minutes": 6,
+      "focus": "Wortakzent bei trennbaren und untrennbaren Verben und bei Fremdwörtern",
+      "explanation": "Im Tamil und im Malayalam ist der Wortakzent schwach und liegt meist am Wortanfang; die Bedeutung eines Wortes hängt nie von ihm ab. Im Deutschen ist das anders: Die betonte Silbe ist deutlich lauter, länger und höher, und manchmal entscheidet sie über die Bedeutung. Wer mit der Fähre ÜBERsetzt, fährt ans andere Ufer. Wer einen Text überSETZT, überträgt ihn in eine andere Sprache.\n\nDie Regel ist einfach: Bei trennbaren Verben ist das Präfix betont (ANfangen, AUFschieben), bei untrennbaren der Verbstamm (verGESsen, beHALten). Fremdwörter wie Psychologie, Motivation oder Experiment tragen den Akzent weit hinten. Und anders als im Englischen wird das p in „Ps-“ gesprochen: p und s direkt hintereinander.",
+      "tip": "Klopf bei der betonten Silbe mit der Hand auf den Tisch und zieh sie etwas in die Länge. Zur Probe bildest du einen Satz im Präsens: Wandert das Präfix ans Satzende (ich fange an), dann ist es betont. Für „Ps-“ schließt du kurz die Lippen und lässt sie direkt in das s hinein aufspringen.",
+      "items": [
+        { "text": "Wir setzen mit der Fähre über. – Wir übersetzen den Text.", "note": "ÜBERsetzen (ans andere Ufer fahren, trennbar) – überSETZen (in eine andere Sprache übertragen, untrennbar)" },
+        { "text": "Ich hole den Ball wieder. – Ich wiederhole die Vokabeln.", "note": "WIEderholen (zurückholen, trennbar) – wiederHOlen (noch einmal lernen, untrennbar)" },
+        { "text": "Sie schreibt den Aufsatz um. – Sie umschreibt das fehlende Wort.", "note": "UMschreiben (neu schreiben, trennbar) – umSCHREIben (mit anderen Worten sagen, untrennbar)" },
+        { "text": "Er stellt das Fahrrad unter. – Er unterstellt mir Faulheit.", "note": "UNterstellen (unter ein Dach stellen, trennbar) – unterSTELLen (etwas Schlechtes behaupten, untrennbar)" },
+        { "text": "anfangen, aufschieben – vergessen, behalten", "note": "trennbar: ANfangen, AUFschieben – untrennbar: verGESsen, beHALten" },
+        { "text": "die Psyche, die Psychologie, die Psychologin", "note": "PSYche, PsycholoGIE, PsychoLOgin; p und s werden beide gesprochen" },
+        { "text": "die Motivation, die Konzentration, das Experiment", "note": "MotivaTION, KonzentraTION, ExperiMENT: Der Akzent liegt auf der letzten Silbe." },
+        { "text": "Ich wiederhole die Vokabeln, bevor ich sie vergesse.", "note": "wiederHOle, VoKAbeln, verGESse" },
+        { "text": "Meena schiebt nichts mehr auf: Sie fängt heute an.", "note": "Das abgetrennte Präfix am Satzende ist betont: AUF, AN." },
+        { "text": "Wer übersetzt, setzt nicht über, und wer wiederholt, holt nichts wieder.", "note": "Zungenbrecher: überSETZT – setzt ÜBER; wiederHOLT – holt WIEder. Erst langsam, dann schneller." }
+      ]
+    },
+    {
+      "id": "s10",
+      "type": "sprachbausteine",
+      "title": "Warum wir aufschieben",
+      "minutes": 8,
+      "lead": "Meena hat für den Fachschaftsblog einen kurzen Text über das Aufschieben geschrieben. Wähle für jede Lücke das passende Wort.",
+      "text": "{1} näher die Prüfung rückt, desto verlockender wirkt plötzlich sogar das Putzen des Kühlschranks. Wer aufschiebt, ist deshalb noch lange nicht faul. Meist weicht er einer Aufgabe {2}, die Angst oder Langeweile auslöst. Kurzfristig fühlt sich das gut an, {3} wächst langfristig der Druck.\n\nFachleute gehen {4} aus, dass Vorwürfe wenig helfen. Wer sich nach einem verlorenen Tag beschimpft, bringt sich nur {5} Gefahr, am nächsten Tag noch mehr aufzuschieben. Hilfreicher ist es, freundlich mit sich selbst {6} und die Aufgabe in kleine Schritte zu zerlegen.\n\nAusschlaggebend {7} den Erfolg ist außerdem ein fester Auslöser: „Wenn ich gefrühstückt habe, setze ich mich für zwanzig Minuten an den Schreibtisch.“ Solche Vorsätze wirken, {8} sie konkret sind. Auch der Stress vor der Prüfung lässt sich so verringern, {9}, man verzichtet dafür auf Schlaf. Viele Studierende sagen nach der Prüfung: „{10} ich doch nur früher angefangen!“ Besser ist es, heute damit zu beginnen.",
+      "gaps": [
+        { "options": ["Je", "Umso", "Wie", "Als"], "answer": 0, "explanation": "je + Komparativ …, desto + Komparativ: Je näher die Prüfung rückt, desto verlockender …" },
+        { "options": ["ab", "aus", "weg", "um"], "answer": 1, "explanation": "ausweichen + Dativ = etwas vermeiden. „abweichen“ braucht „von“, die anderen Verben gibt es in dieser Bedeutung nicht." },
+        { "options": ["aber", "obwohl", "allerdings", "sondern"], "answer": 2, "explanation": "Nach der Lücke steht sofort das Verb (wächst), also braucht man ein Adverb auf Position 1: allerdings. Nach „aber“ und „sondern“ stünde das Verb nicht direkt, nach „obwohl“ am Satzende." },
+        { "options": ["darauf", "damit", "dafür", "davon"], "answer": 3, "explanation": "ausgehen von + Dat. = etwas annehmen. Vor einem dass-Satz: davon ausgehen, dass …" },
+        { "options": ["in", "zu", "an", "unter"], "answer": 0, "explanation": "Feste Verbindung: jemanden oder sich in Gefahr bringen." },
+        { "options": ["umgehen", "umzugehen", "zu umgehen", "umgegangen"], "answer": 1, "explanation": "„umgehen mit“ ist trennbar, deshalb steht „zu“ zwischen Präfix und Verb: umzugehen. „zu umgehen“ gehört zum untrennbaren Verb (etwas umgehen = vermeiden)." },
+        { "options": ["auf", "zu", "für", "über"], "answer": 2, "explanation": "ausschlaggebend für + Akk. = entscheidend für." },
+        { "options": ["sodass", "sofern", "obwohl", "damit"], "answer": 1, "explanation": "sofern = vorausgesetzt, dass. Die Vorsätze wirken nur unter dieser Bedingung. Die anderen Konjunktionen nennen eine Folge, einen Gegengrund oder ein Ziel." },
+        { "options": ["außer wenn", "falls nicht", "ohne dass", "es sei denn"], "answer": 3, "explanation": "Nach „es sei denn,“ folgt ein Hauptsatz (man verzichtet …). Nach den anderen drei müsste das Verb am Ende stehen." },
+        { "options": ["Würde", "Wäre", "Hätte", "Habe"], "answer": 2, "explanation": "Irrealer Wunsch in der Vergangenheit: „anfangen“ bildet das Perfekt mit haben, also „Hätte ich … angefangen!“" }
+      ]
+    },
+    {
+      "id": "s11",
+      "type": "satzbau",
+      "title": "Was wäre, wenn?",
+      "minutes": 5,
+      "lead": "Bau die Sätze zusammen. Achte darauf, wo „hätte“, „wäre“ und „würde“ stehen.",
+      "items": [
+        { "parts": ["Wenn Meena", "früher", "angefangen hätte,", "müsste", "sie", "jetzt", "nicht nachts", "lernen."], "explanation": "Im wenn-Satz steht das Verb am Ende (angefangen hätte). Der Hauptsatz beginnt mit dem Verb: müsste sie …" },
+        { "parts": ["Hätte", "ich", "mich bloß", "selbst", "abgefragt!"], "explanation": "Irrealer Wunsch ohne „wenn“: Das Verb im Konjunktiv II steht auf Position 1, das Partizip am Ende." },
+        { "parts": ["Carla", "tut so,", "als ob", "sie", "den Plan", "nie gesehen", "hätte."], "explanation": "Nach „als ob“ steht das konjugierte Verb am Satzende und im Konjunktiv II." },
+        { "parts": ["An deiner Stelle", "würde", "ich", "das Handy", "in ein anderes Zimmer", "bringen."], "explanation": "„An deiner Stelle“ steht auf Position 1, danach folgt das Verb „würde“, dann das Subjekt. Der Infinitiv steht am Ende." },
+        { "parts": ["Jonas", "hätte", "gestern", "früher", "ins Bett", "gehen", "sollen."], "explanation": "Vergangenheit mit Modalverb: hätte auf Position 2, am Ende Infinitiv + Modalverb im Infinitiv." },
+        { "parts": ["Meena ärgert sich,", "weil", "sie", "früher", "hätte", "anfangen", "können."], "also": [["Meena ärgert sich,", "weil", "sie", "hätte", "früher", "anfangen", "können."]], "explanation": "Besonderheit im Nebensatz: Bei zwei Infinitiven am Ende steht „hätte“ nicht ganz hinten, sondern vor den Infinitiven." }
+      ]
+    },
+    {
+      "id": "s12",
+      "type": "luecken",
+      "title": "Kurze Pausen, fester Plan",
+      "minutes": 6,
+      "lead": "In den ersten vier Sätzen fehlen Adjektivendungen, in den anderen Präpositionen. Achte bei den Endungen darauf, ob ein Artikelwort davorsteht.",
+      "items": [
+        { "text": "Nach einer lang{en} Nacht ohne ausreichend{en} Schlaf lässt die Konzentration schnell nach.", "explanation": "nach + Dativ, nach „einer“: -en. ohne + Akkusativ, maskulin ohne Artikel: -en (den Schlaf)." },
+        { "text": "Mit kurz{en} Pausen und fest{em} Plan lernt es sich deutlich leichter.", "explanation": "mit + Dativ ohne Artikel: Plural -en (den Pausen), maskulin -em (dem Plan)." },
+        { "text": "Trotz groß{er} Müdigkeit sitzt Meena um zwei Uhr nachts noch über ihrem gelb{en} Skript.", "explanation": "trotz + Genitiv, feminin ohne Artikel: -er. über + Dativ, nach „ihrem“: -en." },
+        { "text": "Regelmäßig{es} Wiederholen in wachsend{en} Abständen ist wirksamer als stundenlang{es} Lesen.", "explanation": "Nominativ neutrum ohne Artikel: -es (das Wiederholen, das Lesen). in + Dativ Plural ohne Artikel: -en." },
+        { "text": "Meena hat sich {auf} Lernpsychologie spezialisiert und kümmert sich jetzt {um} den Lernplan der WG.", "explanation": "sich spezialisieren auf + Akk.; sich kümmern um + Akk." },
+        { "text": "Carla ist {mit} dem Plan nicht einverstanden und besteht {auf} ihrem Kaffee.", "explanation": "einverstanden mit + Dat.; bestehen auf + Dat." },
+        { "text": "Die Empfehlungen stützen sich {auf} zahlreiche Experimente; {an} ihrer Wirksamkeit gibt es kaum Zweifel.", "explanation": "sich stützen auf + Akk.; der Zweifel an + Dat." },
+        { "text": "Jonas erkundigt sich {nach} dem Prüfungstermin und freut sich {über} die Eins, die er gestern bekommen hat.", "explanation": "sich erkundigen nach + Dat.; sich freuen über + Akk. bei etwas, das schon geschehen ist (auf + Akk. nur bei etwas Zukünftigem)." }
+      ]
+    },
+    {
+      "id": "s13",
+      "type": "sprechen",
+      "title": "Und wie lernst du eigentlich?",
+      "minutes": 6,
+      "task": "Carla dreht den Spieß um und fragt dich: „Und wie lernst du eigentlich Deutsch?“ Erzähl in etwa 90 Sekunden, wie du lernst, was du im Rückblick anders gemacht hättest und was du ändern würdest.",
+      "points": [
+        "Wie lernst du im Moment: wann, wo, womit?",
+        "Was hättest du früher anders machen sollen? Verwende mindestens zwei Sätze mit „hätte“ oder „wäre“ + Partizip II.",
+        "Was würdest du ändern, wenn du jeden Tag eine halbe Stunde mehr Zeit hättest?"
+      ],
+      "phrases": [
+        "Ehrlich gesagt bin ich lange davon ausgegangen, dass …",
+        "Ich muss einräumen, dass …",
+        "Im Rückblick hätte ich … sollen.",
+        "Wenn ich mehr Zeit hätte, würde ich …",
+        "Seit Kurzem habe ich auf … umgestellt.",
+        "An deiner Stelle würde ich …"
+      ],
+      "cards": ["vp-064", "ws-v-012", "px-102", "nv-014", "c1-nv-074"],
+      "seconds": 90
+    },
+    {
+      "id": "s14",
+      "type": "diktat",
+      "title": "Drei Sätze vom Kühlschrank",
+      "minutes": 5,
+      "lead": "Unter Meenas Lernplan stehen drei Sätze. Hör zu und schreib sie auf.",
+      "sentences": [
+        "Hätte ich früher angefangen, müsste ich jetzt nicht die ganze Nacht lernen.",
+        "Wer sich selbst abfragt, behält den Stoff länger als jemand, der ihn nur markiert.",
+        "Carla tut so, als ob sie nach vier Stunden Schlaf ausgeschlafen wäre."
+      ]
+    },
+    {
+      "id": "s15",
+      "type": "schreiben",
+      "title": "Lerntipps für Erstsemester",
+      "minutes": 25,
+      "kind": "Blogbeitrag für Studierende",
+      "task": "Frau Prof. Albrecht hat von Meenas WG-Lernplan gehört und bittet sie um einen kurzen Beitrag für den Fachschaftsblog: Lerntipps für die neuen Erstsemester. Schreib diesen Beitrag.",
+      "points": [
+        "Erzähl kurz, was du selbst falsch gemacht hast und was du im Rückblick anders gemacht hättest.",
+        "Gib zwei Empfehlungen und begründe sie.",
+        "Geh auf einen möglichen Einwand ein und formuliere einen höflichen Ratschlag."
+      ],
+      "cards": ["c1-vp-028", "px-102", "c1-nv-074", "c1-np-010", "ws-k-021"],
+      "words": 130,
+      "model": "Lernen ohne Nachtschicht\n\nLiebe Erstsemester,\n\nhätte mir im Oktober jemand gesagt, wie man richtig lernt, hätte ich mir viele Nächte in der Bibliothek erspart. Ich habe monatelang nur gelesen und markiert. Das fühlte sich fleißig an, aber in der Prüfung war vieles wieder weg.\n\nIm Sommer habe ich deshalb auf kurze tägliche Einheiten umgestellt. Meine Empfehlungen stützen sich auf Ergebnisse der Lernpsychologie: Verteilt den Stoff auf mehrere Tage und fragt euch selbst ab, statt alles noch einmal zu lesen. Wer erst am letzten Abend anfängt, geht ein unnötiges Risiko ein, denn ohne Schlaf behält man wenig.\n\nDer häufigste Einwand gegen solche Pläne lautet: „Ich lerne nur unter Druck.“ Das mag sein. Trotzdem würde ich an eurer Stelle eine Woche lang etwas anderes ausprobieren. Ihr werdet den Unterschied merken, es sei denn, ihr lasst das Handy auf dem Schreibtisch liegen.\n\nViel Erfolg!\nMeena"
+    },
+    {
+      "id": "s16",
+      "type": "alltag",
+      "title": "Dein Wenn-dann-Plan",
+      "minutes": 5,
+      "text": "Gewohnheiten brauchen einen Auslöser. Formuliere heute eine einzige Wenn-dann-Gewohnheit für dein Deutschlernen und knüpfe sie an etwas, das du ohnehin jeden Tag tust.",
+      "points": [
+        "Schreib den Satz auf einen Zettel und kleb ihn dorthin, wo der Auslöser ist: „Wenn ich morgens in die Straßenbahn einsteige, wiederhole ich zehn Karten.“",
+        "Mach den Anfang so klein, dass du ihn auch an einem schlechten Tag schaffst.",
+        "Erzähl einer Person auf Deutsch von deinem Plan. Wer es laut gesagt hat, hält sich eher daran.",
+        "Zieh nach einer Woche Bilanz, mit dem Konjunktiv II: „Wenn ich den Zettel nicht geschrieben hätte, hätte ich wohl nur an zwei Tagen gelernt.“"
+      ]
+    }
+  ]
+}

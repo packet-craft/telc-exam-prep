@@ -1,0 +1,277 @@
+{
+  "id": "mode",
+  "title": "Hochzeit um halb sechs",
+  "topic": "Maximalistische Mode in Indien: Kleidung und Schmuck",
+  "description": "Meenas Cousine heiratet in Madurai, und die WG feiert am Küchentisch mit: Seidensaris, Tempelschmuck und die Frage, warum Carla eigentlich immer Schwarz trägt.",
+  "color": "rose",
+  "grammar": "Adjektivdeklination im Detail",
+  "minutes": 121,
+  "goals": [
+    "Ich kann Kleidung und Schmuck mit mehreren Adjektiven genau beschreiben.",
+    "Ich kann Adjektive nach bestimmtem Artikel, nach „ein“ und ohne Artikel sicher deklinieren.",
+    "Ich kann in einem Forumsbeitrag erklären, was Kleidung über Anlass und Status sagt.",
+    "Ich spreche die Endungen -e, -en, -er und -em unbetont, aber deutlich hörbar."
+  ],
+  "steps": [
+    {
+      "id": "s1",
+      "type": "story",
+      "title": "Pink oder Pfauenblau?",
+      "minutes": 3,
+      "text": "Mitte Juni. In einer Woche heiratet Meenas Cousine Kavya in Madurai, und Meena sitzt in Leipzig über ihrer Hausarbeit. Der Flug wäre zu teuer gewesen, die Prüfungen sind zu nah. Sie muss auf die Reise [[verzichten|vp-038]], und das tut mehr weh, als sie zugibt.\n\nKavya hält sie immerhin [[auf dem Laufenden|nv-069]]. Heute schickt sie zwei Fotos: einen pinkfarbenen Seidensari mit breiter goldener Borte und einen pfauenblauen mit rotem Rand. „Für welchen soll ich mich [[entscheiden|vp-039]]? Der Empfang ist am Abend.“\n\nMeena hält das Handy in die Runde. Carla, wie immer ganz in Schwarz, tippt auf den blauen. „Der ist wenigstens etwas ruhiger.“\n\n„Ruhig?“ Anjali lacht. „Auf einer tamilischen Hochzeit will niemand ruhig aussehen. Nimm den pinkfarbenen, und dazu alles Gold, das die Familie hat.“\n\nJonas hat [[Bedenken|ws-n-037]]. „Ist das nicht ein bisschen viel?“\n\n„Viel ist der Sinn der Sache“, sagt Meena. [[Nichtsdestotrotz|ws-k-012]] gibt sie Carla im Stillen [[Recht|c1-nv-047]]: Der blaue ist wirklich schön.\n\nNächsten Samstag wird die Trauung übertragen, um halb sechs morgens deutscher Zeit. „Ich bin so [[gespannt auf|ap-029]] Kavyas Gesicht“, sagt Meena. „Wer steht mit mir auf?“",
+      "prompt": "Für welchen Sari würdest du stimmen, und warum? Sag es in zwei Sätzen laut auf Deutsch."
+    },
+    {
+      "id": "s2",
+      "type": "karten",
+      "title": "Wörter für Pracht und Zweifel",
+      "minutes": 8,
+      "intro": "Diese Ausdrücke begegnen dir gleich im Lesetext. Überleg bei jeder Karte zuerst selbst, was sie bedeutet, dann tippe sie an.",
+      "preview": ["ws-n-013", "c1-nv-002", "c1-nv-005", "c1-ap-007", "vp-061", "c1-ap-012", "nv-049", "c1-nv-007"]
+    },
+    {
+      "id": "s3",
+      "type": "lesen",
+      "title": "Mehr ist mehr",
+      "minutes": 15,
+      "text": "mode",
+      "intro": "Carla möchte verstehen, was sie am Samstag sehen wird. Meena schickt ihr einen Text über indische Festmode, den sie für ihren Sprachkurs gelesen hat."
+    },
+    {
+      "id": "s4",
+      "type": "zuordnen",
+      "title": "Was trägt wer?",
+      "minutes": 3,
+      "lead": "Acht Kleidungs- und Schmuckstücke, acht Beschreibungen. Was gehört zusammen?",
+      "pairs": [
+        ["Kanjivaram-Sari", "schwerer Seidensari aus Tamil Nadu mit breiten, golddurchwebten Borten"],
+        ["Kasavu-Sari", "cremeweißer Baumwollsari aus Kerala mit schmalem Goldrand"],
+        ["Lehenga", "bestickter langer Rock, zu dem ein Oberteil und ein Schal gehören"],
+        ["Sherwani", "langer, festlicher Herrenmantel mit Stehkragen"],
+        ["Jhumkas", "Ohrringe in der Form kleiner Glocken"],
+        ["Tempelschmuck", "Goldschmuck, dessen Motive an Götterfiguren erinnern"],
+        ["Thali", "Kette, die der Bräutigam der Braut bei der Trauung umbindet"],
+        ["Dirndl", "Trachtenkleid mit eng anliegendem Oberteil, weitem Rock und Schürze"]
+      ]
+    },
+    {
+      "id": "s5",
+      "type": "hoeren",
+      "title": "Meena dolmetscht",
+      "minutes": 8,
+      "intro": "Zwei Tage vor der Hochzeit ruft Kavya per Video an und zeigt, was sie tragen wird. Sie spricht Tamil. Jonas sitzt neugierig daneben, und Meena dolmetscht für ihn.",
+      "speakers": {
+        "M": { "name": "Meena", "voice": "f" },
+        "J": { "name": "Jonas", "voice": "m" }
+      },
+      "transcript": [
+        { "speaker": "M", "text": "Jonas, komm mal her! Kavya zeigt gerade ihren Hochzeitssari. Schau, der rote da." },
+        { "speaker": "J", "text": "Wow. Der glänzt ja richtig. Ist das am Rand etwa echtes Gold?" },
+        { "speaker": "M", "text": "Warte, ich frag sie kurz. Also, sie sagt: Das sind Silberfäden, die vergoldet wurden. Deshalb ist so ein Sari auch alles andere als leicht." },
+        { "speaker": "J", "text": "Wie schwer ist er denn?" },
+        { "speaker": "M", "text": "Gut ein Kilo, meint sie. Und dazu kommt ja noch der ganze Schmuck." },
+        { "speaker": "J", "text": "Apropos Schmuck: Frag sie doch mal, was da alles auf dem Tisch liegt." },
+        { "speaker": "M", "text": "Moment. Okay, also: Die lange Kette mit den Götterfiguren, das ist Tempelschmuck. Die hat schon unsere Großmutter bei ihrer Hochzeit getragen. Daneben liegen die Jhumkas, das sind die Ohrringe, die wie kleine Glocken aussehen. Und der goldene Gürtel hält den Sari an der Taille fest." },
+        { "speaker": "J", "text": "Ein goldener Gürtel. Na klar. Und das trägt sie alles gleichzeitig?" },
+        { "speaker": "M", "text": "Natürlich gleichzeitig! Kavya lacht übrigens gerade über dich. Sie sagt, eine Braut ohne Schmuck ist wie ein Weihnachtsbaum ohne Kugeln. Den Vergleich hat sie von mir." },
+        { "speaker": "J", "text": "Na gut, das überzeugt mich. Und die Gäste? Bei uns heißt es ja: bloß nicht in Weiß kommen, das ist der Braut vorbehalten." },
+        { "speaker": "M", "text": "Bei uns lässt man eher Schwarz weg, das gilt auf einer Hochzeit als unpassend. Ansonsten: je bunter, desto besser. Wer zu schlicht kommt, sieht aus, als hätte er sich keine Mühe gegeben." },
+        { "speaker": "J", "text": "Dann hätte Carla ja ein echtes Problem." },
+        { "speaker": "M", "text": "Das übersetze ich jetzt lieber nicht. Ach, und Kavya will wissen, ob du am Samstag wirklich um halb sechs aufstehst." },
+        { "speaker": "J", "text": "Sag ihr, für so einen Sari stehe ich notfalls auch um fünf auf." }
+      ],
+      "items": [
+        { "question": "Woraus besteht der glänzende Rand von Kavyas Sari?", "options": ["aus gelb gefärbter Seide", "aus vergoldeten Silberfäden", "aus aufgenähten Goldmünzen"], "answer": 1, "explanation": "„Das sind Silberfäden, die vergoldet wurden.“" },
+        { "question": "Was erfährt Jonas über die lange Kette mit den Götterfiguren?", "options": ["Schon die Großmutter hat sie bei ihrer Hochzeit getragen.", "Kavya hat sie sich für die Hochzeit geliehen.", "Sie wurde eigens für Kavya angefertigt."], "answer": 0, "explanation": "„Die hat schon unsere Großmutter bei ihrer Hochzeit getragen.“" },
+        { "question": "Wozu dient der goldene Gürtel?", "options": ["Er zeigt, dass die Braut verheiratet ist.", "Er ersetzt in Tamil Nadu den Ehering.", "Er hält den Sari an der Taille fest."], "answer": 2, "explanation": "„Und der goldene Gürtel hält den Sari an der Taille fest.“" },
+        { "question": "Kavya trägt die Schmuckstücke nacheinander, an jedem Festtag ein anderes.", "options": ["Richtig", "Falsch"], "answer": 1, "explanation": "Jonas fragt: „Und das trägt sie alles gleichzeitig?“ – Meena: „Natürlich gleichzeitig!“" },
+        { "question": "Welche Farbe sollten Gäste auf einer tamilischen Hochzeit laut Meena vermeiden?", "options": ["Rot", "Gold", "Schwarz"], "answer": 2, "explanation": "„Bei uns lässt man eher Schwarz weg, das gilt auf einer Hochzeit als unpassend.“" },
+        { "question": "Jonas ist bereit, am Samstag sehr früh aufzustehen.", "options": ["Richtig", "Falsch"], "answer": 0, "explanation": "„Sag ihr, für so einen Sari stehe ich notfalls auch um fünf auf.“" }
+      ]
+    },
+    {
+      "id": "s6",
+      "type": "grammatik",
+      "title": "Adjektivendungen im Detail",
+      "minutes": 15,
+      "explanation": "Wer Kleidung beschreibt, braucht viele Adjektive, und jedes steht vor dem Nomen mit einer Endung. Welche Endung richtig ist, hängt von drei Dingen ab: vom Genus des Nomens, vom Kasus und davon, was vor dem Adjektiv steht.\n\nDas Prinzip dahinter ist einfach: Der Kasus muss in der Nominalgruppe einmal deutlich zu sehen sein. Zeigt ihn schon der Artikel (dem, der, des), bekommt das Adjektiv nur -e oder -en. Fehlt der Artikel oder hat er keine Endung (ein, mein, kein), übernimmt das Adjektiv diese Aufgabe.",
+      "rules": [
+        { "rule": "Nach bestimmtem Artikel (auch dieser, jeder, welcher): -e im Nominativ Singular und im Akkusativ Singular feminin und neutrum, sonst immer -en", "example": "der rote Sari, die goldene Borte, das schwere Tuch · mit dem roten Sari, die goldenen Borten" },
+        { "rule": "Nach ein, kein, mein …: wie nach „der“, aber wo der Artikel keine Endung hat, zeigt das Adjektiv das Genus (-er, -es)", "example": "ein roter Sari, ein schweres Tuch, mein altes Kleid · aber: mit einem roten Sari, keine goldenen Borten" },
+        { "rule": "Ohne Artikel: Das Adjektiv trägt die Endung des bestimmten Artikels. Ausnahme: Genitiv maskulin und neutrum -en", "example": "aus schwerer Seide (der), mit schmalem Rand (dem), frischer Jasmin (der) · ein Ring reinen Goldes" },
+        { "rule": "Nach viele, einige, mehrere, wenige (Plural): wie ohne Artikel. Nach alle, beide, keine: immer -en. Nach manche ist beides möglich", "example": "viele bunte Saris, mit einigen alten Ketten · alle bunten Saris · manche junge / jungen Paare" },
+        { "rule": "Mehrere Adjektive hintereinander haben dieselbe Endung", "example": "ein schwerer roter Sari · mit breiter goldener Borte · die langen silbernen Ketten" },
+        { "rule": "Farbadjektive wie rosa, lila, orange, beige bleiben in der Standardsprache ohne Endung. Mit -farben lassen sie sich deklinieren", "example": "ein rosa Sari, mit einer lila Bluse · ein rosafarbener Sari, mit einer lilafarbenen Bluse" },
+        { "rule": "Stoffadjektive auf -en und -ern werden normal dekliniert. Herkunftsadjektive auf -er (von Ortsnamen) schreibt man groß, und sie bleiben unverändert", "example": "ein goldener Ring, eine seidene Bluse, mit silbernen Armreifen · die Kanchipuramer Seide, in einem Leipziger Laden" },
+        { "rule": "Nominalisierte Adjektive schreibt man groß und dekliniert sie wie Adjektive. Nach etwas, nichts, viel, wenig: -es (Dativ -em); nach alles: -e", "example": "die Schöne, ein Verwandter, die Verwandten · etwas Besonderes, nichts Schlichtes, mit etwas Goldenem · alles Gute" },
+        { "rule": "Adjektive auf -el und -er (nach au, eu) verlieren vor der Endung ihr e; „hoch“ wird zu „hoh-“", "example": "dunkel → ein dunkler Stoff · teuer → ein teurer Sari · hoch → ein hoher Preis" }
+      ],
+      "table": {
+        "caption": "Endungen im Überblick. In jeder Zelle: nach der/die/das · nach ein/kein/mein · ohne Artikel",
+        "head": ["Kasus", "maskulin", "neutrum", "feminin", "Plural"],
+        "rows": [
+          ["Nominativ", "-e · -er · -er", "-e · -es · -es", "-e · -e · -e", "-en · -en · -e"],
+          ["Akkusativ", "-en · -en · -en", "-e · -es · -es", "-e · -e · -e", "-en · -en · -e"],
+          ["Dativ", "-en · -en · -em", "-en · -en · -em", "-en · -en · -er", "-en · -en · -en"],
+          ["Genitiv", "-en · -en · -en", "-en · -en · -en", "-en · -en · -er", "-en · -en · -er"]
+        ]
+      },
+      "tip": "Probe für Adjektive ohne Artikel: Setz in Gedanken den bestimmten Artikel ein und nimm seinen letzten Buchstaben. „mit dem schmalen Rand“ → „mit schmalem Rand“; „aus der feinen Seide“ → „aus feiner Seide“.",
+      "lead": "Ergänze die Endungen. Achte darauf, was vor dem Adjektiv steht.",
+      "items": [
+        { "text": "Kavya trägt einen rot{en} Sari mit breit{en} golden{en} Borten.", "explanation": "Nach „einen“ im Akkusativ maskulin: -en. mit + Dativ Plural ohne Artikel: -en, und beide Adjektive haben dieselbe Endung." },
+        { "text": "Anjalis Sari ist ein schlicht{es} Stück aus fein{er} Baumwolle mit schmal{em} Goldrand.", "explanation": "Nach „ein“ im Nominativ neutrum: -es (das Stück). Ohne Artikel im Dativ: feminin -er (der Baumwolle), maskulin -em (dem Goldrand)." },
+        { "text": "Zu dem schwer{en} Schmuck gehören viele dünn{e} Armreifen und einige alt{e} Ketten.", "explanation": "Nach „dem“ im Dativ: -en. Nach „viele“ und „einige“ wie ohne Artikel, hier Nominativ Plural: -e." },
+        { "text": "Alle weiblich{en} Gäste tragen frisch{en} Jasmin im Haar.", "explanation": "Nach „alle“ immer -en. „Jasmin“ ist maskulin und steht ohne Artikel im Akkusativ: -en (den Jasmin)." },
+        { "text": "Kavyas Schwester trägt eine {lila} Bluse.", "choices": ["lila", "lilae", "lilane"], "explanation": "Farbadjektive wie lila, rosa und orange bleiben in der Standardsprache ohne Endung. „lilane“ hört man nur in der Umgangssprache." },
+        { "text": "Carla besitzt kein einzig{es} bunt{es} Kleid, aber mehrere schwarz{e} Pullover.", "explanation": "Nach „kein“ im Akkusativ neutrum: -es, bei beiden Adjektiven. Nach „mehrere“ wie ohne Artikel, Akkusativ Plural: -e." },
+        { "text": "Der Sari stammt aus einer klein{en} Kanchipuram{er} Weberei.", "explanation": "Nach „einer“ im Dativ feminin: -en. Herkunftsadjektive von Ortsnamen enden immer auf -er und werden nicht dekliniert." },
+        { "text": "Für die Hochzeit sucht Meena etwas Besonder{es}, aber nichts Teur{es}.", "explanation": "Nominalisierte Adjektive nach „etwas“ und „nichts“: großgeschrieben, Endung -es. „teuer“ verliert dabei sein e: Teures." },
+        { "text": "Der Wert alt{er} Schmuckstücke lässt sich kaum schätzen, denn sie sind aus rein{em} Gold.", "explanation": "Genitiv Plural ohne Artikel: -er (der Schmuckstücke). aus + Dativ neutrum ohne Artikel: -em (dem Gold)." }
+      ]
+    },
+    {
+      "id": "s7",
+      "type": "aussprache",
+      "title": "Goldener, goldenen, goldenem",
+      "minutes": 6,
+      "focus": "Unbetonte Endungen: -e, -en, -er, -em",
+      "explanation": "Im Tamil und im Malayalam werden Vokale auch am Wortende meist klar und voll gesprochen. Im Deutschen sind die Endungen -e, -en, -er und -em dagegen unbetont und stark abgeschwächt. Wer sie zu voll spricht („Sei-dee“, „gol-denn“), klingt fremd. Wer sie ganz verschluckt, verliert etwas Wichtiges, denn die Endung zeigt den Kasus: ein goldener Ring, einen goldenen Ring, mit goldenem Rand.\n\nDas Ziel ist also: kurz und ohne Druck, aber deutlich hörbar. Einen ähnlich kurzen, entspannten Laut kennst du aus deiner Muttersprache: das verkürzte u am Wortende im Tamil und den Halbvokal am Wortende im Malayalam.",
+      "tip": "-e: Der Mund ist fast geschlossen und ganz entspannt, der Laut ist kurz und dumpf, kein „ee“. -en: Nach d und t geht die Zunge direkt zum n, das e fällt fast weg („gold-n“). -er: kein r, sondern ein kurzes, schwaches a („Schneida“). -em: Am Ende schließen sich die Lippen, das m muss man hören.",
+      "items": [
+        { "text": "die Seide – die Farbe – die Borte", "note": "-e: kurz und dumpf, die Betonung liegt auf der ersten Silbe" },
+        { "text": "tragen – golden – seiden", "note": "-en: Das e wird fast verschluckt" },
+        { "text": "der Schneider – die Schneiderin", "note": "-er wie ein schwaches a; vor dem Vokal in „Schneiderin“ hört man das r wieder" },
+        { "text": "silbern – silberner – silbernen", "note": "erst schwaches a, dann die Endung" },
+        { "text": "ein goldener Ring – einen goldenen Ring – mit goldenem Rand", "note": "Nur die Endung zeigt den Kasus: -er, -en, -em" },
+        { "text": "schwerer Schmuck – schweren Schmuck – mit schwerem Schmuck", "note": "Nominativ, Akkusativ, Dativ" },
+        { "text": "eine schöne Kette – mit einer schönen Kette", "note": "-e und -en müssen sich unterscheiden" },
+        { "text": "Die Braut trägt einen roten Sari mit breiten goldenen Borten." },
+        { "text": "Ein Kasavu-Sari ist aus feiner weißer Baumwolle und hat einen schmalen goldenen Rand." },
+        { "text": "Schneiders Schere schneidet scharf, scharf schneidet Schneiders Schere.", "note": "Zungenbrecher: erst langsam, dann schneller" }
+      ]
+    },
+    {
+      "id": "s8",
+      "type": "story",
+      "title": "Jasmin auf dem Bildschirm",
+      "minutes": 3,
+      "text": "Samstag, kurz vor halb sechs. In der WG-Küche steht der Laptop zwischen vier Kaffeetassen. Meena trägt ihren dunkelgrünen Seidensari, den einzigen, der im Oktober in den Koffer gepasst hat. Anjali ist im Kasavu-Sari gekommen, cremeweiß mit schmalem Goldrand, und hat damit schon in der Straßenbahn [[Aufsehen erregt|c1-nv-079]]. Carla hat ihren schwarzen Pullover gegen einen dunkelblauen getauscht. „Bunter wird es bei mir nicht“, sagt sie.\n\nDann erscheint Kavya auf dem Bildschirm: roter Kanjivaram-Sari mit goldenen Borten, schwerer Tempelschmuck, Jasmin im Haar, die Hände voller Henna. Jonas pfeift leise.\n\n„Okay“, sagt Carla, „ihr habt mich von eurem Maximalismus [[überzeugt|vp-068]].“\n\nMeenas Mutter hält das Handy. Man sieht deshalb abwechselnd die Braut, die Saaldecke und einen Daumen, aber das [[nimmt|nv-049]] Meena gern in Kauf. Als der Bräutigam Kavya das Thali umbindet, werden Trommeln und Blasinstrumente so laut, dass Meenas Schluchzen darin [[untergeht|px-112]].\n\n„Sie wollte immer in Rot heiraten“, flüstert sie. „Jetzt ist ihr Wunsch [[in Erfüllung gegangen|c1-nv-013]].“\n\nJonas schiebt ihr die Taschentücher hin. An so viel Gold muss er sich erst [[gewöhnen|vp-047]]. Meenas Tränen dagegen versteht er sofort.",
+      "prompt": "Bei welchem Fest warst du zuletzt nur aus der Ferne dabei? Wie hat sich das angefühlt?"
+    },
+    {
+      "id": "s9",
+      "type": "sprachbausteine",
+      "title": "Flüstern und Singen",
+      "minutes": 8,
+      "lead": "Nach der Hochzeit schreibt Carla für ihr Soziologie-Seminar ein paar Gedanken über Kleidung in Deutschland auf. Wähle für jede Lücke das passende Wort.",
+      "text": "Wer aus Indien nach Deutschland kommt, wundert sich oft über die Farben auf der Straße: viel Schwarz, Grau und Dunkelblau. Im Alltag {1} man hier vor allem Wert auf praktische Kleidung, und wer sich sehr auffällig anzieht, {2} schnell Aufsehen. In dieser Zurückhaltung kommt ein Grundsatz {3} Ausdruck, der auch das deutsche Design geprägt hat: Die Form soll dem Zweck dienen.\n\n{4} wäre es falsch, die Deutschen für immun {5} Pracht zu halten. Ein Dirndl mit bestickter Schürze oder eine Trachtenjacke mit silbernen Knöpfen ist alles andere {6} schlicht. Solche Trachten, {7} lange als altmodisch galten, finden seit einigen Jahren auch bei jungen Leuten wieder Anklang, vor allem auf Volksfesten. Früher ließ sich {8} der Tracht sogar erkennen, aus welcher Gegend jemand stammte und ob eine Frau verheiratet war.\n\nKleidung sagt also überall etwas über Anlass und Status aus. Der Unterschied besteht {9}, wie laut sie es sagt: In Leipzig flüstert sie meist, {10} sie in Madurai singt.",
+      "gaps": [
+        { "options": ["stellt", "legt", "setzt", "nimmt"], "answer": 1, "explanation": "Feste Verbindung: Wert legen auf + Akk." },
+        { "options": ["erregt", "erhebt", "findet", "nimmt"], "answer": 0, "explanation": "Feste Verbindung: Aufsehen erregen. „erheben“ passt zu Anspruch, „finden“ zu Anklang." },
+        { "options": ["im", "am", "zum", "beim"], "answer": 2, "explanation": "Feste Verbindung: zum Ausdruck kommen." },
+        { "options": ["Folglich", "Demnach", "Somit", "Dennoch"], "answer": 3, "explanation": "Der Absatz widerspricht dem ersten: Gegensatz, also „dennoch“. Die anderen drei Wörter nennen eine Folge." },
+        { "options": ["gegen", "für", "von", "vor"], "answer": 0, "explanation": "immun gegen + Akk." },
+        { "options": ["wie", "als", "denn", "statt"], "answer": 1, "explanation": "Feste Wendung: alles andere als = überhaupt nicht." },
+        { "options": ["deren", "denen", "die", "der"], "answer": 2, "explanation": "Relativpronomen im Nominativ Plural: die Trachten, die … galten." },
+        { "options": ["an", "von", "aus", "bei"], "answer": 0, "explanation": "etwas an + Dat. erkennen: an der Tracht erkennen." },
+        { "options": ["daraus", "darauf", "daran", "darin"], "answer": 3, "explanation": "bestehen in + Dat. (= liegen in), als da-Wort vor dem Nebensatz: darin. „bestehen aus“ nennt Bestandteile, „bestehen auf“ heißt verlangen." },
+        { "options": ["sofern", "während", "indem", "damit"], "answer": 1, "explanation": "„während“ drückt hier einen Gegensatz aus: in Leipzig so, in Madurai anders." }
+      ]
+    },
+    {
+      "id": "s10",
+      "type": "diktat",
+      "title": "Drei Sätze aus dem Kleiderschrank",
+      "minutes": 5,
+      "lead": "Hör genau auf die Endungen der Adjektive: -e, -en, -er oder -em?",
+      "sentences": [
+        "Zu ihrem dunkelgrünen Sari trägt Meena goldene Ohrringe und silberne Armreifen.",
+        "Der cremeweiße Sari aus Kerala hebt sich durch seinen schmalen Goldrand von den bunten Stoffen ab.",
+        "Auf einer deutschen Hochzeit wäre so viel schwerer Schmuck etwas ganz Besonderes."
+      ]
+    },
+    {
+      "id": "s11",
+      "type": "luecken",
+      "title": "Rund um die Hochzeit",
+      "minutes": 6,
+      "lead": "Hier fehlen vor allem Präpositionen und Wörter aus deinen Karten, an einigen Stellen auch eine Adjektivendung.",
+      "items": [
+        { "text": "Meena ist gespannt {auf} die Hochzeit, obwohl sie {auf} die Reise nach Madurai verzichten muss.", "explanation": "gespannt auf + Akk.; verzichten auf + Akk." },
+        { "text": "Der Tempelschmuck orientiert sich {an} den Figuren alt{er} Tempel und ist charakteristisch {für} den Süden Indiens.", "explanation": "sich orientieren an + Dat.; charakteristisch für + Akk. Genitiv Plural ohne Artikel: -er." },
+        { "text": "Kavya hat sich {für} den roten Sari entschieden und auch ihre Mutter {von} ihrer Wahl überzeugt.", "explanation": "sich entscheiden für + Akk.; jemanden überzeugen von + Dat." },
+        { "text": "Die Kosten einer großen Feier belaufen sich schnell {auf} eine hoh{e} Summe, und manche Familien leiden lange {unter} den Schulden.", "explanation": "sich belaufen auf + Akk., nach „eine“ im Akkusativ feminin: -e. leiden unter + Dat." },
+        { "text": "Aus Rücksicht {auf} die Nachbarn dreht Meena den Ton leiser. {An} das frühe Aufstehen wird sie sich trotzdem nie gewöhnen.", "explanation": "Rücksicht auf + Akk.; sich gewöhnen an + Akk." },
+        { "text": "Immer mehr junge Paare {hinterfragen} den Brauch, Hunderte von Gästen einzuladen.", "choices": ["hinterfragen", "erlöschen", "untergehen", "vorliegen"], "explanation": "hinterfragen = kritisch prüfen. Die anderen drei Verben können kein Akkusativobjekt haben." },
+        { "text": "Ein schwarzes Kleid würde auf einer tamilischen Hochzeit Aufsehen {erregen}.", "choices": ["erregen", "erheben", "nehmen", "geben"], "explanation": "Aufsehen erregen = viele Leute sprechen darüber. Anspruch erheben, in Kauf nehmen und Recht geben sind andere feste Verbindungen." },
+        { "text": "Mit ihrem cremeweiß{en} Sari hebt sich Anjali deutlich {von} den bunt gekleidet{en} Gästen ab.", "explanation": "Nach „ihrem“ und nach „den“ im Dativ: -en. sich abheben von + Dat." }
+      ]
+    },
+    {
+      "id": "s12",
+      "type": "sprechen",
+      "title": "Ein Outfit in 90 Sekunden",
+      "minutes": 6,
+      "task": "Nach der Übertragung fragt Carla dich: „Und was hast du auf der letzten großen Feier getragen?“ Beschreib in etwa 90 Sekunden ein festliches Outfit so genau, dass man es zeichnen könnte.",
+      "points": [
+        "Was hast du getragen? Nenne Kleidungsstück, Stoff, Farbe und Muster, mit mindestens zwei Adjektiven vor jedem Nomen.",
+        "Welcher Schmuck und welche Schuhe gehörten dazu?",
+        "Was hat das Outfit über den Anlass gesagt, und wie hast du dich darin gefühlt?"
+      ],
+      "phrases": [
+        "Ich hatte einen langen, dunkelroten … an.",
+        "Dazu habe ich … getragen.",
+        "Der Stoff war aus reiner Seide / aus feiner Baumwolle.",
+        "Am Rand hatte er eine schmale goldene Borte.",
+        "Auf … wollte ich auf keinen Fall verzichten.",
+        "Für meinen Geschmack war das genau richtig / fast ein bisschen viel."
+      ],
+      "cards": ["c1-ap-007", "vp-039", "vp-038", "c1-nv-079", "c1-nv-005"],
+      "seconds": 90
+    },
+    {
+      "id": "s13",
+      "type": "satzbau",
+      "title": "Sätze anziehen",
+      "minutes": 5,
+      "lead": "Das Verb steht an Position 2, und die Angabe mit „mit“ oder „aus“ folgt dem Nomen, das sie beschreibt. Bau die Sätze zusammen.",
+      "items": [
+        { "parts": ["Die Braut", "trägt", "einen roten Seidensari", "mit breiten goldenen Borten."], "explanation": "Subjekt, Verb an Position 2, dann das Akkusativobjekt. Die Angabe „mit … Borten“ gehört zum Sari und steht direkt dahinter." },
+        { "parts": ["Zu Festen", "trägt", "man", "in Kerala", "einen cremeweißen Sari", "mit schmalem Goldrand."], "explanation": "Steht eine Angabe auf Position 1, folgt das Subjekt „man“ direkt nach dem Verb. Das Objekt mit seiner Ergänzung steht am Ende." },
+        { "parts": ["Carla", "besitzt", "kein einziges buntes Kleid,", "sondern", "nur", "schwarze Pullover."], "explanation": "Nach einer Verneinung leitet „sondern“ die Korrektur ein. Nach „kein“ im Akkusativ neutrum haben beide Adjektive -es." },
+        { "parts": ["Obwohl", "Kavyas Schmuck", "sehr schwer", "ist,", "trägt", "sie", "ihn", "den ganzen Tag."], "explanation": "Im Nebensatz steht das Verb am Ende. Der Hauptsatz beginnt danach mit dem Verb. Bei zwei Pronomen steht der Nominativ vor dem Akkusativ: sie ihn." },
+        { "parts": ["Für die Hochzeit", "hat", "Meena", "etwas Besonderes", "aus dem Koffer", "geholt."], "also": [["Für die Hochzeit", "hat", "Meena", "aus dem Koffer", "etwas Besonderes", "geholt."]], "explanation": "Perfekt: „hat“ an Position 2, das Partizip am Satzende. Die Richtungsangabe „aus dem Koffer“ steht meist direkt vor dem Partizip." }
+      ]
+    },
+    {
+      "id": "s14",
+      "type": "schreiben",
+      "title": "Was sagt Kleidung über uns?",
+      "minutes": 25,
+      "kind": "Forumsbeitrag mit eigener Stellungnahme",
+      "task": "Carla hat im Forum ihres Soziologie-Seminars eine Frage gestellt: „Mehr ist mehr oder weniger ist mehr: Was sagt Kleidung über uns?“ Sie bittet dich um einen Beitrag aus deiner Sicht. Schreib 120 bis 150 Wörter.",
+      "points": [
+        "Beschreib, was man in deiner Heimat zu einem großen Fest trägt und was damit gezeigt wird.",
+        "Vergleiche das mit dem, was du in Deutschland beobachtest.",
+        "Nimm Stellung: Wo siehst du Schattenseiten, und wie kleidest du dich selbst?"
+      ],
+      "cards": ["c1-ap-007", "c1-nv-005", "vp-038", "nv-049", "c1-nv-002"],
+      "words": 120,
+      "model": "Hallo zusammen,\n\nCarlas Frage beschäftigt mich seit der Hochzeit meiner Cousine. Charakteristisch für eine tamilische Hochzeit ist die Fülle: schwere Seidensaris in leuchtenden Farben, breite goldene Borten, Ketten in mehreren Lagen. Darin kommt Freude zum Ausdruck, aber auch der Wunsch zu zeigen, dass es der Familie gut geht.\n\nIn Deutschland erlebe ich das Gegenteil. Viele verzichten im Alltag bewusst auf Farbe und Schmuck, und selbst auf Festen bleibt die Kleidung zurückhaltend. Das wirkt auf mich manchmal kühl, hat aber einen Vorteil: Niemand muss viel Geld ausgeben, um dazuzugehören.\n\nGenau hier sehe ich die Schattenseite unserer Pracht. Manche Familien nehmen hohe Schulden in Kauf, nur damit die Feier groß genug aussieht. Diesen Druck sollte man in Frage stellen, nicht die Freude an schönen Stoffen. Mein eigener Stil liegt inzwischen irgendwo dazwischen: schwarzer Mantel, aber goldene Ohrringe.\n\nViele Grüße\nMeena"
+    },
+    {
+      "id": "s15",
+      "type": "alltag",
+      "title": "Endungen in der Straßenbahn",
+      "minutes": 5,
+      "text": "Kleidung siehst du überall, und jede Beschreibung braucht Adjektivendungen. Mach aus dem nächsten Weg durch die Stadt ein stilles Training.",
+      "points": [
+        "Beschreib in der Straßenbahn oder im Hörsaal drei Kleidungsstücke leise im Kopf, jeweils mit zwei Adjektiven: „ein langer grauer Mantel“, „eine kleine rote Tasche“.",
+        "Setz dieselben Dinge danach in den Dativ: „die Frau mit dem langen grauen Mantel“, „der Mann mit kleiner roter Tasche“.",
+        "Lies in einem Schaufenster oder Online-Shop zwei Produktbeschreibungen. Dort stehen Adjektive oft ohne Artikel: „Hemd aus reiner Baumwolle“, „Jacke mit warmem Futter“. Welcher Kasus ist es?",
+        "Sag morgen früh vor dem Spiegel laut, was du anziehst: „Heute trage ich einen dunkelblauen Pullover und meine alten weißen Schuhe.“"
+      ]
+    }
+  ]
+}

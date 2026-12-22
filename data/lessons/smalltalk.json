@@ -1,0 +1,303 @@
+{
+  "id": "smalltalk",
+  "title": "Das ist ja ein Wetter heute",
+  "topic": "Small Talk meistern",
+  "description": "Die WG feiert Einweihung, und Meena steht mit einem Glas in der Küche: Worüber redet man mit Fremden? Carla gibt ihr eine Schnellanleitung, die sie im Treppenhaus und an der Bushaltestelle ausprobiert.",
+  "color": "butter",
+  "grammar": "Modalpartikeln",
+  "minutes": 121,
+  "goals": [
+    "Ich kann ein Gespräch mit Fremden beginnen, am Laufen halten und freundlich beenden.",
+    "Ich kann mit Modalpartikeln wie „ja“, „doch“, „mal“ und „denn“ freundlicher und natürlicher klingen.",
+    "Ich weiß, welche Themen im deutschen Small Talk sicher und welche heikel sind.",
+    "Ich lasse die Stimme bei Ja/Nein-Fragen steigen und bei W-Fragen und Aussagen fallen."
+  ],
+  "steps": [
+    {
+      "id": "s1",
+      "type": "story",
+      "title": "Mit dem Glas am Kühlschrank",
+      "minutes": 3,
+      "text": "Ende Oktober. Die WG feiert Einweihung, und in der Wohnung stehen ungefähr vierzig Menschen, von denen Meena genau drei kennt. Weil im Flur kein Platz mehr ist, hat Carla die Party kurzerhand in die Küche [[verlegt|px-025]].\n\nDort steht Meena nun mit einem Glas Apfelschorle am Kühlschrank und [[denkt|vp-058]] darüber nach, worüber man mit Fremden eigentlich redet. In Madurai fragt man nach der Familie, dem Heimatort, dem Beruf der Eltern. Hier wirkt das wie ein Verhör.\n\n„Du stehst ja immer noch hier“, sagt Carla. „Pass auf, Schnellanleitung. Erstens: Sag etwas über das, was ihr beide gerade seht. Das Essen, die Musik, die Schlange vor dem Bad. Zweitens: Stell eine offene Frage. Drittens: Wenn es stockt, [[geh|px-104]] einfach zu einem anderen Thema über.“\n\n„Und wenn mir nichts einfällt?“\n\n„Dann [[bitte|vp-007]] jemanden um den Flaschenöffner. Das ist [[zumindest|ws-k-018]] ein Anfang.“\n\nMeena ist [[im Begriff|c1-nv-087]], hinter dem Kühlschrank zu verschwinden, da hält ihr ein Mann im Ringelpullover eine Flasche hin. „Sag mal, weißt du, wo hier der Öffner ist?“",
+      "prompt": "Mit welchem Satz würdest du auf einer Party jemanden ansprechen, den du nicht kennst? Sag ihn einmal laut auf Deutsch."
+    },
+    {
+      "id": "s2",
+      "type": "karten",
+      "title": "Wörter für das kleine Gespräch",
+      "minutes": 8,
+      "intro": "Diese Ausdrücke brauchst du gleich im Lesetext. Überleg bei jeder Karte zuerst selbst, dann tippe sie an.",
+      "preview": ["ws-n-027", "c1-vp-002", "ws-v-015", "px-044", "ws-v-005", "ws-n-044", "ws-n-002", "px-104"]
+    },
+    {
+      "id": "s3",
+      "type": "lesen",
+      "title": "Mehr als Wetter",
+      "minutes": 15,
+      "text": "smalltalk",
+      "intro": "Carla studiert Soziologie und hat für Meena einen kurzen Text herausgesucht: Was ist Small Talk in Deutschland eigentlich, und was ist er nicht?"
+    },
+    {
+      "id": "s4",
+      "type": "zuordnen",
+      "title": "Was will der Satz?",
+      "minutes": 3,
+      "lead": "Sieben Sätze aus dem Small Talk, sieben Absichten. Was gehört zusammen?",
+      "pairs": [
+        ["„Das ist ja ein Wetter heute!“", "über die gemeinsame Situation ins Gespräch kommen"],
+        ["„Und was machst du so, wenn du nicht studierst?“", "mit einer offenen Frage Interesse zeigen"],
+        ["„Ach, echt? Erzähl mal!“", "das Gegenüber zum Weiterreden ermuntern"],
+        ["„Apropos Essen: Kennst du den Imbiss an der Ecke?“", "zu einem anderen Thema übergehen"],
+        ["„Wie meinst du das genau?“", "nachfragen, weil etwas unklar geblieben ist"],
+        ["„Darüber möchte ich lieber nicht sprechen.“", "ein heikles Thema höflich abwehren"],
+        ["„Ich muss leider los, aber es war schön, mit dir zu reden.“", "das Gespräch freundlich beenden"]
+      ]
+    },
+    {
+      "id": "s5",
+      "type": "grammatik",
+      "title": "Modalpartikeln: kleine Wörter, große Wirkung",
+      "minutes": 15,
+      "explanation": "Wörter wie „ja“, „doch“, „mal“ oder „denn“ ändern nichts an der Information eines Satzes. Sie zeigen, wie die Sprecherin etwas meint: überrascht, freundlich, ungeduldig oder vorsichtig. Ohne sie ist gesprochenes Deutsch korrekt, klingt aber schnell kühl oder streng.\n\nModalpartikeln sind unbetont und stehen im Mittelfeld, also nach dem konjugierten Verb und meist auch nach den Pronomen. Auf Position 1 können sie nicht stehen. Jede Partikel passt nur zu bestimmten Satzarten: „denn“ gibt es nur in Fragen, „mal“ und „ruhig“ vor allem in Aufforderungen.",
+      "rules": [
+        { "rule": "ja (Aussage, Ausruf): Das wissen wir beide. Oder: Das überrascht mich.", "example": "Du wohnst ja gleich um die Ecke. · Das ist ja ein Zufall!" },
+        { "rule": "doch (Aussage): Erinnerung oder leiser Widerspruch. In Aufforderungen: freundliches Drängen.", "example": "Wir kennen uns doch aus dem Seminar. · Setz dich doch!" },
+        { "rule": "mal (Aufforderung, Bitte): macht den Satz locker und unverbindlich.", "example": "Sag mal, woher kennst du Carla? · Gibst du mir mal den Öffner?" },
+        { "rule": "denn (nur in Fragen): zeigt echtes Interesse und macht die Frage freundlicher.", "example": "Was studierst du denn? · Bist du denn schon lange in Leipzig?" },
+        { "rule": "eigentlich (in Fragen): beiläufig, oft mit einem neuen Thema.", "example": "Wohnst du eigentlich auch hier im Haus?" },
+        { "rule": "eben und halt (Aussage): Das ist so und lässt sich nicht ändern. „halt“ ist umgangssprachlicher.", "example": "Im Oktober regnet es eben. · So ist das halt." },
+        { "rule": "wohl (Aussage): Vermutung. Ich bin nicht ganz sicher.", "example": "Jonas steht wohl noch im Stau." },
+        { "rule": "schon (Aussage): Zuversicht oder Zustimmung mit einem „aber“.", "example": "Das wird schon klappen. · Das stimmt schon, aber …" },
+        { "rule": "ruhig (Aufforderung): Erlaubnis und Ermunterung. bloß (Aufforderung): dringende Warnung.", "example": "Nimm dir ruhig noch etwas. · Frag ihn bloß nicht nach seinem Gehalt!" }
+      ],
+      "table": {
+        "caption": "Welche Partikel in welchem Satz?",
+        "head": ["Partikel", "Satzart", "Wirkung"],
+        "rows": [
+          ["ja", "Aussage, Ausruf", "bekannt oder überraschend"],
+          ["doch", "Aussage, Aufforderung", "Erinnerung, freundliches Drängen"],
+          ["mal", "Aufforderung, Bitte", "locker, unverbindlich"],
+          ["denn", "Frage", "interessiert, freundlich"],
+          ["eigentlich", "Frage", "beiläufig, neues Thema"],
+          ["eben / halt", "Aussage", "nicht zu ändern"],
+          ["wohl", "Aussage", "Vermutung"],
+          ["schon", "Aussage", "Zuversicht, Zustimmung mit „aber“"],
+          ["ruhig", "Aufforderung", "Erlaubnis, Ermunterung"],
+          ["bloß", "Aufforderung", "Warnung"]
+        ]
+      },
+      "tip": "Mach die Weglassprobe: Ohne Partikel bleibt der Satz richtig, aber der Ton ändert sich. „Wie heißt du?“ klingt nach Formular, „Wie heißt du denn?“ nach Interesse. Mehrere Partikeln hintereinander sind normal: „Komm doch einfach mal vorbei!“",
+      "lead": "Welche Partikel passt? Lies den ganzen Satz, denn der Zusammenhang entscheidet.",
+      "items": [
+        { "text": "Was studierst du {denn}? Ich habe dich an der Uni noch nie gesehen.", "choices": ["denn", "ja", "halt"], "explanation": "W-Frage mit echtem Interesse: denn. „ja“ und „halt“ stehen nicht in Fragen." },
+        { "text": "Sag {mal}, kennst du hier außer Carla überhaupt jemanden?", "choices": ["mal", "ja", "wohl"], "explanation": "„Sag mal“ leitet locker eine Frage ein. „mal“ macht die Aufforderung unverbindlich." },
+        { "text": "Du bist {ja} ganz nass! Regnet es draußen so stark?", "choices": ["ja", "denn", "mal"], "explanation": "Ausruf des Staunens: ja. „denn“ steht nur in Fragen, „mal“ in Aufforderungen." },
+        { "text": "Wir haben uns {doch} schon im Seminar bei Frau Albrecht gesehen. Erinnerst du dich nicht?", "choices": ["doch", "denn", "ruhig"], "explanation": "Die Sprecherin erinnert an etwas, das der andere wissen müsste: doch." },
+        { "text": "Nimm dir {ruhig} noch ein Stück Kuchen, es ist genug für alle da.", "choices": ["ruhig", "denn", "wohl"], "explanation": "Erlaubnis und Ermunterung in einer Aufforderung: ruhig." },
+        { "text": "Sprich ihn {bloß} nicht auf sein Gehalt an, das Thema ist ihm sehr unangenehm!", "choices": ["bloß", "ruhig", "denn"], "explanation": "Dringende Warnung in einer verneinten Aufforderung: bloß nicht. „ruhig“ würde das Gegenteil ausdrücken." },
+        { "text": "Der Bus hat schon wieder Verspätung. Da kann man nichts machen, so ist das {eben|halt}.", "choices": ["eben", "denn", "ruhig"], "explanation": "Etwas lässt sich nicht ändern: eben (umgangssprachlich auch: halt)." },
+        { "text": "Jonas ist noch nicht da. Er steht {wohl} im Stau, sonst ist er immer pünktlich.", "choices": ["wohl", "denn", "mal"], "explanation": "Die Sprecherin vermutet nur, sie weiß es nicht: wohl." },
+        { "text": "Mach dir keine Sorgen, das Gespräch mit der Nachbarin wird {schon} klappen.", "choices": ["schon", "denn", "bloß"], "explanation": "Zuversicht, die den anderen beruhigen soll: Das wird schon klappen." }
+      ]
+    },
+    {
+      "id": "s6",
+      "type": "hoeren",
+      "title": "Drei Gespräche auf der Party",
+      "minutes": 8,
+      "intro": "Meena probiert Carlas Anleitung aus. Du hörst drei kurze Gespräche hintereinander: am Kühlschrank, am Buffet und im Flur. Achte darauf, welches gelingt, welches stockt und wie Meena das dritte beendet.",
+      "speakers": {
+        "A": { "name": "Ansage", "voice": "f" },
+        "M": { "name": "Meena", "voice": "f" },
+        "T": { "name": "Tobias", "voice": "m" },
+        "R": { "name": "Rike", "voice": "f" },
+        "B": { "name": "Bernd", "voice": "m" }
+      },
+      "transcript": [
+        { "speaker": "A", "text": "Erstes Gespräch. Am Kühlschrank." },
+        { "speaker": "T", "text": "Sag mal, weißt du, wo hier der Öffner ist?" },
+        { "speaker": "M", "text": "Ich glaube, in der Schublade da links. Warte mal … ja, hier." },
+        { "speaker": "T", "text": "Super, danke. Ich bin übrigens Tobias. Woher kennst du denn die Gastgeber?" },
+        { "speaker": "M", "text": "Ich wohne hier, seit drei Wochen. Ich bin Meena. Und du?" },
+        { "speaker": "T", "text": "Ach, dann bist du die Neue! Ich studiere mit Jonas zusammen, Geografie. Und, hast du dich schon eingelebt?" },
+        { "speaker": "M", "text": "So langsam, ja. Nur an das Wetter muss ich mich wohl noch gewöhnen." },
+        { "speaker": "T", "text": "Das glaube ich dir sofort. Und warte mal ab, bis es November wird." },
+        { "speaker": "A", "text": "Zweites Gespräch. Am Buffet." },
+        { "speaker": "M", "text": "Der Nudelsalat sieht ja lecker aus. Hast du den gemacht?" },
+        { "speaker": "R", "text": "Nee." },
+        { "speaker": "M", "text": "Ach so. Und studierst du auch hier in Leipzig?" },
+        { "speaker": "R", "text": "Ja." },
+        { "speaker": "M", "text": "Was denn, wenn ich fragen darf?" },
+        { "speaker": "R", "text": "Jura." },
+        { "speaker": "M", "text": "Oh. Das ist bestimmt viel Arbeit, oder?" },
+        { "speaker": "R", "text": "Geht so." },
+        { "speaker": "M", "text": "Na dann, ich hole mir mal was zu trinken." },
+        { "speaker": "A", "text": "Drittes Gespräch. Im Flur." },
+        { "speaker": "B", "text": "Und deshalb habe ich mir dann eben doch das teurere Rennrad gekauft, mit Carbonrahmen, das wiegt gerade mal sieben Kilo. Fährst du eigentlich auch Rad?" },
+        { "speaker": "M", "text": "Bisher nicht, aber ich ziehe es in Erwägung. Hier fährt ja wirklich jeder." },
+        { "speaker": "B", "text": "Unbedingt! Ich kann dir da gern mal ein paar Läden empfehlen. Also, es gibt einen in Plagwitz, der hat …" },
+        { "speaker": "M", "text": "Das ist total nett von dir, Bernd. Du, ich muss mal eben nach meiner Freundin schauen, die kennt hier noch niemanden. Aber schreib mir die Läden doch auf, ja?" },
+        { "speaker": "B", "text": "Klar, mache ich. Viel Spaß noch!" },
+        { "speaker": "M", "text": "Danke, dir auch. War schön, mit dir zu reden." }
+      ],
+      "items": [
+        { "question": "Wie kommen Meena und Tobias ins Gespräch?", "options": ["Er fragt sie nach dem Flaschenöffner.", "Carla stellt die beiden einander vor.", "Meena spricht ihn auf das Wetter an."], "answer": 0, "explanation": "„Sag mal, weißt du, wo hier der Öffner ist?“ Ein kleines Anliegen genügt als Einstieg." },
+        { "question": "Woher kennt Tobias die WG?", "options": ["Er wohnt im selben Haus.", "Er studiert zusammen mit Jonas.", "Er ist mit Meena im selben Seminar."], "answer": 1, "explanation": "„Ich studiere mit Jonas zusammen, Geografie.“" },
+        { "question": "Tobias meint, dass das Wetter im November angenehmer wird.", "options": ["Richtig", "Falsch"], "answer": 1, "explanation": "„Und warte mal ab, bis es November wird“ ist eine scherzhafte Warnung: Es wird noch ungemütlicher." },
+        { "question": "Warum kommt das zweite Gespräch nicht in Gang?", "options": ["Meena stellt zu persönliche Fragen.", "Rike muss sich um das Buffet kümmern.", "Rike antwortet nur mit einzelnen Wörtern und fragt nichts zurück."], "answer": 2, "explanation": "„Nee.“ – „Ja.“ – „Jura.“ – „Geht so.“ Rike gibt nichts zurück, woran Meena anknüpfen könnte." },
+        { "question": "Wie beendet Meena das Gespräch mit Bernd?", "options": ["Sie bedankt sich, nennt einen Grund und bittet ihn, ihr die Läden aufzuschreiben.", "Sie sagt ihm offen, dass Fahrräder sie nicht interessieren.", "Sie wechselt das Thema und spricht über ihr Studium."], "answer": 0, "explanation": "„Das ist total nett von dir … ich muss mal eben nach meiner Freundin schauen … Aber schreib mir die Läden doch auf, ja?“" },
+        { "question": "Meena schließt aus, dass sie in Leipzig Rad fahren wird.", "options": ["Richtig", "Falsch"], "answer": 1, "explanation": "„Bisher nicht, aber ich ziehe es in Erwägung.“ Sie hält es also für möglich." }
+      ]
+    },
+    {
+      "id": "s7",
+      "type": "aussprache",
+      "title": "Frage oder Aussage?",
+      "minutes": 6,
+      "focus": "Satzmelodie: Fragen, Rückfragen und freundlicher Ton",
+      "explanation": "Im Tamil und im Malayalam erkennt man eine Ja/Nein-Frage an einer Endung am Wort, zum Beispiel -ā im Tamil oder -ō im Malayalam. Im Deutschen gibt es so eine Endung nicht. „Du wohnst hier.“ und „Du wohnst hier?“ unterscheiden sich nur durch die Melodie: Bei der Aussage fällt die Stimme, bei der Frage steigt sie.\n\nAls Grundregel gilt: Aussagen und W-Fragen enden fallend, Ja/Nein-Fragen, Rückfragen und das angehängte „…, oder?“ enden steigend. Betont wird das, was neu und wichtig ist. Modalpartikeln wie „denn“, „ja“ oder „mal“ sind nie betont; man spricht sie leise und schnell. Wer jedes Wort gleich stark betont, klingt im Deutschen leicht ungeduldig oder streng.",
+      "tip": "Summ den Satz zuerst ohne Wörter und zeichne die Melodie mit der Hand in die Luft: nach unten für Aussagen und W-Fragen, nach oben für Ja/Nein-Fragen. Sprich danach den Satz und lass die Partikeln fast verschwinden. Ein Lächeln beim Sprechen hebt die Stimme von selbst ein wenig und macht den Ton freundlicher.",
+      "items": [
+        { "text": "Woher kommst du?", "note": "W-Frage: betont wird „kommst“, danach fällt die Stimme." },
+        { "text": "Kommst du aus Leipzig?", "note": "Ja/Nein-Frage: Die Stimme steigt auf „Leipzig“." },
+        { "text": "Du wohnst hier. – Du wohnst hier?", "note": "Dieselben Wörter: Als Aussage fällt die Stimme, als Rückfrage steigt sie auf „hier“." },
+        { "text": "Das ist ja ein Wetter heute, oder?", "note": "Die Stimme fällt bis „heute“ und steigt dann auf „oder“." },
+        { "text": "Was studierst du denn?", "note": "„denn“ bleibt leise und unbetont; betont wird „studierst“, am Ende fällt die Stimme." },
+        { "text": "Sag mal, kennst du Carla schon lange?", "note": "„Sag mal“ schnell und flach; am Ende steigt die Stimme auf „lange“." },
+        { "text": "Ach, echt? Aus Rostock?", "note": "Zwei Rückfragen: Beide Male steigt die Stimme deutlich." },
+        { "text": "Ich wohne seit drei Wochen hier.", "note": "Aussage: Betont wird das Neue, also „drei Wochen“. Am Ende fällt die Stimme." },
+        { "text": "Nimm dir doch ruhig noch etwas!", "note": "Freundliche Aufforderung: „doch ruhig“ bleibt unbetont, die Stimme fällt am Ende sanft." },
+        { "text": "Ich muss leider los, aber es war schön, mit dir zu reden.", "note": "Vor dem ersten Komma bleibt die Stimme oben, weil der Satz weitergeht. Erst auf „reden“ fällt sie." }
+      ]
+    },
+    {
+      "id": "s8",
+      "type": "story",
+      "title": "Zwei Gespräche, beide überlebt",
+      "minutes": 3,
+      "text": "Drei Tage später. Im Treppenhaus steht Frau Lehmann aus dem zweiten Stock und [[stellt|px-090]] gerade ihr Fahrrad im Hausflur unter.\n\nMeena holt Luft. Regel eins: die gemeinsame Situation. „Guten Morgen! Das ist ja ein Wetter heute, oder?“\n\nFrau Lehmann sieht auf. „Na, das können Sie wohl sagen. Und am Wochenende soll es noch schlimmer werden.“ Sie [[beklagt|vp-073]] sich über den Regen, über die Baustelle vor dem Haus und, sehr freundlich, über die Party. „Aber Sie haben ja vorher einen Zettel aufgehängt. Das fand ich [[angemessen|ws-a-001]].“\n\n„Beim nächsten Mal kommen Sie doch einfach mal vorbei“, sagt Meena.\n\nFrau Lehmann lacht. Sie werde es [[in Erwägung|c1-nv-001]] ziehen.\n\nAn der Bushaltestelle [[wartet|vp-003]] eine Studentin mit rotem Schal auf den Bus. Meena versucht es gleich noch einmal: „Entschuldigung, weißt du, ob der Bus schon weg ist?“ Zehn Minuten später kennt sie den besten Falafelladen der Südvorstadt und hat [[Einblick|c1-nv-070]] in das Leben einer Chemiestudentin aus Rostock gewonnen.\n\nAbends schreibt sie Anjali: „Zwei Gespräche mit Fremden. Beide überlebt.“ Anjali antwortet mit einer Zeichnung: Meena mit Regenschirm und Siegerpokal.",
+      "prompt": "Mit wem hast du zuletzt ein kurzes Gespräch auf Deutsch geführt, und wie hat es angefangen?"
+    },
+    {
+      "id": "s9",
+      "type": "luecken",
+      "title": "Kleine Gespräche, kleine Endungen",
+      "minutes": 6,
+      "lead": "In den ersten vier Sätzen fehlen Adjektivendungen, in den anderen Präpositionen. Achte auf Artikel, Kasus und Genus.",
+      "items": [
+        { "text": "Auf der Party steht Meena mit einem voll{en} Glas neben dem alt{en} Kühlschrank.", "explanation": "Nach „einem“ und „dem“ im Dativ haben Adjektive immer die Endung -en." },
+        { "text": "Carla gibt ihr einen kurz{en} Rat: Stell eine offen{e} Frage und zeig echt{es} Interesse.", "explanation": "Nach „einen“ (Akkusativ maskulin): -en. Nach „eine“ (Akkusativ feminin): -e. Ohne Artikel im Akkusativ neutrum: -es (das Interesse)." },
+        { "text": "Bei schlecht{em} Wetter ergibt sich an der Haltestelle leicht ein nett{es} Gespräch.", "explanation": "bei + Dativ, neutrum ohne Artikel: -em (dem Wetter). Nach „ein“ im Nominativ neutrum: -es." },
+        { "text": "Trotz anfänglich{er} Vorbehalte findet Meena Gefallen an kurz{en} Gesprächen mit fremd{en} Menschen.", "explanation": "trotz + Genitiv Plural ohne Artikel: -er. an + Dativ Plural und mit + Dativ Plural ohne Artikel: -en." },
+        { "text": "Meena interessiert sich {für} das Studium der Chemiestudentin und spricht {mit} ihr {über} das Leben in Rostock.", "explanation": "sich interessieren für + Akk.; sprechen mit + Dat. (Person) über + Akk. (Thema)." },
+        { "text": "Tobias bittet Meena {um} den Flaschenöffner, während im Flur fünf Gäste {auf} ein freies Bad warten.", "explanation": "bitten um + Akk.; warten auf + Akk." },
+        { "text": "Frau Lehmann beklagt sich {über} den Lärm, ist aber offen {für} eine Einladung zur nächsten Feier.", "explanation": "sich beklagen über + Akk.; offen für + Akk." },
+        { "text": "Carla warnt Meena {vor} heiklen Themen: {Nach} dem Gehalt fragt man Fremde besser nicht.", "explanation": "warnen vor + Dat.; fragen nach + Dat." }
+      ]
+    },
+    {
+      "id": "s10",
+      "type": "sprachbausteine",
+      "title": "Du oder Sie?",
+      "minutes": 8,
+      "lead": "Nach dem Gespräch mit Frau Lehmann will Meena es genau wissen. Jonas schickt ihr einen kurzen Text über die Anrede. Wähle für jede Lücke das passende Wort.",
+      "text": "Wer Deutsch lernt, steht früher oder später {1} der Frage: du oder Sie? Unter Studierenden ist die Sache einfach, {2} hier duzt man sich vom ersten Tag an. Schwieriger wird es im Treppenhaus oder im Büro. Ältere Nachbarn, Lehrende und Mitarbeiter von Behörden {3} in der Regel gesiezt, und zwar so lange, {4} die ältere oder ranghöhere Person das Du anbietet. Dieses Angebot abzulehnen gilt als unhöflich; man sollte es {5} mit einem Lächeln annehmen.\n\nIn vielen jungen Unternehmen hat sich das Du inzwischen durchgesetzt. {6} bleibt die Anrede eine Gratwanderung: Ein zu frühes Du kann respektlos wirken, {7} ein hartnäckiges Sie Distanz schafft. Im Zweifel ist es angemessen, mit „Sie“ zu beginnen und {8} zu achten, wie das Gegenüber reagiert. Wer unsicher ist, kann das Thema auch offen {9}: „Wollen wir uns nicht duzen?“ Auf diese Frage hat bisher kaum jemand {10} Nein geantwortet.",
+      "gaps": [
+        { "options": ["an", "vor", "bei", "auf"], "answer": 1, "explanation": "Feste Verbindung: vor einer Frage stehen (vor + Dativ)." },
+        { "options": ["denn", "weil", "deshalb", "obwohl"], "answer": 0, "explanation": "Das Verb steht an Position 2 (hier duzt man sich), also „denn“. Nach „weil“ und „obwohl“ stünde das Verb am Ende, nach „deshalb“ direkt hinter dem Konnektor." },
+        { "options": ["sind", "haben", "werden", "wird"], "answer": 2, "explanation": "Vorgangspassiv im Plural: werden + Partizip II (werden … gesiezt)." },
+        { "options": ["seit", "während", "bevor", "bis"], "answer": 3, "explanation": "„so lange, bis“ nennt den Endpunkt: Mit dem Angebot des Du endet das Siezen." },
+        { "options": ["trotzdem", "daher", "hingegen", "sonst"], "answer": 1, "explanation": "Folge: Ablehnen gilt als unhöflich, daher nimmt man das Angebot an." },
+        { "options": ["Dennoch", "Folglich", "Deswegen", "Somit"], "answer": 0, "explanation": "Gegensatz zum Satz davor: Das Du hat sich durchgesetzt, dennoch bleibt die Anrede schwierig. Die anderen drei drücken eine Folge aus." },
+        { "options": ["dagegen", "jedoch", "während", "sondern"], "answer": 2, "explanation": "Das Verb steht am Ende (schafft), also ein Nebensatz. „während“ drückt hier einen Gegensatz aus." },
+        { "options": ["daran", "dafür", "danach", "darauf"], "answer": 3, "explanation": "achten auf + Akk.; vor dem Nebensatz steht das da-Wort: darauf." },
+        { "options": ["absprechen", "ansprechen", "versprechen", "zusprechen"], "answer": 1, "explanation": "ein Thema ansprechen = über ein Thema zu reden beginnen." },
+        { "options": ["mit", "auf", "zu", "für"], "answer": 0, "explanation": "mit Ja oder mit Nein antworten (mit + Dativ)." }
+      ]
+    },
+    {
+      "id": "s11",
+      "type": "satzbau",
+      "title": "Wohin mit der Partikel?",
+      "minutes": 5,
+      "lead": "Modalpartikeln stehen im Mittelfeld: nach dem konjugierten Verb und nach den Pronomen, aber vor dem neuen, betonten Inhalt. Bau die Sätze zusammen.",
+      "items": [
+        { "parts": ["Sag mal,", "woher", "kennst", "du", "denn", "die Gastgeber?"], "explanation": "„denn“ steht in der Frage nach dem Verb und dem Pronomen „du“, vor dem betonten Objekt." },
+        { "parts": ["Das", "ist", "ja", "wirklich", "ein Zufall!"], "explanation": "Die Partikel „ja“ folgt direkt auf das Verb. Das neue, betonte Element steht am Ende." },
+        { "parts": ["Wohnst", "du", "eigentlich", "auch", "hier im Haus?"], "explanation": "Ja/Nein-Frage: Verb auf Position 1, dann das Pronomen, dann die Partikel „eigentlich“." },
+        { "parts": ["Komm", "doch", "mal", "bei uns", "vorbei!"], "also": [["Komm", "bei uns", "doch", "mal", "vorbei!"]], "explanation": "Mehrere Partikeln haben eine feste Reihenfolge: „doch“ steht vor „mal“. Das Präfix „vorbei“ schließt den Satz." },
+        { "parts": ["Nehmen", "Sie", "sich", "ruhig", "noch", "ein Stück Kuchen!"], "explanation": "Aufforderung in der Sie-Form: Verb, „Sie“, Reflexivpronomen, dann die Partikel „ruhig“." },
+        { "parts": ["Bei dem Regen", "bleibt", "man", "eben", "lieber", "zu Hause."], "explanation": "Steht eine Angabe auf Position 1, folgt das Subjekt nach dem Verb. Die Partikel „eben“ steht hinter dem Pronomen „man“." }
+      ]
+    },
+    {
+      "id": "s12",
+      "type": "sprechen",
+      "title": "Ein Gespräch, zwei Rollen",
+      "minutes": 6,
+      "task": "Du stehst an der Bushaltestelle neben einer Kommilitonin, die du nur vom Sehen kennst. Der Bus kommt in zwei Minuten. Führ das ganze Gespräch laut und spiel dabei beide Rollen: deine und ihre.",
+      "points": [
+        "Beginne mit einer Bemerkung zur Situation oder mit einer kleinen Bitte.",
+        "Halte das Gespräch mit mindestens zwei offenen Fragen am Laufen und geh einmal zu einem anderen Thema über.",
+        "Verwende in jeder Rolle mindestens zwei Modalpartikeln (ja, doch, mal, denn, eigentlich).",
+        "Beende das Gespräch freundlich, wenn der Bus kommt."
+      ],
+      "phrases": [
+        "Entschuldigung, weißt du, ob …?",
+        "Das ist ja ein Wetter heute, oder?",
+        "Sag mal, bist du nicht auch im Seminar bei …?",
+        "Und was machst du so, wenn du nicht in der Uni bist?",
+        "Ach, echt? Erzähl mal!",
+        "Das kenne ich. Bei mir war das ähnlich.",
+        "Apropos …: Kennst du eigentlich …?",
+        "Da kommt ja schon der Bus.",
+        "War schön, mit dir zu reden. Bis bald!",
+        "Wir sehen uns bestimmt im Seminar."
+      ],
+      "cards": ["vp-010", "vp-003", "px-104", "ap-013", "vp-018"],
+      "seconds": 120
+    },
+    {
+      "id": "s13",
+      "type": "diktat",
+      "title": "Drei Sätze von der Haltestelle",
+      "minutes": 5,
+      "lead": "Hör genau hin: Die kleinen unbetonten Wörter überhört man leicht.",
+      "sentences": [
+        "Sag mal, wohnst du eigentlich auch hier im Haus?",
+        "Das ist ja ein Wetter heute, da bleibt man wohl besser drinnen.",
+        "Ich muss leider los, aber komm doch am Samstag einfach mal vorbei."
+      ]
+    },
+    {
+      "id": "s14",
+      "type": "schreiben",
+      "title": "Tipps für Kavya",
+      "minutes": 25,
+      "kind": "Persönliche E-Mail in der Du-Form",
+      "task": "Meenas Schulfreundin Kavya kommt im nächsten Semester zum Studium nach Deutschland. Sie fragt, wie man dort mit Fremden ins Gespräch kommt. Schreib ihr an Meenas Stelle eine E-Mail mit deinen Tipps.",
+      "points": [
+        "Erzähl kurz, wie es dir am Anfang ging.",
+        "Erkläre, wie man ein Gespräch beginnt und am Laufen hält.",
+        "Nenne Themen, die sich eignen, und Themen, die man besser vermeidet.",
+        "Mach ihr zum Schluss Mut."
+      ],
+      "cards": ["px-044", "ws-a-001", "vp-073", "px-104", "ws-n-011"],
+      "words": 120,
+      "model": "Liebe Kavya,\n\ndu fragst, wie man hier mit Fremden ins Gespräch kommt. Am Anfang stand ich auf Partys auch nur stumm in der Küche, aber inzwischen kenne ich ein paar Tricks.\n\nFang mit etwas an, das ihr beide gerade erlebt: dem Wetter, dem Essen oder dem verspäteten Bus. Man darf sich hier sogar gemeinsam über den Regen beklagen, das verbindet sofort. Stell danach eine offene Frage, zum Beispiel: „Was machst du denn am Wochenende?“ Wenn das Gespräch stockt, geh einfach zu einem anderen Thema über.\n\nGehalt, Religion und Politik solltest du bei Fremden lieber nicht ansprechen. Auch die Frage, ob jemand verheiratet ist, gilt hier nicht als angemessen.\n\nUnd noch etwas: Viele Leute sagen sehr direkt, was sie denken. Das ist selten böse gemeint, also nimm es mit Gelassenheit.\n\nProbier es ruhig gleich am ersten Tag aus. Du schaffst das schon!\n\nLiebe Grüße\nMeena"
+    },
+    {
+      "id": "s15",
+      "type": "alltag",
+      "title": "Drei Sätze mit Fremden",
+      "minutes": 5,
+      "text": "Small Talk lernt man nur draußen. Nimm dir für diese Woche drei ganz kurze Gespräche vor: eines in der Bäckerei oder an der Kasse, eines an der Haltestelle und eines im Treppenhaus oder in der Mensa. Zwei Sätze genügen.",
+      "points": [
+        "Beginne jedes Mal mit der gemeinsamen Situation: „Das ist ja voll heute!“ oder „Das riecht ja gut hier.“",
+        "Bau in jedes Gespräch mindestens eine Modalpartikel ein und achte darauf, dass du sie nicht betonst.",
+        "Hör einen Tag lang bewusst hin, im Bus oder in der Mensa: Welche Partikeln hörst du am häufigsten? Notiere abends drei Sätze, die du aufgeschnappt hast.",
+        "Beende eines der Gespräche bewusst freundlich: „Schönen Tag noch!“ oder „Dann bis zum nächsten Mal!“"
+      ]
+    }
+  ]
+}

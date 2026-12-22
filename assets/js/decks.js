@@ -122,7 +122,7 @@
         var back = "<b>" + esc(card.back) + "</b>";
         if (card.example) back += "<br><br><i>" + esc(card.example) + "</i>";
         if (card.note) back += "<br><small>" + esc(card.note) + "</small>";
-        var tags = ["deutsch-c1", deck.id, card.type, card.level].join(" ");
+        var tags = ["deutsch-c1", deck.id, card.type, card.level].concat(card.lesson ? ["lektion-" + card.lesson] : []).join(" ");
         var front = esc(card.front) + (card.hint ? "<br><small>" + esc(card.hint) + "</small>" : "");
         lines.push([front, back, tags, "Deutsch C1::" + esc(deck.title)].join("\t"));
       });

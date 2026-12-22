@@ -2,12 +2,15 @@
      cards.html             deck list, settings, backup
      cards.html?deck=<id>   study one deck
      cards.html?deck=all    study every deck together
-   Needs common.js, fsrs.js and decks.js. */
+     cards.html?lesson=<id> study the cards of one lesson (they come from all decks)
+   New cards are introduced lesson by lesson: first those of the lesson opened last, then in lesson order.
+   Needs common.js, fsrs.js, decks.js and lessons.js. */
 (function () {
   "use strict";
   var el = App.el;
   var app = document.getElementById("app");
   var deckId = new URLSearchParams(location.search).get("deck");
+  var lessonId = new URLSearchParams(location.search).get("lesson");
 
   var RATINGS = [
     { grade: 1, name: "Nochmal", color: "rose" },
@@ -16,16 +19,22 @@
     { grade: 4, name: "Einfach", color: "sky" }
   ];
 
-  Decks.loadAll().then(function (decks) {
-    if (!deckId) return renderList(decks);
+  Promise.all([Decks.loadAll(), Lessons.loadAll()]).then(function (loaded) {
+    var decks = loaded[0], lessons = loaded[1];
+    if (lessonId) {
+      var lesson = lessons.filter(function (l) { return l.id === lessonId; })[0];
+      if (!lesson) throw new Error('Es gibt keine Lektion mit dem Namen „' + lessonId + '“.');
+      return study(decks, lessons, lesson);
+    }
+    if (!deckId) return renderList(decks, lessons);
     var chosen = deckId === "all" ? decks : decks.filter(function (d) { return d.id === deckId; });
     if (!chosen.length) throw new Error('Es gibt keinen Stapel mit dem Namen „' + deckId + '“.');
-    study(chosen);
+    study(chosen, lessons, null);
   }).catch(function (err) { App.showError(app, err); });
 
   // ---- Deck list -----------------------------------------------------------
 
-  function renderList(decks) {
+  function renderList(decks, lessons) {
     var now = Date.now(), prog = Decks.progress();
     var all = [].concat.apply([], decks.map(function (d) { return d.cards; }));
     var c = Decks.counts(all, prog, now);
@@ -44,6 +53,16 @@
       el("a", { class: "btn primary", href: "cards.html?deck=all" }, "Alle Stapel zusammen lernen"),
       el("a", { class: "btn", href: "eigene.html" }, "Eigene Karte hinzufügen"),
       el("a", { class: "btn quiet", href: "anki.html" }, "Anki & FSRS")));
+
+    app.appendChild(el("h2", null, "Karten nach Lektionen"));
+    app.appendChild(el("p", { class: "muted" }, "Jede Karte gehört zu einer Lektion. Neue Karten kommen Lektion für Lektion dazu; hier kannst du gezielt die Karten einer Lektion lernen."));
+    app.appendChild(el("ol", { class: "lesson-links" }, lessons.map(function (lesson) {
+      var own = all.filter(function (card) { return card.lesson === lesson.id; });
+      var lc = Decks.counts(own, prog, now);
+      return el("li", { class: "c-" + lesson.color }, el("a", { href: "cards.html?lesson=" + encodeURIComponent(lesson.id) },
+        el("b", null, lesson.number + ". " + lesson.title),
+        el("small", null, (lc.total - lc.fresh) + " von " + lc.total + " begonnen" + (lc.due + lc.learning ? " · " + (lc.due + lc.learning) + " zu wiederholen" : ""))));
+    })));
 
     app.appendChild(el("h2", null, "Dein Lernstand"));
     app.appendChild(el("div", { class: "stats" },
@@ -87,6 +106,7 @@
         if (Array.isArray(data.mycards)) Decks.saveMyCards(data.mycards);
         if (Array.isArray(data.texts)) App.save("texts", data.texts);
         if (data.reading && typeof data.reading === "object") App.save("reading", data.reading);
+        if (data.lessons && typeof data.lessons === "object") App.save("lessons", data.lessons);
         if (data.exercises) Object.keys(data.exercises).forEach(function (k) { App.save("ex:" + k, data.exercises[k]); });
         location.reload();
       }).catch(function () { status.textContent = "Diese Datei ist keine Sicherung von dieser Seite."; });
@@ -107,7 +127,7 @@
           App.download("deutsch-c1-backup.json", JSON.stringify({
             app: "deutsch-c1-trainer", exported: new Date().toISOString().slice(0, 10),
             settings: Decks.settings(), progress: Decks.progress(), exercises: exercises,
-            mycards: Decks.myCards(), texts: App.load("texts", []), reading: App.load("reading", {})
+            mycards: Decks.myCards(), texts: App.load("texts", []), reading: App.load("reading", {}), lessons: Lessons.state()
           }, null, 1), "application/json");
         } }, "Sicherung herunterladen"),
         el("button", { class: "btn", type: "button", onclick: function () { fileInput.click(); } }, "Sicherung einspielen"),
@@ -121,10 +141,15 @@
 
   // ---- Study session ---------------------------------------------------------
 
-  function study(decks) {
-    var single = decks.length === 1 ? decks[0] : null;
+  function study(decks, lessons, lesson) {
+    var single = decks.length === 1 && !lesson ? decks[0] : null;
     var cards = [].concat.apply([], decks.map(function (d) { return d.cards; }));
-    var filterKey = "filter:" + (single ? single.id : "all");
+    if (lesson) cards = cards.filter(function (c) { return c.lesson === lesson.id; });
+    var filterKey = "filter:" + (lesson ? "lesson" : single ? single.id : "all");
+    // New cards come lesson by lesson: the lesson opened last first, then in lesson order; own cards last.
+    var rank = {}, currentLesson = App.load("lesson-current", "");
+    lessons.forEach(function (l) { rank[l.id] = l.id === currentLesson ? 0 : l.number; });
+    function rankOf(card) { return rank[card.lesson] === undefined ? lessons.length + 1 : rank[card.lesson]; }
     var filter = App.load(filterKey, { type: "", level: "" });
     var prog = Decks.progress();
     var current = null;   // card on screen
@@ -146,7 +171,8 @@
 
     app.textContent = "";
     app.appendChild(el("div", { class: "study-head" },
-      el("h1", null, single ? single.title : "Alle Stapel"),
+      el("h1", null, lesson ? "Karten zu Lektion " + lesson.number + ": " + lesson.title : single ? single.title : "Alle Stapel"),
+      lesson ? el("a", { href: Lessons.href(lesson, Lessons.stateOf(lesson.id).current), class: "small" }, "Zurück zur Lektion") : null,
       el("a", { href: "cards.html", class: "small" }, "Alle Stapel und Einstellungen"),
       chips));
     app.appendChild(el("div", { class: "fields" },
@@ -181,10 +207,18 @@
       var notLast = function (c) { return c.id !== lastId; };
       var card = learning.filter(notLast)[0]
         || reviews.filter(notLast)[0]
-        || (fresh.length ? fresh[Math.floor(Math.random() * fresh.length)] : null)
+        || pickFresh(fresh)
         || learning[0] || reviews[0]
         || waiting.filter(notLast)[0] || waiting[0] || null;
       return { card: card, counts: { fresh: fresh.length, learning: learning.length + waiting.length, due: reviews.length } };
+    }
+
+    /** A random card from the earliest lesson that still has new cards. */
+    function pickFresh(fresh) {
+      if (!fresh.length) return null;
+      var best = Math.min.apply(null, fresh.map(rankOf));
+      var group = fresh.filter(function (c) { return rankOf(c) === best; });
+      return group[Math.floor(Math.random() * group.length)];
     }
 
     function nextCard() {
@@ -205,7 +239,8 @@
         "aria-label": "Antwort zeigen", onclick: reveal },
         el("div", { class: "chips" },
           el("span", { class: "chip tinted" }, deck.types[card.type] || card.type),
-          el("span", { class: "chip tinted" }, card.level)),
+          el("span", { class: "chip tinted" }, card.level),
+          lessonOf(card) ? el("span", { class: "chip tinted" }, "Lektion " + lessonOf(card).number) : null),
         el("div", { class: "word" + (card.front.length > 45 ? " long" : ""), lang: "de" }, card.front),
         card.hint && el("div", { class: "cue" }, card.hint));
       var box = el("div", { class: "flashcard" }, front);
@@ -216,6 +251,8 @@
       stage.appendChild(el("p", { class: "hint" }, el("kbd", null, "Leertaste"), " zeigt die Antwort · ",
         el("kbd", null, "1"), "–", el("kbd", null, "4"), " bewerten"));
     }
+
+    function lessonOf(card) { return lessons.filter(function (l) { return l.id === card.lesson; })[0]; }
 
     function reveal() {
       if (!current || revealed) return;
@@ -273,7 +310,8 @@
           upcoming ? el("span", { class: "chip" }, "Nächste Wiederholung in: " + FSRS.label(upcoming, now)) : null),
         el("div", { class: "btn-row" },
           el("a", { class: "btn", href: "cards.html" }, "Andere Stapel"),
-          el("a", { class: "btn primary", href: "exercises.html" }, "Eine Übung machen"))));
+          lesson ? el("a", { class: "btn primary", href: Lessons.href(lesson, Lessons.stateOf(lesson.id).current) }, "Zurück zur Lektion")
+            : el("a", { class: "btn primary", href: "index.html" }, "Zum Lernpfad"))));
     }
 
     function speak(text) {

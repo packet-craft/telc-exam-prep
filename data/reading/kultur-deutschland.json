@@ -1,0 +1,126 @@
+{
+  "id": "kultur-deutschland",
+  "title": "Mehr als Pünktlichkeit: Alltagskultur in Deutschland",
+  "description": "Sonntagsruhe, Pfand, Vereine und Feierabend: was hinter den Klischees über den deutschen Alltag steckt.",
+  "color": "mint",
+  "minutes": 12,
+  "text": "Pünktlich, ordentlich, humorlos: Kaum ein Land ist so stark [[mit Klischees behaftet|c1-ap-005]] wie Deutschland. Wer neu ankommt, ist [[folglich|ws-k-005]] oft [[voreingenommen gegenüber|c1-ap-023]] dem Alltag, der ihn erwartet. Manches Klischee [[trifft|px-073]] durchaus auf viele Situationen zu, anderes erweist sich als Legende. Es lohnt sich deshalb, genauer hinzusehen.\n\nPünktlichkeit bedeutet weniger Strenge als Verbindlichkeit. Wer sich verabredet, möchte [[sich darauf verlassen|vp-013]] können, dass die Verabredung gilt; wer sich verspätet, schreibt kurz eine Nachricht. Ähnliches gilt für Regeln. An die Sonntagsruhe und an die Ruhezeiten im Mietshaus [[hält sich|vp-031]] die Mehrheit, auch wenn sich Neuankömmlinge zunächst [[über geschlossene Läden wundern|vp-074]]. Der Gedanke dahinter: Jeder soll [[sich|vp-059]] einmal in der Woche vom Alltag erholen können. Wer am Sonntag bohrt, muss damit rechnen, dass sich die Nachbarn [[bei der Hausverwaltung über den Lärm beschweren|vp-005]].\n\nAuch die Mülltrennung wird ernst genommen. In vielen Hausgemeinschaften ist genau geregelt, wer [[für die Tonnen zuständig|ap-001]] ist. Auf Einwegflaschen und Dosen wird ein Pfand von 25 Cent erhoben. Das System [[begünstigt|ws-v-006]] die Rückgabe: Deutschland [[verzeichnet|ws-v-029]] bei Pfandflaschen sehr hohe Rücklaufquoten. Ebenso [[ausgeprägt|ws-a-003]] ist das Vereinsleben. Im Sportverein, im Chor oder im Kleingarten kommt man leichter ins Gespräch als im Treppenhaus; für Zugezogene ist ein Verein daher ein [[naheliegender|ws-a-014]] Weg, Anschluss zu finden.\n\nDeutlich getrennt werden Arbeit und Privatleben. Nach Feierabend sind viele Beschäftigte nicht mehr erreichbar, und manche [[beharren|c1-vp-042]] geradezu auf dieser Grenze. Hinzu kommt eine Direktheit, die zunächst verletzen kann: Kritik wird offen ausgesprochen, und man [[diskutiert|vp-019]] ausdauernd über Sachfragen. Wer [[daraus den Schluss zieht|c1-nv-039]], sein Gegenüber sei unhöflich, [[unterstellt|px-091]] ihm jedoch eine Absicht, die es meist nicht gibt. Offenheit gilt vielen als Zeichen von Respekt.\n\nAllerdings darf man die regionalen Unterschiede nicht [[außer Acht lassen|c1-nv-003]]. Zwischen Hamburg und München, zwischen Großstadt und Dorf liegen manchmal Welten. Zudem wandelt sich vieles: Das Homeoffice verwischt die Grenze zwischen Arbeit und Freizeit, und über die Ladenöffnung am Sonntag wird immer wieder gestritten. [[In Bezug auf|c1-np-008b]] „die deutsche Kultur“ sollte man also [[vorsichtig mit|ap-026]] Verallgemeinerungen sein. Die eine deutsche Kultur gibt es [[ohnehin|ws-k-019]] nicht. Wer eine Weile hier lebt, [[gelangt|c1-nv-056]] meist zu der Überzeugung, dass der Alltag in einem [[Spannungsfeld|ws-n-045]] zwischen festen Regeln und persönlichen Freiräumen stattfindet.",
+  "comprehension": [
+    {
+      "id": "kultur-deutschland-l1",
+      "question": "Was bedeutet Pünktlichkeit dem Text zufolge vor allem?",
+      "options": [
+        "Dass man zu jedem Termin möglichst früh erscheint.",
+        "Dass man sich auf eine Verabredung verlassen kann.",
+        "Dass eine Verspätung nicht entschuldigt werden kann."
+      ],
+      "answer": 1,
+      "explanation": "„Pünktlichkeit bedeutet weniger Strenge als Verbindlichkeit. Wer sich verabredet, möchte sich darauf verlassen können, dass die Verabredung gilt.“"
+    },
+    {
+      "id": "kultur-deutschland-l2",
+      "question": "Welcher Gedanke steht hinter der Sonntagsruhe?",
+      "options": [
+        "Alle sollen sich einmal in der Woche erholen können.",
+        "Die Geschäfte sollen an einem Tag Kosten sparen.",
+        "Die Mieter sollen einen Tag für Reparaturen haben."
+      ],
+      "answer": 0,
+      "explanation": "„Der Gedanke dahinter: Jeder soll sich einmal in der Woche vom Alltag erholen können.“ Wer am Sonntag bohrt, muss dagegen mit Beschwerden rechnen."
+    },
+    {
+      "id": "kultur-deutschland-l3",
+      "question": "Was erfährt man über Vereine?",
+      "options": [
+        "Sie verlieren seit Jahren stark an Bedeutung.",
+        "Sie stehen nur Menschen offen, die schon lange im Ort wohnen.",
+        "Sie machen es Zugezogenen leichter, Kontakte zu knüpfen."
+      ],
+      "answer": 2,
+      "explanation": "„Für Zugezogene ist ein Verein daher ein naheliegender Weg, Anschluss zu finden.“ Das Vereinsleben wird als „ausgeprägt“ beschrieben."
+    },
+    {
+      "id": "kultur-deutschland-l4",
+      "question": "Wie beurteilt der Text die Direktheit im Gespräch?",
+      "options": [
+        "Sie ist ein Zeichen dafür, dass Höflichkeit unwichtig geworden ist.",
+        "Sie ist meist nicht unhöflich gemeint und gilt vielen als respektvoll.",
+        "Sie zeigt sich fast ausschließlich im Berufsleben."
+      ],
+      "answer": 1,
+      "explanation": "Wer Unhöflichkeit vermutet, „unterstellt ihm jedoch eine Absicht, die es meist nicht gibt. Offenheit gilt vielen als Zeichen von Respekt.“"
+    },
+    {
+      "id": "kultur-deutschland-l5",
+      "question": "Wovor warnt der letzte Absatz?",
+      "options": [
+        "Vor dem Homeoffice, das die Sonntagsruhe gefährdet.",
+        "Vor den großen Städten, in denen keine Regeln mehr gelten.",
+        "Vor Verallgemeinerungen, weil sich Regionen unterscheiden und vieles im Wandel ist."
+      ],
+      "answer": 2,
+      "explanation": "Man darf „die regionalen Unterschiede nicht außer Acht lassen“, „zudem wandelt sich vieles“; deshalb sollte man „vorsichtig mit Verallgemeinerungen sein“."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "kultur-deutschland-g1",
+      "text": "An einem ruhig{en} Sonntag bleiben klein{e} Läden geschlossen, und in dem still{en} Haus hört man jedes Geräusch.",
+      "explanation": "Nach „einem“ (Dativ maskulin): -en. Ohne Artikel im Nominativ Plural: -e. Nach „dem“ (Dativ neutrum): -en."
+    },
+    {
+      "id": "kultur-deutschland-g2",
+      "source": "Man sagt, dass die Deutschen besonders direkt sind.",
+      "text": "Die Deutschen {sollen} besonders direkt {sein}.",
+      "explanation": "„sollen“ in subjektiver Bedeutung gibt wieder, was andere sagen: sollen + Infinitiv."
+    },
+    {
+      "id": "kultur-deutschland-g3",
+      "text": "Die meisten Mieter halten sich {an} die Ruhezeiten. Über Lärm beschweren sich die Nachbarn {bei} der Hausverwaltung.",
+      "explanation": "sich halten an + Akk.; sich beschweren bei + Dat. (Person oder Stelle) über + Akk. (Anlass)."
+    },
+    {
+      "id": "kultur-deutschland-g4",
+      "source": "Vermutlich hat der neue Nachbar die Hausordnung noch nicht gelesen.",
+      "text": "Der neue Nachbar {dürfte} die Hausordnung noch nicht gelesen {haben}.",
+      "explanation": "„dürfte“ drückt eine Vermutung aus (= vermutlich, wahrscheinlich). Vergangenheit: Modalverb + Partizip II + haben."
+    },
+    {
+      "id": "kultur-deutschland-g5",
+      "text": "Das Pfand, {das} auf Einwegflaschen erhoben wird, beträgt 25 Cent.",
+      "explanation": "Relativpronomen im Nominativ neutrum: das Pfand, das … erhoben wird."
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "kultur-deutschland-w1",
+      "text": "Auf meine Schwester kann ich mich in jeder Lage {verlassen}.",
+      "choices": ["verlassen", "wundern", "beschweren", "erholen"],
+      "explanation": "sich verlassen auf + Akk. = sicher sein, dass jemand hilft oder etwas klappt."
+    },
+    {
+      "id": "kultur-deutschland-w2",
+      "text": "Diese Beschreibung {trifft} auf die meisten Großstädte zu.",
+      "choices": ["trifft", "hält", "zieht", "lässt"],
+      "explanation": "zutreffen auf + Akk. = richtig sein, stimmen."
+    },
+    {
+      "id": "kultur-deutschland-w3",
+      "text": "Wer {voreingenommen} ist, hört den Argumenten der anderen nicht mehr richtig zu.",
+      "choices": ["voreingenommen", "zuständig", "ausgeprägt", "naheliegend"],
+      "explanation": "voreingenommen = mit einer festen Meinung, bevor man etwas genau kennt."
+    },
+    {
+      "id": "kultur-deutschland-w4",
+      "text": "Bei der Planung der Reise dürfen wir die Kosten nicht außer {Acht} lassen.",
+      "choices": ["Acht", "Frage", "Kraft", "Sicht"],
+      "explanation": "etwas außer Acht lassen = etwas nicht beachten."
+    },
+    {
+      "id": "kultur-deutschland-w5",
+      "text": "Er {beharrt} auf seiner Meinung, obwohl alle Fakten dagegen sprechen.",
+      "choices": ["beharrt", "verlässt", "wundert", "diskutiert"],
+      "explanation": "beharren auf + Dat. = seine Meinung oder Forderung nicht ändern wollen."
+    }
+  ]
+}

@@ -1,0 +1,273 @@
+{
+  "id": "natur",
+  "title": "Aprilwetter auf dem Malerweg",
+  "topic": "Natur",
+  "description": "Jonas zeigt Meena die Sächsische Schweiz. Oma Gerda geht voran, das Wetter wechselt alle zehn Minuten, und ein Ranger erklärt, warum tote Bäume kein schlechtes Zeichen sein müssen.",
+  "color": "mint",
+  "grammar": "Zweiteilige Konnektoren",
+  "minutes": 121,
+  "goals": [
+    "Ich kann eine Landschaft, das Wetter und den Zustand eines Waldes genau beschreiben.",
+    "Ich kann Aussagen mit zweiteiligen Konnektoren verbinden, auch mit „je … desto“.",
+    "Ich kann einen kurzen Bericht über einen Ausflug schreiben und Empfehlungen geben.",
+    "Ich spreche das deutsche R hinten im Rachen und die Endung -er fast wie ein „a“."
+  ],
+  "steps": [
+    {
+      "id": "s1",
+      "type": "story",
+      "title": "Der Malerweg wartet nicht",
+      "minutes": 3,
+      "text": "Ein Samstag im April. Seit Wochen [[freut sich|vp-009a]] Meena auf diesen Ausflug: Jonas will ihr die Sächsische Schweiz zeigen. Am Bahnhof in Pirna wartet Oma Gerda, in Wanderstiefeln und mit einem Rucksack, der älter aussieht als ihr Enkel.\n\n„Ihr seid spät“, sagt sie zur Begrüßung. „Der Malerweg wartet nicht.“\n\nVon der Fähre in Rathen geht es steil bergauf zur Bastei. Unter den Buchen leuchtet das erste Grün, so hell, dass Meena stehen bleibt. Es riecht nach Knoblauch. „Bärlauch“, erklärt Jonas und [[weist|vp-028]] auf die Blätter am Hang hin. Meena [[denkt|vp-075]] an Madurai, wo es jetzt fast vierzig Grad heiß ist.\n\nOma Gerda ist längst zwanzig Meter voraus. „Je länger ihr redet, desto später gibt es Kuchen!“, ruft sie.\n\nDann zieht der Himmel zu. Erst Sonne, dann Graupel, dann wieder Sonne, alles innerhalb von zehn Minuten. Meena [[zieht|px-092]] hastig ihre Regenjacke über. „Ist das normal?“\n\nAuf diese Frage [[antwortet|vp-021]] Oma Gerda mit einem Lachen. „Kindchen, das ist April. Wer hier wandert, muss [[zu allem bereit|ap-012]] sein.“",
+      "prompt": "Wie sieht der April dort aus, wo du aufgewachsen bist? Beschreib das Wetter laut in zwei, drei Sätzen."
+    },
+    {
+      "id": "s2",
+      "type": "karten",
+      "title": "Wörter für den Wald",
+      "minutes": 8,
+      "intro": "Diese Ausdrücke begegnen dir gleich im Lesetext über den deutschen Wald. Überleg bei jeder Karte zuerst selbst, dann tippe sie an.",
+      "preview": ["ws-a-031", "c1-nv-006", "c1-nv-089", "px-011", "ap-025", "c1-vp-043", "ws-k-020", "nv-048"]
+    },
+    {
+      "id": "s3",
+      "type": "lesen",
+      "title": "Mehr als Bäume",
+      "minutes": 15,
+      "text": "natur",
+      "intro": "Zur Vorbereitung auf die Wanderung hat Jonas für Meena einen Text aus seinem Geografie-Seminar herausgesucht."
+    },
+    {
+      "id": "s4",
+      "type": "zuordnen",
+      "title": "Was wächst und kriecht hier?",
+      "minutes": 3,
+      "lead": "Sieben Wörter, die man im deutschen Wald braucht. Welche Beschreibung passt?",
+      "pairs": [
+        ["die Buche", "Laubbaum mit glatter, grauer Rinde und hellgrünem Laub im Frühling"],
+        ["die Fichte", "Nadelbaum, der schnell wächst und unter Trockenheit besonders leidet"],
+        ["der Bärlauch", "Pflanze des Frühlingswaldes, deren Blätter nach Knoblauch riechen"],
+        ["der Borkenkäfer", "Insekt, das sich unter der Rinde geschwächter Bäume vermehrt"],
+        ["der Mischwald", "Wald, in dem Laub- und Nadelbäume verschiedener Arten nebeneinander stehen"],
+        ["das Totholz", "abgestorbene Stämme und Äste, in denen Pilze, Insekten und Vögel leben"],
+        ["der Graupelschauer", "kurzer Niederschlag aus kleinen, weichen Eiskörnern, typisch für das Aprilwetter"]
+      ]
+    },
+    {
+      "id": "s5",
+      "type": "grammatik",
+      "title": "Zweiteilige Konnektoren",
+      "minutes": 15,
+      "explanation": "Zweiteilige Konnektoren bestehen aus zwei Wörtern, die zusammengehören und an verschiedenen Stellen im Satz stehen. Sie verbinden Satzteile oder ganze Sätze und zeigen genau, in welchem Verhältnis zwei Aussagen stehen: Aufzählung, Alternative, Verneinung, Einschränkung oder Verhältnis.\n\nWer sie verwendet, klingt sofort strukturierter. Statt „Es regnet und es ist kalt“ sagst du: „Es ist nicht nur nass, sondern auch kalt.“ Besonders wichtig ist „je … desto“, weil hier die Wortstellung in beiden Teilen verschieden ist.",
+      "rules": [
+        { "rule": "sowohl … als auch: beides gilt (Aufzählung, etwas formeller als „und“)", "example": "Im Nationalpark wachsen sowohl Buchen als auch Kiefern." },
+        { "rule": "nicht nur …, sondern auch: beides gilt, das Zweite wird betont; Komma vor „sondern“", "example": "Der Wald speichert nicht nur Wasser, sondern kühlt auch die Luft." },
+        { "rule": "weder … noch: beides gilt nicht; kein zusätzliches „nicht“ oder „kein“", "example": "Meena hat weder Handschuhe noch eine Mütze dabei." },
+        { "rule": "entweder … oder: nur eins von beiden (Alternative)", "example": "Entweder nehmen wir die Fähre, oder wir laufen bis Wehlen." },
+        { "rule": "zwar …, aber: Einschränkung; das Wichtige steht im aber-Teil; Komma vor „aber“", "example": "Der Aufstieg ist zwar steil, aber die Aussicht entschädigt für alles." },
+        { "rule": "einerseits …, andererseits: zwei Seiten abwägen; nach „andererseits“ folgt direkt das Verb", "example": "Einerseits ist das Totholz ein trauriger Anblick, andererseits leben darin unzählige Tiere." },
+        { "rule": "mal …, mal: etwas wechselt ständig", "example": "Mal scheint die Sonne, mal fällt Graupel." },
+        { "rule": "je + Komparativ (Nebensatz, Verb am Ende), desto/umso + Komparativ + Verb", "example": "Je höher wir steigen, desto kälter wird der Wind." }
+      ],
+      "table": {
+        "caption": "Wortstellung bei „je … desto“",
+        "head": ["Satzteil", "Einleitung + Komparativ", "danach", "am Ende"],
+        "rows": [
+          ["Nebensatz mit „je“", "Je höher", "wir", "steigen,"],
+          ["Hauptsatz mit „desto“", "desto kälter", "wird (Verb!)", "der Wind."],
+          ["Nebensatz mit „je“", "Je trockener", "der Sommer", "ist,"],
+          ["Hauptsatz mit „umso“", "umso größer", "ist (Verb!)", "die Brandgefahr."]
+        ]
+      },
+      "tip": "Nach „desto“ und „umso“ steht immer zuerst der Komparativ und gleich danach das Verb: „desto schneller geht sie“, nicht „desto sie geht schneller“. Bei „weder … noch“ ist der Satz schon verneint: „Ich habe weder Zeit noch Lust“, nie „Ich habe nicht weder Zeit …“.",
+      "lead": "Ergänze die Konnektoren aus den Regeln. Über manchen Lücken steht der Satz, den du umformen sollst; in Klammern steht das Adjektiv, das du steigern sollst.",
+      "items": [
+        { "text": "Im Nationalpark darf man {weder} Feuer machen {noch} die markierten Wege verlassen.", "explanation": "weder … noch: Beides ist verboten. Der Satz enthält kein weiteres „nicht“." },
+        { "source": "Oma Gerda kennt den Weg. Sie kennt außerdem jede Abkürzung.", "text": "Oma Gerda kennt {nicht} {nur} den Weg, {sondern} {auch} jede Abkürzung.", "explanation": "nicht nur …, sondern auch: Das Zweite kommt überraschend hinzu. Komma vor „sondern“." },
+        { "text": "Je {länger} (lang) die Trockenheit dauert, {desto|umso} {schwächer} (schwach) werden die Fichten.", "explanation": "je + Komparativ, desto/umso + Komparativ. Beide Adjektive bekommen einen Umlaut: länger, schwächer." },
+        { "source": "Der Aufstieg ist anstrengend. Trotzdem lohnt sich der Blick von oben.", "text": "Der Aufstieg ist {zwar} anstrengend, {aber|doch} der Blick von oben lohnt sich.", "explanation": "zwar …, aber: Die erste Aussage wird eingeräumt, die zweite ist wichtiger. Nach „aber“ bleibt die Wortstellung normal." },
+        { "text": "Für den Rückweg gibt es genau zwei Möglichkeiten: {Entweder} wir nehmen die Fähre, {oder} wir laufen bis Wehlen.", "explanation": "entweder … oder nennt zwei Alternativen, von denen nur eine gewählt wird." },
+        { "source": "Buchen kommen mit dem Klima hier gut zurecht. Eichen auch.", "text": "{Sowohl} Buchen {als} {auch} Eichen kommen mit dem Klima hier gut zurecht.", "explanation": "sowohl … als auch verbindet zwei gleichwertige Satzteile. Das Verb steht im Plural." },
+        { "text": "Je höher wir steigen, desto kälter {wird es}.", "choices": ["wird es", "es wird", "es geworden ist"], "explanation": "Nach „desto + Komparativ“ folgt sofort das konjugierte Verb, erst dann das Subjekt." },
+        { "text": "Einerseits möchte Meena jede Pflanze fotografieren, {andererseits|anderseits} will sie Oma Gerda nicht aus den Augen verlieren.", "explanation": "einerseits …, andererseits: zwei Wünsche, die sich schwer vereinbaren lassen. Nach „andererseits“ steht das Verb (will sie)." },
+        { "text": "Im April kann man sich auf nichts verlassen: {Mal} ist es frühlingshaft warm, {mal} schneit es noch einmal.", "explanation": "mal …, mal beschreibt einen ständigen Wechsel. Nach „mal“ steht jeweils das Verb." }
+      ]
+    },
+    {
+      "id": "s6",
+      "type": "aussprache",
+      "title": "Regen, Rucksack, Wetter",
+      "minutes": 6,
+      "focus": "Das deutsche R: gesprochen und vokalisiert",
+      "explanation": "Im Tamil und im Malayalam wird das R mit der Zungenspitze gebildet: Sie schlägt oder rollt vorn am Gaumen. Das deutsche Standard-R entsteht dagegen ganz hinten im Rachen, die Zungenspitze bleibt dabei unten liegen. Ein gerolltes R wird zwar überall verstanden, klingt aber sofort nach Akzent.\n\nNoch wichtiger ist die zweite Regel: Am Silbenende wird das R meist gar nicht als Konsonant gesprochen. Nach einem langen Vokal (Uhr, hier, Natur) und in der Endung -er (Wetter, Wasser, wandern) wird es zu einem schwachen, kurzen „a“. „Wetter“ klingt also fast wie „Wetta“. Folgt aber ein Vokal, kehrt das R zurück: Wanderung, Tiere, hören.",
+      "tip": "Sag „ach“ und halte das „ch“ fest. Jetzt gib an derselben Stelle Stimme dazu, ganz ohne Druck: Das ist das deutsche R. Es fühlt sich an wie leises Gurgeln ohne Wasser. Die Zungenspitze liegt die ganze Zeit hinter den unteren Zähnen. Für die Endung -er: einfach ein kurzes, unbetontes „a“ sprechen und die Zunge ruhen lassen.",
+      "items": [
+        { "text": "der Regen – der Rucksack – der Rand", "note": "R am Wortanfang: hinten im Rachen, nicht gerollt" },
+        { "text": "grün – der Frühling – die Graupel", "note": "R nach Konsonant: ebenfalls hinten, die Zungenspitze bleibt unten" },
+        { "text": "das Wetter – das Wasser – der Wanderer", "note": "Endung -er: ein schwaches „a“" },
+        { "text": "die Uhr – die Natur – hier – das Moor", "note": "nach langem Vokal: Das R wird zu einem kurzen „a“" },
+        { "text": "wandern – die Wanderung", "note": "erst vokalisiert, dann wieder ein echtes R, weil ein Vokal folgt" },
+        { "text": "das Tier – die Tiere", "note": "Tia – Tie-re" },
+        { "text": "der Bärlauch – der Borkenkäfer – der Berg", "note": "R am Silbenende vor Konsonant: weich und kurz, nie gerollt" },
+        { "text": "Der Ranger erklärt der Wandergruppe den Borkenkäfer." },
+        { "text": "Im Frühling riecht der grüne Wald nach Regen und frischem Bärlauch." },
+        { "text": "Oma Gerda rennt mit rotem Rucksack rasch die raue Treppe runter.", "note": "Zungenbrecher: erst langsam, dann schneller" }
+      ]
+    },
+    {
+      "id": "s7",
+      "type": "hoeren",
+      "title": "Der Ranger erklärt",
+      "minutes": 8,
+      "intro": "Kurz vor der Bastei schließen sich die drei einer kostenlosen Führung an. Ein Ranger des Nationalparks spricht frei und zügig; Meena und Oma Gerda fragen dazwischen.",
+      "speakers": {
+        "R": { "name": "Ranger", "voice": "m" },
+        "M": { "name": "Meena", "voice": "f" },
+        "O": { "name": "Oma Gerda", "voice": "f" }
+      },
+      "transcript": [
+        { "speaker": "R", "text": "So, wenn alle da sind, fange ich mal an. Sie stehen hier mitten im Nationalpark Sächsische Schweiz, den gibt es seit 1990. Und Sie fragen sich vermutlich, warum da drüben am Hang so viele tote Bäume stehen." },
+        { "speaker": "O", "text": "Das fragen wir uns nicht, junger Mann, das wissen wir. Der Borkenkäfer war’s." },
+        { "speaker": "R", "text": "Stimmt, aber eben nur zur Hälfte. Der Käfer ist ja nicht neu, den gab es hier schon immer. Neu war die Trockenheit. Ab 2018 hatten wir mehrere extrem trockene Sommer hintereinander, und eine Fichte, die Durst hat, kann sich nicht wehren. Normalerweise drückt sie den Käfer nämlich mit Harz wieder raus." },
+        { "speaker": "M", "text": "Darf ich kurz dazwischenfragen? Warum standen hier überhaupt so viele Fichten?" },
+        { "speaker": "R", "text": "Gute Frage. Die hat man im 19. und 20. Jahrhundert gepflanzt, weil sie schnell wachsen und gerades Holz liefern. Wirtschaftlich war das durchaus schlüssig, ökologisch, na ja, eher riskant. Von Natur aus hätten wir hier vor allem Buchen, Eichen und Kiefern." },
+        { "speaker": "M", "text": "Und warum räumt man das tote Holz nicht einfach weg?" },
+        { "speaker": "R", "text": "Weil wir in der Kernzone grundsätzlich nicht eingreifen. Natur Natur sein lassen, so heißt das bei uns. Totes Holz ist ja nicht tot, da leben Pilze drin, Käfer, Spechte. Und darunter kommt, das sehen Sie gleich da vorn, schon die nächste Generation hoch: Birken, Ebereschen, auch junge Buchen. Und zwar ganz ohne dass jemand einen Cent dafür ausgegeben hätte." },
+        { "speaker": "O", "text": "Schön und gut. Aber was ist, wenn so ein Stamm umfällt, während ich gerade drunter stehe?" },
+        { "speaker": "R", "text": "Genau deshalb meine Bitte: Bleiben Sie auf den markierten Wegen, und bei Sturm gehen Sie am besten gar nicht erst los. Je trockener es ist, desto größer ist außerdem die Brandgefahr. Feuer und Rauchen sind im Nationalpark verboten, und zwar das ganze Jahr über." },
+        { "speaker": "O", "text": "Na, daran halten wir uns. Geraucht habe ich zuletzt 1974." },
+        { "speaker": "R", "text": "Vorbildlich. Dann gehen wir mal weiter." }
+      ],
+      "items": [
+        { "question": "Inwiefern korrigiert der Ranger Oma Gerdas Erklärung?", "options": ["Der Borkenkäfer allein erklärt die Schäden nicht; entscheidend war die Trockenheit.", "Nicht der Borkenkäfer, sondern ein Pilz hat die Bäume getötet.", "Die Bäume sind gar nicht tot, sie treiben nur später aus."], "answer": 0, "explanation": "„Stimmt, aber eben nur zur Hälfte. Der Käfer ist ja nicht neu … Neu war die Trockenheit.“" },
+        { "question": "Der Borkenkäfer kommt in der Region erst seit 2018 vor.", "options": ["Richtig", "Falsch"], "answer": 1, "explanation": "„Der Käfer ist ja nicht neu, den gab es hier schon immer.“ Seit 2018 gab es mehrere trockene Sommer." },
+        { "question": "Wie wehrt sich eine gesunde Fichte gegen den Käfer?", "options": ["Sie wirft die befallene Rinde ab.", "Sie drückt ihn mit Harz wieder hinaus.", "Sie lockt Spechte an, die ihn fressen."], "answer": 1, "explanation": "„Normalerweise drückt sie den Käfer nämlich mit Harz wieder raus.“" },
+        { "question": "Warum wurden in der Region so viele Fichten gepflanzt?", "options": ["Weil sie dort von Natur aus am besten gedeihen.", "Weil sie den Sandstein vor Erosion schützen sollten.", "Weil sie schnell wachsen und gerades Holz liefern."], "answer": 2, "explanation": "„Die hat man im 19. und 20. Jahrhundert gepflanzt, weil sie schnell wachsen und gerades Holz liefern.“" },
+        { "question": "Die jungen Birken und Buchen zwischen den toten Stämmen hat die Parkverwaltung pflanzen lassen.", "options": ["Richtig", "Falsch"], "answer": 1, "explanation": "Die nächste Generation kommt von selbst hoch, „ganz ohne dass jemand einen Cent dafür ausgegeben hätte“. In der Kernzone wird nicht eingegriffen." },
+        { "question": "Worum bittet der Ranger die Gruppe?", "options": ["Sie soll das Totholz am Wegrand nicht berühren.", "Sie soll nur in Begleitung eines Rangers wandern.", "Sie soll auf den markierten Wegen bleiben und bei Sturm nicht losgehen."], "answer": 2, "explanation": "„Bleiben Sie auf den markierten Wegen, und bei Sturm gehen Sie am besten gar nicht erst los.“" }
+      ]
+    },
+    {
+      "id": "s8",
+      "type": "satzbau",
+      "title": "Sätze mit zwei Hälften",
+      "minutes": 5,
+      "lead": "Bau die Sätze zusammen. Achte darauf, wo das Verb nach dem zweiten Teil des Konnektors steht.",
+      "items": [
+        { "parts": ["Je länger", "wir", "wandern,", "desto schöner", "wird", "die Aussicht."], "explanation": "Im je-Teil steht das Verb am Ende, im desto-Teil direkt nach dem Komparativ." },
+        { "parts": ["Oma Gerda", "ist", "zwar", "achtundsiebzig,", "aber", "sie", "geht", "am schnellsten."], "explanation": "„zwar“ steht im Mittelfeld hinter dem Verb. „aber“ steht auf Position 0, danach folgt ein normaler Hauptsatz." },
+        { "parts": ["Weder", "der Regen", "noch", "der steile Aufstieg", "kann", "sie", "aufhalten."], "also": [["Weder", "der steile Aufstieg", "noch", "der Regen", "kann", "sie", "aufhalten."]], "explanation": "„weder … noch“ verbindet hier zwei Subjekte; zusammen stehen sie auf Position 1, danach folgt das Verb." },
+        { "parts": ["Im Nationalpark", "darf", "man", "nicht nur", "wandern,", "sondern", "auch", "klettern."], "explanation": "„nicht nur“ steht vor dem ersten Infinitiv, „sondern auch“ vor dem zweiten. Das Modalverb bleibt auf Position 2." },
+        { "parts": ["Entweder", "nehmen wir", "die Fähre,", "oder", "wir laufen", "bis Wehlen."], "explanation": "Nach „entweder“ auf Position 1 folgt das Verb. „oder“ steht auf Position 0, danach kommt das Subjekt." }
+      ]
+    },
+    {
+      "id": "s9",
+      "type": "story",
+      "title": "Eierschecke auf der Basteibrücke",
+      "minutes": 3,
+      "text": "Am frühen Nachmittag stehen sie auf der Basteibrücke. Tief unter ihnen glänzt die Elbe, ringsum ragen die Sandsteinfelsen auf wie Türme. An den Hängen gegenüber stehen graue, kahle Stämme.\n\n„Früher war das alles dunkelgrün“, sagt Oma Gerda. „Fichten, so weit man sehen konnte. Als die ersten braun wurden, hat hier noch niemand [[Verdacht geschöpft|c1-nv-073]].“\n\nMeena betrachtet die toten Bäume. Was der Ranger am Vormittag erklärt hat, klang [[schlüssig|ws-a-015]], aber traurig sieht es trotzdem aus.\n\n„Schau mal genauer hin“, sagt Jonas. Zwischen den grauen Stämmen wachsen junge Birken, hüfthoch und hellgrün. „Irgendwann ist man [[zur Einsicht gekommen|c1-nv-057]], dass sich der Wald selbst am besten hilft.“\n\nOma Gerda packt drei große Stücke Eierschecke aus. „Zeit, [[Bilanz zu ziehen|c1-nv-040]]“, sagt sie. „Vier Stunden, zweimal Graupel, kein einziger Sturz. Und für unten [[steht|c1-nv-024]] ein Eis in Aussicht, wenn ihr den Abstieg durch die Schwedenlöcher schafft. Das sind ein paar Hundert Stufen.“\n\nMeena schaut auf ihre Beine, dann auf die Großmutter, die schon wieder den Rucksack schultert. „Jonas“, flüstert sie, „wie alt ist deine Oma eigentlich?“\n\n„Achtundsiebzig. Aber sag das nicht laut, sonst geht sie noch schneller.“",
+      "prompt": "Wann warst du zuletzt richtig draußen in der Natur? Zieh in zwei Sätzen Bilanz: Was war schön, was war anstrengend?"
+    },
+    {
+      "id": "s10",
+      "type": "luecken",
+      "title": "Unter hohen Buchen",
+      "minutes": 6,
+      "lead": "In den ersten vier Sätzen fehlen Adjektivendungen. Achte besonders auf Adjektive ohne Artikel. In den anderen Sätzen fehlt jeweils die Präposition.",
+      "items": [
+        { "text": "Unter den hoh{en} Buchen wächst frisch{er} Bärlauch mit breit{en} Blättern.", "explanation": "Dativ Plural nach „den“: -en. Nominativ maskulin ohne Artikel: -er (der Bärlauch). mit + Dativ Plural ohne Artikel: -en." },
+        { "text": "Nach einem kurz{en} Schauer liegt über dem nass{en} Wald ein leicht{er} Nebel.", "explanation": "Dativ maskulin nach „einem“ und „dem“: -en. Nominativ maskulin nach „ein“: -er (der Nebel)." },
+        { "text": "Trotz stark{en} Regens und eisig{en} Windes geht Oma Gerda einfach weiter.", "explanation": "trotz + Genitiv. Im Genitiv maskulin ohne Artikel endet das Adjektiv auf -en, weil das Nomen schon das -s trägt." },
+        { "text": "Bei gut{em} Wetter hat man von der Bastei einen weit{en} Blick über das tief{e} Elbtal.", "explanation": "bei + Dativ neutrum ohne Artikel: -em. Akkusativ maskulin nach „einen“: -en. Akkusativ neutrum nach „das“: -e." },
+        { "text": "Meena freut sich schon jetzt {auf} die nächste Wanderung, auch wenn sie dabei manchmal {an} die Wärme in Madurai denkt.", "explanation": "sich freuen auf + Akk. (etwas kommt noch); denken an + Akk." },
+        { "text": "Der Ranger weist {auf} die Brandgefahr hin und antwortet geduldig {auf} jede Frage.", "explanation": "hinweisen auf + Akk.; antworten auf + Akk." },
+        { "text": "Wer {an} einer Führung teilnimmt, kann sich dort {über} den Umbau des Waldes informieren.", "explanation": "teilnehmen an + Dat.; sich informieren über + Akk." },
+        { "text": "Zwischen den toten Stämmen sind junge Bäume {vor} Wind und Sonne geschützt, und die Parkverwaltung bemüht sich {um} Ruhe für die Tiere.", "explanation": "geschützt vor + Dat.; sich bemühen um + Akk." }
+      ]
+    },
+    {
+      "id": "s11",
+      "type": "sprachbausteine",
+      "title": "Aus dem Wanderführer",
+      "minutes": 8,
+      "lead": "Im Zug zurück nach Leipzig blättert Meena in Oma Gerdas altem Wanderführer. Wähle für jede Lücke das passende Wort.",
+      "text": "Die Sächsische Schweiz liegt südöstlich von Dresden, nicht weit {1} der tschechischen Grenze. Ihren Namen verdankt sie zwei Schweizer Künstlern, die sich im 18. Jahrhundert hier {2} ihre Heimat erinnert fühlten. Berühmt ist die Landschaft {3} ihrer bizarren Sandsteinfelsen, die vor vielen Millionen Jahren auf dem Grund eines Meeres entstanden sind.\n\nSeit 1990 ist ein Teil des Gebiets Nationalpark. Hier gilt der Grundsatz, die Natur möglichst sich selbst zu {4}. Besucher sind willkommen, {5} sie die Regeln einhalten: In der Kernzone dürfen die markierten Wege nicht verlassen {6}, und Feuer ist streng verboten.\n\nDer bekannteste Wanderweg ist der Malerweg, {7} Name an Künstler wie Caspar David Friedrich erinnert. Er führt in acht Etappen über mehr als hundert Kilometer. {8} man nur einen Tag Zeit hat, sollte man sich auf die Etappe zur Bastei konzentrieren. {9} weiter man sich von dort entfernt, desto stiller wird es. Im April ist allerdings {10} Sonne und Regen zugleich zu rechnen.",
+      "gaps": [
+        { "options": ["von", "zu", "an", "bei"], "answer": 0, "explanation": "(nicht) weit von + Dativ: nicht weit von der Grenze." },
+        { "options": ["an", "auf", "über", "nach"], "answer": 0, "explanation": "(sich) erinnern an + Akk.: Sie fühlten sich an ihre Heimat erinnert." },
+        { "options": ["wegen", "für", "durch", "trotz"], "answer": 0, "explanation": "„ihrer bizarren Sandsteinfelsen“ ist Genitiv Plural, und es wird ein Grund genannt: wegen + Genitiv. „für“ und „durch“ verlangen den Akkusativ, „trotz“ würde einen Gegensatz ausdrücken." },
+        { "options": ["überlassen", "verlassen", "erlassen", "hinterlassen"], "answer": 0, "explanation": "etwas sich selbst überlassen = nicht eingreifen. Die anderen Verben mit -lassen haben eine andere Bedeutung." },
+        { "options": ["sofern", "obwohl", "damit", "sodass"], "answer": 0, "explanation": "sofern = vorausgesetzt, dass. Es wird eine Bedingung genannt, kein Gegensatz, Zweck oder Ergebnis." },
+        { "options": ["werden", "worden", "sein", "haben"], "answer": 0, "explanation": "Passiv mit Modalverb: dürfen … verlassen werden (Partizip II + werden)." },
+        { "options": ["dessen", "deren", "dem", "der"], "answer": 0, "explanation": "Relativpronomen im Genitiv maskulin: der Malerweg, dessen Name …" },
+        { "options": ["Falls", "Ob", "Obwohl", "Bevor"], "answer": 0, "explanation": "falls = wenn (Bedingung). „ob“ leitet eine indirekte Frage ein, „obwohl“ einen Gegensatz, „bevor“ eine Zeitangabe." },
+        { "options": ["Je", "Umso", "Wie", "So"], "answer": 0, "explanation": "je + Komparativ …, desto + Komparativ: Je weiter …, desto stiller." },
+        { "options": ["mit", "auf", "an", "für"], "answer": 0, "explanation": "rechnen mit + Dat. = etwas erwarten." }
+      ]
+    },
+    {
+      "id": "s12",
+      "type": "sprechen",
+      "title": "Und bei dir zu Hause?",
+      "minutes": 6,
+      "task": "Bei der Pause auf der Bastei fragt Oma Gerda: „Und wie sieht die Natur bei dir zu Hause aus?“ Erzähl ihr in etwa 90 Sekunden von einer Landschaft, die du gut kennst.",
+      "points": [
+        "Wo liegt die Landschaft, und was sieht, hört und riecht man dort?",
+        "Was ist anders als im deutschen Wald, was ist ähnlich? Verwende mindestens drei zweiteilige Konnektoren.",
+        "Ist diese Natur bedroht oder geschützt? Wovor, und durch wen?"
+      ],
+      "phrases": [
+        "Bei uns gibt es sowohl … als auch …",
+        "Dort ist es weder … noch …",
+        "Zwar … , aber …",
+        "Je weiter man nach … fährt, desto …",
+        "Im Gegensatz zum deutschen Wald …",
+        "Wenn ich daran denke, …"
+      ],
+      "cards": ["vp-075", "vp-009a", "c1-np-009", "ws-a-004", "ap-025"],
+      "seconds": 90
+    },
+    {
+      "id": "s13",
+      "type": "diktat",
+      "title": "Drei Sätze vom Wegesrand",
+      "minutes": 5,
+      "lead": "Hör genau hin: In jedem Satz steckt ein zweiteiliger Konnektor.",
+      "sentences": [
+        "Im Frühling riecht der Wald sowohl nach feuchter Erde als auch nach Bärlauch.",
+        "Je trockener der Sommer ist, desto größer wird die Gefahr eines Waldbrandes.",
+        "Weder der Regen noch der steile Weg konnten die Großmutter aufhalten."
+      ]
+    },
+    {
+      "id": "s14",
+      "type": "schreiben",
+      "title": "Ein Ausflugstipp für den Newsletter",
+      "minutes": 25,
+      "kind": "Erfahrungsbericht für einen Newsletter",
+      "task": "Das Akademische Auslandsamt sammelt für seinen Newsletter Ausflugstipps von internationalen Studierenden. Schreib einen kurzen Bericht über eine Wanderung oder einen Tag in der Natur. Du kannst Meenas Ausflug nehmen oder einen eigenen.",
+      "points": [
+        "Wohin ging der Ausflug, und was hast du gesehen und erlebt?",
+        "Was hast du über den Zustand des Waldes oder der Landschaft erfahren?",
+        "Was empfiehlst du anderen, und worauf sollten sie achten?"
+      ],
+      "cards": ["vp-028", "ws-a-031", "c1-nv-089", "vp-011", "px-059"],
+      "words": 130,
+      "model": "Ein Tag in der Sächsischen Schweiz\n\nIm April habe ich mit meinem Mitbewohner und seiner Großmutter eine Wanderung von Rathen zur Bastei gemacht. Das Wetter war typisch für diesen Monat: Mal schien die Sonne, mal fiel Graupel. Der Blick über das Elbtal war trotzdem überwältigend.\n\nUnterwegs haben wir an einer Führung teilgenommen. Ein Ranger wies uns auf die vielen toten Fichten hin und erklärte, dass Trockenheit und Borkenkäfer hier verheerende Schäden angerichtet haben. Im Nationalpark werden die Stämme zwar nicht weggeräumt, aber zwischen ihnen kommen schon junge Birken und Buchen zum Vorschein. Je länger ich hinsah, desto lebendiger wirkte der Wald auf mich.\n\nIch kann den Ausflug sehr empfehlen. Man sollte sich allerdings vorher über das Wetter und über gesperrte Wege informieren und feste Schuhe anziehen. Wichtig ist außerdem, die Regeln des Nationalparks einzuhalten: Man darf weder die markierten Wege verlassen noch Feuer machen.\n\nMeena Sundaram"
+    },
+    {
+      "id": "s15",
+      "type": "alltag",
+      "title": "Zehn Dinge am Weg",
+      "minutes": 5,
+      "text": "Mach in den nächsten Tagen einen Spaziergang von zwanzig Minuten, im Park, am Fluss oder im Wald. Das Handy bleibt in der Tasche. Benenne unterwegs zehn Dinge laut auf Deutsch und sag zu jedem einen Satz.",
+      "points": [
+        "Nenn jedes Ding mit Artikel und einem Adjektiv: „eine alte Buche“, „ein nasser Weg“, „kalter Wind“.",
+        "Bilde zu mindestens drei Dingen einen Satz mit „je … desto“: „Je näher ich dem Fluss komme, desto kühler wird es.“",
+        "Beschreib das Wetter mit „weder … noch“ oder „mal … mal“ und achte beim Sprechen auf das R: Regen hinten im Rachen, Wetter mit „a“ am Ende.",
+        "Wenn du ein Schild oder eine Infotafel siehst: Lies sie laut und such einen zweiteiligen Konnektor."
+      ]
+    }
+  ]
+}
