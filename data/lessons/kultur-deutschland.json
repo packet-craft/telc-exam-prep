@@ -5,12 +5,13 @@
   "description": "Dezember in Leipzig: Meena steht am Sonntag vor verschlossenen Läden, lernt Pfand und Putzplan kennen und hört auf dem Weihnachtsmarkt, was Carla von Klischees über „die Deutschen“ hält.",
   "color": "mint",
   "grammar": "Modalverben in subjektiver Bedeutung",
-  "minutes": 121,
+  "minutes": 155,
   "goals": [
     "Ich kann Alltagsregeln in Deutschland beschreiben und mit Klischees vergleichen.",
     "Ich kann mit „müssen“, „dürfte“ und „könnte“ ausdrücken, wie sicher ich mir bin.",
     "Ich kann mit „sollen“ und „wollen“ wiedergeben, was andere behaupten.",
-    "Ich spreche den ich-Laut, den ach-Laut und die Endung -ig richtig aus."
+    "Ich spreche den ich-Laut, den ach-Laut und die Endung -ig richtig aus.",
+    "Ich kann Vermutungen im Gespräch locker ausdrücken: mit „wohl“, „bestimmt“ und „glaub ich“."
   ],
   "steps": [
     {
@@ -18,8 +19,9 @@
       "type": "story",
       "title": "Kein Reis am Sonntag",
       "minutes": 3,
-      "text": "Zweiter Advent, Sonntagmorgen. Meena will Dosa-Teig ansetzen und stellt fest, dass der Reis alle ist. Kein Problem, denkt sie, nimmt ihren Beutel und läuft zum Supermarkt an der Karl-Liebknecht-Straße. Die Türen bleiben zu. Auch der Laden gegenüber ist dunkel.\n\n„Das kann doch nicht sein“, murmelt sie. „Die müssen alle gleichzeitig Urlaub haben.“\n\nZurück in der WG [[wundert sich|vp-074]] Jonas nur über ihr Gesicht. „Heute ist Sonntag“, sagt er. „Da hat alles zu. [[Darauf kannst du dich verlassen|vp-013]].“\n\n„In Madurai würde sich die halbe Stadt [[beim Bürgermeister beschweren|vp-005]]“, sagt Meena.\n\nCarla kommt mit dem Putzplan aus dem Flur. „Wenn du ohnehin nichts einkaufen kannst: Du bist diese Woche [[für das Altglas zuständig|ap-001]]. Aber bitte nicht heute. Sonntags darf man nichts in den Container werfen, sonst [[regt sich|c1-vp-004]] die Nachbarin wieder über uns auf.“\n\nMeena schaut auf die Kiste neben der Tür. „Und die Flaschen hier?“\n\n„Das sind Pfandflaschen“, sagt Jonas. „Die bringst du morgen zum Automaten. Acht Cent für die Bierflasche, fünfundzwanzig für die aus Plastik.“\n\nMeena [[entschuldigt sich|vp-008]] in Gedanken bei ihrem Dosa-Teig. Heute gibt es Nudeln. Schon wieder.",
-      "prompt": "Was hat dich im deutschen Alltag am meisten überrascht? Sag es dir in zwei Sätzen laut auf Deutsch."
+      "text": "Zweiter Advent, Sonntagmorgen. Meena will Dosa-Teig ansetzen und stellt fest, dass der Reis alle ist. Kein Problem, denkt sie, nimmt ihren Beutel und läuft zum Supermarkt an der Karl-Liebknecht-Straße. Die Türen bleiben zu. Auch der Laden gegenüber ist dunkel.\n\n„Das kann doch nicht sein“, murmelt sie. „Die müssen alle gleichzeitig Urlaub haben.“\n\nZurück in der WG [[wundert sich|vp-074]] Jonas nur über ihr Gesicht. „Heute ist Sonntag“, sagt er. „Da hat alles zu. [[Darauf kannst du dich verlassen|vp-013]].“\n\n„In Madurai würde sich die halbe Stadt [[beim Bürgermeister beschweren|vp-005]]“, sagt Meena.\n\nCarla kommt mit dem Putzplan aus dem Flur. „Wenn du [[ohnehin|ws-k-019]] nichts einkaufen kannst: Du bist diese Woche [[für das Altglas zuständig|ap-001]]. Aber bitte nicht heute. Sonntags darf man nichts in den Container werfen, sonst [[regt sich|c1-vp-004]] die Nachbarin wieder über uns auf.“\n\nMeena schaut auf die Kiste neben der Tür. „Und die Flaschen hier?“\n\n„Das sind Pfandflaschen“, sagt Jonas. „Die bringst du morgen zum Automaten. Acht Cent für die Bierflasche, fünfundzwanzig für die aus Plastik.“\n\nMeena [[entschuldigt sich|vp-008]] in Gedanken bei ihrem Dosa-Teig. Heute gibt es Nudeln. Schon wieder.",
+      "prompt": "Was hat dich im deutschen Alltag am meisten überrascht? Sag es dir in zwei Sätzen laut auf Deutsch.",
+      "sagmal": "Carla sagt hier „ohnehin“. Im Gespräch hörst du dafür noch öfter „sowieso“ oder ganz kurz „eh“: „Wenn du eh nichts einkaufen kannst …“ Das „eh“ gehört aber nur ins Gespräch und in den Chat."
     },
     {
       "id": "s2",
@@ -27,7 +29,16 @@
       "title": "Wörter für Regeln und Klischees",
       "minutes": 8,
       "intro": "Diese Ausdrücke kommen gleich im Lesetext vor. Überleg bei jeder Karte zuerst selbst, dann tippe sie an.",
-      "preview": ["vp-013", "vp-031", "c1-ap-005", "c1-ap-023", "px-073", "c1-nv-003", "px-091", "ws-a-003"]
+      "preview": [
+        "vp-013",
+        "vp-031",
+        "c1-ap-005",
+        "c1-ap-023",
+        "px-073",
+        "c1-nv-003",
+        "px-091",
+        "ws-a-003"
+      ]
     },
     {
       "id": "s3",
@@ -44,13 +55,34 @@
       "minutes": 3,
       "lead": "Sieben Wörter, die in keinem Reiseführer fehlen dürften. Was gehört zusammen?",
       "pairs": [
-        ["der Feierabend", "die freie Zeit nach dem Ende des Arbeitstages"],
-        ["das Pfand", "Geld, das man bei der Rückgabe einer Flasche zurückbekommt"],
-        ["die Ruhezeit", "Stunden, in denen man im Haus keinen Lärm machen darf"],
-        ["die Kehrwoche", "Woche, in der man in Schwaben das Treppenhaus putzen muss"],
-        ["der Verein", "Gruppe, die sich regelmäßig für ein gemeinsames Hobby oder Ziel trifft"],
-        ["die Gelbe Tonne", "Behälter für Verpackungen aus Kunststoff und Metall"],
-        ["der Brückentag", "Arbeitstag zwischen Feiertag und Wochenende, an dem viele Urlaub nehmen"]
+        [
+          "der Feierabend",
+          "die freie Zeit nach dem Ende des Arbeitstages"
+        ],
+        [
+          "das Pfand",
+          "Geld, das man bei der Rückgabe einer Flasche zurückbekommt"
+        ],
+        [
+          "die Ruhezeit",
+          "Stunden, in denen man im Haus keinen Lärm machen darf"
+        ],
+        [
+          "die Kehrwoche",
+          "Woche, in der man in Schwaben das Treppenhaus putzen muss"
+        ],
+        [
+          "der Verein",
+          "Gruppe, die sich regelmäßig für ein gemeinsames Hobby oder Ziel trifft"
+        ],
+        [
+          "die Gelbe Tonne",
+          "Behälter für Verpackungen aus Kunststoff und Metall"
+        ],
+        [
+          "der Brückentag",
+          "Arbeitstag zwischen Feiertag und Wochenende, an dem viele Urlaub nehmen"
+        ]
       ]
     },
     {
@@ -60,41 +92,174 @@
       "minutes": 15,
       "explanation": "Modalverben haben zwei Gesichter. In ihrer gewohnten, objektiven Bedeutung drücken sie Pflicht, Erlaubnis oder Fähigkeit aus: „Meena muss die Flaschen wegbringen.“ In subjektiver Bedeutung zeigt der Sprecher dagegen, wie sicher er sich ist: „Der Laden muss geschlossen sein“ heißt dann „Ich bin sicher, dass er geschlossen ist“.\n\nMit „sollen“ und „wollen“ gibt man außerdem wieder, was andere behaupten, ohne zu sagen, ob es stimmt. Genau das braucht man, wenn man über Klischees spricht: „Die Deutschen sollen immer pünktlich sein.“",
       "rules": [
-        { "rule": "Sehr sicher: müssen (= sicher, bestimmt, ich bin überzeugt, dass …)", "example": "Alles ist dunkel. Der Supermarkt muss geschlossen sein." },
-        { "rule": "Ziemlich sicher: dürfte (= vermutlich, wahrscheinlich)", "example": "Der Punsch dürfte inzwischen kalt sein." },
-        { "rule": "Nach meiner Rechnung: müsste (= eigentlich, wenn ich mich nicht irre)", "example": "Es ist kurz vor zehn. Der Markt müsste gleich schließen." },
-        { "rule": "Möglich: könnte oder kann (= vielleicht, möglicherweise)", "example": "Carla könnte noch in der Bibliothek sein." },
-        { "rule": "Ausgeschlossen: kann nicht (= es ist unmöglich, dass …)", "example": "Acht Euro für eine Bratwurst? Das kann nicht stimmen." },
-        { "rule": "Was andere sagen: sollen (= angeblich, man sagt, es heißt)", "example": "Die Deutschen sollen immer pünktlich sein." },
-        { "rule": "Was jemand von sich selbst behauptet: wollen (= er oder sie behauptet, …)", "example": "Jonas will noch nie einen Termin verpasst haben." },
-        { "rule": "Vergangenheit: Modalverb im Präsens oder Konjunktiv II + Partizip II + haben oder sein", "example": "Er muss es vergessen haben. · Sie soll schon gegangen sein. · Sie will nichts gewusst haben." },
-        { "rule": "Nicht verwechseln: Das Perfekt des Modalverbs ist objektiv.", "example": "Er hat lange warten müssen. (Pflicht) · Er muss lange gewartet haben. (Vermutung)" }
+        {
+          "rule": "Sehr sicher: müssen (= sicher, bestimmt, ich bin überzeugt, dass …)",
+          "example": "Alles ist dunkel. Der Supermarkt muss geschlossen sein."
+        },
+        {
+          "rule": "Ziemlich sicher: dürfte (= vermutlich, wahrscheinlich)",
+          "example": "Der Punsch dürfte inzwischen kalt sein."
+        },
+        {
+          "rule": "Nach meiner Rechnung: müsste (= eigentlich, wenn ich mich nicht irre)",
+          "example": "Es ist kurz vor zehn. Der Markt müsste gleich schließen."
+        },
+        {
+          "rule": "Möglich: könnte oder kann (= vielleicht, möglicherweise)",
+          "example": "Carla könnte noch in der Bibliothek sein."
+        },
+        {
+          "rule": "Ausgeschlossen: kann nicht (= es ist unmöglich, dass …)",
+          "example": "Acht Euro für eine Bratwurst? Das kann nicht stimmen."
+        },
+        {
+          "rule": "Was andere sagen: sollen (= angeblich, man sagt, es heißt)",
+          "example": "Die Deutschen sollen immer pünktlich sein."
+        },
+        {
+          "rule": "Was jemand von sich selbst behauptet: wollen (= er oder sie behauptet, …)",
+          "example": "Jonas will noch nie einen Termin verpasst haben."
+        },
+        {
+          "rule": "Vergangenheit: Modalverb im Präsens oder Konjunktiv II + Partizip II + haben oder sein",
+          "example": "Er muss es vergessen haben. · Sie soll schon gegangen sein. · Sie will nichts gewusst haben."
+        },
+        {
+          "rule": "Nicht verwechseln: Das Perfekt des Modalverbs ist objektiv.",
+          "example": "Er hat lange warten müssen. (Pflicht) · Er muss lange gewartet haben. (Vermutung)"
+        }
       ],
       "table": {
         "caption": "Dieselbe Aussage mit und ohne Modalverb",
-        "head": ["Bedeutung", "Mit Modalverb", "Umschreibung"],
+        "head": [
+          "Bedeutung",
+          "Mit Modalverb",
+          "Umschreibung"
+        ],
         "rows": [
-          ["sehr sicher", "Sie muss krank sein.", "Ich bin überzeugt, dass sie krank ist. · Sicher ist sie krank."],
-          ["ziemlich sicher", "Sie dürfte krank sein.", "Vermutlich ist sie krank. · Wahrscheinlich ist sie krank."],
-          ["möglich", "Sie könnte krank sein.", "Vielleicht ist sie krank. · Möglicherweise ist sie krank."],
-          ["ausgeschlossen", "Sie kann nicht krank sein.", "Es ist unmöglich, dass sie krank ist."],
-          ["andere sagen es", "Sie soll krank sein.", "Angeblich ist sie krank. · Man sagt, dass sie krank ist."],
-          ["sie sagt es selbst", "Sie will krank sein.", "Sie behauptet, krank zu sein."]
+          [
+            "sehr sicher",
+            "Sie muss krank sein.",
+            "Ich bin überzeugt, dass sie krank ist. · Sicher ist sie krank."
+          ],
+          [
+            "ziemlich sicher",
+            "Sie dürfte krank sein.",
+            "Vermutlich ist sie krank. · Wahrscheinlich ist sie krank."
+          ],
+          [
+            "möglich",
+            "Sie könnte krank sein.",
+            "Vielleicht ist sie krank. · Möglicherweise ist sie krank."
+          ],
+          [
+            "ausgeschlossen",
+            "Sie kann nicht krank sein.",
+            "Es ist unmöglich, dass sie krank ist."
+          ],
+          [
+            "andere sagen es",
+            "Sie soll krank sein.",
+            "Angeblich ist sie krank. · Man sagt, dass sie krank ist."
+          ],
+          [
+            "sie sagt es selbst",
+            "Sie will krank sein.",
+            "Sie behauptet, krank zu sein."
+          ]
         ]
       },
       "tip": "Mit „sollen“ und „wollen“ hältst du Abstand: Du gibst eine Behauptung nur weiter. Bei „wollen“ schwingt oft ein leiser Zweifel mit. „Er will den Müll rausgebracht haben“ klingt nach „Das behauptet er jedenfalls“.",
       "lead": "Forme die Sätze um. Die Tabelle zeigt dir, welches Modalverb zu welcher Umschreibung gehört.",
       "items": [
-        { "source": "Man sagt, dass die Deutschen immer pünktlich sind.", "text": "Die Deutschen {sollen} immer pünktlich {sein}.", "explanation": "„Man sagt“ → sollen + Infinitiv: Der Sprecher gibt weiter, was andere behaupten." },
-        { "source": "Ich bin überzeugt, dass der Supermarkt heute geschlossen ist.", "text": "Der Supermarkt {muss} heute geschlossen sein.", "explanation": "„Ich bin überzeugt“ → müssen im Indikativ: Der Sprecher ist sich sehr sicher." },
-        { "source": "Vermutlich kostet der Punsch hier mehr als im letzten Jahr.", "text": "Der Punsch {dürfte} hier mehr kosten als im letzten Jahr.", "explanation": "„Vermutlich“ → dürfte. In dieser Bedeutung steht „dürfen“ immer im Konjunktiv II." },
-        { "source": "Jonas behauptet, dass er den neuen Putzplan nicht gesehen hat.", "text": "Jonas {will} den neuen Putzplan nicht gesehen {haben}.", "explanation": "Behauptung über sich selbst → wollen + Partizip II + haben." },
-        { "source": "Sicher hat Meena das Schild an der Tür übersehen.", "text": "Meena {muss} das Schild an der Tür übersehen {haben}.", "explanation": "„Sicher“ → müssen. Vergangenheit: Partizip II + haben am Satzende." },
-        { "source": "Angeblich ist der Leipziger Weihnachtsmarkt schon im 15. Jahrhundert entstanden.", "text": "Der Leipziger Weihnachtsmarkt {soll} schon im 15. Jahrhundert entstanden {sein}.", "explanation": "„Angeblich“ → sollen. „entstehen“ bildet das Perfekt mit „sein“, deshalb: entstanden sein." },
-        { "source": "Es ist unmöglich, dass die Nachbarin uns gehört hat.", "text": "Die Nachbarin {kann} uns {nicht} gehört haben.", "explanation": "„Es ist unmöglich“ → kann nicht + Partizip II + haben." },
-        { "source": "Vielleicht hat Carla die Flaschen schon weggebracht.", "text": "Carla {könnte|kann} die Flaschen schon weggebracht haben.", "explanation": "„Vielleicht“ → könnte (oder kann): Es ist möglich, aber nicht sicher." },
-        { "text": "Im Radio heißt es, auf dem Markt sei kein Platz mehr. Der Markt {soll} völlig überfüllt sein.", "choices": ["soll", "will", "möchte"], "explanation": "Der Sprecher gibt eine fremde Behauptung weiter: sollen. „wollen“ passt nur, wenn jemand etwas über sich selbst behauptet." }
-      ]
+        {
+          "source": "Man sagt, dass die Deutschen immer pünktlich sind.",
+          "text": "Die Deutschen {sollen} immer pünktlich {sein}.",
+          "explanation": "„Man sagt“ → sollen + Infinitiv: Der Sprecher gibt weiter, was andere behaupten."
+        },
+        {
+          "source": "Ich bin überzeugt, dass der Supermarkt heute geschlossen ist.",
+          "text": "Der Supermarkt {muss} heute geschlossen sein.",
+          "explanation": "„Ich bin überzeugt“ → müssen im Indikativ: Der Sprecher ist sich sehr sicher."
+        },
+        {
+          "source": "Vermutlich kostet der Punsch hier mehr als im letzten Jahr.",
+          "text": "Der Punsch {dürfte} hier mehr kosten als im letzten Jahr.",
+          "explanation": "„Vermutlich“ → dürfte. In dieser Bedeutung steht „dürfen“ immer im Konjunktiv II."
+        },
+        {
+          "source": "Jonas behauptet, dass er den neuen Putzplan nicht gesehen hat.",
+          "text": "Jonas {will} den neuen Putzplan nicht gesehen {haben}.",
+          "explanation": "Behauptung über sich selbst → wollen + Partizip II + haben."
+        },
+        {
+          "source": "Sicher hat Meena das Schild an der Tür übersehen.",
+          "text": "Meena {muss} das Schild an der Tür übersehen {haben}.",
+          "explanation": "„Sicher“ → müssen. Vergangenheit: Partizip II + haben am Satzende."
+        },
+        {
+          "source": "Angeblich ist der Leipziger Weihnachtsmarkt schon im 15. Jahrhundert entstanden.",
+          "text": "Der Leipziger Weihnachtsmarkt {soll} schon im 15. Jahrhundert entstanden {sein}.",
+          "explanation": "„Angeblich“ → sollen. „entstehen“ bildet das Perfekt mit „sein“, deshalb: entstanden sein."
+        },
+        {
+          "source": "Es ist unmöglich, dass die Nachbarin uns gehört hat.",
+          "text": "Die Nachbarin {kann} uns {nicht} gehört haben.",
+          "explanation": "„Es ist unmöglich“ → kann nicht + Partizip II + haben."
+        },
+        {
+          "source": "Vielleicht hat Carla die Flaschen schon weggebracht.",
+          "text": "Carla {könnte|kann} die Flaschen schon weggebracht haben.",
+          "explanation": "„Vielleicht“ → könnte (oder kann): Es ist möglich, aber nicht sicher."
+        },
+        {
+          "source": "Angeblich hat die Hausverwaltung den neuen Fahrstuhl schon in Betrieb genommen.",
+          "text": "Die Hausverwaltung {soll} den neuen Fahrstuhl schon in Betrieb genommen {haben}.",
+          "card": "nv-034",
+          "explanation": "„Angeblich“ → sollen. Vergangenheit: Partizip II + haben. „Etwas in Betrieb nehmen“ heißt: es zum ersten Mal einschalten und benutzen."
+        },
+        {
+          "source": "Vermutlich bringt der Weihnachtsmarkt den Hotels der Stadt einen kleinen Aufschwung.",
+          "text": "Der Weihnachtsmarkt {dürfte} den Hotels der Stadt einen kleinen Aufschwung bringen.",
+          "card": "ws-n-004",
+          "explanation": "„Vermutlich“ → dürfte + Infinitiv. „Der Aufschwung“ ist eine deutliche Verbesserung der wirtschaftlichen Lage."
+        },
+        {
+          "text": "Im Radio heißt es, auf dem Markt sei kein Platz mehr. Der Markt {soll} völlig überfüllt sein.",
+          "choices": [
+            "soll",
+            "will",
+            "möchte"
+          ],
+          "explanation": "Der Sprecher gibt eine fremde Behauptung weiter: sollen. „wollen“ passt nur, wenn jemand etwas über sich selbst behauptet."
+        }
+      ],
+      "spoken": {
+        "usage": "teilweise",
+        "text": "Ein Teil dieser Formen ist im Alltag quicklebendig: „Das muss ein Fehler sein“, „Das kann nicht stimmen“, „Sie könnte noch in der Bib sein“, „Der Zug soll Verspätung haben“ und „Das müsste reichen“ hörst du in jeder WG-Küche. „Dürfte“ kennst du dagegen vor allem aus Nachrichten, Vorträgen und geschriebenen Texten; im Gespräch sagt man lieber „wahrscheinlich“ oder „wohl“. „Wollen“ als Behauptung („Er will nichts gewusst haben“) steht fast nur in Zeitungs- und Gerichtsberichten, und „mögen“ als Vermutung lebt nur noch in der festen Wendung „Mag sein“. Statt des Modalverbs nimmt man im Alltag meist ein kleines Wort: bestimmt, wahrscheinlich, vielleicht, angeblich, oft mit einem angehängten „glaub ich“.",
+        "alternatives": [
+          {
+            "written": "Der Punsch dürfte inzwischen kalt sein.",
+            "spoken": "Der Punsch ist wahrscheinlich schon kalt."
+          },
+          {
+            "written": "Meena muss das Schild an der Tür übersehen haben.",
+            "spoken": "Meena hat das Schild bestimmt übersehen."
+          },
+          {
+            "written": "Jonas will den neuen Putzplan nicht gesehen haben.",
+            "spoken": "Jonas sagt, er hat den neuen Putzplan nicht gesehen."
+          },
+          {
+            "written": "Der Markt soll bereits im 15. Jahrhundert entstanden sein.",
+            "spoken": "Den Markt gibt’s angeblich schon seit dem 15. Jahrhundert."
+          },
+          {
+            "written": "Carla könnte die Flaschen schon weggebracht haben.",
+            "spoken": "Vielleicht hat Carla die Flaschen schon weggebracht."
+          }
+        ]
+      }
     },
     {
       "id": "s6",
@@ -105,16 +270,123 @@
       "explanation": "Hinter den Buchstaben „ch“ stecken zwei verschiedene Laute. Nach a, o, u und au spricht man den ach-Laut, weit hinten im Mund: lachen, doch, Buch, auch. Nach allen anderen Vokalen, nach l, n und r sowie in der Endung -chen spricht man den ich-Laut, weit vorn am Gaumen: ich, Licht, Bücher, Milch, durch, Plätzchen.\n\nWeder im Tamil noch im Malayalam gibt es diese beiden Laute als eigene Laute. Viele Lernende ersetzen sie deshalb durch k, sch oder h. Dann wird aus „nicht“ schnell „nischt“ oder „nikt“, und aus der Kirche wird eine Kirsche.\n\nDie Endung -ig klingt in der Standardaussprache am Wortende wie „-ich“: wichtig, ruhig, zwanzig. Folgt ein Vokal, spricht man ein g: wichtige, ruhige. In Süddeutschland hört man am Wortende oft auch „-ik“.",
       "tip": "Für den ich-Laut: Sprich ein langes „j“ wie in „ja“ (wie ய im Tamil oder യ im Malayalam) und lass dann die Stimme weg, sodass nur noch Luft zu hören ist. Die Lippen sind breit wie beim Lächeln. Für den ach-Laut: Heb die Zunge hinten wie für ein „k“, aber verschließ den Weg nicht ganz. Die Luft reibt hinten am Gaumen.",
       "items": [
-        { "text": "das Licht – er lacht", "note": "ich-Laut nach i, ach-Laut nach a" },
-        { "text": "die Bücher – das Buch", "note": "Plural mit ich-Laut, Singular mit ach-Laut" },
-        { "text": "Milch, durch, manchmal", "note": "nach l, r und n immer der ich-Laut" },
-        { "text": "das Plätzchen, das Häuschen, ein bisschen", "note": "-chen immer mit ich-Laut" },
-        { "text": "die Kirche – die Kirsche", "note": "ich-Laut mit breiten Lippen, sch mit runden Lippen" },
-        { "text": "pünktlich, ruhig, zwanzig", "note": "-lich und -ig klingen am Wortende gleich" },
-        { "text": "wichtig – wichtige, ruhig – ruhige", "note": "am Wortende wie „ich“, vor Vokal mit g" },
-        { "text": "Am Sonntag ist es in der Nachbarschaft ruhig, aber nicht langweilig." },
-        { "text": "Ich möchte noch acht Plätzchen und ein bisschen Milch." },
-        { "text": "Zwanzig freche Wichtel suchen nachts köstliche Plätzchen.", "note": "Zungenbrecher: erst langsam, dann schneller" }
+        {
+          "text": "das Licht – er lacht",
+          "note": "ich-Laut nach i, ach-Laut nach a"
+        },
+        {
+          "text": "die Bücher – das Buch",
+          "note": "Plural mit ich-Laut, Singular mit ach-Laut"
+        },
+        {
+          "text": "Milch, durch, manchmal",
+          "note": "nach l, r und n immer der ich-Laut"
+        },
+        {
+          "text": "das Plätzchen, das Häuschen, ein bisschen",
+          "note": "-chen immer mit ich-Laut"
+        },
+        {
+          "text": "die Kirche – die Kirsche",
+          "note": "ich-Laut mit breiten Lippen, sch mit runden Lippen"
+        },
+        {
+          "text": "pünktlich, ruhig, zwanzig",
+          "note": "-lich und -ig klingen am Wortende gleich"
+        },
+        {
+          "text": "wichtig – wichtige, ruhig – ruhige",
+          "note": "am Wortende wie „ich“, vor Vokal mit g"
+        },
+        {
+          "text": "Am Sonntag ist es in der Nachbarschaft ruhig, aber nicht langweilig."
+        },
+        {
+          "text": "Ich möchte noch acht Plätzchen und ein bisschen Milch."
+        },
+        {
+          "text": "Zwanzig freche Wichtel suchen nachts köstliche Plätzchen.",
+          "note": "Zungenbrecher: erst langsam, dann schneller"
+        }
+      ]
+    },
+    {
+      "id": "s16",
+      "type": "wortschatz",
+      "title": "Woran, worüber, worum?",
+      "minutes": 6,
+      "lead": "Zehn Ausdrücke, die ohne ihre Präposition nicht funktionieren. Ergänze oder wähle aus.",
+      "items": [
+        {
+          "text": "Im Bad ist ein dunkler Fleck an der Decke. Es besteht der Verdacht {auf} Schimmel.",
+          "card": "c1-np-021",
+          "explanation": "der Verdacht auf + Akk.: Man glaubt, dass etwas Schlechtes vorliegt, weiß es aber noch nicht sicher."
+        },
+        {
+          "text": "Händler und Gewerkschaften ringen seit Jahren {um} eine Lösung für den Sonntag.",
+          "choices": [
+            "um",
+            "für",
+            "über"
+          ],
+          "card": "c1-vp-024",
+          "explanation": "ringen um + Akk.: sehr hart um etwas kämpfen, hier um eine Lösung."
+        },
+        {
+          "text": "Das Interesse {an} Carlas Essay ist im Seminar groß.",
+          "choices": [
+            "an",
+            "über",
+            "auf"
+          ],
+          "card": "np-003",
+          "explanation": "das Interesse an + Dat.: Die anderen möchten mehr darüber wissen."
+        },
+        {
+          "text": "Meena stört die Abhängigkeit {von} ihrem Handy: Ohne Karten-App findet sie in Leipzig noch nichts.",
+          "card": "np-025",
+          "explanation": "die Abhängigkeit von + Dat.; ebenso: abhängig von, abhängen von."
+        },
+        {
+          "text": "Das Uniradio berichtet in dieser Woche {über} den Weihnachtsmarkt.",
+          "choices": [
+            "über",
+            "an",
+            "auf"
+          ],
+          "card": "vp-041",
+          "explanation": "berichten über + Akk.: erzählen, was passiert ist."
+        },
+        {
+          "text": "Die Hausverwaltung soll bis Freitag {zu} den Beschwerden Stellung nehmen.",
+          "choices": [
+            "zu",
+            "über",
+            "auf"
+          ],
+          "card": "nv-012",
+          "explanation": "Stellung nehmen zu + Dat.: seine Meinung zu einem Thema sagen. Das Nomen dazu heißt „die Stellungnahme“."
+        },
+        {
+          "text": "Der neue Pfandautomat ist noch {mit} Fehlern behaftet: Jede dritte Flasche kommt wieder heraus.",
+          "card": "c1-ap-005",
+          "explanation": "behaftet mit + Dat.: Etwas Negatives gehört dazu. Ein Ausdruck der Schriftsprache."
+        },
+        {
+          "text": "Die Verhandlung {mit} dem Vermieter {über} die Nebenkosten hat zwei Stunden gedauert.",
+          "card": "np-015",
+          "explanation": "die Verhandlung mit + Dat. (Partner) über + Akk. (Thema)."
+        },
+        {
+          "text": "Als Mieterin darf Carla Einsicht {in} die Nebenkostenabrechnung nehmen.",
+          "card": "c1-nv-022",
+          "explanation": "Einsicht nehmen in + Akk.: ein Dokument ansehen dürfen. Typisches Behördendeutsch; im Alltag sagt man „sich etwas ansehen“."
+        },
+        {
+          "text": "Carla möchte auch Meena {in} die Planung der WG-Feier einbeziehen.",
+          "card": "px-058",
+          "explanation": "einbeziehen in + Akk.: jemanden mitmachen lassen. Das Verb ist trennbar: Sie bezieht Meena ein."
+        }
       ]
     },
     {
@@ -122,7 +394,7 @@
       "type": "story",
       "title": "Drei Euro Pfand",
       "minutes": 3,
-      "text": "Freitagabend auf dem Leipziger Marktplatz. Vor dem Alten Rathaus leuchtet der große Weihnachtsbaum, es riecht nach gebrannten Mandeln, und Meena hält zum ersten Mal einen Becher heißen Punsch in den Händen.\n\n„Drei Euro Pfand“, staunt sie. „Sogar hier.“\n\n„Natürlich“, sagt Jonas. „Den Becher gibst du nachher zurück. Oder du behältst ihn als Andenken.“\n\nAnjali zeichnet schon die Buden in ihr Skizzenbuch. „Ihr Deutschen sollt ja keinen Spaß verstehen. Aber wer bei minus zwei Grad freiwillig draußen steht und singt, muss ziemlich viel Humor haben.“\n\n„Das Klischee [[trifft|px-073]] sowieso nur auf Jonas zu“, sagt Carla. „Er [[hält sich|vp-031]] sogar an den Putzplan.“\n\n„Einer muss es ja tun“, sagt Jonas.\n\nCarla [[beharrt darauf|c1-vp-042]], dass es „die Deutschen“ gar nicht gibt. „Zwischen Stuttgart und Pirna liegen Welten. Wer das [[außer Acht lässt|c1-nv-003]], versteht überhaupt nichts.“\n\nMeena wärmt sich die Finger am Becher. [[In Bezug auf|c1-np-008b]] den Sonntag ist sie noch nicht überzeugt, aber sie ist diesem Land ausgesprochen [[dankbar für|ap-010]] die gebrannten Mandeln.\n\nDa tritt ein junger Mann mit Mikrofon an ihren Stehtisch. „Entschuldigung, ich bin vom Uniradio. Hätte jemand von euch zwei Minuten Zeit?“",
+      "text": "Freitagabend auf dem Leipziger Marktplatz. Vor dem Alten Rathaus leuchtet der große Weihnachtsbaum, es riecht nach gebrannten Mandeln, und Meena hält zum ersten Mal einen Becher heißen Punsch in den Händen.\n\n„Drei Euro Pfand“, staunt sie. „Sogar hier.“\n\n„Natürlich“, sagt Jonas. „Den Becher gibst du nachher zurück. Oder du behältst ihn als Andenken.“\n\nAnjali zeichnet schon die Buden in ihr Skizzenbuch. „Ihr Deutschen sollt ja keinen Spaß verstehen. Aber wer bei minus zwei Grad freiwillig draußen steht und singt, muss ziemlich viel Humor haben.“\n\n„Wer [[unterstellt|px-091]] uns denn so etwas?“, fragt Jonas.\n\n„Das Klischee [[trifft|px-073]] sowieso nur auf dich zu“, sagt Carla. „Du [[hältst dich|vp-031]] sogar an den Putzplan.“\n\n„Einer muss es ja tun“, sagt Jonas.\n\nCarla [[beharrt darauf|c1-vp-042]], dass es „die Deutschen“ gar nicht gibt. „[[Mit solchen Sätzen wäre ich vorsichtig|ap-026]]. Zwischen Stuttgart und Pirna liegen Welten. Wer das [[außer Acht lässt|c1-nv-003]], versteht überhaupt nichts.“\n\nMeena wärmt sich die Finger am Becher. [[In Bezug auf|c1-np-008b]] den Sonntag ist sie noch nicht überzeugt, aber sie ist diesem Land ausgesprochen [[dankbar für|ap-010]] die gebrannten Mandeln.\n\nDa tritt ein junger Mann mit Mikrofon an ihren Stehtisch. „Entschuldigung, ich bin vom Uniradio. Hätte jemand von euch zwei Minuten Zeit?“",
       "prompt": "Welches Klischee über dein Land hörst du oft? Was antwortest du darauf?"
     },
     {
@@ -132,31 +404,225 @@
       "minutes": 8,
       "intro": "Der Reporter vom Uniradio hat sich Carla ausgesucht. Sie studiert Soziologie und hat zu Klischees eine klare Meinung. Die beiden sprechen schnell und locker, wie man es im Radio eben tut.",
       "speakers": {
-        "R": { "name": "Reporter", "voice": "m" },
-        "C": { "name": "Carla", "voice": "f" }
+        "R": {
+          "name": "Reporter",
+          "voice": "m"
+        },
+        "C": {
+          "name": "Carla",
+          "voice": "f"
+        }
       },
       "transcript": [
-        { "speaker": "R", "text": "Hallo zusammen, hier ist das Uniradio, heute direkt vom Leipziger Weihnachtsmarkt. Unser Thema in dieser Woche: Typisch deutsch, was soll das eigentlich sein? Neben mir steht Carla, sie studiert Soziologie. Carla, die Deutschen sollen ja pünktlich, ordentlich und ein bisschen steif sein. Stimmt das?" },
-        { "speaker": "C", "text": "Na ja, also ganz aus der Luft gegriffen ist das nicht. Aber ich wäre da vorsichtig. Wer schon mal im Winter auf einen Zug gewartet hat, der weiß: Mit der Pünktlichkeit ist das so eine Sache." },
-        { "speaker": "R", "text": "Okay, der Punkt geht an dich. Aber woher kommt dieses Bild dann?" },
-        { "speaker": "C", "text": "Ich glaube, es geht weniger um die Uhr als um Verlässlichkeit. Wenn wir uns für acht verabreden, dann gilt das eben. Von außen wird das gern mit Strenge verwechselt." },
-        { "speaker": "R", "text": "Deine Mitbewohnerin kommt aus Indien, hast du vorhin erzählt. Was hat sie denn am meisten überrascht?" },
-        { "speaker": "C", "text": "Der Sonntag, ganz klar. Sie stand neulich vor dem Supermarkt und dachte, der muss pleite sein. Dabei war einfach nur Sonntag." },
-        { "speaker": "R", "text": "Und du, findest du die Sonntagsruhe noch zeitgemäß?" },
-        { "speaker": "C", "text": "Ehrlich gesagt, ja. Ein Tag, an dem keiner was von dir will, das hat schon was. Obwohl, bei mir zu Hause in Schwaben wird es mit der Kehrwoche manchmal übertrieben, das gebe ich zu." },
-        { "speaker": "R", "text": "Die Schwaben sollen ja sogar jeden Samstag die Straße fegen." },
-        { "speaker": "C", "text": "Meine Oma will das tatsächlich jahrzehntelang gemacht haben. Ich selbst habe in Stuttgart nie einen Besen angefasst. Du siehst, da ändert sich gerade einiges." },
-        { "speaker": "R", "text": "Also, was ist denn nun typisch deutsch?" },
-        { "speaker": "C", "text": "Wahrscheinlich, dass wir so gern darüber diskutieren, was typisch deutsch ist. Und dass wir sogar auf einen Glühweinbecher Pfand erheben." },
-        { "speaker": "R", "text": "Ein schönes Schlusswort. Danke dir, Carla, und noch einen schönen Abend!" }
+        {
+          "speaker": "R",
+          "text": "Hallo zusammen, hier ist das Uniradio, heute direkt vom Leipziger Weihnachtsmarkt. In dieser Woche berichten wir über eine einzige Frage: Typisch deutsch, was soll das eigentlich sein? Neben mir steht Carla, sie studiert Soziologie. Carla, die Deutschen sollen ja pünktlich, ordentlich und ein bisschen steif sein. Stimmt das?"
+        },
+        {
+          "speaker": "C",
+          "text": "Na ja, also ganz aus der Luft gegriffen ist das nicht. Aber mit solchen Verallgemeinerungen wäre ich vorsichtig. Wer schon mal im Winter auf einen Zug gewartet hat, der weiß: Mit der Pünktlichkeit ist das so eine Sache."
+        },
+        {
+          "speaker": "R",
+          "text": "Okay, der Punkt geht an dich. Aber woher kommt dieses Bild dann?"
+        },
+        {
+          "speaker": "C",
+          "text": "Ich glaube, es geht weniger um die Uhr als um Verlässlichkeit. Wenn wir uns für acht verabreden, dann will ich mich darauf verlassen können. Von außen wird das gern mit Strenge verwechselt."
+        },
+        {
+          "speaker": "R",
+          "text": "Deine Mitbewohnerin kommt aus Indien, hast du vorhin erzählt. Worüber hat sie sich denn am meisten gewundert?"
+        },
+        {
+          "speaker": "C",
+          "text": "Über den Sonntag, ganz klar. Sie stand neulich vor dem Supermarkt und dachte, der muss pleite sein. Dabei war einfach nur Sonntag."
+        },
+        {
+          "speaker": "R",
+          "text": "Und du, findest du die Sonntagsruhe noch zeitgemäß?"
+        },
+        {
+          "speaker": "C",
+          "text": "Ehrlich gesagt, ja. Ein Tag, an dem keiner was von dir will, das hat schon was. Obwohl, bei mir zu Hause in Schwaben ist der Ordnungssinn schon sehr ausgeprägt, Stichwort Kehrwoche. Da regen sich die Nachbarn über jedes Blatt auf der Treppe auf, das gebe ich zu."
+        },
+        {
+          "speaker": "R",
+          "text": "Die Schwaben sollen ja sogar jeden Samstag die Straße fegen."
+        },
+        {
+          "speaker": "C",
+          "text": "Meine Oma will das tatsächlich jahrzehntelang gemacht haben. Ich selbst habe in Stuttgart nie einen Besen angefasst. Du siehst, da ändert sich gerade einiges."
+        },
+        {
+          "speaker": "R",
+          "text": "Also, was ist denn nun typisch deutsch?"
+        },
+        {
+          "speaker": "C",
+          "text": "Wahrscheinlich, dass wir so gern darüber diskutieren, was typisch deutsch ist. Und dass wir sogar auf einen Glühweinbecher Pfand erheben."
+        },
+        {
+          "speaker": "R",
+          "text": "Ein schönes Schlusswort. Danke dir, Carla, und noch einen schönen Abend!"
+        }
       ],
       "items": [
-        { "question": "Worum geht es in der Sendung in dieser Woche?", "options": ["Um die Frage, was als typisch deutsch gilt.", "Um die Geschichte des Leipziger Weihnachtsmarkts.", "Um das Soziologiestudium in Leipzig."], "answer": 0, "explanation": "„Unser Thema in dieser Woche: Typisch deutsch, was soll das eigentlich sein?“" },
-        { "question": "Carla räumt ein, dass an dem Klischee etwas Wahres ist.", "options": ["Richtig", "Falsch"], "answer": 0, "explanation": "„Ganz aus der Luft gegriffen ist das nicht.“ Das heißt: Es ist nicht völlig erfunden. Trotzdem bleibt sie vorsichtig." },
-        { "question": "Wie erklärt Carla das Bild von der deutschen Pünktlichkeit?", "options": ["Die Züge seien früher pünktlicher gewesen.", "Es gehe eher um Verlässlichkeit bei Verabredungen als um die Uhr.", "Die Deutschen seien strenger als andere."], "answer": 1, "explanation": "„Es geht weniger um die Uhr als um Verlässlichkeit. Wenn wir uns für acht verabreden, dann gilt das eben.“" },
-        { "question": "Was vermutete Carlas Mitbewohnerin vor dem geschlossenen Supermarkt?", "options": ["Dass an diesem Tag ein Feiertag war.", "Dass der Laden umgebaut wurde.", "Dass der Laden pleite war."], "answer": 2, "explanation": "„Sie stand neulich vor dem Supermarkt und dachte, der muss pleite sein.“ Hier drückt „muss“ eine Vermutung aus." },
-        { "question": "Carla hat in Stuttgart selbst regelmäßig die Straße gefegt.", "options": ["Richtig", "Falsch"], "answer": 1, "explanation": "„Ich selbst habe in Stuttgart nie einen Besen angefasst.“ Nur ihre Großmutter will das jahrzehntelang gemacht haben." },
-        { "question": "Was ist laut Carla wahrscheinlich typisch deutsch?", "options": ["Dass man am Sonntag nie arbeitet.", "Dass man gern darüber diskutiert, was typisch deutsch ist.", "Dass man jeden Samstag die Straße fegt."], "answer": 1, "explanation": "„Wahrscheinlich, dass wir so gern darüber diskutieren, was typisch deutsch ist.“" }
+        {
+          "question": "Worum geht es in der Sendung in dieser Woche?",
+          "options": [
+            "Um die Frage, was als typisch deutsch gilt.",
+            "Um die Geschichte des Leipziger Weihnachtsmarkts.",
+            "Um das Soziologiestudium in Leipzig."
+          ],
+          "answer": 0,
+          "explanation": "„In dieser Woche berichten wir über eine einzige Frage: Typisch deutsch, was soll das eigentlich sein?“"
+        },
+        {
+          "question": "Carla räumt ein, dass an dem Klischee etwas Wahres ist.",
+          "options": [
+            "Richtig",
+            "Falsch"
+          ],
+          "answer": 0,
+          "explanation": "„Ganz aus der Luft gegriffen ist das nicht.“ Das heißt: Es ist nicht völlig erfunden. Trotzdem bleibt sie vorsichtig."
+        },
+        {
+          "question": "Wie erklärt Carla das Bild von der deutschen Pünktlichkeit?",
+          "options": [
+            "Die Züge seien früher pünktlicher gewesen.",
+            "Es gehe eher um Verlässlichkeit bei Verabredungen als um die Uhr.",
+            "Die Deutschen seien strenger als andere."
+          ],
+          "answer": 1,
+          "explanation": "„Es geht weniger um die Uhr als um Verlässlichkeit. Wenn wir uns für acht verabreden, dann will ich mich darauf verlassen können.“"
+        },
+        {
+          "question": "Was vermutete Carlas Mitbewohnerin vor dem geschlossenen Supermarkt?",
+          "options": [
+            "Dass an diesem Tag ein Feiertag war.",
+            "Dass der Laden umgebaut wurde.",
+            "Dass der Laden pleite war."
+          ],
+          "answer": 2,
+          "explanation": "„Sie stand neulich vor dem Supermarkt und dachte, der muss pleite sein.“ Hier drückt „muss“ eine Vermutung aus."
+        },
+        {
+          "question": "Carla hat in Stuttgart selbst regelmäßig die Straße gefegt.",
+          "options": [
+            "Richtig",
+            "Falsch"
+          ],
+          "answer": 1,
+          "explanation": "„Ich selbst habe in Stuttgart nie einen Besen angefasst.“ Nur ihre Großmutter will das jahrzehntelang gemacht haben."
+        },
+        {
+          "question": "Was ist laut Carla wahrscheinlich typisch deutsch?",
+          "options": [
+            "Dass man am Sonntag nie arbeitet.",
+            "Dass man gern darüber diskutiert, was typisch deutsch ist.",
+            "Dass man jeden Samstag die Straße fegt."
+          ],
+          "answer": 1,
+          "explanation": "„Wahrscheinlich, dass wir so gern darüber diskutieren, was typisch deutsch ist.“"
+        }
+      ],
+      "uses": [
+        "vp-041",
+        "ap-026",
+        "vp-013",
+        "vp-074",
+        "ws-a-003",
+        "c1-vp-004",
+        "vp-019"
+      ],
+      "sagmal": "Hör auf die kleinen Wörter: „Na ja“, „eben“, „das hat schon was“, „keiner was“ statt „niemand etwas“. So klingt entspanntes gesprochenes Deutsch. In einem Prüfungstext schreibst du „niemand“ und „etwas“ aus."
+    },
+    {
+      "id": "s21",
+      "type": "muendlich",
+      "title": "Wohl, bestimmt, glaub ich",
+      "minutes": 6,
+      "intro": "Im Lehrbuch vermutet man mit „dürfte“, „mag“ und „will … haben“. Am Glühweinstand klingt das wie vorgelesen. Wer im Gespräch etwas vermutet, nimmt meistens ein kleines Wort wie „wohl“, „bestimmt“ oder „wahrscheinlich“ und hängt gern ein „glaub ich“ an. Drei subjektive Modalverben hörst du trotzdem ständig: muss, kann (könnte) und soll.",
+      "tips": [
+        {
+          "tip": "„Dürfte“ bleibt auf dem Papier.",
+          "text": "Für eine vorsichtige Vermutung sagen die meisten „wahrscheinlich“ oder „wohl“ und lassen das Verb, wie es ist. „Dürfte“ hörst du eher in den Nachrichten oder im Vortrag. In der Prüfung und in formellen Mails ist es dagegen genau richtig.",
+          "steif": "Der Punsch dürfte inzwischen kalt sein.",
+          "locker": "Der Punsch is’ wohl schon kalt."
+        },
+        {
+          "tip": "„Muss“ lebt, aber „bestimmt“ ist bequemer.",
+          "text": "„Das muss ein Fehler sein“ sagt jeder. Geht es um etwas Vergangenes, weichen viele der langen Form „muss … übersehen haben“ aus und nehmen „bestimmt“ oder „sicher“ mit dem Perfekt.",
+          "steif": "Meena muss das Schild an der Tür übersehen haben.",
+          "locker": "Meena hat das Schild bestimmt übersehen."
+        },
+        {
+          "tip": "Häng ein „glaub ich“ an.",
+          "text": "Statt „Ich vermute, dass …“ sagst du den Satz ganz normal und setzt „glaub ich“ oder „denk ich“ ans Ende. Ohne das -e und ohne „dass“: Das gibt es nur im Gespräch und im Chat, nicht in der Prüfung.",
+          "steif": "Ich vermute, dass Carla noch in der Bibliothek ist.",
+          "locker": "Carla ist noch in der Bib, glaub ich."
+        },
+        {
+          "tip": "Hörensagen: „soll“ und „angeblich“.",
+          "text": "„Sollen“ ist auch im Alltag das normale Wort für alles, was man nur gehört hat. Oft kommt „angeblich“ noch dazu: „Der soll angeblich …“. Das ist doppelt und deshalb nur gesprochen in Ordnung; im geschriebenen Text entscheidest du dich für eines von beiden.",
+          "steif": "Es heißt, der Markt sei am Wochenende völlig überfüllt.",
+          "locker": "Der Markt soll am Wochenende angeblich total voll sein."
+        },
+        {
+          "tip": "„Mag sein“ ja, „will … haben“ kaum.",
+          "text": "„Mögen“ als Vermutung hörst du nur noch in „Mag sein“, und selbst da sagen die meisten „Kann sein“. Was jemand von sich behauptet, gibt man mit „er sagt“ oder „er meint“ wieder; den Zweifel zeigt der Ton oder ein „na ja“. In deinem Prüfungstext darf „will … haben“ dagegen gern stehen.",
+          "steif": "Das mag stimmen, aber Jonas will die Flaschen schon weggebracht haben.",
+          "locker": "Kann sein, aber Jonas sagt, er hat die Flaschen schon weggebracht."
+        }
+      ],
+      "items": [
+        {
+          "question": "Am Glühweinstand: Was klingt im Gespräch mit Anjali natürlicher?",
+          "options": [
+            "Auf den Becher dürften drei Euro Pfand erhoben werden.",
+            "Auf dem Becher sind wahrscheinlich drei Euro Pfand."
+          ],
+          "answer": 1,
+          "explanation": "„Dürfte“ und Passiv zusammen klingen nach Zeitungsbericht. Im Gespräch reichen „wahrscheinlich“ und ein einfaches Verb."
+        },
+        {
+          "question": "Welche dieser Vermutungen hörst du auch im Alltag ständig?",
+          "options": [
+            "Das muss ein Irrtum sein.",
+            "Das mag ein Irrtum sein.",
+            "Das dürfte ein Irrtum sein."
+          ],
+          "answer": 0,
+          "explanation": "„Muss“ als sichere Vermutung ist ganz normal gesprochenes Deutsch. „Mag“ klingt literarisch, „dürfte“ nach Nachrichten."
+        },
+        {
+          "question": "Du schreibst in der Prüfung einen Beitrag über die Sonntagsruhe. Welcher Satz passt?",
+          "options": [
+            "Diese Regel dürfte vielen Beschäftigten nützen.",
+            "Die Regel is’ wohl ganz gut für viele, glaub ich."
+          ],
+          "answer": 0,
+          "explanation": "„is’“ und „glaub ich“ gehören nur ins Gespräch und in den Chat. Im Prüfungstext zeigst du mit „dürfte“, dass du die Schriftsprache beherrschst."
+        },
+        {
+          "question": "Jonas hat nur gehört, dass der Markt morgen früher schließt. Wie sagt er es zu Meena?",
+          "options": [
+            "Dem Vernehmen nach schließt der Markt morgen bereits um acht.",
+            "Der Markt soll morgen schon um acht zumachen."
+          ],
+          "answer": 1,
+          "explanation": "„Sollen“ ist auch im Gespräch der normale Weg, Gehörtes weiterzugeben. „Dem Vernehmen nach“ steht nur in der Zeitung."
+        },
+        {
+          "question": "Carla glaubt Jonas nicht ganz. Was hörst du in der WG-Küche eher?",
+          "options": [
+            "Er will den Müll rausgebracht haben.",
+            "Er sagt, er hat den Müll rausgebracht. Na ja."
+          ],
+          "answer": 1,
+          "explanation": "Beide Sätze sind richtig. Im Alltag gibt man eine Behauptung aber mit „er sagt“ wieder, und der Zweifel steckt im „Na ja“. „Will … haben“ kennt man vor allem aus Zeitungsberichten."
+        }
       ]
     },
     {
@@ -166,14 +632,179 @@
       "minutes": 6,
       "lead": "In vier Sätzen fehlen Adjektivendungen, in vier Sätzen Präpositionen. Achte bei den Endungen darauf, ob ein Artikel davorsteht und welcher Kasus gefragt ist.",
       "items": [
-        { "text": "Auf dem Weihnachtsmarkt gibt es heiß{en} Punsch, gebrannt{e} Mandeln und frisch{es} Gebäck.", "explanation": "Ohne Artikel im Akkusativ: maskulin -en (den Punsch), Plural -e (die Mandeln), neutrum -es (das Gebäck)." },
-        { "text": "Trotz eisig{er} Kälte stehen die Leute mit gut{er} Laune vor den bunt{en} Buden.", "explanation": "trotz + Genitiv feminin ohne Artikel: -er. mit + Dativ feminin ohne Artikel: -er. Nach „den“ im Dativ Plural: -en." },
-        { "text": "An einem ruhig{en} Sonntag bleiben in den meist{en} deutsch{en} Städten die Läden geschlossen.", "explanation": "Nach „einem“ (Dativ maskulin): -en. Nach „den“ im Dativ Plural haben alle Adjektive -en." },
-        { "text": "Leer{e} Flaschen aus dünn{em} Plastik bringt man zum Automaten zurück.", "explanation": "Ohne Artikel im Akkusativ Plural: -e. aus + Dativ neutrum ohne Artikel: -em (dem Plastik)." },
-        { "text": "Meena wundert sich {über} die geschlossenen Läden, und Carla ist in dieser Woche {für} das Treppenhaus zuständig.", "explanation": "sich wundern über + Akk.; zuständig für + Akk." },
-        { "text": "Die Nachbarin hat sich {bei} der Hausverwaltung {über} den Lärm am Sonntag beschwert.", "explanation": "sich beschweren bei + Dat. (bei wem?) über + Akk. (worüber?)." },
-        { "text": "Jonas hält sich {an} den Putzplan und beharrt {auf} festen Regeln. {Auf} ihn kann man sich verlassen.", "explanation": "sich halten an + Akk.; beharren auf + Dat.; sich verlassen auf + Akk." },
-        { "text": "Meena entschuldigt sich {bei} der Nachbarin {für} den Lärm und ist ihr dankbar {für} ihre Geduld.", "explanation": "sich entschuldigen bei + Dat. für + Akk.; dankbar für + Akk." }
+        {
+          "text": "Auf dem Weihnachtsmarkt gibt es heiß{en} Punsch, gebrannt{e} Mandeln und frisch{es} Gebäck.",
+          "explanation": "Ohne Artikel im Akkusativ: maskulin -en (den Punsch), Plural -e (die Mandeln), neutrum -es (das Gebäck)."
+        },
+        {
+          "text": "Trotz eisig{er} Kälte stehen die Leute mit gut{er} Laune vor den bunt{en} Buden.",
+          "explanation": "trotz + Genitiv feminin ohne Artikel: -er. mit + Dativ feminin ohne Artikel: -er. Nach „den“ im Dativ Plural: -en."
+        },
+        {
+          "text": "An einem ruhig{en} Sonntag bleiben in den meist{en} deutsch{en} Städten die Läden geschlossen.",
+          "explanation": "Nach „einem“ (Dativ maskulin): -en. Nach „den“ im Dativ Plural haben alle Adjektive -en."
+        },
+        {
+          "text": "Leer{e} Flaschen aus dünn{em} Plastik bringt man zum Automaten zurück.",
+          "explanation": "Ohne Artikel im Akkusativ Plural: -e. aus + Dativ neutrum ohne Artikel: -em (dem Plastik)."
+        },
+        {
+          "text": "Meena wundert sich {über} die geschlossenen Läden, und Carla ist in dieser Woche {für} das Treppenhaus zuständig.",
+          "explanation": "sich wundern über + Akk.; zuständig für + Akk."
+        },
+        {
+          "text": "Die Nachbarin hat sich {bei} der Hausverwaltung {über} den Lärm am Sonntag beschwert.",
+          "explanation": "sich beschweren bei + Dat. (bei wem?) über + Akk. (worüber?)."
+        },
+        {
+          "text": "Jonas hält sich {an} den Putzplan und beharrt {auf} festen Regeln. {Auf} ihn kann man sich verlassen.",
+          "explanation": "sich halten an + Akk.; beharren auf + Dat.; sich verlassen auf + Akk."
+        },
+        {
+          "text": "Meena entschuldigt sich {bei} der Nachbarin {für} den Lärm und ist ihr dankbar {für} ihre Geduld.",
+          "explanation": "sich entschuldigen bei + Dat. für + Akk.; dankbar für + Akk."
+        }
+      ],
+      "uses": [
+        "vp-074",
+        "ap-001",
+        "vp-005",
+        "vp-031",
+        "c1-vp-042",
+        "vp-013",
+        "vp-008",
+        "ap-010"
+      ]
+    },
+    {
+      "id": "s19",
+      "type": "spiel",
+      "game": "blitz",
+      "title": "Präpositionen im Sekundentakt",
+      "minutes": 3,
+      "lead": "Kurz durchatmen: nicht lange nachdenken, einfach tippen.",
+      "prompt": "Welche Präposition passt?",
+      "items": [
+        {
+          "text": "der Verdacht …",
+          "options": [
+            "auf",
+            "über",
+            "an"
+          ],
+          "answer": 0,
+          "card": "c1-np-021"
+        },
+        {
+          "text": "ringen …",
+          "options": [
+            "für",
+            "um",
+            "an"
+          ],
+          "answer": 1,
+          "card": "c1-vp-024"
+        },
+        {
+          "text": "das Interesse …",
+          "options": [
+            "über",
+            "auf",
+            "an"
+          ],
+          "answer": 2,
+          "card": "np-003"
+        },
+        {
+          "text": "die Abhängigkeit …",
+          "options": [
+            "von",
+            "an",
+            "zu"
+          ],
+          "answer": 0,
+          "card": "np-025"
+        },
+        {
+          "text": "berichten …",
+          "options": [
+            "an",
+            "auf",
+            "über"
+          ],
+          "answer": 2,
+          "card": "vp-041"
+        },
+        {
+          "text": "Stellung nehmen …",
+          "options": [
+            "über",
+            "zu",
+            "an"
+          ],
+          "answer": 1,
+          "card": "nv-012"
+        },
+        {
+          "text": "jemanden einbeziehen …",
+          "options": [
+            "in",
+            "an",
+            "zu"
+          ],
+          "answer": 0,
+          "card": "px-058"
+        },
+        {
+          "text": "die Verhandlung … den Preis",
+          "options": [
+            "für",
+            "an",
+            "über"
+          ],
+          "answer": 2,
+          "card": "np-015"
+        },
+        {
+          "text": "behaftet …",
+          "options": [
+            "von",
+            "mit",
+            "an"
+          ],
+          "answer": 1,
+          "card": "c1-ap-005"
+        },
+        {
+          "text": "Einsicht nehmen …",
+          "options": [
+            "in",
+            "an",
+            "auf"
+          ],
+          "answer": 0,
+          "card": "c1-nv-022"
+        },
+        {
+          "text": "sich aufregen …",
+          "options": [
+            "an",
+            "für",
+            "über"
+          ],
+          "answer": 2,
+          "card": "c1-vp-004"
+        },
+        {
+          "text": "sich erholen …",
+          "options": [
+            "aus",
+            "von",
+            "bei"
+          ],
+          "answer": 1,
+          "card": "vp-059"
+        }
       ]
     },
     {
@@ -182,18 +813,279 @@
       "title": "Warum sonntags alles zu ist",
       "minutes": 8,
       "lead": "Jonas hat Meena einen kurzen Text über die Sonntagsruhe herausgesucht. Wähle für jede Lücke das passende Wort.",
-      "text": "Dass die Geschäfte in Deutschland sonntags geschlossen bleiben, hat eine lange Geschichte. Schon die Weimarer Verfassung von 1919 stellte den Sonntag {1} Schutz: Er sollte ein Tag der Arbeitsruhe sein. Diese Regelung wurde 1949 ins Grundgesetz übernommen und gilt {2} heute.\n\nGanz so streng, {3} es scheint, ist die Sonntagsruhe allerdings nicht. Bäckereien dürfen einige Stunden öffnen, und an Tankstellen und in großen Bahnhöfen {4} sich fast immer etwas einkaufen. Seit 2006 sind die Bundesländer {5} die Ladenöffnung zuständig; {6} unterscheiden sich die Regeln von Land zu Land. Vielerorts gibt es zudem einige verkaufsoffene Sonntage im Jahr.\n\n{7} den Sinn der Sonntagsruhe wird immer wieder diskutiert. Händler weisen {8} hin, dass im Internet rund um die Uhr eingekauft wird. Gewerkschaften und Kirchen {9} beharren auf dem freien Tag: Die Beschäftigten bräuchten Zeit, {10} sich von der Arbeitswoche zu erholen.",
+      "text": "Dass die Geschäfte in Deutschland sonntags geschlossen bleiben, hat eine lange Geschichte. Schon die Weimarer Verfassung von 1919 stellte den Sonntag {1} Schutz: Er sollte ein Tag der Arbeitsruhe sein. Diese Regelung wurde 1949 ins Grundgesetz übernommen und gilt {2} heute.\n\nGanz so streng, {3} es scheint, ist die Sonntagsruhe allerdings nicht. Bäckereien dürfen einige Stunden öffnen, und an Tankstellen und in großen Bahnhöfen {4} sich fast immer etwas einkaufen. Seit 2006 sind die Bundesländer {5} die Ladenöffnung zuständig; {6} unterscheiden sich die Regeln von Land zu Land. Vielerorts gibt es zudem einige verkaufsoffene Sonntage im Jahr.\n\n{7} den Sinn der Sonntagsruhe wird immer wieder diskutiert. Händler weisen {8} hin, dass im Internet rund um die Uhr eingekauft wird; das Verbot begünstige nur den Onlinehandel. Gewerkschaften und Kirchen {9} beharren auf dem freien Tag: Die Beschäftigten bräuchten Zeit, {10} sich von der Arbeitswoche zu erholen. Die Sonntagsruhe steht damit in einem Spannungsfeld zwischen wirtschaftlichen Interessen und dem Schutz der Beschäftigten.",
       "gaps": [
-        { "options": ["unter", "in", "auf", "bei"], "answer": 0, "explanation": "Feste Verbindung: etwas unter Schutz stellen." },
-        { "options": ["seit", "bis", "ab", "von"], "answer": 1, "explanation": "„bis heute“ = von damals bis jetzt. „seit heute“ und „ab heute“ würden bedeuten, dass die Regelung erst jetzt beginnt." },
-        { "options": ["als", "wenn", "wie", "dass"], "answer": 2, "explanation": "Vergleich mit „so“: so streng, wie es scheint. „als“ steht nur nach dem Komparativ (strenger, als …)." },
-        { "options": ["kann", "lässt", "wird", "ist"], "answer": 1, "explanation": "sich lassen + Infinitiv (= man kann dort einkaufen). Nur „lassen“ verbindet sich hier mit „sich“ und dem Infinitiv." },
-        { "options": ["über", "an", "zu", "für"], "answer": 3, "explanation": "zuständig für + Akk." },
-        { "options": ["folglich", "dennoch", "stattdessen", "andernfalls"], "answer": 0, "explanation": "Folge: Jedes Land entscheidet selbst, folglich (= deshalb) sind die Regeln verschieden." },
-        { "options": ["Um", "An", "Über", "Von"], "answer": 2, "explanation": "diskutieren über + Akk.: Über den Sinn wird diskutiert." },
-        { "options": ["daran", "darauf", "dafür", "dazu"], "answer": 1, "explanation": "hinweisen auf + Akk.; vor einem dass-Satz steht das da-Wort: darauf." },
-        { "options": ["folglich", "nämlich", "sonst", "hingegen"], "answer": 3, "explanation": "Gegensatz zu den Händlern: hingegen. Es kann direkt hinter dem Subjekt stehen; die anderen Wörter passen weder an diese Stelle noch zum Sinn." },
-        { "options": ["um", "damit", "dass", "als"], "answer": 0, "explanation": "Zweck mit Infinitiv: um … zu. Nach „damit“ und „dass“ müsste ein Nebensatz mit konjugiertem Verb folgen." }
+        {
+          "options": [
+            "unter",
+            "in",
+            "auf",
+            "bei"
+          ],
+          "answer": 0,
+          "explanation": "Feste Verbindung: etwas unter Schutz stellen."
+        },
+        {
+          "options": [
+            "seit",
+            "bis",
+            "ab",
+            "von"
+          ],
+          "answer": 1,
+          "explanation": "„bis heute“ = von damals bis jetzt. „seit heute“ und „ab heute“ würden bedeuten, dass die Regelung erst jetzt beginnt."
+        },
+        {
+          "options": [
+            "als",
+            "wenn",
+            "wie",
+            "dass"
+          ],
+          "answer": 2,
+          "explanation": "Vergleich mit „so“: so streng, wie es scheint. „als“ steht nur nach dem Komparativ (strenger, als …)."
+        },
+        {
+          "options": [
+            "kann",
+            "lässt",
+            "wird",
+            "ist"
+          ],
+          "answer": 1,
+          "explanation": "sich lassen + Infinitiv (= man kann dort einkaufen). Nur „lassen“ verbindet sich hier mit „sich“ und dem Infinitiv."
+        },
+        {
+          "options": [
+            "über",
+            "an",
+            "zu",
+            "für"
+          ],
+          "answer": 3,
+          "explanation": "zuständig für + Akk."
+        },
+        {
+          "options": [
+            "folglich",
+            "dennoch",
+            "stattdessen",
+            "andernfalls"
+          ],
+          "answer": 0,
+          "explanation": "Folge: Jedes Land entscheidet selbst, folglich (= deshalb) sind die Regeln verschieden."
+        },
+        {
+          "options": [
+            "Um",
+            "An",
+            "Über",
+            "Von"
+          ],
+          "answer": 2,
+          "explanation": "diskutieren über + Akk.: Über den Sinn wird diskutiert."
+        },
+        {
+          "options": [
+            "daran",
+            "darauf",
+            "dafür",
+            "dazu"
+          ],
+          "answer": 1,
+          "explanation": "hinweisen auf + Akk.; vor einem dass-Satz steht das da-Wort: darauf."
+        },
+        {
+          "options": [
+            "folglich",
+            "nämlich",
+            "sonst",
+            "hingegen"
+          ],
+          "answer": 3,
+          "explanation": "Gegensatz zu den Händlern: hingegen. Es kann direkt hinter dem Subjekt stehen; die anderen Wörter passen weder an diese Stelle noch zum Sinn."
+        },
+        {
+          "options": [
+            "um",
+            "damit",
+            "dass",
+            "als"
+          ],
+          "answer": 0,
+          "explanation": "Zweck mit Infinitiv: um … zu. Nach „damit“ und „dass“ müsste ein Nebensatz mit konjugiertem Verb folgen."
+        }
+      ],
+      "uses": [
+        "ap-001",
+        "vp-019",
+        "c1-vp-042",
+        "vp-059",
+        "ws-k-005",
+        "ws-v-006",
+        "ws-n-045"
+      ],
+      "sagmal": "„Folglich“ und „hingegen“ liest du in Sachtexten. Am Küchentisch würde Jonas sagen: „Jedes Land entscheidet das selbst, deshalb ist es überall anders“ und „Die Gewerkschaften wollen aber den freien Tag behalten.“"
+    },
+    {
+      "id": "s17",
+      "type": "wortschatz",
+      "title": "Nomen sucht Verb",
+      "minutes": 6,
+      "lead": "In festen Verbindungen passt zu jedem Nomen nur ein bestimmtes Verb. Welches ist es?",
+      "items": [
+        {
+          "text": "Der Automat nimmt die erste Flasche an, und Meena {schöpft} wieder Hoffnung.",
+          "choices": [
+            "schöpft",
+            "zieht",
+            "leistet"
+          ],
+          "card": "c1-nv-072",
+          "explanation": "Hoffnung schöpfen: wieder glauben, dass es gut wird."
+        },
+        {
+          "text": "Die Uni {stellt} den Studierenden in der Bibliothek kostenlose Schließfächer zur Verfügung.",
+          "choices": [
+            "stellt",
+            "setzt",
+            "legt"
+          ],
+          "card": "nv-021",
+          "explanation": "etwas zur Verfügung stellen: jemandem etwas geben, damit er es benutzen kann."
+        },
+        {
+          "text": "Im Waschkeller wurde gestern eine neue Maschine in Betrieb {genommen}.",
+          "choices": [
+            "genommen",
+            "gebracht",
+            "gestellt"
+          ],
+          "card": "nv-034",
+          "explanation": "etwas in Betrieb nehmen: ein Gerät zum ersten Mal einschalten und benutzen."
+        },
+        {
+          "text": "Beim Putzplan muss jeder Zugeständnisse {machen}, sonst gibt es nie eine Einigung.",
+          "choices": [
+            "machen",
+            "nehmen",
+            "stellen"
+          ],
+          "card": "nv-047",
+          "explanation": "Zugeständnisse machen: ein Stück nachgeben, damit man sich einigen kann."
+        },
+        {
+          "text": "Jonas hat beim Umzug die Tür der Nachbarin zerkratzt. Seine Versicherung {leistet} dafür Schadenersatz.",
+          "choices": [
+            "leistet",
+            "macht",
+            "gibt"
+          ],
+          "card": "nv-062",
+          "explanation": "Schadenersatz leisten (für + Akk.): für einen Schaden bezahlen."
+        },
+        {
+          "text": "Jonas {äußert} Bedenken: Ein Putzplan ohne feste Tage funktioniere nie.",
+          "choices": [
+            "äußert",
+            "zieht",
+            "stellt"
+          ],
+          "card": "c1-nv-088",
+          "explanation": "Bedenken äußern: sagen, dass man Zweifel oder Sorgen hat."
+        },
+        {
+          "text": "In ihrem ersten Semester in Leipzig hat Meena viele neue Erfahrungen {gesammelt}.",
+          "choices": [
+            "gesammelt",
+            "gezogen",
+            "genommen"
+          ],
+          "card": "nv-002",
+          "explanation": "Erfahrungen sammeln: durch Erlebnisse lernen."
+        },
+        {
+          "text": "Wer über „die Deutschen“ spricht, darf die regionalen Unterschiede nicht außer Acht {lassen}.",
+          "choices": [
+            "lassen",
+            "nehmen",
+            "stellen"
+          ],
+          "card": "c1-nv-003",
+          "explanation": "etwas außer Acht lassen: etwas nicht beachten."
+        },
+        {
+          "text": "Aus einem einzigen verspäteten Zug sollte man keine voreiligen Schlüsse {ziehen}.",
+          "choices": [
+            "ziehen",
+            "machen",
+            "nehmen"
+          ],
+          "card": "c1-nv-039",
+          "explanation": "einen Schluss ziehen aus + Dat.: aus dem, was man weiß, etwas folgern."
+        },
+        {
+          "text": "Nach drei Monaten ist Meena zu der Überzeugung {gelangt}, dass der Sonntag auch Vorteile hat.",
+          "choices": [
+            "gelangt",
+            "gezogen",
+            "gestellt"
+          ],
+          "card": "c1-nv-056",
+          "explanation": "zu der Überzeugung gelangen (oder: kommen), dass …: nach dem Nachdenken fest glauben, dass etwas so ist."
+        }
+      ]
+    },
+    {
+      "id": "s20",
+      "type": "spiel",
+      "game": "memory",
+      "title": "Paare am Küchentisch",
+      "minutes": 4,
+      "lead": "Deck auf, was zusammengehört: Nomen und Verb einer festen Verbindung.",
+      "pairs": [
+        [
+          "Hoffnung",
+          "schöpfen"
+        ],
+        [
+          "Bedenken",
+          "äußern"
+        ],
+        [
+          "Schadenersatz",
+          "leisten"
+        ],
+        [
+          "zur Verfügung",
+          "stellen"
+        ],
+        [
+          "in Betrieb",
+          "nehmen"
+        ],
+        [
+          "außer Acht",
+          "lassen"
+        ],
+        [
+          "einen Schluss",
+          "ziehen"
+        ],
+        [
+          "zu der Überzeugung",
+          "gelangen"
+        ]
+      ],
+      "uses": [
+        "c1-nv-072",
+        "c1-nv-088",
+        "nv-062",
+        "nv-021",
+        "nv-034",
+        "c1-nv-003",
+        "c1-nv-039",
+        "c1-nv-056"
       ]
     },
     {
@@ -203,11 +1095,93 @@
       "minutes": 5,
       "lead": "Bei einer Vermutung über die Vergangenheit steht das Modalverb auf Position 2, am Satzende folgen Partizip II und „haben“ oder „sein“. Bau die Sätze zusammen.",
       "items": [
-        { "parts": ["Die Nachbarin", "muss", "den Lärm", "gehört", "haben."], "explanation": "muss auf Position 2, am Ende Partizip II + haben: eine sichere Vermutung über die Vergangenheit." },
-        { "parts": ["Der Leipziger Weihnachtsmarkt", "soll", "schon im 15. Jahrhundert", "entstanden", "sein."], "explanation": "sollen = man sagt. „entstehen“ bildet das Perfekt mit „sein“, also: entstanden sein." },
-        { "parts": ["Jonas", "will", "die Flaschen", "schon gestern", "weggebracht", "haben."], "also": [["Jonas", "will", "schon gestern", "die Flaschen", "weggebracht", "haben."]], "explanation": "wollen = Jonas behauptet das von sich. Objekt und Zeitangabe können im Mittelfeld die Plätze tauschen." },
-        { "parts": ["Bei diesem Wetter", "dürfte", "der Markt", "ziemlich leer", "sein."], "explanation": "Die Angabe steht auf Position 1, deshalb folgt das Subjekt erst nach „dürfte“ (= vermutlich)." },
-        { "parts": ["Da das Licht aus ist,", "kann", "der Laden", "nicht", "geöffnet", "haben."], "explanation": "Nach dem Nebensatz beginnt der Hauptsatz mit dem Verb. „kann nicht“ = es ist unmöglich; „geöffnet haben“ heißt hier „offen sein“." }
+        {
+          "parts": [
+            "Die Nachbarin",
+            "muss",
+            "den Lärm",
+            "gehört",
+            "haben."
+          ],
+          "explanation": "muss auf Position 2, am Ende Partizip II + haben: eine sichere Vermutung über die Vergangenheit."
+        },
+        {
+          "parts": [
+            "Der Leipziger Weihnachtsmarkt",
+            "soll",
+            "schon im 15. Jahrhundert",
+            "entstanden",
+            "sein."
+          ],
+          "explanation": "sollen = man sagt. „entstehen“ bildet das Perfekt mit „sein“, also: entstanden sein."
+        },
+        {
+          "parts": [
+            "Jonas",
+            "will",
+            "die Flaschen",
+            "schon gestern",
+            "weggebracht",
+            "haben."
+          ],
+          "also": [
+            [
+              "Jonas",
+              "will",
+              "schon gestern",
+              "die Flaschen",
+              "weggebracht",
+              "haben."
+            ]
+          ],
+          "explanation": "wollen = Jonas behauptet das von sich. Objekt und Zeitangabe können im Mittelfeld die Plätze tauschen."
+        },
+        {
+          "parts": [
+            "Bei diesem Wetter",
+            "dürfte",
+            "der Markt",
+            "ziemlich leer",
+            "sein."
+          ],
+          "explanation": "Die Angabe steht auf Position 1, deshalb folgt das Subjekt erst nach „dürfte“ (= vermutlich)."
+        },
+        {
+          "parts": [
+            "Da das Licht aus ist,",
+            "kann",
+            "der Laden",
+            "nicht",
+            "geöffnet",
+            "haben."
+          ],
+          "explanation": "Nach dem Nebensatz beginnt der Hauptsatz mit dem Verb. „kann nicht“ = es ist unmöglich; „geöffnet haben“ heißt hier „offen sein“."
+        },
+        {
+          "parts": [
+            "Der Pfandautomat",
+            "muss",
+            "schon wieder",
+            "versagt",
+            "haben."
+          ],
+          "explanation": "Sichere Vermutung über die Vergangenheit: muss + Partizip II + haben. „versagen“ ist untrennbar, das Partizip heißt „versagt“."
+        },
+        {
+          "parts": [
+            "Die Nachbarin",
+            "soll",
+            "bei der Hausverwaltung",
+            "Bedenken",
+            "geäußert",
+            "haben."
+          ],
+          "explanation": "sollen = man erzählt es sich. Das Nomen der festen Verbindung „Bedenken äußern“ steht direkt vor dem Partizip."
+        }
+      ],
+      "uses": [
+        "px-026",
+        "c1-nv-088"
       ]
     },
     {
@@ -224,24 +1198,160 @@
       "phrases": [
         "Bei uns heißt es oft, die Deutschen seien …",
         "Die Deutschen sollen ja …",
+        "Jedes Land ist mit Klischees behaftet, aber …",
         "Das trifft meiner Erfahrung nach nur zum Teil zu.",
         "Am meisten habe ich mich darüber gewundert, dass …",
         "Das dürfte daran liegen, dass …",
+        "Ich habe hier ganz andere Erfahrungen gesammelt.",
         "Daraus würde ich aber nicht den Schluss ziehen, dass …"
       ],
-      "cards": ["px-073", "c1-ap-023", "vp-074", "vp-013", "c1-nv-039"],
-      "seconds": 90
+      "cards": [
+        "px-073",
+        "c1-ap-023",
+        "vp-074",
+        "vp-013",
+        "c1-nv-039",
+        "c1-ap-005",
+        "nv-002"
+      ],
+      "seconds": 90,
+      "sagmal": "Am Mikrofon darfst du locker klingen: „Die Deutschen sollen ja …“ ist völlig normal. Statt „Das dürfte daran liegen, dass …“ sagen die meisten aber: „Das liegt wahrscheinlich daran, dass …“"
+    },
+    {
+      "id": "s22",
+      "type": "story",
+      "title": "WG-Rat mit Murukku",
+      "minutes": 3,
+      "text": "Montagabend, WG-Rat in der Küche. Neben der Tür steht noch immer die Kiste mit den Pfandflaschen: Der Automat im Supermarkt hat heute Morgen schon nach der dritten Flasche [[versagt|px-026]].\n\nAuf dem Tisch liegt der Putzplan. Carla hat [[angeregt|px-045]], ihn neu zu schreiben, und will diesmal alle [[einbeziehen|px-058]].\n\n„Sehr gut“, sagt Meena. „Beim letzten Mal wurde ich nämlich [[übergangen|px-105]]. Mein Name stand schon auf dem Plan, bevor ich überhaupt eingezogen war.“\n\nJonas [[äußert Bedenken|c1-nv-088]]: Ohne feste Tage funktioniere so ein Plan nie. Carla [[erwägt|ws-v-016]] kurz, das Bad einfach auszulosen. Die [[Verhandlung mit Jonas über das Altglas|np-015]] dauert länger als ein ganzes Seminar.\n\nAls es laut wird, stellt Meena eine Schale Murukku auf den Tisch und [[entschärft|px-010]] damit die Lage. Danach [[machen beide Zugeständnisse|nv-047]]: Jonas übernimmt das Bad, dafür muss er nie wieder zum Glascontainer.\n\nAm Ende ist der neue Plan [[überschaubar|ws-a-030]]: drei Namen, drei Aufgaben, jede Woche wird getauscht. Eigentlich war das von Anfang an die [[naheliegende|ws-a-014]] Lösung.\n\nMeena hängt den Zettel an den Kühlschrank und [[schöpft Hoffnung|c1-nv-072]]. Vielleicht wird das doch noch etwas mit ihr und den deutschen Regeln. Nur der Sonntag, der bleibt ihr ein Rätsel.",
+      "prompt": "Wie verteilt ihr bei dir zu Hause oder in deiner WG die Aufgaben? Erzähl es dir laut in drei Sätzen."
+    },
+    {
+      "id": "s18",
+      "type": "wortschatz",
+      "title": "Das treffende Wort",
+      "minutes": 6,
+      "lead": "Noch einmal die Wörter aus dem WG-Rat und ein paar neue. Nur eines passt in den Satz.",
+      "items": [
+        {
+          "text": "Mit einer Schale Murukku {entschärft} Meena den Streit um den Putzplan.",
+          "choices": [
+            "entschärft",
+            "entwirft",
+            "entfernt"
+          ],
+          "card": "px-010",
+          "explanation": "entschärfen (untrennbar): eine angespannte Lage weniger gefährlich machen."
+        },
+        {
+          "text": "Mitten im Referat {versagte} der Beamer, und Carla musste ohne Folien weitersprechen.",
+          "choices": [
+            "versagte",
+            "verzeichnete",
+            "verlief"
+          ],
+          "card": "px-026",
+          "explanation": "versagen (untrennbar): nicht mehr funktionieren."
+        },
+        {
+          "text": "Carla hat {angeregt}, den Putzplan jeden Monat neu zu verteilen.",
+          "choices": [
+            "angeregt",
+            "aufgeregt",
+            "eingezogen"
+          ],
+          "card": "px-045",
+          "explanation": "anregen (trennbar): etwas vorschlagen. Das Nomen dazu: die Anregung."
+        },
+        {
+          "text": "Bei der Wahl des neuen Sofas wurde Jonas einfach {übergangen}: Niemand hat ihn gefragt.",
+          "choices": [
+            "übergangen",
+            "übertrieben",
+            "überzeugt"
+          ],
+          "card": "px-105",
+          "explanation": "übergehen (untrennbar, Stamm betont): jemanden absichtlich nicht beachten. Partizip ohne -ge- in der Mitte: übergangen."
+        },
+        {
+          "text": "Die WG hat nur drei Zimmer, der Putzplan bleibt also {überschaubar}.",
+          "choices": [
+            "überschaubar",
+            "ausgeprägt",
+            "voreingenommen"
+          ],
+          "card": "ws-a-030",
+          "explanation": "überschaubar: begrenzt und gut einzuschätzen."
+        },
+        {
+          "text": "Seit das neue Café eröffnet hat, erlebt die ganze Straße einen kleinen {Aufschwung}.",
+          "choices": [
+            "Aufschwung",
+            "Verdacht",
+            "Feierabend"
+          ],
+          "card": "ws-n-004",
+          "explanation": "der Aufschwung: eine deutliche Verbesserung der wirtschaftlichen Lage."
+        },
+        {
+          "text": "Erst der Blick auf den Kalender bringt Meena {Gewissheit}: Es ist tatsächlich Sonntag.",
+          "choices": [
+            "Gewissheit",
+            "Abhängigkeit",
+            "Wechselwirkung"
+          ],
+          "card": "ws-n-012",
+          "explanation": "die Gewissheit: sicheres Wissen. „Gewissheit haben“ heißt: Man weiß es jetzt sicher."
+        },
+        {
+          "text": "In ihrem Essay beschreibt Carla die {Wechselwirkung} zwischen Regeln und Gewohnheiten: Beide beeinflussen sich gegenseitig.",
+          "choices": [
+            "Wechselwirkung",
+            "Verhandlung",
+            "Gewissheit"
+          ],
+          "card": "ws-n-030",
+          "explanation": "die Wechselwirkung: Zwei Dinge beeinflussen sich gegenseitig."
+        },
+        {
+          "text": "Wegen der hohen Miete {erwägt} Anjali, in eine größere WG zu ziehen.",
+          "choices": [
+            "erwägt",
+            "verzeichnet",
+            "begünstigt"
+          ],
+          "card": "ws-v-016",
+          "explanation": "erwägen: ernsthaft über eine Möglichkeit nachdenken (erwog, hat erwogen)."
+        },
+        {
+          "text": "Seit dem Beitrag vom Weihnachtsmarkt {verzeichnet} das Uniradio deutlich mehr Hörer.",
+          "choices": [
+            "verzeichnet",
+            "versagt",
+            "erwägt"
+          ],
+          "card": "ws-v-029",
+          "explanation": "verzeichnen: (in einer Statistik) aufweisen, registrieren."
+        }
+      ]
     },
     {
       "id": "s13",
       "type": "diktat",
-      "title": "Drei Sätze vom Stehtisch",
+      "title": "Vier Sätze vom Stehtisch",
       "minutes": 5,
       "lead": "Achte beim Schreiben auf -ig und -lich: Am Wortende klingen beide gleich.",
       "sentences": [
         "Die Deutschen sollen pünktlich sein, aber der Zug dürfte wieder Verspätung haben.",
         "Am Sonntag ist es in der Nachbarschaft ruhig, weil die Geschäfte geschlossen bleiben.",
-        "Wer sich an den Putzplan hält, auf den kann man sich verlassen."
+        "Wer sich an den Putzplan hält, auf den kann man sich verlassen.",
+        "Mit Klischees wäre ich vorsichtig, weil sie ohnehin nur selten zutreffen."
+      ],
+      "uses": [
+        "vp-031",
+        "vp-013",
+        "ap-026",
+        "ws-k-019",
+        "px-073"
       ]
     },
     {
@@ -256,9 +1366,18 @@
         "Was hat dich im Alltag überrascht? Erzähl von einer konkreten Situation.",
         "Welche Regel findest du inzwischen sinnvoll, und womit tust du dich noch schwer?"
       ],
-      "cards": ["c1-ap-023", "vp-074", "vp-031", "px-073", "c1-nv-056"],
+      "cards": [
+        "c1-ap-023",
+        "vp-074",
+        "vp-031",
+        "px-073",
+        "c1-nv-056",
+        "ws-n-012",
+        "nv-002"
+      ],
       "words": 120,
-      "model": "Typisch deutsch? Meine ersten drei Monate\n\nBevor ich nach Leipzig kam, war ich ziemlich voreingenommen gegenüber dem deutschen Alltag. Die Deutschen sollen ja pünktlich, ernst und ein wenig kühl sein. So hatte ich es jedenfalls gehört.\n\nAm meisten habe ich mich über den Sonntag gewundert. An meinem ersten Wochenende stand ich vor einem dunklen Supermarkt und dachte: Der Laden muss umgezogen sein. Inzwischen genieße ich die Ruhe sogar ein bisschen.\n\nIn meiner WG gibt es einen Putzplan, und alle halten sich daran. Das fand ich zuerst übertrieben, aber es erspart uns viel Streit. Schwerer fällt mir die Mülltrennung: Wohin gehört ein Teebeutel?\n\nDas Klischee von der Kühle trifft auf meine Mitbewohner jedenfalls nicht zu. Sie sind direkt, aber herzlich. Nach drei Monaten bin ich zu der Überzeugung gelangt, dass es „die Deutschen“ gar nicht gibt. Es gibt Jonas, Carla und unsere Nachbarin, und alle drei sind sehr verschieden.\n\nMeena"
+      "model": "Typisch deutsch? Meine ersten drei Monate\n\nBevor ich nach Leipzig kam, war ich ziemlich voreingenommen gegenüber dem deutschen Alltag. Die Deutschen sollen ja pünktlich, ernst und ein wenig kühl sein. Mit dieser Gewissheit bin ich jedenfalls ins Flugzeug gestiegen.\n\nAm meisten habe ich mich über den Sonntag gewundert. An meinem ersten Wochenende stand ich vor einem dunklen Supermarkt und dachte: Der Laden muss umgezogen sein. Inzwischen genieße ich die Ruhe sogar ein bisschen.\n\nIn meiner WG gibt es einen Putzplan, und alle halten sich daran. Das fand ich zuerst übertrieben, aber es erspart uns viel Streit. Schwerer fällt mir die Mülltrennung: Wohin gehört ein Teebeutel?\n\nDas Klischee von der Kühle trifft auf meine Mitbewohner jedenfalls nicht zu. Sie sind direkt, aber herzlich. In drei Monaten habe ich viele Erfahrungen gesammelt und bin zu der Überzeugung gelangt, dass es „die Deutschen“ gar nicht gibt. Es gibt Jonas, Carla und unsere Nachbarin, und alle drei sind sehr verschieden.\n\nMeena",
+      "sagmal": "„Ich bin zu der Überzeugung gelangt“ passt gut in einen geschriebenen Beitrag. Im Gespräch würde Meena sagen: „Inzwischen glaub ich, dass es ‚die Deutschen‘ gar nicht gibt.“"
     },
     {
       "id": "s15",

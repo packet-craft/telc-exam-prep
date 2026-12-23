@@ -5,7 +5,7 @@
   "description": "Mitte Januar in Leipzig: Meena kocht süßen Pongal-Reis, bis der Topf überläuft, Anjali erzählt von Onam, und Jonas sucht nach deutschen Festen, die sich damit vergleichen lassen.",
   "color": "rose",
   "grammar": "Temporale Nebensätze und ihre nominalen Entsprechungen",
-  "minutes": 121,
+  "minutes": 156,
   "goals": [
     "Ich kann ein Fest, seine Bräuche und seine Bedeutung genau beschreiben.",
     "Ich kann zeitliche Abläufe mit als, wenn, während, bevor, nachdem, sobald, solange, seitdem und bis ausdrücken.",
@@ -18,7 +18,8 @@
       "type": "story",
       "title": "Pongalo Pongal!",
       "minutes": 3,
-      "text": "Mitte Januar. Über Nacht hat es geschneit, und auf dem Balkon der WG liegt eine dünne weiße Decke. In Madurai wird heute Pongal gefeiert, und Meena [[sehnt sich|c1-vp-025]] nach dem Hof ihrer Großmutter, wo der Reis unter freiem Himmel kocht.\n\n„Dann kochen wir eben hier draußen“, schlägt sie vor. Jonas schaut auf das Thermometer: minus vier Grad. Er ist [[skeptisch gegenüber|ap-034]] dem Plan, und der Campingkocher gibt nach zwei Minuten im Wind tatsächlich auf.\n\nAlso zieht das Fest in die Küche um. Meena [[hält|px-082]] trotzdem an allem fest, was dazugehört: Reis, Milch, Palmzucker aus dem Asialaden und ein Topf, der bis zum Rand gefüllt ist.\n\n„Der läuft doch über“, sagt Carla.\n\n„Genau das soll er“, antwortet Meena. „Sobald die Milch überkocht, rufen alle ‚Pongalo Pongal!‘“\n\nCarla [[hält|c1-vp-059]] das für einen Scherz, bis der Schaum steigt. Dann rufen alle vier, so laut sie können. Jonas, der die [[Verantwortung für|np-022]] den Herd übernommen hat, wischt schon, während die anderen noch jubeln.\n\nKurz darauf klingelt es. Alle sind auf eine [[Beschwerde über|np-008]] den Lärm [[gefasst|c1-ap-013]]. Doch die Nachbarin möchte nur wissen, was hier so gut riecht.",
+      "text": "Mitte Januar. Über Nacht hat es geschneit, und auf dem Balkon der WG liegt eine dünne weiße Decke. In Madurai wird heute Pongal gefeiert, und Meena [[sehnt sich|c1-vp-025]] nach dem Hof ihrer Großmutter, wo der Reis unter freiem Himmel kocht.\n\n„Dann kochen wir eben hier draußen“, schlägt sie vor. Jonas schaut auf das Thermometer: minus vier Grad. Er ist [[skeptisch gegenüber|ap-034]] dem Plan, und tatsächlich gibt der Campingkocher nach zwei Minuten im Wind auf und lässt sich nicht wieder [[in Gang bringen|c1-nv-019]].\n\n[[Letztlich|ws-k-024]] zieht das Fest also in die Küche um. Meena [[hält|px-082]] trotzdem an allem fest, was dazugehört: Reis, Milch, Palmzucker aus dem Asialaden und ein Topf, der bis zum Rand gefüllt ist.\n\n„Der läuft doch über“, sagt Carla.\n\n„Genau das soll er“, antwortet Meena. „Sobald die Milch überkocht, rufen alle ‚Pongalo Pongal!‘“\n\nCarla [[hält|c1-vp-059]] das für einen Scherz, bis der Schaum steigt. Dann rufen alle vier, so laut sie können. Jonas, der die [[Verantwortung für|np-022]] den Herd übernommen hat, versucht schon, die süße Flut mit einem Lappen [[einzudämmen|ws-v-035]], während die anderen noch jubeln.\n\nKurz darauf klingelt es. Alle sind auf eine [[Beschwerde über|np-008]] den Lärm [[gefasst|c1-ap-013]]. Doch die Nachbarin möchte nur wissen, was hier so gut riecht.",
+      "sagmal": "„Skeptisch gegenüber dem Plan“ ist Erzählerdeutsch. Am Küchentisch sagt Jonas eher: „Ich weiß ja nicht …“ oder „Da bin ich skeptisch.“",
       "prompt": "Welches Fest fehlt dir am meisten, wenn du nicht zu Hause bist? Sag in zwei Sätzen, was an diesem Tag unbedingt dazugehört."
     },
     {
@@ -83,6 +84,17 @@
         ]
       },
       "tip": "Bei „nachdem“ stehen Haupt- und Nebensatz nie in derselben Zeit: Der Nebensatz liegt immer eine Zeitstufe zurück. Und bei der Umformung wird ein Adverb zum Adjektiv: „Nachdem sie lange gewartet hatten“ → „Nach langem Warten“.",
+      "spoken": {
+        "usage": "teilweise",
+        "text": "Nebensätze mit „als“, „wenn“, „bevor“, „bis“, „seit“ und „während“ hörst du jeden Tag, auch in der WG-Küche. „Ehe“ und „nachdem“ mit Plusquamperfekt klingen dagegen nach Buch: Im Gespräch erzählt man der Reihe nach mit „erst … und dann“ oder „danach“. Die kurze Form mit Präposition und Nomen („vor Beginn des Festes“, „nach ihrer Ankunft“) gehört in Zeitungen, Durchsagen und auf Schilder; nur feste Wendungen wie „nach dem Essen“ oder „vor der Arbeit“ sagt jeder. Nach „während“ hört man im Alltag oft den Dativ („während dem Fest“). Das ist beim Sprechen üblich, in der Prüfung und in formellen Mails schreibst du den Genitiv.",
+        "alternatives": [
+          { "written": "Nachdem alle gegessen hatten, begann das Bootsrennen.", "spoken": "Erst haben alle gegessen, und dann hat das Bootsrennen angefangen." },
+          { "written": "Vor Beginn des Festes wird das ganze Haus geputzt.", "spoken": "Bevor das Fest anfängt, wird das ganze Haus geputzt." },
+          { "written": "Ehe die Gäste eintreffen, streut Meena ein Kolam.", "spoken": "Bevor die Gäste kommen, streut Meena noch ein Kolam." },
+          { "written": "Während des Festes bleiben viele Geschäfte geschlossen.", "spoken": "Während dem Fest haben viele Läden zu." },
+          { "written": "Seit ihrer Ankunft in Leipzig feiert Anjali Onam per Videoanruf.", "spoken": "Seit Anjali in Leipzig ist, feiert sie Onam per Videoanruf." }
+        ]
+      },
       "lead": "Wähle den passenden Konnektor oder ergänze die Lücken. Über manchen Sätzen steht der Satz, den du umformen sollst.",
       "items": [
         { "text": "{Als} Anjali sieben Jahre alt war, durfte sie zum ersten Mal beim Blumenteppich helfen.", "choices": ["Als", "Wenn", "Wann", "Ob"], "explanation": "Ein einmaliger Zeitabschnitt in der Vergangenheit: als. „Wenn“ stünde bei Wiederholung, „wann“ ist ein Fragewort." },
@@ -94,6 +106,43 @@
         { "source": "Seit ihrer Ankunft in Leipzig feiert Meena Pongal in der WG-Küche.", "text": "{Seitdem|Seit} Meena in Leipzig angekommen {ist}, feiert sie Pongal in der WG-Küche.", "explanation": "seit + Dativ → seit(dem) + Nebensatz. „Ankunft“ wird zu „ankommen“, Perfekt mit „sein“." },
         { "source": "Nach dem Festessen gingen alle zum Fluss hinunter.", "text": "Nachdem alle {gegessen} {hatten}, gingen sie zum Fluss hinunter.", "explanation": "nach + Dativ → nachdem. Der Hauptsatz steht im Präteritum, der Nebensatz deshalb im Plusquamperfekt." },
         { "text": "Der Blumenteppich bleibt vor dem Haus liegen, {bis} das Fest zu Ende ist.", "choices": ["bis", "solange", "seit", "während"], "explanation": "„bis“ nennt den Endpunkt. „Solange“ und „während“ passen nicht zu „zu Ende sein“, „seit“ nennt einen Anfangspunkt." }
+      ]
+    },
+    {
+      "id": "s19",
+      "type": "spiel",
+      "game": "wortsalat",
+      "title": "Buchstabensalat nach dem Festessen",
+      "minutes": 4,
+      "lead": "Kurz durchatmen: Hier sind acht Wörter durcheinandergeraten. Der Hinweis hilft dir, sie wieder zusammenzusetzen.",
+      "words": [
+        { "word": "Stellenwert", "hint": "wie wichtig etwas ist: Pongal hat in Tamil Nadu einen hohen …", "card": "ws-n-022" },
+        { "word": "Zusammenhalt", "hint": "wenn in einer Gruppe alle füreinander da sind", "card": "ws-n-041" },
+        { "word": "Wandel", "hint": "langsame Veränderung, zum Beispiel der Bräuche", "card": "ws-n-029" },
+        { "word": "umstritten", "hint": "so, dass die einen dafür und die anderen dagegen sind", "card": "ws-a-019" },
+        { "word": "Beschwerde", "hint": "Damit sagt man, dass man unzufrieden ist, zum Beispiel über Lärm.", "card": "np-008" },
+        { "word": "skeptisch", "hint": "so ist Jonas, wenn er an einem Plan zweifelt", "card": "ap-034" },
+        { "word": "erfahren", "hint": "Wer etwas schon sehr oft gemacht hat, ist darin …", "card": "ap-018" },
+        { "word": "Stellungnahme", "hint": "offizielle Äußerung, in der jemand seine Meinung zu einer Sache sagt", "card": "c1-np-030" }
+      ]
+    },
+    {
+      "id": "s16",
+      "type": "wortschatz",
+      "title": "Feste im Wandel",
+      "minutes": 6,
+      "lead": "Nach dem Lesen reden die vier darüber, wie sich Feste verändern. Wähle das Wort, das in die Lücke passt.",
+      "items": [
+        { "text": "Früher kochte das ganze Dorf gemeinsam, heute feiert jede Familie für sich: Diesen {Wandel} beobachtet Meenas Großmutter mit gemischten Gefühlen.", "choices": ["Wandel", "Stellenwert", "Zusammenhalt", "Auftrag"], "card": "ws-n-029", "explanation": "der Wandel = eine allmähliche Veränderung. Oft in der Verbindung „im Wandel sein“ oder „einem Wandel unterworfen sein“." },
+        { "text": "In Anjalis Familie gibt es eine Tendenz {zu} kleineren Feiern: Früher kamen vierzig Gäste, heute sind es zwölf.", "choices": ["zu", "nach", "für"], "card": "c1-np-017", "explanation": "die Tendenz zu + Dat.: eine Entwicklung in eine bestimmte Richtung." },
+        { "text": "Der Ablauf des Festes ist seit hundert Jahren {weitgehend} gleich geblieben; nur die Töpfe sind heute aus Edelstahl.", "choices": ["weitgehend", "unumgänglich", "umstritten"], "card": "ws-k-025", "explanation": "weitgehend = zum größten Teil, fast ganz." },
+        { "text": "Carla hat lange überlegt, ob sie über Weihnachten nach Stuttgart fährt. {Letztlich} hat der Preis für das Zugticket entschieden.", "choices": ["Letztlich", "Weitgehend", "Unabhängig"], "card": "ws-k-024", "explanation": "letztlich = am Ende, wenn man alles zusammennimmt." },
+        { "text": "Bei zwanzig Gästen in einer WG-Küche ist es {unumgänglich}, dass ein paar im Flur essen.", "choices": ["unumgänglich", "weitgehend", "erfahren"], "card": "ws-a-022", "explanation": "unumgänglich = nicht zu vermeiden. Man kann es nicht „umgehen“." },
+        { "text": "Mit einem größeren Topf wollte Jonas das Überkochen {eindämmen}, aber genau darum geht es ja bei Pongal.", "choices": ["eindämmen", "belegen", "hervorheben"], "card": "ws-v-035", "explanation": "eindämmen = dafür sorgen, dass sich etwas nicht weiter ausbreitet. Im Wort steckt „der Damm“." },
+        { "text": "Anjali wirbt in der WG schon jetzt {für} ein gemeinsames Onam-Fest im September.", "choices": ["für", "an", "über"], "card": "c1-vp-034a", "explanation": "werben für + Akk.: andere von einer Sache überzeugen wollen." },
+        { "text": "Ein einziges Foto vom übergekochten Topf hat im WG-Chat eine lange Diskussion in {Gang} gesetzt.", "choices": ["Gang", "Lauf", "Weg"], "card": "c1-nv-019", "explanation": "Feste Verbindung: etwas in Gang setzen oder bringen = dafür sorgen, dass etwas anfängt." },
+        { "text": "Jonas behauptet, er wolle nur beim Abwasch helfen. Meena {durchschaut} ihn sofort: Er hofft auf den letzten Rest Pongal.", "choices": ["durchschaut", "entnimmt", "belegt"], "card": "px-087", "explanation": "jemanden durchschauen (untrennbar) = erkennen, was er wirklich vorhat." },
+        { "text": "Meenas Großmutter ist {in} der Zubereitung von Pongal so erfahren, dass sie kein Rezept braucht.", "choices": ["in", "an", "auf"], "card": "ap-018", "explanation": "erfahren in + Dat.: Man kennt sich aus, weil man es oft gemacht hat." }
       ]
     },
     {
@@ -110,11 +159,11 @@
       "transcript": [
         { "speaker": "A", "text": "Also, wenn ich an Onam denke, dann denke ich zuerst an Blumen. Wir Kinder sind zehn Tage lang jeden Morgen losgezogen, noch bevor es richtig hell war, und haben in der Nachbarschaft Blüten gesammelt." },
         { "speaker": "J", "text": "Gesammelt? Oder, na ja, eher geklaut?" },
-        { "speaker": "A", "text": "Sagen wir mal so: Die Nachbarn waren darauf gefasst. Aus den Blüten haben wir dann vor dem Haus den Pookalam gelegt, und der wurde von Tag zu Tag größer." },
+        { "speaker": "A", "text": "Sagen wir mal so: Die Nachbarn waren darauf gefasst. Aus den Blüten haben wir dann vor dem Haus den Pookalam gelegt, und der wurde von Tag zu Tag größer. Die Verantwortung für das Muster hatte meine große Cousine, da durfte keiner reinreden." },
         { "speaker": "M", "text": "Und das Sadya? Davon schwärmst du doch ständig." },
         { "speaker": "A", "text": "Ach, hör auf, da kriege ich sofort Hunger. Meine Großmutter stand schon am Vorabend in der Küche. Über zwanzig Gerichte, alle auf dem Bananenblatt. Und wehe, jemand ist aufgestanden, bevor der Nachtisch serviert war!" },
         { "speaker": "J", "text": "Und dieser König, wie hieß er noch gleich? Kommt der dann wirklich zu Besuch?" },
-        { "speaker": "A", "text": "Mahabali. Als ich klein war, habe ich das fest geglaubt. Ich habe mal einen ganzen Nachmittag am Tor gewartet, bis meine Mutter mich reingeholt hat." },
+        { "speaker": "A", "text": "Mahabali. Heute halte ich das für eine schöne Legende, aber als ich klein war, habe ich das fest geglaubt. Ich habe mal einen ganzen Nachmittag am Tor gewartet, bis meine Mutter mich reingeholt hat." },
         { "speaker": "M", "text": "Wie süß. Aber ihr seid doch eigentlich Christen, oder? Habt ihr trotzdem ganz normal mitgefeiert?" },
         { "speaker": "A", "text": "Klar, das ist ja gerade das Schöne. Bei uns in der Straße hat jeder mitgemacht, ganz egal, ob er sonst in die Kirche, in den Tempel oder in die Moschee geht. Nach dem Essen sind dann alle zusammen zum Bootsrennen gefahren." },
         { "speaker": "J", "text": "Diese langen Schlangenboote, mit an die hundert Ruderern?" },
@@ -126,9 +175,32 @@
         { "question": "Was haben die Kinder an den Onam-Tagen jeden Morgen gemacht?", "options": ["Sie haben beim Kochen des Festessens geholfen.", "Sie haben in der Nachbarschaft Blüten gesammelt.", "Sie haben am Fluss auf die Boote gewartet."], "answer": 1, "explanation": "„Wir Kinder sind zehn Tage lang jeden Morgen losgezogen … und haben in der Nachbarschaft Blüten gesammelt.“" },
         { "question": "Der Blumenteppich blieb während des ganzen Festes gleich groß.", "options": ["Richtig", "Falsch"], "answer": 1, "explanation": "„… und der wurde von Tag zu Tag größer.“" },
         { "question": "Was erzählt Anjali über das Festessen?", "options": ["Die Kinder durften aufstehen, sobald sie satt waren.", "Es wurde am Morgen des Festtags schnell zubereitet.", "Ihre Großmutter begann schon am Vorabend mit dem Kochen."], "answer": 2, "explanation": "„Meine Großmutter stand schon am Vorabend in der Küche.“ Aufstehen durfte man erst nach dem Nachtisch." },
-        { "question": "Warum wartete Anjali als Kind einen Nachmittag lang am Tor?", "options": ["Sie glaubte, König Mahabali komme wirklich zu Besuch.", "Sie wollte die Ruderer vorbeiziehen sehen.", "Sie hatte Blumen gepflückt und traute sich nicht ins Haus."], "answer": 0, "explanation": "Auf die Frage, ob der König wirklich kommt: „Als ich klein war, habe ich das fest geglaubt.“" },
+        { "question": "Warum wartete Anjali als Kind einen Nachmittag lang am Tor?", "options": ["Sie glaubte, König Mahabali komme wirklich zu Besuch.", "Sie wollte die Ruderer vorbeiziehen sehen.", "Sie hatte Blumen gepflückt und traute sich nicht ins Haus."], "answer": 0, "explanation": "Auf die Frage, ob der König wirklich kommt: „… als ich klein war, habe ich das fest geglaubt.“" },
         { "question": "In Anjalis Straße feierten Familien verschiedener Religionen gemeinsam.", "options": ["Richtig", "Falsch"], "answer": 0, "explanation": "„Bei uns in der Straße hat jeder mitgemacht, ganz egal, ob er sonst in die Kirche, in den Tempel oder in die Moschee geht.“" },
         { "question": "Woran erinnert sich Anjali beim Bootsrennen vor allem?", "options": ["an den Sieg des Bootes aus ihrem Viertel", "an die Lieder der Ruderer", "an die Farben der Boote"], "answer": 1, "explanation": "Gesehen hat sie „meistens nur Rücken“, aber: „Die Lieder der Ruderer, die habe ich bis heute im Ohr.“" }
+      ],
+      "uses": ["c1-ap-013", "np-022", "c1-vp-059"],
+      "sagmal": "Anjali sagt „da kriege ich sofort Hunger“ und „War ein bisschen traurig“: „kriegen“ statt „bekommen“ und Sätze ohne „es“ oder „das“ am Anfang sind im Gespräch ganz normal. In einem Brief oder in der Prüfung schreibst du „bekomme ich“ und „Das war ein bisschen traurig“."
+    },
+    {
+      "id": "s21",
+      "type": "muendlich",
+      "title": "So klingt’s natürlich: lebendig erzählen",
+      "minutes": 6,
+      "intro": "Anjali erzählt am Küchentisch ganz anders, als sie in einem Aufsatz schreiben würde: im Perfekt, der Reihe nach, mit „und dann“, „da“ und „auf einmal“. Wer im Gespräch Präteritum und „nachdem“ mit Plusquamperfekt aneinanderreiht, klingt, als würde er aus einem Buch vorlesen. Hier siehst du, wie dieselbe Geschichte gesprochen klingt. Alles in der Spalte „locker“ ist für Gespräche und Chats gedacht, nicht für die Prüfung oder formelle Mails.",
+      "tips": [
+        { "tip": "Erzähl im Perfekt, nicht im Präteritum.", "text": "Im Gespräch steht Vergangenes fast immer im Perfekt. Im Präteritum bleiben vor allem „sein“, „haben“, die Modalverben und ein paar Formen wie „es gab“, „ich wusste“ oder „ich fand“. Dazu kommen Kurzformen wie „hab“ statt „habe“.", "steif": "Als die Milch überkochte, riefen wir alle, und Jonas wischte schon den Herd.", "locker": "Als die Milch übergekocht ist, haben wir alle gerufen, und Jonas hat schon den Herd gewischt." },
+        { "tip": "„Erst … und dann“ statt „nachdem“ mit Plusquamperfekt.", "text": "„Nachdem“ mit Plusquamperfekt hörst du im Alltag fast nie. Man erzählt einfach in der Reihenfolge, in der es passiert ist. Wenn doch jemand „nachdem“ sagt, dann meist mit Perfekt in beiden Sätzen. Das ist gesprochen üblich, in der Prüfung aber ein Fehler in der Zeitenfolge.", "steif": "Nachdem der Campingkocher ausgegangen war, zogen wir in die Küche um.", "locker": "Erst ist der Campingkocher ausgegangen, und dann sind wir halt in die Küche umgezogen." },
+        { "tip": "„Da“ und „auf einmal“ bringen Tempo in die Geschichte.", "text": "Mit „da“ zeigst du auf den Moment, in dem etwas passiert, mit „auf einmal“ kündigst du eine Überraschung an. „Plötzlich“ ist nicht falsch, klingt beim Erzählen aber etwas mehr nach Buch. Das „es“ wird beim Sprechen oft zu „’s“ verkürzt.", "steif": "Plötzlich klingelte es an der Tür. Die Nachbarin stand vor der Tür.", "locker": "Auf einmal hat’s geklingelt, und da stand die Nachbarin vor der Tür." },
+        { "tip": "An der spannendsten Stelle ins Präsens springen.", "text": "Viele Erzähler beginnen im Perfekt, damit klar ist, dass es um früher geht, und wechseln am Höhepunkt ins Präsens. Dazu passt wörtliche Rede statt indirekter Rede. So hat man das Gefühl, dabei zu sein.", "steif": "Ich öffnete die Tür, und die Nachbarin fragte, was bei uns so gut rieche.", "locker": "Ich mach also die Tür auf, und sie fragt nur: „Was riecht denn hier so gut?“" },
+        { "tip": "„Als ich klein war“ bleibt richtig; „wo ich klein war“ nur verstehen.", "text": "„Als“ ist auch im Gespräch die normale Form. Vor allem im Süden hörst du stattdessen oft „wo“, vielleicht auch von Carla aus Stuttgart: „Damals, wo ich klein war …“ Das ist Umgangssprache. Du solltest es verstehen, aber selbst bei „als“ bleiben, in der Prüfung sowieso.", "steif": "In der Zeit, in der ich ein Kind war, glaubte ich fest an den Besuch des Königs.", "locker": "Als ich klein war, hab ich echt geglaubt, dass der König zu Besuch kommt." }
+      ],
+      "items": [
+        { "question": "Anjali erzählt am Küchentisch von Onam. Was klingt natürlicher?", "options": ["Nachdem wir gegessen hatten, fuhren wir zum Bootsrennen.", "Wir haben gegessen, und dann sind wir alle zum Bootsrennen gefahren."], "answer": 1, "explanation": "Im Gespräch erzählt man der Reihe nach im Perfekt und verbindet mit „und dann“. Der erste Satz ist korrekt, gehört aber in einen geschriebenen Text." },
+        { "question": "Anjali kommt zum Höhepunkt: das Warten am Tor. Welche Fortsetzung passt zum lebendigen Erzählen?", "options": ["Ich sitz da also am Tor und warte, und auf einmal kommt meine Mutter und holt mich rein.", "Ich saß am Tor und wartete, woraufhin meine Mutter erschien und mich hereinholte."], "answer": 0, "explanation": "Präsens für Vergangenes, „da“, „also“ und „auf einmal“ machen die Szene lebendig. „Woraufhin“ und „erschien“ klingen nach Roman." },
+        { "question": "Meena schreibt ihren Beitrag für die Zeitschrift. Welcher Satz passt dorthin?", "options": ["Wo ich klein war, hat meine Oma im Hof gekocht.", "Als ich ein Kind war, kochte meine Großmutter den Reis im Hof."], "answer": 1, "explanation": "Im geschriebenen Text stehen „als“ und das Präteritum. Zeitliches „wo“ ist Umgangssprache und in der Prüfung ein Fehler." },
+        { "question": "Welche Verben stehen auch im Gespräch meistens im Präteritum?", "options": ["„sein“, „haben“ und die Modalverben: Ich war müde, wir hatten Hunger, er wollte wischen.", "Alle Verben der Bewegung: Wir fuhren, wir gingen, wir liefen.", "Keine. Im Gespräch steht immer das Perfekt."], "answer": 0, "explanation": "„Ich bin müde gewesen“ oder „er hat wischen wollen“ ist möglich, klingt aber umständlich. Bewegungsverben stehen im Gespräch im Perfekt: Wir sind gefahren." },
+        { "question": "Jonas erzählt Oma Gerda am Telefon vom Pongal-Abend. Welchen Satz mit „nachdem“ hört man im Alltag am ehesten?", "options": ["Nachdem die Milch überkochte, riefen alle.", "Nachdem die Milch übergekocht war, riefen alle.", "Nachdem die Milch übergekocht ist, haben alle gerufen."], "answer": 2, "explanation": "Gesprochen steht nach „nachdem“ meist einfach das Perfekt, wie im Hauptsatz. Für die Prüfung gilt die Zeitenfolge aus der Grammatik: Plusquamperfekt und Präteritum, also der zweite Satz. Der erste ist in beiden Fällen falsch." }
       ]
     },
     {
@@ -157,15 +229,34 @@
       "type": "story",
       "title": "Ein Kolam im Treppenhaus",
       "minutes": 3,
-      "text": "Am nächsten Morgen kniet Meena im Treppenhaus vor der Wohnungstür. Mit Reismehl streut sie ein Kolam auf den Boden, Punkt für Punkt, Linie für Linie. Auf den dunklen Fliesen [[kommt|c1-nv-084]] das weiße Muster besonders gut zur Geltung.\n\n„Darf man das überhaupt?“, fragt Jonas. „In der Hausordnung steht bestimmt etwas über saubere Flure.“\n\n„Über die [[setzen|c1-vp-016]] wir uns heute hinweg“, sagt Anjali und zeichnet das Muster in ihr Skizzenbuch ab. „Bei uns in Kerala legt man zu Onam Blumenteppiche. An unserem hat sich immer die halbe Straße [[beteiligt|vp-050]].“\n\nJonas überlegt, woran ihn das erinnert. „An den Erntedankaltar in Pirna vielleicht. Nur dass bei uns niemand ruft, wenn etwas überkocht.“\n\n„Erntedank ist bei euch ziemlich leise“, stellt Meena fest.\n\n„Stimmt. Laut wird es in Deutschland erst an Silvester.“\n\nGegen Mittag klingelt der Paketbote. Er bleibt vor dem Kolam stehen, macht einen großen Schritt darüber und lässt Meena das Paket über das Muster hinweg [[in Empfang nehmen|c1-nv-068]]. „Schön“, sagt er. „Das [[hebt sich|c1-vp-046]] aber von den üblichen Fußmatten ab.“\n\nIm Paket liegen Süßigkeiten aus Madurai und eine Karte von Meenas Mutter. Meena liest sie zweimal.",
+      "text": "Am nächsten Morgen kniet Meena im Treppenhaus vor der Wohnungstür. Mit Reismehl streut sie ein Kolam auf den Boden, Punkt für Punkt, Linie für Linie. Auf den dunklen Fliesen [[kommt|c1-nv-084]] das weiße Muster besonders gut zur Geltung.\n\n„Darf man das überhaupt?“, fragt Jonas, sichtlich [[beunruhigt über|c1-ap-028]] das Mehl auf dem Boden. „In der Hausordnung steht bestimmt etwas über saubere Flure. Und wer [[kommt|px-049]] für die Reinigung auf, wenn jemand [[Einspruch|nv-059]] erhebt?“\n\n„Über die Hausordnung [[setzen|c1-vp-016]] wir uns heute hinweg“, sagt Anjali und zeichnet das Muster in ihr Skizzenbuch ab. „Bei uns in Kerala legt man zu Onam Blumenteppiche. An unserem hat sich immer die halbe Straße [[beteiligt|vp-050]].“\n\nJonas [[leistet|c1-nv-035]] keinen Widerstand mehr und überlegt, woran ihn das erinnert. „An den Erntedankaltar in Pirna vielleicht. Nur dass bei uns niemand ruft, wenn etwas überkocht.“\n\n„Erntedank ist bei euch ziemlich leise“, stellt Meena fest.\n\n„Stimmt. Laut wird es in Deutschland erst an Silvester.“\n\nGegen Mittag klingelt der Paketbote. Er bleibt vor dem Kolam stehen, macht einen großen Schritt darüber und lässt Meena das Paket über das Muster hinweg [[in Empfang nehmen|c1-nv-068]]. „Schön“, sagt er. „Das [[hebt sich|c1-vp-046]] aber von den üblichen Fußmatten ab.“\n\nIm Paket liegen Süßigkeiten aus Madurai und eine Karte von Meenas Mutter. Meena liest sie zweimal. Den wenigen Zeilen [[entnimmt|px-006]] sie, dass der Reis zu Hause in diesem Jahr besonders hoch übergekocht ist.",
       "prompt": "Welches deutsche Fest hast du schon miterlebt? Was daran war dir vertraut, und was fandest du fremd?"
+    },
+    {
+      "id": "s17",
+      "type": "wortschatz",
+      "title": "Hausordnung, Paragraf 7",
+      "minutes": 6,
+      "lead": "Jonas hat die Hausordnung dann doch gelesen. So klingt das Deutsch von Vermietern, Verträgen und Aushängen. Wähle, was in die Lücke gehört.",
+      "items": [
+        { "text": "Wer nachts im Treppenhaus Musik hört, setzt sich {über} die Hausordnung hinweg.", "choices": ["über", "gegen", "von"], "card": "c1-vp-016", "explanation": "sich hinwegsetzen über + Akk.: eine Regel kennen und sie absichtlich nicht beachten." },
+        { "text": "Gegen die Nebenkostenabrechnung hat die WG schriftlich Einspruch {erhoben}.", "choices": ["erhoben", "geleistet", "ergriffen"], "card": "nv-059", "explanation": "Einspruch erheben oder einlegen gegen + Akk.: offiziell widersprechen." },
+        { "text": "Für den zerbrochenen Briefkasten muss derjenige {aufkommen}, der ihn beschädigt hat.", "choices": ["aufkommen", "ankommen", "vorkommen"], "card": "px-049", "explanation": "aufkommen für + Akk.: die Kosten übernehmen." },
+        { "text": "Als der Vermieter die Fahrräder aus dem Hof verbannen wollte, {leisteten} alle Mieter Widerstand.", "choices": ["leisteten", "erhoben", "übten"], "card": "c1-nv-035", "explanation": "Feste Verbindung: Widerstand leisten (gegen + Akk.) = sich wehren." },
+        { "text": "Die Hausverwaltung bittet alle Mieter um eine Stellungnahme {zu} den geplanten Bauarbeiten.", "choices": ["zu", "an", "auf"], "card": "c1-np-030", "explanation": "die Stellungnahme zu + Dat.: eine offizielle Äußerung der eigenen Meinung." },
+        { "text": "Im Mietvertrag verpflichtet sich die WG {zur} Reinigung des Treppenhauses alle zwei Wochen.", "choices": ["zur", "an die", "für die"], "card": "vp-080", "explanation": "sich verpflichten zu + Dat. (zu der = zur): fest zusagen, etwas zu tun." },
+        { "text": "Der Vermieter hat einer Firma den Auftrag {erteilt}, die Fenster im Treppenhaus zu streichen.", "choices": ["erteilt", "geleistet", "gehalten"], "card": "nv-030", "explanation": "Feste Verbindung: jemandem einen Auftrag erteilen = jemanden beauftragen." },
+        { "text": "Dem Aushang im Flur ist zu {entnehmen}, dass am Montag das Wasser abgestellt wird.", "choices": ["entnehmen", "unternehmen", "übernehmen"], "card": "px-006", "explanation": "einer Sache (Dativ) etwas entnehmen = eine Information aus einem Text bekommen." },
+        { "text": "Die Nachbarin aus dem Erdgeschoss ist beunruhigt {über} die vielen Pakete, die tagelang im Flur stehen.", "choices": ["über", "auf", "an"], "card": "c1-ap-028", "explanation": "beunruhigt über + Akk.: Man macht sich Sorgen wegen einer Sache." },
+        { "text": "Die WG darf den Trockenraum im Keller nutzen, macht davon aber selten {Gebrauch}.", "choices": ["Gebrauch", "Nutzen", "Auftrag"], "card": "c1-nv-052", "explanation": "Feste Verbindung: von etwas Gebrauch machen = etwas nutzen." }
+      ]
     },
     {
       "id": "s9",
       "type": "luecken",
       "title": "Bunte Blüten, kalte Tage",
       "minutes": 6,
-      "lead": "Ergänze zuerst die Adjektivendungen: Achte darauf, ob ein Artikel davorsteht und welchen Kasus die Präposition verlangt. In den letzten vier Sätzen fehlen Präpositionen.",
+      "lead": "Ergänze zuerst die Adjektivendungen: Achte darauf, ob ein Artikel davorsteht und welchen Kasus die Präposition verlangt. In den letzten sechs Sätzen fehlen Präpositionen.",
       "items": [
         { "text": "Vor der Tür entsteht ein kunstvoll{es} Muster aus weiß{em} Reismehl.", "explanation": "Nach „ein“ im Nominativ neutrum: -es (das Muster). aus + Dativ ohne Artikel, neutrum: -em (dem Reismehl)." },
         { "text": "Am dritt{en} Tag des Festes werden die Rinder mit bunt{en} Blumenketten geschmückt.", "explanation": "Dativ nach „am“ (an dem): -en. mit + Dativ Plural ohne Artikel: -en (den Blumenketten)." },
@@ -174,8 +265,11 @@
         { "text": "{Seit} ihrer Kindheit liebt Anjali das Onam-Fest, und {bis} heute hat sie die Lieder der Ruderer im Ohr.", "explanation": "seit + Dativ: von damals bis jetzt, mit Präsens. „bis heute“ nennt den Endpunkt." },
         { "text": "Wer im Ausland lebt, sehnt sich an den Festtagen {nach} seiner Familie und hält {an} den alten Bräuchen fest.", "explanation": "sich sehnen nach + Dat.; festhalten an + Dat." },
         { "text": "Gemeinsame Feste tragen {zum} Zusammenhalt bei, vor allem, wenn sich alle {an} den Vorbereitungen beteiligen.", "explanation": "beitragen zu + Dat. (zu dem = zum); sich beteiligen an + Dat." },
-        { "text": "Onam fällt {in} den Monat Chingam, Pongal wird dagegen {im} Januar gefeiert.", "explanation": "fallen in + Akkusativ (in den Monat); Monatsnamen stehen mit „im“ (in dem, Dativ)." }
-      ]
+        { "text": "Onam fällt {in} den Monat Chingam, Pongal wird dagegen {im} Januar gefeiert.", "explanation": "fallen in + Akkusativ (in den Monat); Monatsnamen stehen mit „im“ (in dem, Dativ)." },
+        { "text": "Jonas war zuerst skeptisch {gegenüber} dem Plan, auf dem Balkon zu kochen, hält das Fest inzwischen aber {für} die beste Idee des Winters.", "explanation": "skeptisch gegenüber + Dat.; etwas halten für + Akk." },
+        { "text": "Die Verantwortung {für} den Herd trägt Jonas, und alle sind {auf} eine Beschwerde {über} den Lärm gefasst.", "explanation": "die Verantwortung für + Akk.; gefasst auf + Akk.; die Beschwerde über + Akk." }
+      ],
+      "uses": ["c1-vp-025", "px-082", "vp-042", "ws-n-041", "vp-050", "ap-034", "c1-vp-059", "np-022", "c1-ap-013", "np-008"]
     },
     {
       "id": "s10",
@@ -183,7 +277,7 @@
       "title": "Und was feiert ihr?",
       "minutes": 8,
       "lead": "Jonas hat für Meena und Anjali aufgeschrieben, wie in Deutschland im Herbst und im Winter gefeiert wird. Wähle für jede Lücke das passende Wort.",
-      "text": "Auch in Deutschland wird für die Ernte gedankt. Das Erntedankfest findet meist am ersten Sonntag im Oktober statt, {1} die Ernte eingebracht ist. In vielen Kirchen wird der Altar {2} Früchten, Gemüse und Getreide geschmückt, und auf dem Land ziehen mancherorts festlich geschmückte Wagen durch die Dörfer. Im Vergleich zu Pongal hat das Fest heute allerdings einen eher geringen {3}: Seit immer weniger Menschen in der Landwirtschaft arbeiten, ist es in den Städten fast in Vergessenheit {4}.\n\nGanz anders sieht es im Dezember aus. {5} der Adventszeit werden Plätzchen gebacken und Weihnachtsmärkte besucht, und am Heiligabend kommt die Familie zusammen. An diesen Bräuchen {6} die meisten fest, unabhängig {7}, ob sie religiös sind oder nicht. Eine Woche später folgt Silvester: {8} die Uhr Mitternacht schlägt, stoßen alle miteinander an. Umstritten ist {9} das private Feuerwerk, an dem jedes Jahr Kritik {10} wird, weil es Menschen, Tiere und Umwelt belastet.",
+      "text": "Auch in Deutschland wird für die Ernte gedankt. Das Erntedankfest findet meist am ersten Sonntag im Oktober statt, {1} die Ernte eingebracht ist. In vielen Kirchen wird der Altar {2} Früchten, Gemüse und Getreide geschmückt, und auf dem Land ziehen mancherorts festlich geschmückte Wagen durch die Dörfer. Im Vergleich zu Pongal hat das Fest heute allerdings einen eher geringen {3}: In den Städten ist es weitgehend in Vergessenheit {4}. Dieser Wandel hängt damit zusammen, dass immer weniger Menschen in der Landwirtschaft arbeiten.\n\nGanz anders sieht es im Dezember aus. {5} der Adventszeit werden Plätzchen gebacken und Weihnachtsmärkte besucht, und am Heiligabend kommt die Familie zusammen. An diesen Bräuchen {6} die meisten fest, unabhängig {7}, ob sie religiös sind oder nicht. Eine Woche später folgt Silvester: {8} die Uhr Mitternacht schlägt, stoßen alle miteinander an. Umstritten ist {9} das private Feuerwerk, an dem jedes Jahr Kritik {10} wird, weil es Menschen, Tiere und Umwelt belastet. Manche Städte richten deshalb Verbotszonen ein, um die Knallerei einzudämmen, und nicht wenige halten strengere Regeln für unumgänglich.",
       "gaps": [
         { "options": ["bevor", "nachdem", "während", "seitdem"], "answer": 1, "explanation": "Erst wird geerntet, dann gedankt: nachdem. Das Zustandspassiv „eingebracht ist“ nennt das Ergebnis, das schon vorliegt." },
         { "options": ["mit", "von", "aus", "bei"], "answer": 0, "explanation": "schmücken mit + Dativ: mit Früchten, Gemüse und Getreide." },
@@ -195,7 +289,28 @@
         { "options": ["Seitdem", "Sobald", "Nachdem", "Ob"], "answer": 1, "explanation": "Das Anstoßen folgt unmittelbar auf den Glockenschlag: sobald. Nach „nachdem“ müsste der Nebensatz im Perfekt stehen." },
         { "options": ["folglich", "nämlich", "deshalb", "jedoch"], "answer": 3, "explanation": "Einschränkung gegenüber dem fröhlichen Anstoßen: jedoch. Die anderen Wörter nennen eine Folge oder einen Grund, die hier nicht vorliegen." },
         { "options": ["geübt", "gemacht", "gegeben", "genommen"], "answer": 0, "explanation": "Feste Verbindung: Kritik üben an + Dat., hier im Passiv: an dem Kritik geübt wird." }
-      ]
+      ],
+      "uses": ["ws-n-022", "ws-k-025", "c1-nv-014", "ws-n-029", "px-080", "px-082", "c1-ap-020", "ws-a-019", "nv-011", "ws-v-035", "c1-vp-059", "ws-a-022"],
+      "sagmal": "„Kritik üben“ und „in Vergessenheit geraten“ liest du in Zeitungen. Im Gespräch sagt Jonas: „Das Feuerwerk wird jedes Jahr kritisiert“ und „Erntedank kennt in der Stadt kaum noch jemand.“"
+    },
+    {
+      "id": "s20",
+      "type": "spiel",
+      "game": "memory",
+      "title": "Paare finden: Nomen sucht Verb",
+      "minutes": 4,
+      "lead": "Zeit für eine Pause vom Zeitungsdeutsch. Deck immer zwei Karten auf: Welches Verb gehört fest zu welchem Nomen?",
+      "pairs": [
+        ["das Wort", "ergreifen"],
+        ["Einspruch", "erheben"],
+        ["Widerstand", "leisten"],
+        ["einen Auftrag", "vergeben"],
+        ["von etwas Gebrauch", "machen"],
+        ["zur Geltung", "kommen"],
+        ["Gefahr", "laufen"],
+        ["Kritik", "üben"]
+      ],
+      "uses": ["nv-044", "nv-059", "c1-nv-035", "nv-030", "c1-nv-052", "c1-nv-084", "c1-nv-086", "nv-011"]
     },
     {
       "id": "s11",
@@ -208,8 +323,11 @@
         { "parts": ["Während", "der Reis", "kocht,", "streut", "Meena", "ein Kolam", "vor die Tür."], "explanation": "Gleichzeitigkeit mit „während“. Im Hauptsatz steht das Verb vor dem Subjekt, die Richtungsangabe steht am Ende." },
         { "parts": ["Bevor", "die Gäste", "kommen,", "wird", "das ganze Haus", "geputzt."], "explanation": "Nach dem Nebensatz folgt „wird“, das Partizip steht am Satzende (Passiv)." },
         { "parts": ["Nach dem Festessen", "fuhren", "alle", "gemeinsam", "zum Bootsrennen."], "explanation": "Auch eine Präpositionalgruppe kann auf Position 1 stehen. Dann folgt das Verb und erst danach das Subjekt." },
-        { "parts": ["Seit", "Anjali", "in Leipzig", "studiert,", "feiert", "sie", "Onam", "per Videoanruf."], "explanation": "„seit“ mit Präsens: Die Handlung dauert bis heute an. Im Hauptsatz steht das Pronomen direkt nach dem Verb." }
-      ]
+        { "parts": ["Seit", "Anjali", "in Leipzig", "studiert,", "feiert", "sie", "Onam", "per Videoanruf."], "explanation": "„seit“ mit Präsens: Die Handlung dauert bis heute an. Im Hauptsatz steht das Pronomen direkt nach dem Verb." },
+        { "parts": ["Bevor", "Meena", "das Paket", "in Empfang", "nimmt,", "macht", "der Bote", "einen großen Schritt."], "explanation": "In der festen Verbindung „in Empfang nehmen“ steht „in Empfang“ direkt vor dem Verb. Nach dem Nebensatz folgt sofort „macht“." },
+        { "parts": ["Unabhängig", "von der Religion", "beteiligt sich", "die ganze Straße", "an dem Fest."], "explanation": "„Unabhängig von der Religion“ besetzt Position 1, dann folgt das Verb. sich beteiligen an + Dat.: an dem Fest." }
+      ],
+      "uses": ["c1-nv-068", "c1-ap-020", "vp-050"]
     },
     {
       "id": "s12",
@@ -230,20 +348,50 @@
         "Nachdem alle gegessen haben, …",
         "Seit ich in Deutschland lebe, …"
       ],
-      "cards": ["ws-n-022", "vp-057", "vp-050", "c1-vp-025", "px-082"],
-      "seconds": 90
+      "cards": ["ws-n-022", "vp-057", "vp-050", "c1-vp-025", "px-082", "ws-n-041"],
+      "seconds": 90,
+      "sagmal": "„Es handelt sich um ein Fest, bei dem …“ passt in einen Vortrag oder in die Prüfung. Der Nachbarin an der Tür sagst du einfach: „Das ist ein Fest, bei dem …“ oder „Da feiern wir …“"
+    },
+    {
+      "id": "s22",
+      "type": "story",
+      "title": "Wenn der Topf überläuft",
+      "minutes": 3,
+      "text": "Am Abend sitzt Jonas mit dem Laptop am Küchentisch. Nächste Woche muss er im Geografie-Seminar [[einen Vortrag über|nv-074]] Erntefeste halten, und seit gestern weiß er, womit er anfängt.\n\n„Bei Pongal [[handelt es sich um|vp-057]] das beste Beispiel, das ich habe“, sagt er. „Ich will [[hervorheben|ws-v-018]], dass solche Feste überall mit der Ernte [[zusammenhängen|px-080]], und das [[belege|ws-v-008]] ich mit euren Fotos.“\n\nMeena ist einverstanden, solange er den Namen richtig ausspricht. Beim Üben [[verspricht er sich|px-021]] gleich zweimal und sagt „Pongol“.\n\nDann [[ergreift|nv-044]] Carla das Wort. „Und der Titel?“\n\n„‚Wenn der Topf überläuft‘“, sagt Jonas. „Eine [[Anspielung auf|c1-np-003]] gestern Abend.“ Seine These, Erntedank sei in Deutschland immer leise, [[widerlegt|px-101]] Carla allerdings sofort: Mit einem Video von einem Erntedankumzug [[weist|px-063]] sie nach, dass dort sogar eine Blaskapelle spielt.\n\nAnjali [[wirbt|c1-vp-034a]] inzwischen für ihr eigenes Projekt: Onam im September, mit einem Blumenteppich im Hof. Carla [[verpflichtet sich|vp-080]] sofort zum Blumenkauf, Meena [[erteilt|nv-030]] Jonas den Auftrag, Bananenblätter aufzutreiben, und von der Einladung will sogar die Nachbarin [[Gebrauch machen|c1-nv-052]].\n\n„Du willst doch nur, dass ich bis dahin noch dreimal koche“, sagt Meena zu Jonas. Sie hat ihn längst [[durchschaut|px-087]].",
+      "prompt": "Stell dir vor, du hältst in deinem Kurs einen kurzen Vortrag über ein Fest. Welchen Titel gibst du ihm, und womit fängst du an?"
+    },
+    {
+      "id": "s18",
+      "type": "wortschatz",
+      "title": "Jonas probt seinen Vortrag",
+      "minutes": 6,
+      "lead": "Vor dem Seminar übt Jonas in der Küche, und die WG hört zu. Wähle das Wort, das in die Lücke passt.",
+      "items": [
+        { "text": "Im Geografie-Seminar {hält} Jonas nächste Woche einen Vortrag über Erntefeste.", "choices": ["hält", "ergreift", "leistet"], "card": "nv-074", "explanation": "Feste Verbindung: einen Vortrag halten über + Akk." },
+        { "text": "Nach dem Vortrag ergreift zuerst die Seminarleiterin das {Wort}.", "choices": ["Wort", "Gespräch", "Thema"], "card": "nv-044", "explanation": "das Wort ergreifen = in einer Runde zu sprechen beginnen." },
+        { "text": "Vor Aufregung hat sich Jonas bei der Probe zweimal {versprochen} und „Pongol“ gesagt.", "choices": ["versprochen", "verschrieben", "verhört"], "card": "px-021", "explanation": "sich versprechen (untrennbar) = aus Versehen etwas Falsches sagen. Ohne „sich“ bedeutet „versprechen“ etwas ganz anderes: fest zusagen." },
+        { "text": "Damit ihm alle glauben, will Jonas seine These mit Fotos und einer Karte der Anbaugebiete {belegen}.", "choices": ["belegen", "widerlegen", "entnehmen"], "card": "ws-v-008", "explanation": "etwas belegen = mit Beweisen zeigen, dass es stimmt." },
+        { "text": "Mit einer alten Chronik lässt sich {nachweisen}, dass in seinem Heimatort schon vor über hundert Jahren Erntedank gefeiert wurde.", "choices": ["nachweisen", "hinweisen", "ausweisen"], "card": "px-063", "explanation": "nachweisen (trennbar) = mit Dokumenten oder Fakten zeigen, dass etwas stimmt. „Hinweisen“ braucht „darauf“." },
+        { "text": "Carla {widerlegt} Jonas’ Behauptung, Erntedank sei immer leise, mit einem Video von einem Umzug mit Blaskapelle.", "choices": ["widerlegt", "belegt", "entnimmt"], "card": "px-101", "explanation": "widerlegen (untrennbar) = beweisen, dass etwas falsch ist. Das Gegenteil ist „belegen“." },
+        { "text": "In der Einleitung möchte Jonas {hervorheben}, wie ähnlich sich Erntefeste auf der ganzen Welt sind.", "choices": ["hervorheben", "abheben", "aufkommen"], "card": "ws-v-018", "explanation": "hervorheben (trennbar) = besonders betonen." },
+        { "text": "Der Titel „Wenn der Topf überläuft“ bezieht sich {auf} den Abend in der WG-Küche.", "choices": ["auf", "an", "über"], "card": "vp-020", "explanation": "sich beziehen auf + Akk.: mit etwas zu tun haben, das vorher gesagt wurde oder passiert ist." },
+        { "text": "Nur die WG versteht die {Anspielung} auf den Topf; alle anderen im Seminar brauchen eine Erklärung.", "choices": ["Anspielung", "Stellungnahme", "Beschwerde"], "card": "c1-np-003", "explanation": "die Anspielung auf + Akk.: Man meint etwas, sagt es aber nicht direkt. Nach „Stellungnahme“ stünde „zu“, nach „Beschwerde“ „über“." },
+        { "text": "Dass viele Feste im Herbst stattfinden, {hängt} mit der Erntezeit zusammen.", "choices": ["hängt", "hält", "steht"], "card": "px-080", "explanation": "zusammenhängen mit + Dat. (trennbar): mit etwas zu tun haben." }
+      ]
     },
     {
       "id": "s13",
       "type": "diktat",
-      "title": "Drei Sätze vom Festtag",
+      "title": "Vier Sätze vom Festtag",
       "minutes": 5,
       "lead": "Achte beim Schreiben auf die Kommas vor und nach den Nebensätzen.",
       "sentences": [
         "Sobald die Milch überkocht, rufen alle laut durcheinander.",
         "Nach dem Festessen fuhr die ganze Familie zum Bootsrennen an den Fluss.",
-        "Seit Meena in Leipzig lebt, sehnt sie sich im Januar nach zu Hause."
-      ]
+        "Seit Meena in Leipzig lebt, sehnt sie sich im Januar nach zu Hause.",
+        "Wer an alten Bräuchen festhält, läuft kaum Gefahr, sie zu vergessen."
+      ],
+      "uses": ["c1-vp-025", "px-082", "c1-nv-086"]
     },
     {
       "id": "s14",
@@ -257,9 +405,10 @@
         "Erzähl, wie du es als Kind erlebt hast und wie du es heute in Deutschland feierst.",
         "Sag zum Schluss, warum dir solche Bräuche wichtig sind."
       ],
-      "cards": ["ws-n-022", "c1-vp-003", "c1-vp-025", "vp-050", "c1-nv-014"],
+      "cards": ["ws-n-022", "c1-vp-003", "c1-vp-025", "vp-050", "c1-nv-014", "vp-042", "ws-n-041"],
       "words": 120,
-      "model": "Pongal im Schnee\n\nIn Tamil Nadu hat Pongal einen sehr hohen Stellenwert. Das Erntedankfest wird Mitte Januar gefeiert und dauert vier Tage. Es knüpft an eine alte bäuerliche Tradition an: Man dankt der Sonne und den Rindern für die Ernte. Als ich ein Kind war, kochte meine Großmutter den süßen Reis im Hof, und sobald die Milch überkochte, riefen wir alle „Pongalo Pongal!“.\n\nSeit ich in Leipzig studiere, sehne ich mich im Januar besonders nach meiner Familie. Dieses Jahr habe ich deshalb in unserer WG-Küche gekocht. Meine Mitbewohner haben sich an allem beteiligt: Sie haben Palmzucker gerieben, laut mitgerufen und nach dem Essen sogar den Herd geputzt. Vor der Wohnungstür habe ich ein Kolam aus Reismehl gestreut.\n\nSolange wir solche Tage feiern, ganz gleich an welchem Ort, geraten unsere Bräuche nicht in Vergessenheit. Nächstes Jahr lade ich das ganze Haus ein."
+      "model": "Pongal im Schnee\n\nIn Tamil Nadu hat Pongal einen sehr hohen Stellenwert. Das Erntedankfest wird Mitte Januar gefeiert und dauert vier Tage. Es knüpft an eine alte bäuerliche Tradition an: Man dankt der Sonne und den Rindern für die Ernte. Als ich ein Kind war, kochte meine Großmutter den süßen Reis im Hof, und sobald die Milch überkochte, riefen wir alle „Pongalo Pongal!“.\n\nSeit ich in Leipzig studiere, sehne ich mich im Januar besonders nach meiner Familie. Dieses Jahr habe ich deshalb in unserer WG-Küche gekocht. Meine Mitbewohner haben sich an allem beteiligt: Sie haben Palmzucker gerieben, laut mitgerufen und nach dem Essen sogar den Herd geputzt. Vor der Wohnungstür habe ich ein Kolam aus Reismehl gestreut.\n\nSolche Tage tragen zum Zusammenhalt bei, auch weit weg von zu Hause. Und solange wir sie feiern, ganz gleich an welchem Ort, geraten unsere Bräuche nicht in Vergessenheit. Nächstes Jahr lade ich das ganze Haus ein.",
+      "sagmal": "„Ich sehne mich nach meiner Familie“ klingt geschrieben schön, gesprochen aber feierlich. Unter Freunden sagst du: „Ich vermisse meine Familie“ oder „Meine Familie fehlt mir.“"
     },
     {
       "id": "s15",

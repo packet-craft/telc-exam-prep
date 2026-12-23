@@ -11,7 +11,7 @@
   var lessonId = params.get("id");
 
   // Steps that have nothing to check: moving on marks them as done.
-  var PASSIVE = { story: 1, karten: 1, aussprache: 1, sprechen: 1, alltag: 1 };
+  var PASSIVE = { story: 1, karten: 1, aussprache: 1, sprechen: 1, alltag: 1, spiel: 1 };
 
   Promise.all([Lessons.loadAll(), Decks.loadAll(), Lessons.audio()]).then(function (loaded) {
     var lesson = loaded[0].filter(function (l) { return l.id === lessonId; })[0];
@@ -150,19 +150,21 @@
     function overview() {
       var c = Decks.counts(lessonCards, prog, Date.now());
       return el("div", null,
-        el("div", { class: "hero lesson-hero" }, el("div", { class: "hero-text" },
-          el("p", { class: "eyebrow" }, "Lektion " + lesson.number + " · " + lesson.topic),
-          el("h1", { lang: "de" }, lesson.title),
-          el("p", { class: "hero-line", lang: "de" }, lesson.description),
-          el("div", { class: "chips" },
-            el("span", { class: "chip" }, "Grammatik: " + lesson.grammar),
-            el("span", { class: "chip" }, "ca. " + lesson.minutes + " Min. in kleinen Schritten"),
-            el("span", { class: "chip" }, lessonCards.length + " Karten, " + (c.total - c.fresh) + " begonnen")))),
+        el("div", { class: "hero lesson-hero cover" },
+          el("span", { class: "issue", "aria-hidden": "true" }, "Heft", el("b", null, ("0" + lesson.number).slice(-2))),
+          el("div", { class: "hero-text" },
+            el("p", { class: "eyebrow" }, "Lektion " + lesson.number + " · " + lesson.topic),
+            el("h1", { lang: "de" }, lesson.title),
+            el("p", { class: "hero-line", lang: "de" }, lesson.description),
+            el("div", { class: "chips" },
+              el("span", { class: "chip" }, "Grammatik: " + lesson.grammar),
+              el("span", { class: "chip" }, steps.length + " Seiten · ca. " + lesson.minutes + " Min."),
+              el("span", { class: "chip" }, lessonCards.length + " Karten, " + (c.total - c.fresh) + " begonnen")))),
         el("div", { class: "panel" },
           el("h2", { style: "margin-top:0" }, "Das kannst du danach"),
           el("ul", { class: "points" }, lesson.goals.map(function (g) { return el("li", { lang: "de" }, g); }))),
         el("div", { class: "panel" },
-          el("h2", { style: "margin-top:0" }, "Der Weg durch die Lektion"),
+          el("h2", { style: "margin-top:0" }, "Inhalt"),
           el("p", { class: "muted small" }, "Die Reihenfolge ist ein Vorschlag. Du kannst jederzeit springen, Pausen machen und später weitermachen."),
           el("ol", { class: "plan" }, steps.map(function (step) {
             var t = Lessons.TYPES[step.type];
@@ -216,15 +218,16 @@
 
     function stepView(step) {
       var t = Lessons.TYPES[step.type], n = steps.indexOf(step) + 1;
-      var box = el("section", { class: "step step-" + step.type },
+      var box = el("section", { class: "step page step-" + step.type },
         el("div", { class: "step-head" },
-          el("div", { class: "chips" },
-            el("span", { class: "chip hot" }, App.icon(t.icon), t.name),
-            el("span", { class: "chip" }, t.mood),
-            step.minutes ? el("span", { class: "chip" }, "ca. " + step.minutes + " Min.") : null,
-            el("span", { class: "chip" }, "Schritt " + n + " von " + steps.length)),
-          el("h1", { lang: "de" }, step.title)));
+          el("div", { class: "page-top" },
+            el("span", { class: "stamp" }, App.icon(t.icon), t.name),
+            el("span", { class: "page-no" }, "Seite " + n + " / " + steps.length)),
+          el("h1", { lang: "de" }, step.title),
+          el("p", { class: "mood" }, t.mood + (step.minutes ? " · ca. " + step.minutes + " Min." : ""))));
       box.appendChild(RENDER[step.type](step));
+      if (step.sagmal) box.appendChild(el("aside", { class: "sagmal" },
+        el("b", null, App.icon("chat"), "Sag’s locker"), el("span", { lang: "de" }, step.sagmal)));
       return box;
     }
 
@@ -241,8 +244,7 @@
       var article = el("article", { class: "panel reading story", lang: "de" });
       var note = Tasks.markedText(article, step.text, cards, prog);
       return el("div", null, article, note,
-        Tasks.canSpeak ? el("div", { class: "btn-row" }, el("button", { class: "speak", type: "button",
-          onclick: function () { Tasks.speak(Tasks.plain(step.text)); } }, App.icon("sound"), "Vorlesen lassen")) : null,
+        Tasks.reader(Tasks.plain(step.text)),
         step.prompt ? el("div", { class: "notice aside" }, el("b", null, "Und du? "), el("span", { lang: "de" }, step.prompt)) : null);
     };
 
@@ -254,7 +256,10 @@
         texts(step.intro, { class: "lead" }),
         el("div", { class: "flips" }, preview.map(function (card) {
           var back = el("span", { class: "flip-back", hidden: true },
-            el("b", { lang: "de" }, card.back), card.example ? el("small", { lang: "de" }, card.example) : null);
+            el("b", { lang: "de" }, card.back), card.example ? el("small", { lang: "de" }, card.example) : null,
+            card.en ? el("small", { class: "en", lang: "en" }, card.en) : null,
+            card.register ? el("small", { class: "reg" }, Decks.REGISTERS[card.register].label +
+              (card.alt && card.alt.length ? ". Im Gespräch eher: " + card.alt.join(" · ") : "")) : null);
           var b = el("button", { class: "flip", type: "button", "aria-expanded": "false" },
             el("span", { class: "flip-front" }, el("b", { lang: "de" }, card.front), card.hint ? el("small", { lang: "de" }, card.hint) : null),
             back);
@@ -301,11 +306,197 @@
               return el("tr", null, row.map(function (cell, i) { return el(i === 0 ? "th" : "td", i === 0 ? { scope: "row" } : null, cell); }));
             })))) : null,
           step.tip ? el("div", { class: "notice" }, el("b", null, "Merkhilfe: "), el("span", { lang: "de" }, step.tip)) : null),
+        step.spoken ? spokenBox(step.spoken) : null,
         Tasks.block({ title: "Jetzt du", lead: step.lead || "Ergänze die Lücken.", items: step.items, onDone: scoreDone(step) }));
     };
 
+    var USAGE = {
+      haeufig: { label: "Hörst du ständig", cls: "c-mint" },
+      teilweise: { label: "Teils, teils", cls: "c-butter" },
+      selten: { label: "Fast nur geschrieben", cls: "c-rose" }
+    };
+
+    /** Does this grammar live in spoken German, and what do people say instead? */
+    function spokenBox(spoken) {
+      var u = USAGE[spoken.usage] || USAGE.teilweise;
+      return el("div", { class: "panel spoken " + u.cls },
+        el("div", { class: "spoken-head" },
+          el("h3", null, App.icon("chat"), "Und im Gespräch?"),
+          el("span", { class: "chip hot" }, u.label)),
+        texts(spoken.text),
+        spoken.alternatives && spoken.alternatives.length ? el("ul", { class: "swaps" }, spoken.alternatives.map(function (a) {
+          return el("li", null,
+            el("span", { class: "swap-a", lang: "de" }, el("small", null, "Geschrieben"), a.written),
+            el("span", { class: "swap-b", lang: "de" }, el("small", null, "Gesprochen"), a.spoken),
+            a.note ? el("span", { class: "swap-note", lang: "de" }, a.note) : null);
+        })) : null);
+    }
+
     RENDER.luecken = function (step) {
       return Tasks.block({ lead: step.lead, items: step.items, onDone: scoreDone(step) });
+    };
+
+    // The lesson's own cards, each in a new sentence.
+    RENDER.wortschatz = function (step) {
+      return Tasks.block({ lead: step.lead || "Jede Lücke gehört zu einer Karte dieser Lektion.", items: step.items, onDone: scoreDone(step) });
+    };
+
+    // Tips for sounding natural: the textbook version next to what people really say.
+    RENDER.muendlich = function (step) {
+      return el("div", null,
+        el("div", { class: "panel" }, texts(step.intro),
+          el("p", { class: "muted small" }, "Alles hier gilt fürs Sprechen und für Chats. In der Prüfung und in formellen Mails schreibst du die linke Fassung.")),
+        el("ol", { class: "tips" }, step.tips.map(function (t) {
+          return el("li", { class: "panel" },
+            el("h3", { lang: "de" }, t.tip),
+            el("p", { lang: "de" }, t.text),
+            el("div", { class: "swaps one" }, el("div", null,
+              el("span", { class: "swap-a", lang: "de" }, el("small", null, "Lehrbuch"), t.steif),
+              el("span", { class: "swap-b", lang: "de" }, el("small", null, "Im Gespräch"), t.locker))),
+            Tasks.canSpeak ? el("button", { class: "speak", type: "button", onclick: function () { quiet(); Tasks.speak(t.locker, { rate: 1 }); } },
+              App.icon("sound"), "Anhören und nachsprechen") : null);
+        })),
+        Tasks.block({ title: "Was klingt natürlicher?", lead: step.lead || "Wähle, was du im Gespräch wirklich hören würdest.", items: step.items, onDone: scoreDone(step) }));
+    };
+
+    // ---- Games: short breathers that still use the lesson's words -------------------------------
+
+    var GAMES = {};
+
+    // Find the two cards that belong together.
+    GAMES.memory = function (step, finish) {
+      var tiles = [], open = [], moves = 0, left = step.pairs.length, busy = false;
+      var status = el("p", { class: "muted", "aria-live": "polite" }, "Deck zwei Karten auf, die zusammengehören.");
+      step.pairs.forEach(function (pair, i) { pair.forEach(function (text) { tiles.push({ text: text, pair: i }); }); });
+      Tasks.shuffle(tiles);
+      var grid = el("div", { class: "memory" }, tiles.map(function (tile) {
+        var b = el("button", { class: "memo", type: "button", "aria-label": "Verdeckte Karte" }, el("span", { lang: "de" }, tile.text));
+        b.addEventListener("click", function () {
+          if (busy || b.classList.contains("up")) return;
+          b.classList.add("up"); b.setAttribute("aria-label", tile.text);
+          open.push({ node: b, tile: tile });
+          if (open.length < 2) return;
+          moves++;
+          var pairOpen = open; open = [];
+          if (pairOpen[0].tile.pair === pairOpen[1].tile.pair) {
+            pairOpen.forEach(function (o) { o.node.classList.add("ok"); o.node.disabled = true; });
+            left--;
+            status.textContent = left ? "Passt. Noch " + left + (left === 1 ? " Paar." : " Paare.") : "Alle Paare gefunden, in " + moves + " Zügen.";
+            if (!left) finish();
+          } else {
+            busy = true;
+            status.textContent = "Kein Paar. Merk dir, wo sie liegen.";
+            setTimeout(function () {
+              pairOpen.forEach(function (o) { o.node.classList.remove("up"); o.node.setAttribute("aria-label", "Verdeckte Karte"); });
+              busy = false;
+            }, 1100);
+          }
+        });
+        return b;
+      }));
+      return el("div", { class: "panel" }, grid, status);
+    };
+
+    // Put the scrambled letters of a word back in order.
+    GAMES.wortsalat = function (step, finish) {
+      var index = 0, box = el("div", { class: "panel salat" });
+      function round() {
+        box.textContent = "";
+        if (index >= step.words.length) {
+          box.appendChild(el("p", { class: "center" }, el("b", null, "Salat aufgegessen. "), "Alle " + step.words.length + " Wörter stehen wieder richtig da."));
+          finish();
+          return;
+        }
+        var entry = step.words[index], word = entry.word, picked = [];
+        var letters = word.split("").map(function (ch, i) { return { ch: ch, i: i }; });
+        do { Tasks.shuffle(letters); } while (letters.map(function (l) { return l.ch; }).join("") === word);
+        var line = el("div", { class: "salat-line", lang: "de" }), pool = el("div", { class: "salat-pool" });
+        var status = el("p", { class: "muted small", "aria-live": "polite" }, "Wort " + (index + 1) + " von " + step.words.length);
+        function draw() {
+          line.textContent = ""; pool.textContent = "";
+          picked.forEach(function (l) { line.appendChild(tile(l, true)); });
+          for (var k = picked.length; k < word.length; k++) line.appendChild(el("span", { class: "letter blank" }));
+          letters.forEach(function (l) { if (picked.indexOf(l) === -1) pool.appendChild(tile(l, false)); });
+        }
+        function tile(l, placed) {
+          return el("button", { class: "letter" + (placed ? " placed" : ""), type: "button", onclick: function () {
+            if (placed) picked.splice(picked.indexOf(l), 1); else picked.push(l);
+            draw();
+            if (picked.length === word.length) check();
+          } }, l.ch);
+        }
+        function check() {
+          if (picked.map(function (l) { return l.ch; }).join("") === word) {
+            line.classList.add("ok");
+            status.textContent = "Richtig: " + word;
+            index++;
+            setTimeout(round, 900);
+          } else {
+            line.classList.add("bad");
+            status.textContent = "Noch nicht. Tippe auf einen Buchstaben, um ihn zurückzulegen.";
+            setTimeout(function () { line.classList.remove("bad"); }, 500);
+          }
+        }
+        draw();
+        box.appendChild(el("p", { class: "salat-hint", lang: "de" }, entry.hint));
+        box.appendChild(line);
+        box.appendChild(pool);
+        box.appendChild(el("div", { class: "btn-row" },
+          el("button", { class: "btn quiet", type: "button", onclick: function () { picked = []; draw(); } }, "Neu anfangen"),
+          el("button", { class: "btn quiet", type: "button", onclick: function () {
+            picked = word.split("").map(function (ch, i) { return letters.filter(function (l) { return l.i === i; })[0]; });
+            draw(); line.classList.add("ok"); status.textContent = "Lösung: " + word; index++; setTimeout(round, 1600);
+          } }, "Lösung zeigen"), status));
+      }
+      round();
+      return box;
+    };
+
+    // Quick decisions, one after the other.
+    GAMES.blitz = function (step, finish) {
+      var box = el("div", { class: "panel blitz" });
+      function play() {
+        var items = Tasks.shuffle(step.items.slice()), index = 0, right = 0, missed = [];
+        function round() {
+          box.textContent = "";
+          if (index >= items.length) {
+            box.appendChild(el("p", { class: "blitz-score" }, el("b", null, right + " von " + items.length), " auf Anhieb"));
+            if (missed.length) box.appendChild(el("ul", { class: "blitz-missed", lang: "de" }, missed.map(function (m) {
+              return el("li", null, m.text + " ", el("b", null, m.options[m.answer]));
+            })));
+            box.appendChild(el("div", { class: "btn-row", style: "justify-content:center" },
+              el("button", { class: "btn", type: "button", onclick: play }, "Noch eine Runde")));
+            finish();
+            return;
+          }
+          var item = items[index], locked = false;
+          box.appendChild(el("p", { class: "muted small" }, (index + 1) + " / " + items.length + " · " + step.prompt));
+          box.appendChild(el("p", { class: "blitz-text", lang: "de" }, item.text));
+          box.appendChild(el("div", { class: "blitz-options" }, item.options.map(function (option, i) {
+            var b = el("button", { class: "btn big", type: "button", lang: "de" }, option);
+            b.addEventListener("click", function () {
+              if (locked) return;
+              locked = true;
+              var ok = i === item.answer;
+              b.classList.add(ok ? "ok" : "bad");
+              if (ok) right++; else { missed.push(item); box.querySelectorAll(".blitz-options .btn")[item.answer].classList.add("ok"); }
+              index++;
+              setTimeout(function () { if (box.isConnected) round(); }, ok ? 550 : 1400);
+            });
+            return b;
+          })));
+        }
+        round();
+      }
+      play();
+      return box;
+    };
+
+    RENDER.spiel = function (step) {
+      return el("div", null,
+        step.lead ? el("p", { class: "lead", lang: "de" }, step.lead) : null,
+        GAMES[step.game](step, function () { if (!isDone(step)) complete(step); }),
+        el("p", { class: "muted small center" }, "Ein Spiel zum Durchatmen. Es wird nichts bewertet."));
     };
 
     // A listening text: recorded audio if there is a file, otherwise the browser's voice.

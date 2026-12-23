@@ -2,14 +2,15 @@
   "id": "uni-leben",
   "title": "Das akademische Viertel",
   "topic": "Uni-Leben",
-  "description": "Oktober in Leipzig: Meena schreibt sich ein, zieht in die WG, sitzt eine halbe Stunde allein im Hörsaal und geht zum ersten Mal in eine Sprechstunde.",
+  "description": "Oktober in Leipzig: Meena schreibt sich ein, zieht in die WG, sitzt eine halbe Stunde allein im Hörsaal, geht zum ersten Mal in eine Sprechstunde und verhandelt über einen Putzplan.",
   "color": "sky",
   "grammar": "Nominalstil und Verbalstil",
-  "minutes": 121,
+  "minutes": 155,
   "goals": [
     "Ich kann erklären, wie ein Semester in Deutschland abläuft und was Sprechstunde, „c. t.“ und Hausarbeit bedeuten.",
     "Ich kann Nebensätze in nominale Ausdrücke umformen und Nominalstil wieder auflösen.",
     "Ich kann einer Professorin eine formelle E-Mail schreiben.",
+    "Ich kann mündlich im Perfekt erzählen und kenne die üblichen Kurzformen wie „ich hab“ und „gibt’s“.",
     "Ich betone zusammengesetzte Wörter und Fremdwörter auf der richtigen Silbe."
   ],
   "steps": [
@@ -17,8 +18,8 @@
       "id": "s1",
       "type": "story",
       "title": "Dritter Stock, links",
-      "minutes": 3,
-      "text": "Anfang Oktober. Meena Sundaram, 24, aus Madurai, steht mit einer Mappe voller Unterlagen im Studierendensekretariat der Universität Leipzig. Die Immatrikulation dauert vier Minuten, das Warten davor zwei Stunden. Als sie den Studierendenausweis endlich in der Hand hält, [[bedankt|vp-006]] sie sich gleich dreimal bei der Sachbearbeiterin.\n\nAm Nachmittag schleppt sie zwei Koffer in den dritten Stock eines Altbaus in der Südvorstadt. Den Mietvertrag hat sie schon von Madurai aus [[abgeschlossen|nv-015]], ihre Mitbewohner kennt sie nur aus einem Videoanruf.\n\n„Du musst Meena sein!“ Jonas, 26, Lehramt Deutsch und Geografie, nimmt ihr einen Koffer ab. „Ich komme aus Pirna, das liegt bei Dresden. Wenn du Fragen zur deutschen Grammatik hast: Ich erkläre gern. Zu gern, sagt Carla.“\n\nCarla, die aus Stuttgart stammt und Soziologie studiert, schaut aus der Küche. „Er [[neigt|c1-vp-021]] zu Vorträgen. [[Gib|nv-024]] einfach Bescheid, wenn es dir zu viel wird.“\n\nAm Kühlschrank hängt ein Putzplan. Meena liest ihn zweimal: In dieser Woche ist sie [[verantwortlich für|ap-002]] das Bad. Willkommen in Deutschland, denkt sie und muss lachen.",
+      "minutes": 4,
+      "text": "Anfang Oktober. Vor drei Tagen hat sich Meena Sundaram, 24, in Madurai [[von ihren Eltern verabschiedet|vp-072]]; jetzt steht sie mit einer Mappe voller Unterlagen im Studierendensekretariat der Universität Leipzig. Die Immatrikulation dauert vier Minuten, das Warten davor zwei Stunden. Als sie den Studierendenausweis endlich in der Hand hält, [[bedankt|vp-006]] sie sich gleich dreimal bei der Sachbearbeiterin.\n\nAm Nachmittag schleppt sie zwei Koffer in den dritten Stock eines Altbaus in der Südvorstadt. Den Mietvertrag hat sie schon von Madurai aus [[abgeschlossen|nv-015]] und ist damit eine [[Verpflichtung|c1-nv-075]] für ein ganzes Jahr eingegangen. Ihre Mitbewohner kennt sie nur aus einem Videoanruf.\n\n„Du musst Meena sein!“ Jonas, 26, Lehramt Deutsch und Geografie, nimmt ihr einen Koffer ab. „Ich komme aus Pirna, das liegt bei Dresden. Wenn du Fragen zur deutschen Grammatik hast: Ich erkläre gern. Zu gern, sagt Carla.“\n\nCarla, die aus Stuttgart stammt und Soziologie studiert, schaut aus der Küche. „Er [[neigt|c1-vp-021]] zu Vorträgen. [[Gib|nv-024]] einfach Bescheid, wenn es dir zu viel wird.“\n\nAm Kühlschrank hängt ein Putzplan in vier Farben, denn Carla ist sehr [[auf Ordnung bedacht|c1-ap-003]]. Meena liest ihn zweimal: In dieser Woche ist sie [[verantwortlich für|ap-002]] das Bad. Willkommen in Deutschland, denkt sie und muss lachen.",
       "prompt": "Erinnerst du dich an deinen ersten Tag an einem neuen Ort? Beschreib ihn laut in drei Sätzen."
     },
     {
@@ -93,7 +94,43 @@
         { "source": "Falls Sie Fragen haben, wenden Sie sich bitte an das Studienbüro.", "text": "{Bei} {Fragen} wenden Sie sich bitte an das Studienbüro.", "explanation": "wenn, falls → bei + Dativ. In Briefen und Aushängen steht das Nomen dabei oft ohne Artikel: bei Fragen, bei Regen, bei Bedarf." },
         { "source": "Wegen ihrer Erkrankung musste die Professorin die Sprechstunde absagen.", "text": "{Weil|Da} die Professorin {erkrankt|krank} war, musste sie die Sprechstunde absagen.", "explanation": "Umgekehrte Richtung: wegen + Genitiv → Nebensatz mit „weil“ oder „da“, das Verb steht am Ende. die Erkrankung → erkrankt sein." },
         { "source": "Die Dozentin bewertet die Hausarbeiten gründlich.", "text": "Das dauert: die gründlich{e} {Bewertung} der Hausarbeiten durch die Dozentin.", "explanation": "bewerten → die Bewertung. Das Adverb wird zum Adjektiv (nach „die“ im Nominativ feminin: -e), das Akkusativobjekt zum Genitiv, und wer handelt, steht mit „durch“." },
+        { "source": "Bevor man eine Prüfung ablegt, muss man sich online anmelden.", "text": "{Vor} dem {Ablegen} einer Prüfung muss man sich online anmelden.", "card": "nv-037", "explanation": "bevor → vor + Dativ. ablegen → das Ablegen (Infinitiv als Nomen, deshalb „dem“); das Akkusativobjekt wird zum Genitivattribut (einer Prüfung). Feste Verbindung: eine Prüfung ablegen." },
         { "text": "Die Teilnahme {an} der ersten Sitzung ist Pflicht.", "choices": ["an", "auf", "über"], "explanation": "Das Nomen behält die Präposition des Verbs: teilnehmen an + Dat. → die Teilnahme an + Dat." }
+      ],
+      "uses": ["vp-001"],
+      "spoken": {
+        "usage": "selten",
+        "text": "Im Gespräch ist Nominalstil selten: In der WG-Küche sagt niemand „wegen der Renovierung des Hörsaals“. Du hörst ihn in Vorträgen, Nachrichten und Durchsagen und von Leuten, die beruflich Verwaltungsdeutsch sprechen. Im Alltag nimmt man Nebensätze mit „weil“, „wenn“, „obwohl“ oder einfach zwei Hauptsätze mit „deshalb“ und „trotzdem“. Nur kurze feste Formeln leben auch mündlich: „bei Regen“, „nach dem Essen“, „wegen dem Wetter“ (im Gespräch oft mit Dativ; in der Prüfung schreibst du den Genitiv).",
+        "alternatives": [
+          { "written": "Wegen der Renovierung des Hörsaals findet die Vorlesung online statt.", "spoken": "Der Hörsaal wird gerade renoviert, deshalb ist die Vorlesung online." },
+          { "written": "Nach ihrer Immatrikulation erhielt Meena ihren Studierendenausweis.", "spoken": "Meena hat sich eingeschrieben und dann gleich ihren Ausweis bekommen." },
+          { "written": "Trotz der kurzen Frist gab Meena die Gliederung pünktlich ab.", "spoken": "Die Frist war echt kurz, aber Meena hat die Gliederung trotzdem pünktlich abgegeben." },
+          { "written": "Zur Anmeldung zum Seminar braucht man ein Uni-Konto.", "spoken": "Wenn du dich fürs Seminar anmelden willst, brauchst du ein Uni-Konto." },
+          { "written": "Bei Fragen wenden Sie sich bitte an das Studienbüro.", "spoken": "Wenn ihr Fragen habt, geht einfach zum Studienbüro." }
+        ]
+      }
+    },
+    {
+      "id": "s16",
+      "type": "spiel",
+      "game": "blitz",
+      "title": "Präpositionen im Sekundentakt",
+      "minutes": 3,
+      "lead": "Kurz durchatmen nach dem Nominalstil. Nicht grübeln, tippen!",
+      "prompt": "Welche Präposition passt?",
+      "items": [
+        { "text": "Erfahrung … Referaten haben", "options": ["mit", "an", "über"], "answer": 0, "card": "np-004" },
+        { "text": "sich … ein Referat eignen", "options": ["an", "für", "auf"], "answer": 1, "card": "vp-027" },
+        { "text": "sich … die verlorene halbe Stunde ärgern", "options": ["auf", "um", "über"], "answer": 2, "card": "vp-037" },
+        { "text": "… den Lärm im Treppenhaus verärgert sein", "options": ["über", "an", "für"], "answer": 0, "card": "ap-009" },
+        { "text": "die Zufriedenheit … dem Studium", "options": ["an", "mit", "für"], "answer": 1, "card": "np-014" },
+        { "text": "… der Vermieterin über die Miete verhandeln", "options": ["bei", "zu", "mit"], "answer": 2, "card": "vp-017" },
+        { "text": "eine Gefahr … die Gesundheit", "options": ["an", "für", "gegen"], "answer": 1, "card": "np-029" },
+        { "text": "sich … den Gästen verabschieden", "options": ["von", "bei", "an"], "answer": 0, "card": "vp-072" },
+        { "text": "sich … dem akademischen Viertel abfinden", "options": ["zu", "an", "mit"], "answer": 2, "card": "c1-vp-001" },
+        { "text": "… langen Vorträgen neigen", "options": ["zu", "an", "nach"], "answer": 0, "card": "c1-vp-021" },
+        { "text": "… die Geduld der Mitbewohner appellieren", "options": ["auf", "an", "für"], "answer": 1, "card": "c1-vp-040" },
+        { "text": "sehr … Ordnung bedacht sein", "options": ["über", "um", "auf"], "answer": 2, "card": "c1-ap-003" }
       ]
     },
     {
@@ -110,11 +147,11 @@
         { "speaker": "M", "text": "Guten Tag, Frau Professor Albrecht. Entschuldigung, hätten Sie kurz Zeit? Ich bin Meena Sundaram, aus dem ersten Mastersemester." },
         { "speaker": "A", "text": "Ach, Frau Sundaram, kommen Sie ruhig rein. Sie hatten mir ja schon geschrieben, nicht wahr? Worum geht es denn genau?" },
         { "speaker": "M", "text": "Ich würde sehr gern an Ihrem Seminar zur interkulturellen Psychologie teilnehmen, aber im Portal steht, dass es schon voll ist." },
-        { "speaker": "A", "text": "Hm, ja, das Seminar ist tatsächlich ziemlich überlaufen. Aber wissen Sie was? Erfahrungsgemäß springen in der ersten Woche immer zwei, drei Leute ab. Ich setze Sie einfach auf die Warteliste, und am Montag gebe ich Ihnen Bescheid." },
+        { "speaker": "A", "text": "Hm, ja, bei den Seminarplätzen haben wir jedes Jahr einen Engpass. Aber ich mache Ihnen einen Vorschlag: Erfahrungsgemäß springen in der ersten Woche immer zwei, drei Leute ab. Ich setze Sie auf die Warteliste, und am Montag gebe ich Ihnen Bescheid." },
         { "speaker": "M", "text": "Das wäre wunderbar, vielen Dank. Und, ähm, falls es klappt: Müsste ich dann auch ein Referat halten?" },
         { "speaker": "A", "text": "Allerdings, darum kommt bei mir niemand herum. Zur Wahl stehen im Moment noch drei Themen. Warten Sie … Heimweh bei internationalen Studierenden, dann Mehrsprachigkeit und Identität, und als Letztes Höflichkeit im Kulturvergleich." },
-        { "speaker": "M", "text": "Oh, das erste würde mich sehr interessieren. Damit habe ich sozusagen eigene Erfahrung." },
-        { "speaker": "A", "text": "Na, das passt ja. Aber achten Sie bitte darauf, dass es kein Erlebnisbericht wird. Ich erwarte schon, dass Sie sich die einschlägige Literatur ansehen. Zwei, drei Studien reichen fürs Erste." },
+        { "speaker": "M", "text": "Oh, das erste würde mich sehr interessieren. Mit Heimweh habe ich sozusagen eigene Erfahrung." },
+        { "speaker": "A", "text": "Na, das passt ja. Das Thema eignet sich gut für den Einstieg, es ist allerdings insofern heikel, als man leicht ins Erzählen gerät. Achten Sie bitte darauf, dass es kein Erlebnisbericht wird. Ich erwarte eine differenzierte Darstellung, also schauen Sie sich die einschlägige Literatur an. Zwei, drei Studien reichen fürs Erste." },
         { "speaker": "M", "text": "Natürlich. Bis wann müsste ich mich denn entscheiden?" },
         { "speaker": "A", "text": "Spätestens bis Freitag nächster Woche, andernfalls vergebe ich das Thema an jemand anderen. Das Referat selbst wäre dann Anfang Dezember dran. Und die Gliederung hätte ich gern eine Woche vorher, damit wir noch kurz Rücksprache halten können." },
         { "speaker": "M", "text": "In Ordnung. Darf ich Ihnen die Gliederung per E-Mail schicken?" },
@@ -124,12 +161,14 @@
       ],
       "items": [
         { "question": "Warum kommt Meena in die Sprechstunde?", "options": ["Sie möchte in ein Seminar, das laut Portal schon voll ist.", "Sie möchte die Frist für ihr Referat verlängern.", "Sie hat die erste Sitzung des Seminars verpasst."], "answer": 0, "explanation": "„Ich würde sehr gern an Ihrem Seminar … teilnehmen, aber im Portal steht, dass es schon voll ist.“" },
-        { "question": "Was bietet die Professorin ihr an?", "options": ["Sie trägt Meena sofort als Teilnehmerin ein.", "Sie setzt Meena auf die Warteliste und meldet sich am Montag.", "Sie empfiehlt ihr, das Seminar im nächsten Semester zu besuchen."], "answer": 1, "explanation": "„Ich setze Sie einfach auf die Warteliste, und am Montag gebe ich Ihnen Bescheid.“" },
+        { "question": "Was bietet die Professorin ihr an?", "options": ["Sie trägt Meena sofort als Teilnehmerin ein.", "Sie setzt Meena auf die Warteliste und meldet sich am Montag.", "Sie empfiehlt ihr, das Seminar im nächsten Semester zu besuchen."], "answer": 1, "explanation": "„Ich setze Sie auf die Warteliste, und am Montag gebe ich Ihnen Bescheid.“" },
         { "question": "Ein Referat ist in diesem Seminar freiwillig.", "options": ["Richtig", "Falsch"], "answer": 1, "explanation": "Auf Meenas Frage antwortet sie: „Allerdings, darum kommt bei mir niemand herum.“ Alle müssen ein Referat halten." },
-        { "question": "Worauf soll Meena beim Thema „Heimweh“ achten?", "options": ["Sie soll nicht nur von sich erzählen, sondern Fachliteratur heranziehen.", "Sie soll möglichst viele eigene Erlebnisse einbauen.", "Sie soll mindestens zehn Studien vorstellen."], "answer": 0, "explanation": "„Achten Sie bitte darauf, dass es kein Erlebnisbericht wird. Ich erwarte schon, dass Sie sich die einschlägige Literatur ansehen.“" },
+        { "question": "Worauf soll Meena beim Thema „Heimweh“ achten?", "options": ["Sie soll nicht nur von sich erzählen, sondern Fachliteratur heranziehen.", "Sie soll möglichst viele eigene Erlebnisse einbauen.", "Sie soll mindestens zehn Studien vorstellen."], "answer": 0, "explanation": "„Achten Sie bitte darauf, dass es kein Erlebnisbericht wird. Ich erwarte eine differenzierte Darstellung, also schauen Sie sich die einschlägige Literatur an.“" },
         { "question": "Bis wann muss sich Meena für ein Thema entscheiden?", "options": ["bis Montag", "bis Anfang Dezember", "bis Freitag nächster Woche"], "answer": 2, "explanation": "„Spätestens bis Freitag nächster Woche, andernfalls vergebe ich das Thema an jemand anderen.“ Anfang Dezember ist das Referat selbst." },
         { "question": "Die Gliederung kann Meena eine Woche vor dem Referat per E-Mail schicken.", "options": ["Richtig", "Falsch"], "answer": 0, "explanation": "„Die Gliederung hätte ich gern eine Woche vorher.“ – „Per E-Mail, ja, das genügt völlig.“" }
-      ]
+      ],
+      "uses": ["nv-024", "c1-nv-027", "np-004", "vp-012", "ws-a-033", "ws-k-023", "nv-051", "nv-007", "vp-027", "ws-k-010", "ws-a-007", "ws-n-043"],
+      "sagmal": "„Andernfalls vergebe ich das Thema“ sagt die Professorin in ihrem Büro. Unter Studierenden hörst du „sonst“: „Sag bis Freitag Bescheid, sonst ist das Thema weg.“"
     },
     {
       "id": "s7",
@@ -156,25 +195,50 @@
       "id": "s8",
       "type": "story",
       "title": "Neun Uhr c. t.",
-      "minutes": 3,
-      "text": "Mittwoch, die erste Vorlesung: „Einführung in die Sozialpsychologie, 9 Uhr c. t.“ Meena sitzt um Viertel vor neun im Hörsaal, ganz allein. Um neun ist noch immer niemand da. Hat sie sich im Raum geirrt? Um zehn nach neun strömen plötzlich zweihundert Studierende herein, und um Punkt Viertel nach beginnt Frau Prof. Albrecht zu sprechen. Die zwei kleinen Buchstaben hinter der Uhrzeit sind Meena [[entgangen|px-008]].\n\nMittags in der Mensa [[ärgert|vp-037]] sie sich noch immer über die verlorene halbe Stunde. Am Nebentisch zeichnet eine junge Frau die Deckenkonstruktion auf eine Serviette. Sie schaut auf. „Erste Woche? Ich bin Anjali, aus Kochi. Architektur an der HTWK, aber eure Mensa ist besser.“\n\n„Madurai“, sagt Meena. Fünf Minuten später reden beide gleichzeitig, auf Deutsch, auf Englisch und mit den Händen.\n\n„Mit dem akademischen Viertel muss man [[sich abfinden|c1-vp-001]]“, sagt Anjali. „[[Umgehen|px-089]] lässt es sich nicht. Aber Vorsicht: Beim Arzt gilt es nicht.“\n\nAm Abend erzählt Meena davon in der WG. Jonas holt tief Luft, um die lateinische Herkunft von „cum tempore“ zu [[erläutern|ws-v-014]]. Meena hebt die Hand. „Bescheid“, sagt sie. Carla lacht so laut, dass man es im Treppenhaus hört.",
-      "prompt": "Welche Regel in Deutschland hat dich am Anfang überrascht? Erzähl es dir laut, als würdest du es Anjali erzählen."
+      "minutes": 4,
+      "text": "Mittwoch, die erste Vorlesung: „Einführung in die Sozialpsychologie, 9 Uhr c. t.“ Meena sitzt um Viertel vor neun im Hörsaal, ganz allein. Um neun ist noch immer niemand da. Hat sie sich im Raum geirrt? Um zehn nach neun strömen plötzlich zweihundert Studierende herein, und um Punkt Viertel nach beginnt Frau Prof. Albrecht zu sprechen. Die zwei kleinen Buchstaben hinter der Uhrzeit sind Meena [[entgangen|px-008]]. Nach der Vorlesung [[umstellen|px-103]] zwanzig Erstsemester das Pult, als dürfte die Professorin auf keinen Fall entkommen.\n\nMittags in der Mensa [[ärgert|vp-037]] sie sich noch immer über die verlorene halbe Stunde. Am Nebentisch zeichnet eine junge Frau die Deckenkonstruktion auf eine Serviette. Sie schaut auf. „Erste Woche? Ich bin Anjali, aus Kochi. Architektur an der HTWK, aber eure Mensa ist besser.“\n\n„Madurai“, sagt Meena. Fünf Minuten später reden beide gleichzeitig, auf Deutsch, auf Englisch und mit den Händen.\n\n„Mit dem akademischen Viertel muss man [[sich abfinden|c1-vp-001]]“, sagt Anjali. „[[Umgehen|px-089]] lässt es sich nicht. Aber Vorsicht: Beim Arzt gilt es nicht.“\n\nAm Abend erzählt Meena davon in der WG. Jonas holt tief Luft, um die lateinische Herkunft von „cum tempore“ zu [[erläutern|ws-v-014]]; für ihn zählt das akademische Viertel zu den großen [[Errungenschaften|ws-n-010]] der europäischen Universität. Meena hebt die Hand. „Bescheid“, sagt sie. Carla lacht so laut, dass man es im Treppenhaus hört.",
+      "prompt": "Welche Regel in Deutschland hat dich am Anfang überrascht? Erzähl es dir laut, als würdest du es Anjali erzählen.",
+      "sagmal": "„Die zwei Buchstaben sind ihr entgangen“ ist Erzählerdeutsch. Meena selbst sagt am Abend: „Das hab ich total übersehen.“"
     },
     {
-      "id": "s9",
-      "type": "luecken",
-      "title": "Erste Woche, richtige Endung",
+      "id": "s18",
+      "type": "muendlich",
+      "title": "So klingt’s natürlich: Erzählen am Küchentisch",
       "minutes": 6,
-      "lead": "In den ersten vier Sätzen fehlen Adjektivendungen: Achte auf Artikel, Kasus und Genus. In den anderen Sätzen fehlt die Präposition, die fest zum Verb, Adjektiv oder Nomen gehört.",
+      "intro": "Am Abend erzählt Meena in der WG von ihrer halben Stunde allein im Hörsaal. Im Lehrbuch stünde diese Geschichte im Präteritum: „Ich saß im Hörsaal, niemand kam.“ So schreibt man Romane und Zeitungsberichte, aber so erzählt niemand am Küchentisch. Mündlich nimmt man das Perfekt, und kleine Wörter werden kürzer. Wichtig: Die Kurzformen gehören ins Gespräch und in den Chat, nicht in die Prüfung und nicht in die E-Mail an Frau Prof. Albrecht.",
+      "tips": [
+        { "tip": "Erzähl im Perfekt, nicht im Präteritum.", "text": "Was passiert ist, erzählt man im Gespräch fast immer im Perfekt. Formen wie „ich saß“, „er kam“ oder „wir gingen“ klingen mündlich nach Märchen oder Zeitung.", "steif": "Ich saß um Viertel vor neun im Hörsaal, und niemand kam.", "locker": "Ich habe um Viertel vor neun im Hörsaal gesessen, und keiner ist gekommen." },
+        { "tip": "Aber: „war“, „hatte“ und die Modalverben bleiben im Präteritum.", "text": "Bei „sein“, „haben“ und den Modalverben ist es umgekehrt: „ich war“, „ich hatte“, „ich musste“, „ich konnte“ und „ich wollte“ sind auch mündlich das Normale. „Ich bin gewesen“ oder „ich habe warten müssen“ klingt beim Erzählen meist umständlich. Auch „es gab“, „ich wusste“ und „ich dachte“ hörst du oft.", "steif": "Ich bin ganz allein gewesen und habe eine halbe Stunde warten müssen.", "locker": "Ich war ganz allein und musste eine halbe Stunde warten." },
+        { "tip": "Aus „ich habe“ wird „ich hab“.", "text": "Bei „ich“ fällt das -e am Verb im Gespräch meistens weg: ich hab, ich glaub, ich komm, ich find. Das ist weder ein Fehler noch Dialekt, sondern normales gesprochenes Deutsch. Schreiben kannst du es nur im Chat.", "steif": "Ich habe gedacht, ich habe mich im Raum geirrt.", "locker": "Ich hab gedacht, ich hab mich im Raum geirrt." },
+        { "tip": "„eine“ schrumpft zu „’ne“, „einen“ zu „’nen“, „ein“ zu „’n“.", "text": "Der unbestimmte Artikel verliert beim Sprechen seinen Anfang. Der Kasus bleibt dabei derselbe: „’nen“ steht nur für „einen“ („Hast du mal ’nen Stift?“), nicht für „eine“ oder „ein“. Nur fürs Sprechen und für den Chat.", "steif": "Ich habe eine halbe Stunde verloren, aber dafür in der Mensa eine nette Architektin kennengelernt.", "locker": "Ich hab ’ne halbe Stunde verloren, aber dafür in der Mensa ’ne nette Architektin kennengelernt." },
+        { "tip": "„ist“ wird zu „is’“, und „es“ hängt sich an: gibt’s, geht’s, hab’s.", "text": "Das -t von „ist“ und „nicht“ hört man im schnellen Gespräch oft nicht: „is’“, „nich’“. Das Wort „es“ hängt sich an das Wort davor: gibt’s, geht’s, hab’s, war’s. „Gibt’s“ und „geht’s“ liest du sogar in der Werbung; „is’“ und „nich’“ schreibt man höchstens im Chat.", "steif": "Das ist doch nicht schlimm, das akademische Viertel gibt es an jeder Uni.", "locker": "Das is’ doch nich’ schlimm, das akademische Viertel gibt’s an jeder Uni." }
+      ],
       "items": [
-        { "text": "Im erst{en} Semester besucht Meena eine einführend{e} Vorlesung und ein klein{es} Seminar.", "explanation": "Nach „im“ (in dem) im Dativ: -en. Nach „eine“ im Akkusativ feminin: -e. Nach „ein“ im Akkusativ neutrum: -es." },
-        { "text": "Die Mensa bietet jeden Tag ein günstig{es} Mittagessen mit frisch{em} Salat an.", "explanation": "Nach „ein“ im Akkusativ neutrum: -es. mit + Dativ ohne Artikel, maskulin: -em (dem Salat)." },
-        { "text": "Wegen fehlend{er} Unterlagen konnte der Antrag nicht bearbeitet werden.", "explanation": "wegen + Genitiv, Plural ohne Artikel: -er (der Unterlagen)." },
-        { "text": "Nach der lang{en} Wartezeit hält Meena endlich ihren neu{en} Studierendenausweis in der Hand.", "explanation": "Nach „der“ im Dativ feminin: -en. Nach „ihren“ im Akkusativ maskulin: -en." },
-        { "text": "Meena bedankt sich {bei} der Sachbearbeiterin {für} die schnelle Hilfe.", "explanation": "sich bedanken bei + Dat. (Person) für + Akk. (Anlass)." },
-        { "text": "Wer sich {um} einen Platz im Wohnheim bewirbt, sollte genau {auf} die Fristen achten.", "explanation": "sich bewerben um + Akk.; achten auf + Akk." },
-        { "text": "Die Tutorin ist den Erstsemestern {bei} der Anmeldung behilflich und außerdem {für} den Raumplan verantwortlich.", "explanation": "behilflich bei + Dat.; verantwortlich für + Akk." },
-        { "text": "Carla ärgert sich {über} den überfüllten Hörsaal, doch ihre Zufriedenheit {mit} dem Studium ist groß.", "explanation": "sich ärgern über + Akk.; die Zufriedenheit mit + Dat." }
+        { "question": "Meena erzählt Carla abends von ihrem Vormittag. Was klingt natürlich?", "options": ["Ich ging in den Hörsaal und setzte mich in die erste Reihe.", "Ich bin in den Hörsaal gegangen und hab mich in die erste Reihe gesetzt."], "answer": 1, "explanation": "Beim mündlichen Erzählen steht das Perfekt. „Ich ging“ und „ich setzte mich“ sind Schriftsprache: richtig, aber am Küchentisch klingt es wie vorgelesen." },
+        { "question": "Welcher Satz klingt im Gespräch am natürlichsten?", "options": ["Ich habe nicht fragen wollen, weil ich so nervös gewesen bin.", "Ich wollte nicht fragen, weil ich so nervös war.", "Ich wollte nicht fragen, weil ich so nervös gewesen bin."], "answer": 1, "explanation": "Modalverben und „sein“ bleiben auch mündlich im Präteritum: ich wollte, ich war." },
+        { "question": "Im Seminar flüstert dir jemand zu: „Hast du mal ’nen Stift?“ Wie heißt das ausgeschrieben?", "options": ["Hast du mal einen Stift?", "Hast du mal eine Stift?", "Hast du mal ein Stift?"], "answer": 0, "explanation": "„’nen“ ist die Kurzform von „einen“, also Akkusativ maskulin: der Stift → einen Stift → ’nen Stift." },
+        { "question": "Du schreibst Frau Prof. Albrecht eine E-Mail. Welcher Satz passt?", "options": ["Ich hab’s leider nich’ geschafft, die Gliederung fertig zu machen.", "Ich habe es leider nicht geschafft, die Gliederung rechtzeitig fertigzustellen."], "answer": 1, "explanation": "Kurzformen wie „hab’s“ und „nich’“ sind nur für das Gespräch und den Chat. In E-Mails an Lehrende und in der Prüfung schreibst du alles aus." },
+        { "question": "Jonas fragt: „Und, wie war’s in der Sprechstunde?“ Welche Antwort klingt nach Küchentisch und nicht nach Protokoll?", "options": ["Gut! Sie hat mich auf die Warteliste gesetzt, und am Montag sagt sie mir Bescheid.", "Gut. Sie setzte mich auf die Warteliste und kündigte für Montag eine Benachrichtigung an."], "answer": 0, "explanation": "Perfekt („hat … gesetzt“) und einfache Verben statt Nomen: „Bescheid sagen“ statt „eine Benachrichtigung ankündigen“." }
+      ],
+      "uses": ["nv-024"]
+    },
+    {
+      "id": "s17",
+      "type": "wortschatz",
+      "title": "Verben mit Tücken",
+      "minutes": 6,
+      "lead": "Zehn Verben aus dieser Lektion, die im Lesetext und in der Rundmail zu kurz kommen. Welches Wort passt?",
+      "items": [
+        { "text": "Meena hat den Aushang dreimal gelesen, trotzdem ist {ihr} die neue Raumnummer entgangen.", "choices": ["ihr", "sie", "ihrer"], "card": "px-008", "explanation": "entgehen + Dat.: Etwas entgeht jemandem = Jemand bemerkt es nicht. Subjekt ist „die neue Raumnummer“." },
+        { "text": "Nach einer Stunde Diskussion haben Carla und Jonas ihren Streit um den Abwasch {beigelegt}.", "choices": ["beigelegt", "abgelegt", "vorgenommen"], "card": "px-056", "explanation": "einen Streit beilegen = ihn beenden und sich einigen. Ablegen kann man eine Prüfung, vornehmen eine Änderung." },
+        { "text": "Im Sonntagskrimi, den die WG zusammen schaut, {umstellt} die Polizei das Haus des Verdächtigen.", "choices": ["umstellt", "stellt um", "umgestellt"], "card": "px-103", "explanation": "Untrennbar, der Stamm ist betont: umSTELLEN = sich rund um etwas aufstellen. Trennbar (UMstellen) bedeutet „anders hinstellen“: Jonas stellt sein Regal um." },
+        { "text": "An ihrer Gliederung muss Meena nur noch kleine Änderungen {vornehmen}.", "choices": ["vornehmen", "vorhaben", "anfallen"], "card": "px-070", "explanation": "Änderungen vornehmen = Änderungen machen. Typisch für Verwaltung und Uni." },
+        { "text": "Die Anmeldefrist lässt sich nicht {umgehen}: Das Portal schließt um Mitternacht.", "choices": ["umgehen", "entgehen", "verfallen"], "card": "px-089", "explanation": "etwas umgehen (untrennbar: umGEHen) = etwas vermeiden, eine Regel geschickt nicht befolgen." },
+        { "text": "„Das bisschen Kalk“, sagt Jonas. Carla findet, er {verharmlost} das Problem.", "choices": ["verharmlost", "verschärft", "verfällt"], "card": "ws-v-027", "explanation": "verharmlosen = etwas als weniger schlimm darstellen, als es ist. Darin steckt „harmlos“." },
+        { "text": "Das wissenschaftliche Schreiben hat sich Anjali im ersten Semester mühsam {angeeignet}.", "choices": ["angeeignet", "geeignet", "abgefunden"], "card": "ws-v-004", "explanation": "sich (Dat.) etwas aneignen = es durch Lernen erwerben: Ich habe mir das angeeignet." },
+        { "text": "Im Studienbüro werden Überlegungen {angestellt}, die Sprechzeiten zu verlängern.", "choices": ["angestellt", "abgelegt", "gehalten"], "card": "c1-nv-043", "explanation": "Überlegungen anstellen = überlegen. Im Passiv typisches Verwaltungsdeutsch." },
+        { "text": "Die Regelung zum Attest {findet} auch bei Referaten Anwendung.", "choices": ["findet", "nimmt", "macht"], "card": "c1-nv-009", "explanation": "Anwendung finden = angewendet werden, gelten." },
+        { "text": "Für ihr deutsches Handy hat Meena gleich am zweiten Tag einen Vertrag {abgeschlossen}.", "choices": ["abgeschlossen", "abgelegt", "aufgenommen"], "card": "nv-015", "explanation": "einen Vertrag abschließen. Aufnehmen kann man Kontakt oder einen Kredit, ablegen eine Prüfung." }
       ]
     },
     {
@@ -183,7 +247,7 @@
       "title": "Post vom Studienbüro",
       "minutes": 8,
       "lead": "Am Freitag bekommt Meena eine Rundmail vom Studienbüro, geschrieben im reinsten Verwaltungsdeutsch. Wähle für jede Lücke das passende Wort.",
-      "text": "Liebe Erstsemester,\n\nherzlich willkommen an unserem Institut! Damit Ihr Start gelingt, möchten wir Sie {1} einige wichtige Regelungen hinweisen. Die Anmeldung zu den Seminaren {2} bis zum 20. Oktober online vorzunehmen. Änderungen sind danach nur noch {3} Rücksprache mit dem Studienbüro möglich. Wer in der ersten Sitzung ohne Entschuldigung fehlt, {4} Platz verfällt.\n\nIn jedem Modul ist am Ende des Semesters eine Prüfung {5}. Welche Prüfungsform dabei in Betracht {6}, erfahren Sie in der ersten Sitzung. {7} einer Erkrankung reichen Sie bitte innerhalb von drei Tagen ein Attest ein; {8} gilt die Prüfung als nicht bestanden. Diese Regelung {9} auch bei Hausarbeiten Anwendung.\n\nBitte denken Sie außerdem daran, den Semesterbeitrag rechtzeitig zu überweisen. Bei verspäteter Zahlung fällt eine zusätzliche Gebühr {10}.\n\nBei Fragen sind wir Ihnen gern behilflich.\n\nIhr Studienbüro",
+      "text": "Liebe Erstsemester,\n\nherzlich willkommen an unserem Institut! Damit Ihr Start gelingt, möchten wir Sie {1} einige wichtige Regelungen hinweisen. Die Anmeldung zu den Seminaren {2} bis zum 20. Oktober online vorzunehmen. Änderungen sind danach nur noch {3} Rücksprache mit dem Studienbüro möglich. Mit der Anmeldung gehen Sie die Verpflichtung ein, regelmäßig teilzunehmen: Wer in der ersten Sitzung ohne Entschuldigung fehlt, {4} Platz verfällt.\n\nIn jedem Modul ist am Ende des Semesters eine Prüfung {5}. Welche Prüfungsform dabei in Betracht {6}, erfahren Sie in der ersten Sitzung. {7} einer Erkrankung reichen Sie bitte innerhalb von drei Tagen ein Attest ein; {8} gilt die Prüfung als nicht bestanden. Diese Regelung {9} auch bei Hausarbeiten Anwendung. Die Abgabefristen wurden zu diesem Semester verschärft; wir appellieren daher an Sie, alle Termine ernst zu nehmen.\n\nBitte denken Sie außerdem daran, den Semesterbeitrag rechtzeitig zu überweisen. Bei verspäteter Zahlung fällt eine zusätzliche Gebühr {10}.\n\nBei der Zusammenstellung Ihres Stundenplans sind wir Ihnen gern behilflich.\n\nIhr Studienbüro",
       "gaps": [
         { "options": ["auf", "an", "über", "für"], "answer": 0, "explanation": "jemanden hinweisen auf + Akk." },
         { "options": ["ist", "hat", "wird", "kann"], "answer": 0, "explanation": "sein + zu + Infinitiv: „ist vorzunehmen“ = muss vorgenommen werden. Typisch für Verwaltungssprache." },
@@ -195,21 +259,80 @@
         { "options": ["andernfalls", "folglich", "demnach", "insofern"], "answer": 0, "explanation": "andernfalls = sonst: Wenn kein Attest kommt, gilt die Prüfung als nicht bestanden." },
         { "options": ["findet", "nimmt", "bringt", "stellt"], "answer": 0, "explanation": "Anwendung finden = angewendet werden." },
         { "options": ["an", "auf", "ein", "zu"], "answer": 0, "explanation": "anfallen (trennbar) = entstehen: Es fällt eine Gebühr an." }
-      ]
+      ],
+      "uses": ["px-070", "c1-nv-075", "px-024", "nv-037", "c1-nv-059", "ws-k-023", "c1-nv-009", "ws-v-045", "c1-vp-040", "px-043", "ap-022"],
+      "sagmal": "„Ist vorzunehmen“ und „findet Anwendung“ schreibt nur die Verwaltung. Am Telefon sagt dieselbe Sachbearbeiterin: „Sie müssen sich bis zum 20. online anmelden, und das gilt auch für Hausarbeiten.“"
+    },
+    {
+      "id": "s20",
+      "type": "spiel",
+      "game": "memory",
+      "title": "Steif und schlicht",
+      "minutes": 4,
+      "lead": "Verwaltungsdeutsch und Alltagsdeutsch: Finde zu jeder Nomen-Verb-Verbindung die einfache Entsprechung.",
+      "pairs": [
+        ["einen Vorschlag machen", "vorschlagen"],
+        ["Überlegungen anstellen", "überlegen"],
+        ["Anwendung finden", "angewendet werden"],
+        ["in Betracht kommen", "möglich sein"],
+        ["zur Wahl stehen", "man kann es aussuchen"],
+        ["eine Verpflichtung eingehen", "etwas fest versprechen"],
+        ["Kontakt aufnehmen", "sich bei jemandem melden"],
+        ["einen Vertrag abschließen", "einen Vertrag machen"]
+      ],
+      "uses": ["nv-007", "c1-nv-043", "c1-nv-009", "c1-nv-059", "c1-nv-027", "c1-nv-075", "nv-065", "nv-015"]
+    },
+    {
+      "id": "s9",
+      "type": "luecken",
+      "title": "Erste Woche, richtige Endung",
+      "minutes": 8,
+      "lead": "In den ersten vier Sätzen fehlen Adjektivendungen: Achte auf Artikel, Kasus und Genus. In den anderen Sätzen fehlt die Präposition, die fest zum Verb, Adjektiv oder Nomen gehört.",
+      "items": [
+        { "text": "Im erst{en} Semester besucht Meena eine einführend{e} Vorlesung und ein klein{es} Seminar.", "explanation": "Nach „im“ (in dem) im Dativ: -en. Nach „eine“ im Akkusativ feminin: -e. Nach „ein“ im Akkusativ neutrum: -es." },
+        { "text": "Die Mensa bietet jeden Tag ein günstig{es} Mittagessen mit frisch{em} Salat an.", "explanation": "Nach „ein“ im Akkusativ neutrum: -es. mit + Dativ ohne Artikel, maskulin: -em (dem Salat)." },
+        { "text": "Wegen fehlend{er} Unterlagen konnte der Antrag nicht bearbeitet werden.", "explanation": "wegen + Genitiv, Plural ohne Artikel: -er (der Unterlagen)." },
+        { "text": "Nach der lang{en} Wartezeit hält Meena endlich ihren neu{en} Studierendenausweis in der Hand.", "explanation": "Nach „der“ im Dativ feminin: -en. Nach „ihren“ im Akkusativ maskulin: -en." },
+        { "text": "Meena bedankt sich {bei} der Sachbearbeiterin {für} die schnelle Hilfe.", "explanation": "sich bedanken bei + Dat. (Person) für + Akk. (Anlass)." },
+        { "text": "Wer sich {um} einen Platz im Wohnheim bewirbt, sollte genau {auf} die Fristen achten.", "explanation": "sich bewerben um + Akk.; achten auf + Akk." },
+        { "text": "Die Tutorin ist den Erstsemestern {bei} der Anmeldung behilflich und außerdem {für} den Raumplan verantwortlich.", "explanation": "behilflich bei + Dat.; verantwortlich für + Akk." },
+        { "text": "Carla ärgert sich {über} den überfüllten Hörsaal, doch ihre Zufriedenheit {mit} dem Studium ist groß.", "explanation": "sich ärgern über + Akk.; die Zufriedenheit mit + Dat." },
+        { "text": "Ein Studium im Ausland ist {mit} viel Papierkram verbunden, und der Bedarf {an} Geduld ist entsprechend groß.", "explanation": "verbunden mit + Dat.; der Bedarf an + Dat." },
+        { "text": "Der Hausmeister ist verärgert {über} die Fahrräder im Treppenhaus und verhandelt {mit} der WG {über} einen anderen Stellplatz.", "explanation": "verärgert über + Akk.; verhandeln mit + Dat. (Partner) über + Akk. (Thema)." },
+        { "text": "Zu viel Freiheit führt bei manchen {zu} Stress, und ständiges Aufschieben ist eine Gefahr {für} den Abschluss.", "explanation": "führen zu + Dat.; die Gefahr für + Akk." }
+      ],
+      "uses": ["vp-006", "vp-001", "vp-012", "ap-022", "ap-002", "vp-037", "np-014", "c1-ap-021", "c1-np-006", "ap-009", "vp-017", "vp-056", "np-029"]
+    },
+    {
+      "id": "s19",
+      "type": "story",
+      "title": "Der Putzplan-Gipfel",
+      "minutes": 4,
+      "text": "Sonntagabend, Ende Oktober. Carla steht in der Küchentür und hält den Putzplan hoch. Sie ist [[verärgert über|ap-009]] die Spalte „Müll“: Hinter Jonas’ Namen fehlt seit zwei Wochen jedes Häkchen.\n\n„Ich habe [[Überlegungen angestellt|c1-nv-043]]“, sagt Jonas feierlich. „Das [[Verhältnis zwischen|c1-np-019b]] Müllmenge und Bewohnerzahl ist in dieser WG auffällig ungünstig.“\n\n„Du [[verharmlost|ws-v-027]] das“, sagt Carla. „Ab heute [[verschärfe|ws-v-045]] ich die Regeln: Wer den Plan [[umgeht|px-089]], zahlt in die WG-Kasse.“\n\nMeena sieht von ihren Karteikarten auf. So also wird in Deutschland gestritten: mit Tabellen. Eine Stunde lang geht es um Mülltrennung, Kalk im Bad und die Frage, ob Kochen als Putzen zählt. Carla [[appelliert an|c1-vp-040]] Jonas’ Gewissen, Jonas an Carlas Humor.\n\nSchließlich [[macht|nv-007]] Meena einen Vorschlag: Wer kocht, muss nicht spülen, und der Müll wandert jede Woche zum Nächsten. Das [[führt|vp-056]] zwar nicht zu Begeisterung, aber zu drei Unterschriften. Der Streit ist [[beigelegt|px-056]].\n\nSpäter schreibt Meena ihrer Mutter: „Heute habe ich [[mit zwei Deutschen über einen Putzplan verhandelt|vp-017]]. Und gewonnen.“",
+      "prompt": "Worüber wurde bei dir zu Hause oder in deiner WG schon einmal verhandelt? Erzähl laut in drei Sätzen, wie der Streit beigelegt wurde."
     },
     {
       "id": "s11",
       "type": "satzbau",
       "title": "Aushänge am Schwarzen Brett",
-      "minutes": 5,
-      "lead": "Fünf Mitteilungen vom Schwarzen Brett. Eine nominale Gruppe auf Position 1 zählt als ein Satzglied, direkt danach folgt das Verb.",
+      "minutes": 6,
+      "lead": "Sieben Mitteilungen vom Schwarzen Brett. Eine nominale Gruppe auf Position 1 zählt als ein Satzglied, direkt danach folgt das Verb.",
       "items": [
-        { "parts": ["Wegen der großen Nachfrage", "wird", "das Seminar", "auch im Sommersemester", "angeboten."], "explanation": "Die ganze Präpositionalgruppe steht auf Position 1, dann folgt „wird“. Das Partizip steht am Satzende." },
+        { "parts": ["Wegen des großen Bedarfs an Seminarplätzen", "wird", "die Veranstaltung", "auch im Sommersemester", "angeboten."], "explanation": "Die ganze Präpositionalgruppe steht auf Position 1, dann folgt „wird“. Das Partizip steht am Satzende." },
         { "parts": ["Zur Anmeldung", "benötigen", "Sie", "Ihre Matrikelnummer", "und ein Passwort."], "explanation": "Nach der Angabe auf Position 1 steht das Verb, das Pronomen „Sie“ folgt direkt danach." },
-        { "parts": ["Trotz der kurzen Frist", "hat", "Meena", "ihre Gliederung", "rechtzeitig", "eingereicht."], "also": [["Trotz der kurzen Frist", "hat", "Meena", "rechtzeitig", "ihre Gliederung", "eingereicht."]], "explanation": "trotz + Genitiv auf Position 1, „hat“ auf Position 2, das Partizip am Ende. Im Mittelfeld steht das Subjekt zuerst." },
+        {
+          "parts": ["Trotz der kurzen Frist", "hat", "Meena", "ihre Gliederung", "rechtzeitig", "eingereicht."],
+          "also": [
+            ["Trotz der kurzen Frist", "hat", "Meena", "rechtzeitig", "ihre Gliederung", "eingereicht."]
+          ],
+          "explanation": "trotz + Genitiv auf Position 1, „hat“ auf Position 2, das Partizip am Ende. Im Mittelfeld steht das Subjekt zuerst."
+        },
         { "parts": ["Die Bewertung", "der Hausarbeiten", "durch die Dozentin", "dauert", "vier Wochen."], "explanation": "Das Genitivattribut steht direkt hinter seinem Nomen, dann folgt „durch“ + Handelnde. Alles zusammen ist ein einziges Satzglied auf Position 1." },
-        { "parts": ["Weil", "der Hörsaal", "renoviert wird,", "findet", "die Vorlesung", "online", "statt."], "explanation": "Verbalstil: Der Nebensatz steht auf Position 1, deshalb beginnt der Hauptsatz mit dem Verb. Nominal hieße es: Wegen der Renovierung des Hörsaals …" }
-      ]
+        { "parts": ["Weil", "der Hörsaal", "renoviert wird,", "findet", "die Vorlesung", "online", "statt."], "explanation": "Verbalstil: Der Nebensatz steht auf Position 1, deshalb beginnt der Hauptsatz mit dem Verb. Nominal hieße es: Wegen der Renovierung des Hörsaals …" },
+        { "parts": ["Nach Ablauf", "der Frist", "verfällt", "Ihr Platz im Seminar."], "explanation": "Das Genitivattribut steht direkt hinter seinem Nomen: „Nach Ablauf der Frist“ ist ein einziges Satzglied, danach folgt das Verb. verfallen ist untrennbar." },
+        { "parts": ["Bei verspäteter Zahlung", "fällt", "eine Gebühr", "von zehn Euro", "an."], "explanation": "anfallen ist trennbar: „fällt“ steht auf Position 2, „an“ am Satzende. „von zehn Euro“ gehört als Attribut direkt hinter „eine Gebühr“." }
+      ],
+      "uses": ["c1-np-006", "px-024", "px-043"]
     },
     {
       "id": "s12",
@@ -227,11 +350,31 @@
         "Nach meinem Bachelor in … habe ich …",
         "Ich habe bereits Erfahrung mit …",
         "In diesem Semester möchte ich mir … aneignen.",
+        "Für Gruppenarbeit eigne ich mich gut, weil …",
         "Mein Vorhaben für die nächsten Monate ist …",
         "Besonders interessiere ich mich für …"
       ],
       "cards": ["np-004", "ws-v-004", "ws-n-026", "vp-027"],
       "seconds": 90
+    },
+    {
+      "id": "s21",
+      "type": "wortschatz",
+      "title": "Seminar-Deutsch in der WG",
+      "minutes": 6,
+      "lead": "Noch einmal zehn Ausdrücke aus dieser Lektion, diesmal Nomen, Adjektive und Präpositionen.",
+      "items": [
+        { "text": "Jonas hält das Semesterticket für eine große {Errungenschaft}: einmal zahlen, ein halbes Jahr fahren.", "choices": ["Errungenschaft", "Erfahrung", "Verpflichtung"], "card": "ws-n-010", "explanation": "die Errungenschaft = etwas Wertvolles, das mit Mühe erreicht (errungen) wurde." },
+        { "text": "Der Umzug von Madurai nach Leipzig war für Meena eine {tiefgreifende} Veränderung.", "choices": ["tiefgreifende", "einschlägige", "differenzierte"], "card": "ws-a-017", "explanation": "tiefgreifend = sehr stark und grundlegend. Häufig: tiefgreifende Veränderungen, Reformen, Folgen." },
+        { "text": "Die Autorin der Studie verfolgt einen ganz neuen {Ansatz}: Sie befragt nicht die Studierenden, sondern deren Eltern.", "choices": ["Ansatz", "Engpass", "Bedarf"], "card": "ws-n-001", "explanation": "der Ansatz = die Art, an ein Problem heranzugehen. Feste Verbindung: einen Ansatz verfolgen." },
+        { "text": "Kurz vor den Prüfungen kommt es in der Bibliothek zu einem {Engpass}: Alle Arbeitsplätze sind besetzt.", "choices": ["Engpass", "Ansatz", "Vorhaben"], "card": "ws-n-043", "explanation": "der Engpass = Mangel, Knappheit. Oft: Es kommt zu einem Engpass (bei + Dat.)." },
+        { "text": "„Deutsche sind pünktlich“ ist Frau Prof. Albrecht zu pauschal; sie wünscht sich eine {differenzierte} Aussage.", "choices": ["differenzierte", "tiefgreifende", "verärgerte"], "card": "ws-a-007", "explanation": "differenziert = genau unterscheidend, das Gegenteil von pauschal." },
+        { "text": "Die WG ist {insofern} praktisch, als Meena zu Hause jeden Tag Deutsch sprechen muss.", "choices": ["insofern", "andernfalls", "sofern"], "card": "ws-k-010", "explanation": "insofern …, als = in dieser Hinsicht, weil. Nur „insofern“ verbindet sich mit „als“." },
+        { "text": "Anjalis {Vorhaben}, jeden Morgen um sechs zu joggen, hielt genau drei Tage.", "choices": ["Vorhaben", "Verhältnis", "Bedarf"], "card": "ws-n-026", "explanation": "das Vorhaben = der Plan, das Projekt. Dazu gehört das Verb „vorhaben“." },
+        { "text": "Nach dem Seminar verabschiedet sich Meena {von} ihrer Referatsgruppe und rennt zur Straßenbahn.", "card": "vp-072", "explanation": "sich verabschieden von + Dat." },
+        { "text": "Frau Prof. Albrecht ist sehr {auf} Pünktlichkeit bedacht: Um Viertel nach schließt sie die Tür.", "card": "c1-ap-003", "explanation": "bedacht auf + Akk. = Man achtet sehr darauf." },
+        { "text": "Vor Prüfungen neigt Carla {zu} nächtlichen Putzaktionen.", "card": "c1-vp-021", "explanation": "neigen zu + Dat. = etwas oft tun, eine Tendenz haben." }
+      ]
     },
     {
       "id": "s13",
@@ -242,8 +385,9 @@
       "sentences": [
         "Die Anmeldung zum Seminar ist bis Freitag vorzunehmen.",
         "Aufgrund einer Erkrankung fällt die Sprechstunde in dieser Woche aus.",
-        "Nach der Vorlesung treffen sich die Studierenden zum Mittagessen in der Mensa."
-      ]
+        "Bei Fragen zur Prüfungsordnung nehmen Sie bitte Kontakt mit dem Studienbüro auf."
+      ],
+      "uses": ["px-070", "nv-065"]
     },
     {
       "id": "s14",
@@ -257,9 +401,10 @@
         "Nenn dein Wunschthema und begründe kurz, warum es dich interessiert.",
         "Mach einen Vorschlag für den Aufbau des Referats und bitte um einen Termin, um die Gliederung zu besprechen."
       ],
-      "cards": ["vp-006", "nv-007", "nv-051", "ws-a-033", "nv-024"],
+      "cards": ["vp-006", "nv-007", "nv-051", "ws-a-033", "nv-024", "ws-v-014", "ws-n-001"],
       "words": 120,
-      "model": "Sehr geehrte Frau Professor Albrecht,\n\nich möchte mich herzlich bei Ihnen für den Platz in Ihrem Seminar bedanken. Über Ihre Nachricht am Montag habe ich mich sehr gefreut.\n\nWie in der Sprechstunde besprochen, würde ich gern das Referat zum Thema „Heimweh bei internationalen Studierenden“ übernehmen. Das Thema interessiert mich, weil es viele meiner Kommilitoninnen und Kommilitonen betrifft. Zur Vorbereitung habe ich bereits begonnen, die einschlägige Literatur zu sichten.\n\nFür den Aufbau möchte ich einen Vorschlag machen: Nach einer kurzen Klärung der Begriffe würde ich zwei Studien vorstellen und zum Abschluss einige Fragen für die Diskussion formulieren. Vor der Abgabe der Gliederung würde ich gern noch einmal mit Ihnen Rücksprache halten. Könnten Sie mir Bescheid geben, ob ein Termin in Ihrer nächsten Sprechstunde möglich wäre?\n\nVielen Dank im Voraus für Ihre Mühe.\n\nMit freundlichen Grüßen\nMeena Sundaram"
+      "model": "Sehr geehrte Frau Professor Albrecht,\n\nich möchte mich herzlich bei Ihnen für den Platz in Ihrem Seminar bedanken. Über Ihre Nachricht am Montag habe ich mich sehr gefreut.\n\nWie in der Sprechstunde besprochen, würde ich gern das Referat zum Thema „Heimweh bei internationalen Studierenden“ übernehmen. Das Thema interessiert mich, weil es viele meiner Kommilitoninnen und Kommilitonen betrifft. Zur Vorbereitung habe ich bereits begonnen, die einschlägige Literatur zu sichten.\n\nFür den Aufbau möchte ich einen Vorschlag machen: Nach einer kurzen Klärung der Begriffe würde ich zwei Studien mit unterschiedlichen Ansätzen erläutern und zum Abschluss einige Fragen für die Diskussion formulieren. Vor der Abgabe der Gliederung würde ich gern noch einmal mit Ihnen Rücksprache halten. Könnten Sie mir Bescheid geben, ob ein Termin in Ihrer nächsten Sprechstunde möglich wäre?\n\nVielen Dank im Voraus für Ihre Mühe.\n\nMit freundlichen Grüßen\nMeena Sundaram",
+      "sagmal": "„Ich würde gern mit Ihnen Rücksprache halten“ gehört in die Mail. In der Sprechstunde selbst sagst du: „Könnten wir die Gliederung kurz zusammen durchgehen?“"
     },
     {
       "id": "s15",

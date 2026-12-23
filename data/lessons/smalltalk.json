@@ -5,12 +5,13 @@
   "description": "Die WG feiert Einweihung, und Meena steht mit einem Glas in der Küche: Worüber redet man mit Fremden? Carla gibt ihr eine Schnellanleitung, die sie im Treppenhaus und an der Bushaltestelle ausprobiert.",
   "color": "butter",
   "grammar": "Modalpartikeln",
-  "minutes": 121,
+  "minutes": 157,
   "goals": [
     "Ich kann ein Gespräch mit Fremden beginnen, am Laufen halten und freundlich beenden.",
     "Ich kann mit Modalpartikeln wie „ja“, „doch“, „mal“ und „denn“ freundlicher und natürlicher klingen.",
     "Ich weiß, welche Themen im deutschen Small Talk sicher und welche heikel sind.",
-    "Ich lasse die Stimme bei Ja/Nein-Fragen steigen und bei W-Fragen und Aussagen fallen."
+    "Ich lasse die Stimme bei Ja/Nein-Fragen steigen und bei W-Fragen und Aussagen fallen.",
+    "Ich kann mit kurzen Signalen wie „Echt?“, „Ach so!“ und einer Rückfrage zeigen, dass ich zuhöre."
   ],
   "steps": [
     {
@@ -18,8 +19,9 @@
       "type": "story",
       "title": "Mit dem Glas am Kühlschrank",
       "minutes": 3,
-      "text": "Ende Oktober. Die WG feiert Einweihung, und in der Wohnung stehen ungefähr vierzig Menschen, von denen Meena genau drei kennt. Weil im Flur kein Platz mehr ist, hat Carla die Party kurzerhand in die Küche [[verlegt|px-025]].\n\nDort steht Meena nun mit einem Glas Apfelschorle am Kühlschrank und [[denkt|vp-058]] darüber nach, worüber man mit Fremden eigentlich redet. In Madurai fragt man nach der Familie, dem Heimatort, dem Beruf der Eltern. Hier wirkt das wie ein Verhör.\n\n„Du stehst ja immer noch hier“, sagt Carla. „Pass auf, Schnellanleitung. Erstens: Sag etwas über das, was ihr beide gerade seht. Das Essen, die Musik, die Schlange vor dem Bad. Zweitens: Stell eine offene Frage. Drittens: Wenn es stockt, [[geh|px-104]] einfach zu einem anderen Thema über.“\n\n„Und wenn mir nichts einfällt?“\n\n„Dann [[bitte|vp-007]] jemanden um den Flaschenöffner. Das ist [[zumindest|ws-k-018]] ein Anfang.“\n\nMeena ist [[im Begriff|c1-nv-087]], hinter dem Kühlschrank zu verschwinden, da hält ihr ein Mann im Ringelpullover eine Flasche hin. „Sag mal, weißt du, wo hier der Öffner ist?“",
-      "prompt": "Mit welchem Satz würdest du auf einer Party jemanden ansprechen, den du nicht kennst? Sag ihn einmal laut auf Deutsch."
+      "text": "Ende Oktober. Die WG feiert Einweihung, und in der Wohnung stehen ungefähr vierzig Menschen, von denen Meena genau drei kennt. Weil im Flur kein Platz mehr ist, hat Carla die Party kurzerhand in die Küche [[verlegt|px-025]]. Die [[Nachfrage nach|np-012]] ihrem Nudelsalat ist so groß, dass Jonas sie am Buffet [[entlasten|px-009]] muss.\n\nMeena steht mit einem Glas Apfelschorle am Kühlschrank und [[denkt|vp-058]] darüber nach, worüber man mit Fremden eigentlich redet. In Madurai fragt man nach der Familie, dem Heimatort, dem Beruf der Eltern. Hier wirkt das wie ein Verhör.\n\n„Du stehst ja immer noch hier“, sagt Carla. „Pass auf, Schnellanleitung. Erstens: Sag etwas über das, was ihr beide gerade seht. Das Essen, die Musik, die Schlange vor dem Bad. Zweitens: Stell eine offene Frage. Drittens: Wenn es stockt, [[geh|px-104]] einfach zu einem anderen Thema über. Und noch eine [[Warnung vor|np-027]] Bernd: Er ist [[versessen auf|c1-ap-022]] Rennräder.“\n\n„Und wenn mir nichts einfällt?“\n\n„Dann [[plädiere|c1-vp-023]] ich für den Klassiker: [[Bitte|vp-007]] jemanden um den Flaschenöffner. Das ist [[zumindest|ws-k-018]] ein Anfang.“\n\nMeena ist [[im Begriff|c1-nv-087]], hinter dem Kühlschrank zu verschwinden, da hält ihr ein Mann im Ringelpullover eine Flasche hin. „Sag mal, weißt du, wo hier der Öffner ist?“",
+      "prompt": "Mit welchem Satz würdest du auf einer Party jemanden ansprechen, den du nicht kennst? Sag ihn einmal laut auf Deutsch.",
+      "sagmal": "„Ich plädiere für …“ klingt nach Podiumsdiskussion; Carla sagt es mit Augenzwinkern. Im Alltag hörst du: „Ich bin für …“ oder „Ich würd sagen, wir …“."
     },
     {
       "id": "s2",
@@ -51,7 +53,8 @@
         ["„Wie meinst du das genau?“", "nachfragen, weil etwas unklar geblieben ist"],
         ["„Darüber möchte ich lieber nicht sprechen.“", "ein heikles Thema höflich abwehren"],
         ["„Ich muss leider los, aber es war schön, mit dir zu reden.“", "das Gespräch freundlich beenden"]
-      ]
+      ],
+      "uses": ["px-104"]
     },
     {
       "id": "s5",
@@ -98,6 +101,40 @@
         { "text": "Der Bus hat schon wieder Verspätung. Da kann man nichts machen, so ist das {eben|halt}.", "choices": ["eben", "denn", "ruhig"], "explanation": "Etwas lässt sich nicht ändern: eben (umgangssprachlich auch: halt)." },
         { "text": "Jonas ist noch nicht da. Er steht {wohl} im Stau, sonst ist er immer pünktlich.", "choices": ["wohl", "denn", "mal"], "explanation": "Die Sprecherin vermutet nur, sie weiß es nicht: wohl." },
         { "text": "Mach dir keine Sorgen, das Gespräch mit der Nachbarin wird {schon} klappen.", "choices": ["schon", "denn", "bloß"], "explanation": "Zuversicht, die den anderen beruhigen soll: Das wird schon klappen." }
+      ],
+      "spoken": {
+        "usage": "haeufig",
+        "text": "Modalpartikeln sind vor allem gesprochenes Deutsch: In der WG-Küche, am Telefon und im Chat kommt kaum ein Satz ohne sie aus, oft stehen sogar zwei oder drei hintereinander. Je förmlicher und schriftlicher ein Text ist, desto seltener werden sie. In persönlichen Mails und Nachrichten sind sie ganz normal; in einer Bewerbung, einem Brief an eine Behörde oder einer Erörterung in der Prüfung haben „halt“, „mal“ und „ja“ dagegen nichts zu suchen.",
+        "alternatives": [
+          { "written": "Wie heißt du?", "spoken": "Wie heißt du denn eigentlich?" },
+          { "written": "Könnten Sie mir bitte den Flaschenöffner geben?", "spoken": "Gibst du mir mal eben den Öffner?" },
+          { "written": "Daran lässt sich nichts ändern.", "spoken": "Das ist halt so." },
+          { "written": "Besuchen Sie uns gern bei Gelegenheit.", "spoken": "Komm doch einfach mal vorbei!" },
+          { "written": "Wie Sie wissen, wohne ich erst seit drei Wochen hier.", "spoken": "Ich wohn ja erst seit drei Wochen hier." }
+        ]
+      }
+    },
+    {
+      "id": "s16",
+      "type": "spiel",
+      "game": "blitz",
+      "title": "Blitzrunde: auf, an oder über?",
+      "minutes": 3,
+      "lead": "Kurz durchatmen nach der Grammatik. Nicht lange überlegen, einfach tippen.",
+      "prompt": "Welche Präposition passt?",
+      "items": [
+        { "text": "interessiert … einer ehrlichen Antwort", "options": ["an", "für", "auf"], "answer": 0, "card": "ap-004" },
+        { "text": "… ein Ergebnis abzielen", "options": ["an", "zu", "auf"], "answer": 2, "card": "c1-vp-002" },
+        { "text": "das Vertrauen … die Nachbarn", "options": ["über", "in", "an"], "answer": 1, "card": "c1-np-020" },
+        { "text": "die Bereitschaft … Zuhören", "options": ["zum", "am", "fürs"], "answer": 0, "card": "c1-np-007" },
+        { "text": "… das Thema nachdenken", "options": ["an", "von", "über"], "answer": 2, "card": "vp-058" },
+        { "text": "die Nachfrage … Nudelsalat", "options": ["für", "nach", "um"], "answer": 1, "card": "np-012" },
+        { "text": "versessen … Rennräder", "options": ["auf", "für", "nach"], "answer": 0, "card": "c1-ap-022" },
+        { "text": "die Warnung … Bernd", "options": ["gegen", "über", "vor"], "answer": 2, "card": "np-027" },
+        { "text": "sich … den Regen beklagen", "options": ["über", "an", "für"], "answer": 0, "card": "vp-073" },
+        { "text": "offen … Kontakt", "options": ["zu", "für", "an"], "answer": 1, "card": "ap-013" },
+        { "text": "… den Öffner bitten", "options": ["für", "nach", "um"], "answer": 2, "card": "vp-007" },
+        { "text": "sich … Geografie interessieren", "options": ["an", "für", "über"], "answer": 1, "card": "vp-010" }
       ]
     },
     {
@@ -107,11 +144,26 @@
       "minutes": 8,
       "intro": "Meena probiert Carlas Anleitung aus. Du hörst drei kurze Gespräche hintereinander: am Kühlschrank, am Buffet und im Flur. Achte darauf, welches gelingt, welches stockt und wie Meena das dritte beendet.",
       "speakers": {
-        "A": { "name": "Ansage", "voice": "f" },
-        "M": { "name": "Meena", "voice": "f" },
-        "T": { "name": "Tobias", "voice": "m" },
-        "R": { "name": "Rike", "voice": "f" },
-        "B": { "name": "Bernd", "voice": "m" }
+        "A": {
+          "name": "Ansage",
+          "voice": "f"
+        },
+        "M": {
+          "name": "Meena",
+          "voice": "f"
+        },
+        "T": {
+          "name": "Tobias",
+          "voice": "m"
+        },
+        "R": {
+          "name": "Rike",
+          "voice": "f"
+        },
+        "B": {
+          "name": "Bernd",
+          "voice": "m"
+        }
       },
       "transcript": [
         { "speaker": "A", "text": "Erstes Gespräch. Am Kühlschrank." },
@@ -120,8 +172,10 @@
         { "speaker": "T", "text": "Super, danke. Ich bin übrigens Tobias. Woher kennst du denn die Gastgeber?" },
         { "speaker": "M", "text": "Ich wohne hier, seit drei Wochen. Ich bin Meena. Und du?" },
         { "speaker": "T", "text": "Ach, dann bist du die Neue! Ich studiere mit Jonas zusammen, Geografie. Und, hast du dich schon eingelebt?" },
-        { "speaker": "M", "text": "So langsam, ja. Nur an das Wetter muss ich mich wohl noch gewöhnen." },
-        { "speaker": "T", "text": "Das glaube ich dir sofort. Und warte mal ab, bis es November wird." },
+        { "speaker": "M", "text": "So langsam, ja. Nur an das Wetter muss ich mich wohl noch gewöhnen. Carla hat mich schon vor dem November gewarnt." },
+        { "speaker": "T", "text": "Zu Recht! Warte mal ab, bis es so richtig grau wird. Und was studierst du?" },
+        { "speaker": "M", "text": "Psychologie, im Master." },
+        { "speaker": "T", "text": "Ach, echt? Dafür habe ich mich auch mal interessiert. Am Ende ist es dann doch Geografie geworden." },
         { "speaker": "A", "text": "Zweites Gespräch. Am Buffet." },
         { "speaker": "M", "text": "Der Nudelsalat sieht ja lecker aus. Hast du den gemacht?" },
         { "speaker": "R", "text": "Nee." },
@@ -133,7 +187,7 @@
         { "speaker": "R", "text": "Geht so." },
         { "speaker": "M", "text": "Na dann, ich hole mir mal was zu trinken." },
         { "speaker": "A", "text": "Drittes Gespräch. Im Flur." },
-        { "speaker": "B", "text": "Und deshalb habe ich mir dann eben doch das teurere Rennrad gekauft, mit Carbonrahmen, das wiegt gerade mal sieben Kilo. Fährst du eigentlich auch Rad?" },
+        { "speaker": "B", "text": "Und deshalb habe ich mir dann eben doch das teurere Rennrad gekauft, mit Carbonrahmen, das wiegt gerade mal sieben Kilo. Ich bin ja total versessen auf alles, was zwei Räder hat. Fährst du eigentlich auch Rad?" },
         { "speaker": "M", "text": "Bisher nicht, aber ich ziehe es in Erwägung. Hier fährt ja wirklich jeder." },
         { "speaker": "B", "text": "Unbedingt! Ich kann dir da gern mal ein paar Läden empfehlen. Also, es gibt einen in Plagwitz, der hat …" },
         { "speaker": "M", "text": "Das ist total nett von dir, Bernd. Du, ich muss mal eben nach meiner Freundin schauen, die kennt hier noch niemanden. Aber schreib mir die Läden doch auf, ja?" },
@@ -143,11 +197,60 @@
       "items": [
         { "question": "Wie kommen Meena und Tobias ins Gespräch?", "options": ["Er fragt sie nach dem Flaschenöffner.", "Carla stellt die beiden einander vor.", "Meena spricht ihn auf das Wetter an."], "answer": 0, "explanation": "„Sag mal, weißt du, wo hier der Öffner ist?“ Ein kleines Anliegen genügt als Einstieg." },
         { "question": "Woher kennt Tobias die WG?", "options": ["Er wohnt im selben Haus.", "Er studiert zusammen mit Jonas.", "Er ist mit Meena im selben Seminar."], "answer": 1, "explanation": "„Ich studiere mit Jonas zusammen, Geografie.“" },
-        { "question": "Tobias meint, dass das Wetter im November angenehmer wird.", "options": ["Richtig", "Falsch"], "answer": 1, "explanation": "„Und warte mal ab, bis es November wird“ ist eine scherzhafte Warnung: Es wird noch ungemütlicher." },
+        { "question": "Tobias meint, dass das Wetter im November angenehmer wird.", "options": ["Richtig", "Falsch"], "answer": 1, "explanation": "Tobias findet Carlas Warnung vor dem November berechtigt: „Zu Recht! Warte mal ab, bis es so richtig grau wird.“ Es wird also noch ungemütlicher." },
         { "question": "Warum kommt das zweite Gespräch nicht in Gang?", "options": ["Meena stellt zu persönliche Fragen.", "Rike muss sich um das Buffet kümmern.", "Rike antwortet nur mit einzelnen Wörtern und fragt nichts zurück."], "answer": 2, "explanation": "„Nee.“ – „Ja.“ – „Jura.“ – „Geht so.“ Rike gibt nichts zurück, woran Meena anknüpfen könnte." },
         { "question": "Wie beendet Meena das Gespräch mit Bernd?", "options": ["Sie bedankt sich, nennt einen Grund und bittet ihn, ihr die Läden aufzuschreiben.", "Sie sagt ihm offen, dass Fahrräder sie nicht interessieren.", "Sie wechselt das Thema und spricht über ihr Studium."], "answer": 0, "explanation": "„Das ist total nett von dir … ich muss mal eben nach meiner Freundin schauen … Aber schreib mir die Läden doch auf, ja?“" },
         { "question": "Meena schließt aus, dass sie in Leipzig Rad fahren wird.", "options": ["Richtig", "Falsch"], "answer": 1, "explanation": "„Bisher nicht, aber ich ziehe es in Erwägung.“ Sie hält es also für möglich." }
-      ]
+      ],
+      "uses": ["c1-nv-001", "vp-029", "vp-010", "c1-ap-022"],
+      "sagmal": "„Ich ziehe es in Erwägung“ sagt Meena hier sehr förmlich; auf einer Party wirkt das fast wie ein Scherz. Üblich ist: „Ich überleg’s mir“ oder einfach „Mal sehen“."
+    },
+    {
+      "id": "s17",
+      "type": "muendlich",
+      "title": "Echt? Ach so! Und du so?",
+      "minutes": 6,
+      "intro": "Im Gespräch am Buffet hast du gehört, was passiert, wenn jemand nichts zurückgibt: Nach „Nee“, „Ja“ und „Geht so“ ist alles vorbei. Wer zuhört, zeigt das im Deutschen mit kleinen Signalen wie „Echt?“, „Ach so!“ oder „Genau“ und gibt danach die Frage zurück. Lehrbuchsätze wie „Das ist sehr interessant“ sind korrekt, klingen aber wie eine Prüfungsantwort. Alles auf dieser Seite gehört ins Gespräch und in den Chat, nicht in die Prüfung und nicht in eine förmliche Mail.",
+      "tips": [
+        {
+          "tip": "Staunen in einem Wort: „Echt?“",
+          "text": "Auf etwas Neues reagierst du mit „Echt?“, „Ach, echt?“ oder „Ach was!“. Die Stimme steigt, und oft wiederholst du einfach das wichtigste Wort als Rückfrage. Vorsicht: „Ach was“ mit fallender Stimme heißt „Unsinn“ oder „Das macht doch nichts“.",
+          "steif": "Das ist eine interessante Information. Ich wusste nicht, dass du aus Rostock kommst.",
+          "locker": "Ach, echt? Aus Rostock? Da war ich noch nie."
+        },
+        {
+          "tip": "„Ach so!“ heißt: Jetzt hab ich’s verstanden",
+          "text": "Mit „Ach so!“ zeigst du, dass dir gerade etwas klar geworden ist. Mit „Ach, dann …“ ziehst du gleich einen Schluss daraus, so wie Tobias am Kühlschrank.",
+          "steif": "Jetzt verstehe ich das. Du bist also die neue Mitbewohnerin.",
+          "locker": "Ach so! Dann bist du die Neue!"
+        },
+        {
+          "tip": "Zustimmen: „Genau“ und „Stimmt“",
+          "text": "„Genau“ bestätigt: So ist es, das meine ich auch. „Stimmt“ heißt: Du hast recht, daran hatte ich gerade nicht gedacht. Ein vollständiges „Ja, das ist richtig“ klingt nach Unterricht.",
+          "steif": "Ja, das ist richtig. Im November ist das Wetter in Leipzig tatsächlich schlecht.",
+          "locker": "Stimmt, der November ist hier echt grau."
+        },
+        {
+          "tip": "„Na ja“ bremst freundlich",
+          "text": "Mit „Na ja“ schränkst du ein oder widersprichst halb, ohne unhöflich zu sein. Ein glattes „Nein“ wirkt unter Fremden schnell hart; „Na ja, geht so“ oder „Na ja, eigentlich schon, aber …“ lässt das Gespräch offen.",
+          "steif": "Nein, ich habe mich noch nicht vollständig eingelebt.",
+          "locker": "Na ja, so langsam. Ans Wetter muss ich mich noch gewöhnen."
+        },
+        {
+          "tip": "Gib den Ball zurück: „Und du?“",
+          "text": "Nach deiner Antwort kommt die Rückfrage: „Und du?“, „Und bei dir?“ oder ganz locker „Und du so?“. Das „so“ passt nur unter Gleichaltrigen; zu Frau Lehmann sagst du „Und Sie?“ oder „Und bei Ihnen?“. Beim Sprechen fällt außerdem oft das -e weg („ich mach“, „ich hab“); schreiben darfst du das höchstens im Chat.",
+          "steif": "Ich studiere Psychologie. Darf ich fragen, was du studierst?",
+          "locker": "Ich mach Psychologie, im Master. Und du so?"
+        }
+      ],
+      "items": [
+        { "question": "Die Studentin an der Haltestelle sagt: „Ich komm eigentlich aus Rostock.“ Wie reagierst du natürlich?", "options": ["Das ist eine interessante Information.", "Ach, echt? Aus Rostock? Und wie lange bist du schon hier?", "Ja."], "answer": 1, "explanation": "Ein Signal des Staunens, das wichtigste Wort als Rückfrage und gleich eine offene Frage: So läuft das Gespräch weiter. Ein bloßes „Ja“ beendet es, wie bei Rike." },
+        { "question": "Rike sagt: „Den Salat hat Carla gemacht, ich hab nur die Schüssel gehalten.“ Jetzt verstehst du, warum sie am Buffet steht. Was passt?", "options": ["Ach so!", "Na ja.", "Stimmt."], "answer": 0, "explanation": "„Ach so!“ zeigt: Jetzt ist es mir klar. „Stimmt“ würde bedeuten, dass du es schon wusstest; „Na ja“ schränkt etwas ein." },
+        { "question": "Frau Lehmann sagt: „Am Wochenende soll es noch schlimmer werden.“ Du hast das auch gelesen. Wie stimmst du zu und hältst das Gespräch am Laufen?", "options": ["Genau. Und du so?", "Ach was, das ist falsch.", "Stimmt, das hab ich auch gelesen. Und Sie, haben Sie trotzdem etwas vor?"], "answer": 2, "explanation": "„Stimmt“ bestätigt, dann folgt die Rückfrage in der Sie-Form. „Und du so?“ ist nur etwas für Gleichaltrige, die man duzt." },
+        { "question": "Tobias fragt: „Und, gefällt’s dir in Leipzig?“ Die Stadt magst du, das Wetter nicht. Was klingt ehrlich und trotzdem freundlich?", "options": ["Nein, das Wetter gefällt mir nicht.", "Na ja, die Stadt schon, nur das Wetter … Und du, bist du gern hier?"], "answer": 1, "explanation": "„Na ja“ kündigt die Einschränkung freundlich an, und die Rückfrage gibt Tobias den Ball zurück. Das glatte „Nein“ wirkt abweisend." },
+        { "question": "Bernd will dir ein paar Fahrradläden empfehlen. Was klingt auf der Party natürlich?", "options": ["Echt? Gern, schreib sie mir doch mal auf!", "Ich werde dein Angebot in Erwägung ziehen."], "answer": 0, "explanation": "„Etwas in Erwägung ziehen“ gehört in Briefe und Sitzungen. Im Gespräch reagierst du kurz („Echt? Gern!“) und sagst, was du möchtest." }
+      ],
+      "uses": ["c1-nv-001"]
     },
     {
       "id": "s7",
@@ -175,24 +278,27 @@
       "type": "story",
       "title": "Zwei Gespräche, beide überlebt",
       "minutes": 3,
-      "text": "Drei Tage später. Im Treppenhaus steht Frau Lehmann aus dem zweiten Stock und [[stellt|px-090]] gerade ihr Fahrrad im Hausflur unter.\n\nMeena holt Luft. Regel eins: die gemeinsame Situation. „Guten Morgen! Das ist ja ein Wetter heute, oder?“\n\nFrau Lehmann sieht auf. „Na, das können Sie wohl sagen. Und am Wochenende soll es noch schlimmer werden.“ Sie [[beklagt|vp-073]] sich über den Regen, über die Baustelle vor dem Haus und, sehr freundlich, über die Party. „Aber Sie haben ja vorher einen Zettel aufgehängt. Das fand ich [[angemessen|ws-a-001]].“\n\n„Beim nächsten Mal kommen Sie doch einfach mal vorbei“, sagt Meena.\n\nFrau Lehmann lacht. Sie werde es [[in Erwägung|c1-nv-001]] ziehen.\n\nAn der Bushaltestelle [[wartet|vp-003]] eine Studentin mit rotem Schal auf den Bus. Meena versucht es gleich noch einmal: „Entschuldigung, weißt du, ob der Bus schon weg ist?“ Zehn Minuten später kennt sie den besten Falafelladen der Südvorstadt und hat [[Einblick|c1-nv-070]] in das Leben einer Chemiestudentin aus Rostock gewonnen.\n\nAbends schreibt sie Anjali: „Zwei Gespräche mit Fremden. Beide überlebt.“ Anjali antwortet mit einer Zeichnung: Meena mit Regenschirm und Siegerpokal.",
-      "prompt": "Mit wem hast du zuletzt ein kurzes Gespräch auf Deutsch geführt, und wie hat es angefangen?"
+      "text": "Drei Tage später. Im Treppenhaus steht Frau Lehmann aus dem zweiten Stock und [[stellt|px-090]] gerade ihr Fahrrad im Hausflur unter.\n\nMeena holt Luft. Regel eins: die gemeinsame Situation. „Guten Morgen! Das ist ja ein Wetter heute, oder?“\n\nFrau Lehmann sieht auf. „Na, das können Sie wohl sagen. Und am Wochenende soll es noch schlimmer werden.“ Sie [[beklagt|vp-073]] sich über den Regen, über die Baustelle vor dem Haus und, sehr freundlich, über die Party. „Ich war schon [[im Begriff|c1-nv-087]], bei der Hausverwaltung [[eine Beschwerde einzureichen|nv-010]]. Aber Sie haben ja vorher einen Zettel aufgehängt. Das fand ich [[angemessen|ws-a-001]].“\n\n„Beim nächsten Mal kommen Sie doch einfach mal vorbei“, sagt Meena.\n\nFrau Lehmann lacht. Sie werde es [[in Erwägung|c1-nv-001]] ziehen.\n\nAn der Bushaltestelle [[wartet|vp-003]] eine Studentin mit rotem Schal auf den Bus. Aus dem zähen Gespräch am Buffet hat Meena [[Konsequenzen|c1-nv-038]] gezogen: erst ein kleines [[Anliegen|ws-n-002]], dann offene Fragen. „Entschuldigung, weißt du, ob der Bus schon weg ist?“ Zehn Minuten später kennt sie den besten Falafelladen der Südvorstadt und hat [[Einblick|c1-nv-070]] in das Leben einer Chemiestudentin aus Rostock gewonnen, die gerade [[eine Bewerbung|nv-001]] für ein Praktikum eingereicht hat.\n\nAbends schreibt sie Anjali: „Zwei Gespräche mit Fremden. Beide überlebt.“ Anjali antwortet mit einer Zeichnung: Meena mit Regenschirm und Siegerpokal.",
+      "prompt": "Mit wem hast du zuletzt ein kurzes Gespräch auf Deutsch geführt, und wie hat es angefangen?",
+      "sagmal": "„Eine Beschwerde einreichen“ ist Amtsdeutsch, das zu Frau Lehmanns gewählter Art passt. Unter Nachbarn hörst du sonst: „Ich wollte mich schon bei der Hausverwaltung beschweren.“"
     },
     {
-      "id": "s9",
-      "type": "luecken",
-      "title": "Kleine Gespräche, kleine Endungen",
+      "id": "s18",
+      "type": "wortschatz",
+      "title": "Wörter in Aktion: feste Verbindungen",
       "minutes": 6,
-      "lead": "In den ersten vier Sätzen fehlen Adjektivendungen, in den anderen Präpositionen. Achte auf Artikel, Kasus und Genus.",
+      "lead": "Frau Lehmann und die Hausverwaltung lieben feste Verbindungen aus Nomen und Verb. Welches Wort gehört dazu?",
       "items": [
-        { "text": "Auf der Party steht Meena mit einem voll{en} Glas neben dem alt{en} Kühlschrank.", "explanation": "Nach „einem“ und „dem“ im Dativ haben Adjektive immer die Endung -en." },
-        { "text": "Carla gibt ihr einen kurz{en} Rat: Stell eine offen{e} Frage und zeig echt{es} Interesse.", "explanation": "Nach „einen“ (Akkusativ maskulin): -en. Nach „eine“ (Akkusativ feminin): -e. Ohne Artikel im Akkusativ neutrum: -es (das Interesse)." },
-        { "text": "Bei schlecht{em} Wetter ergibt sich an der Haltestelle leicht ein nett{es} Gespräch.", "explanation": "bei + Dativ, neutrum ohne Artikel: -em (dem Wetter). Nach „ein“ im Nominativ neutrum: -es." },
-        { "text": "Trotz anfänglich{er} Vorbehalte findet Meena Gefallen an kurz{en} Gesprächen mit fremd{en} Menschen.", "explanation": "trotz + Genitiv Plural ohne Artikel: -er. an + Dativ Plural und mit + Dativ Plural ohne Artikel: -en." },
-        { "text": "Meena interessiert sich {für} das Studium der Chemiestudentin und spricht {mit} ihr {über} das Leben in Rostock.", "explanation": "sich interessieren für + Akk.; sprechen mit + Dat. (Person) über + Akk. (Thema)." },
-        { "text": "Tobias bittet Meena {um} den Flaschenöffner, während im Flur fünf Gäste {auf} ein freies Bad warten.", "explanation": "bitten um + Akk.; warten auf + Akk." },
-        { "text": "Frau Lehmann beklagt sich {über} den Lärm, ist aber offen {für} eine Einladung zur nächsten Feier.", "explanation": "sich beklagen über + Akk.; offen für + Akk." },
-        { "text": "Carla warnt Meena {vor} heiklen Themen: {Nach} dem Gehalt fragt man Fremde besser nicht.", "explanation": "warnen vor + Dat.; fragen nach + Dat." }
+        { "text": "Die Chemiestudentin aus Rostock hat ihre Bewerbung für das Praktikum schon vor zwei Wochen {eingereicht}.", "choices": ["eingereicht", "abgestimmt", "behoben"], "card": "nv-001", "explanation": "eine Bewerbung einreichen = die Unterlagen offiziell abgeben oder schicken." },
+        { "text": "Frau Lehmann wollte bei der Hausverwaltung eine Beschwerde über den Lärm {vorbringen}, hat es dann aber gelassen.", "choices": ["vorbringen", "vornehmen", "vorziehen"], "card": "nv-010", "explanation": "eine Beschwerde vorbringen oder einreichen = sich offiziell beschweren." },
+        { "text": "Wer einen Platz im Fahrradkeller möchte, muss bei der Hausverwaltung einen Antrag {stellen}.", "choices": ["stellen", "setzen", "legen"], "card": "nv-020", "explanation": "einen Antrag stellen = etwas offiziell beantragen." },
+        { "text": "Die neue Hausordnung {tritt} am ersten November in Kraft.", "choices": ["tritt", "geht", "kommt"], "card": "nv-033", "explanation": "in Kraft treten = von einem bestimmten Tag an gültig sein." },
+        { "text": "Nach einer Stunde Diskussion {kam} die WG endlich zu einem Ergebnis: Gefeiert wird am Samstag.", "choices": ["kam", "trat", "zog"], "card": "nv-046", "explanation": "zu einem Ergebnis kommen = am Ende eine Lösung oder Entscheidung haben." },
+        { "text": "Der Hausmeister hat den Fehler an der Klingel noch am selben Tag {behoben}.", "choices": ["behoben", "erhoben", "aufgehoben"], "card": "nv-061", "explanation": "einen Fehler beheben = ihn beseitigen, sodass wieder alles funktioniert." },
+        { "text": "Ein eigenes Fahrrad? Das hatte Meena bisher nie in Erwägung {gezogen}.", "choices": ["gezogen", "genommen", "gebracht"], "card": "c1-nv-001", "explanation": "etwas in Erwägung ziehen = über eine Möglichkeit ernsthaft nachdenken." },
+        { "text": "Mit dem Zettel im Treppenhaus wollte die WG Einfluss auf die Stimmung im Haus {nehmen}.", "choices": ["nehmen", "geben", "machen"], "card": "c1-nv-021", "explanation": "Einfluss nehmen auf + Akk. = bewusst versuchen, etwas zu lenken oder zu verändern." },
+        { "text": "{Aus} dem zähen Gespräch am Buffet zieht Meena Konsequenzen: Sie stellt nur noch offene Fragen.", "choices": ["Aus", "Von", "Über"], "card": "c1-nv-038", "explanation": "Konsequenzen ziehen aus + Dat. = nach einer Erfahrung etwas ändern." },
+        { "text": "Mit dem Sie {trägt} man dem Alter des Gegenübers Rechnung.", "choices": ["trägt", "nimmt", "zieht"], "card": "c1-nv-055", "explanation": "einer Sache (Dativ) Rechnung tragen = sie berücksichtigen." }
       ]
     },
     {
@@ -201,7 +307,7 @@
       "title": "Du oder Sie?",
       "minutes": 8,
       "lead": "Nach dem Gespräch mit Frau Lehmann will Meena es genau wissen. Jonas schickt ihr einen kurzen Text über die Anrede. Wähle für jede Lücke das passende Wort.",
-      "text": "Wer Deutsch lernt, steht früher oder später {1} der Frage: du oder Sie? Unter Studierenden ist die Sache einfach, {2} hier duzt man sich vom ersten Tag an. Schwieriger wird es im Treppenhaus oder im Büro. Ältere Nachbarn, Lehrende und Mitarbeiter von Behörden {3} in der Regel gesiezt, und zwar so lange, {4} die ältere oder ranghöhere Person das Du anbietet. Dieses Angebot abzulehnen gilt als unhöflich; man sollte es {5} mit einem Lächeln annehmen.\n\nIn vielen jungen Unternehmen hat sich das Du inzwischen durchgesetzt. {6} bleibt die Anrede eine Gratwanderung: Ein zu frühes Du kann respektlos wirken, {7} ein hartnäckiges Sie Distanz schafft. Im Zweifel ist es angemessen, mit „Sie“ zu beginnen und {8} zu achten, wie das Gegenüber reagiert. Wer unsicher ist, kann das Thema auch offen {9}: „Wollen wir uns nicht duzen?“ Auf diese Frage hat bisher kaum jemand {10} Nein geantwortet.",
+      "text": "Wer Deutsch lernt, steht früher oder später {1} der Frage: du oder Sie? Unter Studierenden ist die Sache einfach, {2} hier duzt man sich vom ersten Tag an. Schwieriger wird es im Treppenhaus oder im Büro. Dort trägt die Anrede dem Alter und der Stellung des Gegenübers Rechnung: Ältere Nachbarn, Lehrende und Mitarbeiter von Behörden {3} in der Regel gesiezt, und zwar so lange, {4} die ältere oder ranghöhere Person das Du anbietet. Dieses Angebot abzulehnen gilt als unhöflich; man sollte es {5} mit einem Lächeln annehmen.\n\nIn vielen jungen Unternehmen hat sich das Du inzwischen durchgesetzt; demzufolge duzen dort schon Praktikanten die Chefin. {6} bleibt die Anrede eine Gratwanderung: Ein zu frühes Du kann respektlos wirken, {7} ein hartnäckiges Sie Distanz schafft. Im Zweifel ist es angemessen, mit „Sie“ zu beginnen und {8} zu achten, wie das Gegenüber reagiert. Wer unsicher ist, kann das Thema auch offen {9}: „Wollen wir uns nicht duzen?“ Auf diese Frage hat bisher kaum jemand {10} Nein geantwortet.",
       "gaps": [
         { "options": ["an", "vor", "bei", "auf"], "answer": 1, "explanation": "Feste Verbindung: vor einer Frage stehen (vor + Dativ)." },
         { "options": ["denn", "weil", "deshalb", "obwohl"], "answer": 0, "explanation": "Das Verb steht an Position 2 (hier duzt man sich), also „denn“. Nach „weil“ und „obwohl“ stünde das Verb am Ende, nach „deshalb“ direkt hinter dem Konnektor." },
@@ -213,13 +319,54 @@
         { "options": ["daran", "dafür", "danach", "darauf"], "answer": 3, "explanation": "achten auf + Akk.; vor dem Nebensatz steht das da-Wort: darauf." },
         { "options": ["absprechen", "ansprechen", "versprechen", "zusprechen"], "answer": 1, "explanation": "ein Thema ansprechen = über ein Thema zu reden beginnen." },
         { "options": ["mit", "auf", "zu", "für"], "answer": 0, "explanation": "mit Ja oder mit Nein antworten (mit + Dativ)." }
-      ]
+      ],
+      "uses": ["ws-n-044", "ws-a-001", "px-044", "c1-nv-055", "ws-k-003"],
+      "sagmal": "„Demzufolge“ und „Rechnung tragen“ liest du in Zeitungen und Ratgebern. Im Gespräch sagt Jonas: „deshalb“ und „Man nimmt halt Rücksicht aufs Alter.“"
+    },
+    {
+      "id": "s19",
+      "type": "spiel",
+      "game": "memory",
+      "title": "Memory: Was gehört zusammen?",
+      "minutes": 4,
+      "lead": "Pause vom Lückentext. Finde zu jedem Nomen das Verb, mit dem es eine feste Verbindung bildet.",
+      "pairs": [
+        ["einen Antrag", "stellen"],
+        ["in Kraft", "treten"],
+        ["zu einem Ergebnis", "kommen"],
+        ["einen Fehler", "beheben"],
+        ["Einfluss", "nehmen"],
+        ["einer Sache Rechnung", "tragen"],
+        ["in Erwägung", "ziehen"],
+        ["eine Beschwerde", "vorbringen"]
+      ],
+      "uses": ["nv-020", "nv-033", "nv-046", "nv-061", "c1-nv-021", "c1-nv-055", "c1-nv-001", "nv-010"]
+    },
+    {
+      "id": "s9",
+      "type": "luecken",
+      "title": "Kleine Gespräche, kleine Endungen",
+      "minutes": 7,
+      "lead": "In den ersten vier Sätzen fehlen Adjektivendungen, in den anderen Präpositionen. Achte auf Artikel, Kasus und Genus.",
+      "items": [
+        { "text": "Auf der Party steht Meena mit einem voll{en} Glas neben dem alt{en} Kühlschrank.", "explanation": "Nach „einem“ und „dem“ im Dativ haben Adjektive immer die Endung -en." },
+        { "text": "Carla gibt ihr einen kurz{en} Rat: Stell eine offen{e} Frage und zeig echt{es} Interesse.", "explanation": "Nach „einen“ (Akkusativ maskulin): -en. Nach „eine“ (Akkusativ feminin): -e. Ohne Artikel im Akkusativ neutrum: -es (das Interesse)." },
+        { "text": "Bei schlecht{em} Wetter ergibt sich an der Haltestelle leicht ein nett{es} Gespräch.", "explanation": "bei + Dativ, neutrum ohne Artikel: -em (dem Wetter). Nach „ein“ im Nominativ neutrum: -es." },
+        { "text": "Trotz anfänglich{er} Vorbehalte findet Meena Gefallen an kurz{en} Gesprächen mit fremd{en} Menschen.", "explanation": "trotz + Genitiv Plural ohne Artikel: -er. an + Dativ Plural und mit + Dativ Plural ohne Artikel: -en." },
+        { "text": "Meena interessiert sich {für} das Studium der Chemiestudentin und spricht {mit} ihr {über} das Leben in Rostock.", "explanation": "sich interessieren für + Akk.; sprechen mit + Dat. (Person) über + Akk. (Thema)." },
+        { "text": "Tobias bittet Meena {um} den Flaschenöffner, während im Flur fünf Gäste {auf} ein freies Bad warten.", "explanation": "bitten um + Akk.; warten auf + Akk." },
+        { "text": "Frau Lehmann beklagt sich {über} den Lärm, ist aber offen {für} eine Einladung zur nächsten Feier.", "explanation": "sich beklagen über + Akk.; offen für + Akk." },
+        { "text": "Carla warnt Meena {vor} heiklen Themen: {Nach} dem Gehalt fragt man Fremde besser nicht.", "explanation": "warnen vor + Dat.; fragen nach + Dat." },
+        { "text": "Bernd ist versessen {auf} Rennräder, und am Buffet ist die Nachfrage {nach} Carlas Nudelsalat riesig.", "explanation": "versessen auf + Akk.; die Nachfrage nach + Dat." },
+        { "text": "Frau Lehmann ist {an} guter Nachbarschaft interessiert und hat inzwischen Vertrauen {in} die neue WG.", "explanation": "interessiert an + Dat.; das Vertrauen in + Akk." }
+      ],
+      "uses": ["ws-n-027", "vp-010", "vp-018", "vp-007", "vp-003", "vp-073", "ap-013", "vp-029", "c1-ap-022", "np-012", "ap-004", "c1-np-020"]
     },
     {
       "id": "s11",
       "type": "satzbau",
       "title": "Wohin mit der Partikel?",
-      "minutes": 5,
+      "minutes": 6,
       "lead": "Modalpartikeln stehen im Mittelfeld: nach dem konjugierten Verb und nach den Pronomen, aber vor dem neuen, betonten Inhalt. Bau die Sätze zusammen.",
       "items": [
         { "parts": ["Sag mal,", "woher", "kennst", "du", "denn", "die Gastgeber?"], "explanation": "„denn“ steht in der Frage nach dem Verb und dem Pronomen „du“, vor dem betonten Objekt." },
@@ -227,7 +374,29 @@
         { "parts": ["Wohnst", "du", "eigentlich", "auch", "hier im Haus?"], "explanation": "Ja/Nein-Frage: Verb auf Position 1, dann das Pronomen, dann die Partikel „eigentlich“." },
         { "parts": ["Komm", "doch", "mal", "bei uns", "vorbei!"], "also": [["Komm", "bei uns", "doch", "mal", "vorbei!"]], "explanation": "Mehrere Partikeln haben eine feste Reihenfolge: „doch“ steht vor „mal“. Das Präfix „vorbei“ schließt den Satz." },
         { "parts": ["Nehmen", "Sie", "sich", "ruhig", "noch", "ein Stück Kuchen!"], "explanation": "Aufforderung in der Sie-Form: Verb, „Sie“, Reflexivpronomen, dann die Partikel „ruhig“." },
-        { "parts": ["Bei dem Regen", "bleibt", "man", "eben", "lieber", "zu Hause."], "explanation": "Steht eine Angabe auf Position 1, folgt das Subjekt nach dem Verb. Die Partikel „eben“ steht hinter dem Pronomen „man“." }
+        { "parts": ["Bei dem Regen", "bleibt", "man", "eben", "lieber", "zu Hause."], "explanation": "Steht eine Angabe auf Position 1, folgt das Subjekt nach dem Verb. Die Partikel „eben“ steht hinter dem Pronomen „man“." },
+        { "parts": ["Interessierst", "du", "dich", "eigentlich", "auch", "für Fußball?"], "explanation": "Ja/Nein-Frage: Verb, Subjekt, Reflexivpronomen, dann die Partikel „eigentlich“. Merke: sich interessieren für + Akk." },
+        { "parts": ["Darüber", "muss", "ich", "wohl", "noch einmal", "nachdenken."], "explanation": "nachdenken über + Akk.: Das da-Wort „darüber“ steht hier auf Position 1. Die Partikel „wohl“ folgt auf Verb und Pronomen." }
+      ],
+      "uses": ["vp-010", "vp-058"]
+    },
+    {
+      "id": "s20",
+      "type": "wortschatz",
+      "title": "Wörter in Aktion: Vorsilben und Positionen",
+      "minutes": 6,
+      "lead": "Verben mit Vorsilbe und Ausdrücke, mit denen man Stellung bezieht. Alle Sätze spielen im Haus in der Südvorstadt.",
+      "items": [
+        { "text": "Jonas übernimmt das Buffet, um Carla zu {entlasten}.", "choices": ["entlasten", "belasten", "entlassen"], "card": "px-009", "explanation": "entlasten = jemandem Arbeit oder Druck abnehmen. „belasten“ ist das Gegenteil, „entlassen“ heißt kündigen oder gehen lassen." },
+        { "text": "Wegen des Regens wird das Hausfest vom Hof ins Treppenhaus {verlegt}.", "choices": ["verlegt", "belegt", "erlegt"], "card": "px-025", "explanation": "verlegen (untrennbar) = an einen anderen Ort bringen." },
+        { "text": "Seit es die Baustelle gibt, ist der Busverkehr in der Südvorstadt stark {eingeschränkt}.", "choices": ["eingeschränkt", "eingeschrieben", "eingeschaltet"], "card": "px-057", "explanation": "einschränken (trennbar) = begrenzen, weniger machen." },
+        { "text": "Die neue Hausordnung {lässt} keine Fahrräder im Hausflur zu.", "choices": ["lässt", "nimmt", "macht"], "card": "px-072", "explanation": "zulassen (trennbar) = erlauben. Das Präfix „zu“ steht am Satzende." },
+        { "text": "Bei Regen darf Frau Lehmann ihr Fahrrad im Keller {unterstellen}.", "choices": ["unterstellen", "unterschreiben", "unterbrechen"], "card": "px-090", "explanation": "unterstellen (trennbar, Präfix betont) = an einen geschützten Platz stellen." },
+        { "text": "Carla plädiert {für} den einfachsten Einstieg: eine kleine Bitte.", "choices": ["für", "auf", "zu"], "card": "c1-vp-023", "explanation": "plädieren für + Akk. = sich öffentlich für etwas aussprechen." },
+        { "text": "Frau Lehmann {spricht} sich entschieden für ein neues Hausfest aus.", "choices": ["spricht", "setzt", "drückt"], "card": "c1-vp-041", "explanation": "sich aussprechen für / gegen + Akk. = deutlich sagen, dass man dafür oder dagegen ist. Mit „setzt sich“ hieße es „für … ein“, nicht „aus“." },
+        { "text": "Früher haben die Mieter beim Hausfest {über} solche Regeln abgestimmt.", "choices": ["über", "an", "um"], "card": "vp-040", "explanation": "abstimmen über + Akk. = gemeinsam durch eine Wahl entscheiden." },
+        { "text": "Der Hausmeister ist nicht {zur} Ausgabe der Kellerschlüssel befugt.", "choices": ["zur", "für die", "an der"], "card": "c1-ap-004", "explanation": "befugt zu + Dat. = das Recht oder die Erlaubnis haben, etwas zu tun." },
+        { "text": "Carlas Schnellanleitung zielt {darauf} ab, Meena die Angst vor dem ersten Satz zu nehmen.", "choices": ["darauf", "daran", "dafür"], "card": "c1-vp-002", "explanation": "abzielen auf + Akk.; vor dem Infinitivsatz steht das da-Wort: darauf." }
       ]
     },
     {
@@ -260,13 +429,42 @@
     {
       "id": "s13",
       "type": "diktat",
-      "title": "Drei Sätze von der Haltestelle",
+      "title": "Vier Sätze von der Haltestelle",
       "minutes": 5,
       "lead": "Hör genau hin: Die kleinen unbetonten Wörter überhört man leicht.",
       "sentences": [
         "Sag mal, wohnst du eigentlich auch hier im Haus?",
         "Das ist ja ein Wetter heute, da bleibt man wohl besser drinnen.",
-        "Ich muss leider los, aber komm doch am Samstag einfach mal vorbei."
+        "Ich muss leider los, aber komm doch am Samstag einfach mal vorbei.",
+        "Über den Regen kann man sich immer beklagen, das ist zumindest ein Anfang."
+      ],
+      "uses": ["vp-073", "ws-k-018"]
+    },
+    {
+      "id": "s21",
+      "type": "story",
+      "title": "Der Aushang",
+      "minutes": 3,
+      "text": "Am Freitag hängt im Treppenhaus ein Aushang der Hausverwaltung. Frau Lehmann steht davor, die Brille auf der Nasenspitze.\n\n„Na, haben Sie das schon gelesen?“, fragt sie. „Die neue Hausordnung [[tritt|nv-033]] am ersten November in Kraft.“\n\nMeena liest. Das Abstellen von Fahrrädern wird stark [[eingeschränkt|px-057]]: Im Hausflur [[lässt|px-072]] die Verwaltung sie künftig gar nicht mehr zu. Wer einen Platz im Fahrradkeller möchte, muss [[einen Antrag|nv-020]] stellen. Immerhin soll der [[Fehler|nv-061]] an der Klingelanlage bis Montag behoben werden.\n\n„Einen Antrag! Für einen Kellerplatz!“ Frau Lehmann schüttelt den Kopf. „Ich habe den Hausmeister gefragt, ob er mir nicht einfach den Schlüssel geben kann. Aber zur Schlüsselausgabe ist er nicht [[befugt|c1-ap-004]], sagt er.“\n\nMeena überlegt. Regel zwei: eine offene Frage. „Und wie haben Sie so etwas früher im Haus geregelt?“\n\nZwanzig Minuten später weiß sie, dass die Mieter früher bei einem Hausfest über solche Dinge [[abgestimmt|vp-040]] haben, dass die [[Teilnahme am|np-001]] Fest Ehrensache war und dass Frau Lehmann sich entschieden für eine Neuauflage [[ausspricht|c1-vp-041]].\n\n„Dann machen wir das doch“, sagt Meena. „Ich backe.“\n\nAbends schreibt sie Anjali: „Ich organisiere jetzt ein Hausfest. Wie konnte das passieren?“ Anjali antwortet: „Small Talk ist eben [[schädlich für|ap-024]] den Terminkalender.“",
+      "prompt": "Welche Regel in deinem Haus oder Wohnheim würdest du gern ändern? Erklär sie laut in zwei Sätzen."
+    },
+    {
+      "id": "s22",
+      "type": "wortschatz",
+      "title": "Wörter in Aktion: die feinen Unterschiede",
+      "minutes": 6,
+      "lead": "Zum Schluss die Wörter, die du für die E-Mail und für die Prüfung brauchst. Welches passt in den Satz?",
+      "items": [
+        { "text": "Das Gespräch im Treppenhaus hat das Verhältnis zu Frau Lehmann {nachhaltig} verbessert.", "choices": ["nachhaltig", "zwiespältig", "schädlich"], "card": "ws-a-013", "explanation": "nachhaltig = mit lang anhaltender Wirkung." },
+        { "text": "Meena hat {zwiespältige} Gefühle: Sie freut sich auf das Hausfest und fürchtet zugleich die viele Arbeit.", "choices": ["zwiespältige", "angemessene", "nachhaltige"], "card": "ws-a-029", "explanation": "zwiespältig = innerlich geteilt, mit gemischten Gefühlen." },
+        { "text": "Die Hausordnung verbietet Fahrräder im Flur; {demzufolge} müssen alle Mieter ihre Räder in den Keller bringen.", "choices": ["demzufolge", "dennoch", "zumindest"], "card": "ws-k-003", "explanation": "demzufolge = deshalb, als Folge davon. „dennoch“ würde einen Gegensatz ausdrücken." },
+        { "text": "Die laute Musik {beeinträchtigte} das Gespräch am Buffet erheblich.", "choices": ["beeinträchtigte", "vernachlässigte", "erörterte"], "card": "ws-v-005", "explanation": "beeinträchtigen = negativ beeinflussen, stören." },
+        { "text": "Im Seminar bei Frau Prof. Albrecht wird eine Frage eine Stunde lang gründlich {erörtert}, auf einer Party nicht.", "choices": ["erörtert", "beeinträchtigt", "entlastet"], "card": "ws-v-015", "explanation": "erörtern = ausführlich und von mehreren Seiten besprechen." },
+        { "text": "Wer auf einer Party nur mit alten Freunden redet, {vernachlässigt} die neuen Gäste.", "choices": ["vernachlässigt", "verlegt", "erörtert"], "card": "ws-v-028", "explanation": "vernachlässigen = sich nicht genug um jemanden oder etwas kümmern." },
+        { "text": "Humor unter Fremden ist eine {Gratwanderung}: Ein Witz kann das Eis brechen oder die Stimmung verderben.", "choices": ["Gratwanderung", "Gelassenheit", "Bereitschaft"], "card": "ws-n-044", "explanation": "die Gratwanderung = ein Vorgehen, bei dem schon ein kleiner Fehler große Folgen hat." },
+        { "text": "Small Talk verlangt vor allem die {Bereitschaft} zum Zuhören.", "choices": ["Bereitschaft", "Teilnahme", "Nachfrage"], "card": "c1-np-007", "explanation": "die Bereitschaft zu + Dat. = der Wille, etwas zu tun. „Teilnahme“ verlangt „an“, „Nachfrage“ verlangt „nach“." },
+        { "text": "Die Teilnahme {am} Hausfest ist freiwillig, aber fast alle Mieter haben zugesagt.", "choices": ["am", "im", "zum"], "card": "np-001", "explanation": "die Teilnahme an + Dat.: an dem Hausfest = am Hausfest." },
+        { "text": "„Zu viel Kuchen ist {schädlich} für die Zähne“, sagt Frau Lehmann und nimmt ein drittes Stück.", "choices": ["schädlich", "befugt", "versessen"], "card": "ap-024", "explanation": "schädlich für + Akk. = nicht gut, macht krank oder kaputt. „versessen“ verlangt „auf“, „befugt“ verlangt „zu“." }
       ]
     },
     {
@@ -282,9 +480,9 @@
         "Nenne Themen, die sich eignen, und Themen, die man besser vermeidet.",
         "Mach ihr zum Schluss Mut."
       ],
-      "cards": ["px-044", "ws-a-001", "vp-073", "px-104", "ws-n-011"],
+      "cards": ["px-044", "ws-a-001", "vp-073", "px-104", "ws-n-011", "ws-n-027", "ws-v-028"],
       "words": 120,
-      "model": "Liebe Kavya,\n\ndu fragst, wie man hier mit Fremden ins Gespräch kommt. Am Anfang stand ich auf Partys auch nur stumm in der Küche, aber inzwischen kenne ich ein paar Tricks.\n\nFang mit etwas an, das ihr beide gerade erlebt: dem Wetter, dem Essen oder dem verspäteten Bus. Man darf sich hier sogar gemeinsam über den Regen beklagen, das verbindet sofort. Stell danach eine offene Frage, zum Beispiel: „Was machst du denn am Wochenende?“ Wenn das Gespräch stockt, geh einfach zu einem anderen Thema über.\n\nGehalt, Religion und Politik solltest du bei Fremden lieber nicht ansprechen. Auch die Frage, ob jemand verheiratet ist, gilt hier nicht als angemessen.\n\nUnd noch etwas: Viele Leute sagen sehr direkt, was sie denken. Das ist selten böse gemeint, also nimm es mit Gelassenheit.\n\nProbier es ruhig gleich am ersten Tag aus. Du schaffst das schon!\n\nLiebe Grüße\nMeena"
+      "model": "Liebe Kavya,\n\ndu fragst, wie man hier mit Fremden ins Gespräch kommt. Am Anfang hatte ich große Vorbehalte gegen Small Talk und stand auf Partys nur stumm in der Küche. Inzwischen kenne ich ein paar Tricks.\n\nFang mit etwas an, das ihr beide gerade erlebt: dem Wetter, dem Essen oder dem verspäteten Bus. Man darf sich hier sogar gemeinsam über den Regen beklagen, das verbindet sofort. Stell danach eine offene Frage, zum Beispiel: „Was machst du denn am Wochenende?“ Hör dann wirklich zu, denn wer nur von sich erzählt, vernachlässigt sein Gegenüber. Wenn das Gespräch stockt, geh einfach zu einem anderen Thema über.\n\nGehalt, Religion und Politik solltest du bei Fremden lieber nicht ansprechen. Auch die Frage, ob jemand verheiratet ist, gilt hier nicht als angemessen.\n\nUnd noch etwas: Viele Leute sagen sehr direkt, was sie denken. Das ist selten böse gemeint, also nimm es mit Gelassenheit.\n\nProbier es ruhig gleich am ersten Tag aus. Du schaffst das schon!\n\nLiebe Grüße\nMeena"
     },
     {
       "id": "s15",
@@ -293,11 +491,12 @@
       "minutes": 5,
       "text": "Small Talk lernt man nur draußen. Nimm dir für diese Woche drei ganz kurze Gespräche vor: eines in der Bäckerei oder an der Kasse, eines an der Haltestelle und eines im Treppenhaus oder in der Mensa. Zwei Sätze genügen.",
       "points": [
-        "Beginne jedes Mal mit der gemeinsamen Situation: „Das ist ja voll heute!“ oder „Das riecht ja gut hier.“",
+        "Beginne jedes Mal mit der gemeinsamen Situation („Das ist ja voll heute!“, „Das riecht ja gut hier.“) oder mit einem kleinen Anliegen: Bitte zum Beispiel um eine Auskunft.",
         "Bau in jedes Gespräch mindestens eine Modalpartikel ein und achte darauf, dass du sie nicht betonst.",
         "Hör einen Tag lang bewusst hin, im Bus oder in der Mensa: Welche Partikeln hörst du am häufigsten? Notiere abends drei Sätze, die du aufgeschnappt hast.",
         "Beende eines der Gespräche bewusst freundlich: „Schönen Tag noch!“ oder „Dann bis zum nächsten Mal!“"
-      ]
+      ],
+      "uses": ["ws-n-002", "vp-007"]
     }
   ]
 }

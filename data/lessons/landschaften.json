@@ -5,7 +5,7 @@
   "description": "Jonas plant seine erste Indienreise und will vom Himalaya bis zu den Backwaters alles sehen. Meena und Anjali streichen die Route zusammen und streiten, ob Tamil Nadu oder Kerala schöner ist.",
   "color": "sky",
   "grammar": "Komparativ, Superlativ und lokale Präpositionen",
-  "minutes": 125,
+  "minutes": 164,
   "goals": [
     "Ich kann Landschaften beschreiben und sagen, wo genau etwas liegt.",
     "Ich kann Orte und Regionen mit Komparativ und Superlativ vergleichen.",
@@ -17,9 +17,10 @@
       "id": "s1",
       "type": "story",
       "title": "Sieben Zettel auf der Karte",
-      "minutes": 3,
-      "text": "Ein Samstag im Mai. Auf dem Boden des WG-Flurs liegt eine Indienkarte, so groß, dass Carla auf dem Weg zur Küche über den Golf von Bengalen steigen muss. Jonas kniet irgendwo bei Delhi und klebt bunte Zettel auf.\n\n„Sechs Wochen im Sommer“, sagt er, [[begeistert von|ap-031]] seinem eigenen Plan. „Zuerst der Himalaya, dann die Wüste Thar, die Gangesebene, die Westghats, die Backwaters, die Nilgiri-Berge und zum Schluss die Küste. Als Geograf muss ich das alles gesehen haben.“\n\nMeena und Anjali sehen sich an. „Du [[täuschst dich|c1-vp-029]] in den Entfernungen“, sagt Meena. „Indien [[erstreckt sich|c1-vp-014a]] von Norden nach Süden über mehr als 3000 Kilometer. Das ist weiter als von Leipzig nach Lissabon.“\n\n„Und im Juli regnet es an der Westküste in Strömen“, ergänzt Anjali. „Der Monsun fragt nicht nach deinem Reiseplan.“\n\nJonas [[sträubt sich|c1-vp-050]] noch ein wenig gegen jede Kürzung, aber das Argument mit dem Regen findet er [[einleuchtend|ws-a-008]]. Anjali zieht einen Bleistift hinter dem Ohr hervor und zeichnet eine erste, [[vorläufige|ws-a-024]] Linie von Kochi in die Berge.\n\n„Na gut“, sagt Jonas. „Aber der Himalaya bleibt drin.“",
-      "prompt": "Stell dir die Karte deines Heimatlandes vor: Welche drei Zettel würdest du für einen Gast aufkleben?"
+      "minutes": 4,
+      "text": "Ein Samstag im Mai. Auf dem Boden des WG-Flurs liegt eine Indienkarte, so groß, dass Carla auf dem Weg zur Küche über den Golf von Bengalen steigen muss. Jonas kniet irgendwo bei Delhi und klebt bunte Zettel auf.\n\n„Sechs Wochen im Sommer“, sagt er, [[begeistert von|ap-031]] seinem eigenen Plan. „Zuerst der Himalaya, dann die Wüste Thar, die Gangesebene, die Westghats, die Backwaters, die Nilgiri-Berge und zum Schluss die Küste. Als Geograf muss ich das alles gesehen haben.“\n\nMeena und Anjali sehen sich an. „Sieben Regionen in sechs Wochen, das [[grenzt an|c1-vp-044]] Größenwahn“, sagt Meena. „Du [[täuschst dich|c1-vp-029]] in den Entfernungen. Indien [[erstreckt sich|c1-vp-014a]] von Norden nach Süden über mehr als 3000 Kilometer. Das ist weiter als von Leipzig nach Lissabon.“\n\nJonas misst mit zwei Fingern nach. Erst jetzt begreift er das [[Ausmaß|ws-n-005]] seines Vorhabens.\n\n„Und im Juli regnet es an der Westküste in Strömen“, ergänzt Anjali. „Der Monsun fragt nicht nach deinem Reiseplan.“\n\nJonas [[sträubt sich|c1-vp-050]] noch ein wenig gegen jede Kürzung, aber das Argument mit dem Regen findet er [[einleuchtend|ws-a-008]]. Anjali zieht einen Bleistift hinter dem Ohr hervor und zeichnet eine erste, [[vorläufige|ws-a-024]] Linie von Kochi in die Berge.\n\n„Na gut“, sagt Jonas. „Aber der Himalaya bleibt drin.“",
+      "prompt": "Stell dir die Karte deines Heimatlandes vor: Welche drei Zettel würdest du für einen Gast aufkleben?",
+      "sagmal": "„Einleuchtend“ liest man öfter, als man es hört. Im Gespräch sagt Jonas eher: „Okay, das leuchtet mir ein“ oder einfach „Stimmt, klingt logisch“."
     },
     {
       "id": "s2",
@@ -95,14 +96,27 @@
         { "text": "Der Ganges zählt zu den (lang) {längsten} Flüssen Indiens.", "explanation": "lang bekommt einen Umlaut: längst-. zählen zu + Dativ Plural, nach „den“ lautet die Endung -en." },
         { "text": "Je (hoch) {höher} man in die Nilgiri-Berge fährt, desto (kühl) {kühler} wird die Luft.", "explanation": "je + Komparativ …, desto + Komparativ. Im je-Satz steht das Verb am Ende, nach „desto + Komparativ“ folgt es sofort." },
         { "source": "In Rajasthan regnet es wenig, in Kerala viel.", "text": "In Kerala regnet es deutlich {mehr|stärker} {als} in Rajasthan.", "explanation": "viel – mehr – am meisten. „mehr“ bleibt immer ohne Endung; nach dem Komparativ steht „als“." },
-        { "text": "Jonas möchte im Sommer in {die} Berge fahren; Munnar liegt in {den} Bergen der Westghats.", "explanation": "Wechselpräposition „in“: wohin? + Akkusativ (in die Berge), wo? + Dativ (in den Bergen)." }
-      ]
+        { "text": "Jonas möchte im Sommer in {die} Berge fahren; Munnar liegt in {den} Bergen der Westghats.", "explanation": "Wechselpräposition „in“: wohin? + Akkusativ (in die Berge), wo? + Dativ (in den Bergen)." },
+        { "text": "Je (warm) {wärmer} es wird, desto (schnell) {schneller} gehen die Gletscher des Himalaya zurück.", "explanation": "je + Komparativ …, desto + Komparativ. „warm“ bekommt einen Umlaut: wärmer. Nach „desto schneller“ folgt sofort das Verb: gehen … zurück." }
+      ],
+      "spoken": {
+        "usage": "teilweise",
+        "text": "Komparativ, Superlativ und Ortsangaben wie „in den Bergen“ oder „an der Küste“ gehören zum Alltag; auch „je … desto“ hörst du ständig, oft als „je … umso“. Selten sind dagegen die Präpositionen mit Genitiv: „oberhalb“, „jenseits“ und „inmitten“ kommen im Wetterbericht, in Reiseführern und Vorträgen vor, in der WG-Küche sagt man „über“, „hinter“ und „mitten in“. Im Gespräch wird außerdem lieber mit „viel“ verstärkt als mit „deutlich“ oder „wesentlich“.",
+        "alternatives": [
+          { "written": "Oberhalb der Baumgrenze wachsen nur noch Gräser.", "spoken": "Über der Baumgrenze wächst nur noch Gras." },
+          { "written": "Ladakh liegt jenseits der höchsten Bergketten.", "spoken": "Ladakh liegt hinter den höchsten Bergen." },
+          { "written": "Munnar liegt inmitten grüner Teeplantagen.", "spoken": "Munnar liegt mitten in den Teeplantagen, alles grün da." },
+          { "written": "Je höher man steigt, desto kühler wird es.", "spoken": "Je höher du kommst, umso kühler wird’s." },
+          { "written": "In Kerala fällt deutlich mehr Regen als in Rajasthan.", "spoken": "In Kerala regnet’s viel mehr als in Rajasthan." }
+        ]
+      },
+      "uses": ["c1-vp-049a", "vp-060", "px-079"]
     },
     {
       "id": "s6",
       "type": "aussprache",
       "title": "Wald, Vogel, Vase",
-      "minutes": 6,
+      "minutes": 7,
       "focus": "w, v und f",
       "explanation": "Das deutsche w ist kein englisches „w“: Die Lippen werden nicht rund, sondern die oberen Zähne berühren die Unterlippe, und die Stimme klingt mit. Tamil und Malayalam haben an dieser Stelle nur einen einzigen, weicheren Laut, der zwischen beiden liegt. Deshalb klingt „Wald“ bei vielen Lernenden wie mit englischem „w“ gesprochen. Ein f kommt in beiden Sprachen nur in Lehnwörtern vor.\n\nDer Buchstabe v ist im Deutschen kein eigener Laut. In deutschen Wörtern spricht man ihn wie f (Vogel, viel, vor, Vater), in Fremdwörtern meist wie w (Vase, Vulkan, Variante, Niveau). „Wald“ und „fällt“, „Wein“ und „fein“ unterscheiden sich also nur durch die Stimme.",
       "tip": "Für w: Leg die oberen Schneidezähne locker auf die Unterlippe und summe, bis die Lippe leicht kitzelt: wwww. Für f bleibt alles gleich, nur ohne Stimme: Es strömt bloß Luft. Zur Kontrolle legst du zwei Finger an den Kehlkopf. Bei w spürst du ein Vibrieren, bei f nicht.",
@@ -116,8 +130,11 @@
         { "text": "Im Westen wachsen weite Wälder, im Flachland liegen fruchtbare Felder." },
         { "text": "Vier Vögel fliegen vor dem Wind über den Fluss.", "note": "nur „Wind“ hat ein stimmhaftes w" },
         { "text": "Viele Flüsse fließen von den verschneiten Bergen in die weite Ebene." },
-        { "text": "Wenn warme Winde wehen, wandern weiße Wolken westwärts.", "note": "Zungenbrecher: erst langsam, dann schneller" }
-      ]
+        { "text": "Wenn warme Winde wehen, wandern weiße Wolken westwärts.", "note": "Zungenbrecher: erst langsam, dann schneller" },
+        { "text": "die Vielfalt, vorläufig, die Zuversicht", "note": "dreimal v wie f" },
+        { "text": "widerlegen, gewährleisten, gewissermaßen", "note": "dreimal stimmhaftes w" }
+      ],
+      "uses": ["ws-n-040", "ws-a-024", "ws-n-033", "ws-v-031", "ws-v-017", "ws-k-026"]
     },
     {
       "id": "s7",
@@ -132,29 +149,53 @@
       },
       "transcript": [
         { "speaker": "J", "text": "So, jetzt mal ehrlich: Was muss raus? Ich hänge ja gewissermaßen an jedem einzelnen Zettel." },
-        { "speaker": "A", "text": "Die Wüste, würde ich sagen. Im Sommer ist es in Rajasthan drückend heiß, da hast du nichts davon. Heb dir die Thar lieber für den Winter auf." },
-        { "speaker": "J", "text": "Hm. Schade, aber gut, das leuchtet mir ein. Und der Himalaya? Da regnet es im Juli doch auch, oder?" },
+        { "speaker": "A", "text": "Die Wüste, würde ich sagen. Im Sommer ist es in Rajasthan drückend heiß, und die Hitzewellen nehmen seit Jahren zu. Da hast du nichts davon. Heb dir die Thar lieber für den Winter auf." },
+        { "speaker": "J", "text": "Hm. Schade, aber einleuchtend. Und der Himalaya? Da regnet es im Juli doch auch, oder?" },
         { "speaker": "M", "text": "An den Südhängen schon, und zwar heftig. Aber Ladakh liegt hinter den höchsten Bergketten, da kommt vom Monsun kaum noch etwas an. Du fliegst nach Leh und bist auf einen Schlag auf 3500 Metern." },
         { "speaker": "J", "text": "Auf einen Schlag? Das klingt eher ungesund." },
         { "speaker": "M", "text": "Deshalb ruhst du dich die ersten zwei Tage aus, bevor du irgendwo hochsteigst. Das meine ich ernst." },
         { "speaker": "A", "text": "Und danach kommst du zu uns in den Süden. Du landest in Kochi, fährst hinauf nach Munnar in die Westghats, wo die Teeplantagen bis an den Horizont reichen, und dann hinunter nach Alappuzha aufs Hausboot." },
         { "speaker": "J", "text": "Bei Monsun? Du hast doch selbst gesagt, dass es an der Westküste in Strömen regnet." },
         { "speaker": "A", "text": "Na ja, tut es auch. Aber grüner als im Juli wirst du Kerala nie sehen. Nimm halt einen Schirm mit." },
-        { "speaker": "M", "text": "Oder du fährst einfach über die Berge zu mir nach Tamil Nadu. Wir liegen im Sommer im Regenschatten der Westghats, bei uns fällt der meiste Regen erst ab Oktober. In Madurai scheint dann meistens die Sonne." },
+        { "speaker": "M", "text": "Oder du fährst einfach über die Berge zu mir nach Tamil Nadu. Wir liegen im Sommer im Regenschatten der Westghats, bei uns fällt der meiste Regen erst ab Oktober. In Madurai scheint dann meistens die Sonne, und meine Eltern bringen dich gern unter." },
         { "speaker": "A", "text": "Bei vierzig Grad, das sagt sie natürlich nicht dazu." },
         { "speaker": "M", "text": "Siebenunddreißig. Im Schnitt." },
-        { "speaker": "J", "text": "Also Ladakh, Kerala, Tamil Nadu. Drei Regionen statt sieben. Damit kann ich leben, glaube ich." },
-        { "speaker": "A", "text": "Siehst du, geht doch. Und welche von den beiden im Süden schöner ist, sagst du uns dann hinterher." },
+        { "speaker": "J", "text": "Also vorläufig: Ladakh, Kerala, Tamil Nadu. Drei Regionen statt sieben. Damit kann ich leben, glaube ich." },
+        { "speaker": "A", "text": "Siehst du, geht doch. So findet man einen Kompromiss. Und welche von den beiden im Süden schöner ist, sagst du uns dann hinterher." },
         { "speaker": "J", "text": "Ganz bestimmt nicht. Ich bin doch nicht lebensmüde." }
       ],
       "items": [
-        { "question": "Warum soll Jonas die Wüste Thar von seiner Liste streichen?", "options": ["Weil die Anreise nach Rajasthan zu lange dauert.", "Weil es dort im Sommer drückend heiß ist.", "Weil es dort im Sommer ununterbrochen regnet."], "answer": 1, "explanation": "„Im Sommer ist es in Rajasthan drückend heiß, da hast du nichts davon. Heb dir die Thar lieber für den Winter auf.“" },
+        { "question": "Warum soll Jonas die Wüste Thar von seiner Liste streichen?", "options": ["Weil die Anreise nach Rajasthan zu lange dauert.", "Weil es dort im Sommer drückend heiß ist.", "Weil es dort im Sommer ununterbrochen regnet."], "answer": 1, "explanation": "„Im Sommer ist es in Rajasthan drückend heiß, und die Hitzewellen nehmen seit Jahren zu. Da hast du nichts davon.“" },
         { "question": "Weshalb eignet sich Ladakh auch im Juli als Reiseziel?", "options": ["Weil dort wegen der Höhe das ganze Jahr über Schnee liegt.", "Weil der Monsun dort erst im Oktober beginnt.", "Weil es hinter den höchsten Bergketten liegt und kaum Monsunregen abbekommt."], "answer": 2, "explanation": "„Aber Ladakh liegt hinter den höchsten Bergketten, da kommt vom Monsun kaum noch etwas an.“" },
         { "question": "Meena rät Jonas, in Leh gleich am ersten Tag eine Bergtour zu machen.", "options": ["Richtig", "Falsch"], "answer": 1, "explanation": "„Deshalb ruhst du dich die ersten zwei Tage aus, bevor du irgendwo hochsteigst.“" },
         { "question": "Was spricht nach Anjalis Meinung für Kerala im Juli?", "options": ["Die Landschaft ist dann so grün wie sonst nie.", "Es regnet dort im Juli kaum.", "Die Hausboote sind dann am billigsten."], "answer": 0, "explanation": "„Aber grüner als im Juli wirst du Kerala nie sehen.“ Dass es regnet, gibt sie zu: „Na ja, tut es auch.“" },
         { "question": "Warum ist es in Tamil Nadu im Sommer trockener als in Kerala?", "options": ["Weil Tamil Nadu weiter nördlich liegt.", "Weil es im Regenschatten der Westghats liegt.", "Weil der Monsun Südindien im Sommer gar nicht erreicht."], "answer": 1, "explanation": "„Wir liegen im Sommer im Regenschatten der Westghats, bei uns fällt der meiste Regen erst ab Oktober.“" },
-        { "question": "Am Ende stehen noch drei der ursprünglich sieben Ziele auf dem Plan.", "options": ["Richtig", "Falsch"], "answer": 0, "explanation": "„Also Ladakh, Kerala, Tamil Nadu. Drei Regionen statt sieben.“" }
-      ]
+        { "question": "Am Ende stehen noch drei der ursprünglich sieben Ziele auf dem Plan.", "options": ["Richtig", "Falsch"], "answer": 0, "explanation": "„Also vorläufig: Ladakh, Kerala, Tamil Nadu. Drei Regionen statt sieben.“" }
+      ],
+      "uses": ["ws-k-026", "ws-a-008", "px-071", "ws-a-024", "px-111", "nv-016"],
+      "sagmal": "Achte auf die kleinen Wörter: „Nimm halt einen Schirm mit“, „Na ja, tut es auch“, „Geht doch“. Solche Partikeln und Kurzsätze machen gesprochenes Deutsch aus, in einer formellen Mail haben sie nichts zu suchen."
+    },
+    {
+      "id": "s22",
+      "type": "muendlich",
+      "title": "Wahnsinn, diese Berge!",
+      "minutes": 6,
+      "intro": "Wer von einer Landschaft schwärmt, sagt im Gespräch selten „außerordentlich schön“ oder „in den höheren Lagen“. Begeisterung klingt im gesprochenen Deutsch kurz, mit kleinen Verstärkern und Ausrufen, und Orte zeigt man mit „da oben“ und „da unten“. Hier siehst du, wie Meena, Anjali und Jonas am Küchentisch wirklich reden und was davon nur ins Gespräch oder in den Chat gehört, nicht in die Prüfung.",
+      "tips": [
+        { "tip": "Statt „sehr“: total, echt, richtig", "text": "„Sehr“ ist nie falsch, klingt aber schnell brav, und „außerordentlich“ sagt am Küchentisch niemand. Unter Studierenden hörst du „total“, „echt“ und „richtig“. In der Prüfung und in formellen Mails bleibst du bei „sehr“ oder „besonders“.", "steif": "Ich bin von den Teeplantagen bei Munnar außerordentlich begeistert.", "locker": "Ich bin total begeistert von den Teeplantagen bei Munnar. Die sind echt richtig schön." },
+        { "tip": "Zu viel des Guten: „viel zu“ und „so was von“", "text": "Mit „viel zu“ sagst du, dass eine Grenze überschritten ist. „So was von“ + Adjektiv ist noch stärker und rein mündlich: Es gehört in keinen Aufsatz und in keine formelle Mail.", "steif": "In Rajasthan ist es im Juli entschieden zu heiß für eine Reise.", "locker": "In Rajasthan ist es im Juli viel zu heiß. So was von heiß, das glaubst du nicht." },
+        { "tip": "Erst der Ausruf, dann der Satz", "text": "Im Gespräch kommt das Gefühl zuerst: „Wahnsinn!“, „Der Hammer!“ oder „Unglaublich!“ Danach folgt oft nur ein halber Satz ohne Verb, und aus „habe“ wird „hab“. Geschrieben passt das nur in private Nachrichten.", "steif": "Der Blick vom Hausboot auf die Backwaters hat mich sehr beeindruckt.", "locker": "Wahnsinn, dieser Blick vom Hausboot! So was Schönes hab ich noch nie gesehen." },
+        { "tip": "„als“ oder „wie“? Hör hin, aber bleib bei „als“", "text": "Nach dem Komparativ hörst du in vielen Gegenden „wie“ oder sogar „als wie“: „höher wie“, „besser als wie“. Das ist Umgangssprache und gilt in der Prüfung als Fehler. Sag auch beim Sprechen „als“; locker wird der Vergleich durch „viel“, „noch“ oder „bestimmt“.", "steif": "Kodaikanal liegt wesentlich höher als Munnar.", "locker": "Kodaikanal liegt viel höher als Munnar, bestimmt ein paar hundert Meter." },
+        { "tip": "Orte kurz zeigen: da oben, da unten, bei uns", "text": "Statt langer Ortsangaben reichen im Gespräch kleine Zeigewörter, oft direkt hinter dem Ort: „in den Bergen oben“, „da unten an der Küste“, „bei uns im Süden“. In einem Bericht schreibst du genauer: „in den höheren Lagen“, „im Küstengebiet“.", "steif": "In den höheren Lagen der Westghats ist es deutlich kühler als im Küstengebiet.", "locker": "In den Bergen oben ist es viel kühler als da unten an der Küste." }
+      ],
+      "items": [
+        { "question": "Meena schwärmt in der WG-Küche vom Sonnenaufgang in Kanyakumari. Was klingt natürlicher?", "options": ["Der Sonnenaufgang dort ist außerordentlich eindrucksvoll.", "Der Sonnenaufgang da ist echt der Wahnsinn."], "answer": 1, "explanation": "„Echt“ und „der Wahnsinn“ sind typisch für begeistertes Erzählen unter Freunden. „Außerordentlich eindrucksvoll“ passt in einen Reiseführer." },
+        { "question": "Welcher Satz ist auch in der Prüfung richtig?", "options": ["Kerala ist im Juli grüner wie im Januar.", "Kerala ist im Juli grüner als wie im Januar.", "Kerala ist im Juli grüner als im Januar."], "answer": 2, "explanation": "Nach dem Komparativ steht „als“. „Grüner wie“ und „grüner als wie“ hört man im Alltag, in der Prüfung sind beide Fehler." },
+        { "question": "Jonas schreibt Frau Prof. Albrecht eine Mail über seine Reisepläne. Welcher Satz passt?", "options": ["Die Landschaft dort muss sehr beeindruckend sein.", "Die Landschaft da muss so was von schön sein."], "answer": 0, "explanation": "„So was von“ und „da“ statt „dort“ sind rein mündlich. In einer Mail an die Professorin schreibt Jonas „sehr beeindruckend“." },
+        { "question": "Anjali zeigt mit dem Bleistift auf die Karte. Wie sagt sie es im Gespräch?", "options": ["Im südlichen Bereich befindet sich Kochi, in höherer Lage Munnar.", "Da unten, das ist Kochi, und da oben in den Bergen liegt Munnar."], "answer": 1, "explanation": "Beim Zeigen sagt man „da unten“ und „da oben“. „Befindet sich“ und „in höherer Lage“ stehen in Sachtexten." },
+        { "question": "Was passt in die Lücke? „In der Wüste ist es im Sommer … heiß, da hast du nichts davon.“", "options": ["viel zu", "viel mehr", "zu sehr"], "answer": 0, "explanation": "viel zu + Adjektiv: mehr, als gut ist. „Viel mehr heiß“ und „zu sehr heiß“ gibt es im Deutschen nicht." }
+      ],
+      "uses": ["ap-031"]
     },
     {
       "id": "s8",
@@ -171,15 +212,35 @@
         { "text": "Die Westghats erstrecken sich {über} rund 1600 Kilometer, und zwar die ganze Westküste {entlang}.", "explanation": "sich erstrecken über + Akk. Steht „entlang“ hinter dem Nomen, verlangt es den Akkusativ: die Küste entlang." },
         { "text": "Die Landwirtschaft ist {auf} den Monsun angewiesen, und in der Wüste mangelt es {an} sauberem Trinkwasser.", "explanation": "angewiesen auf + Akk.; es mangelt an + Dat." },
         { "text": "Von Süden aus gesehen liegt Ladakh {jenseits} der höchsten Bergketten des Himalaya.", "choices": ["jenseits", "innerhalb", "anhand", "zufolge"], "explanation": "jenseits + Genitiv = auf der anderen Seite von. „innerhalb“ passt inhaltlich nicht, „anhand“ und „zufolge“ sind keine Ortsangaben." }
-      ]
+      ],
+      "uses": ["c1-vp-044", "c1-vp-014a", "ap-017", "c1-vp-020"]
     },
     {
       "id": "s9",
       "type": "story",
       "title": "Tamil Nadu gegen Kerala",
-      "minutes": 3,
-      "text": "Eine Stunde später kleben nur noch drei Zettel auf der Karte. Die drei haben einen [[Kompromiss gefunden|nv-016]]: erst Ladakh, dann der Süden. Offen ist nur noch, wo Jonas die letzte Woche verbringt.\n\n„In Kerala natürlich“, sagt Anjali. „Wir haben die Backwaters, die Teeberge und die schöneren Strände. Außerdem können dich meine Eltern in Kochi [[unterbringen|px-111]].“\n\n„Die schöneren Strände?“ Meena zieht die Augenbrauen hoch. „Das lässt sich leicht [[widerlegen|ws-v-031]]. In Kanyakumari siehst du die Sonne morgens über dem Meer aufgehen und abends über dem Meer untergehen. Und Kodaikanal liegt höher als euer Munnar.“\n\n„Dafür steht der höchste Berg Südindiens bei uns“, sagt Anjali. „Der Anamudi. 2695 Meter.“\n\nJonas schaut von einer zur anderen. Eine [[Entscheidung für|np-020b]] den einen Bundesstaat wäre eine gegen den anderen, und er wohnt [[gewissermaßen|ws-k-026]] mit beiden unter einem Dach.\n\n„Ich teile die Woche“, sagt er schließlich. „Dreieinhalb Tage Kerala, dreieinhalb Tage Tamil Nadu.“\n\nCarla steigt mit einer Tasse Tee über den Indischen Ozean und schüttelt den Kopf. „Typisch Lehrer“, sagt sie. „Alle bekommen dieselbe Note.“",
+      "minutes": 4,
+      "text": "Eine Stunde später kleben nur noch drei Zettel auf der Karte. Die drei haben einen [[Kompromiss gefunden|nv-016]]: erst Ladakh, dann der Süden. Offen ist nur noch, wo Jonas die letzte Woche verbringt.\n\n„In Kerala natürlich“, sagt Anjali. „Wir haben die Backwaters, die Teeberge und die schöneren Strände. Außerdem können dich meine Eltern in Kochi [[unterbringen|px-111]].“\n\n„Die schöneren Strände?“ Meena zieht die Augenbrauen hoch. „Das [[steht im Widerspruch zu|c1-nv-028]] allem, was ich je gesehen habe, und lässt sich leicht [[widerlegen|ws-v-031]]. In Kanyakumari siehst du die Sonne morgens über dem Meer aufgehen und abends über dem Meer untergehen. Und Kodaikanal liegt höher als euer Munnar.“\n\n„Dafür steht der höchste Berg Südindiens bei uns“, sagt Anjali und [[bekräftigt|ws-v-007]] damit Keralas [[Anspruch auf|np-009]] den ersten Platz. „Der Anamudi. 2695 Meter.“\n\nJonas schaut von einer zur anderen und merkt, dass er [[unter Druck steht|nv-052]]: Eine [[Entscheidung für|np-020b]] den einen Bundesstaat wäre eine gegen den anderen, und er wohnt [[gewissermaßen|ws-k-026]] mit beiden unter einem Dach.\n\n„Ich teile die Woche“, sagt er schließlich. „Dreieinhalb Tage Kerala, dreieinhalb Tage Tamil Nadu.“\n\nCarla steigt mit einer Tasse Tee über den Indischen Ozean und schüttelt den Kopf. „Typisch Lehrer“, sagt sie. „Alle bekommen dieselbe Note.“",
       "prompt": "Welche zwei Regionen deiner Heimat „streiten“ darum, welche schöner ist? Nenne für jede ein Argument mit Komparativ."
+    },
+    {
+      "id": "s17",
+      "type": "wortschatz",
+      "title": "Wer ärgert sich worüber?",
+      "minutes": 6,
+      "lead": "Zehn Sätze aus der WG, zehn feste Verbindungen mit Präposition. Ergänze, was fehlt.",
+      "items": [
+        { "text": "Der Bleistift hinter Anjalis Ohr dient {zum} Zeichnen der Route.", "choices": ["zum", "beim", "am"], "card": "c1-vp-010a", "explanation": "dienen zu + Dat.: für einen Zweck da sein. zu + dem = zum." },
+        { "text": "Dem Streit um die schöneren Strände {gegenüber} ist Carla völlig gleichgültig.", "choices": ["gegenüber", "entgegen", "zufolge"], "card": "c1-ap-014", "explanation": "gleichgültig gegenüber + Dat.: Es interessiert sie nicht. „gegenüber“ kann vor oder hinter dem Nomen stehen." },
+        { "text": "In der Wüste Thar herrscht ein ständiger Mangel {an} Wasser.", "card": "c1-np-012", "explanation": "der Mangel an + Dat.: Es gibt zu wenig davon. Dieselbe Präposition wie beim Verb: es mangelt an Wasser." },
+        { "text": "Als Gast hat Jonas in Madurai {Anspruch} auf das beste Zimmer, findet Meenas Mutter.", "choices": ["Anspruch", "Antrag", "Angebot"], "card": "np-009", "explanation": "Anspruch haben auf + Akk.: das Recht, etwas zu bekommen. Einen Antrag stellt man, ein Angebot bekommt man." },
+        { "text": "Jonas wartet noch auf Meenas Rückmeldung {zu} seiner neuen Route.", "choices": ["zu", "an", "über"], "card": "np-035", "explanation": "die Rückmeldung zu + Dat.: Man sagt, wie man etwas findet. „über“ würde hier den Akkusativ verlangen." },
+        { "text": "Carla war {aufgebracht} über die Karte, die tagelang den Flur blockierte.", "choices": ["aufgebracht", "aufgeschlossen", "angewiesen"], "card": "c1-ap-029", "explanation": "aufgebracht über + Akk. = sehr wütend. „aufgeschlossen“ (offen für Neues) und „angewiesen“ (auf + Akk.) passen weder inhaltlich noch zur Präposition." },
+        { "text": "Anjalis Packliste ist ein wichtiger Beitrag {zur} Reiseplanung.", "choices": ["zur", "an der", "auf die"], "card": "c1-np-025", "explanation": "der Beitrag zu + Dat.: etwas, das hilft, damit eine Sache gelingt. zu + der = zur." },
+        { "text": "Jonas hat sich {in} den Entfernungen gründlich getäuscht.", "choices": ["in", "an", "auf"], "card": "c1-vp-029", "explanation": "sich täuschen in + Dat.: etwas oder jemanden falsch einschätzen." },
+        { "text": "Anfangs sträubte sich Jonas {gegen} jede Kürzung der Route.", "card": "c1-vp-050", "explanation": "sich sträuben gegen + Akk.: etwas nicht wollen und sich dagegen wehren." },
+        { "text": "Der Monsun wirkt sich stark {auf} die beste Reisezeit aus.", "card": "vp-051", "explanation": "sich auswirken auf + Akk.: eine Folge für etwas haben." }
+      ]
     },
     {
       "id": "s10",
@@ -187,7 +248,7 @@
       "title": "Mit der Zahnradbahn in die Blauen Berge",
       "minutes": 8,
       "lead": "Meena schickt Jonas einen kurzen Text über die Nilgiri-Bergbahn, damit er weiß, was er in Tamil Nadu auf keinen Fall verpassen darf. Wähle für jede Lücke das passende Wort.",
-      "text": "Wer von der heißen Ebene Tamil Nadus in die Nilgiri-Berge möchte, kann den Bus nehmen. Viel schöner ist {1} die Fahrt mit der Nilgiri-Bergbahn, die seit 2005 {2} Welterbe der UNESCO zählt. Die Strecke wurde 1908 fertiggestellt und {3} sich über 46 Kilometer von Mettupalayam bis nach Udhagamandalam, das meist kurz Ooty {4} wird. Auf dem steilsten Abschnitt ist der Zug {5} eine Zahnstange angewiesen, {6} er die Steigung nicht bewältigen könnte.\n\nFür die Fahrt bergauf braucht er fast fünf Stunden, {7} er bergab deutlich schneller ist. {8} höher der Zug klettert, desto kühler wird die Luft, und an die Stelle von Palmen treten Teeplantagen und Eukalyptuswälder.\n\nDie Bahn ist so beliebt, dass die Plätze oft schon Wochen {9} Voraus ausgebucht sind. Wer keine Fahrkarte mehr bekommt, sollte sich {10} nicht allzu sehr ärgern: Auch die Straße bietet großartige Ausblicke.",
+      "text": "Wer von der heißen Ebene Tamil Nadus in die Nilgiri-Berge möchte, kann den Bus nehmen. Viel schöner ist {1} die Fahrt mit der Nilgiri-Bergbahn, die seit 2005 {2} Welterbe der UNESCO zählt. Die Strecke wurde 1908 fertiggestellt und {3} sich über 46 Kilometer von Mettupalayam bis nach Udhagamandalam, das meist kurz Ooty {4} wird. Auf dem steilsten Abschnitt ist der Zug {5} eine Zahnstange angewiesen, {6} er die Steigung nicht bewältigen könnte. Sie gewährleistet außerdem, dass er bergab sicher bremsen kann.\n\nFür die Fahrt bergauf braucht er fast fünf Stunden, {7} er bergab deutlich schneller ist. {8} höher der Zug klettert, desto kühler wird die Luft, und an die Stelle von Palmen treten Teeplantagen und Eukalyptuswälder.\n\nDie Bahn ist so beliebt, dass die Plätze oft schon Wochen {9} Voraus ausgebucht sind. Wer keine Fahrkarte mehr bekommt, sollte sich {10} nicht allzu sehr ärgern: Auch die Straße bietet großartige Ausblicke.",
       "gaps": [
         { "options": ["jedoch", "sondern", "obwohl", "trotz"], "answer": 0, "explanation": "„jedoch“ ist ein Adverb und kann im Mittelfeld stehen. „sondern“ braucht eine Verneinung davor, „obwohl“ leitet einen Nebensatz ein, „trotz“ ist eine Präposition." },
         { "options": ["im", "zum", "am", "beim"], "answer": 1, "explanation": "zählen zu + Dativ: zum Welterbe zählen." },
@@ -199,6 +260,31 @@
         { "options": ["Umso", "Desto", "So", "Je"], "answer": 3, "explanation": "je + Komparativ …, desto + Komparativ. Der Nebensatz beginnt immer mit „je“." },
         { "options": ["im", "in", "zum", "vor"], "answer": 0, "explanation": "Feste Verbindung: im Voraus (= vorher)." },
         { "options": ["daran", "darüber", "darauf", "dafür"], "answer": 1, "explanation": "sich ärgern über + Akk., hier als da-Wort: darüber." }
+      ],
+      "uses": ["vp-060", "c1-vp-014a", "ap-017", "ws-v-017"],
+      "sagmal": "„Jedoch“ und „im Voraus“ sind Schreibwörter. Am Telefon würde Meena sagen: „Viel schöner ist aber die Bahn“ und „Die Plätze sind oft schon Wochen vorher weg“."
+    },
+    {
+      "id": "s20",
+      "type": "spiel",
+      "game": "blitz",
+      "title": "Präpositionen im Sekundentakt",
+      "minutes": 3,
+      "lead": "Kurz durchatmen nach den Sprachbausteinen: nicht lange nachdenken, einfach tippen.",
+      "prompt": "Welche Präposition passt?",
+      "items": [
+        { "text": "der Anspruch … eine Erstattung", "options": ["auf", "an", "für"], "answer": 0, "card": "np-009" },
+        { "text": "die Rückmeldung … dem Entwurf", "options": ["auf", "zu", "an"], "answer": 1, "card": "np-035" },
+        { "text": "Das dient … Orientierung.", "options": ["an der", "auf die", "zur"], "answer": 2, "card": "c1-vp-010a" },
+        { "text": "gleichgültig … dem Wetter", "options": ["gegenüber", "gegen", "für"], "answer": 0, "card": "c1-ap-014" },
+        { "text": "aufgebracht … die Verspätung", "options": ["auf", "mit", "über"], "answer": 2, "card": "c1-ap-029" },
+        { "text": "der Mangel … Trinkwasser", "options": ["von", "an", "für"], "answer": 1, "card": "c1-np-012" },
+        { "text": "ein Beitrag … Klimaschutz", "options": ["zum", "am", "auf den"], "answer": 0, "card": "c1-np-025" },
+        { "text": "sich … einem Menschen täuschen", "options": ["an", "mit", "in"], "answer": 2, "card": "c1-vp-029" },
+        { "text": "sich … eine Änderung sträuben", "options": ["vor", "gegen", "über"], "answer": 1, "card": "c1-vp-050" },
+        { "text": "etwas … den Monsun zurückführen", "options": ["auf", "an", "über"], "answer": 0, "card": "c1-vp-035" },
+        { "text": "sich … die Ernte auswirken", "options": ["an", "für", "auf"], "answer": 2, "card": "vp-051" },
+        { "text": "anfällig … Erkältungen", "options": ["auf", "für", "an"], "answer": 1, "card": "c1-ap-001" }
       ]
     },
     {
@@ -206,25 +292,50 @@
       "type": "alltag",
       "title": "Vergleichen im Vorbeigehen",
       "minutes": 4,
-      "text": "Vergleiche lassen sich überall üben, auch ohne Himalaya. Nimm dir für deinen nächsten Weg zur Uni, zur Arbeit oder zum Supermarkt drei kleine Aufgaben vor und sprich die Sätze leise mit.",
+      "text": "Vergleiche lassen sich überall üben, auch ohne Himalaya. Nimm dir für deinen nächsten Weg zur Uni, zur Arbeit oder zum Supermarkt vier kleine Aufgaben vor und sprich die Sätze leise mit.",
       "points": [
         "Vergleiche zwei Dinge, die du siehst: „Die Linde ist höher als das Haus daneben.“ „Die Straßenbahn ist heute genauso voll wie gestern.“",
         "Such einen Superlativ in deiner Umgebung: das höchste Gebäude, die lauteste Kreuzung, der kürzeste Weg, die beste Bäckerei.",
-        "Beschreib genau, wo etwas liegt, und zwar mit mindestens zwei verschiedenen Präpositionen: „Der Kiosk steht zwischen der Haltestelle und dem Park, gegenüber der Apotheke.“"
-      ]
+        "Beschreib genau, wo etwas liegt, und zwar mit mindestens zwei verschiedenen Präpositionen: „Der Kiosk steht zwischen der Haltestelle und dem Park, gegenüber der Apotheke.“",
+        "Fehlt dir unterwegs ein Wort? Dann umschreib es, statt zu verstummen: „der Baum mit den herzförmigen Blättern“ für die Linde."
+      ],
+      "uses": ["px-095"]
     },
     {
       "id": "s12",
       "type": "satzbau",
       "title": "Sätze wie Landkarten",
-      "minutes": 5,
+      "minutes": 6,
       "lead": "Bau die Sätze zusammen. Achte darauf, wo das Verb steht und wo der Vergleich hingehört.",
       "items": [
         { "parts": ["Der Kangchendzönga", "ist", "mit 8586 Metern", "der höchste Berg", "Indiens."], "explanation": "Das Verb steht an Position 2. Das Genitivattribut „Indiens“ folgt direkt auf sein Nomen." },
         { "parts": ["Je höher", "man", "in die Berge", "steigt,", "desto dünner", "wird", "die Luft."], "explanation": "Im je-Satz steht das Verb am Ende. Nach „desto + Komparativ“ folgt sofort das Verb, dann das Subjekt." },
         { "parts": ["An der Westküste", "regnet", "es", "viel stärker", "als im Landesinneren."], "explanation": "Steht die Ortsangabe auf Position 1, folgt „es“ nach dem Verb. Der Vergleich mit „als“ steht am Satzende." },
         { "parts": ["Die Backwaters", "liegen", "zwischen den Westghats", "und", "dem Arabischen Meer."], "explanation": "liegen (wo?) + zwischen + Dativ: zwischen den Westghats und dem Arabischen Meer." },
-        { "parts": ["Anjali", "legt", "den Bleistift", "auf die Karte,", "die", "auf dem Boden", "liegt."], "explanation": "legen (wohin?) + Akkusativ: auf die Karte. liegen (wo?) + Dativ: auf dem Boden. Im Relativsatz steht das Verb am Ende." }
+        { "parts": ["Anjali", "legt", "den Bleistift", "auf die Karte,", "die", "auf dem Boden", "liegt."], "explanation": "legen (wohin?) + Akkusativ: auf die Karte. liegen (wo?) + Dativ: auf dem Boden. Im Relativsatz steht das Verb am Ende." },
+        { "parts": ["Kaum eine Region Indiens", "weist", "so viele seltene Arten", "auf wie", "die Westghats."], "explanation": "aufweisen ist trennbar: „weist“ steht an Position 2, „auf“ am Satzende. Der Vergleich mit „wie“ folgt erst danach." },
+        { "parts": ["Weil", "die Route", "zu lang ist,", "zerlegt", "Meena sie", "in drei kürzere Etappen."], "explanation": "Steht der Nebensatz vorn, beginnt der Hauptsatz mit dem Verb. zerlegen ist untrennbar; zerlegen in + Akkusativ." },
+        { "parts": ["Beim Wenden", "fährt", "der Lieferwagen", "Carlas Fahrrad", "um."], "explanation": "umfahren (gegen etwas fahren, sodass es umfällt) ist trennbar und auf „um“ betont: Die Vorsilbe steht am Satzende." }
+      ],
+      "uses": ["px-048", "px-029", "px-083"]
+    },
+    {
+      "id": "s18",
+      "type": "wortschatz",
+      "title": "Welches Verb gehört dazu?",
+      "minutes": 6,
+      "lead": "In festen Verbindungen aus Nomen und Verb kann man kein Wort frei austauschen. Ergänze das Verb oder das Nomen, das fehlt.",
+      "items": [
+        { "text": "Jonas hat online eine Bestellung {aufgegeben}: zwei Reiseführer und ein Moskitonetz.", "choices": ["aufgegeben", "ausgegeben", "angegeben"], "card": "nv-066", "explanation": "eine Bestellung aufgeben = etwas bestellen. Geld gibt man aus, eine Adresse gibt man an." },
+        { "text": "Der Plan, alles in sechs Wochen zu sehen, steht im {Widerspruch} zu den Entfernungen auf der Karte.", "choices": ["Widerspruch", "Widerstand", "Widerwillen"], "card": "c1-nv-028", "explanation": "im Widerspruch stehen zu + Dat.: Zwei Dinge passen nicht zusammen." },
+        { "text": "Kurz vor der Abgabe ihres Entwurfs {steht} Anjali unter großem Druck.", "choices": ["steht", "liegt", "geht"], "card": "nv-052", "explanation": "unter Druck stehen: viel Stress haben, weil etwas schnell fertig werden muss." },
+        { "text": "Oma Gerda hat die Reisepläne ihres Enkels zur {Kenntnis} genommen.", "choices": ["Kenntnis", "Erkenntnis", "Bekanntschaft"], "card": "nv-025", "explanation": "etwas zur Kenntnis nehmen: etwas erfahren und nun wissen, ohne es groß zu kommentieren." },
+        { "text": "Im Sommersemester hat Meena einen Statistikkurs {belegt}.", "choices": ["belegt", "besetzt", "belagert"], "card": "nv-038", "explanation": "einen Kurs belegen: sich anmelden und teilnehmen. Besetzt ist ein Platz, belagert wird eine Stadt." },
+        { "text": "Den Warnungen vor der Höhenkrankheit sollte Jonas mehr Beachtung {schenken}.", "choices": ["schenken", "geben", "nehmen"], "card": "c1-nv-010", "explanation": "einer Sache (Dat.) Beachtung schenken = etwas beachten." },
+        { "text": "Jonas hat im Internet Nachforschungen {angestellt}, wann der Monsun Kerala erreicht.", "choices": ["angestellt", "aufgestellt", "eingestellt"], "card": "c1-nv-044", "explanation": "Nachforschungen anstellen = nachforschen. Aufstellen kann man eine Regel, einstellen ein Gerät." },
+        { "text": "Im Zug nach Pirna ist Meena mit einer älteren Dame ins Gespräch {gekommen}.", "choices": ["gekommen", "gegangen", "gefallen"], "card": "c1-nv-060", "explanation": "mit jemandem ins Gespräch kommen: anfangen, miteinander zu reden." },
+        { "text": "Jonas will die Reiseplanung noch vor den Prüfungen zu Ende {bringen|führen}.", "card": "c1-nv-076", "explanation": "etwas zu Ende bringen oder führen = etwas ganz fertig machen. Beide Verben sind richtig, „führen“ klingt förmlicher." },
+        { "text": "Nach einer Stunde hatten die drei einen Kompromiss {gefunden}.", "choices": ["gefunden", "gefasst", "gezogen"], "card": "nv-016", "explanation": "einen Kompromiss finden oder schließen. Einen Entschluss fasst man, einen Schluss zieht man." }
       ]
     },
     {
@@ -259,7 +370,54 @@
         "Die Westghats erstrecken sich über viele hundert Kilometer entlang der Westküste.",
         "Je höher man steigt, desto kühler und dünner wird die Luft.",
         "Zwischen den Bergen und dem Meer liegt ein weit verzweigtes Netz aus Flüssen und Kanälen."
+      ],
+      "uses": ["c1-vp-014a"]
+    },
+    {
+      "id": "s23",
+      "type": "story",
+      "title": "Zehn Sätze in jeder Sprache",
+      "minutes": 4,
+      "text": "Am Sonntagabend liegt die Karte noch immer im Flur, und Carla ist inzwischen [[aufgebracht über|c1-ap-029]] das Hindernis vor ihrer Zimmertür. Jonas merkt nichts davon. Er hat den ganzen Tag [[Nachforschungen angestellt|c1-nv-044]] und weiß jetzt, dass die dünne Luft in Leh Kopfschmerzen [[hervorrufen|px-075]] kann. Bisher hatte er der Höhe kaum [[Beachtung geschenkt|c1-nv-010]].\n\n„Ich habe eben eine [[Bestellung aufgegeben|nv-066]]“, verkündet er. „Zwei Reiseführer und ein Moskitonetz. Und im Juni will ich noch [[einen Sprachkurs belegen|nv-038]]. Ich möchte unterwegs schließlich mit den Leuten [[ins Gespräch kommen|c1-nv-060]].“\n\n„Tamil“, sagt Meena.\n\n„Malayalam“, sagt Anjali im selben Moment.\n\nJonas seufzt. „Dann lerne ich eben in jeder Sprache zehn Sätze.“\n\nSeiner Oma in Pirna hat er die Route schon am Telefon erklärt. Oma Gerda hat alles [[zur Kenntnis genommen|nv-025]] und nur gefragt, ob es in Indien auch Kartoffeln gibt.\n\nZu dritt haben sie an diesem Wochenende einen Plan [[erarbeitet|px-013]], der [[vorläufig|ws-a-024]] bleibt, bis die Flüge gebucht sind. Jonas schickt ihn trotzdem schon herum und bittet um [[Rückmeldung zur|np-035]] Route. Bis Ende Mai will er die Planung [[zu Ende bringen|c1-nv-076]]. Voller [[Zuversicht|ws-n-033]] rollt er die Karte zusammen.\n\n„Na endlich“, sagt Carla und geht trockenen Fußes in die Küche. „Dein erster [[Beitrag zum|c1-np-025]] WG-Frieden seit Tagen.“",
+      "prompt": "Welche zehn Sätze sollte ein Gast in deiner Muttersprache unbedingt können? Nenne drei davon und erkläre auf Deutsch, wann man sie braucht."
+    },
+    {
+      "id": "s19",
+      "type": "wortschatz",
+      "title": "Zerlegt, umgefahren, umschrieben",
+      "minutes": 6,
+      "lead": "Jetzt geht es um einzelne Wörter: Verben mit Vorsilbe und Wörter, die du vor allem aus Texten kennst.",
+      "items": [
+        { "text": "In drei Sitzungen hat die Seminargruppe ein ganz neues Konzept für die Exkursion {erarbeitet}.", "choices": ["erarbeitet", "erwartet", "verarbeitet"], "card": "px-013", "explanation": "erarbeiten (untrennbar): durch gründliche Arbeit etwas Neues entwickeln. Verarbeiten kann man Rohstoffe oder Erlebnisse." },
+        { "text": "Für den Umzug hat Carla ihr Regal in alle Einzelteile {zerlegt}.", "choices": ["zerlegt", "verlegt", "belegt"], "card": "px-029", "explanation": "zerlegen (untrennbar): auseinandernehmen. Verlegen heißt an einen anderen Ort oder Termin bringen." },
+        { "text": "Jonas’ Ankündigung, sieben Regionen zu bereisen, rief bei Meena nur Kopfschütteln {hervor}.", "card": "px-075", "explanation": "hervorrufen (trennbar): eine Reaktion verursachen. Im Hauptsatz steht die Vorsilbe am Ende: rief … hervor." },
+        { "text": "Auf dem Hof hat ein Lieferwagen beim Wenden Carlas Fahrrad {umgefahren}; jetzt ist das Vorderrad verbogen.", "choices": ["umgefahren", "umfahren", "umgefahrt"], "card": "px-083", "explanation": "umfahren, trennbar und auf „um“ betont: gegen etwas fahren, sodass es umfällt; Partizip „umgefahren“. Das untrennbare „hat umfahren“ bedeutet: außen herum gefahren." },
+        { "text": "Jonas fiel das Wort „Zahnradbahn“ nicht ein, also hat er es {umschrieben}: „ein Zug, der sich an einer Zahnstange den Berg hochzieht“.", "choices": ["umschrieben", "umgeschrieben", "umgeschreibt"], "card": "px-095", "explanation": "umschreiben, untrennbar und auf dem Stamm betont: mit anderen Worten sagen; Partizip ohne ge-. „umgeschrieben“ hieße: neu geschrieben." },
+        { "text": "Trotz der vielen Streichungen blickt Jonas voller {Zuversicht} auf seine Reise.", "choices": ["Zuversicht", "Zurückhaltung", "Zumutung"], "card": "ws-n-033", "explanation": "die Zuversicht = das feste Vertrauen, dass etwas gut wird." },
+        { "text": "„Der Himalaya bleibt drin“, {bekräftigte} Jonas seinen Wunsch noch einmal.", "choices": ["bekräftigte", "bekämpfte", "bezweifelte"], "card": "ws-v-007", "explanation": "bekräftigen = etwas nachdrücklich bestätigen oder wiederholen." },
+        { "text": "Eine gute Auslandskrankenversicherung {gewährleistet}, dass Jonas im Notfall schnell behandelt wird.", "choices": ["gewährleistet", "gewährt", "gewöhnt"], "card": "ws-v-017", "explanation": "gewährleisten = sicherstellen, garantieren. „gewähren“ heißt erlauben oder geben (einen Rabatt gewähren)." },
+        { "text": "Tamil Nadu liegt im Regenschatten der Westghats; {somit} fällt dort im Sommer weniger Regen als in Kerala.", "choices": ["somit", "dennoch", "andernfalls"], "card": "ws-k-015", "explanation": "somit = also, folglich: Es nennt die Folge. „dennoch“ würde einen Gegensatz ausdrücken, „andernfalls“ eine Bedingung." },
+        { "text": "Mit einem Foto vom Strand in Kanyakumari wollte Meena Anjalis Behauptung {widerlegen}.", "choices": ["widerlegen", "widerrufen", "widerstehen"], "card": "ws-v-031", "explanation": "widerlegen = beweisen, dass etwas falsch ist. Widerrufen kann man nur die eigene Aussage, widerstehen kann man einer Versuchung." }
       ]
+    },
+    {
+      "id": "s21",
+      "type": "spiel",
+      "game": "memory",
+      "title": "Was gehört zusammen?",
+      "minutes": 4,
+      "lead": "Eine Runde zum Luftholen vor der E-Mail: Finde zu jedem Ausdruck das Verb, das ihn vollständig macht.",
+      "pairs": [
+        ["etwas zur Kenntnis", "nehmen"],
+        ["einen Kurs", "belegen"],
+        ["unter Druck", "stehen"],
+        ["einer Sache Beachtung", "schenken"],
+        ["Nachforschungen", "anstellen"],
+        ["mit jemandem ins Gespräch", "kommen"],
+        ["etwas zu Ende", "führen"],
+        ["Maßnahmen", "ergreifen"]
+      ],
+      "uses": ["nv-025", "nv-038", "nv-052", "c1-nv-010", "c1-nv-044", "c1-nv-060", "c1-nv-076", "nv-032"]
     },
     {
       "id": "s15",
@@ -275,7 +433,8 @@
       ],
       "cards": ["np-020b", "c1-vp-049a", "ws-n-040", "ap-031", "vp-014"],
       "words": 120,
-      "model": "Liebe Carla,\n\nwie schön, dass du nächstes Jahr selbst nach Indien fahren willst! Bei nur zwei Wochen rate ich dir zu einer Entscheidung für den Süden, denn die Wege sind dort kürzer als im Norden.\n\nAm meisten empfehle ich dir Tamil Nadu. Die Nilgiri-Berge gelten als eine der schönsten Gegenden des Landes: Oben ist es viel kühler als in der Ebene, und die Teeplantagen reichen bis an den Horizont. Von dort bist du in wenigen Stunden in Madurai, und in Kanyakumari, am südlichsten Punkt des Festlands, siehst du die Sonne über dem Meer auf- und untergehen. Von dieser Vielfalt auf engem Raum war bisher jeder Gast begeistert.\n\nDie beste Reisezeit hängt vom Monsun ab. Bei uns regnet es zwischen Oktober und Dezember am stärksten; am angenehmsten ist es im Januar und Februar. Nimm für die Berge unbedingt eine Jacke mit!\n\nSag Bescheid, wenn du Hilfe bei der Planung brauchst.\n\nLiebe Grüße\nMeena"
+      "model": "Liebe Carla,\n\nwie schön, dass du nächstes Jahr selbst nach Indien fahren willst! Bei nur zwei Wochen rate ich dir zu einer Entscheidung für den Süden, denn die Wege sind dort kürzer als im Norden.\n\nAm meisten empfehle ich dir Tamil Nadu. Die Nilgiri-Berge gelten als eine der schönsten Gegenden des Landes: Oben ist es viel kühler als in der Ebene, und die Teeplantagen reichen bis an den Horizont. Von dort bist du in wenigen Stunden in Madurai, und in Kanyakumari, am südlichsten Punkt des Festlands, siehst du die Sonne über dem Meer auf- und untergehen. Von dieser Vielfalt auf engem Raum war bisher jeder Gast begeistert.\n\nDie beste Reisezeit hängt vom Monsun ab. Bei uns regnet es zwischen Oktober und Dezember am stärksten; am angenehmsten ist es im Januar und Februar. Nimm für die Berge unbedingt eine Jacke mit!\n\nSag Bescheid, wenn du Hilfe bei der Planung brauchst.\n\nLiebe Grüße\nMeena",
+      "sagmal": "„Sag Bescheid“ ist genau richtig für eine Mail an Carla. Am Telefon wäre es noch kürzer: „Meld dich einfach, wenn du Hilfe brauchst.“ An eine Behörde schreibst du dagegen: „Bitte geben Sie mir Bescheid.“"
     },
     {
       "id": "s16",

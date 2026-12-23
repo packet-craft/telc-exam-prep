@@ -267,6 +267,7 @@
         el("div", { class: "answer", lang: "de" }, card.back),
         card.example && el("p", { class: "example", lang: "de" }, card.example),
         card.note && el("p", { class: "note", lang: "de" }, card.note),
+        Decks.spokenInfo(card),
         "speechSynthesis" in window && el("button", { class: "speak", type: "button",
           onclick: function () { speak(card.example || card.back); } }, App.icon("sound"), "Anhören")));
 

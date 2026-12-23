@@ -5,7 +5,7 @@
   "description": "Sprachtandem am Küchentisch: Jonas lernt Tamil von Meena, Anjali mischt sich mit Malayalam ein, und alle drei entdecken, dass der deutsche Nebensatz fast südindisch gebaut ist.",
   "color": "lavender",
   "grammar": "Wortstellung im Satz",
-  "minutes": 126,
+  "minutes": 158,
   "goals": [
     "Ich kann Unterschiede und Ähnlichkeiten zwischen meiner Muttersprache und dem Deutschen beschreiben.",
     "Ich kann das Verb im Haupt- und im Nebensatz an die richtige Stelle setzen und das Mittelfeld ordnen.",
@@ -17,9 +17,10 @@
       "id": "s1",
       "type": "story",
       "title": "Donnerstags um sieben",
-      "minutes": 3,
-      "text": "Mitte Dezember. Am Küchenfenster klebt ein Papierstern, und auf dem Tisch liegen Jonas’ Vokabelheft, drei Mandarinen und ein Rest Stollen von Oma Gerda. Meena und Jonas haben [[einen festen Termin vereinbart|nv-029]]: Donnerstags um sieben ist Sprachtandem. Eine halbe Stunde Tamil, eine halbe Stunde Deutsch.\n\nJonas ist [[aufgeschlossen gegenüber|c1-ap-002]] allem, was mit Sprachen zu tun hat, und [[vertieft sich|c1-vp-032]] sofort in sein Heft. „Naan Tamil padikkiren“, liest er langsam vor. „Ich Tamil lerne. Das Verb kommt also wirklich ganz am Ende?“\n\n„Immer“, sagt Meena. „Daran führt kein Weg vorbei.“\n\n„Bei uns auch“, ruft Anjali von der Fensterbank herüber, ohne von ihrem Skizzenblock aufzusehen. „Nur dass wir im Malayalam keine Personalendung brauchen. Viel praktischer.“\n\n„Du bist heute gar nicht dran“, sagt Meena.\n\n„Ich [[leiste nur einen Beitrag|nv-009]] zur Völkerverständigung.“\n\nJonas schreibt beide Sätze untereinander. Die tamilische Schrift mit ihren runden Bögen [[erweist sich|c1-vp-048]] allerdings als erste [[Hürde|ws-n-014]]: Sein „ka“ sieht aus wie eine umgefallene Brezel. Meena verkneift sich das Lachen und macht lieber ein Foto.",
-      "prompt": "Wie heißt „Ich lerne Deutsch“ in deiner Muttersprache? Sag den Satz laut und achte darauf, wo das Verb steht."
+      "minutes": 4,
+      "text": "Mitte Dezember. Am Küchenfenster klebt ein Papierstern, und auf dem Tisch liegen Jonas’ Vokabelheft, drei Mandarinen und ein Rest Stollen von Oma Gerda, gedacht als [[Anreiz für|c1-np-002]] fleißiges Üben. Meena und Jonas haben [[einen festen Termin vereinbart|nv-029]]: Donnerstags um sieben ist Sprachtandem. Eine halbe Stunde Tamil, eine halbe Stunde Deutsch. [[Eine Anzeige|nv-056]] am Schwarzen Brett musste dafür niemand aufgeben, der Tandempartner wohnt ja zwei Türen weiter.\n\nJonas ist [[aufgeschlossen gegenüber|c1-ap-002]] allem, was mit Sprachen zu tun hat, und [[vertieft sich|c1-vp-032]] sofort in sein Heft. „Naan Tamil padikkiren“, liest er langsam vor. „Ich Tamil lerne. Das Verb kommt also wirklich ganz am Ende?“\n\n„Immer“, sagt Meena. „Daran führt kein Weg vorbei.“\n\nAnjali sitzt mit ihrem Skizzenblock auf der Fensterbank und [[nimmt|c1-nv-066]] von den beiden scheinbar keine Notiz. Dann ruft sie doch herüber: „Bei uns auch. Nur dass wir im Malayalam keine Personalendung brauchen. Viel praktischer.“\n\n„Du bist heute gar nicht dran“, sagt Meena.\n\n„Ich [[leiste nur einen Beitrag|nv-009]] zur Völkerverständigung.“\n\nJonas schreibt beide Sätze untereinander. Die tamilische Schrift mit ihren runden Bögen [[erweist sich|c1-vp-048]] [[allerdings|ws-k-001]] als erste [[Hürde|ws-n-014]]: Sein „ka“ sieht aus wie eine umgefallene Brezel. Meena verkneift sich das Lachen und macht lieber ein Foto.",
+      "prompt": "Wie heißt „Ich lerne Deutsch“ in deiner Muttersprache? Sag den Satz laut und achte darauf, wo das Verb steht.",
+      "sagmal": "Einen Termin „vereinbart“ man mit der Arztpraxis oder dem Amt. Unter Freunden heißt es: „Wir haben Donnerstag um sieben ausgemacht“ oder einfach: „Donnerstag um sieben, abgemacht?“"
     },
     {
       "id": "s2",
@@ -88,11 +89,11 @@
       "type": "grammatik",
       "title": "Wortstellung: Wo steht was?",
       "minutes": 15,
-      "explanation": "Im deutschen Satz hat das Verb einen festen Platz. Im Hauptsatz steht das konjugierte Verb an zweiter Stelle, im Nebensatz am Ende. Besteht das Prädikat aus zwei Teilen, bilden sie eine Klammer um den Rest des Satzes: die Satzklammer.\n\nTamil und Malayalam stellen das Verb grundsätzlich ans Satzende. Deshalb fühlt sich der deutsche Nebensatz für dich vermutlich vertraut an. Mehr Aufmerksamkeit brauchen der Hauptsatz und das Mittelfeld, also alles, was zwischen den beiden Verbteilen steht. Dort gilt eine übliche Reihenfolge, von der man nur abweicht, wenn man etwas betonen möchte.",
+      "explanation": "Im deutschen Satz hat das Verb einen festen Platz, und seine Position ist maßgeblich für den ganzen Satzbau. Im Hauptsatz steht das konjugierte Verb an zweiter Stelle, im Nebensatz am Ende. Besteht das Prädikat aus zwei Teilen, bilden sie eine Klammer um den Rest des Satzes: die Satzklammer.\n\nTamil und Malayalam stellen das Verb grundsätzlich ans Satzende. Deshalb fühlt sich der deutsche Nebensatz für dich vermutlich vertraut an. Mehr Aufmerksamkeit brauchen der Hauptsatz und das Mittelfeld, also alles, was zwischen den beiden Verbteilen steht. Dort gilt eine übliche Reihenfolge, von der man nur abweicht, wenn man etwas betonen möchte. Die Tabelle unten verdeutlicht das an einem einzigen Satz.",
       "rules": [
         {
-          "rule": "Hauptsatz: Das konjugierte Verb steht auf Position 2. Davor, im Vorfeld, steht genau ein Satzglied.",
-          "example": "Jonas lernt seit Oktober Tamil. · Seit Oktober lernt Jonas Tamil."
+          "rule": "Hauptsatz: Das konjugierte Verb steht auf Position 2. Davor, im Vorfeld, steht genau ein Satzglied. Diese Regel erstreckt sich auch auf Fragen mit Fragewort.",
+          "example": "Jonas lernt seit Oktober Tamil. · Seit Oktober lernt Jonas Tamil. · Seit wann lernt Jonas Tamil?"
         },
         {
           "rule": "Satzklammer: Der zweite Verbteil (Partizip, Infinitiv, trennbare Vorsilbe) steht am Satzende.",
@@ -162,7 +163,7 @@
           ]
         ]
       },
-      "tip": "Wenn du mit Tamil oder Malayalam aufgewachsen bist: Bilde den Satz im Kopf zuerst als Nebensatz, das ist deine gewohnte Reihenfolge. Hol dann nur das konjugierte Verb nach vorn auf Position 2, alles andere bleibt stehen.",
+      "tip": "Wenn du mit Tamil oder Malayalam aufgewachsen bist: Bilde den Satz im Kopf zuerst als Nebensatz, denn das entspricht deiner gewohnten Reihenfolge. Hol dann nur das konjugierte Verb nach vorn auf Position 2, alles andere bleibt stehen.",
       "lead": "Forme um, ergänze oder wähle den richtigen Satz. Über manchen Lücken steht der Satz, den du umformen sollst.",
       "items": [
         {
@@ -229,6 +230,154 @@
           "text": "Meena kommt {nicht} aus Kerala, {sondern} aus Tamil Nadu.",
           "explanation": "Hier wird nur ein Satzteil verneint: „nicht“ steht direkt davor, die Korrektur folgt mit „sondern“."
         }
+      ],
+      "uses": [
+        "c1-ap-016",
+        "px-039",
+        "ws-v-026",
+        "c1-vp-014b",
+        "px-012"
+      ],
+      "spoken": {
+        "usage": "haeufig",
+        "text": "Die Grundregeln gelten am Küchentisch genauso wie im Aufsatz: Verb auf Position 2, Satzklammer, Verb am Ende des Nebensatzes. Beim Sprechen wird die Klammer aber gern entlastet: Eine Angabe rutscht hinter den zweiten Verbteil, das Vorfeld bleibt leer, und nach „weil“ hört man oft einen Hauptsatz. Antworten bestehen außerdem selten aus ganzen Sätzen. Das alles ist gesprochen völlig normal; in der Prüfung und in jeder Mail bleibst du bei den Regeln von oben.",
+        "alternatives": [
+          {
+            "written": "Meena hat ihm die Schrift gestern nach dem Essen erklärt.",
+            "spoken": "Meena hat ihm die Schrift erklärt, gestern nach dem Essen."
+          },
+          {
+            "written": "Ich komme später, weil ich noch einkaufen muss.",
+            "spoken": "Ich komm später, weil – ich muss noch einkaufen."
+          },
+          {
+            "written": "Das weiß ich nicht.",
+            "spoken": "Weiß ich nicht."
+          },
+          {
+            "written": "„Hast du die Regel verstanden?“ – „Ja, ich habe sie verstanden.“",
+            "spoken": "„Hast du die Regel verstanden?“ – „Ja, hab ich.“"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s18",
+      "type": "spiel",
+      "game": "blitz",
+      "title": "Trennbar oder untrennbar?",
+      "minutes": 3,
+      "lead": "Kurz durchatmen. Die Satzklammer braucht trennbare Verben: Entscheide schnell, welches Verb sich teilt.",
+      "prompt": "Trennbar oder untrennbar?",
+      "items": [
+        {
+          "text": "abweichen",
+          "options": [
+            "trennbar",
+            "untrennbar"
+          ],
+          "answer": 0,
+          "card": "px-039"
+        },
+        {
+          "text": "entsprechen",
+          "options": [
+            "trennbar",
+            "untrennbar"
+          ],
+          "answer": 1,
+          "card": "px-012"
+        },
+        {
+          "text": "erzielen",
+          "options": [
+            "trennbar",
+            "untrennbar"
+          ],
+          "answer": 1,
+          "card": "px-016"
+        },
+        {
+          "text": "auslegen",
+          "options": [
+            "trennbar",
+            "untrennbar"
+          ],
+          "answer": 0,
+          "card": "px-052"
+        },
+        {
+          "text": "nachvollziehen",
+          "options": [
+            "trennbar",
+            "untrennbar"
+          ],
+          "answer": 0,
+          "card": "ws-v-020"
+        },
+        {
+          "text": "missachten",
+          "options": [
+            "trennbar",
+            "untrennbar"
+          ],
+          "answer": 1,
+          "card": "px-032"
+        },
+        {
+          "text": "übersetzen (einen Text ins Deutsche)",
+          "options": [
+            "trennbar",
+            "untrennbar"
+          ],
+          "answer": 1,
+          "card": "px-086"
+        },
+        {
+          "text": "vorwerfen",
+          "options": [
+            "trennbar",
+            "untrennbar"
+          ],
+          "answer": 0,
+          "card": "px-066"
+        },
+        {
+          "text": "verfügen",
+          "options": [
+            "trennbar",
+            "untrennbar"
+          ],
+          "answer": 1,
+          "card": "vp-026"
+        },
+        {
+          "text": "wiederholen (sich etwas zurückholen)",
+          "options": [
+            "trennbar",
+            "untrennbar"
+          ],
+          "answer": 0,
+          "card": "px-099"
+        },
+        {
+          "text": "vorbeugen",
+          "options": [
+            "trennbar",
+            "untrennbar"
+          ],
+          "answer": 0,
+          "card": "ws-v-030"
+        },
+        {
+          "text": "hervorgehen",
+          "options": [
+            "trennbar",
+            "untrennbar"
+          ],
+          "answer": 0,
+          "card": "c1-vp-045"
+        }
       ]
     },
     {
@@ -262,7 +411,7 @@
         },
         {
           "speaker": "J",
-          "text": "Naan Tamil padikkiren. Moment, wörtlich steht da also „Ich Tamil lerne“?"
+          "text": "Naan Tamil padikkiren. Moment, wörtlich übersetzt steht da also „Ich Tamil lerne“?"
         },
         {
           "speaker": "M",
@@ -282,15 +431,15 @@
         },
         {
           "speaker": "M",
-          "text": "Na ja, das kennt er doch aus dem Deutschen. Ich lerne, du lernst, er lernt."
+          "text": "Mach ihm keine Angst! Sei lieber freundlich zu meinem einzigen Schüler. Das mit den Endungen kennt er doch aus dem Deutschen: ich lerne, du lernst, er lernt."
         },
         {
           "speaker": "J",
-          "text": "Stimmt schon. Aber sagt mal, wenn das Verb bei euch immer am Ende steht, dann müsste euch der deutsche Nebensatz doch eigentlich leichtfallen?"
+          "text": "Stimmt schon. Ich hab mich am Wochenende übrigens mal mit eurem Satzbau auseinandergesetzt. Wenn das Verb bei euch immer am Ende steht, dann müsste euch der deutsche Nebensatz doch eigentlich leichtfallen?"
         },
         {
           "speaker": "M",
-          "text": "Tut er auch! „Weil ich Tamil lerne“, das fühlt sich für mich völlig normal an. Schwierig ist der Hauptsatz. Ständig will ich das Verb nach hinten schieben."
+          "text": "Tut er auch! „Weil ich Tamil lerne“, das fühlt sich für mich völlig normal an. Seit ich das gemerkt habe, hab ich eine ganz andere Einstellung zur deutschen Grammatik. Schwierig ist der Hauptsatz. Ständig will ich das Verb nach hinten schieben."
         },
         {
           "speaker": "A",
@@ -298,7 +447,7 @@
         },
         {
           "speaker": "J",
-          "text": "Ich auch nicht, ehrlich gesagt. Das muss man halt mitlernen. Aber dafür habt ihr ja eure Endungen. Wie war das noch mal mit „im Haus“?"
+          "text": "Ich auch nicht, ehrlich gesagt. Das muss man halt mitlernen, und ich mach euch echt keinen Vorwurf, wenn ihr mal danebenliegt. Aber dafür habt ihr ja eure Endungen. Wie war das noch mal mit „im Haus“?"
         },
         {
           "speaker": "M",
@@ -380,13 +529,110 @@
           "answer": 1,
           "explanation": "„Also ein Wort statt zwei. Eigentlich ganz schön praktisch.“"
         }
+      ],
+      "uses": [
+        "px-086",
+        "ap-021",
+        "vp-053",
+        "c1-np-029",
+        "c1-nv-033"
+      ],
+      "sagmal": "Hör auf Jonas: „Ich hab mich … auseinandergesetzt“, „ich mach euch keinen Vorwurf“. Das -e der ersten Person fällt im Gespräch fast immer weg. Schreiben darfst du das nur im Chat."
+    },
+    {
+      "id": "s17",
+      "type": "muendlich",
+      "title": "Wortstellung im Gespräch",
+      "minutes": 6,
+      "intro": "In der Grammatik hast du gelernt, wohin das Verb und sein zweiter Teil gehören. Im Gespräch halten sich alle an dieselben Regeln, lockern sie aber an ein paar Stellen: Sie hängen etwas hinter die Satzklammer, stellen das Thema vorweg oder antworten ohne ganzen Satz. Wer immer den vollständigen Lehrbuchsatz bildet, spricht korrekt, klingt aber ein wenig wie ein Vortrag. Wichtig: Fast alles hier gehört nur ins Gespräch und in den Chat, nicht in die Prüfung.",
+      "tips": [
+        {
+          "tip": "Erst die Klammer schließen, dann nachtragen",
+          "text": "Beim Sprechen plant niemand den ganzen Satz voraus. Zeit- und Ortsangaben rutschen deshalb oft hinter den zweiten Verbteil, ins sogenannte Nachfeld. Das geht nur gesprochen; im Aufsatz bleibt die Angabe im Mittelfeld.",
+          "steif": "Ich habe Jonas gestern in der Bibliothek gesehen.",
+          "locker": "Ich hab Jonas gesehen gestern, in der Bibliothek."
+        },
+        {
+          "tip": "Thema zuerst, dann der Satz",
+          "text": "Du nennst zuerst, worüber du sprichst, und nimmst es dann mit „der“, „die“ oder „das“ wieder auf. So weiß dein Gegenüber sofort, worum es geht. Typisch gesprochen; in einem geschriebenen Text wirkt es wie ein Fehler.",
+          "steif": "Ich kann den Laut am Ende von „Tamil“ einfach nicht aussprechen.",
+          "locker": "Der Laut am Ende von „Tamil“, den krieg ich einfach nicht hin."
+        },
+        {
+          "tip": "„weil“ mit Hauptsatz: hört man oft, schreibt man nie",
+          "text": "Nach „weil“ machen viele beim Sprechen eine kleine Pause und reden mit einem Hauptsatz weiter, das Verb steht dann an zweiter Stelle. Im Gespräch ist das weit verbreitet, geschrieben gilt es als Fehler. In der Prüfung, auch in der mündlichen, bleibst du besser beim Verb am Ende.",
+          "steif": "Ich schreibe nur noch Nebensätze, weil mir der Hauptsatz zu schwer ist.",
+          "locker": "Ich schreib nur noch Nebensätze, weil – der Hauptsatz ist mir zu schwer."
+        },
+        {
+          "tip": "Kurz antworten statt ganzer Sätze",
+          "text": "Auf eine Frage antwortet im Gespräch kaum jemand mit dem vollständigen Satz. Es genügt der Teil, der neu ist, oder eine Kurzform mit dem Verb vorn: „Hab ich.“, „Mach ich.“, „Kommt drauf an.“",
+          "steif": "„Hast du den Satz verstanden?“ – „Ja, ich habe den Satz verstanden.“",
+          "locker": "„Hast du den Satz verstanden?“ – „Ja, hab ich.“"
+        },
+        {
+          "tip": "Das Vorfeld darf leer bleiben",
+          "text": "Ist klar, wovon die Rede ist, fällt „das“, „ich“ oder „es“ am Satzanfang einfach weg. Der Satz beginnt dann scheinbar mit dem Verb. Im Chat liest du das ständig, in einer Mail an die Dozentin lässt du es lieber.",
+          "steif": "Das kenne ich aus dem Deutschen. Das muss man halt mitlernen.",
+          "locker": "Kenn ich aus dem Deutschen. Muss man halt mitlernen."
+        }
+      ],
+      "items": [
+        {
+          "question": "Anjali fragt in der Küche: „Kommst du morgen mit auf den Weihnachtsmarkt?“ Welche Antwort klingt natürlich?",
+          "options": [
+            "Ja, ich komme morgen mit auf den Weihnachtsmarkt.",
+            "Klar, bin dabei."
+          ],
+          "answer": 1,
+          "explanation": "Im Gespräch wiederholt man die Frage nicht als ganzen Satz. Eine kurze Antwort genügt, hier sogar ohne „ich“ im Vorfeld."
+        },
+        {
+          "question": "Welcher Satz ist nur gesprochen in Ordnung und hat in einem Prüfungstext nichts zu suchen?",
+          "options": [
+            "Ich bleibe heute zu Hause, weil ich noch lernen muss.",
+            "Ich bleib heute zu Hause, weil ich muss noch lernen.",
+            "Ich bleibe heute zu Hause, denn ich muss noch lernen."
+          ],
+          "answer": 1,
+          "explanation": "„weil“ mit dem Verb an zweiter Stelle hört man ständig, es ist aber kein Schriftdeutsch. Geschrieben steht das Verb nach „weil“ am Ende, oder du nimmst „denn“ mit Hauptsatz."
+        },
+        {
+          "question": "In welchem Satz steht die Zeitangabe im Nachfeld, also hinter der Satzklammer?",
+          "options": [
+            "Gestern Abend hab ich mit Oma Gerda telefoniert.",
+            "Ich hab gestern Abend mit Oma Gerda telefoniert.",
+            "Ich hab mit Oma Gerda telefoniert gestern Abend."
+          ],
+          "answer": 2,
+          "explanation": "Die Klammer „hab … telefoniert“ ist schon geschlossen, „gestern Abend“ wird nachgetragen. Die ersten beiden Sätze passen mit „habe“ auch in einen geschriebenen Text, der dritte nur ins Gespräch."
+        },
+        {
+          "question": "Meena schreibt eine Mail an Frau Prof. Albrecht. Welcher Satz passt?",
+          "options": [
+            "Die Literaturliste, die hab ich leider nicht gefunden.",
+            "Die Literaturliste habe ich leider nicht gefunden.",
+            "Hab die Literaturliste leider nicht gefunden."
+          ],
+          "answer": 1,
+          "explanation": "In einer formellen Mail gibt es kein vorangestelltes Thema mit „die“, kein leeres Vorfeld und kein „hab“. Das Objekt allein im Vorfeld ist dagegen völlig korrekt."
+        },
+        {
+          "question": "Welche Antwort ist im Gespräch üblich, wäre in einem Aufsatz aber unvollständig?",
+          "options": [
+            "Keine Ahnung, weiß ich nicht.",
+            "Das weiß ich leider nicht."
+          ],
+          "answer": 0,
+          "explanation": "In „Weiß ich nicht“ fehlt das „das“ im Vorfeld. Gesprochen ist das ganz normal, geschrieben braucht der Satz sein Vorfeld."
+        }
       ]
     },
     {
       "id": "s7",
       "type": "satzbau",
       "title": "Hauptsätze bauen",
-      "minutes": 5,
+      "minutes": 6,
       "lead": "Das konjugierte Verb gehört auf Position 2, der zweite Verbteil ans Satzende. Dazwischen stehen Pronomen vor Nomen. Bau die Sätze zusammen.",
       "items": [
         {
@@ -462,7 +708,43 @@
             "aussprechen."
           ],
           "explanation": "Modalverb auf Position 2, Infinitiv am Ende. „nicht“ steht vor der Angabe „richtig“, auf die es sich bezieht."
+        },
+        {
+          "parts": [
+            "Jonas",
+            "hat",
+            "sich",
+            "am Wochenende",
+            "mit dem tamilischen Satzbau",
+            "auseinandergesetzt."
+          ],
+          "explanation": "Satzklammer: hat … auseinandergesetzt. Das Reflexivpronomen steht gleich hinter dem Verb, die Zeitangabe vor der Ergänzung mit Präposition."
+        },
+        {
+          "parts": [
+            "Jonas",
+            "holt",
+            "sich",
+            "sein Heft",
+            "sofort",
+            "wieder."
+          ],
+          "also": [
+            [
+              "Jonas",
+              "holt",
+              "sich",
+              "sofort",
+              "sein Heft",
+              "wieder."
+            ]
+          ],
+          "explanation": "„wiederholen“ bedeutet hier zurückholen. In dieser Bedeutung ist das Verb trennbar, „wieder“ steht also am Satzende. Eine Übung wiederholt man dagegen untrennbar."
         }
+      ],
+      "uses": [
+        "vp-053",
+        "px-099"
       ]
     },
     {
@@ -518,48 +800,86 @@
       "id": "s9",
       "type": "story",
       "title": "Weil ich heute Reis koche",
-      "minutes": 3,
-      "text": "Eine halbe Stunde später ist der Stollen aufgegessen, und die Rollen sind vertauscht. Jetzt ist Deutsch dran, und Meena stöhnt über die Wortstellung.\n\n„Schreib einfach einen Nebensatz“, sagt Jonas. „Weil ich heute Reis koche.“\n\nMeena [[übersetzt|px-086]] den Satz im Kopf ins Tamil und stutzt. „Das ist ja unsere Reihenfolge! Ich, heute, Reis, koche.“\n\n„Siehst du. Im Nebensatz [[weicht|px-039]] das Deutsche kaum von eurem Satzbau ab.“\n\n„Dann schreibe ich ab jetzt nur noch Nebensätze.“\n\n„Das kann ich gut [[nachvollziehen|ws-v-020]]“, sagt Anjali, „aber Frau Prof. Albrecht vermutlich nicht.“\n\nZum Schluss will Jonas „Tamil“ so aussprechen wie Meena, mit dem Laut am Ende, den es im Deutschen nicht gibt. Er biegt die Zunge nach hinten, und heraus kommt etwas zwischen „l“ und „r“. Anjali legt nach: „Jetzt sag dreimal schnell ‚pazham‘. Das heißt Frucht, bei Meena wie bei mir.“\n\nJonas scheitert dreimal. Dann schreibt er ein Wort in sein Heft und schiebt es über den Tisch: „Weihnachtsmarktglühweintassenpfand. Bitte sehr.“\n\nMeena zählt die Buchstaben. „Wie [[kommt|c1-nv-082]] so ein Wort überhaupt zustande?“\n\n„Man hängt einfach alles aneinander“, sagt Jonas. „Fast wie bei euch.“",
+      "minutes": 4,
+      "text": "Eine halbe Stunde später ist der Stollen aufgegessen, und die Rollen sind vertauscht. Jetzt ist Deutsch dran, und Meenas [[Ärger über|np-011]] die Wortstellung ist nicht zu überhören.\n\n„Das [[richtet sich|c1-vp-058]] nicht gegen dich“, sagt sie zu Jonas. „Nur gegen dein Verb an Position zwei.“\n\n„Dann schreib einfach einen Nebensatz. Weil ich heute Reis koche.“\n\nMeena [[übersetzt|px-086]] den Satz im Kopf ins Tamil und stutzt. „Das ist ja unsere Reihenfolge! Ich, heute, Reis, koche.“\n\n„Siehst du. Im Nebensatz [[weicht|px-039]] das Deutsche kaum von eurem Satzbau ab.“\n\n„Dann schreibe ich ab jetzt nur noch Nebensätze.“\n\n„Du [[legst|px-052]] die Regel ziemlich großzügig aus“, sagt Anjali. „Ich kann das gut [[nachvollziehen|ws-v-020]], aber nach meiner [[Einschätzung|ws-n-034]] sieht Frau Prof. Albrecht das anders.“\n\nBevor sie die Stunde [[zum Abschluss bringen|c1-nv-017]], will Jonas „Tamil“ so aussprechen wie Meena, mit dem Laut am Ende, den es im Deutschen nicht gibt. Er biegt die Zunge nach hinten, und heraus kommt etwas zwischen „l“ und „r“. Anjali legt nach: „Jetzt sag dreimal schnell ‚pazham‘. Das heißt Frucht, bei Meena wie bei mir.“\n\nJonas scheitert dreimal. Dann schreibt er ein Wort in sein Heft und schiebt es über den Tisch: „Weihnachtsmarktglühweintassenpfand. Bitte sehr.“\n\nMeena zählt die Buchstaben. „Wie [[kommt|c1-nv-082]] so ein Wort überhaupt zustande?“\n\n„Man hängt einfach alles aneinander“, sagt Jonas. „Fast wie bei euch.“",
       "prompt": "Welches deutsche Wort ist das längste, das du kennst? Und welcher Laut deiner Muttersprache ist für Deutsche am schwersten?"
     },
     {
-      "id": "s10",
-      "type": "luecken",
-      "title": "Endungen und Präpositionen",
+      "id": "s20",
+      "type": "wortschatz",
+      "title": "Wörter in Aktion: Die Präposition gehört dazu",
       "minutes": 6,
-      "lead": "Was Tamil und Malayalam mit Endungen am Nomen lösen, erledigen im Deutschen Artikel, Adjektivendungen und Präpositionen. Ergänze die Endung oder die Präposition.",
+      "lead": "Diese Ausdrücke gibt es nur zusammen mit ihrer Präposition. Ergänze sie.",
       "items": [
         {
-          "text": "Tamil ist eine sehr alt{e} Sprache mit einer eigen{en} Schrift.",
-          "explanation": "Nominativ feminin nach „eine“: -e. mit + Dativ nach „einer“: -en."
+          "text": "Meenas Ärger {über} die deutschen Artikel ist auch nach zwei Jahren nicht kleiner geworden.",
+          "choices": [
+            "über",
+            "auf",
+            "an"
+          ],
+          "card": "np-011",
+          "explanation": "der Ärger über + Akk. (wie: sich ärgern über)."
         },
         {
-          "text": "Im deutsch{en} Nebensatz steht das konjugiert{e} Verb am Ende.",
-          "explanation": "in + Dativ maskulin nach „im“ (= in dem): -en. Nominativ neutrum nach „das“: -e."
+          "text": "Anjali ist zwar frech, aber im Grunde {zu} allen in der WG freundlich.",
+          "choices": [
+            "zu",
+            "an",
+            "für"
+          ],
+          "card": "ap-021",
+          "explanation": "freundlich zu + Dat."
         },
         {
-          "text": "Lang{e} zusammengesetzt{e} Wörter gibt es in viel{en} Sprachen.",
-          "explanation": "es gibt + Akkusativ, Plural ohne Artikel: -e, -e. in + Dativ Plural: -en."
+          "text": "Das Handyverbot in Frau Prof. Albrechts Seminar erstreckt sich auch {auf} Tablets.",
+          "card": "c1-vp-014b",
+          "explanation": "sich erstrecken auf + Akk.: Etwas gilt auch für diesen Bereich."
         },
         {
-          "text": "Wegen fehlend{er} Artikel in ihrer Muttersprache bereitet Meena das deutsch{e} Genus erhebliche Mühe.",
-          "explanation": "wegen + Genitiv, Plural ohne Artikel: -er. Nominativ neutrum nach „das“: -e (das Genus ist das Subjekt)."
+          "text": "Wie fleißig Jonas ist, geht {aus} seinem Vokabelheft hervor: vierzig tamilische Wörter in drei Wochen.",
+          "card": "c1-vp-045",
+          "explanation": "hervorgehen aus + Dat.: Man kann es daran erkennen."
         },
         {
-          "text": "Meena ist {mit} dem Verb am Satzende vertraut und kann {auf} dieses Wissen zurückgreifen.",
-          "explanation": "vertraut mit + Dat.; zurückgreifen auf + Akk."
+          "text": "Maßgeblich {für} die Note im Sprachkurs ist allein die mündliche Prüfung.",
+          "card": "c1-ap-016",
+          "explanation": "maßgeblich für + Akk.: Das entscheidet über das Ergebnis."
         },
         {
-          "text": "Jonas ist aufgeschlossen {gegenüber} fremden Sprachen und vertieft sich gern {in} sein Vokabelheft.",
-          "explanation": "aufgeschlossen gegenüber + Dat.; sich vertiefen in + Akk."
+          "text": "Oma Gerdas Stollen ist ein guter Anreiz {für} pünktliches Erscheinen.",
+          "card": "c1-np-002",
+          "explanation": "der Anreiz für + Akk. Mit „zu“ stünde der Dativ: ein Anreiz zu pünktlichem Erscheinen."
         },
         {
-          "text": "Die Wortstellung richtet sich {nach} festen Regeln, {von} denen man nur selten abweicht.",
-          "explanation": "sich richten nach + Dat.; abweichen von + Dat., hier im Relativsatz: von denen."
+          "text": "Jonas’ Streben {nach} einer perfekten Aussprache bringt Anjali regelmäßig zum Lachen.",
+          "card": "c1-np-016",
+          "explanation": "das Streben nach + Dat. (wie: streben nach)."
         },
         {
-          "text": "Anjali stößt im Lesetext {auf} viele Fachwörter; {darüber} verschafft sie sich erst einmal einen Überblick.",
-          "explanation": "stoßen auf + Akk.; der Überblick über + Akk., hier als da-Wort: darüber."
+          "text": "Meenas Kritik richtet sich nicht {gegen} Jonas, sie meint die deutsche Grammatik.",
+          "choices": [
+            "gegen",
+            "über",
+            "zu"
+          ],
+          "card": "c1-vp-058",
+          "explanation": "sich richten gegen + Akk.: jemanden oder etwas kritisieren oder angreifen."
+        },
+        {
+          "text": "Der größte Unterschied zwischen Tamil und Malayalam besteht {in} der Verbform.",
+          "choices": [
+            "in",
+            "aus",
+            "auf"
+          ],
+          "card": "c1-vp-007",
+          "explanation": "bestehen in + Dat. nennt das Wesentliche. „bestehen aus“ nennt die Teile, „bestehen auf“ heißt: etwas unbedingt wollen."
+        },
+        {
+          "text": "Bevor Anjali mitredet, verschafft sie sich erst einmal einen Überblick {über} die Lage.",
+          "card": "np-024",
+          "explanation": "der Überblick über + Akk."
         }
       ]
     },
@@ -569,7 +889,7 @@
       "title": "Du oder Sie?",
       "minutes": 8,
       "lead": "Jonas hat für das Tandem einen kurzen Text über die Anrede geschrieben. Wähle für jede Lücke das passende Wort.",
-      "text": "Kaum eine Frage beschäftigt Deutschlernende so sehr {1} die nach der richtigen Anrede: du oder Sie? Die Wahl der Anrede {2} sich nach dem Alter, der Situation und der Beziehung zwischen den Gesprächspartnern. Unter Studierenden ist das Du üblich, {3} man Lehrende in der Regel siezt.\n\nFür Meena und Anjali ist diese Unterscheidung nichts Neues, {4} auch Tamil und Malayalam verfügen {5} eine vertraute und eine höfliche Form der Anrede. In beiden Sprachen dient die höfliche Form zugleich als Mehrzahl. {6} gibt es einen Unterschied: Im Deutschen wird das Du irgendwann ausdrücklich {7}, meist von der älteren Person. Daran mussten sich die beiden erst gewöhnen.\n\nSchwierig bleibt die Frage, {8} man wechseln darf. Jonas rät: {9} Zweifel lieber einmal zu oft siezen. Wer beim Sie bleibt, {10} ihm niemand das Du angeboten hat, macht nichts falsch.",
+      "text": "Kaum eine Frage beschäftigt Deutschlernende so sehr {1} die nach der richtigen Anrede: du oder Sie? Die Wahl der Anrede {2} sich nach dem Alter, der Situation und der Beziehung zwischen den Gesprächspartnern. Unter Studierenden ist das Du üblich, {3} man Lehrende in der Regel siezt.\n\nFür Meena und Anjali ist diese Unterscheidung nichts Neues, {4} auch Tamil und Malayalam verfügen {5} eine vertraute und eine höfliche Form der Anrede. In beiden Sprachen dient die höfliche Form zugleich als Mehrzahl. {6} gibt es einen Unterschied: Im Deutschen wird das Du irgendwann ausdrücklich {7}, meist von der älteren Person. Daran mussten sich die beiden erst gewöhnen.\n\nSchwierig bleibt die Frage, {8} man wechseln darf. Um Missverständnissen vorzubeugen, rät Jonas: {9} Zweifel lieber einmal zu oft siezen. Wer beim Sie bleibt, {10} ihm niemand das Du angeboten hat, macht nach Jonas’ Einschätzung nichts falsch.",
       "gaps": [
         {
           "options": [
@@ -671,13 +991,127 @@
           "answer": 3,
           "explanation": "solange = während der ganzen Zeit, in der etwas (noch nicht) gilt. „sobald“ und „damit“ ergeben hier keinen Sinn, und „bevor“ steht nicht mit einer Verneinung."
         }
+      ],
+      "uses": [
+        "vp-055",
+        "ws-k-016",
+        "vp-026",
+        "ws-k-001",
+        "ws-v-030",
+        "ws-n-034"
+      ],
+      "sagmal": "„Wohingegen“ hörst du im Gespräch so gut wie nie. Am Küchentisch sagt Jonas: „Unter Studierenden duzt man sich, aber die Lehrenden siezt man.“"
+    },
+    {
+      "id": "s19",
+      "type": "spiel",
+      "game": "memory",
+      "title": "Lang und kurz gesagt",
+      "minutes": 4,
+      "lead": "Zu jeder festen Verbindung gehört ein einfacheres Verb mit derselben Bedeutung. Finde die Paare.",
+      "pairs": [
+        [
+          "einen Beitrag leisten",
+          "beitragen"
+        ],
+        [
+          "eine Forderung stellen",
+          "fordern"
+        ],
+        [
+          "etwas zur Sprache bringen",
+          "ansprechen"
+        ],
+        [
+          "etwas zum Abschluss bringen",
+          "abschließen"
+        ],
+        [
+          "jemandem einen Vorwurf machen",
+          "vorwerfen"
+        ],
+        [
+          "den Ausschlag geben",
+          "entscheidend sein"
+        ],
+        [
+          "Notiz nehmen von",
+          "beachten"
+        ],
+        [
+          "Nutzen ziehen aus",
+          "profitieren von"
+        ]
+      ],
+      "uses": [
+        "nv-009",
+        "nv-019",
+        "nv-042",
+        "c1-nv-017",
+        "c1-nv-033",
+        "c1-nv-050",
+        "c1-nv-066",
+        "c1-nv-041",
+        "px-066"
+      ]
+    },
+    {
+      "id": "s10",
+      "type": "luecken",
+      "title": "Endungen und Präpositionen",
+      "minutes": 6,
+      "lead": "Was Tamil und Malayalam mit Endungen am Nomen lösen, erledigen im Deutschen Artikel, Adjektivendungen und Präpositionen. Ergänze die Endung oder die Präposition.",
+      "items": [
+        {
+          "text": "Tamil ist eine sehr alt{e} Sprache mit einer eigen{en} Schrift.",
+          "explanation": "Nominativ feminin nach „eine“: -e. mit + Dativ nach „einer“: -en."
+        },
+        {
+          "text": "Im deutsch{en} Nebensatz steht das konjugiert{e} Verb am Ende.",
+          "explanation": "in + Dativ maskulin nach „im“ (= in dem): -en. Nominativ neutrum nach „das“: -e."
+        },
+        {
+          "text": "Lang{e} zusammengesetzt{e} Wörter gibt es in viel{en} Sprachen.",
+          "explanation": "es gibt + Akkusativ, Plural ohne Artikel: -e, -e. in + Dativ Plural: -en."
+        },
+        {
+          "text": "Wegen fehlend{er} Artikel in ihrer Muttersprache bereitet Meena das deutsch{e} Genus erhebliche Mühe.",
+          "explanation": "wegen + Genitiv, Plural ohne Artikel: -er. Nominativ neutrum nach „das“: -e (das Genus ist das Subjekt)."
+        },
+        {
+          "text": "Meena ist {mit} dem Verb am Satzende vertraut und kann {auf} dieses Wissen zurückgreifen.",
+          "explanation": "vertraut mit + Dat.; zurückgreifen auf + Akk."
+        },
+        {
+          "text": "Jonas ist aufgeschlossen {gegenüber} fremden Sprachen und vertieft sich gern {in} sein Vokabelheft.",
+          "explanation": "aufgeschlossen gegenüber + Dat.; sich vertiefen in + Akk."
+        },
+        {
+          "text": "Die Wortstellung richtet sich {nach} festen Regeln, {von} denen man nur selten abweicht.",
+          "explanation": "sich richten nach + Dat.; abweichen von + Dat., hier im Relativsatz: von denen."
+        },
+        {
+          "text": "Anjali stößt im Lesetext {auf} viele Fachwörter; {darüber} verschafft sie sich erst einmal einen Überblick.",
+          "explanation": "stoßen auf + Akk.; der Überblick über + Akk., hier als da-Wort: darüber."
+        }
+      ],
+      "uses": [
+        "ws-a-009",
+        "ap-019",
+        "vp-079",
+        "c1-ap-002",
+        "c1-vp-032",
+        "vp-055",
+        "px-039",
+        "c1-vp-026",
+        "np-024"
       ]
     },
     {
       "id": "s12",
       "type": "satzbau",
       "title": "Nebensätze und Mittelfeld",
-      "minutes": 5,
+      "minutes": 6,
       "lead": "Jetzt wird es länger. Im Nebensatz wandert das konjugierte Verb ans Ende, und im Mittelfeld gilt: wann, warum, wie, wo.",
       "items": [
         {
@@ -766,7 +1200,37 @@
             ]
           ],
           "explanation": "Nebensatz mit „dass“: Infinitiv und konjugiertes Verb stehen am Ende, das konjugierte Verb (würde) zuletzt."
+        },
+        {
+          "parts": [
+            "Weil",
+            "Meena",
+            "jeden Tag",
+            "übt,",
+            "hat",
+            "sie",
+            "große Fortschritte",
+            "erzielt."
+          ],
+          "explanation": "Der Nebensatz steht im Vorfeld, also folgt sofort das konjugierte Verb (hat). Das Partizip „erzielt“ schließt die Satzklammer."
+        },
+        {
+          "parts": [
+            "Niemand",
+            "macht",
+            "Meena",
+            "einen Vorwurf,",
+            "wenn",
+            "sie",
+            "das Verb",
+            "vergisst."
+          ],
+          "explanation": "Im Hauptsatz steht der Dativ (Meena) vor dem Akkusativ (einen Vorwurf). Im Nebensatz mit „wenn“ steht das Verb am Ende."
         }
+      ],
+      "uses": [
+        "px-016",
+        "c1-nv-033"
       ]
     },
     {
@@ -786,16 +1250,124 @@
         "Damit bin ich von klein auf vertraut.",
         "Als größte Hürde erweist sich für mich …",
         "Daraus kann ich Nutzen ziehen, denn …",
-        "Im Gegensatz zum Deutschen gibt es bei uns …"
+        "Im Gegensatz zum Deutschen gibt es bei uns …",
+        "Seit ich mich mit … auseinandersetze, fällt mir auf, dass …",
+        "Meine Einstellung zu … hat sich geändert, seit …"
       ],
       "cards": [
         "c1-vp-007",
         "ws-k-016",
         "ap-019",
         "ws-n-014",
-        "c1-nv-041"
+        "c1-nv-041",
+        "vp-053",
+        "c1-np-029"
       ],
       "seconds": 90
+    },
+    {
+      "id": "s21",
+      "type": "wortschatz",
+      "title": "Wörter in Aktion: Feste Verbindungen",
+      "minutes": 6,
+      "lead": "Hier zählt das genaue Wort. Welches gehört in die Lücke?",
+      "items": [
+        {
+          "text": "Meena und Jonas haben für das Tandem einen festen Termin {vereinbart}.",
+          "choices": [
+            "vereinbart",
+            "geleistet",
+            "erhoben"
+          ],
+          "card": "nv-029",
+          "explanation": "einen Termin vereinbaren: gemeinsam Tag und Uhrzeit festlegen."
+        },
+        {
+          "text": "Um eine Tandempartnerin für Spanisch zu finden, hat Carla im Uni-Portal eine Anzeige {aufgegeben}.",
+          "choices": [
+            "aufgegeben",
+            "ausgelöst",
+            "geleistet"
+          ],
+          "card": "nv-056",
+          "explanation": "eine Anzeige aufgeben: sie in eine Zeitung oder ins Internet setzen."
+        },
+        {
+          "text": "Der angebrannte Toast hat heute Morgen in der WG Alarm {ausgelöst}.",
+          "choices": [
+            "ausgelöst",
+            "aufgegeben",
+            "vereinbart"
+          ],
+          "card": "nv-071",
+          "explanation": "Alarm auslösen: bewirken, dass der Alarm losgeht."
+        },
+        {
+          "text": "Anjali {stellt} eine klare Forderung: Nächste Woche wird Malayalam gelernt.",
+          "choices": [
+            "stellt",
+            "macht",
+            "gibt"
+          ],
+          "card": "nv-019",
+          "explanation": "eine Forderung stellen (förmlicher: erheben) = etwas fordern."
+        },
+        {
+          "text": "Am Ende gab Oma Gerdas Stollen den {Ausschlag}: Anjali macht beim Tandem mit.",
+          "choices": [
+            "Ausschlag",
+            "Anreiz",
+            "Abschluss"
+          ],
+          "card": "c1-nv-050",
+          "explanation": "den Ausschlag geben = am Ende entscheidend sein."
+        },
+        {
+          "text": "Ohne Meenas Geduld wäre das Sprachtandem gar nicht {zustande} gekommen.",
+          "choices": [
+            "zustande",
+            "zugute",
+            "zuvor"
+          ],
+          "card": "c1-nv-082",
+          "explanation": "zustande kommen = nach einiger Mühe entstehen oder gelingen."
+        },
+        {
+          "text": "Nach verbreiteter {Auffassung} lernt man eine Sprache am besten im Gespräch.",
+          "choices": [
+            "Auffassung",
+            "Hürde",
+            "Forderung"
+          ],
+          "card": "ws-n-035",
+          "explanation": "die Auffassung = die Meinung, die Ansicht; oft in der Wendung „nach verbreiteter Auffassung“."
+        },
+        {
+          "text": "Jonas wünscht sich eine {umfassende} tamilische Grammatik, in der wirklich alles steht.",
+          "choices": [
+            "umfassende",
+            "erhebliche",
+            "aufgeschlossene"
+          ],
+          "card": "ws-a-018",
+          "explanation": "umfassend = vollständig, mit allen Aspekten. „erheblich“ bedeutet groß, „aufgeschlossen“ sind nur Menschen."
+        },
+        {
+          "text": "Regelmäßiges Wiederholen beugt dem Vergessen {vor}.",
+          "card": "ws-v-030",
+          "explanation": "vorbeugen + Dat. ist trennbar: Das „vor“ steht am Satzende."
+        },
+        {
+          "text": "Wer in der Prüfung die Zeitvorgabe {missachtet}, bekommt Punkte abgezogen.",
+          "choices": [
+            "missachtet",
+            "beachtet",
+            "erzielt"
+          ],
+          "card": "px-032",
+          "explanation": "missachten = eine Regel nicht einhalten. Wer sie beachtet, verliert keine Punkte."
+        }
+      ]
     },
     {
       "id": "s14",
@@ -806,7 +1378,11 @@
       "sentences": [
         "Im Hauptsatz steht das konjugierte Verb an zweiter Stelle.",
         "Wer mit Tamil aufgewachsen ist, fühlt sich im deutschen Nebensatz sofort zu Hause.",
-        "Die Miete ist hoch, allerdings liegt die Wohnung mitten in der Stadt."
+        "Die Miete ist erheblich gestiegen, allerdings liegt die Wohnung mitten in der Stadt."
+      ],
+      "uses": [
+        "ws-k-001",
+        "ws-a-009"
       ]
     },
     {
@@ -826,10 +1402,20 @@
         "vp-079",
         "ws-n-014",
         "c1-vp-048",
-        "ws-k-004"
+        "ws-k-004",
+        "px-016"
       ],
       "words": 120,
-      "model": "Meine Muttersprache und Deutsch: Hilfe oder Hindernis?\n\nAls ich anfing, Deutsch zu lernen, hielt ich meine Muttersprache Tamil dabei für nutzlos. Die beiden Sprachen schienen nichts gemeinsam zu haben. Inzwischen sehe ich das anders.\n\nBeim Lernen bin ich auf überraschende Ähnlichkeiten gestoßen. Im Tamil steht das Verb immer am Satzende, und genau so ist es im deutschen Nebensatz. Hier kann ich also auf mein Sprachgefühl zurückgreifen. Auch Kasus kenne ich von klein auf, nur werden sie bei uns durch Endungen ausgedrückt.\n\nAls größte Hürde erweisen sich für mich die Artikel. Im Tamil gibt es keine, und warum der Tisch männlich ist, die Tür aber weiblich, kann mir niemand erklären. Dennoch mache ich Fortschritte: Ich lerne jedes Nomen zusammen mit seinem Artikel.\n\nMein Rat an alle, die mit einer ganz anderen Sprache aufgewachsen sind: Sucht nicht nur nach den Unterschieden. Wer die Gemeinsamkeiten entdeckt, lernt leichter und mit mehr Freude.\n\nMeena S."
+      "model": "Meine Muttersprache und Deutsch: Hilfe oder Hindernis?\n\nAls ich anfing, Deutsch zu lernen, hielt ich meine Muttersprache Tamil dabei für nutzlos. Die beiden Sprachen schienen nichts gemeinsam zu haben. Inzwischen sehe ich das anders.\n\nBeim Lernen bin ich auf überraschende Ähnlichkeiten gestoßen. Im Tamil steht das Verb immer am Satzende, und genau so ist es im deutschen Nebensatz. Hier kann ich also auf mein Sprachgefühl zurückgreifen. Auch Kasus kenne ich von klein auf, nur werden sie bei uns durch Endungen ausgedrückt.\n\nAls größte Hürde erweisen sich für mich die Artikel. Im Tamil gibt es keine, und warum der Tisch männlich ist, die Tür aber weiblich, kann mir niemand erklären. Dennoch habe ich Fortschritte erzielt, seit ich jedes Nomen zusammen mit seinem Artikel lerne.\n\nMein Rat an alle, die mit einer ganz anderen Sprache aufgewachsen sind: Sucht nicht nur nach den Unterschieden. Wer die Gemeinsamkeiten entdeckt, lernt leichter und mit mehr Freude.\n\nMeena S.",
+      "sagmal": "Im Blogbeitrag schreibst du: „Dennoch habe ich Fortschritte erzielt.“ Erzählst du dasselbe einer Freundin, sagst du: „Trotzdem bin ich schon viel besser geworden.“"
+    },
+    {
+      "id": "s22",
+      "type": "story",
+      "title": "Reis im Hauptsatz",
+      "minutes": 3,
+      "text": "Kurz vor neun. Das Tandem ist vorbei, und Meena kocht tatsächlich Reis, diesmal im Hauptsatz. Jonas sucht sein Vokabelheft und findet es auf der Fensterbank, wo Anjali gerade eine Brezel neben sein „ka“ zeichnet. Er [[holt|px-099]] es sich wortlos wieder.\n\n„Ich habe nur illustriert“, sagt Anjali. „Und wo wir schon dabei sind, möchte ich etwas [[zur Sprache bringen|nv-042]]: Ihr lernt hier seit Oktober Tamil, und niemand fragt nach Malayalam.“\n\n„[[Wirfst|px-066]] du uns das etwa vor?“, fragt Meena.\n\n„Ich mache niemandem [[einen Vorwurf|c1-nv-033]]. Ich [[stelle|nv-019]] nur eine Forderung: Nächsten Donnerstag bin ich die Lehrerin.“\n\n„Unter einer Bedingung“, sagt Jonas. „Du bist [[freundlich zu|ap-021]] deinem Schüler, auch wenn er Fehler macht.“\n\n„Versprochen. Solange sich dein [[Streben nach|c1-np-016]] Perfektion in Grenzen hält.“\n\nIn diesem Moment hebt Meena den Deckel vom Topf. Eine Dampfwolke steigt zur Decke, direkt unter den Rauchmelder. Alle drei halten den Atem an. Zum Glück [[löst|nv-071]] der Dampf keinen Alarm aus.\n\n„Und was hat für dich [[den Ausschlag gegeben|c1-nv-050]], doch mitzumachen?“, fragt Jonas beim Essen. „Meine Begabung?“\n\n„Der Stollen“, sagt Anjali. „Sag Oma Gerda, sie soll mehr schicken.“",
+      "prompt": "Wem würdest du gern deine Muttersprache beibringen? Sag in zwei Sätzen, womit du anfangen würdest."
     },
     {
       "id": "s16",
