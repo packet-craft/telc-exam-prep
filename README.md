@@ -105,6 +105,10 @@ Add objects to `cards` in a file under `data/decks/`:
 | `back` | yes | The answer, shown large. |
 | `example` | no | Example sentence in German. |
 | `note` | no | Small extra line (forms, synonyms, register). |
+| `en` | yes | English equivalents, one to three. The only English on the site. |
+| `register` | yes | How the expression lives in spoken German: `gesprochen` (normal in everyday talk), `neutral` (usual spoken and written), `geschrieben` (mostly written or formal). |
+| `usage` | yes | One short German sentence saying where you hear or read it. |
+| `alt` | yes | List of what people say instead in everyday conversation; at least one entry for `geschrieben`, may be empty otherwise. |
 
 A deck file also has `id` (equal to the file name), `title`, `description`, `color` (`lavender`, `mint`, `peach`, `sky`, `rose` or `butter`) and `types`. To add a deck, create the file and list it in `data/decks/index.json`.
 
@@ -159,12 +163,19 @@ Every step has `id` (unique in the lesson: `s1`, `s2`, …), `type`, `title` and
 | `zuordnen` | `lead`, `pairs`: four to eight `[left, right]` pairs. |
 | `satzbau` | `lead`, `items`: `{ "parts", "explanation", "also"? }`; `parts` are the pieces of one sentence in the right order (the page shuffles them), `also` lists other orders that are accepted. |
 | `alltag` | `text`, optional `points`: something small to do in real life. |
+| `wortschatz` | `items`: six or more tasks like those of `luecken`, each with `card`, the id of the card of this lesson it practises. |
+| `muendlich` | Tips for sounding natural when speaking. `intro`, `tips`: three or more `{ "tip", "text", "steif", "locker" }` (the textbook sentence and what people really say), `items`: three or more choice questions. |
+| `spiel` | A breather. `game` is `memory` (`pairs`: five to eight `[a, b]`), `wortsalat` (`words`: `{ "word", "hint", "card"? }`, one word each, the page scrambles the letters) or `blitz` (`prompt`, `items`: eight or more `{ "text", "options", "answer", "card"? }` with two or three options). Nothing is scored. |
+
+A `grammatik` step also has `spoken`: `{ "usage": "haeufig" | "teilweise" | "selten", "text", "alternatives": [{ "written", "spoken" }] }`. It says whether the structure is alive in spoken German and what people say instead.
+
+Any step may have `sagmal`, a one- or two-sentence aside on how something from the step sounds in real conversation, and `uses`, the ids of the lesson's cards whose expression occurs in the step's text.
 
 A task in `items` is either a gap sentence (`text` with `{answer}` or `{answer|alternative}`, `explanation`, optional `source` and `choices`, as in the exercise sets) or a choice question (`question`, `options`, `answer`, `explanation`; two options for Richtig/Falsch, otherwise three).
 
 ### Cards and lessons
 
-Every card has a `lesson` field. `python3 scripts/assign_lessons.py` fills it for new cards: a card marked in a lesson's reading text goes to that lesson, the others are spread evenly by deck and type. `--list <lesson>` prints a lesson's cards. The decks, card types and FSRS scheduling are unchanged; `cards.html?lesson=<id>` studies one lesson's cards, and new cards are introduced lesson by lesson.
+Every card has a `lesson` field. `python3 scripts/assign_lessons.py` fills it for new cards: a card marked in a lesson's reading text goes to that lesson, the others are spread evenly by deck and type. `--list <lesson>` prints a lesson's cards. Every card must be put to work in at least two steps of its lesson (the card preview does not count): marked as `[[wording|card-id]]` in a story scene or the reading text, listed in a step's `cards` or `uses`, or named as `card` by a single task. `python3 scripts/validate.py --lesson <id>` shows only that lesson's problems and how many of its cards are used in 0, 1, 2 and 3 or more steps. The decks, card types and FSRS scheduling are unchanged; `cards.html?lesson=<id>` studies one lesson's cards, and new cards are introduced lesson by lesson.
 
 ### Recorded audio
 

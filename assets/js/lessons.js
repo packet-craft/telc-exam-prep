@@ -23,7 +23,10 @@
     schreiben:       { name: "Schreiben",       icon: "pencil",     mood: "Ausdrücke selbst verwenden" },
     zuordnen:        { name: "Zuordnen",        icon: "link",       mood: "Spielerisch" },
     satzbau:         { name: "Satzbau",         icon: "order",      mood: "Spielerisch" },
-    alltag:          { name: "Alltag",          icon: "sun",        mood: "Für draußen" }
+    alltag:          { name: "Alltag",          icon: "sun",        mood: "Für draußen" },
+    wortschatz:      { name: "Wörter in Aktion", icon: "spark",     mood: "Die Karten der Lektion im Satz" },
+    spiel:           { name: "Spiel",           icon: "game",       mood: "Durchatmen" },
+    muendlich:       { name: "So klingt’s natürlich", icon: "chat", mood: "Wie man wirklich spricht" }
   };
 
   function loadAll() {

@@ -40,6 +40,9 @@ COLORS = {"lavender", "mint", "peach", "sky", "rose", "butter"}
 LEVELS = {"B1", "B2", "C1"}
 CARD_REQUIRED = ("id", "type", "level", "front", "back", "lesson")
 CARD_OPTIONAL = ("hint", "example", "note")
+# Spoken-language information: English meaning, register, one sentence on where it is used, everyday alternatives.
+CARD_SPOKEN = ("en", "register", "usage", "alt")
+REGISTERS = ("gesprochen", "neutral", "geschrieben")
 # ASCII stand-ins for umlauts that should never appear in German text.
 ASCII_UMLAUT_RE = re.compile(r"\b(fuer|ueber|koennen|moeglich|waehrend|gegenueber|grosse[nrms]?)\b", re.IGNORECASE)
 
@@ -154,8 +157,20 @@ def check_decks(errors):
             for field in CARD_OPTIONAL:
                 if field in card and not text_ok(card[field]):
                     errors.append(f"{where}: '{field}', when present, must be a non-empty string")
+            for field in ("en", "usage"):
+                if not text_ok(card.get(field)):
+                    errors.append(f"{where}: '{field}' must be a non-empty string")
+            if len(str(card.get("usage", ""))) > 160:
+                errors.append(f"{where}: 'usage' is longer than 160 characters")
+            if card.get("register") not in REGISTERS:
+                errors.append(f"{where}: 'register' must be one of {REGISTERS}")
+            alt = card.get("alt")
+            if not isinstance(alt, list) or not all(text_ok(a) for a in alt) or len(alt) > 3:
+                errors.append(f"{where}: 'alt' must be a list of up to three everyday alternatives (may be empty)")
+            elif card.get("register") == "geschrieben" and not alt:
+                errors.append(f"{where}: a card marked 'geschrieben' needs at least one spoken alternative in 'alt'")
             for field in card:
-                if field not in CARD_REQUIRED + CARD_OPTIONAL:
+                if field not in CARD_REQUIRED + CARD_OPTIONAL + CARD_SPOKEN:
                     errors.append(f"{where}: unknown field '{field}'")
             if card.get("type") not in types:
                 errors.append(f"{where}: type '{card.get('type')}' is not defined in the deck's 'types'")
@@ -357,10 +372,14 @@ def check_reading(errors):
     return total
 
 STEP_TYPES = ("story", "karten", "lesen", "grammatik", "luecken", "hoeren", "diktat", "sprachbausteine",
-              "aussprache", "sprechen", "schreiben", "zuordnen", "satzbau", "alltag")
+              "aussprache", "sprechen", "schreiben", "zuordnen", "satzbau", "alltag", "wortschatz", "spiel", "muendlich")
 # Every lesson needs at least one step of each of these kinds.
 STEP_REQUIRED = ("story", "karten", "lesen", "grammatik", "hoeren", "sprachbausteine", "aussprache",
-                 "sprechen", "schreiben", "alltag")
+                 "sprechen", "schreiben", "alltag", "muendlich", "spiel")
+GAMES = ("memory", "wortsalat", "blitz")
+SPOKEN_USAGE = ("haeufig", "teilweise", "selten")
+# Every card of a lesson must be put to work in at least this many of its steps (the card preview does not count).
+MIN_CARD_USES = 2
 NUMBERED_GAP_RE = re.compile(r"\{(\d+)\}")
 
 
@@ -437,9 +456,55 @@ def check_step(where, step, lesson_id, card_lesson, reading_ids, errors):
             else:
                 check_gap_item(w, item, errors)
 
+    if "uses" in step:
+        check_cards("uses", 1)
+    if "sagmal" in step and not text_ok(step["sagmal"]):
+        errors.append(f"{where}: 'sagmal', when present, must be a non-empty string")
+    for i, item in enumerate([x for f in ("items", "words") if isinstance(step.get(f), list) for x in step[f]]):
+        if isinstance(item, dict) and "card" in item and card_lesson.get(item["card"]) != lesson_id:
+            errors.append(f"{where} item {i + 1}: 'card' must be the id of a card of this lesson")
+
     if kind == "story":
         need_text("text")
         check_marks(str(step.get("text", "")))
+    elif kind == "wortschatz":
+        check_items(6)
+        if not all(isinstance(i, dict) and "card" in i for i in step.get("items") or []):
+            errors.append(f"{where}: every item needs 'card', the id of the card it practises")
+    elif kind == "muendlich":
+        need_text("intro")
+        tips = step.get("tips")
+        if not isinstance(tips, list) or len(tips) < 3 or not all(
+                isinstance(t, dict) and all(text_ok(t.get(f)) for f in ("tip", "text", "steif", "locker")) for t in tips):
+            errors.append(f"{where}: 'tips' must list at least three objects with 'tip', 'text', 'steif' and 'locker'")
+        check_items(3)
+    elif kind == "spiel":
+        game = step.get("game")
+        if game not in GAMES:
+            errors.append(f"{where}: 'game' must be one of {GAMES}")
+        elif game == "memory":
+            pairs = step.get("pairs")
+            if not isinstance(pairs, list) or not 5 <= len(pairs) <= 8 or not all(text_list(p, 2) and len(p) == 2 for p in pairs):
+                errors.append(f"{where}: 'pairs' must list five to eight [a, b] pairs")
+            elif len({x for p in pairs for x in p}) != 2 * len(pairs):
+                errors.append(f"{where}: every side of 'pairs' must be different")
+        elif game == "wortsalat":
+            words = step.get("words")
+            if not isinstance(words, list) or len(words) < 5 or not all(
+                    isinstance(w, dict) and text_ok(w.get("hint")) and re.fullmatch(r"[A-Za-zÄÖÜäöüß]{5,}", str(w.get("word", ""))) for w in words):
+                errors.append(f"{where}: 'words' must list at least five objects with a one-word 'word' (five letters or more) and a 'hint'")
+        elif game == "blitz":
+            need_text("prompt")
+            items = step.get("items")
+            if not isinstance(items, list) or len(items) < 8:
+                errors.append(f"{where}: 'items' must list at least eight quick questions")
+            else:
+                for i, item in enumerate(items):
+                    options = item.get("options") if isinstance(item, dict) else None
+                    if not isinstance(item, dict) or not text_ok(item.get("text")) or not text_list(options, 2) or len(options) > 3 \
+                            or len(set(options)) != len(options) or not isinstance(item.get("answer"), int) \
+                            or not 0 <= item["answer"] < len(options):
+                        errors.append(f"{where} item {i + 1}: needs 'text', two or three different 'options' and 'answer' (index)")
     elif kind == "karten":
         check_cards("preview", 4)
     elif kind == "lesen":
@@ -460,6 +525,16 @@ def check_step(where, step, lesson_id, card_lesson, reading_ids, errors):
             elif "head" in table and (not text_list(table["head"]) or len(table["head"]) != len(rows[0])):
                 errors.append(f"{where}: 'table.head' must have one entry per column")
         check_items(6)
+        spoken = step.get("spoken")
+        if not isinstance(spoken, dict) or spoken.get("usage") not in SPOKEN_USAGE or not text_ok(spoken.get("text")):
+            errors.append(f"{where}: 'spoken' must say how the structure lives in spoken German: 'usage' {SPOKEN_USAGE} and 'text'")
+        else:
+            alts = spoken.get("alternatives", [])
+            if not isinstance(alts, list) or not all(
+                    isinstance(a, dict) and text_ok(a.get("written")) and text_ok(a.get("spoken")) for a in alts):
+                errors.append(f"{where}: 'spoken.alternatives' must list objects with 'written' and 'spoken'")
+            elif len(alts) < 2:
+                errors.append(f"{where}: 'spoken.alternatives' must give at least two written/spoken pairs")
     elif kind == "luecken":
         check_items(4)
     elif kind == "hoeren":
@@ -534,6 +609,25 @@ def check_step(where, step, lesson_id, card_lesson, reading_ids, errors):
         need_text("text")
 
 
+def card_uses(lesson, readings):
+    """In which steps of a lesson each card is put to work: card id -> list of step ids (the card preview does not count)."""
+    out = {}
+    for step in lesson.get("steps", []):
+        if not isinstance(step, dict) or step.get("type") == "karten":
+            continue
+        ids = set(step.get("uses") or []) | set(step.get("cards") or [])
+        for item in [x for f in ("items", "words") if isinstance(step.get(f), list) for x in step[f]]:
+            if isinstance(item, dict) and item.get("card"):
+                ids.add(item["card"])
+        if step.get("type") == "story":
+            ids |= {cid for _, cid in MARK_RE.findall(str(step.get("text", "")))}
+        if step.get("type") == "lesen":
+            ids |= {cid for _, cid in MARK_RE.findall(str(readings.get(step.get("text"), "")))}
+        for cid in ids:
+            out.setdefault(cid, []).append(step.get("id"))
+    return out
+
+
 def check_lessons(errors):
     """Lessons: header, steps, references to cards and reading texts, and the card-to-lesson mapping."""
     card_lesson = {}
@@ -542,6 +636,13 @@ def check_lessons(errors):
         if isinstance(deck, dict) and isinstance(deck.get("cards"), list):
             card_lesson.update((c.get("id"), c.get("lesson")) for c in deck["cards"] if isinstance(c, dict))
     reading_ids = {os.path.splitext(os.path.basename(p))[0] for p in glob.glob("data/reading/*.json")} - {"index"}
+    readings = {}
+    for rid in reading_ids:
+        try:
+            with open(f"data/reading/{rid}.json", encoding="utf-8") as fh:
+                readings[rid] = json.load(fh).get("text", "")
+        except (ValueError, AttributeError):
+            pass
     lesson_ids, read_in, lessons = [], {}, []
     for path in check_listing("data/lessons", "lessons", errors):
         lesson = load(path, errors)
@@ -595,6 +696,16 @@ def check_lessons(errors):
                 errors.append(f"{path}: the lesson has no step of type '{kind}'")
         if any(a == b for a, b in zip(kinds, kinds[1:])):
             errors.append(f"{path}: two steps of the same type follow each other; mix the kinds of task")
+        games = [s.get("game") for s in steps if isinstance(s, dict) and s.get("type") == "spiel"]
+        if len(games) < 2 or len(set(games)) < 2:
+            errors.append(f"{path}: a lesson needs at least two 'spiel' steps with different games")
+        if lesson.get("minutes") != sum(s.get("minutes", 0) for s in steps if isinstance(s, dict)):
+            errors.append(f"{path}: 'minutes' must be the sum of the steps' minutes")
+        uses = card_uses(lesson, readings)
+        for cid in sorted(c for c, l in card_lesson.items() if l == lesson.get("id")):
+            if len(uses.get(cid, [])) < MIN_CARD_USES:
+                errors.append(f"{path}: card {cid} is used in {len(uses.get(cid, []))} step(s) {uses.get(cid, [])}; "
+                              f"it needs {MIN_CARD_USES} (see README, 'Cards and lessons')")
     for text in sorted(reading_ids - set(read_in)):
         errors.append(f"data/reading/{text}.json: not used by any lesson")
     per_lesson = {}
@@ -642,6 +753,26 @@ def main():
     prompts = check_writing(errors)
     questions = check_reading(errors)
     lessons = check_lessons(errors)
+    if "--lesson" in sys.argv:
+        # While one lesson is being written: show only what concerns it, and how often each of its cards is used.
+        lid = sys.argv[sys.argv.index("--lesson") + 1]
+        errors = [e for e in errors if f"/{lid}.json" in e and "assets/audio" not in e]
+        with open(f"data/lessons/{lid}.json", encoding="utf-8") as fh:
+            lesson = json.load(fh)
+        readings = {}
+        for step in lesson["steps"]:
+            if step.get("type") == "lesen":
+                with open(f"data/reading/{step['text']}.json", encoding="utf-8") as fh:
+                    readings[step["text"]] = json.load(fh).get("text", "")
+        uses = card_uses(lesson, readings)
+        counts = {}
+        for path in glob.glob("data/decks/*.json"):
+            with open(path, encoding="utf-8") as fh:
+                for card in json.load(fh).get("cards", []):
+                    if card.get("lesson") == lid:
+                        counts[card["id"]] = len(uses.get(card["id"], []))
+        spread = {n: sum(1 for v in counts.values() if (v if v < 3 else 3) == n) for n in range(4)}
+        print(f"{lid}: {len(counts)} cards, used in 0/1/2/3+ steps: {spread[0]}/{spread[1]}/{spread[2]}/{spread[3]}")
     if errors:
         print(f"{len(errors)} problem(s) found:\n")
         for e in errors:

@@ -172,6 +172,7 @@
         el("b", { lang: "de" }, card.back),
         card.hint ? el("p", { lang: "de" }, card.hint) : null,
         card.example ? el("p", { class: "muted small", lang: "de" }, card.example) : null,
+        window.Decks && Decks.spokenInfo ? Decks.spokenInfo(card) : null,
         el("p", { class: "small" }, prog[card.id] ? "Diese Karte lernst du schon. " : "Diese Karte ist noch neu für dich. ",
           card.deck && !card.deck.custom
             ? el("a", { href: "cards.html?deck=" + encodeURIComponent(card.deck.id) }, "Zum Stapel „" + card.deck.title + "“")
@@ -310,6 +311,7 @@
   function speak(parts, opts) {
     if (!canSpeak) return;
     opts = opts || {};
+    speakRun++;
     speechSynthesis.cancel();
     var voices = germanVoices();
     var list = typeof parts === "string" ? [{ text: parts }] : parts;
@@ -323,7 +325,57 @@
       speechSynthesis.speak(u);
     });
   }
-  function stopSpeaking() { if (canSpeak) speechSynthesis.cancel(); }
+  var speakRun = 0; // goes up whenever speech is stopped, so a reader knows its text was cut off
+  function stopSpeaking() { speakRun++; if (canSpeak) speechSynthesis.cancel(); }
+
+  /**
+   * Buttons that read a longer text aloud and can pause it. The text is spoken sentence by sentence;
+   * pausing stops after cutting off the current sentence and "Weiter" starts again with that sentence.
+   * (speechSynthesis.pause() is unreliable on phones, so it is not used.) Returns null without speech support.
+   */
+  function reader(text) {
+    if (!canSpeak) return null;
+    var flat = String(text).replace(/[…·↔≈→]/g, " ").replace(/\s+/g, " ").trim();
+    var sentences = flat.match(/[^.!?]+[.!?]+[“”"’')\]]*\s*|[^.!?]+$/g) || [flat];
+    var at = 0, state = "idle", run = 0;
+    var main = el("button", { class: "speak", type: "button" });
+    var stop = el("button", { class: "speak plain", type: "button", hidden: true }, App.icon("stop"), "Stopp");
+    var where = el("span", { class: "muted small", "aria-live": "polite" });
+    var box = el("div", { class: "btn-row reader" }, main, stop, where);
+
+    function show() {
+      main.textContent = "";
+      main.appendChild(App.icon(state === "playing" ? "pause" : state === "paused" ? "play" : "sound"));
+      main.appendChild(document.createTextNode(state === "playing" ? "Pause" : state === "paused" ? "Weiter vorlesen" : "Vorlesen lassen"));
+      stop.hidden = state === "idle";
+      where.textContent = state === "idle" ? "" : "Satz " + Math.min(at + 1, sentences.length) + " von " + sentences.length;
+    }
+    function reset() { state = "idle"; at = 0; show(); }
+    function next() {
+      if (at >= sentences.length) { reset(); return; }
+      show();
+      var mine = run = ++speakRun;
+      var u = new SpeechSynthesisUtterance(sentences[at]);
+      u.lang = "de-DE";
+      u.rate = 0.92;
+      u.onend = function () {
+        if (mine !== speakRun) { if (state === "playing") reset(); return; } // stopped from elsewhere
+        if (state !== "playing" || !box.isConnected) return;
+        at++;
+        next();
+      };
+      speechSynthesis.speak(u);
+    }
+    main.addEventListener("click", function () {
+      if (state === "playing") { state = "paused"; speakRun++; speechSynthesis.cancel(); show(); return; }
+      speechSynthesis.cancel();
+      state = "playing";
+      next();
+    });
+    stop.addEventListener("click", function () { speakRun++; speechSynthesis.cancel(); reset(); });
+    show();
+    return box;
+  }
 
   /**
    * A button that records the learner's voice and plays it back, for comparing with the model.
@@ -373,6 +425,6 @@
     parseText: parseText, marked: marked, plain: plain, markedText: markedText,
     essay: essay, essayQuestions: essayQuestions,
     label: label, tokens: tokens, used: used,
-    canSpeak: canSpeak, speak: speak, stopSpeaking: stopSpeaking, recorder: recorder
+    canSpeak: canSpeak, speak: speak, reader: reader, stopSpeaking: stopSpeaking, recorder: recorder
   };
 })();

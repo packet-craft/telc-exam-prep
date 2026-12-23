@@ -5,7 +5,7 @@
   "description": "Prüfungsphase in der WG: Meena merkt, dass sie beim Lernen alles falsch macht, was sie in der Lernpsychologie gelernt hat, und stellt einen Lernplan für alle auf. Carla hält dagegen.",
   "color": "butter",
   "grammar": "Konjunktiv II: Irreales in Gegenwart und Vergangenheit",
-  "minutes": 125,
+  "minutes": 162,
   "goals": [
     "Ich kann erklären, was die Psychologie über Lernen, Vergessen und Gewohnheiten weiß.",
     "Ich kann mit dem Konjunktiv II über Irreales sprechen: Bedingungen, Wünsche, Vergleiche und verpasste Gelegenheiten.",
@@ -18,8 +18,9 @@
       "type": "story",
       "title": "Zwei Uhr nachts",
       "minutes": 3,
-      "text": "Mitte Juli. In Leipzig ist es heiß, und in der WG ist es so still wie sonst nur an Sonntagen. Prüfungsphase. Jonas lernt Klimazonen, Carla liest Bourdieu, und Anjali hat ihr Modell auf dem Küchentisch aufgebaut, weil es im Wohnheim zu warm ist.\n\nMeena sitzt seit sieben Stunden über ihrem Skript zur Lernpsychologie. Es ist zwei Uhr nachts, und fast jede Zeile ist inzwischen gelb markiert.\n\n„Du [[machst|nv-023]] schon wieder Überstunden“, sagt Anjali und zeichnet weiter. „Was steht denn da so Wichtiges?“\n\nMeena liest vor: „Wiederlesen und Markieren erzeugen lediglich eine Illusion des Könnens.“ Sie legt den Stift weg. „Hätte ich das bloß im April gelesen!“\n\n„Du hast es im April gelesen“, sagt Anjali. „Da war es auch schon gelb.“\n\nMeena muss [[einräumen|ws-v-012]], dass das stimmt. Sie hat sich auf Lernpsychologie [[spezialisiert|vp-045]] und macht selbst alles falsch: aufschieben, Nachtschichten, kein einziger Selbsttest. Ein echter [[Zwiespalt|ws-n-032]], findet sie. Als ob eine Zahnärztin jeden Abend mit Schokolade ins Bett ginge.\n\n„Ab morgen [[stelle|px-102]] ich auf einen richtigen Lernplan um“, sagt sie. „Für die ganze WG.“\n\n„[[Es sei denn|ws-k-021]], du schiebst es auf“, sagt Anjali.",
-      "prompt": "Was weißt du über gutes Lernen und machst es trotzdem anders? Sag es dir einmal laut auf Deutsch."
+      "text": "Mitte Juli. In Leipzig ist es heiß, und in der WG ist es so still wie sonst nur an Sonntagen. Prüfungsphase. Jonas lernt Klimazonen, Carla liest Bourdieu, und Anjali [[arbeitet|vp-076]] am Küchentisch an ihrem Modell, weil es im Wohnheim zu warm ist.\n\nMeena sitzt seit sieben Stunden über ihrem Skript zur Lernpsychologie. Es ist zwei Uhr nachts, und fast jede Zeile ist inzwischen gelb markiert.\n\n„Du [[machst|nv-023]] schon wieder Überstunden“, sagt Anjali, ohne von ihrer Pappe aufzusehen. „Was steht denn da so Wichtiges?“\n\nMeena liest vor: „Wiederlesen und Markieren erzeugen lediglich eine Illusion des Könnens.“ Sie legt den Stift weg. „Hätte ich das bloß im April gelesen!“\n\n„Du hast es im April gelesen“, sagt Anjali. „Da war es auch schon gelb.“\n\nMeena muss [[einräumen|ws-v-012]], dass das stimmt. Sie hat sich auf Lernpsychologie [[spezialisiert|vp-045]] und macht selbst alles falsch: aufschieben, Nachtschichten, kein einziger Selbsttest. Ein echter [[Zwiespalt|ws-n-032]], findet sie. Als ob eine Zahnärztin jeden Abend mit Schokolade ins Bett ginge.\n\n„Ab morgen [[stelle|px-102]] ich auf einen richtigen Lernplan um“, sagt sie. „Für die ganze WG.“\n\n„[[Es sei denn|ws-k-021]], du schiebst es auf“, sagt Anjali.",
+      "prompt": "Was weißt du über gutes Lernen und machst es trotzdem anders? Sag es dir einmal laut auf Deutsch.",
+      "sagmal": "„Ein echter Zwiespalt“ klingt nach Buch. Im Gespräch würde Meena sagen: „Ich bin da total hin- und hergerissen.“"
     },
     {
       "id": "s2",
@@ -58,24 +59,26 @@
       "type": "hoeren",
       "title": "Lernen ohne Nachtschicht",
       "minutes": 8,
+      "uses": ["nv-006", "c1-nv-025", "np-026", "ap-005", "nv-014"],
+      "sagmal": "„Na klar“, „mal ehrlich“, „sozusagen“, „eben“: Solche kleinen Wörter machen ein Gespräch lebendig. In einem geschriebenen Text würdest du die meisten davon streichen.",
       "intro": "Beim Frühstück läuft in der WG-Küche der Campus-Podcast. Der Moderator spricht mit einer Lernpsychologin über die Prüfungszeit. Achte auch darauf, wo die beiden den Konjunktiv II verwenden.",
       "speakers": {
         "M": { "name": "Moderator", "voice": "m" },
         "L": { "name": "Katrin Lindner", "voice": "f" }
       },
       "transcript": [
-        { "speaker": "M", "text": "Herzlich willkommen bei „Kopfsache“, dem Campus-Podcast. Es ist Prüfungszeit, und die Bibliothek ist nachts voller als tagsüber. Bei mir ist die Lernpsychologin Katrin Lindner. Frau Lindner, Hand aufs Herz: Haben Sie als Studentin Nachtschichten gemacht?" },
+        { "speaker": "M", "text": "Herzlich willkommen bei „Kopfsache“, dem Campus-Podcast. Es ist Prüfungszeit, und die Bibliothek ist nachts voller als tagsüber. Bei mir ist die Lernpsychologin Katrin Lindner. Frau Lindner, darf ich Ihnen gleich eine persönliche Frage stellen? Haben Sie als Studentin Nachtschichten gemacht?" },
         { "speaker": "L", "text": "Na klar, und zwar reichlich. Ich habe so getan, als ob Schlaf Zeitverschwendung wäre. Hätte ich damals gewusst, was ich heute weiß, hätte ich mir einiges erspart." },
         { "speaker": "M", "text": "Was wissen Sie denn heute?" },
-        { "speaker": "L", "text": "Dass das Gehirn nachts sozusagen aufräumt. Was man tagsüber gelernt hat, wird im Schlaf gefestigt. Wer durchmacht, liest also viel und behält wenig." },
+        { "speaker": "L", "text": "Dass das Gehirn nachts sozusagen aufräumt. Was man tagsüber gelernt hat, wird im Schlaf gefestigt. Dass Schlaf zum Lernen dazugehört, steht für mich außer Frage. Wer durchmacht, liest also viel und behält wenig." },
         { "speaker": "M", "text": "Aber mal ehrlich: Wenn die Prüfung übermorgen ist, hilft mir das auch nicht mehr." },
-        { "speaker": "L", "text": "Doch, ein bisschen schon. Hören Sie auf, alles noch einmal zu lesen. Klappen Sie das Skript zu und schreiben Sie auf, was Sie noch wissen. Das fühlt sich furchtbar an, ich weiß, aber genau dieses Suchen im Kopf bringt etwas." },
+        { "speaker": "L", "text": "Doch, ein bisschen schon. Hören Sie auf, alles noch einmal zu lesen. Klappen Sie das Skript zu und schreiben Sie auf, was Sie noch wissen. Das fühlt sich furchtbar an, ich weiß, aber genau dieses Suchen im Kopf ist der beste Schutz vor dem Vergessen." },
         { "speaker": "M", "text": "Und das Markieren? Meine Skripte waren immer wunderschön bunt." },
         { "speaker": "L", "text": "Meine auch! Das schadet nicht, nützt aber eben kaum. Man hat hinterher nur das Gefühl, fleißig gewesen zu sein." },
         { "speaker": "M", "text": "Viele fangen ja gar nicht erst an. Was raten Sie Leuten, die alles vor sich herschieben?" },
         { "speaker": "L", "text": "Machen Sie den Anfang lächerlich klein. Also nicht „heute lerne ich Statistik“, sondern „wenn ich meinen Kaffee ausgetrunken habe, löse ich eine einzige Aufgabe“. Meistens bleibt man dann sowieso dran." },
-        { "speaker": "M", "text": "Und wenn nicht?" },
-        { "speaker": "L", "text": "Dann haben Sie immerhin eine Aufgabe mehr gelöst als gestern. An Ihrer Stelle würde ich übrigens das Handy in ein anderes Zimmer bringen. Nicht umdrehen, nicht leise stellen, wegbringen." },
+        { "speaker": "M", "text": "Ist das auch für Leute geeignet, die erst unter Druck in Gang kommen?" },
+        { "speaker": "L", "text": "Gerade für die. Setzen Sie sich selbst eine Frist, am besten vor Zeugen: „Bis Freitag zeige ich dir meine Gliederung.“ An Ihrer Stelle würde ich übrigens das Handy in ein anderes Zimmer bringen. Nicht umdrehen, nicht leise stellen, wegbringen." },
         { "speaker": "M", "text": "Das war deutlich. Vielen Dank, Frau Lindner, und allen da draußen: Schlafen Sie gut!" }
       ],
       "items": [
@@ -84,7 +87,27 @@
         { "question": "Was empfiehlt sie, wenn die Prüfung schon übermorgen ist?", "options": ["Das ganze Skript noch einmal gründlich zu lesen.", "Die wichtigsten Stellen farbig zu markieren.", "Das Skript zu schließen und aus dem Gedächtnis aufzuschreiben, was man weiß."], "answer": 2, "explanation": "„Klappen Sie das Skript zu und schreiben Sie auf, was Sie noch wissen.“" },
         { "question": "Frau Lindner hat ihre Skripte früher selbst bunt markiert.", "options": ["Richtig", "Falsch"], "answer": 0, "explanation": "Der Moderator sagt, seine Skripte seien immer bunt gewesen, und sie antwortet: „Meine auch!“" },
         { "question": "Was rät sie Menschen, die alles vor sich herschieben?", "options": ["Sich für den ganzen Tag ein großes Ziel vorzunehmen.", "Mit einem sehr kleinen Schritt anzufangen, der an einen festen Moment geknüpft ist.", "Erst dann anzufangen, wenn sie wirklich Lust haben."], "answer": 1, "explanation": "„Machen Sie den Anfang lächerlich klein“: nach dem Kaffee eine einzige Aufgabe lösen." },
+        { "question": "Was empfiehlt sie Menschen, die erst unter Druck anfangen?", "options": ["Sich selbst eine Frist zu setzen und jemandem davon zu erzählen.", "Bis zum letzten Abend zu warten, weil der Druck dann am größten ist.", "Sich nach jedem verlorenen Tag Vorwürfe zu machen."], "answer": 0, "explanation": "„Setzen Sie sich selbst eine Frist, am besten vor Zeugen.“" },
         { "question": "Nach Frau Lindners Meinung genügt es, das Handy beim Lernen umzudrehen.", "options": ["Richtig", "Falsch"], "answer": 1, "explanation": "„Nicht umdrehen, nicht leise stellen, wegbringen.“ Das Handy soll in ein anderes Zimmer." }
+      ]
+    },
+    {
+      "id": "s17",
+      "type": "wortschatz",
+      "title": "Welches Verb gehört dazu?",
+      "minutes": 6,
+      "lead": "Feste Verbindungen aus Nomen und Verb: Das Nomen kennst du, aber nur ein Verb passt dazu. Wähle es aus.",
+      "items": [
+        { "text": "In der Prüfungsphase {macht} Meena jede Nacht Überstunden am Schreibtisch.", "choices": ["macht", "tut", "nimmt"], "card": "nv-023", "explanation": "Überstunden machen = länger arbeiten als normal." },
+        { "text": "In der Vorlesung traut sich kaum jemand, eine Frage zu {stellen}.", "choices": ["legen", "stellen", "setzen"], "card": "nv-006", "explanation": "eine Frage stellen = fragen." },
+        { "text": "Die Dozentin hat uns für die Hausarbeit eine Frist bis Ende August {gesetzt}.", "choices": ["gelegt", "gezogen", "gesetzt"], "card": "nv-014", "explanation": "jemandem eine Frist setzen = sagen, bis wann etwas fertig sein muss." },
+        { "text": "Wer nach einer durchlernten Nacht Fahrrad fährt, {bringt} sich und andere in Gefahr.", "choices": ["bringt", "stellt", "zieht"], "card": "nv-036", "explanation": "jemanden oder sich in Gefahr bringen = gefährden." },
+        { "text": "Frau Prof. Albrecht hat Meena eine Stelle als Tutorin in Aussicht {gestellt}.", "choices": ["gebracht", "gestellt", "gesetzt"], "card": "nv-050", "explanation": "jemandem etwas in Aussicht stellen = sagen, dass er es wahrscheinlich bekommt." },
+        { "text": "Jonas war nicht zu erreichen, also hat ihm Oma Gerda eine Nachricht auf der Mailbox {hinterlassen}.", "choices": ["verlassen", "überlassen", "hinterlassen"], "card": "nv-064", "explanation": "eine Nachricht hinterlassen: für jemanden, der gerade nicht da ist." },
+        { "text": "Meenas Lernplan hat in der Fachschaft viel Anerkennung {gefunden}.", "choices": ["gefunden", "genommen", "gemacht"], "card": "c1-nv-008", "explanation": "Anerkennung finden = anerkannt und geschätzt werden." },
+        { "text": "Dass Jonas ein guter Lehrer wird, {steht} für Oma Gerda außer Frage.", "choices": ["liegt", "steht", "kommt"], "card": "c1-nv-025", "explanation": "außer Frage stehen = ganz sicher sein." },
+        { "text": "In ihrem Referat {zieht} Carla einen Vergleich zwischen zwei Studien.", "choices": ["nimmt", "führt", "zieht"], "card": "c1-nv-042", "explanation": "einen Vergleich ziehen (oder anstellen) = vergleichen." },
+        { "text": "Der Vorteil des verteilten Lernens {kommt} erst nach einigen Wochen zum Tragen.", "choices": ["kommt", "geht", "bringt"], "card": "c1-nv-058", "explanation": "zum Tragen kommen = wirksam werden, eine Wirkung zeigen." }
       ]
     },
     {
@@ -114,6 +137,17 @@
         ]
       },
       "tip": "Sag nicht „wenn ich haben würde“ oder „wenn ich sein würde“, sondern „wenn ich hätte“ und „wenn ich wäre“. Und merk dir für die Vergangenheit: Ob Perfekt, Präteritum oder Plusquamperfekt, im Konjunktiv II wird daraus immer hätte / wäre + Partizip II.",
+      "spoken": {
+        "usage": "teilweise",
+        "text": "Der Konjunktiv II ist im gesprochenen Deutsch sehr lebendig, aber fast nur in zwei Gestalten: als würde + Infinitiv und in den kurzen Formen wäre, hätte, könnte, müsste, sollte, wüsste. Formen wie „käme“, „ginge“ oder „schliefe“ hörst du in Vorträgen und liest du in der Zeitung; in der WG-Küche heißt es „würde kommen“, „würde gehen“. Die Vergangenheit mit hätte / wäre + Partizip II ist dagegen überall ganz normal. Nach „als ob“ steht im Alltag oft einfach der Indikativ („als ob sie ausgeschlafen ist“); in der Prüfung schreibst du den Konjunktiv.",
+        "alternatives": [
+          { "written": "Wenn sie hier wäre, käme sie mit.", "spoken": "Wenn sie hier wär, würde sie mitkommen." },
+          { "written": "Ginge es nach Carla, gäbe es keinen Lernplan.", "spoken": "Wenn’s nach Carla gehen würde, gäb’s gar keinen Lernplan." },
+          { "written": "Hätte ich früher angefangen, müsste ich jetzt nicht die Nacht durchlernen.", "spoken": "Wenn ich früher angefangen hätte, müsste ich jetzt nicht die Nacht durchmachen." },
+          { "written": "Carla tut so, als wäre sie ausgeschlafen.", "spoken": "Carla tut so, als ob sie ausgeschlafen wär." },
+          { "written": "An Ihrer Stelle würde ich das Handy in ein anderes Zimmer bringen.", "spoken": "Ich würd das Handy an deiner Stelle einfach woanders hinlegen." }
+        ]
+      },
       "lead": "Forme um oder ergänze. Über den meisten Lücken steht, was wirklich geschehen ist; du schreibst, was anders hätte sein können.",
       "items": [
         { "source": "Ich habe keine Zeit, deshalb wiederhole ich die Karten nicht.", "text": "Wenn ich Zeit {hätte}, {würde} ich die Karten wiederholen.", "explanation": "Irreale Bedingung in der Gegenwart: im wenn-Satz „hätte“ (nicht „haben würde“), im Hauptsatz würde + Infinitiv." },
@@ -144,15 +178,16 @@
       "id": "s8",
       "type": "story",
       "title": "Der Plan am Kühlschrank",
-      "minutes": 3,
-      "text": "Am nächsten Morgen hängt ein großes Blatt am Kühlschrank. „WG-Lernplan“ steht darüber, in vier Farben.\n\n„Von acht bis zwölf lernen wir in Blöcken von fünfundzwanzig Minuten“, erklärt Meena. „Abends fragen wir uns gegenseitig ab, und um elf ist Schluss. Schlaf ist [[ausschlaggebend für|c1-ap-025]] das Gedächtnis.“\n\nCarla verschränkt die Arme. „Ich habe einen [[Einwand gegen|c1-np-010]] deinen Plan. Genauer gesagt drei. Erstens lerne ich nachts am besten. Zweitens [[gilt|c1-vp-049b]], was im Labor herauskommt, noch lange nicht für mich. Und drittens bin ich mit dem Wort ‚Schluss‘ nicht [[einverstanden|ap-011]].“\n\n„Wenn du nachts wirklich am besten lernen würdest, hättest du gestern nicht um drei Uhr Nudeln gekocht“, sagt Jonas.\n\nMeena [[weicht|px-055]] dem Streit nicht aus. „Du musst nicht mitmachen. Aber an deiner Stelle würde ich es eine Woche lang ausprobieren. Als Experiment.“\n\n„Mit Kontrollgruppe?“, fragt Carla.\n\n„Wenn du nicht mitmachst, bist du die Kontrollgruppe.“\n\nCarla lacht und [[besteht|vp-015a]] nur noch auf einer Änderung: Kaffee gilt nicht als Pause, sondern als Grundrecht. Meena schreibt es in Grün dazu.\n\nAm Abend fragt Jonas sie Vokabeln ab. Auf Tamil.",
+      "minutes": 4,
+      "text": "Am nächsten Morgen hängt ein großes Blatt am Kühlschrank. „WG-Lernplan“ steht darüber, in vier Farben.\n\n„Der Plan [[sieht|px-069]] vormittags Blöcke von fünfundzwanzig Minuten vor“, erklärt Meena. „Abends fragen wir uns gegenseitig ab, und um elf ist Schluss. Schlaf ist [[ausschlaggebend für|c1-ap-025]] das Gedächtnis. Um den Wecker [[kümmere|vp-004]] ich mich.“\n\nCarla verschränkt die Arme. „Ich habe einiges zu [[beanstanden|ws-v-044]]. Genauer gesagt habe ich drei [[Einwände gegen|c1-np-010]] deinen Plan. Erstens lerne ich nachts am besten. Zweitens [[gilt|c1-vp-049b]], was im Labor herauskommt, noch lange nicht für mich. Und drittens bin ich mit dem Wort ‚Schluss‘ nicht [[einverstanden|ap-011]].“\n\n„Besonders [[stichhaltig|ws-a-016]] ist das nicht“, sagt Jonas. „Wenn du nachts wirklich am besten lernen würdest, hättest du gestern nicht um drei Uhr Nudeln gekocht.“\n\nMeena [[weicht|px-055]] dem Streit nicht aus. Sie [[führt|px-042]] zwei Experimente aus ihrem Skript an und [[vertritt|px-023]] die Auffassung, dass auch Nachtmenschen ihren Schlaf brauchen. „Niemand ist zum Mitmachen [[verpflichtet|ap-027]]. Aber an deiner Stelle würde ich es eine Woche lang ausprobieren. Als Experiment.“\n\n„Mit Kontrollgruppe?“, fragt Carla.\n\n„Wenn du nicht mitmachst, bist du die Kontrollgruppe.“\n\nCarla lacht und [[besteht|vp-015a]] nur noch auf einer Änderung: Kaffee zählt nicht als Pause, sondern als Grundrecht. Meena schreibt es in Grün dazu.\n\nAm Abend fragt Jonas sie Vokabeln ab. Auf Tamil.",
       "prompt": "Wer hat recht, Meena oder Carla? Was würdest du an Carlas Stelle tun?"
     },
     {
       "id": "s9",
       "type": "aussprache",
       "title": "ÜBERsetzen oder überSETZen?",
-      "minutes": 6,
+      "minutes": 7,
+      "uses": ["px-088", "px-042", "px-023", "px-007", "px-069"],
       "focus": "Wortakzent bei trennbaren und untrennbaren Verben und bei Fremdwörtern",
       "explanation": "Im Tamil und im Malayalam ist der Wortakzent schwach und liegt meist am Wortanfang; die Bedeutung eines Wortes hängt nie von ihm ab. Im Deutschen ist das anders: Die betonte Silbe ist deutlich lauter, länger und höher, und manchmal entscheidet sie über die Bedeutung. Wer mit der Fähre ÜBERsetzt, fährt ans andere Ufer. Wer einen Text überSETZT, überträgt ihn in eine andere Sprache.\n\nDie Regel ist einfach: Bei trennbaren Verben ist das Präfix betont (ANfangen, AUFschieben), bei untrennbaren der Verbstamm (verGESsen, beHALten). Fremdwörter wie Psychologie, Motivation oder Experiment tragen den Akzent weit hinten. Und anders als im Englischen wird das p in „Ps-“ gesprochen: p und s direkt hintereinander.",
       "tip": "Klopf bei der betonten Silbe mit der Hand auf den Tisch und zieh sie etwas in die Länge. Zur Probe bildest du einen Satz im Präsens: Wandert das Präfix ans Satzende (ich fange an), dann ist es betont. Für „Ps-“ schließt du kurz die Lippen und lässt sie direkt in das s hinein aufspringen.",
@@ -166,6 +201,9 @@
         { "text": "die Motivation, die Konzentration, das Experiment", "note": "MotivaTION, KonzentraTION, ExperiMENT: Der Akzent liegt auf der letzten Silbe." },
         { "text": "Ich wiederhole die Vokabeln, bevor ich sie vergesse.", "note": "wiederHOle, VoKAbeln, verGESse" },
         { "text": "Meena schiebt nichts mehr auf: Sie fängt heute an.", "note": "Das abgetrennte Präfix am Satzende ist betont: AUF, AN." },
+        { "text": "Meena geht freundlich mit sich um. – Carla umgeht das Thema.", "note": "UMgehen mit (behandeln, trennbar): geht … UM – umGEhen (vermeiden, untrennbar): umGEHT" },
+        { "text": "Meena führt zwei Experimente an, und Carla vertritt eine andere Meinung.", "note": "ANführen (trennbar): führt … AN – verTREten (untrennbar): verTRITT" },
+        { "text": "Die Sprechstunde entfällt, aber der Plan sieht eine Pause vor.", "note": "entFALlen (untrennbar): entFÄLLT – VORsehen (trennbar): sieht … VOR" },
         { "text": "Wer übersetzt, setzt nicht über, und wer wiederholt, holt nichts wieder.", "note": "Zungenbrecher: überSETZT – setzt ÜBER; wiederHOLT – holt WIEder. Erst langsam, dann schneller." }
       ]
     },
@@ -174,6 +212,8 @@
       "type": "sprachbausteine",
       "title": "Warum wir aufschieben",
       "minutes": 8,
+      "uses": ["px-055", "vp-064", "nv-036", "px-088", "c1-ap-025", "ws-k-021"],
+      "sagmal": "„Fachleute gehen davon aus, dass …“ klingt nach Zeitung. Im Gespräch hörst du dieselbe Wendung kürzer: „Ich geh mal davon aus, dass …“ oder einfach „Ich denk mal, …“.",
       "lead": "Meena hat für den Fachschaftsblog einen kurzen Text über das Aufschieben geschrieben. Wähle für jede Lücke das passende Wort.",
       "text": "{1} näher die Prüfung rückt, desto verlockender wirkt plötzlich sogar das Putzen des Kühlschranks. Wer aufschiebt, ist deshalb noch lange nicht faul. Meist weicht er einer Aufgabe {2}, die Angst oder Langeweile auslöst. Kurzfristig fühlt sich das gut an, {3} wächst langfristig der Druck.\n\nFachleute gehen {4} aus, dass Vorwürfe wenig helfen. Wer sich nach einem verlorenen Tag beschimpft, bringt sich nur {5} Gefahr, am nächsten Tag noch mehr aufzuschieben. Hilfreicher ist es, freundlich mit sich selbst {6} und die Aufgabe in kleine Schritte zu zerlegen.\n\nAusschlaggebend {7} den Erfolg ist außerdem ein fester Auslöser: „Wenn ich gefrühstückt habe, setze ich mich für zwanzig Minuten an den Schreibtisch.“ Solche Vorsätze wirken, {8} sie konkret sind. Auch der Stress vor der Prüfung lässt sich so verringern, {9}, man verzichtet dafür auf Schlaf. Viele Studierende sagen nach der Prüfung: „{10} ich doch nur früher angefangen!“ Besser ist es, heute damit zu beginnen.",
       "gaps": [
@@ -187,6 +227,29 @@
         { "options": ["sodass", "sofern", "obwohl", "damit"], "answer": 1, "explanation": "sofern = vorausgesetzt, dass. Die Vorsätze wirken nur unter dieser Bedingung. Die anderen Konjunktionen nennen eine Folge, einen Gegengrund oder ein Ziel." },
         { "options": ["außer wenn", "falls nicht", "ohne dass", "es sei denn"], "answer": 3, "explanation": "Nach „es sei denn,“ folgt ein Hauptsatz (man verzichtet …). Nach den anderen drei müsste das Verb am Ende stehen." },
         { "options": ["Würde", "Wäre", "Hätte", "Habe"], "answer": 2, "explanation": "Irrealer Wunsch in der Vergangenheit: „anfangen“ bildet das Perfekt mit haben, also „Hätte ich … angefangen!“" }
+      ]
+    },
+    {
+      "id": "s21",
+      "type": "spiel",
+      "game": "blitz",
+      "title": "Präpositionen im Sekundentakt",
+      "minutes": 3,
+      "lead": "Nicht nachdenken, tippen. Zwölf Wörter, zwölf Präpositionen.",
+      "prompt": "Welche Präposition passt?",
+      "items": [
+        { "text": "die Bewerbung … eine Stelle", "options": ["um", "an", "nach"], "answer": 0, "card": "np-002" },
+        { "text": "die Auskunft … die Noten", "options": ["auf", "über", "an"], "answer": 1, "card": "np-013" },
+        { "text": "der Schutz … dem Vergessen", "options": ["für", "mit", "vor"], "answer": 2, "card": "np-026" },
+        { "text": "verpflichtet … einer Zahlung", "options": ["an", "zu", "auf"], "answer": 1, "card": "ap-027" },
+        { "text": "haften … den Schaden", "options": ["an", "für", "um"], "answer": 1, "card": "vp-032" },
+        { "text": "sich distanzieren … dem Plan", "options": ["aus", "bei", "von"], "answer": 2, "card": "c1-vp-009" },
+        { "text": "empört … die Note", "options": ["an", "nach", "über"], "answer": 2, "card": "c1-ap-009" },
+        { "text": "sich erkundigen … dem Termin", "options": ["an", "nach", "vor"], "answer": 1, "card": "vp-022" },
+        { "text": "sich freuen … die bestandene Prüfung", "options": ["über", "um", "nach"], "answer": 0, "card": "vp-009b" },
+        { "text": "sich kümmern … den Abwasch", "options": ["für", "um", "über"], "answer": 1, "card": "vp-004" },
+        { "text": "Das gilt … alle in der WG.", "options": ["für", "zu", "an"], "answer": 0, "card": "c1-vp-049b" },
+        { "text": "geeignet … das Sprachenlernen", "options": ["auf", "an", "für"], "answer": 2, "card": "ap-005" }
       ]
     },
     {
@@ -205,20 +268,43 @@
       ]
     },
     {
-      "id": "s12",
-      "type": "luecken",
-      "title": "Kurze Pausen, fester Plan",
+      "id": "s18",
+      "type": "wortschatz",
+      "title": "Verben mit Gewicht",
       "minutes": 6,
-      "lead": "In den ersten vier Sätzen fehlen Adjektivendungen, in den anderen Präpositionen. Achte bei den Endungen darauf, ob ein Artikelwort davorsteht.",
+      "lead": "Diese Verben liest du in Uni-Mails, Zeitungen und Bescheiden. Hier stehen sie in Sätzen aus der WG. Wähle das passende Wort oder ergänze die Präposition.",
       "items": [
-        { "text": "Nach einer lang{en} Nacht ohne ausreichend{en} Schlaf lässt die Konzentration schnell nach.", "explanation": "nach + Dativ, nach „einer“: -en. ohne + Akkusativ, maskulin ohne Artikel: -en (den Schlaf)." },
-        { "text": "Mit kurz{en} Pausen und fest{em} Plan lernt es sich deutlich leichter.", "explanation": "mit + Dativ ohne Artikel: Plural -en (den Pausen), maskulin -em (dem Plan)." },
-        { "text": "Trotz groß{er} Müdigkeit sitzt Meena um zwei Uhr nachts noch über ihrem gelb{en} Skript.", "explanation": "trotz + Genitiv, feminin ohne Artikel: -er. über + Dativ, nach „ihrem“: -en." },
-        { "text": "Regelmäßig{es} Wiederholen in wachsend{en} Abständen ist wirksamer als stundenlang{es} Lesen.", "explanation": "Nominativ neutrum ohne Artikel: -es (das Wiederholen, das Lesen). in + Dativ Plural ohne Artikel: -en." },
-        { "text": "Meena hat sich {auf} Lernpsychologie spezialisiert und kümmert sich jetzt {um} den Lernplan der WG.", "explanation": "sich spezialisieren auf + Akk.; sich kümmern um + Akk." },
-        { "text": "Carla ist {mit} dem Plan nicht einverstanden und besteht {auf} ihrem Kaffee.", "explanation": "einverstanden mit + Dat.; bestehen auf + Dat." },
-        { "text": "Die Empfehlungen stützen sich {auf} zahlreiche Experimente; {an} ihrer Wirksamkeit gibt es kaum Zweifel.", "explanation": "sich stützen auf + Akk.; der Zweifel an + Dat." },
-        { "text": "Jonas erkundigt sich {nach} dem Prüfungstermin und freut sich {über} die Eins, die er gestern bekommen hat.", "explanation": "sich erkundigen nach + Dat.; sich freuen über + Akk. bei etwas, das schon geschehen ist (auf + Akk. nur bei etwas Zukünftigem)." }
+        { "text": "Wegen der Hitze {entfällt} die Vorlesung am Freitagnachmittag.", "choices": ["entfällt", "verfällt", "zerfällt"], "card": "px-007", "explanation": "entfallen (untrennbar) = nicht stattfinden. „verfallen“ sagt man von Gutscheinen, „zerfallen“ von alten Mauern." },
+        { "text": "Carla {vertritt} die Auffassung, dass jeder Mensch anders lernt.", "choices": ["betritt", "vertritt", "übertritt"], "card": "px-023", "explanation": "eine Auffassung, Meinung oder Position vertreten = sie haben und offen sagen." },
+        { "text": "Als Beweis {führt} Meena zwei Experimente aus ihrem Skript an.", "choices": ["zieht", "hält", "führt"], "card": "px-042", "explanation": "anführen (trennbar) = als Grund, Beweis oder Beispiel nennen." },
+        { "text": "Der Lernplan {sieht} nach jedem Block fünf Minuten Pause vor.", "choices": ["sieht", "geht", "steht"], "card": "px-069", "explanation": "vorsehen (trennbar) = planen, festlegen. Subjekt ist oft ein Plan, ein Gesetz oder ein Vertrag." },
+        { "text": "Carla hält ihre Note für ungerecht und will sie beim Prüfungsamt {anfechten}.", "choices": ["anführen", "anfechten", "anstellen"], "card": "ws-v-002", "explanation": "anfechten = offiziell bestreiten, dass etwas gültig ist (eine Note, einen Bescheid, ein Urteil)." },
+        { "text": "Der Vermieter hatte bei der Wohnungsübergabe nichts zu {beanstanden}.", "choices": ["beantragen", "beauftragen", "beanstanden"], "card": "ws-v-044", "explanation": "beanstanden = als fehlerhaft kritisieren, bemängeln." },
+        { "text": "Mit einer Kurve an der Tafel {veranschaulicht} Frau Prof. Albrecht, wie schnell wir vergessen.", "choices": ["veranschaulicht", "veranstaltet", "verursacht"], "card": "ws-v-025", "explanation": "veranschaulichen = mit Bildern oder Beispielen deutlich machen." },
+        { "text": "Jonas hat den Wecker nicht gehört; {infolgedessen} kam er zu spät zur Klausur.", "choices": ["trotzdem", "infolgedessen", "es sei denn"], "card": "ws-k-009", "explanation": "infolgedessen = als Folge davon. Der überhörte Wecker ist die Ursache, die Verspätung die Folge." },
+        { "text": "Wer in der WG etwas kaputt macht, haftet selbst {für} den Schaden.", "card": "vp-032", "explanation": "haften für + Akk. = für einen Schaden bezahlen müssen." },
+        { "text": "Carla distanziert sich ausdrücklich {von} dem Plan am Kühlschrank.", "card": "c1-vp-009", "explanation": "sich distanzieren von + Dat. = deutlich sagen, dass man damit nichts zu tun haben will." }
+      ]
+    },
+    {
+      "id": "s22",
+      "type": "muendlich",
+      "title": "So klingt’s natürlich: Konjunktiv II in der WG-Küche",
+      "minutes": 6,
+      "intro": "Den Konjunktiv II hörst du im Alltag ständig: bei Ratschlägen, Bitten und immer dann, wenn sich jemand über Verpasstes ärgert. Nur klingt er dort anders als in der Grammatiktabelle. Formen wie „käme“ oder „ginge“ sind richtig, wirken am Küchentisch aber wie aus einem Vortrag. Hier siehst du, was Meena, Carla und Jonas wirklich sagen, und was davon nur ins Gespräch oder in den Chat gehört.",
+      "tips": [
+        { "tip": "Vollverben: lieber „würde“ + Infinitiv", "text": "Im Gespräch bildest du den Konjunktiv II von fast allen Vollverben mit würde + Infinitiv. „käme“, „ginge“ oder „schliefe“ sind korrekt und in der Prüfung willkommen, klingen unter Freunden aber nach Vorlesung.", "steif": "Wenn Carla früher schliefe, käme sie morgens leichter aus dem Bett.", "locker": "Wenn Carla früher schlafen würde, würde sie morgens leichter aus dem Bett kommen." },
+        { "tip": "Aber immer: wäre, hätte, könnte, müsste", "text": "Bei sein, haben und den Modalverben nimmt auch im Alltag niemand „würde“; „haben würde“ klingt umständlich. Beim Sprechen fällt oft nur das -e weg: wär, hätt, könnt. So schreibst du es höchstens im Chat.", "steif": "Wenn ich mehr Zeit haben würde, würde ich mitmachen können.", "locker": "Wenn ich mehr Zeit hätte, könnte ich mitmachen." },
+        { "tip": "Ratschläge: kurz und mit „doch“, „einfach“, „mal“", "text": "Ein Rat unter Freunden ist kurz. Aus „würde“ wird „würd“, und kleine Wörter wie doch, einfach und mal sorgen dafür, dass er freundlich klingt und nicht belehrend. In der Prüfung und in Mails schreibst du „würde“ und „es“ aus.", "steif": "An deiner Stelle würde ich das Handy in ein anderes Zimmer bringen. Du solltest es ausprobieren.", "locker": "Ich würd an deiner Stelle das Handy einfach in ein anderes Zimmer legen. Probier’s doch mal!" },
+        { "tip": "Bitten: „Könntest du mal …?“", "text": "Höflich heißt im Alltag nicht lang. „Könntest du …?“, „Würdest du …?“ oder „Hättest du kurz Zeit?“ genügen, dazu ein „mal“ oder „kurz“. „Wären Sie so freundlich, …“ gehört in den Brief ans Prüfungsamt.", "steif": "Wärst du so freundlich, mich heute Abend die Vokabeln abzufragen?", "locker": "Könntest du mich heute Abend mal kurz abfragen?" },
+        { "tip": "Ärger über Verpasstes: „Hätte ich mal …“", "text": "Wer sich über sich selbst ärgert, sagt im Gespräch gern „Hätte ich mal …“ oder „Hätt ich bloß …“. Dieses „mal“ ist typisch gesprochen; im geschriebenen Text nimmst du „doch“, „nur“ oder „bloß“.", "steif": "Wenn ich doch nur früher mit dem Lernen begonnen hätte!", "locker": "Hätt ich mal früher angefangen!" }
+      ],
+      "items": [
+        { "question": "Jonas gibt Carla abends in der Küche einen Rat. Was klingt am natürlichsten?", "options": ["An deiner Stelle ginge ich jetzt ins Bett.", "Ich würd an deiner Stelle jetzt ins Bett gehen.", "An deiner Stelle würde ich jetzt ins Bett gegangen."], "answer": 1, "explanation": "Im Gespräch: würde + Infinitiv, oft zu „würd“ verkürzt. „ginge“ ist richtig, klingt aber sehr gewählt. Der dritte Satz ist falsch: Nach „würde“ steht der Infinitiv." },
+        { "question": "Welcher Satzanfang ist auch im lockeren Gespräch der übliche?", "options": ["Wenn ich Zeit hätte, …", "Wenn ich Zeit haben würde, …"], "answer": 0, "explanation": "Bei haben, sein und den Modalverben bleibt es immer bei der eigenen Form: hätte, wäre, könnte, müsste." },
+        { "question": "Meena möchte, dass Jonas das Fenster zumacht. Wie bittet sie höflich, aber locker?", "options": ["Schließ das Fenster!", "Würdest du die Güte haben, das Fenster zu schließen?", "Könntest du mal das Fenster zumachen?"], "answer": 2, "explanation": "„Könntest du mal …?“ ist die normale freundliche Bitte. Der bloße Imperativ klingt wie ein Befehl, „die Güte haben“ wie aus einem alten Roman." },
+        { "question": "Du schreibst in der Prüfung einen Forumsbeitrag. Welche Form gehört in deinen Text?", "options": ["Ich würd’s anders machen.", "Ich würde es anders machen."], "answer": 1, "explanation": "Verkürzte Formen wie „würd’s“, „hätt“ oder „wär“ sind nur für das Gespräch und den Chat. In der Prüfung und in förmlichen Mails schreibst du alles aus." },
+        { "question": "Carla hat verschlafen und ärgert sich. Was ruft sie?", "options": ["Würde ich mal den Wecker gestellt haben!", "Hätte ich mal den Wecker stellen!", "Hätt ich mal den Wecker gestellt!"], "answer": 2, "explanation": "Verpasste Gelegenheit: hätte + Partizip II, im Gespräch gern mit „mal“. Die beiden anderen Sätze sind grammatisch falsch." }
       ]
     },
     {
@@ -241,7 +327,26 @@
         "An deiner Stelle würde ich …"
       ],
       "cards": ["vp-064", "ws-v-012", "px-102", "nv-014", "c1-nv-074"],
+      "sagmal": "„Ich muss einräumen, dass …“ passt in eine Diskussion im Seminar. Zu Carla am Küchentisch sagst du: „Ich muss zugeben, …“ oder „Okay, stimmt schon, …“.",
       "seconds": 90
+    },
+    {
+      "id": "s12",
+      "type": "luecken",
+      "title": "Kurze Pausen, fester Plan",
+      "minutes": 6,
+      "uses": ["vp-045", "vp-004", "ap-011", "vp-015a", "c1-vp-028", "c1-np-023", "vp-022", "vp-009b"],
+      "lead": "In den ersten vier Sätzen fehlen Adjektivendungen, in den anderen Präpositionen. Achte bei den Endungen darauf, ob ein Artikelwort davorsteht.",
+      "items": [
+        { "text": "Nach einer lang{en} Nacht ohne ausreichend{en} Schlaf lässt die Konzentration schnell nach.", "explanation": "nach + Dativ, nach „einer“: -en. ohne + Akkusativ, maskulin ohne Artikel: -en (den Schlaf)." },
+        { "text": "Mit kurz{en} Pausen und fest{em} Plan lernt es sich deutlich leichter.", "explanation": "mit + Dativ ohne Artikel: Plural -en (den Pausen), maskulin -em (dem Plan)." },
+        { "text": "Trotz groß{er} Müdigkeit sitzt Meena um zwei Uhr nachts noch über ihrem gelb{en} Skript.", "explanation": "trotz + Genitiv, feminin ohne Artikel: -er. über + Dativ, nach „ihrem“: -en." },
+        { "text": "Regelmäßig{es} Wiederholen in wachsend{en} Abständen ist wirksamer als stundenlang{es} Lesen.", "explanation": "Nominativ neutrum ohne Artikel: -es (das Wiederholen, das Lesen). in + Dativ Plural ohne Artikel: -en." },
+        { "text": "Meena hat sich {auf} Lernpsychologie spezialisiert und kümmert sich jetzt {um} den Lernplan der WG.", "explanation": "sich spezialisieren auf + Akk.; sich kümmern um + Akk." },
+        { "text": "Carla ist {mit} dem Plan nicht einverstanden und besteht {auf} ihrem Kaffee.", "explanation": "einverstanden mit + Dat.; bestehen auf + Dat." },
+        { "text": "Die Empfehlungen stützen sich {auf} zahlreiche Experimente; {an} ihrer Wirksamkeit gibt es kaum Zweifel.", "explanation": "sich stützen auf + Akk.; der Zweifel an + Dat." },
+        { "text": "Jonas erkundigt sich {nach} dem Prüfungstermin und freut sich {über} die Eins, die er gestern bekommen hat.", "explanation": "sich erkundigen nach + Dat.; sich freuen über + Akk. bei etwas, das schon geschehen ist (auf + Akk. nur bei etwas Zukünftigem)." }
+      ]
     },
     {
       "id": "s14",
@@ -256,6 +361,25 @@
       ]
     },
     {
+      "id": "s19",
+      "type": "wortschatz",
+      "title": "Vom Schreibtisch aufs Amt",
+      "minutes": 6,
+      "lead": "Nomen und Adjektive, die du für Bewerbungen, Mietverträge und Hausarbeiten brauchst. Wähle das passende Wort.",
+      "items": [
+        { "text": "Meena schreibt ihre Bewerbung {um} die Stelle als Tutorin.", "choices": ["um", "an", "nach"], "card": "np-002", "explanation": "die Bewerbung um + Akk. (die Stelle) bei + Dat. (dem Arbeitgeber)." },
+        { "text": "Das Prüfungsamt gibt am Telefon keine Auskunft {über} Noten.", "choices": ["an", "über", "auf"], "card": "np-013", "explanation": "die Auskunft über + Akk.: jemandem Auskunft über etwas geben." },
+        { "text": "Ein fester Schlafrhythmus ist der beste Schutz {vor} Erschöpfung.", "choices": ["von", "über", "vor"], "card": "np-026", "explanation": "der Schutz vor + Dat.; ebenso: sich schützen vor + Dat." },
+        { "text": "Laut Mietvertrag sind alle in der WG {zur} Mülltrennung verpflichtet.", "choices": ["zur", "für die", "an die"], "card": "ap-027", "explanation": "verpflichtet zu + Dat. = man muss es tun." },
+        { "text": "Carla ist {empört} über die Note für ihre Hausarbeit.", "choices": ["geeignet", "empört", "verpflichtet"], "card": "c1-ap-009", "explanation": "empört über + Akk. = sehr wütend, weil man etwas ungerecht findet. „geeignet“ steht mit „für“, „verpflichtet“ mit „zu“." },
+        { "text": "Man muss so einen Plan an die örtlichen {Gegebenheiten} anpassen: vier Leute, ein Küchentisch, ein Bad.", "choices": ["Gelegenheiten", "Geschwindigkeiten", "Gegebenheiten"], "card": "ws-n-007", "explanation": "die Gegebenheiten (Plural) = die Bedingungen, die an einem Ort vorhanden sind." },
+        { "text": "Carlas Hausarbeit handelt von {Nachhaltigkeit}: Wie wirtschaften wir so, dass auch später genug für alle da ist?", "choices": ["Nachhaltigkeit", "Nachlässigkeit", "Nachbarschaft"], "card": "ws-n-018", "explanation": "die Nachhaltigkeit = schonender Umgang mit Ressourcen." },
+        { "text": "Die Küche ist nachts kaum {für} konzentriertes Lernen geeignet, denn der Kühlschrank brummt.", "choices": ["an", "für", "auf"], "card": "ap-005", "explanation": "geeignet für + Akk. = passt gut zu einem Zweck." },
+        { "text": "Anjali arbeitet seit drei Wochen {an} ihrem Modell für die Abgabe.", "choices": ["auf", "über", "an"], "card": "vp-076", "explanation": "arbeiten an + Dat. = etwas herstellen oder besser machen." },
+        { "text": "Jonas trinkt in der Prüfungsphase {bedenklich} viel Kaffee: acht Tassen am Tag.", "choices": ["bedenklich", "stichhaltig", "nennenswert"], "card": "ws-a-005", "explanation": "bedenklich = so, dass man sich Sorgen machen muss. „stichhaltig“ sind Argumente, „nennenswert“ steht meist in verneinten Sätzen." }
+      ]
+    },
+    {
       "id": "s15",
       "type": "schreiben",
       "title": "Lerntipps für Erstsemester",
@@ -267,9 +391,35 @@
         "Gib zwei Empfehlungen und begründe sie.",
         "Geh auf einen möglichen Einwand ein und formuliere einen höflichen Ratschlag."
       ],
-      "cards": ["c1-vp-028", "px-102", "c1-nv-074", "c1-np-010", "ws-k-021"],
+      "cards": ["c1-vp-028", "px-102", "c1-nv-074", "c1-np-010", "ws-k-021", "ws-k-009"],
       "words": 130,
-      "model": "Lernen ohne Nachtschicht\n\nLiebe Erstsemester,\n\nhätte mir im Oktober jemand gesagt, wie man richtig lernt, hätte ich mir viele Nächte in der Bibliothek erspart. Ich habe monatelang nur gelesen und markiert. Das fühlte sich fleißig an, aber in der Prüfung war vieles wieder weg.\n\nIm Sommer habe ich deshalb auf kurze tägliche Einheiten umgestellt. Meine Empfehlungen stützen sich auf Ergebnisse der Lernpsychologie: Verteilt den Stoff auf mehrere Tage und fragt euch selbst ab, statt alles noch einmal zu lesen. Wer erst am letzten Abend anfängt, geht ein unnötiges Risiko ein, denn ohne Schlaf behält man wenig.\n\nDer häufigste Einwand gegen solche Pläne lautet: „Ich lerne nur unter Druck.“ Das mag sein. Trotzdem würde ich an eurer Stelle eine Woche lang etwas anderes ausprobieren. Ihr werdet den Unterschied merken, es sei denn, ihr lasst das Handy auf dem Schreibtisch liegen.\n\nViel Erfolg!\nMeena"
+      "model": "Lernen ohne Nachtschicht\n\nLiebe Erstsemester,\n\nhätte mir im Oktober jemand gesagt, wie man richtig lernt, hätte ich mir viele Nächte in der Bibliothek erspart. Ich habe monatelang nur gelesen und markiert. Das fühlte sich fleißig an; infolgedessen habe ich nie gemerkt, wie wenig ich wirklich wusste. In der Prüfung war vieles wieder weg.\n\nIm Sommer habe ich deshalb auf kurze tägliche Einheiten umgestellt. Meine Empfehlungen stützen sich auf Ergebnisse der Lernpsychologie: Verteilt den Stoff auf mehrere Tage und fragt euch selbst ab, statt alles noch einmal zu lesen. Wer erst am letzten Abend anfängt, geht ein unnötiges Risiko ein, denn ohne Schlaf behält man wenig.\n\nDer häufigste Einwand gegen solche Pläne lautet: „Ich lerne nur unter Druck.“ Das mag sein. Trotzdem würde ich an eurer Stelle eine Woche lang etwas anderes ausprobieren. Ihr werdet den Unterschied merken, es sei denn, ihr lasst das Handy auf dem Schreibtisch liegen.\n\nViel Erfolg!\nMeena"
+    },
+    {
+      "id": "s20",
+      "type": "spiel",
+      "game": "wortsalat",
+      "title": "Buchstabensalat nach dem Schreiben",
+      "minutes": 4,
+      "lead": "Der Blogbeitrag ist fertig, jetzt darf der Kopf kurz spielen. Bring die Buchstaben in die richtige Reihenfolge.",
+      "words": [
+        { "word": "Zwiespalt", "hint": "innerer Konflikt: Man will zwei Dinge zugleich.", "card": "ws-n-032" },
+        { "word": "bedenklich", "hint": "so, dass man sich Sorgen machen muss", "card": "ws-a-005" },
+        { "word": "anfechten", "hint": "offiziell bestreiten, dass eine Note oder ein Bescheid gültig ist", "card": "ws-v-002" },
+        { "word": "stichhaltig", "hint": "so gut begründet, dass niemand widersprechen kann", "card": "ws-a-016" },
+        { "word": "Gegebenheit", "hint": "eine Bedingung, die an einem Ort einfach da ist", "card": "ws-n-007" },
+        { "word": "beanstanden", "hint": "etwas als fehlerhaft kritisieren", "card": "ws-v-044" },
+        { "word": "nennenswert", "hint": "groß genug, um darüber zu reden", "card": "ws-a-032" },
+        { "word": "Nachhaltigkeit", "hint": "so leben und wirtschaften, dass auch später genug da ist", "card": "ws-n-018" }
+      ]
+    },
+    {
+      "id": "s23",
+      "type": "story",
+      "title": "Eine Woche später",
+      "minutes": 4,
+      "text": "Eine Woche später ist die erste Klausur geschrieben. Um elf war jeden Abend das Licht aus, und zum ersten Mal in dieser Prüfungsphase hat in der WG niemand [[Überstunden gemacht|nv-023]].\n\nBeim Frühstück hört Meena ihre Mailbox ab. Frau Prof. Albrecht hat eine [[Nachricht hinterlassen|nv-064]]: „Frau Sundaram, Ihr Lernplan hat in der Fachschaft viel [[Anerkennung gefunden|c1-nv-008]]. Ich kann Ihnen für das Wintersemester eine Stelle als Tutorin [[in Aussicht stellen|nv-050]]. [[Erkundigen|vp-022]] Sie sich bitte im Sekretariat nach den Unterlagen. Meine Sprechstunde am Freitag [[entfällt|px-007]] übrigens.“\n\nMeena [[freut|vp-009b]] sich so über den Anruf, dass sie ihre [[Bewerbung|np-002]] um die Stelle am liebsten sofort schreiben würde.\n\nCarla dagegen ist [[empört|c1-ap-009]] über die Drei für ihre Hausarbeit zum Thema [[Nachhaltigkeit|ws-n-018]] aus dem letzten Semester. „Am Telefon gibt das Prüfungsamt keine [[Auskunft|np-013]] über Noten, und der Dozent antwortet nicht. Ich überlege, die Note [[anzufechten|ws-v-002]].“\n\n„Hättest du die Arbeit nicht in einer einzigen Nacht geschrieben …“, beginnt Jonas.\n\n„Sag es nicht.“\n\nUnd das Experiment? Carla hat als Kontrollgruppe weiter nachts gelernt. Ob es einen [[nennenswerten|ws-a-032]] Unterschied bei den Noten gibt, zeigt sich erst im August. Aber seit sie am Donnerstag in der Bibliothek eingeschlafen ist, hat sie [[Zweifel an|c1-np-023]] ihrer eigenen Methode.\n\n„Ab Montag mache ich mit“, sagt sie. „Aber für das Ergebnis [[haftest|vp-032]] du.“\n\nMeena schreibt es in Grün dazu.",
+      "prompt": "Was hättest du an Carlas Stelle getan: gleich mitgemacht oder erst einmal abgewartet? Sag es in zwei Sätzen."
     },
     {
       "id": "s16",

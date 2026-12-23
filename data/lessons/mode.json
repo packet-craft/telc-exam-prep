@@ -5,7 +5,7 @@
   "description": "Meenas Cousine heiratet in Madurai, und die WG feiert am Küchentisch mit: Seidensaris, Tempelschmuck und die Frage, warum Carla eigentlich immer Schwarz trägt.",
   "color": "rose",
   "grammar": "Adjektivdeklination im Detail",
-  "minutes": 121,
+  "minutes": 161,
   "goals": [
     "Ich kann Kleidung und Schmuck mit mehreren Adjektiven genau beschreiben.",
     "Ich kann Adjektive nach bestimmtem Artikel, nach „ein“ und ohne Artikel sicher deklinieren.",
@@ -17,9 +17,10 @@
       "id": "s1",
       "type": "story",
       "title": "Pink oder Pfauenblau?",
-      "minutes": 3,
-      "text": "Mitte Juni. In einer Woche heiratet Meenas Cousine Kavya in Madurai, und Meena sitzt in Leipzig über ihrer Hausarbeit. Der Flug wäre zu teuer gewesen, die Prüfungen sind zu nah. Sie muss auf die Reise [[verzichten|vp-038]], und das tut mehr weh, als sie zugibt.\n\nKavya hält sie immerhin [[auf dem Laufenden|nv-069]]. Heute schickt sie zwei Fotos: einen pinkfarbenen Seidensari mit breiter goldener Borte und einen pfauenblauen mit rotem Rand. „Für welchen soll ich mich [[entscheiden|vp-039]]? Der Empfang ist am Abend.“\n\nMeena hält das Handy in die Runde. Carla, wie immer ganz in Schwarz, tippt auf den blauen. „Der ist wenigstens etwas ruhiger.“\n\n„Ruhig?“ Anjali lacht. „Auf einer tamilischen Hochzeit will niemand ruhig aussehen. Nimm den pinkfarbenen, und dazu alles Gold, das die Familie hat.“\n\nJonas hat [[Bedenken|ws-n-037]]. „Ist das nicht ein bisschen viel?“\n\n„Viel ist der Sinn der Sache“, sagt Meena. [[Nichtsdestotrotz|ws-k-012]] gibt sie Carla im Stillen [[Recht|c1-nv-047]]: Der blaue ist wirklich schön.\n\nNächsten Samstag wird die Trauung übertragen, um halb sechs morgens deutscher Zeit. „Ich bin so [[gespannt auf|ap-029]] Kavyas Gesicht“, sagt Meena. „Wer steht mit mir auf?“",
-      "prompt": "Für welchen Sari würdest du stimmen, und warum? Sag es in zwei Sätzen laut auf Deutsch."
+      "minutes": 4,
+      "text": "Mitte Juni. In einer Woche heiratet Meenas Cousine Kavya in Madurai, und Meena sitzt in Leipzig über ihrer Hausarbeit. Der Flug wäre zu teuer gewesen, und für die Klausur bei Frau Prof. Albrecht hat sie sich längst [[angemeldet|vp-024]]; die [[Vorbereitung auf|np-032]] die Prüfung frisst jede freie Stunde. Sie muss auf die Reise [[verzichten|vp-038]], und das tut mehr weh, als sie zugibt.\n\nKavya hält sie immerhin [[auf dem Laufenden|nv-069]]. Heute schickt sie zwei Fotos: einen pinkfarbenen Seidensari mit breiter goldener Borte und einen pfauenblauen mit rotem Rand. „Für welchen soll ich mich [[entscheiden|vp-039]]? Der Empfang ist am Abend.“ Ihre Mutter, schreibt sie, [[missbilligt|px-033]] den blauen: zu dunkel für eine Braut.\n\nMeena hält das Handy in die Runde. Carla, wie immer ganz in Schwarz, tippt auf den blauen. „Der ist wenigstens etwas ruhiger.“\n\n„Ruhig?“ Anjali, [[in Stofffragen bewandert|c1-ap-030]], [[widerspricht|px-002]] sofort. „Auf einer tamilischen Hochzeit will niemand ruhig aussehen. Nimm den pinkfarbenen, und dazu alles Gold, das die Familie hat.“\n\nJonas hat [[Bedenken|ws-n-037]]. „Ist das nicht ein bisschen viel? Ich [[bezweifle|px-004]], dass man darin noch tanzen kann.“\n\n„Viel ist der Sinn der Sache“, sagt Meena. Die Ratschläge sind also [[widersprüchlich|ws-a-027]]. [[Nichtsdestotrotz|ws-k-012]] gibt sie Carla im Stillen [[Recht|c1-nv-047]]: Der blaue ist wirklich schön.\n\nNächsten Samstag wird die Trauung übertragen, um halb sechs morgens deutscher Zeit. „Ich bin so [[gespannt auf|ap-029]] Kavyas Gesicht“, sagt Meena. „Wer steht mit mir auf?“",
+      "prompt": "Für welchen Sari würdest du stimmen, und warum? Sag es in zwei Sätzen laut auf Deutsch.",
+      "sagmal": "„Nichtsdestotrotz“ sagt im Gespräch fast nur, wer ein bisschen feierlich oder ironisch klingen will. Am Küchentisch hörst du: „trotzdem“. Und statt „Ich bezweifle, dass …“ oft einfach: „Glaub ich nicht, dass …“"
     },
     {
       "id": "s2",
@@ -69,16 +70,16 @@
         { "speaker": "J", "text": "Wow. Der glänzt ja richtig. Ist das am Rand etwa echtes Gold?" },
         { "speaker": "M", "text": "Warte, ich frag sie kurz. Also, sie sagt: Das sind Silberfäden, die vergoldet wurden. Deshalb ist so ein Sari auch alles andere als leicht." },
         { "speaker": "J", "text": "Wie schwer ist er denn?" },
-        { "speaker": "M", "text": "Gut ein Kilo, meint sie. Und dazu kommt ja noch der ganze Schmuck." },
+        { "speaker": "M", "text": "Gut ein Kilo, meint sie. An das Gewicht gewöhnt man sich aber schnell, sagt sie. Und dazu kommt ja noch der ganze Schmuck." },
         { "speaker": "J", "text": "Apropos Schmuck: Frag sie doch mal, was da alles auf dem Tisch liegt." },
         { "speaker": "M", "text": "Moment. Okay, also: Die lange Kette mit den Götterfiguren, das ist Tempelschmuck. Die hat schon unsere Großmutter bei ihrer Hochzeit getragen. Daneben liegen die Jhumkas, das sind die Ohrringe, die wie kleine Glocken aussehen. Und der goldene Gürtel hält den Sari an der Taille fest." },
         { "speaker": "J", "text": "Ein goldener Gürtel. Na klar. Und das trägt sie alles gleichzeitig?" },
         { "speaker": "M", "text": "Natürlich gleichzeitig! Kavya lacht übrigens gerade über dich. Sie sagt, eine Braut ohne Schmuck ist wie ein Weihnachtsbaum ohne Kugeln. Den Vergleich hat sie von mir." },
-        { "speaker": "J", "text": "Na gut, das überzeugt mich. Und die Gäste? Bei uns heißt es ja: bloß nicht in Weiß kommen, das ist der Braut vorbehalten." },
+        { "speaker": "J", "text": "Na gut, da muss ich ihr Recht geben. Und die Gäste? Bei uns heißt es ja: bloß nicht in Weiß kommen, das ist der Braut vorbehalten." },
         { "speaker": "M", "text": "Bei uns lässt man eher Schwarz weg, das gilt auf einer Hochzeit als unpassend. Ansonsten: je bunter, desto besser. Wer zu schlicht kommt, sieht aus, als hätte er sich keine Mühe gegeben." },
         { "speaker": "J", "text": "Dann hätte Carla ja ein echtes Problem." },
         { "speaker": "M", "text": "Das übersetze ich jetzt lieber nicht. Ach, und Kavya will wissen, ob du am Samstag wirklich um halb sechs aufstehst." },
-        { "speaker": "J", "text": "Sag ihr, für so einen Sari stehe ich notfalls auch um fünf auf." }
+        { "speaker": "J", "text": "Sag ihr, für so einen Sari stehe ich notfalls auch um fünf auf. Ich bin echt gespannt auf Samstag. Und sie soll uns auf dem Laufenden halten, falls sich an der Uhrzeit noch was ändert." }
       ],
       "items": [
         { "question": "Woraus besteht der glänzende Rand von Kavyas Sari?", "options": ["aus gelb gefärbter Seide", "aus vergoldeten Silberfäden", "aus aufgenähten Goldmünzen"], "answer": 1, "explanation": "„Das sind Silberfäden, die vergoldet wurden.“" },
@@ -87,13 +88,34 @@
         { "question": "Kavya trägt die Schmuckstücke nacheinander, an jedem Festtag ein anderes.", "options": ["Richtig", "Falsch"], "answer": 1, "explanation": "Jonas fragt: „Und das trägt sie alles gleichzeitig?“ – Meena: „Natürlich gleichzeitig!“" },
         { "question": "Welche Farbe sollten Gäste auf einer tamilischen Hochzeit laut Meena vermeiden?", "options": ["Rot", "Gold", "Schwarz"], "answer": 2, "explanation": "„Bei uns lässt man eher Schwarz weg, das gilt auf einer Hochzeit als unpassend.“" },
         { "question": "Jonas ist bereit, am Samstag sehr früh aufzustehen.", "options": ["Richtig", "Falsch"], "answer": 0, "explanation": "„Sag ihr, für so einen Sari stehe ich notfalls auch um fünf auf.“" }
+      ],
+      "uses": ["vp-047", "c1-nv-047", "ap-029", "nv-069"],
+      "sagmal": "Meena sagt „ich frag sie kurz“, nicht „ich frage“: Das -e der ich-Form fällt beim Sprechen fast immer weg (ich frag, ich hab, ich find). In der Prüfung schreibst du es trotzdem aus."
+    },
+    {
+      "id": "s16",
+      "type": "wortschatz",
+      "title": "Kleine Wörter, große Wirkung",
+      "minutes": 6,
+      "lead": "Zehn Sätze rund um Kavyas Hochzeit. Meist fehlt die Präposition, die fest zum Nomen, Verb oder Adjektiv gehört.",
+      "items": [
+        { "text": "Kavya schickt eine Sprachnachricht: „Herzlichen Dank {für} die Blumen aus Leipzig!“", "card": "np-007", "explanation": "der Dank für + Akk.: Dank für die Blumen, für die Hilfe, für alles." },
+        { "text": "Die Forderung {nach} einem größeren Saal kam von Kavyas ältestem Onkel.", "card": "np-018", "explanation": "die Forderung nach + Dat.: was jemand mit Nachdruck verlangt. Das Verb hat keine Präposition: etwas fordern." },
+        { "text": "Carla hat sich {für} einen Bollywood-Tanzkurs beim Hochschulsport angemeldet.", "card": "vp-024", "explanation": "sich anmelden für + Akk. Möglich ist auch „zu + Dat.“, dann hieße es aber „zu einem Tanzkurs“." },
+        { "text": "Die Vorbereitung {auf} eine große Hochzeit dauert oft viele Monate.", "choices": ["auf", "an", "über"], "card": "np-032", "explanation": "die Vorbereitung auf + Akk., genau wie beim Verb: sich auf etwas vorbereiten." },
+        { "text": "Der Fotograf fordert die Verwandten {zum} Stillstehen auf.", "choices": ["zum", "am", "beim"], "card": "vp-081", "explanation": "jemanden auffordern zu + Dat.: jemandem sagen, dass er etwas tun soll. zu + dem = zum." },
+        { "text": "Der Streit um die Gästeliste läuft {auf} einen Kompromiss hinaus.", "card": "c1-vp-017", "explanation": "hinauslaufen auf + Akk.: am Ende dieses Ergebnis haben." },
+        { "text": "Kavya {wirbt} bei ihren Eltern um Verständnis für eine kleinere Feier.", "choices": ["wirbt", "erwirbt", "bewirbt"], "card": "c1-vp-034b", "explanation": "werben um + Akk.: versuchen, etwas zu gewinnen (Verständnis, Vertrauen, Zustimmung). „erwerben“ heißt kaufen, „sich bewerben“ braucht „sich“." },
+        { "text": "Carla hält sich für immun {gegen} Modetrends, hat sich aber gerade goldene Ohrringe gekauft.", "choices": ["gegen", "vor", "von"], "card": "c1-ap-015", "explanation": "immun gegen + Akk.: Etwas kann einem nichts anhaben." },
+        { "text": "Anjali ist {in} Fragen der Stoffkunde sehr bewandert.", "choices": ["in", "an", "mit"], "card": "c1-ap-030", "explanation": "bewandert in + Dat.: sich sehr gut auskennen. Mit „mit“ sagt man: sich auskennen mit." },
+        { "text": "Mit dem Verweis {auf} die hohen Kosten lehnte Kavya einen zweiten Empfang ab.", "choices": ["auf", "an", "über"], "card": "c1-np-027", "explanation": "der Verweis auf + Akk.: ein Hinweis darauf, was der Grund ist oder wo etwas steht." }
       ]
     },
     {
       "id": "s6",
       "type": "grammatik",
       "title": "Adjektivendungen im Detail",
-      "minutes": 15,
+      "minutes": 17,
       "explanation": "Wer Kleidung beschreibt, braucht viele Adjektive, und jedes steht vor dem Nomen mit einer Endung. Welche Endung richtig ist, hängt von drei Dingen ab: vom Genus des Nomens, vom Kasus und davon, was vor dem Adjektiv steht.\n\nDas Prinzip dahinter ist einfach: Der Kasus muss in der Nominalgruppe einmal deutlich zu sehen sein. Zeigt ihn schon der Artikel (dem, der, des), bekommt das Adjektiv nur -e oder -en. Fehlt der Artikel oder hat er keine Endung (ein, mein, kein), übernimmt das Adjektiv diese Aufgabe.",
       "rules": [
         { "rule": "Nach bestimmtem Artikel (auch dieser, jeder, welcher): -e im Nominativ Singular und im Akkusativ Singular feminin und neutrum, sonst immer -en", "example": "der rote Sari, die goldene Borte, das schwere Tuch · mit dem roten Sari, die goldenen Borten" },
@@ -127,7 +149,45 @@
         { "text": "Carla besitzt kein einzig{es} bunt{es} Kleid, aber mehrere schwarz{e} Pullover.", "explanation": "Nach „kein“ im Akkusativ neutrum: -es, bei beiden Adjektiven. Nach „mehrere“ wie ohne Artikel, Akkusativ Plural: -e." },
         { "text": "Der Sari stammt aus einer klein{en} Kanchipuram{er} Weberei.", "explanation": "Nach „einer“ im Dativ feminin: -en. Herkunftsadjektive von Ortsnamen enden immer auf -er und werden nicht dekliniert." },
         { "text": "Für die Hochzeit sucht Meena etwas Besonder{es}, aber nichts Teur{es}.", "explanation": "Nominalisierte Adjektive nach „etwas“ und „nichts“: großgeschrieben, Endung -es. „teuer“ verliert dabei sein e: Teures." },
-        { "text": "Der Wert alt{er} Schmuckstücke lässt sich kaum schätzen, denn sie sind aus rein{em} Gold.", "explanation": "Genitiv Plural ohne Artikel: -er (der Schmuckstücke). aus + Dativ neutrum ohne Artikel: -em (dem Gold)." }
+        { "text": "Der Wert alt{er} Schmuckstücke lässt sich kaum schätzen, denn sie sind aus rein{em} Gold.", "explanation": "Genitiv Plural ohne Artikel: -er (der Schmuckstücke). aus + Dativ neutrum ohne Artikel: -em (dem Gold)." },
+        { "text": "Trotz gravierend{er} Bedenken ihrer streng{en} Tante hat Kavya für die Trauung den rot{en} Sari gewählt.", "explanation": "Genitiv Plural ohne Artikel: -er (der Bedenken). Nach „ihrer“ im Genitiv feminin: -en. Nach „den“ im Akkusativ maskulin: -en." },
+        { "text": "Aus Leipzig bekommt Kavya widersprüchlich{e} Ratschläge, und mit widersprüchlich{en} Ratschlägen kann sie wenig anfangen.", "explanation": "Ohne Artikel im Akkusativ Plural: -e (die Ratschläge). Ohne Artikel im Dativ Plural: -en (den Ratschlägen)." },
+        { "text": "Nach mehreren klein{en} Rückschlägen beim Wickeln sitzt Meenas dunkelgrün{er} Sari endlich.", "explanation": "Nach „mehrere“ wie ohne Artikel, hier Dativ Plural: -en. Nach dem Genitiv „Meenas“ steht kein Artikel, Nominativ maskulin: -er (der Sari)." }
+      ],
+      "uses": ["ws-a-011", "ws-n-037", "ws-a-027", "ws-n-020"],
+      "spoken": {
+        "usage": "haeufig",
+        "text": "Adjektivendungen sind kein Schriftdeutsch: Auch in der WG-Küche sagt niemand „ein rot Sari“. Alle Endungen aus der Tabelle hörst du täglich, nur schneller. Aus -en wird fast ein bloßes -n, und aus „einen, einem, eine“ wird ’nen, ’nem, ’ne. Selten sind im Gespräch nur der Genitiv (dafür „von“ oder „aus“ + Dativ) und lange Adjektivketten ohne Artikel, wie sie in Katalogen und Sachtexten stehen. Farbwörter wie lila und rosa werden mündlich oft dekliniert („ein rosanes Kleid“); in der Prüfung gilt das als Fehler.",
+        "alternatives": [
+          { "written": "Die Braut trägt einen roten Sari mit breiten goldenen Borten.", "spoken": "Sie hat ’nen roten Sari an, mit so breiten goldenen Borten." },
+          { "written": "Anjali trägt einen Sari aus feiner Baumwolle mit schmalem Goldrand.", "spoken": "Anjali hat ’nen Sari aus ganz feiner Baumwolle an, mit ’nem schmalen Goldrand." },
+          { "written": "Der Wert alter Schmuckstücke lässt sich kaum schätzen.", "spoken": "Was so alte Schmuckstücke wert sind, kann man kaum schätzen." },
+          { "written": "Am Finger trägt sie einen Ring reinen Goldes.", "spoken": "Am Finger hat sie ’nen Ring aus reinem Gold." },
+          { "written": "Kavyas Schwester trägt eine lila Bluse.", "spoken": "Kavyas Schwester hat ’ne lila Bluse an. (Oft hörst du auch „’ne lilane Bluse“. Schreib das nicht.)" }
+        ]
+      }
+    },
+    {
+      "id": "s17",
+      "type": "spiel",
+      "game": "blitz",
+      "title": "Präpositionen im Sekundentakt",
+      "minutes": 3,
+      "lead": "Kurz durchatmen nach den vielen Endungen. Nicht lange überlegen, einfach tippen.",
+      "prompt": "Welche Präposition passt?",
+      "items": [
+        { "text": "der Dank … die Hilfe", "options": ["für", "auf", "über"], "answer": 0, "card": "np-007" },
+        { "text": "die Forderung … mehr Lohn", "options": ["auf", "nach", "um"], "answer": 1, "card": "np-018" },
+        { "text": "sich … den Kurs anmelden", "options": ["an", "auf", "für"], "answer": 2, "card": "vp-024" },
+        { "text": "die Vorbereitung … die Prüfung", "options": ["an", "auf", "über"], "answer": 1, "card": "np-032" },
+        { "text": "jemanden … Tanz auffordern", "options": ["zum", "am", "beim"], "answer": 0, "card": "vp-081" },
+        { "text": "… einen Kompromiss hinauslaufen", "options": ["in", "zu", "auf"], "answer": 2, "card": "c1-vp-017" },
+        { "text": "… neue Kunden werben", "options": ["an", "um", "nach"], "answer": 1, "card": "c1-vp-034b" },
+        { "text": "immun … Kritik", "options": ["gegen", "vor", "von"], "answer": 0, "card": "c1-ap-015" },
+        { "text": "bewandert … der Stoffkunde", "options": ["mit", "an", "in"], "answer": 2, "card": "c1-ap-030" },
+        { "text": "der Verweis … die Kosten", "options": ["auf", "an", "über"], "answer": 0, "card": "c1-np-027" },
+        { "text": "sich … 300 Euro belaufen", "options": ["über", "auf", "an"], "answer": 1, "card": "c1-vp-054" },
+        { "text": "frei … Schattenseiten", "options": ["aus", "ohne", "von"], "answer": 2, "card": "c1-ap-012" }
       ]
     },
     {
@@ -155,9 +215,28 @@
       "id": "s8",
       "type": "story",
       "title": "Jasmin auf dem Bildschirm",
-      "minutes": 3,
-      "text": "Samstag, kurz vor halb sechs. In der WG-Küche steht der Laptop zwischen vier Kaffeetassen. Meena trägt ihren dunkelgrünen Seidensari, den einzigen, der im Oktober in den Koffer gepasst hat. Anjali ist im Kasavu-Sari gekommen, cremeweiß mit schmalem Goldrand, und hat damit schon in der Straßenbahn [[Aufsehen erregt|c1-nv-079]]. Carla hat ihren schwarzen Pullover gegen einen dunkelblauen getauscht. „Bunter wird es bei mir nicht“, sagt sie.\n\nDann erscheint Kavya auf dem Bildschirm: roter Kanjivaram-Sari mit goldenen Borten, schwerer Tempelschmuck, Jasmin im Haar, die Hände voller Henna. Jonas pfeift leise.\n\n„Okay“, sagt Carla, „ihr habt mich von eurem Maximalismus [[überzeugt|vp-068]].“\n\nMeenas Mutter hält das Handy. Man sieht deshalb abwechselnd die Braut, die Saaldecke und einen Daumen, aber das [[nimmt|nv-049]] Meena gern in Kauf. Als der Bräutigam Kavya das Thali umbindet, werden Trommeln und Blasinstrumente so laut, dass Meenas Schluchzen darin [[untergeht|px-112]].\n\n„Sie wollte immer in Rot heiraten“, flüstert sie. „Jetzt ist ihr Wunsch [[in Erfüllung gegangen|c1-nv-013]].“\n\nJonas schiebt ihr die Taschentücher hin. An so viel Gold muss er sich erst [[gewöhnen|vp-047]]. Meenas Tränen dagegen versteht er sofort.",
+      "minutes": 4,
+      "text": "Samstag, kurz vor halb sechs. In der WG-Küche steht der Laptop zwischen vier Kaffeetassen. Als [[Dank für|np-007]] das frühe Aufstehen hat Meena südindischen Filterkaffee gekocht, stark und süß. Meena trägt ihren dunkelgrünen Seidensari, den einzigen, der im Oktober in den Koffer gepasst hat. Anjali ist im Kasavu-Sari gekommen, cremeweiß mit schmalem Goldrand, und hat damit schon in der Straßenbahn [[Aufsehen erregt|c1-nv-079]]. Carla hat ihren schwarzen Pullover gegen einen dunkelblauen getauscht. „Bunter wird es bei mir nicht“, sagt sie.\n\nDann erscheint Kavya auf dem Bildschirm: roter Kanjivaram-Sari mit goldenen Borten, schwerer Tempelschmuck, Jasmin im Haar, die Hände voller Henna. Jonas pfeift leise.\n\n„Okay“, sagt Carla, „ihr habt mich von eurem Maximalismus [[überzeugt|vp-068]].“\n\nMeenas Mutter hält das Handy. Man sieht deshalb abwechselnd die Braut, die Saaldecke und einen Daumen, aber das [[nimmt|nv-049]] Meena gern in Kauf. Als der Bräutigam Kavya das Thali umbindet, werden Trommeln und Blasinstrumente so laut, dass Meenas Schluchzen darin [[untergeht|px-112]].\n\n„Sie wollte immer in Rot heiraten“, flüstert sie. „Jetzt ist ihr Wunsch [[in Erfüllung gegangen|c1-nv-013]].“\n\nJonas schiebt ihr die Taschentücher hin. An so viel Gold muss er sich erst [[gewöhnen|vp-047]]. Meenas Tränen dagegen versteht er sofort.",
       "prompt": "Bei welchem Fest warst du zuletzt nur aus der Ferne dabei? Wie hat sich das angefühlt?"
+    },
+    {
+      "id": "s18",
+      "type": "wortschatz",
+      "title": "Vorsilben am Küchentisch",
+      "minutes": 6,
+      "lead": "Trennbar oder untrennbar? Davon hängt ab, wo die Vorsilbe steht und ob das Partizip ein -ge- bekommt.",
+      "items": [
+        { "text": "Anjali {widerspricht} Carla sofort: Ruhig will auf einer Hochzeit niemand aussehen.", "choices": ["widerspricht", "wiederspricht", "spricht wider"], "card": "px-002", "explanation": "wider- (= gegen) schreibt man mit einfachem i, und es ist meist untrennbar: sie widerspricht, hat widersprochen." },
+        { "text": "Meena hofft, dass sie Kavya im Dezember {wiedersieht}.", "choices": ["wiedersieht", "widersieht", "sieht wieder"], "card": "px-002", "explanation": "wieder- (= noch einmal) mit ie, meist trennbar: Sie sieht Kavya wieder. Im Nebensatz steht das Verb zusammen am Ende: wiedersieht." },
+        { "text": "Jonas hat {bezweifelt}, dass man in sechs Metern Seide tanzen kann.", "choices": ["bezweifelt", "gebezweifelt", "bezweifeln"], "card": "px-004", "explanation": "be- ist untrennbar, das Partizip hat kein -ge-: hat bezweifelt." },
+        { "text": "Wer den Flug nicht rechtzeitig storniert, dessen Anspruch auf Erstattung {erlischt}.", "choices": ["erlischt", "erlöscht", "löscht aus"], "card": "px-017", "explanation": "erlöschen (= nicht mehr gültig sein) ist untrennbar und unregelmäßig: erlischt, erlosch, ist erloschen." },
+        { "text": "Die Tante hat Kavyas Wahl offen {missbilligt}.", "choices": ["missbilligt", "gemissbilligt", "missgebilligt"], "card": "px-033", "explanation": "miss- ist untrennbar, das Partizip hat kein -ge-: hat missbilligt." },
+        { "text": "Ein gemeinsames Frühstück um halb sechs {baut} Vorurteile schneller {ab} als jedes Seminar.", "card": "px-041", "explanation": "abbauen (= verringern) ist trennbar: baut … ab, hat abgebaut. Typisch: Vorurteile, Stress, Stellen abbauen." },
+        { "text": "Der starke Filterkaffee {gleicht} den fehlenden Schlaf nur zur Hälfte {aus}.", "card": "px-054", "explanation": "ausgleichen (= einen Nachteil wieder gutmachen) ist trennbar: gleicht … aus, hat ausgeglichen." },
+        { "text": "Fotos vom Fotografen {liegen} bisher nicht vor, nur verwackelte Videos.", "choices": ["liegen", "legen", "stehen"], "card": "px-068", "explanation": "vorliegen (= da sein und geprüft werden können) ist trennbar: liegen … vor. „vorlegen“ braucht ein Akkusativobjekt: Sie legt die Fotos vor." },
+        { "text": "Der dünne Kleiderbügel ist unter dem schweren Seidensari in der Mitte {durchgebrochen}.", "choices": ["durchgebrochen", "durchbrochen", "gedurchbrochen"], "card": "px-096", "explanation": "Mit betontem durch- (= in zwei Teile) ist das Verb trennbar: ist durchgebrochen. Untrennbares „durchbrechen“ heißt etwas überwinden: Sie hat die Regel durchbrochen." },
+        { "text": "Im Lärm der Trommeln {ging} Meenas Schluchzen völlig {unter}.", "card": "px-112", "explanation": "untergehen (= nicht gehört oder bemerkt werden) ist trennbar: ging … unter, ist untergegangen." }
+      ]
     },
     {
       "id": "s9",
@@ -165,7 +244,7 @@
       "title": "Flüstern und Singen",
       "minutes": 8,
       "lead": "Nach der Hochzeit schreibt Carla für ihr Soziologie-Seminar ein paar Gedanken über Kleidung in Deutschland auf. Wähle für jede Lücke das passende Wort.",
-      "text": "Wer aus Indien nach Deutschland kommt, wundert sich oft über die Farben auf der Straße: viel Schwarz, Grau und Dunkelblau. Im Alltag {1} man hier vor allem Wert auf praktische Kleidung, und wer sich sehr auffällig anzieht, {2} schnell Aufsehen. In dieser Zurückhaltung kommt ein Grundsatz {3} Ausdruck, der auch das deutsche Design geprägt hat: Die Form soll dem Zweck dienen.\n\n{4} wäre es falsch, die Deutschen für immun {5} Pracht zu halten. Ein Dirndl mit bestickter Schürze oder eine Trachtenjacke mit silbernen Knöpfen ist alles andere {6} schlicht. Solche Trachten, {7} lange als altmodisch galten, finden seit einigen Jahren auch bei jungen Leuten wieder Anklang, vor allem auf Volksfesten. Früher ließ sich {8} der Tracht sogar erkennen, aus welcher Gegend jemand stammte und ob eine Frau verheiratet war.\n\nKleidung sagt also überall etwas über Anlass und Status aus. Der Unterschied besteht {9}, wie laut sie es sagt: In Leipzig flüstert sie meist, {10} sie in Madurai singt.",
+      "text": "Wer aus Indien nach Deutschland kommt, wundert sich oft über die Farben auf der Straße: viel Schwarz, Grau und Dunkelblau. Im Alltag {1} man hier vor allem Wert auf praktische Kleidung, und wer sich sehr auffällig anzieht, {2} schnell Aufsehen. In dieser Zurückhaltung kommt ein Grundsatz {3} Ausdruck, der auch das deutsche Design geprägt hat: Die Form soll dem Zweck dienen.\n\n{4} wäre es falsch, die Deutschen für immun {5} Pracht zu halten. Ein Dirndl mit bestickter Schürze oder eine Trachtenjacke mit silbernen Knöpfen ist alles andere {6} schlicht. Solche Trachten, {7} lange als altmodisch galten und an Bedeutung verloren hatten, finden seit einigen Jahren auch bei jungen Leuten wieder Anklang, vor allem auf Volksfesten. Früher ließ sich {8} der Tracht sogar erkennen, aus welcher Gegend jemand stammte und ob eine Frau verheiratet war.\n\nKleidung sagt also überall etwas über Anlass und Status aus. Der Unterschied besteht {9}, wie laut sie es sagt: In Leipzig flüstert sie meist, {10} sie in Madurai singt.",
       "gaps": [
         { "options": ["stellt", "legt", "setzt", "nimmt"], "answer": 1, "explanation": "Feste Verbindung: Wert legen auf + Akk." },
         { "options": ["erregt", "erhebt", "findet", "nimmt"], "answer": 0, "explanation": "Feste Verbindung: Aufsehen erregen. „erheben“ passt zu Anspruch, „finden“ zu Anklang." },
@@ -173,23 +252,46 @@
         { "options": ["Folglich", "Demnach", "Somit", "Dennoch"], "answer": 3, "explanation": "Der Absatz widerspricht dem ersten: Gegensatz, also „dennoch“. Die anderen drei Wörter nennen eine Folge." },
         { "options": ["gegen", "für", "von", "vor"], "answer": 0, "explanation": "immun gegen + Akk." },
         { "options": ["wie", "als", "denn", "statt"], "answer": 1, "explanation": "Feste Wendung: alles andere als = überhaupt nicht." },
-        { "options": ["deren", "denen", "die", "der"], "answer": 2, "explanation": "Relativpronomen im Nominativ Plural: die Trachten, die … galten." },
+        { "options": ["deren", "denen", "die", "der"], "answer": 2, "explanation": "Relativpronomen im Nominativ Plural: die Trachten, die … galten und … verloren hatten." },
         { "options": ["an", "von", "aus", "bei"], "answer": 0, "explanation": "etwas an + Dat. erkennen: an der Tracht erkennen." },
         { "options": ["daraus", "darauf", "daran", "darin"], "answer": 3, "explanation": "bestehen in + Dat. (= liegen in), als da-Wort vor dem Nebensatz: darin. „bestehen aus“ nennt Bestandteile, „bestehen auf“ heißt verlangen." },
         { "options": ["sofern", "während", "indem", "damit"], "answer": 1, "explanation": "„während“ drückt hier einen Gegensatz aus: in Leipzig so, in Madurai anders." }
-      ]
+      ],
+      "uses": ["ws-n-013", "c1-nv-079", "c1-nv-005", "c1-ap-015", "c1-nv-081", "c1-nv-007"],
+      "sagmal": "„Aufsehen erregen“ und „Anklang finden“ sind Schreibsprache. Im Gespräch würde Carla sagen: „Wer sich auffällig anzieht, fällt sofort auf“ und „Trachten kommen bei jungen Leuten wieder gut an.“"
+    },
+    {
+      "id": "s19",
+      "type": "spiel",
+      "game": "memory",
+      "title": "Was gehört zusammen?",
+      "minutes": 4,
+      "lead": "Acht feste Verbindungen aus deinen Karten. Such zu jedem Nomen das Verb, das fest dazugehört.",
+      "pairs": [
+        ["in Erfüllung", "gehen"],
+        ["Anspruch auf etwas", "erheben"],
+        ["sich zur Wehr", "setzen"],
+        ["auf dem Laufenden", "halten"],
+        ["Anklang", "finden"],
+        ["an Bedeutung", "verlieren"],
+        ["in Frage", "stellen"],
+        ["jemandem Recht", "geben"]
+      ],
+      "uses": ["c1-nv-013", "c1-nv-031", "c1-nv-063", "nv-069", "c1-nv-007", "c1-nv-081", "c1-nv-002", "c1-nv-047"]
     },
     {
       "id": "s10",
       "type": "diktat",
-      "title": "Drei Sätze aus dem Kleiderschrank",
-      "minutes": 5,
+      "title": "Vier Sätze aus dem Kleiderschrank",
+      "minutes": 6,
       "lead": "Hör genau auf die Endungen der Adjektive: -e, -en, -er oder -em?",
       "sentences": [
         "Zu ihrem dunkelgrünen Sari trägt Meena goldene Ohrringe und silberne Armreifen.",
         "Der cremeweiße Sari aus Kerala hebt sich durch seinen schmalen Goldrand von den bunten Stoffen ab.",
-        "Auf einer deutschen Hochzeit wäre so viel schwerer Schmuck etwas ganz Besonderes."
-      ]
+        "Auf einer deutschen Hochzeit wäre so viel schwerer Schmuck etwas ganz Besonderes.",
+        "Trotz gravierender Bedenken hat sich Kavya am Ende für den leuchtend roten Sari entschieden."
+      ],
+      "uses": ["ws-a-011", "ws-n-037", "vp-039"]
     },
     {
       "id": "s11",
@@ -206,7 +308,30 @@
         { "text": "Immer mehr junge Paare {hinterfragen} den Brauch, Hunderte von Gästen einzuladen.", "choices": ["hinterfragen", "erlöschen", "untergehen", "vorliegen"], "explanation": "hinterfragen = kritisch prüfen. Die anderen drei Verben können kein Akkusativobjekt haben." },
         { "text": "Ein schwarzes Kleid würde auf einer tamilischen Hochzeit Aufsehen {erregen}.", "choices": ["erregen", "erheben", "nehmen", "geben"], "explanation": "Aufsehen erregen = viele Leute sprechen darüber. Anspruch erheben, in Kauf nehmen und Recht geben sind andere feste Verbindungen." },
         { "text": "Mit ihrem cremeweiß{en} Sari hebt sich Anjali deutlich {von} den bunt gekleidet{en} Gästen ab.", "explanation": "Nach „ihrem“ und nach „den“ im Dativ: -en. sich abheben von + Dat." }
-      ]
+      ],
+      "uses": ["ap-029", "vp-038", "vp-061", "c1-ap-007", "vp-039", "vp-068", "c1-vp-054", "vp-036a", "c1-np-014", "vp-047", "ws-v-019", "c1-nv-079"]
+    },
+    {
+      "id": "s20",
+      "type": "muendlich",
+      "title": "Steht dir! Komplimente und Geschmack",
+      "minutes": 6,
+      "intro": "Wenn Kavya ihre Saris in die Kamera hält, will sie kein Gutachten hören, sondern eine spontane Reaktion. Lehrbuchsätze wie „Dieser Sari gefällt mir sehr gut“ sind richtig, klingen am Küchentisch aber wie eine Produktbewertung. Im Gespräch sind Komplimente kurz, das erste Wort fällt oft weg, und kleine Wörter wie „halt“, „eben“ und „schon“ machen Kritik weich. Das alles gilt fürs Sprechen und für Chats, nicht für die Prüfung und nicht für förmliche Mails.",
+      "tips": [
+        { "tip": "Komplimente sind kurz: „Steht dir!“", "text": "Für Kleidung an einer Person nimmt man „stehen“ + Dativ. „Passen“ ohne „zu“ meint nur die Größe. Ein Wort wie „echt“, „total“ oder „richtig“ macht das Kompliment warm.", "steif": "Ich finde, dass dieser dunkelgrüne Sari sehr gut an dir aussieht, Meena.", "locker": "Der Sari steht dir echt gut, Meena! – Oder ganz kurz: Steht dir!" },
+        { "tip": "Das erste Wort darf fehlen", "text": "Steht „das“ oder „ich“ ganz vorn, lässt man es im Gespräch oft weg. Dann beginnt der Satz mit dem Verb, obwohl er keine Frage ist. Auch das -e bei „ich finde“ fällt weg. Nur gesprochen und im Chat!", "steif": "Das finde ich sehr schön. Das sieht wirklich elegant aus.", "locker": "Find ich richtig schön. Sieht total elegant aus." },
+        { "tip": "Nicht mögen, ohne zu verletzen: „Ist nicht so meins“", "text": "Ein glattes „Das gefällt mir nicht“ wirkt hart. Üblich sind weiche Formeln mit „nicht so“: „Ist nicht so meins“, „nicht so mein Fall“, „nicht so meine Farbe“. Damit sprichst du über deinen Geschmack, nicht über die Sache.", "steif": "Der pinkfarbene Sari gefällt mir nicht.", "locker": "Pink ist nicht so meins, aber zu Kavya passt das bestimmt." },
+        { "tip": "„halt“ und „eben“: So ist es nun mal", "text": "Beide Wörter sagen: Das ist einfach so, daran lässt sich nichts ändern. „halt“ ist lockerer und sehr häufig, „eben“ etwas neutraler. Sie sind unbetont und stehen hinter dem Verb und den Pronomen.", "steif": "Ich trage immer Schwarz, weil das meinem Geschmack entspricht.", "locker": "Ich trag halt gern Schwarz. Das ist eben mein Stil." },
+        { "tip": "Erst „schon“, dann „aber“: höflich widersprechen", "text": "Mit einem unbetonten „schon“ gibst du dem anderen ein Stück weit Recht, danach kommt dein „aber“. So klingt Widerspruch freundlich. Ähnlich: „Da geb ich dir Recht, aber …“ oder „Stimmt schon, nur …“.", "steif": "Ich bin anderer Meinung. Der blaue Sari ist für eine Hochzeit zu ruhig.", "locker": "Der blaue ist schon schön, aber für ’ne Hochzeit find ich ihn zu ruhig." }
+      ],
+      "items": [
+        { "question": "Kavya hält den pfauenblauen Sari in die Kamera. Welche Reaktion klingt unter Freundinnen am natürlichsten?", "options": ["Dieser Sari ist meiner Meinung nach sehr schön.", "Oh, der ist ja schön! Steht dir bestimmt super.", "Ich möchte zum Ausdruck bringen, dass mir der Sari gefällt."], "answer": 1, "explanation": "Kurz, mit „ja“ für die Überraschung und mit „stehen“ + Dativ. Die beiden anderen Sätze sind korrekt, klingen aber nach Aufsatz." },
+        { "question": "Carla mag Pink nicht, will Kavya aber nicht kränken. Was sagt sie?", "options": ["Ich lehne die Farbe Pink ab.", "Pink ist hässlich.", "Pink ist nicht so meins, aber dir steht es bestimmt."], "answer": 2, "explanation": "„Nicht so meins“ sagt nur etwas über Carlas Geschmack, und das Kompliment danach macht den Satz freundlich." },
+        { "question": "Welcher Satz ist eine Aussage, bei der vorn ein „das“ weggelassen wurde?", "options": ["Sieht richtig gut aus.", "Sieht das gut aus?", "Wie sieht das aus?"], "answer": 0, "explanation": "Vollständig: „Das sieht richtig gut aus.“ Die Stimme geht am Ende nach unten, deshalb hört niemand eine Frage." },
+        { "question": "Jonas findet so viel Gold übertrieben. Wie widerspricht Anjali, ohne unhöflich zu werden?", "options": ["Nein, das ist falsch.", "Ist schon viel, da geb ich dir Recht, aber genau das ist ja der Sinn.", "Du irrst dich, Jonas."], "answer": 1, "explanation": "Erst zustimmen („schon“, „da geb ich dir Recht“), dann das „aber“. Das „ja“ erinnert an etwas, das beide wissen." },
+        { "question": "Welchen Satz kannst du genau so auch in der Prüfung oder in einer förmlichen Mail schreiben?", "options": ["Das finde ich sehr gelungen.", "Find ich halt gut.", "Is’ nicht so meins."], "answer": 0, "explanation": "Sätze ohne „das“ oder „ich“ am Anfang, „halt“ und verkürzte Formen wie „is’“ gehören ins Gespräch und in den Chat, nicht in geschriebene Texte." }
+      ],
+      "uses": ["c1-nv-047"]
     },
     {
       "id": "s12",
@@ -225,23 +350,54 @@
         "Der Stoff war aus reiner Seide / aus feiner Baumwolle.",
         "Am Rand hatte er eine schmale goldene Borte.",
         "Auf … wollte ich auf keinen Fall verzichten.",
+        "An … musste ich mich erst gewöhnen.",
         "Für meinen Geschmack war das genau richtig / fast ein bisschen viel."
       ],
-      "cards": ["c1-ap-007", "vp-039", "vp-038", "c1-nv-079", "c1-nv-005"],
+      "cards": ["c1-ap-007", "vp-039", "vp-038", "vp-047", "c1-nv-079", "c1-nv-005"],
       "seconds": 90
     },
     {
       "id": "s13",
       "type": "satzbau",
       "title": "Sätze anziehen",
-      "minutes": 5,
-      "lead": "Das Verb steht an Position 2, und die Angabe mit „mit“ oder „aus“ folgt dem Nomen, das sie beschreibt. Bau die Sätze zusammen.",
+      "minutes": 6,
+      "lead": "Das Verb steht an Position 2, und die Angabe mit „mit“ oder „aus“ folgt dem Nomen, das sie beschreibt. In den letzten beiden Sätzen stecken Wendungen aus deinen Karten. Bau die Sätze zusammen.",
       "items": [
         { "parts": ["Die Braut", "trägt", "einen roten Seidensari", "mit breiten goldenen Borten."], "explanation": "Subjekt, Verb an Position 2, dann das Akkusativobjekt. Die Angabe „mit … Borten“ gehört zum Sari und steht direkt dahinter." },
         { "parts": ["Zu Festen", "trägt", "man", "in Kerala", "einen cremeweißen Sari", "mit schmalem Goldrand."], "explanation": "Steht eine Angabe auf Position 1, folgt das Subjekt „man“ direkt nach dem Verb. Das Objekt mit seiner Ergänzung steht am Ende." },
         { "parts": ["Carla", "besitzt", "kein einziges buntes Kleid,", "sondern", "nur", "schwarze Pullover."], "explanation": "Nach einer Verneinung leitet „sondern“ die Korrektur ein. Nach „kein“ im Akkusativ neutrum haben beide Adjektive -es." },
         { "parts": ["Obwohl", "Kavyas Schmuck", "sehr schwer", "ist,", "trägt", "sie", "ihn", "den ganzen Tag."], "explanation": "Im Nebensatz steht das Verb am Ende. Der Hauptsatz beginnt danach mit dem Verb. Bei zwei Pronomen steht der Nominativ vor dem Akkusativ: sie ihn." },
-        { "parts": ["Für die Hochzeit", "hat", "Meena", "etwas Besonderes", "aus dem Koffer", "geholt."], "also": [["Für die Hochzeit", "hat", "Meena", "aus dem Koffer", "etwas Besonderes", "geholt."]], "explanation": "Perfekt: „hat“ an Position 2, das Partizip am Satzende. Die Richtungsangabe „aus dem Koffer“ steht meist direkt vor dem Partizip." }
+        { "parts": ["Für die Hochzeit", "hat", "Meena", "etwas Besonderes", "aus dem Koffer", "geholt."], "also": [["Für die Hochzeit", "hat", "Meena", "aus dem Koffer", "etwas Besonderes", "geholt."]], "explanation": "Perfekt: „hat“ an Position 2, das Partizip am Satzende. Die Richtungsangabe „aus dem Koffer“ steht meist direkt vor dem Partizip." },
+        { "parts": ["Am Samstag", "ist", "Kavyas größter Wunsch", "endlich", "in Erfüllung", "gegangen."], "explanation": "Perfekt mit „sein“: „ist“ an Position 2, das Partizip am Ende. Der Nomen-Teil der festen Verbindung „in Erfüllung gehen“ steht direkt vor dem Partizip." },
+        { "parts": ["Aus Rücksicht auf die Nachbarn", "dreht", "Meena", "den Ton", "etwas leiser."], "explanation": "Die Angabe „aus Rücksicht auf + Akk.“ füllt Position 1, deshalb folgt das Subjekt erst nach dem Verb." }
+      ],
+      "uses": ["c1-nv-013", "c1-np-014"]
+    },
+    {
+      "id": "s21",
+      "type": "story",
+      "title": "Vierhundert Gäste als Kompromiss",
+      "minutes": 3,
+      "text": "Kurz vor neun. Die Trauung ist vorbei, die Übertragung läuft noch. Die kleine Öllampe, die Meena am Morgen angezündet hat, ist [[erloschen|px-017]], und der dritte Kaffee [[gleicht|px-054]] die kurze Nacht nur halb aus. Anjali teilt den letzten Keks; er [[bricht|px-096]] genau in der Mitte durch. Fotos vom Fotografen [[liegen|px-068]] noch nicht vor, dafür vierzig verwackelte Videos von Meenas Mutter.\n\n„Wie viele Gäste sind das eigentlich?“, fragt Carla.\n\n„Gut vierhundert“, sagt Meena. „Geplant waren achthundert. Jeder entfernte Onkel hat [[Anspruch auf eine Einladung erhoben|c1-nv-031]], und die [[Forderung nach|np-018]] einem größeren Saal kam gleich hinterher. Kavya hat sich dagegen [[zur Wehr gesetzt|c1-nv-063]], mit dem [[Verweis auf|c1-np-027]] die Kosten. Am Ende ist es auf einen Kompromiss [[hinausgelaufen|c1-vp-017]].“\n\n„Vierhundert Gäste als Kompromiss“, sagt Jonas. „Bei meiner Oma in Pirna gilt man mit vierzig schon als größenwahnsinnig.“\n\nAuf dem Bildschirm [[fordert|vp-081]] der Fotograf gerade die ganze Verwandtschaft zum Stillstehen auf, ohne jeden Erfolg.\n\nCarla gähnt und lächelt gleichzeitig. „Ein paar Vorurteile habe ich heute jedenfalls [[abgebaut|px-041]]. Aber mein Pullover bleibt dunkelblau.“",
+      "prompt": "Wie viele Gäste wären für dich genau richtig, und wer müsste unbedingt dabei sein? Antworte laut in zwei, drei Sätzen."
+    },
+    {
+      "id": "s22",
+      "type": "wortschatz",
+      "title": "Starke Wörter für die Diskussion",
+      "minutes": 6,
+      "lead": "Bevor du deinen Forumsbeitrag schreibst: zehn Ausdrücke, mit denen man über Feste, Geld und Erwartungen diskutiert.",
+      "items": [
+        { "text": "Jeder entfernte Onkel {erhebt} Anspruch auf einen Platz in der ersten Reihe.", "choices": ["erhebt", "erregt", "erhält"], "card": "c1-nv-031", "explanation": "Anspruch erheben auf + Akk.: sagen, dass einem etwas zusteht. „erregen“ passt zu Aufsehen." },
+        { "text": "Kavya setzt sich {gegen} eine noch größere Feier zur Wehr.", "card": "c1-nv-063", "explanation": "sich zur Wehr setzen gegen + Akk. = sich wehren gegen." },
+        { "text": "Trotz mehrerer {Rückschläge} bei der Planung fand die Hochzeit am gewünschten Tag statt.", "choices": ["Rückschläge", "Rückstände", "Rücksichten"], "card": "ws-n-020", "explanation": "der Rückschlag: eine plötzliche Verschlechterung auf dem Weg zu einem Ziel. Ein Rückstand ist etwas, das noch fehlt oder noch nicht bezahlt ist." },
+        { "text": "Carla {greift} Meenas Vergleich mit dem Weihnachtsbaum in ihrem Referat auf.", "choices": ["greift", "hebt", "fängt"], "card": "ws-v-003", "explanation": "aufgreifen: eine Idee oder ein Thema übernehmen und weiterführen. „aufheben“ heißt aufbewahren, „auffangen“ etwas Fallendes fassen." },
+        { "text": "Carla trägt am liebsten Schwarz; {nichtsdestotrotz} hat sie sich goldene Ohrringe gekauft.", "choices": ["nichtsdestotrotz", "infolgedessen", "obwohl"], "card": "ws-k-012", "explanation": "nichtsdestotrotz = trotzdem. „infolgedessen“ nennt eine Folge, und nach „obwohl“ müsste das Verb am Ende stehen." },
+        { "text": "Die Kosten für Saal und Essen belaufen sich {auf} mehrere tausend Euro.", "card": "c1-vp-054", "explanation": "sich belaufen auf + Akk.: eine bestimmte Summe ergeben." },
+        { "text": "Kavyas Schwester {treibt} die Planung energisch voran: Nach zwei Wochen sind Saal, Blumen und Musik gebucht.", "choices": ["treibt", "zieht", "stellt"], "card": "ws-v-036", "explanation": "vorantreiben: etwas energisch beschleunigen. Trennbar: treibt … voran, hat vorangetrieben." },
+        { "text": "Mit der Hochzeit in Rot ist für Kavya ein alter Wunsch in Erfüllung {gegangen}.", "choices": ["gegangen", "gekommen", "gefallen"], "card": "c1-nv-013", "explanation": "in Erfüllung gehen = wahr werden. Perfekt mit „sein“." },
+        { "text": "Niemand sollte ein Brautpaar {unter} Druck setzen, mehr auszugeben, als es hat.", "card": "c1-nv-016", "explanation": "jemanden unter Druck setzen: jemanden zu etwas zwingen wollen." },
+        { "text": "Seit es Videoanrufe gibt, hat die Entfernung für Meena etwas an Bedeutung {verloren}.", "choices": ["verloren", "genommen", "gelassen"], "card": "c1-nv-081", "explanation": "an Bedeutung verlieren = weniger wichtig werden. Das Gegenteil: an Bedeutung gewinnen." }
       ]
     },
     {
@@ -256,9 +412,10 @@
         "Vergleiche das mit dem, was du in Deutschland beobachtest.",
         "Nimm Stellung: Wo siehst du Schattenseiten, und wie kleidest du dich selbst?"
       ],
-      "cards": ["c1-ap-007", "c1-nv-005", "vp-038", "nv-049", "c1-nv-002"],
+      "cards": ["c1-ap-007", "c1-nv-005", "vp-038", "c1-ap-012", "c1-nv-016", "nv-049", "vp-036a", "c1-nv-002"],
       "words": 120,
-      "model": "Hallo zusammen,\n\nCarlas Frage beschäftigt mich seit der Hochzeit meiner Cousine. Charakteristisch für eine tamilische Hochzeit ist die Fülle: schwere Seidensaris in leuchtenden Farben, breite goldene Borten, Ketten in mehreren Lagen. Darin kommt Freude zum Ausdruck, aber auch der Wunsch zu zeigen, dass es der Familie gut geht.\n\nIn Deutschland erlebe ich das Gegenteil. Viele verzichten im Alltag bewusst auf Farbe und Schmuck, und selbst auf Festen bleibt die Kleidung zurückhaltend. Das wirkt auf mich manchmal kühl, hat aber einen Vorteil: Niemand muss viel Geld ausgeben, um dazuzugehören.\n\nGenau hier sehe ich die Schattenseite unserer Pracht. Manche Familien nehmen hohe Schulden in Kauf, nur damit die Feier groß genug aussieht. Diesen Druck sollte man in Frage stellen, nicht die Freude an schönen Stoffen. Mein eigener Stil liegt inzwischen irgendwo dazwischen: schwarzer Mantel, aber goldene Ohrringe.\n\nViele Grüße\nMeena"
+      "model": "Hallo zusammen,\n\nCarlas Frage beschäftigt mich seit der Hochzeit meiner Cousine. Charakteristisch für eine tamilische Hochzeit ist die Fülle: schwere Seidensaris in leuchtenden Farben, breite goldene Borten, Ketten in mehreren Lagen. Darin kommt Freude zum Ausdruck, aber auch der Wunsch zu zeigen, dass es der Familie gut geht.\n\nIn Deutschland erlebe ich das Gegenteil. Viele verzichten im Alltag bewusst auf Farbe und Schmuck, und selbst auf Festen bleibt die Kleidung zurückhaltend. Das wirkt manchmal kühl, hat aber einen Vorteil: Niemand muss viel Geld ausgeben, um dazuzugehören.\n\nFrei von Schattenseiten ist unsere Pracht nämlich nicht. Große Feiern setzen viele Familien unter Druck: Manche nehmen hohe Schulden in Kauf und leiden noch jahrelang unter den Raten. Diesen Zwang sollte man in Frage stellen, nicht die Freude an schönen Stoffen. Mein eigener Stil liegt inzwischen dazwischen: schwarzer Mantel, aber goldene Ohrringe.\n\nViele Grüße\nMeena",
+      "sagmal": "Im Forum schreibt Meena „in Kauf nehmen“ und „in Frage stellen“. Am Küchentisch würde sie dasselbe so sagen: „Manche machen dafür sogar Schulden“ und „Den Zwang find ich falsch.“"
     },
     {
       "id": "s15",

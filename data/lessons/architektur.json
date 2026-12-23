@@ -5,7 +5,7 @@
   "description": "Anjali bereitet ihren Vortrag über Tempelarchitektur vor, Meena erzählt, warum sie wie ein Tempel heißt, und Jonas zeigt im Gegenzug, was Leipzig aus Stein gebaut hat.",
   "color": "peach",
   "grammar": "Partizipialattribute",
-  "minutes": 121,
+  "minutes": 161,
   "goals": [
     "Ich kann ein Bauwerk mit Fachwörtern genau beschreiben.",
     "Ich kann Partizipialattribute verstehen, bilden und in Relativsätze auflösen.",
@@ -18,7 +18,7 @@
       "type": "story",
       "title": "Zwanzig Folien zu viel",
       "minutes": 3,
-      "text": "Mitte Juni. In der WG-Küche liegen Skizzen auf dem Tisch, auf den Stühlen und sogar auf dem Kühlschrank. Anjali ist seit Tagen mit ihrem Vortrag [[beschäftigt|ap-016]]: zwanzig Minuten über Tempelarchitektur, nächste Woche an der HTWK.\n\n„[[Es geht um|c1-vp-052]] die Frage, warum südindische Tempel so aussehen, wie sie aussehen“, erklärt sie und zeichnet dabei weiter. „Und ich habe genau zwanzig Folien zu viel.“\n\nJonas betrachtet das Foto eines mit Figuren bedeckten Torturms. „Wo steht der denn?“\n\n„In Madurai“, sagt Meena, bevor Anjali antworten kann. „Das ist der Meenakshi-Tempel. Nach ihm bin ich benannt, genauer gesagt nach seiner Göttin. Meine Großmutter hat [[dafür gesorgt|vp-033]], dass ich das nie vergesse. Jedes Mal, wenn wir an den Türmen vorbeikamen, sagte sie: ‚Schau, dein Tempel.‘“\n\n„Du hast einen eigenen Tempel?“, fragt Jonas. „Da werde ich fast [[neidisch|c1-ap-017]]. Nach mir ist in Pirna nicht einmal eine Bushaltestelle benannt.“\n\nAnjali blickt von ihrer Skizze auf. „Dann hört mir heute Abend zu. Ich brauche ein Publikum, das vor kritischen Fragen nicht [[zurückschreckt|c1-vp-036]].“\n\n„Kritische Fragen?“, ruft Carla aus dem Flur. „Ich bin dabei.“",
+      "text": "Mitte Juni. In der WG-Küche liegen Skizzen auf dem Tisch, auf den Stühlen und sogar auf dem Kühlschrank. Anjali ist seit Tagen mit ihrem Vortrag [[beschäftigt|ap-016]]: zwanzig Minuten über Tempelarchitektur, nächste Woche an der HTWK.\n\n„[[Es geht um|c1-vp-052]] die Frage, warum südindische Tempel so aussehen, wie sie aussehen“, erklärt sie und zeichnet dabei weiter. „Und ich habe genau zwanzig Folien zu viel.“\n\nJonas betrachtet das Foto eines mit Figuren bedeckten Torturms. „Über Tempel habe ich mir ehrlich gesagt noch nie [[Gedanken gemacht|c1-nv-045]]. Wo steht der denn?“\n\n„In Madurai“, sagt Meena, bevor Anjali antworten kann. „Das ist der Meenakshi-Tempel. Nach ihm bin ich benannt, genauer gesagt nach seiner Göttin. Meine Großmutter hat [[dafür gesorgt|vp-033]], dass ich das nie vergesse. Jedes Mal, wenn wir an den Türmen vorbeikamen, sagte sie: ‚Schau, dein Tempel.‘“\n\n„Du hast einen eigenen Tempel?“, fragt Jonas. „Da werde ich fast [[neidisch|c1-ap-017]]. Nach mir ist in Pirna nicht einmal eine Bushaltestelle benannt.“\n\nAnjali blickt von ihrer Skizze auf. „Dann seid ihr heute Abend [[zur Generalprobe eingeladen|vp-069]]. Ich brauche ein Publikum, das vor kritischen Fragen nicht [[zurückschreckt|c1-vp-036]].“\n\n„Kritische Fragen?“, ruft Carla aus dem Flur. „Ich bin dabei. Das Kino [[verschieben|px-022]] wir auf morgen.“",
       "prompt": "Welches Gebäude aus deiner Heimatstadt würdest du jemandem als Erstes zeigen? Beschreib es dir in zwei Sätzen laut auf Deutsch."
     },
     {
@@ -58,7 +58,7 @@
       "id": "s5",
       "type": "grammatik",
       "title": "Partizipien als Attribute",
-      "minutes": 15,
+      "minutes": 18,
       "explanation": "In Sachtexten über Kunst, Geschichte und Architektur wird viel Information vor das Nomen gepackt: „der im 11. Jahrhundert errichtete Tempel“. Das Partizip steht dabei wie ein Adjektiv vor dem Nomen und bekommt auch dessen Endung. Man nennt das ein Partizipialattribut.\n\nJedes Partizipialattribut lässt sich in einen Relativsatz auflösen. Beim Lesen hilft dir das, lange Nominalgruppen zu verstehen. Beim Schreiben machst du deinen Text dichter und sachlicher, wenn du umgekehrt einen Relativsatz in ein Partizipialattribut verwandelst.",
       "rules": [
         { "rule": "Partizip I (Infinitiv + d) + Adjektivendung: aktiv, die Handlung läuft gleichzeitig", "example": "die wartenden Besucher (= die Besucher, die warten) · ein alles überragender Turm" },
@@ -90,7 +90,40 @@
         { "source": "Die Fassade, die restauriert werden muss, ist über hundert Jahre alt.", "text": "Die {zu} {restaurierende} Fassade ist über hundert Jahre alt.", "explanation": "Gerundivum: zu + Partizip I ersetzt das Passiv mit „müssen“. Nach „die“ im Nominativ feminin: -e." },
         { "source": "Das von Shah Jahan in Auftrag gegebene Grabmal besteht aus weißem Marmor.", "text": "Das Grabmal, {das} von Shah Jahan in Auftrag gegeben {wurde}, besteht aus weißem Marmor.", "explanation": "Das Partizip II wird zum Passiv im Relativsatz: Relativpronomen „das“ (neutrum, Nominativ) + Partizip II + wurde." },
         { "source": "Die Jahr für Jahr steigende Besucherzahl ist für die alten Mauern ein Problem.", "text": "Die Besucherzahl, die Jahr für Jahr {steigt}, ist für die alten Mauern ein Problem.", "explanation": "Partizip I wird zum Aktiv im Relativsatz, in derselben Zeit wie der Hauptsatz: steigt." },
-        { "text": "Der vor wenigen Jahren {eingestürzte} Turm wird jetzt wieder aufgebaut.", "choices": ["eingestürzte", "einstürzende", "einzustürzende"], "explanation": "„einstürzen“ bildet das Perfekt mit „sein“. Das Partizip II nennt hier einen abgeschlossenen Vorgang: der Turm, der eingestürzt ist." }
+        { "text": "Der vor wenigen Jahren {eingestürzte} Turm wird jetzt wieder aufgebaut.", "choices": ["eingestürzte", "einstürzende", "einzustürzende"], "explanation": "„einstürzen“ bildet das Perfekt mit „sein“. Das Partizip II nennt hier einen abgeschlossenen Vorgang: der Turm, der eingestürzt ist." },
+        { "source": "Die Tortürme, die das Heiligtum weit übertreffen, prägen das Bild der Stadt.", "text": "Die das Heiligtum weit {übertreffenden} Tortürme prägen das Bild der Stadt.", "card": "ws-v-023", "explanation": "Aktiv und gleichzeitig: Partizip I (übertreffen + d). Nach „die“ im Plural: -en." },
+        { "source": "Die Generalprobe, die auf den Abend verschoben wurde, dauert fast eine Stunde.", "text": "Die auf den Abend {verschobene} Generalprobe dauert fast eine Stunde.", "card": "px-022", "explanation": "Passiv und abgeschlossen: Partizip II von „verschieben“ (untrennbar, ohne ge-). Nach „die“ im Nominativ feminin: -e." },
+        { "source": "Die Bahnhöfe, die von der Kolonialzeit hinterlassen wurden, sind bis heute in Betrieb.", "text": "Die von der Kolonialzeit {hinterlassenen} Bahnhöfe sind bis heute in Betrieb.", "card": "px-036", "explanation": "Partizip II von „hinterlassen“ (untrennbar, ohne ge-). Nach „die“ im Plural: -en." },
+        { "source": "Die Stuckdecke, die Anjali lange übersehen hat, ist über hundert Jahre alt.", "text": "Die von Anjali lange {übersehene} Stuckdecke ist über hundert Jahre alt.", "card": "px-108", "explanation": "Das Aktiv des Relativsatzes wird im Attribut zum Passiv: Partizip II von „übersehen“ (untrennbar), und aus dem Subjekt „Anjali“ wird „von Anjali“. Nach „die“ im Nominativ feminin: -e." }
+      ],
+      "spoken": {
+        "usage": "teilweise",
+        "text": "Kurze Partizipien als Adjektive sind im Alltag völlig normal: „kochendes Wasser“, „ein gebrauchtes Fahrrad“, „die geplante Reise“. Erweiterte Partizipialattribute mit mehreren Angaben hörst du dagegen fast nur dort, wo jemand einen geschriebenen Text vorträgt: in den Nachrichten, in Durchsagen, in abgelesenen Vorträgen. Im Gespräch nimmt man stattdessen einen Relativsatz oder einfach zwei Hauptsätze. Das Gerundivum („die zu sanierenden Häuser“) kommt gesprochen praktisch nicht vor.",
+        "alternatives": [
+          { "written": "Der um 1010 vollendete Tempel besteht aus Granit.", "spoken": "Der Tempel ist um 1010 fertig geworden, und der ist komplett aus Granit." },
+          { "written": "Die mit bunten Figuren bedeckten Tortürme sind schon von Weitem zu sehen.", "spoken": "Die Tortürme sind voll mit bunten Figuren, die sieht man schon von Weitem." },
+          { "written": "Die vor dem Eingang wartenden Besucher ziehen ihre Schuhe aus.", "spoken": "Die Leute, die vor dem Eingang warten, ziehen ihre Schuhe aus." },
+          { "written": "Die zu restaurierende Fassade wird nächste Woche eingerüstet.", "spoken": "Die Fassade muss restauriert werden, nächste Woche kommt das Gerüst." }
+        ]
+      }
+    },
+    {
+      "id": "s17",
+      "type": "wortschatz",
+      "title": "Wörter in Aktion: WG-Leben",
+      "minutes": 6,
+      "lead": "Zehn Sätze aus dem Alltag in der Südvorstadt. Meistens fehlt die Präposition, manchmal das Verb.",
+      "items": [
+        { "text": "Wer nachts noch lernt, sollte Rücksicht {auf} die Mitbewohner nehmen.", "card": "nv-053", "explanation": "Rücksicht nehmen auf + Akk. = an andere denken und sie nicht stören." },
+        { "text": "Jonas steht unter der Dusche, also {nimmt} Meena den Anruf seiner Oma entgegen.", "choices": ["nimmt", "hebt", "führt"], "card": "nv-067", "explanation": "einen Anruf entgegennehmen = ans Telefon gehen. Das Präfix „entgegen“ steht am Satzende." },
+        { "text": "Im Praktikum hat Anjali wichtige Kenntnisse im Denkmalschutz {erworben}.", "choices": ["geworben", "erworben", "beworben"], "card": "nv-039", "explanation": "Kenntnisse erwerben = etwas lernen (erwerben, erwarb, hat erworben)." },
+        { "text": "Meena macht sich Gedanken {über} das Thema ihrer Masterarbeit.", "choices": ["an", "für", "über"], "card": "c1-nv-045", "explanation": "sich (Dat.) Gedanken machen über + Akk. = über etwas nachdenken." },
+        { "text": "Carla {hegt} Zweifel an Jonas’ Kochkünsten.", "choices": ["hegt", "pflegt", "trägt"], "card": "c1-nv-077", "explanation": "Zweifel hegen an + Dat. = etwas bezweifeln. Hier ist das gehobene Verb ein kleiner Scherz." },
+        { "text": "Am Ende haben alle {von} der Generalprobe profitiert.", "card": "vp-048", "explanation": "profitieren von + Dat. = einen Vorteil von etwas haben." },
+        { "text": "Oma Gerda lädt die ganze WG {zu} ihrem Geburtstag nach Pirna ein.", "choices": ["für", "zu", "auf"], "card": "vp-069", "explanation": "einladen zu + Dat." },
+        { "text": "Jonas’ alter Stadtplan war sehr nützlich {für} den Spaziergang durch die Südvorstadt.", "card": "ap-030", "explanation": "nützlich für + Akk." },
+        { "text": "Jonas hat eine Neigung {zu} sehr langen Erklärungen.", "card": "c1-np-013", "explanation": "die Neigung zu + Dat. = man tut etwas gern und oft." },
+        { "text": "Carla schreckt {vor} keiner Diskussion zurück.", "card": "c1-vp-036", "explanation": "zurückschrecken vor + Dat. = aus Angst oder Scheu etwas nicht tun." }
       ]
     },
     {
@@ -113,11 +146,11 @@
         { "speaker": "J", "text": "Und in Madurai ist es umgekehrt, oder? Meena schwärmt ja dauernd von den Türmen dort." },
         { "speaker": "A", "text": "Genau. Der Meenakshi-Tempel hat seine heutige Gestalt vor allem im 16. und 17. Jahrhundert bekommen. Da übertreffen die Tortürme das Heiligtum bei Weitem, der höchste misst über fünfzig Meter. Das eigentliche Zentrum ist von außen kaum zu sehen." },
         { "speaker": "C", "text": "Ehrlich gesagt, das klingt ein bisschen nach Angeberei. Je später, desto größer das Tor." },
-        { "speaker": "A", "text": "Na ja, ganz so einfach ist es nicht. Die Stadt wuchs, die Tempelanlage wurde immer wieder erweitert, und jede neue Mauer bekam eben neue Tore. Die Türme zeugen also vom Wachstum der Anlage, nicht nur von der Eitelkeit der Herrscher." },
-        { "speaker": "J", "text": "Das solltest du unbedingt genau so sagen. Aber sprich bitte ein bisschen langsamer, bei den Jahreszahlen bin ich kaum mitgekommen." },
-        { "speaker": "A", "text": "Guter Hinweis. Und die Fachbegriffe schreibe ich wohl besser auf eine Folie." },
-        { "speaker": "C", "text": "Tu das. Ich habe mir bisher nur gemerkt: Tor außen, Turm innen." },
-        { "speaker": "A", "text": "Na, damit hast du immerhin das Wichtigste verstanden." }
+        { "speaker": "A", "text": "Na ja, Eitelkeit will ich gar nicht ausschließen, aber ganz so einfach ist es nicht. Die Stadt wuchs, die Tempelanlage wurde immer wieder erweitert, und jede neue Mauer bekam eben neue Tore. Die Türme zeugen also vom Wachstum der Anlage, nicht nur von der Eitelkeit der Herrscher." },
+        { "speaker": "J", "text": "Das solltest du unbedingt genau so sagen. Aber sprich bitte ein bisschen langsamer, bei den Jahreszahlen bin ich kaum mitgekommen. Und hüte dich vor zu vielen Fachbegriffen auf einmal." },
+        { "speaker": "A", "text": "Guter Hinweis. Die Fachbegriffe schreibe ich wohl besser auf eine Folie." },
+        { "speaker": "C", "text": "Tu das. Ich habe mir bisher nur gemerkt: Tor außen, Turm innen. Aber der Vergleich der beiden Tempel war echt aufschlussreich, auf den würde ich noch genauer eingehen." },
+        { "speaker": "A", "text": "Mache ich. Solche Rückmeldungen sind wirklich nützlich für mich. Und mit „Tor außen, Turm innen“ hast du immerhin das Wichtigste verstanden." }
       ],
       "items": [
         { "question": "Was ist ein Vimana?", "options": ["ein Torturm in der äußeren Mauer", "der Turm über dem Raum mit dem Götterbild", "eine Halle für die Besucher"], "answer": 1, "explanation": "„Das Vimana ist der Turm direkt über dem Allerheiligsten, also über dem Raum mit dem Götterbild.“" },
@@ -125,7 +158,32 @@
         { "question": "Beim Brihadisvara-Tempel sind die Tore höher als das Vimana.", "options": ["Richtig", "Falsch"], "answer": 1, "explanation": "Dort „ragt das Vimana rund sechzig Meter in die Höhe. Die Tore sind dagegen eher bescheiden.“" },
         { "question": "Wie erklärt Anjali die hohen Tortürme in Madurai?", "options": ["Die Anlage wurde mehrmals erweitert, und jede neue Mauer bekam neue Tore.", "Die Herrscher wollten ausschließlich ihre Macht zeigen.", "Die Türme sollten die Stadt vor Feinden schützen."], "answer": 0, "explanation": "„Die Tempelanlage wurde immer wieder erweitert, und jede neue Mauer bekam eben neue Tore.“ Die Eitelkeit der Herrscher ist für sie nur ein Teil der Erklärung." },
         { "question": "Was rät Jonas für den Vortrag?", "options": ["Anjali soll die Jahreszahlen weglassen.", "Anjali soll mehr Fotos zeigen.", "Anjali soll langsamer sprechen."], "answer": 2, "explanation": "„Aber sprich bitte ein bisschen langsamer, bei den Jahreszahlen bin ich kaum mitgekommen.“" },
-        { "question": "Anjali will die Fachbegriffe auf eine Folie schreiben.", "options": ["Richtig", "Falsch"], "answer": 0, "explanation": "„Und die Fachbegriffe schreibe ich wohl besser auf eine Folie.“" }
+        { "question": "Anjali will die Fachbegriffe auf eine Folie schreiben.", "options": ["Richtig", "Falsch"], "answer": 0, "explanation": "„Die Fachbegriffe schreibe ich wohl besser auf eine Folie.“" },
+        { "question": "Was hält Carla vom Vergleich der beiden Tempel?", "options": ["Sie findet ihn überflüssig.", "Sie findet ihn aufschlussreich und möchte mehr darüber hören.", "Sie hat ihn nicht verstanden."], "answer": 1, "explanation": "„Der Vergleich der beiden Tempel war echt aufschlussreich, auf den würde ich noch genauer eingehen.“" }
+      ],
+      "uses": ["c1-vp-053", "c1-vp-052", "px-113", "ws-v-023", "c1-vp-055", "px-053", "c1-vp-018", "ws-a-002", "vp-082", "ap-030"],
+      "sagmal": "„Da muss ich gleich einhaken“ ist eine freundliche Art, jemanden zu unterbrechen. Noch kürzer hörst du: „Warte mal kurz“ oder „Stopp, eine Frage“."
+    },
+    {
+      "id": "s20",
+      "type": "spiel",
+      "game": "blitz",
+      "title": "Atempause: Präpositionen im Sekundentakt",
+      "minutes": 3,
+      "prompt": "Welche Präposition passt?",
+      "items": [
+        { "text": "nützlich …", "options": ["für", "an", "über"], "answer": 0, "card": "ap-030" },
+        { "text": "sich hüten …", "options": ["von", "vor", "gegen"], "answer": 1, "card": "c1-vp-018" },
+        { "text": "jemanden einladen …", "options": ["an", "mit", "zu"], "answer": 2, "card": "vp-069" },
+        { "text": "unzufrieden …", "options": ["mit", "an", "von"], "answer": 0, "card": "ap-007" },
+        { "text": "die Kritik …", "options": ["auf", "für", "an"], "answer": 2, "card": "c1-np-026" },
+        { "text": "profitieren …", "options": ["mit", "von", "auf"], "answer": 1, "card": "vp-048" },
+        { "text": "zurückschrecken …", "options": ["vor", "von", "an"], "answer": 0, "card": "c1-vp-036" },
+        { "text": "die Voraussetzung …", "options": ["auf", "für", "an"], "answer": 1, "card": "np-033" },
+        { "text": "Bezug nehmen …", "options": ["an", "zu", "auf"], "answer": 2, "card": "nv-026" },
+        { "text": "die Diskussion …", "options": ["an", "über", "auf"], "answer": 1, "card": "np-019" },
+        { "text": "vorgehen …", "options": ["gegen", "vor", "an"], "answer": 0, "card": "px-067" },
+        { "text": "Rücksicht nehmen …", "options": ["für", "an", "auf"], "answer": 2, "card": "nv-053" }
       ]
     },
     {
@@ -154,14 +212,14 @@
       "type": "story",
       "title": "Der Tempel von Leipzig",
       "minutes": 3,
-      "text": "Samstag, eine Woche später. Anjalis Vortrag ist gut gelaufen, und Jonas findet, dass nun Leipzig an der Reihe ist. „Ihr habt mir eure Tempel gezeigt, jetzt zeige ich euch unseren.“\n\nDer „Tempel“ ist das Völkerschlachtdenkmal: 91 Meter dunkler Stein, 1913 eingeweiht, genau hundert Jahre nach der Schlacht, an die es erinnert. Anjali legt den Kopf in den Nacken. „Das [[zeugt|c1-vp-055]] vor allem von einer gewissen [[Neigung zur|c1-np-013]] Übertreibung.“\n\n„Sagt die Frau, die gerade über sechzig Meter hohe Tempeltürme referiert hat“, antwortet Jonas.\n\nEinige hundert Stufen später stehen sie auf der Plattform, außer Atem, aber zufrieden. Unter ihnen liegt die Stadt im Sommerlicht.\n\nAuf dem Rückweg durch die Südvorstadt bleibt Anjali vor einem Gründerzeithaus stehen und zieht ihr Skizzenbuch heraus: Stuck, Erker, hohe Fenster. „Das hier gefällt mir besser“, sagt sie. „Diese Häuser [[spiegeln|px-100]] wider, wie stolz die Stadt damals war. Und sie haben einen [[Bezug zum|c1-np-008a]] Alltag. Man wohnt darin.“\n\nMeena lacht. „Wir wohnen in so einem. Du hast unsere Stuckdecke bloß [[übersehen|px-108]], weil du immer auf dein Papier schaust.“",
+      "text": "Samstag, eine Woche später. Anjalis Vortrag ist gut gelaufen, und Jonas findet, dass nun Leipzig an der Reihe ist. „Ihr habt mir eure Tempel gezeigt, jetzt zeige ich euch unseren.“\n\nDer „Tempel“ ist das Völkerschlachtdenkmal: 91 Meter dunkler Stein, 1913 eingeweiht, genau hundert Jahre nach der Schlacht, an die es erinnert. Anjali legt den Kopf in den Nacken. „Das [[zeugt|c1-vp-055]] vor allem von einer gewissen [[Neigung zur|c1-np-013]] Übertreibung.“\n\n„Sagt die Frau, die gerade über sechzig Meter hohe Tempeltürme referiert hat“, antwortet Jonas. „Außerdem [[rechtfertigt|ws-v-042]] die Aussicht jede Stufe. Komm.“\n\nEinige hundert Stufen sind zu [[bewältigen|ws-v-009]], dann stehen sie auf der Plattform, außer Atem, aber zufrieden. Unter ihnen liegt die Stadt im Sommerlicht, und selbst Anjali gibt zu, dass der Blick ihre Erwartungen [[übertrifft|ws-v-023]].\n\nAuf dem Rückweg durch die Südvorstadt bleibt Anjali vor einem Gründerzeithaus stehen und zieht ihr Skizzenbuch heraus: Stuck, Erker, hohe Fenster. „Das hier gefällt mir besser“, sagt sie. „Diese Häuser [[spiegeln|px-100]] wider, wie stolz die Stadt damals war. Und sie haben einen [[Bezug zum|c1-np-008a]] Alltag. Man wohnt darin.“\n\nMeena lacht. „Wir wohnen in so einem. Du hast unsere Stuckdecke bloß [[übersehen|px-108]], weil du immer auf dein Papier schaust.“",
       "prompt": "Gefällt dir ein Denkmal oder ein Wohnhaus in deiner Stadt besonders gut? Woran liegt das?"
     },
     {
       "id": "s9",
       "type": "luecken",
       "title": "Marmor, Holz und Endungen",
-      "minutes": 6,
+      "minutes": 7,
       "lead": "Wer Bauwerke beschreibt, braucht viele Adjektive, oft ohne Artikel. Dann trägt das Adjektiv die Endung des Artikels. In den anderen Sätzen fehlt eine Präposition.",
       "items": [
         { "text": "Der Meenakshi-Tempel besitzt vierzehn hoh{e} Tortürme mit unzählig{en} bunt{en} Figuren.", "explanation": "Akkusativ Plural ohne Artikel: -e. mit + Dativ Plural ohne Artikel: -en, -en." },
@@ -171,8 +229,11 @@
         { "text": "Die dravidischen Tempel zeichnen sich {durch} ihre Tortürme aus und zeugen {von} der Macht ihrer Erbauer.", "explanation": "sich auszeichnen durch + Akk.; zeugen von + Dat." },
         { "text": "Das Nalukettu besteht vor allem {aus} Holz und schützt seine Bewohner {vor} Hitze und Regen.", "explanation": "bestehen aus + Dat.; schützen vor + Dat." },
         { "text": "Das Völkerschlachtdenkmal erinnert {an} das Jahr 1813, und Jonas ist kein bisschen neidisch {auf} das Taj Mahal.", "explanation": "erinnern an + Akk.; neidisch auf + Akk." },
-        { "text": "In Anjalis Vortrag geht es {um} den Bezug der Bauweise {zum} Klima. {Darauf} geht sie besonders ausführlich ein.", "explanation": "es geht um + Akk.; der Bezug zu + Dat. (zu dem Klima = zum Klima); eingehen auf + Akk., hier als da-Wort: darauf." }
-      ]
+        { "text": "In Anjalis Vortrag geht es {um} den Bezug der Bauweise {zum} Klima. {Darauf} geht sie besonders ausführlich ein.", "explanation": "es geht um + Akk.; der Bezug zu + Dat. (zu dem Klima = zum Klima); eingehen auf + Akk., hier als da-Wort: darauf." },
+        { "text": "Anjali ist seit Tagen {mit} ihrem Vortrag beschäftigt. Die anderen nehmen Rücksicht {auf} sie und sorgen {für} Ruhe in der Küche.", "explanation": "beschäftigt mit + Dat.; Rücksicht nehmen auf + Akk.; sorgen für + Akk." },
+        { "text": "Carla schreckt {vor} kritischen Fragen nicht zurück, und Jonas hat eine gewisse Neigung {zu} schlechten Witzen.", "explanation": "zurückschrecken vor + Dat.; die Neigung zu + Dat." }
+      ],
+      "uses": ["ws-n-017", "c1-vp-053", "c1-vp-055", "vp-015b", "vp-030", "c1-ap-017", "c1-vp-052", "c1-np-008a", "vp-082", "ap-016", "nv-053", "vp-033", "c1-vp-036", "c1-np-013"]
     },
     {
       "id": "s10",
@@ -180,7 +241,7 @@
       "title": "Gerettete Fassaden",
       "minutes": 8,
       "lead": "Jonas hat für Anjali einen kurzen Text über die Leipziger Gründerzeithäuser herausgesucht. Wähle für jede Lücke das passende Wort.",
-      "text": "Wer durch die Leipziger Südvorstadt oder das Waldstraßenviertel spaziert, dem fallen sofort die hohen, reich verzierten Fassaden {1}. Sie stammen aus der Gründerzeit, also aus den Jahrzehnten nach 1871, {2} die Stadt durch Handel, Messe und Industrie rasant wuchs. Innerhalb kurzer Zeit entstanden ganze Viertel, {3} Häuser sich durch Stuck, Erker und hohe Decken auszeichnen.\n\nNach dem Zweiten Weltkrieg blieben viele dieser Gebäude zwar stehen, wurden {4} jahrzehntelang kaum gepflegt. Ende der 1980er-Jahre war ein großer Teil der Altbauten {5} Verfall bedroht. Manche Straßenzüge sollten sogar abgerissen {6}.\n\nErst nach 1990 begann man, die Häuser nach und nach zu sanieren. Heute {7} Leipzig als eine der Städte mit den meisten erhaltenen Gründerzeithäusern in Deutschland. Die sanierten Wohnungen sind so begehrt, {8} die Mieten deutlich gestiegen sind. {9} profitieren nicht alle von dieser Entwicklung: Wer wenig verdient, ist oft gezwungen, in ein anderes Viertel {10}.",
+      "text": "Wer durch die Leipziger Südvorstadt oder das Waldstraßenviertel spaziert, dem fallen sofort die hohen, reich verzierten Fassaden {1}. Sie stammen aus der Gründerzeit, also aus den Jahrzehnten nach 1871, {2} die Stadt durch Handel, Messe und Industrie rasant wuchs. Dieser Wohlstand war die Voraussetzung für einen regelrechten Bauboom: Innerhalb kurzer Zeit entstanden ganze Viertel, {3} Häuser sich durch Stuck, Erker und hohe Decken auszeichnen.\n\nNach dem Zweiten Weltkrieg blieben viele dieser Gebäude zwar stehen, wurden {4} jahrzehntelang kaum gepflegt. Ende der 1980er-Jahre war ein beträchtlicher Teil der Altbauten {5} Verfall bedroht. Manche Straßenzüge sollten sogar abgerissen {6}.\n\nErst nach 1990 wuchs das Bewusstsein für den Wert der alten Häuser, und man begann, sie nach und nach zu sanieren, obwohl die Stadt zunächst einen deutlichen Rückgang der Einwohnerzahl verzeichnete. Heute {7} Leipzig als eine der Städte mit den meisten erhaltenen Gründerzeithäusern in Deutschland. Die sanierten Wohnungen sind so begehrt, {8} die Mieten deutlich gestiegen sind. {9} profitieren nicht alle von dieser Entwicklung: Wer wenig verdient, ist oft gezwungen, in ein anderes Viertel {10}.",
       "gaps": [
         { "options": ["vor", "auf", "an", "bei"], "answer": 1, "explanation": "jemandem auffallen = von jemandem bemerkt werden. Das trennbare Präfix „auf“ steht am Satzende." },
         { "options": ["als", "wenn", "wann", "ob"], "answer": 0, "explanation": "Ein Zeitraum in der Vergangenheit, der nicht wiederkehrt: Nebensatz mit „als“. „wenn“ stünde bei wiederholten Ereignissen, „wann“ nur in Fragen." },
@@ -192,21 +253,67 @@
         { "options": ["damit", "dass", "als", "wie"], "answer": 1, "explanation": "so + Adjektiv, dass …: Der dass-Satz nennt die Folge." },
         { "options": ["Obwohl", "Sondern", "Allerdings", "Zwar"], "answer": 2, "explanation": "allerdings schränkt die vorherige Aussage ein und steht als Adverb auf Position 1, danach folgt das Verb. Nach „obwohl“ stünde das Verb am Ende." },
         { "options": ["umziehen", "zu umziehen", "umgezogen", "umzuziehen"], "answer": 3, "explanation": "gezwungen sein + Infinitiv mit zu. Bei trennbaren Verben steht „zu“ zwischen Präfix und Stamm: umzuziehen." }
+      ],
+      "uses": ["c1-vp-053", "vp-048", "np-033", "ws-a-006", "ws-n-036", "ws-n-019"],
+      "sagmal": "„Vom Verfall bedroht“ ist Zeitungsdeutsch. Auf der Straße sagt Jonas einfach: „Die Häuser waren total runtergekommen.“"
+    },
+    {
+      "id": "s18",
+      "type": "wortschatz",
+      "title": "Wörter in Aktion: Starke Wörter",
+      "minutes": 6,
+      "lead": "Diese Wörter machen Sachtexte genauer. Welches passt in den Satz?",
+      "items": [
+        { "text": "Nach 1990 verzeichnete Leipzig zunächst einen deutlichen {Rückgang} der Einwohnerzahl.", "choices": ["Rückgang", "Rückweg", "Rücktritt"], "card": "ws-n-019", "explanation": "der Rückgang = die Abnahme. Typisch: einen Rückgang verzeichnen." },
+        { "text": "Die Führung durch das Viertel soll das {Bewusstsein} für den Wert alter Häuser schärfen.", "choices": ["Gewissen", "Bewusstsein", "Bekenntnis"], "card": "ws-n-036", "explanation": "das Bewusstsein für etwas schärfen = deutlich machen, wie wichtig etwas ist." },
+        { "text": "Ohne Aufzug sind die vielen Stufen für manche Besucher kaum zu {bewältigen}.", "choices": ["bewilligen", "überwältigen", "bewältigen"], "card": "ws-v-009", "explanation": "bewältigen = etwas Schwieriges schaffen. „überwältigen“ heißt: jemanden besiegen oder tief beeindrucken." },
+        { "text": "Lässt sich der hohe Eintrittspreis durch die Aussicht {rechtfertigen}?", "choices": ["rechtfertigen", "berechtigen", "anfertigen"], "card": "ws-v-042", "explanation": "etwas rechtfertigen = zeigen, dass es berechtigt ist." },
+        { "text": "{Obgleich} das Denkmal riesig ist, findet Anjali es nicht elegant.", "choices": ["Vielmehr", "Obgleich", "Keineswegs"], "card": "ws-k-013", "explanation": "obgleich = obwohl (gehoben). Es leitet einen Nebensatz ein, das Verb steht am Ende." },
+        { "text": "Der Altbau ist {keineswegs} baufällig, er wurde gerade erst saniert.", "choices": ["keineswegs", "vielmehr", "obgleich"], "card": "ws-k-027", "explanation": "keineswegs = überhaupt nicht." },
+        { "text": "Anjali ist nicht müde. {Vielmehr} kann sie vor Aufregung nicht schlafen.", "choices": ["Obgleich", "Keineswegs", "Vielmehr"], "card": "ws-k-022", "explanation": "vielmehr korrigiert die vorherige Aussage: im Gegenteil, genauer gesagt." },
+        { "text": "Die WG will den alten Putzplan {abschaffen} und einen neuen einführen.", "choices": ["abschaffen", "abschließen", "abnehmen"], "card": "px-040", "explanation": "abschaffen (trennbar) = machen, dass es etwas nicht mehr gibt." },
+        { "text": "Dass der Turm älter ist als die Mauer, lässt sich inzwischen {ausschließen}.", "choices": ["einschließen", "ausschließen", "abschließen"], "card": "px-053", "explanation": "etwas ausschließen (trennbar) = sagen, dass es nicht möglich ist." },
+        { "text": "Die Stadt will härter {gegen} Schmierereien an Denkmälern vorgehen.", "choices": ["vor", "über", "gegen"], "card": "px-067", "explanation": "vorgehen gegen + Akk. (trennbar) = etwas tun, um etwas zu stoppen." }
       ]
+    },
+    {
+      "id": "s21",
+      "type": "muendlich",
+      "title": "So klingt’s natürlich: Erst zeigen, dann erklären",
+      "minutes": 6,
+      "intro": "In Anjalis Handout stehen Gruppen wie „der um 1010 unter Rajaraja I. vollendete Tempel“. Gedruckt ist das elegant, gesprochen kommt kaum jemand mit: Die Zuhörer müssen bis zum Nomen warten und wissen so lange nicht, wovon die Rede ist. Wer frei spricht, nennt deshalb zuerst die Sache und liefert die Informationen in kleinen Portionen nach. Das gilt schon im Vortrag und erst recht in der WG-Küche.",
+      "tips": [
+        { "tip": "Erst das Nomen, dann die Information", "text": "Lös lange Partizipialattribute beim Sprechen auf, entweder in einen Relativsatz oder gleich in zwei Hauptsätze. Im Handout und im Prüfungstext bleibt das Attribut dagegen die bessere Wahl.", "steif": "Die mit Tausenden bunten Figuren bedeckten Tortürme sieht man schon von Weitem.", "locker": "Die Tortürme sieht man schon von Weitem. Die sind mit Tausenden bunten Figuren bedeckt." },
+        { "tip": "Zwei kurze Sätze schlagen einen langen", "text": "Pack beim Sprechen nur eine neue Information in jeden Satz. Statt Passiv hörst du im Gespräch oft „sie haben …“ oder „man hat …“, und für die Vergangenheit das Perfekt.", "steif": "Das 1913, genau hundert Jahre nach der Schlacht, eingeweihte Denkmal ist 91 Meter hoch.", "locker": "Das Denkmal ist 91 Meter hoch. Das haben sie 1913 eingeweiht, genau hundert Jahre nach der Schlacht." },
+        { "tip": "„der, die, das“ statt „er, sie, es“", "text": "Im Gespräch verweist man auf Dinge gern mit „der“, „die“ oder „das“ am Satzanfang. Bei Sachen ist das völlig normal. Über Personen klingt es schnell abschätzig, vor allem wenn sie danebenstehen. Im Aufsatz und in förmlichen Mails schreibst du „er“, „sie“, „es“ oder „dieser“.", "steif": "Siehst du den Turm auf dem Foto? Er wurde um 1010 vollendet.", "locker": "Siehst du den Turm auf dem Foto? Der ist von 1010." },
+        { "tip": "Zeig mit Wörtern: da vorne, hier oben, da drüben", "text": "Wenn alle dasselbe sehen (ein Foto, eine Folie, ein Haus), zeigst du darauf: „da vorne“, „hier oben“, „da hinten links“, „das da“. Genaue Ortsangaben wie „im oberen Bereich der Fassade“ gehören in den geschriebenen Text.", "steif": "Im oberen Bereich der Fassade befindet sich ein Erker.", "locker": "Schau mal, da oben, das ist ein Erker." },
+        { "tip": "„ist von“, „ist aus“, „hat“ reichen völlig", "text": "Verben wie „errichten“, „stammen aus“ oder „sich befinden“ sind Schreibverben. Im Gespräch kommst du mit „sein“ und „haben“ sehr weit. In der WG wird daraus oft „is’“ und aus „eine“ wird „’ne“. So spricht man, aber so schreibst du höchstens im Chat, nie in der Prüfung.", "steif": "Der Turm wurde aus Granit errichtet und stammt aus dem 11. Jahrhundert.", "locker": "Der Turm ist aus Granit, und der ist aus dem 11. Jahrhundert." }
+      ],
+      "items": [
+        { "question": "Anjali zeigt Jonas ein Foto. Was klingt im Gespräch natürlicher?", "options": ["Das ist das im 17. Jahrhundert von Shah Jahan für seine Frau errichtete Grabmal.", "Das ist das Taj Mahal. Das hat Shah Jahan im 17. Jahrhundert für seine Frau bauen lassen."], "answer": 1, "explanation": "Erst die Sache nennen, dann die Information nachliefern. Das lange Attribut passt ins Handout." },
+        { "question": "Jonas zeigt auf eine Folie: „Und der Turm da?“ Welche Antwort passt in die WG-Küche?", "options": ["Dieser wurde um das Jahr 1010 vollendet.", "Der ist von 1010.", "Jener stammt aus dem Jahr 1010."], "answer": 1, "explanation": "„Der“ als Pronomen und „ist von“ für das Alter: kurz und völlig üblich. „Dieser“ klingt geschrieben, „jener“ hört man im Gespräch so gut wie nie." },
+        { "question": "Welcher Satz gehört ins Handout und nicht ins Gespräch?", "options": ["Schau mal, da vorne, das Haus mit dem Erker.", "Die frisch sanierten Gründerzeithäuser prägen das Bild der Südvorstadt.", "Die Häuser hier sind fast alle saniert, die sehen richtig gut aus."], "answer": 1, "explanation": "Partizipialattribut und das Verb „prägen“: So schreibt man. Die beiden anderen Sätze zeigen („da vorne“, „hier“) und verweisen mit „die“." },
+        { "question": "Carla steht neben dir. Was ist höflicher?", "options": ["Die hat mich das auch schon gefragt.", "Carla hat mich das auch schon gefragt."], "answer": 1, "explanation": "„Der“ und „die“ für Personen, die anwesend sind, wirken leicht unhöflich. Nimm den Namen oder „sie“." },
+        { "question": "Ihr steht vor dem Völkerschlachtdenkmal. Wie zeigst du auf die Figuren ganz oben?", "options": ["Siehst du die Figuren da oben? Die sind riesig.", "Im oberen Bereich des Bauwerks befinden sich mehrere große Figuren."], "answer": 0, "explanation": "Mit „da oben“ zeigst du, mit „die“ greifst du die Figuren wieder auf. Der zweite Satz steht so im Reiseführer." }
+      ],
+      "uses": ["px-113"]
     },
     {
       "id": "s11",
       "type": "satzbau",
       "title": "Lange Nominalgruppen bauen",
-      "minutes": 5,
+      "minutes": 6,
       "lead": "Im Partizipialattribut steht alles, was zum Partizip gehört, zwischen Artikel und Partizip. Erst danach kommt das Nomen. Bau die Sätze zusammen.",
       "items": [
         { "parts": ["Der um 1010", "vollendete Tempel", "gehört", "seit 1987", "zum Welterbe."], "explanation": "Artikel + Zeitangabe + Partizip II + Nomen bilden zusammen Position 1, dann folgt das Verb." },
         { "parts": ["Die mit", "bunten Figuren", "bedeckten Tortürme", "sind", "schon von Weitem", "zu sehen."], "explanation": "Die Angabe „mit bunten Figuren“ gehört zum Partizip „bedeckten“ und steht deshalb davor. „zu sehen“ steht am Satzende." },
         { "parts": ["Die vor dem Eingang", "wartenden Besucher", "ziehen", "ihre Schuhe", "aus."], "explanation": "Partizip I: Die Besucher warten gerade. Das trennbare Präfix „aus“ steht am Satzende." },
         { "parts": ["Die zu", "restaurierende Fassade", "wird", "nächste Woche", "eingerüstet."], "explanation": "Gerundivum: zu + Partizip I (= die Fassade, die restauriert werden muss). Danach Passiv: wird … eingerüstet." },
-        { "parts": ["Das Denkmal,", "das 1913", "eingeweiht wurde,", "erinnert", "an die Völkerschlacht."], "explanation": "Hier die aufgelöste Form: Der Relativsatz steht direkt hinter dem Nomen, das Verb des Hauptsatzes folgt nach dem zweiten Komma." }
-      ]
+        { "parts": ["Das Denkmal,", "das 1913", "eingeweiht wurde,", "erinnert", "an die Völkerschlacht."], "explanation": "Hier die aufgelöste Form: Der Relativsatz steht direkt hinter dem Nomen, das Verb des Hauptsatzes folgt nach dem zweiten Komma." },
+        { "parts": ["Das mit Ziegeln", "gedeckte Dach", "schützt", "die Bewohner", "vor dem Monsunregen."], "explanation": "„mit Ziegeln“ gehört zum Partizip „gedeckte“ und steht davor. Danach: schützen + Akkusativ + vor + Dativ." },
+        { "parts": ["Auf die", "an dem Entwurf", "geübte Kritik", "ist", "der Architekt", "nie eingegangen."], "explanation": "Die Kritik an + Dativ steckt hier im Attribut: die an dem Entwurf geübte Kritik (= die Kritik, die an dem Entwurf geübt wurde). Die ganze Gruppe hängt von „eingehen auf + Akkusativ“ ab und steht auf Position 1." }
+      ],
+      "uses": ["px-113", "vp-030", "c1-np-026", "vp-082"]
     },
     {
       "id": "s12",
@@ -231,16 +338,46 @@
       "seconds": 90
     },
     {
+      "id": "s22",
+      "type": "story",
+      "title": "Post von der Dozentin",
+      "minutes": 3,
+      "text": "Montagabend. Anjali sitzt mit dem Laptop auf dem Sofa und liest laut vor: „Sehr geehrte Frau Varghese, ich [[nehme Bezug auf|nv-026]] Ihren Vortrag von letzter Woche, der bei allen einen starken Eindruck [[hinterlassen|px-036]] hat. Hiermit [[setze ich Sie darüber in Kenntnis|c1-nv-061]], dass Ihr Beitrag in unserer Broschüre [[Berücksichtigung finden|c1-nv-011]] wird.“\n\nJonas grinst. „So schreibt eure Dozentin? Bei uns heißt das: ‚War super, kommt ins Heft.‘“\n\n„Die [[Diskussion über|np-019]] die Tortürme fand sie auch gut“, sagt Anjali. „Nur [[mit der Länge war sie unzufrieden|ap-007]]: vier Minuten zu viel. Übrigens dürfen auch Gäste etwas für die Broschüre schreiben. Meena, wie wäre es mit deinem Tempel?“\n\nMeena [[hegt Zweifel an|c1-nv-077]] ihrem Talent als Architekturkritikerin, aber Carla lässt nicht locker. „Dann [[treffen wir eine Vereinbarung|nv-017]]: Wer einen Text abgibt, muss diese Woche nicht putzen.“\n\n„Können wir den Putzplan nicht gleich ganz [[abschaffen|px-040]]?“, fragt Jonas.\n\n„Netter Versuch“, sagt Carla und greift nach einem Stift. „Ich [[führe Protokoll|nv-008]], damit das später keiner bestreitet.“",
+      "prompt": "Welche Wendungen aus förmlichen Mails würdest du nie laut sagen? Sag den Inhalt der Mail an Anjali in zwei Sätzen so, wie du ihn einer Freundin erzählen würdest.",
+      "sagmal": "„Hiermit setze ich Sie in Kenntnis“ schreibt man, aber niemand sagt es. Am Telefon klingt dasselbe so: „Ich wollte Ihnen nur kurz Bescheid sagen, dass …“"
+    },
+    {
+      "id": "s16",
+      "type": "wortschatz",
+      "title": "Wörter in Aktion: Sitzungsdeutsch",
+      "minutes": 6,
+      "lead": "So klingt es in Protokollen, Rundmails und Seminarsitzungen. Ergänze das fehlende Wort.",
+      "items": [
+        { "text": "In der Seminarsitzung {führt} heute Anjali das Protokoll.", "choices": ["führt", "treibt", "leistet"], "card": "nv-008", "explanation": "ein Protokoll führen = mitschreiben, was besprochen und beschlossen wird." },
+        { "text": "Die WG hat eine Vereinbarung {getroffen}: Nach 22 Uhr bleibt die Musik aus.", "choices": ["getroffen", "genommen", "gestellt"], "card": "nv-017", "explanation": "eine Vereinbarung treffen = gemeinsam etwas festlegen (vereinbaren)." },
+        { "text": "In ihrer Mail nimmt die Dozentin Bezug {auf} Anjalis Vortrag.", "card": "nv-026", "explanation": "Bezug nehmen auf + Akk. = sich auf etwas beziehen, das schon gesagt oder geschrieben wurde." },
+        { "text": "Die steigenden Mieten {stehen} in Zusammenhang mit der Sanierung der Altbauten.", "choices": ["stehen", "liegen", "gehen"], "card": "c1-nv-029", "explanation": "in Zusammenhang stehen mit + Dat. = mit etwas zusammenhängen." },
+        { "text": "Die Hausverwaltung {setzt} alle Mieter über die Bauarbeiten in Kenntnis.", "choices": ["stellt", "bringt", "setzt"], "card": "c1-nv-061", "explanation": "jemanden in Kenntnis setzen über + Akk. = jemanden offiziell informieren." },
+        { "text": "Die Wünsche der Anwohner {fanden} bei der Planung kaum Berücksichtigung.", "choices": ["nahmen", "fanden", "trafen"], "card": "c1-nv-011", "explanation": "Berücksichtigung finden = berücksichtigt werden." },
+        { "text": "Die Dozentin war unzufrieden {mit} der Länge des Vortrags.", "choices": ["mit", "an", "von"], "card": "ap-007", "explanation": "unzufrieden mit + Dat." },
+        { "text": "Die Diskussion {über} den Abriss des alten Kinos dauerte den ganzen Abend.", "choices": ["über", "an", "auf"], "card": "np-019", "explanation": "die Diskussion über + Akk." },
+        { "text": "Ein fertiges Handout ist die Voraussetzung {für} die Zulassung zum Vortrag.", "card": "np-033", "explanation": "die Voraussetzung für + Akk. = was zuerst da sein muss." },
+        { "text": "Die Kritik {an} der Planstadt Chandigarh ist bis heute nicht verstummt.", "card": "c1-np-026", "explanation": "die Kritik an + Dat. Auch das Verb verlangt „an“: Kritik üben an + Dat." }
+      ]
+    },
+    {
       "id": "s13",
       "type": "diktat",
-      "title": "Drei Sätze aus dem Handout",
-      "minutes": 5,
+      "title": "Vier Sätze aus dem Handout",
+      "minutes": 6,
       "lead": "In jedem Satz steckt ein Partizipialattribut. Hör zu und schreib mit.",
       "sentences": [
-        "Der aus Granit errichtete Tempelturm ist rund sechzig Meter hoch.",
+        "Der um 1010 vollendete Tempelturm besteht aus Granit und ist rund sechzig Meter hoch.",
         "Über dem Eingang erhebt sich ein mit bunten Figuren geschmückter Torturm.",
-        "Die frisch sanierten Gründerzeithäuser prägen das Bild der Leipziger Südvorstadt."
-      ]
+        "Die frisch sanierten Gründerzeithäuser prägen das Bild der Leipziger Südvorstadt.",
+        "Ein beträchtlicher Teil der lange vernachlässigten Altbauten ist inzwischen gerettet."
+      ],
+      "uses": ["px-113", "vp-015b", "ws-a-006"]
     },
     {
       "id": "s14",
@@ -254,9 +391,29 @@
         "Erkläre, was es über seine Zeit oder seine Erbauer verrät.",
         "Sag, warum es dich persönlich beeindruckt."
       ],
-      "cards": ["c1-vp-053", "px-113", "c1-vp-055", "ws-k-013", "c1-np-008a"],
+      "cards": ["c1-vp-053", "px-113", "c1-vp-055", "ws-k-013", "c1-np-008a", "ws-k-027", "ws-k-022"],
       "words": 120,
-      "model": "Der Meenakshi-Tempel in Madurai\n\nMitten in der Altstadt von Madurai liegt der der Göttin Meenakshi und ihrem Gemahl Sundareshvara geweihte Tempel. Die Anlage zeichnet sich durch ihre vierzehn Tortürme aus, die mit Tausenden bunt bemalten Figuren bedeckt sind. Der höchste von ihnen misst über fünfzig Meter und ist schon von Weitem zu sehen.\n\nObgleich die Geschichte des Heiligtums viel weiter zurückreicht, stammt seine heutige Gestalt vor allem aus dem 16. und 17. Jahrhundert. Damals ließen die Nayak-Herrscher die Anlage Schritt für Schritt erweitern; vollendet wurde sie erst nach mehreren Generationen. Die sorgfältig gearbeiteten Säulen der großen Halle zeugen vom Können der Steinmetze.\n\nBesonders beeindruckt mich, dass der Tempel kein Museum ist. Jeden Tag kommen Tausende Gläubige hierher, und rund um die Mauern wird gehandelt, gegessen und gefeiert. Der Bezug zum Alltag der Stadt ist nie verloren gegangen. Wer Madurai verstehen will, sollte hier anfangen."
+      "model": "Der Meenakshi-Tempel in Madurai\n\nMitten in der Altstadt von Madurai liegt der der Göttin Meenakshi und ihrem Gemahl Sundareshvara geweihte Tempel. Die Anlage zeichnet sich durch ihre vierzehn Tortürme aus, die mit Tausenden bunt bemalten Figuren bedeckt sind. Der höchste von ihnen misst über fünfzig Meter und ist schon von Weitem zu sehen.\n\nObgleich die Geschichte des Heiligtums viel weiter zurückreicht, stammt seine heutige Gestalt vor allem aus dem 16. und 17. Jahrhundert. Damals ließen die Nayak-Herrscher die Anlage Schritt für Schritt erweitern; vollendet wurde sie erst nach mehreren Generationen. Die sorgfältig gearbeiteten Säulen der großen Halle zeugen vom Können der Steinmetze.\n\nBesonders beeindruckt mich, dass der Tempel keineswegs ein Museum ist. Vielmehr kommen jeden Tag Tausende Gläubige hierher, und rund um die Mauern wird gehandelt, gegessen und gefeiert. Der Bezug zum Alltag der Stadt ist nie verloren gegangen. Wer Madurai verstehen will, sollte hier anfangen.",
+      "sagmal": "„Obgleich“, „keineswegs“ und „vielmehr“ sind Schreibwörter. Wenn du dein Bauwerk jemandem erzählst, sagst du „obwohl“, „überhaupt nicht“ und „im Gegenteil“."
+    },
+    {
+      "id": "s19",
+      "type": "spiel",
+      "game": "memory",
+      "title": "Atempause: Nomen sucht Verb",
+      "minutes": 4,
+      "lead": "Nach dem Schreiben einmal durchatmen. Finde zu jedem Nomen das Verb, mit dem es fest verbunden ist.",
+      "pairs": [
+        ["ein Protokoll", "führen"],
+        ["eine Vereinbarung", "treffen"],
+        ["Kenntnisse", "erwerben"],
+        ["einen Anruf", "entgegennehmen"],
+        ["in Zusammenhang", "stehen mit + Dat."],
+        ["sich Gedanken", "machen über + Akk."],
+        ["jemanden in Kenntnis", "setzen"],
+        ["Zweifel", "hegen an + Dat."]
+      ],
+      "uses": ["nv-008", "nv-017", "nv-039", "nv-067", "c1-nv-029", "c1-nv-045", "c1-nv-061", "c1-nv-077"]
     },
     {
       "id": "s15",

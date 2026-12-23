@@ -5,21 +5,23 @@
   "description": "Meena hält ihr erstes Referat auf Deutsch: Mehrsprachigkeit in Indien. Bei der Probe in der WG stellt Carla genau die Frage, die Meena und Anjali ständig hören.",
   "color": "sky",
   "grammar": "Relativsätze für Fortgeschrittene",
-  "minutes": 121,
+  "minutes": 158,
   "goals": [
     "Ich kann die Sprachenvielfalt Indiens sachlich und anschaulich erklären.",
     "Ich kann Relativsätze mit dessen/deren, mit Präposition, mit wo, was und wo(r)- bilden.",
     "Ich kann einen Kurzvortrag gliedern und auf Nachfragen aus dem Publikum reagieren.",
-    "Ich unterscheide z, stimmhaftes s, ß und sch beim Sprechen deutlich."
+    "Ich unterscheide z, stimmhaftes s, ß und sch beim Sprechen deutlich.",
+    "Ich kann beim freien Sprechen Pausen füllen und mich unauffällig korrigieren."
   ],
   "steps": [
     {
       "id": "s1",
       "type": "story",
       "title": "Generalprobe in der Küche",
-      "minutes": 3,
-      "text": "Anfang Januar. Die Vorlesungen haben wieder begonnen, und in drei Tagen hält Meena im Seminar von Frau Prof. Albrecht ihr erstes Referat auf Deutsch: „Mehrsprachigkeit in Indien“. Seit einer Woche [[bereitet|vp-025]] sie sich darauf vor, und die Einleitung hat sie schon viermal [[umgeschrieben|px-094]].\n\nHeute Abend ist Generalprobe in der WG-Küche. Jonas stoppt die Zeit, Anjali zeichnet nebenbei das Publikum, und Carla sitzt mit verschränkten Armen da wie eine strenge Prüferin.\n\nNach zwei Minuten hebt Carla die Hand. „Moment mal. Sprecht ihr nicht sowieso alle Hindi?“\n\nAnjali lässt den Stift sinken. „Diese [[Annahme|ws-n-003]] hören wir ungefähr einmal pro Woche. Meena und ich reden Englisch miteinander. Wer aus Indien kommt, spricht nicht [[zwangsläufig|ws-a-028]] Hindi.“\n\n„Ich hatte in der Schule Tamil und Englisch“, sagt Meena. „Hindi kann ich ungefähr so gut wie du Niederländisch.“\n\n„Dann fang genau damit an“, sagt Jonas. „Das ist ein Einstieg, bei dem alle zuhören. Und vom Ablesen würde ich dir [[abraten|vp-084]]: Sprich frei, dann [[hinterlässt|nv-057]] du einen viel besseren Eindruck.“\n\nMeena schaut auf ihre zwölf eng beschriebenen Karteikarten. Frei sprechen. Auf Deutsch. Ihr Herz klopft schon jetzt.",
-      "prompt": "Welche falsche Annahme über dein Land oder deine Sprache hörst du immer wieder? Antworte in zwei Sätzen laut auf Deutsch."
+      "minutes": 4,
+      "text": "Anfang Januar. Die Vorlesungen haben wieder begonnen, und in drei Tagen hält Meena im Seminar von Frau Prof. Albrecht ihr erstes Referat auf Deutsch: „Mehrsprachigkeit in Indien“. Seit einer Woche [[bereitet|vp-025]] sie sich darauf vor, und die Einleitung hat sie schon viermal [[umgeschrieben|px-094]]: Der erste Entwurf war reich an Zahlen, aber [[arm an|c1-ap-018b]] Beispielen.\n\nHeute Abend ist Generalprobe in der WG-Küche. Jonas stoppt die Zeit, Anjali zeichnet nebenbei das Publikum, und Carla sitzt mit verschränkten Armen da wie eine strenge Prüferin.\n\nNach zwei Minuten hebt Carla die Hand. „Moment mal. Sprecht ihr nicht sowieso alle Hindi?“\n\nAnjali lässt den Stift sinken. „Diese [[Annahme|ws-n-003]] hören wir ungefähr einmal pro Woche. Meena und ich reden Englisch miteinander. Wer aus Indien kommt, spricht nicht [[zwangsläufig|ws-a-028]] Hindi.“\n\n„Ich hatte in der Schule Tamil und Englisch“, sagt Meena. „Hindi kann ich ungefähr so gut wie du Niederländisch.“\n\n„Dann fang genau damit an“, sagt Jonas. „Das ist ein Einstieg, bei dem alle zuhören. Und vom Ablesen würde ich dir [[abraten|vp-084]]: Sprich frei, dann [[hinterlässt|nv-057]] du einen viel besseren Eindruck.“\n\n„Von Karteikarten [[halte|c1-vp-060]] ich sowieso nicht viel“, sagt Carla. „Damit klingt jeder wie ein Nachrichtensprecher.“\n\nMeena schaut auf ihre zwölf eng beschriebenen Karteikarten. Frei sprechen. Auf Deutsch. Ihr Herz klopft schon jetzt, aber sie ist fest dazu [[entschlossen|ap-033]], es zu versuchen.",
+      "prompt": "Welche falsche Annahme über dein Land oder deine Sprache hörst du immer wieder? Antworte in zwei Sätzen laut auf Deutsch.",
+      "sagmal": "„Davon würde ich dir abraten“ ist höflich und korrekt. Unter Freunden hörst du öfter: „Das würd ich lassen“ oder „Mach das lieber nicht“."
     },
     {
       "id": "s2",
@@ -90,7 +92,45 @@
         { "text": "Alles, {was} Meena über die Sprachpolitik sagt, hat sie sorgfältig belegt.", "explanation": "Nach „alles“ steht „was“, nicht „das“." },
         { "text": "Die Rolle des Hindi ist etwas, {worüber} in Indien seit Jahrzehnten diskutiert wird.", "explanation": "diskutieren über + Akk.; nach „etwas“ steht wo(r)- + Präposition: worüber." },
         { "text": "{Wer} schon zwei Sprachen spricht, {der} lernt eine dritte oft leichter.", "explanation": "wer …, der …: eine allgemeine Aussage über alle, auf die die Bedingung zutrifft. Beide stehen im Nominativ." },
-        { "source": "Frau Prof. Albrecht legt Wert auf freies Sprechen. In ihrem Seminar hält Meena das Referat.", "text": "Frau Prof. Albrecht, in {deren} Seminar Meena das Referat hält, legt Wert auf freies Sprechen.", "explanation": "„in ihrem Seminar“ wird zu „in deren Seminar“: Genitiv, Bezugswort feminin. Die Form „deren“ ändert sich nach der Präposition nicht." }
+        { "source": "Frau Prof. Albrecht legt Wert auf freies Sprechen. In ihrem Seminar hält Meena das Referat.", "text": "Frau Prof. Albrecht, in {deren} Seminar Meena das Referat hält, legt Wert auf freies Sprechen.", "explanation": "„in ihrem Seminar“ wird zu „in deren Seminar“: Genitiv, Bezugswort feminin. Die Form „deren“ ändert sich nach der Präposition nicht." },
+        { "text": "Die Proteste, {an} {denen} viele Studierende beteiligt waren, begannen in Tamil Nadu.", "card": "ap-015", "explanation": "beteiligt an + Dativ, Bezugswort im Plural: an denen." },
+        { "text": "Drei Karteikarten statt zwölf: Das ist der Kompromiss, {auf} {den} sich Meena und Jonas geeinigt haben.", "card": "vp-016", "explanation": "sich einigen auf + Akkusativ, Bezugswort maskulin: auf den." },
+        { "text": "Auswendiglernen ist etwas, {wovon} Carla nicht viel hält.", "card": "c1-vp-060", "explanation": "nicht viel halten von + Dat.; nach „etwas“ steht wo- + Präposition: wovon." }
+      ],
+      "uses": ["vp-025", "ws-a-028"],
+      "spoken": {
+        "usage": "teilweise",
+        "text": "Einfache Relativsätze sind im Gespräch völlig normal, auch mit Präposition: „die Leute, mit denen ich wohne“. Für Orte sagt man fast immer „wo“. „dessen“ und „deren“ hörst du dagegen fast nur in Vorträgen, Nachrichten und Vorlesungen, und auch „worüber“ oder „worauf“ nach einem ganzen Satz klingt nach Schriftsprache. In der WG-Küche macht man daraus zwei Hauptsätze oder setzt neu an mit „das“, „die“ oder „darüber“. Umgangssprachlich hörst du außerdem „der Tag, wo …“ und „das Buch, was …“: Im Gespräch fällt das kaum auf, in der Prüfung zählt es als Fehler.",
+        "alternatives": [
+          { "written": "Tamil ist eine Sprache, deren Literatur rund zweitausend Jahre alt ist.", "spoken": "Tamil hat eine Literatur, die ist rund zweitausend Jahre alt." },
+          { "written": "Frau Prof. Albrecht, in deren Seminar ich das Referat halte, legt Wert auf freies Sprechen.", "spoken": "Ich halte das Referat bei Frau Albrecht im Seminar, und die legt Wert auf freies Sprechen." },
+          { "written": "Die Rolle des Hindi ist etwas, worüber seit Jahrzehnten gestritten wird.", "spoken": "Die Rolle von Hindi, darüber wird seit Jahrzehnten gestritten." },
+          { "written": "Meena hat frei gesprochen, was alle beeindruckt hat.", "spoken": "Meena hat frei gesprochen. Das hat alle beeindruckt." },
+          { "written": "Der Tag, an dem ich das Referat gehalten habe, war ein Donnerstag.", "spoken": "Der Tag, wo ich das Referat gehalten hab, war ein Donnerstag." }
+        ]
+      }
+    },
+    {
+      "id": "s16",
+      "type": "spiel",
+      "game": "blitz",
+      "title": "Präpositionen im Sekundentakt",
+      "minutes": 3,
+      "lead": "Kurz durchatmen nach der Grammatik: nicht nachdenken, tippen.",
+      "prompt": "Welche Präposition passt?",
+      "items": [
+        { "text": "zufrieden … dem Referat", "options": ["mit", "über", "von"], "answer": 0, "card": "ap-006" },
+        { "text": "sich einigen … einen Kompromiss", "options": ["an", "auf", "für"], "answer": 1, "card": "vp-016" },
+        { "text": "sich entschließen … einem Neuanfang", "options": ["auf", "an", "zu"], "answer": 2, "card": "vp-070" },
+        { "text": "leiden … einer Allergie", "options": ["an", "von", "über"], "answer": 0, "card": "vp-036b" },
+        { "text": "verstoßen … die Hausordnung", "options": ["an", "gegen", "mit"], "answer": 1, "card": "vp-049" },
+        { "text": "klagen … Kopfschmerzen", "options": ["an", "von", "über"], "answer": 2, "card": "c1-vp-019a" },
+        { "text": "sich durchringen … einer Entschuldigung", "options": ["für", "zu", "nach"], "answer": 1, "card": "c1-vp-038" },
+        { "text": "arm … Beispielen", "options": ["an", "von", "mit"], "answer": 0, "card": "c1-ap-018b" },
+        { "text": "… allem entschlossen", "options": ["auf", "an", "zu"], "answer": 2, "card": "ap-033" },
+        { "text": "die Entscheidung … den Umzug treffen", "options": ["an", "über", "zu"], "answer": 1, "card": "np-020a" },
+        { "text": "nicht viel halten … Karteikarten", "options": ["von", "über", "an"], "answer": 0, "card": "c1-vp-060" },
+        { "text": "… dem Ablesen abraten", "options": ["gegen", "vor", "von"], "answer": 2, "card": "vp-084" }
       ]
     },
     {
@@ -115,6 +155,25 @@
       ]
     },
     {
+      "id": "s17",
+      "type": "wortschatz",
+      "title": "Wörter in Aktion: Verben mit Vorsilbe",
+      "minutes": 6,
+      "lead": "Zehn Verben, die mit dem Referat wenig zu tun haben, aber in jede C1-Prüfung passen. Wähle das Wort, das den Satz sinnvoll macht.",
+      "items": [
+        { "text": "Nach den ersten drei Sätzen ließ Meenas Nervosität spürbar {nach}.", "choices": ["nach", "aus", "ein"], "card": "px-062", "explanation": "nachlassen (trennbar): schwächer werden. Die Nervosität, der Regen, der Schmerz lässt nach." },
+        { "text": "Die Zahl der Karteikarten nimmt von Probe zu Probe {ab}: erst zwölf, dann sechs, jetzt drei.", "choices": ["ab", "zu", "auf"], "card": "px-037", "explanation": "abnehmen (trennbar): weniger werden. „zunehmen“ wäre das Gegenteil." },
+        { "text": "Die Anwesenheitspflicht im Seminar wurde im letzten Semester {aufgehoben}; trotzdem kommen fast alle.", "choices": ["aufgehoben", "aufgehört", "abgehoben"], "card": "px-047", "explanation": "eine Regel, ein Verbot, ein Urteil aufheben: offiziell für ungültig erklären." },
+        { "text": "Dass man ihren Namen ständig falsch ausspricht, will Anjali nicht länger einfach {hinnehmen}.", "choices": ["hinnehmen", "hinlegen", "hinweisen"], "card": "px-078", "explanation": "etwas hinnehmen: etwas Unangenehmes akzeptieren, ohne sich zu wehren." },
+        { "text": "Bitte {unterlassen} Sie es, während der Referate auf dem Handy zu tippen.", "choices": ["unterlassen", "verlassen", "überlassen"], "card": "px-110", "explanation": "etwas unterlassen (untrennbar): etwas nicht tun. So steht es auf Schildern und in Hausordnungen." },
+        { "text": "Ohne roten Faden {zerfällt} ein Referat in lauter einzelne Fakten.", "choices": ["zerfällt", "verfällt", "entfällt"], "card": "px-030", "explanation": "zerfallen in + Akk.: in Teile auseinanderfallen. „entfallen“ heißt: ausfallen, nicht stattfinden." },
+        { "text": "Den Schluss muss Meena noch einmal {umschreiben}: Er ist zu lang.", "choices": ["umschreiben", "unterschreiben", "verschreiben"], "card": "px-094", "explanation": "umschreiben (trennbar, Präfix betont): einen Text neu und anders schreiben." },
+        { "text": "Anjali will nicht {preisgeben}, wen sie da gerade zeichnet.", "choices": ["preisgeben", "freigeben", "aufgeben"], "card": "ws-v-021", "explanation": "preisgeben: verraten, was eigentlich geheim bleiben sollte." },
+        { "text": "Der Trick, vor dem ersten Satz langsam auszuatmen, hat sich bei Meena {bewährt}.", "choices": ["bewährt", "bewahrt", "gewährt"], "card": "ws-v-040", "explanation": "sich bewähren: sich als gut und geeignet erweisen. „bewahren“ heißt dagegen: schützen, behalten." },
+        { "text": "Die Aufnahme auf dem Handy {ermöglicht} es Meena, ihr eigenes Sprechtempo zu überprüfen.", "choices": ["ermöglicht", "ermittelt", "vermutet"], "card": "px-015", "explanation": "jemandem etwas ermöglichen (untrennbar): etwas möglich machen." }
+      ]
+    },
+    {
       "id": "s7",
       "type": "hoeren",
       "title": "Aus dem Referat",
@@ -127,13 +186,13 @@
       },
       "transcript": [
         { "speaker": "M", "text": "Ich möchte mit einer Frage beginnen, die mir meine Mitbewohnerin vor ein paar Tagen gestellt hat: „Sprecht ihr in Indien nicht sowieso alle Hindi?“ Die kurze Antwort lautet: nein. Und die lange Antwort ist, na ja, mein Referat." },
-        { "speaker": "M", "text": "Zunächst ein paar Grundlagen. In der indischen Verfassung sind 22 Sprachen aufgeführt, und zwar im sogenannten Achten Anhang. Eine Nationalsprache gibt es übrigens nicht. Hindi und Englisch dienen als Amtssprachen der Union, also der Zentralregierung, und die Bundesstaaten legen ihre Amtssprachen selbst fest." },
+        { "speaker": "M", "text": "Zunächst ein paar Grundlagen, damit Sie sich ein Bild von der Vielfalt machen können. In der indischen Verfassung sind 22 Sprachen aufgeführt, und bei der Volkszählung 2011 wurden sogar über hundert erfasst. Eine Nationalsprache gibt es übrigens nicht. Hindi und Englisch dienen als Amtssprachen der Union, also der Zentralregierung, und die Bundesstaaten legen ihre Amtssprachen selbst fest." },
         { "speaker": "M", "text": "Die meisten dieser Sprachen gehören zu zwei großen Familien: den indoarischen im Norden und den dravidischen im Süden. Meine Muttersprache Tamil ist eine dravidische Sprache und wurde 2004 als erste zur „klassischen Sprache“ erklärt. Mit Hindi ist sie nicht verwandt, genauso wenig wie Deutsch mit Finnisch." },
         { "speaker": "T", "text": "Darf ich da kurz einhaken? Wie verständigt man sich denn dann, wenn jemand aus dem Süden, sagen wir, in Delhi arbeitet?" },
         { "speaker": "M", "text": "Gute Frage. Meistens auf Englisch, oder man lernt eben die Sprache, die vor Ort gesprochen wird. Viele Inderinnen und Inder wachsen ohnehin mit zwei oder drei Sprachen auf. Eine Freundin von mir zum Beispiel kommt aus Kerala, und wir beide reden Englisch miteinander, obwohl unsere Muttersprachen eigentlich Nachbarn sind." },
-        { "speaker": "A", "text": "Eine Nachfrage von meiner Seite, Frau Sundaram: Was bedeutet das denn aus psychologischer Sicht für die Kinder? Ist das nicht eine Überforderung?" },
-        { "speaker": "M", "text": "Diese Sorge höre ich oft. Soweit ich die Forschung kenne, spricht wenig dafür. Kinder können durchaus mehrere Sprachen gleichzeitig erwerben, vorausgesetzt, sie hören jede davon regelmäßig. Problematisch wird es eher dann, wenn die Muttersprache in der Schule gar keinen Platz hat. Darauf komme ich im letzten Teil noch zurück." },
-        { "speaker": "A", "text": "Sehr schön, da bin ich gespannt. Bitte, fahren Sie fort." }
+        { "speaker": "A", "text": "Eine Nachfrage von meiner Seite, Frau Sundaram: Mich interessiert der Umgang mit so vielen Sprachen in der Schule. Ist das für die Kinder nicht eine Überforderung?" },
+        { "speaker": "M", "text": "Diese Sorge höre ich oft. Hinreichend erforscht ist das sicher noch nicht, aber soweit ich die Studien kenne, spricht wenig dafür. Kinder können durchaus mehrere Sprachen gleichzeitig erwerben, vorausgesetzt, die Rahmenbedingungen stimmen: Sie müssen jede davon regelmäßig hören. Problematisch wird es eher dann, wenn die Muttersprache in der Schule gar keinen Platz hat. Darauf komme ich im letzten Teil noch zurück." },
+        { "speaker": "A", "text": "Sehr schön, das ist ja eine Frage von erheblicher Tragweite. Da bin ich gespannt. Bitte, fahren Sie fort." }
       ],
       "items": [
         { "question": "Womit beginnt Meena ihr Referat?", "options": ["mit einer Statistik zur Zahl der Sprachen", "mit einer Frage, die ihr eine Mitbewohnerin gestellt hat", "mit einem Satz auf Tamil"], "answer": 1, "explanation": "„Ich möchte mit einer Frage beginnen, die mir meine Mitbewohnerin vor ein paar Tagen gestellt hat.“" },
@@ -141,29 +200,81 @@
         { "question": "Was sagt Meena über das Tamil?", "options": ["Es wurde 2004 als erste Sprache zur „klassischen Sprache“ erklärt.", "Es ist eng mit dem Hindi verwandt.", "Es ist eine der beiden Amtssprachen der Union."], "answer": 0, "explanation": "Tamil „wurde 2004 als erste zur ‚klassischen Sprache‘ erklärt“. Mit Hindi ist es nicht verwandt." },
         { "question": "Was möchte Tobias wissen?", "options": ["warum die Bundesstaaten ihre Amtssprachen selbst festlegen", "wie viele Menschen in Delhi Tamil sprechen", "wie man sich verständigt, wenn man in einer anderen Sprachregion arbeitet"], "answer": 2, "explanation": "„Wie verständigt man sich denn dann, wenn jemand aus dem Süden, sagen wir, in Delhi arbeitet?“" },
         { "question": "Meena und ihre Freundin aus Kerala sprechen miteinander Englisch.", "options": ["Richtig", "Falsch"], "answer": 0, "explanation": "„Wir beide reden Englisch miteinander, obwohl unsere Muttersprachen eigentlich Nachbarn sind.“" },
-        { "question": "Wie antwortet Meena auf die Frage der Professorin?", "options": ["Mehrere Sprachen überfordern Kinder nicht, sofern sie jede regelmäßig hören.", "Kinder sollten erst eine Sprache sicher beherrschen, bevor sie eine zweite lernen.", "Dazu gibt es ihres Wissens noch keine Forschung."], "answer": 0, "explanation": "„Kinder können durchaus mehrere Sprachen gleichzeitig erwerben, vorausgesetzt, sie hören jede davon regelmäßig.“" }
-      ]
+        { "question": "Wie antwortet Meena auf die Frage der Professorin?", "options": ["Mehrere Sprachen überfordern Kinder nicht, sofern sie jede regelmäßig hören.", "Kinder sollten erst eine Sprache sicher beherrschen, bevor sie eine zweite lernen.", "Dazu kann sie nichts sagen, weil es keine Studien gibt."], "answer": 0, "explanation": "„Kinder können durchaus mehrere Sprachen gleichzeitig erwerben, vorausgesetzt, die Rahmenbedingungen stimmen: Sie müssen jede davon regelmäßig hören.“ Meena kennt Studien, hält die Frage aber noch nicht für hinreichend erforscht." }
+      ],
+      "uses": ["c1-vp-010b", "c1-nv-051", "px-019", "c1-np-018", "ws-a-012", "ws-n-039", "ws-n-023"],
+      "sagmal": "Hör auf die kleinen Wörter: Meena sagt „na ja“, Tobias „sagen wir“. Solche Füllwörter verschaffen dir beim freien Sprechen eine Sekunde zum Nachdenken, und niemand hält sie für einen Fehler."
+    },
+    {
+      "id": "s21",
+      "type": "muendlich",
+      "title": "So klingt’s natürlich: frei sprechen im Referat",
+      "minutes": 6,
+      "intro": "Wer frei spricht, sucht manchmal nach Worten. Das ist kein Fehler: Auch Muttersprachler zögern, verbessern sich und setzen neu an. Steif klingt ein Referat erst, wenn es wie ein vorgelesener Aufsatz daherkommt, mit Schachtelsätzen und ohne Atempause. Alles Folgende gilt fürs Sprechen; in der schriftlichen Prüfung und in formellen Mails haben Füllwörter nichts verloren.",
+      "tips": [
+        {
+          "tip": "Zögern ist erlaubt: Füll die Pause mit einem Wort",
+          "text": "Kleine Wörter wie „also“, „na ja“, „Moment“ oder „sagen wir“ geben dir eine Sekunde Zeit und helfen dir, die Nervosität unter Kontrolle zu bringen. Ein oder zwei pro Minute klingen souverän; in jedem Satz wirken sie unsicher.",
+          "steif": "In der indischen Verfassung sind … (lange Stille) … 22 Sprachen aufgeführt.",
+          "locker": "Also, in der Verfassung stehen, Moment, sagen wir: gut zwanzig Sprachen. Genau sind es 22."
+        },
+        {
+          "tip": "Nicht ganz wörtlich gemeint? „sozusagen“ und „quasi“",
+          "text": "Mit „sozusagen“ zeigst du, dass ein Bild oder ein Vergleich nicht ganz genau passt. „Quasi“ bedeutet dasselbe, ist aber lockerer: gut für die WG-Küche, im Seminar sparsam, im geschriebenen Text gar nicht.",
+          "steif": "Englisch erfüllt in Indien die Funktion einer Verkehrssprache zwischen den Sprachregionen.",
+          "locker": "Englisch ist in Indien sozusagen die Brücke zwischen den Sprachregionen."
+        },
+        {
+          "tip": "Versprochen? Korrigier dich im Vorbeigehen",
+          "text": "Entschuldige dich nicht und fang den Satz nicht von vorn an. Ein „ich meine“, „beziehungsweise“ oder „besser gesagt“ genügt, dann sprichst du einfach weiter. Mit „beziehungsweise“ kannst du auch etwas genauer fassen, was du gerade gesagt hast.",
+          "steif": "Entschuldigung, ich habe mich versprochen. Ich beginne noch einmal: Tamil ist eine dravidische Sprache.",
+          "locker": "Tamil ist eine indoarische, ich meine: eine dravidische Sprache."
+        },
+        {
+          "tip": "Zwei kurze Sätze schlagen einen Schachtelsatz",
+          "text": "Zuhörer können nicht zurückblättern. Bei verschachtelten Relativsätzen lässt ihre Aufmerksamkeit schnell nach, und du selbst verlierst leicht das Verb am Ende. Ein Relativsatz pro Satz ist in Ordnung; alles Weitere wird ein neuer Satz mit „die“, „das“ oder „und“.",
+          "steif": "Tamil, dessen älteste Texte, die bis heute gelesen werden, rund zweitausend Jahre alt sind, ist meine Muttersprache.",
+          "locker": "Tamil ist meine Muttersprache. Die ältesten Texte sind rund zweitausend Jahre alt, und die liest man bis heute."
+        },
+        {
+          "tip": "Sag laut, wo du gerade bist",
+          "text": "Formeln wie „im Folgenden“ gehören aufs Papier. Beim Sprechen führst du dein Publikum mit „so“, „gut“ und „jetzt“ durch den Vortrag, in ganz normalen Hauptsätzen.",
+          "steif": "Im Folgenden wird auf die Sprachpolitik eingegangen.",
+          "locker": "So, jetzt komme ich zur Sprachpolitik."
+        }
+      ],
+      "items": [
+        { "question": "Mitten im Referat fällt dir die genaue Zahl nicht ein. Was klingt am natürlichsten?", "options": ["Entschuldigung, das habe ich leider vergessen. Darf ich noch einmal anfangen?", "Das sind, Moment, sagen wir: gut zwanzig Sprachen.", "Äh … äh … also … äh … zweiundzwanzig?"], "answer": 1, "explanation": "„Moment“ und „sagen wir“ füllen die Pause, und eine ungefähre Angabe ist besser als ein Abbruch. Eine Kette von „äh“ wirkt dagegen hilflos." },
+        { "question": "Du hast „indoarisch“ gesagt, meinst aber „dravidisch“. Wie verbesserst du dich?", "options": ["Malayalam ist eine indoarische, ich meine: eine dravidische Sprache.", "Ich muss mich korrigieren. Ich beginne den Satz von vorn."], "answer": 0, "explanation": "Mit „ich meine“ korrigierst du dich im Satz und sprichst weiter. Eine förmliche Ankündigung macht den Versprecher nur größer." },
+        { "question": "Welche Fassung versteht das Publikum beim Zuhören am leichtesten?", "options": ["Die Proteste, an denen viele Studierende, die Hindi als einzige Amtssprache ablehnten, beteiligt waren, begannen 1965.", "1965 gab es Proteste. Beteiligt waren viele Studierende, und die lehnten Hindi als einzige Amtssprache ab."], "answer": 1, "explanation": "Der Schachtelsatz ist grammatisch richtig, aber beim Hören muss man drei Verben am Ende sortieren. Zwei kurze Sätze transportieren dasselbe." },
+        { "question": "Wo passt „quasi“?", "options": ["Am WG-Tisch: „Englisch ist bei uns quasi die Küchensprache.“", "Im Forumsbeitrag an Frau Prof. Albrecht: „Englisch ist quasi unverzichtbar.“", "In der schriftlichen Prüfung: „Die Muttersprache ist quasi die Grundlage.“"], "answer": 0, "explanation": "„Quasi“ ist gesprochene Umgangssprache. In geschriebenen Texten schreibst du „gewissermaßen“ oder lässt das Wort weg." },
+        { "question": "„Das Referat dauert zwanzig Minuten, beziehungsweise mit Fragen eine halbe Stunde.“ Was tut die Sprecherin hier mit „beziehungsweise“?", "options": ["Sie entschuldigt sich für einen Fehler.", "Sie zeigt, dass sie die Zahl nicht kennt.", "Sie fasst genauer, was sie gerade gesagt hat."], "answer": 2, "explanation": "„beziehungsweise“ präzisiert oder korrigiert das Gesagte, ohne dass der Satz abbricht. Im Gespräch ist das sehr häufig." }
+      ],
+      "uses": ["nv-073", "px-062", "ap-015"]
     },
     {
       "id": "s8",
       "type": "satzbau",
       "title": "Relativsätze bauen",
-      "minutes": 5,
+      "minutes": 6,
       "lead": "Im Relativsatz steht das konjugierte Verb am Ende, und eine Präposition steht immer vor dem Relativpronomen. Bau die Sätze zusammen.",
       "items": [
         { "parts": ["Tamil", "gilt als", "eine Sprache,", "deren Literatur", "sehr weit", "zurückreicht."], "explanation": "Nach „deren“ folgt das Nomen ohne Artikel. Das Verb des Relativsatzes steht am Ende." },
         { "parts": ["Die Stadt,", "in der", "Meena", "aufgewachsen ist,", "heißt", "Madurai."], "explanation": "Der Relativsatz steht direkt hinter dem Bezugswort und ist von zwei Kommas eingeschlossen. Danach geht der Hauptsatz mit dem Verb weiter." },
         { "parts": ["Das ist", "ein Thema,", "über das", "seit Jahrzehnten", "gestritten wird."], "explanation": "streiten über + Akk.: Die Präposition steht vor dem Relativpronomen, das Passiv „gestritten wird“ am Ende." },
         { "parts": ["Wer", "frei spricht,", "hinterlässt", "einen guten Eindruck", "bei den Zuhörern."], "also": [["Wer", "frei spricht,", "hinterlässt", "bei den Zuhörern", "einen guten Eindruck."]], "explanation": "Der wer-Satz steht auf Position 1, deshalb folgt sofort das Verb des Hauptsatzes. „der“ kann wegfallen, weil beide im Nominativ stehen." },
-        { "parts": ["Alles,", "was", "sie", "gesagt hat,", "stand", "auf zwölf Karteikarten."], "explanation": "Nach „alles“ steht „was“. Der Relativsatz endet mit dem konjugierten Verb „hat“." }
-      ]
+        { "parts": ["Alles,", "was", "sie", "gesagt hat,", "stand", "auf zwölf Karteikarten."], "explanation": "Nach „alles“ steht „was“. Der Relativsatz endet mit dem konjugierten Verb „hat“." },
+        { "parts": ["Der Einstieg,", "der sich", "bei der Probe", "bewährt hat,", "bleibt", "im Referat."], "explanation": "sich bewähren: Das Reflexivpronomen steht direkt nach dem Relativpronomen, das konjugierte Verb „hat“ am Ende des Relativsatzes." },
+        { "parts": ["Das ist", "eine Annahme,", "die", "kaum jemand", "in Zweifel zieht."], "explanation": "etwas in Zweifel ziehen: Die feste Verbindung bleibt zusammen, das Verb „zieht“ steht am Ende." }
+      ],
+      "uses": ["nv-057", "ws-v-040", "c1-nv-083", "ws-n-003"]
     },
     {
       "id": "s9",
       "type": "story",
       "title": "Auf die Referentin!",
-      "minutes": 3,
-      "text": "Donnerstagabend. Das Referat ist vorbei, und Meena lebt noch. Der Einstieg mit Carlas Frage hat [[sich bewährt|ws-v-040]]: Der halbe Kurs hat gelacht, die andere Hälfte hat ertappt geschaut.\n\nSchwierig ist es erst danach geworden. Ein Kommilitone hat in Zweifel [[gezogen|c1-nv-083]], dass ein Land mit so vielen Sprachen überhaupt funktionieren kann. Meena hat tief Luft geholt und ruhig auf den Einwand reagiert: Die Schweiz komme mit vier Sprachen schließlich auch zurecht.\n\nFrau Prof. Albrecht war [[zufrieden mit|ap-006]] dem Vortrag. „Klar aufgebaut, frei gesprochen“, hat sie gesagt. „Nur bei den Relativsätzen dürfen Sie ruhig mutiger werden.“\n\nIn der WG hat Jonas Sekt kalt gestellt, den alkoholfreien, weil Meena morgen früh rausmuss. „Auf die Referentin!“\n\nCarla hebt ihr Glas. „Ich habe mich übrigens dazu [[durchgerungen|c1-vp-038]], etwas zu lernen. Was heißt ‚Prost‘ auf Tamil?“\n\nMeena überlegt. „Dafür haben wir eigentlich kein Wort. Bei uns sagt man eher: Iss ordentlich!“\n\nAnjali grinst und nimmt einen Stift. „Aber ich kann dir zeigen, wie man deinen Namen auf Malayalam schreibt.“ Auf der Serviette entsteht ein Wort aus lauter runden Bögen. Carla dreht es dreimal herum und hält es trotzdem falsch.",
+      "minutes": 4,
+      "text": "Donnerstagabend. Das Referat ist vorbei, und Meena lebt noch. Der Einstieg mit Carlas Frage hat [[sich bewährt|ws-v-040]]: Der halbe Kurs hat gelacht, die andere Hälfte hat ertappt geschaut. Schon nach den ersten Sätzen hat das Herzklopfen [[nachgelassen|px-062]].\n\nSchwierig ist es erst danach geworden. Ein Kommilitone hat in Zweifel [[gezogen|c1-nv-083]], dass ein Land mit so vielen Sprachen auf Dauer funktionieren kann, ohne zu [[zerfallen|px-030]]. Meena hat tief Luft geholt und ruhig auf den Einwand [[reagiert|vp-035]]: Die Schweiz komme mit vier Sprachen schließlich auch zurecht.\n\nFrau Prof. Albrecht war [[zufrieden mit|ap-006]] dem Vortrag. „Eine gründliche [[Auseinandersetzung mit|c1-np-004]] dem Thema, klar aufgebaut, frei gesprochen“, hat sie gesagt. „Nur bei den Relativsätzen dürfen Sie ruhig mutiger werden.“\n\nIn der WG hat Jonas Sekt kalt gestellt, den alkoholfreien, weil Meena morgen früh rausmuss. „Auf die Referentin!“\n\nCarla hebt ihr Glas. „Ich habe mich übrigens dazu [[durchgerungen|c1-vp-038]], etwas zu lernen. Was heißt ‚Prost‘ auf Tamil?“\n\nMeena überlegt. „Dafür haben wir eigentlich kein Wort. Bei uns sagt man eher: Iss ordentlich!“\n\nAnjali grinst und nimmt einen Stift. „Aber ich kann dir zeigen, wie man deinen Namen auf Malayalam schreibt.“ Auf der Serviette entsteht ein Wort aus lauter runden Bögen. Carla dreht es dreimal herum und hält es trotzdem falsch.",
       "prompt": "Wie würdest du auf den Einwand antworten, ein Land mit so vielen Sprachen könne nicht funktionieren? Formuliere zwei Sätze, einen davon mit einem Relativsatz."
     },
     {
@@ -181,7 +292,8 @@
         { "text": "Englisch dient {als} gemeinsame Sprache und eröffnet den Zugang {zu} vielen Berufen.", "explanation": "dienen als + Nom.; der Zugang zu + Dat." },
         { "text": "Fachleute halten wenig {von} der Idee, nur eine Sprache zu fördern, und raten {davon} ab, kleine Sprachen aus der Schule zu verdrängen.", "explanation": "wenig halten von + Dat.; abraten von + Dat., vor einem Infinitivsatz als da-Wort: davon." },
         { "text": "Regierung und Kritiker einigten sich schließlich {auf} einen Kompromiss; die Entscheidung {über} eine einzige Amtssprache wurde aufgeschoben.", "explanation": "sich einigen auf + Akk. (das Ergebnis); die Entscheidung über + Akk." }
-      ]
+      ],
+      "uses": ["px-106", "vp-070", "ap-015", "vp-035", "c1-vp-010b", "np-034", "c1-vp-060", "vp-084", "vp-016", "np-020a"]
     },
     {
       "id": "s11",
@@ -189,7 +301,7 @@
       "title": "Ein Geldschein, viele Schriften",
       "minutes": 8,
       "lead": "Anjali hat für Meenas Handout einen kurzen Kasten über die Schriften Indiens geschrieben. Wähle für jede Lücke das passende Wort.",
-      "text": "Wer einen indischen Geldschein genauer betrachtet, hält ein kleines Sprachmuseum {1} den Händen: Der Wert des Scheins ist in 17 Sprachen aufgedruckt. Fast jede dieser Sprachen hat ihre eigene Schrift, {2} Formen sich deutlich voneinander unterscheiden. Die Devanagari-Schrift des Hindi erkennt man an der waagerechten Linie über den Wörtern, {3} die Malayalam-Schrift fast nur aus runden Bögen besteht. Das wird oft damit erklärt, dass man im Süden früher auf Palmblätter schrieb, {4} bei geraden Linien leicht einrissen.\n\nTrotz dieser Unterschiede {5} die meisten indischen Schriften auf denselben Ursprung zurück: die alte Brahmi-Schrift. Im Alltag hat die Vielfalt {6} Folge, dass Schilder an Bahnhöfen meist dreisprachig sind. {7} lernen viele Kinder schon in der Grundschule zwei oder drei Alphabete.\n\nFür Reisende ist das anfangs verwirrend, doch man gewöhnt sich schnell {8}. Wer sich die Mühe macht, wenigstens ein paar Buchstaben zu {9}, wird belohnt: Plötzlich lassen sich Schilder lesen, {10} man vorher ratlos gestanden hat.",
+      "text": "Wer einen indischen Geldschein genauer betrachtet, hält ein kleines Sprachmuseum {1} den Händen: Der Wert des Scheins ist in 17 Sprachen aufgedruckt. Fast jede dieser Sprachen hat ihre eigene Schrift, {2} Formen sich deutlich voneinander unterscheiden. Die Devanagari-Schrift des Hindi erkennt man an der waagerechten Linie über den Wörtern, {3} die Malayalam-Schrift fast nur aus runden Bögen besteht. Das wird oft damit erklärt, dass man im Süden früher auf Palmblätter schrieb, {4} bei geraden Linien leicht einrissen.\n\nTrotz dieser Unterschiede {5} die meisten indischen Schriften auf denselben Ursprung zurück: die alte Brahmi-Schrift. Im Alltag hat die Vielfalt {6} Folge, dass auf Bahnhofsschildern oft drei Schriften zum Einsatz kommen. {7} lernen viele Kinder schon in der Grundschule zwei oder drei Alphabete.\n\nFür Reisende ist das anfangs verwirrend, doch man gewöhnt sich schnell {8}. Wer sich die Mühe macht, wenigstens ein paar Buchstaben zu {9}, wird belohnt: Plötzlich lassen sich Schilder lesen, {10} man vorher ratlos gestanden hat.",
       "gaps": [
         { "options": ["in", "an", "auf", "bei"], "answer": 0, "explanation": "Feste Verbindung: etwas in den Händen halten." },
         { "options": ["deren", "dessen", "denen", "die"], "answer": 0, "explanation": "Relativpronomen im Genitiv, Bezugswort feminin (die Schrift): deren Formen." },
@@ -201,7 +313,28 @@
         { "options": ["daran", "darauf", "dazu", "damit"], "answer": 0, "explanation": "sich gewöhnen an + Akk., hier als da-Wort: daran." },
         { "options": ["entziffern", "entziffert", "entziffere", "entziffernd"], "answer": 0, "explanation": "sich die Mühe machen, etwas zu tun: zu + Infinitiv." },
         { "options": ["vor denen", "vor die", "vor deren", "vor dessen"], "answer": 0, "explanation": "vor etwas stehen (wo?): vor + Dativ, Bezugswort im Plural: vor denen." }
-      ]
+      ],
+      "uses": ["nv-072", "ws-k-002", "c1-nv-018"],
+      "sagmal": "„zur Folge haben“ und „demnach“ klingen nach Handout. Am Küchentisch würde Anjali sagen: „Deshalb stehen auf den Schildern oft drei Schriften.“"
+    },
+    {
+      "id": "s18",
+      "type": "spiel",
+      "game": "memory",
+      "title": "Papierdeutsch und Küchendeutsch",
+      "minutes": 4,
+      "lead": "Zu jeder festen Verbindung aus Zeitung und Seminar gehört eine Karte, die dasselbe einfacher sagt. Finde die Paare.",
+      "pairs": [
+        ["Berufung einlegen", "ein Urteil prüfen lassen"],
+        ["sich ein Bild machen", "selbst nachsehen"],
+        ["Anstoß nehmen", "etwas unpassend finden"],
+        ["in Zweifel ziehen", "nicht recht glauben"],
+        ["unter Kontrolle bringen", "in den Griff bekommen"],
+        ["zum Einsatz kommen", "benutzt werden"],
+        ["zur Diskussion stehen", "noch nicht entschieden sein"],
+        ["auf Widerstand stoßen", "abgelehnt werden"]
+      ],
+      "uses": ["c1-nv-034", "c1-nv-051", "c1-nv-067", "c1-nv-083", "nv-073", "c1-nv-018", "nv-043", "c1-nv-064"]
     },
     {
       "id": "s12",
@@ -223,20 +356,42 @@
         "Zusammenfassend lässt sich sagen, dass …",
         "Vielen Dank für Ihre Aufmerksamkeit. Gibt es Fragen?"
       ],
-      "cards": ["c1-vp-010b", "np-034", "c1-nv-071", "ws-k-007", "c1-nv-048"],
-      "seconds": 120
+      "cards": ["c1-vp-010b", "np-034", "c1-nv-071", "ws-k-007", "c1-nv-048", "c1-np-018", "px-015"],
+      "seconds": 120,
+      "sagmal": "„Zusammenfassend lässt sich sagen, dass …“ passt ins Seminar. Erzählst du dasselbe abends in der WG, schließt du eher mit: „Also, kurz gesagt: …“"
+    },
+    {
+      "id": "s19",
+      "type": "wortschatz",
+      "title": "Wörter in Aktion: feste Verbindungen",
+      "minutes": 6,
+      "lead": "Diese Ausdrücke kennst du aus Zeitung, Seminar und Gerichtsbericht. Ergänze das Wort, das die Verbindung vollständig macht.",
+      "items": [
+        { "text": "In Carlas Lieblingspodcast heißt es: „Die Verteidigung will gegen das Urteil Berufung {einlegen}.“", "choices": ["einlegen", "einsetzen", "einstellen"], "card": "c1-nv-034", "explanation": "gegen ein Urteil Berufung einlegen: es von einem höheren Gericht prüfen lassen." },
+        { "text": "Frau Prof. Albrecht will sich selbst ein {Bild} davon machen, wie frei die Studierenden sprechen.", "choices": ["Bild", "Blick", "Urteil"], "card": "c1-nv-051", "explanation": "sich ein Bild von etwas machen: sich etwas selbst ansehen, um es beurteilen zu können. Ein Urteil „bildet“ man sich." },
+        { "text": "An Carlas direkter Art nimmt in der WG längst niemand mehr {Anstoß}.", "choices": ["Anstoß", "Anlass", "Ansatz"], "card": "c1-nv-067", "explanation": "an etwas Anstoß nehmen: sich an etwas stören, weil man es unpassend findet." },
+        { "text": "Mit ruhigem Atmen {bringt} Meena ihr Lampenfieber unter Kontrolle.", "choices": ["bringt", "nimmt", "stellt"], "card": "nv-073", "explanation": "etwas unter Kontrolle bringen: eine schwierige Lage wieder beherrschen." },
+        { "text": "Beim WG-Abend {steht} heute der Putzplan zur Diskussion.", "choices": ["steht", "liegt", "geht"], "card": "nv-043", "explanation": "zur Diskussion stehen: Es wird darüber gesprochen, entschieden ist noch nichts." },
+        { "text": "Jonas’ Vorschlag, den Putzplan zu verschärfen, {stößt} bei Carla auf Ablehnung.", "choices": ["stößt", "schlägt", "fällt"], "card": "c1-nv-064", "explanation": "auf Ablehnung / Kritik / Widerstand stoßen: eine negative Reaktion bekommen." },
+        { "text": "Eine Hausarbeit ist mehr als eine Zusammenfassung: Verlangt wird eine kritische Auseinandersetzung {mit} den Quellen.", "card": "c1-np-004", "explanation": "die Auseinandersetzung mit + Dat.: die gründliche Beschäftigung mit einem Thema." },
+        { "text": "Ruhiger Raum, genug Zeit, ein Beamer, der funktioniert: Die {Rahmenbedingungen} für das Referat stimmen.", "choices": ["Rahmenbedingungen", "Randbemerkungen", "Nebenwirkungen"], "card": "ws-n-039", "explanation": "die Rahmenbedingungen (meist Plural): die äußeren Voraussetzungen, unter denen etwas stattfindet." },
+        { "text": "Ob frühes Englisch der Muttersprache schadet, ist noch nicht {hinreichend} erforscht.", "choices": ["hinreichend", "hinderlich", "hinfällig"], "card": "ws-a-012", "explanation": "hinreichend: genügend, ausreichend. „hinfällig“ heißt: nicht mehr gültig oder nötig." },
+        { "text": "Erst im Gespräch mit Frau Prof. Albrecht wird Meena die {Tragweite} ihres Themas bewusst: Es geht um die Bildungschancen von Millionen Kindern.", "choices": ["Tragweite", "Tragfläche", "Bandbreite"], "card": "ws-n-023", "explanation": "die Tragweite: wie weit die Folgen einer Sache reichen. „Bandbreite“ meint dagegen die Spanne zwischen zwei Extremen." }
+      ]
     },
     {
       "id": "s13",
       "type": "diktat",
-      "title": "Drei Sätze aus dem Handout",
+      "title": "Vier Sätze mit Relativsatz",
       "minutes": 5,
       "lead": "Achte beim Schreiben auf die Kommas vor und nach den Relativsätzen.",
       "sentences": [
         "Eine Nationalsprache, die im ganzen Land gesprochen wird, gibt es in Indien nicht.",
         "Tamil ist eine Sprache, deren Literatur weit in die Vergangenheit zurückreicht.",
-        "Wer frei spricht, statt abzulesen, hinterlässt meistens einen besseren Eindruck."
-      ]
+        "Wer frei spricht, statt abzulesen, hinterlässt meistens einen besseren Eindruck.",
+        "Die Einleitung, die Meena viermal umgeschrieben hat, dauert jetzt nur noch eine Minute."
+      ],
+      "uses": ["nv-057", "px-094"]
     },
     {
       "id": "s14",
@@ -250,9 +405,36 @@
         "Geh auf ein Gegenargument ein, zum Beispiel auf die Bedeutung des Englischen.",
         "Berichte von einer eigenen Erfahrung oder mach einen Vorschlag."
       ],
-      "cards": ["ws-v-038", "nv-072", "ws-k-007", "np-034", "c1-nv-071"],
+      "cards": ["ws-v-038", "nv-072", "ws-k-007", "np-034", "c1-nv-071", "nv-043", "ws-n-039"],
       "words": 120,
-      "model": "Sehr geehrte Frau Prof. Albrecht, liebe Mitstudierende,\n\ndas Referat hat eine Frage aufgeworfen, die mich seit meiner eigenen Schulzeit beschäftigt. Ich bin überzeugt, dass Kinder in den ersten Schuljahren in ihrer Muttersprache lernen sollten. Lesen und Schreiben setzen voraus, dass man versteht, was die Lehrerin sagt. Unterricht in einer fremden Sprache hat hingegen oft zur Folge, dass Kinder nur auswendig lernen, ohne den Inhalt zu begreifen.\n\nDas heißt nicht, dass Englisch warten muss. In Indien eröffnet es den Zugang zu Hochschulen und guten Berufen, weshalb viele Eltern eine englischsprachige Schule vorziehen. Meiner Erfahrung nach lässt sich beides verbinden: An meiner Schule in Madurai haben wir zuerst auf Tamil lesen gelernt und Englisch Schritt für Schritt dazubekommen.\n\nIn einer Welt, in der Mehrsprachigkeit an Bedeutung gewinnt, wäre das ein Weg, von dem alle Kinder profitieren.\n\nMit freundlichen Grüßen\nMeena Sundaram"
+      "model": "Sehr geehrte Frau Prof. Albrecht, liebe Mitstudierende,\n\ndie Frage, die hier zur Diskussion steht, beschäftigt mich seit meiner eigenen Schulzeit. Ich bin überzeugt, dass Kinder in den ersten Schuljahren in ihrer Muttersprache lernen sollten. Lesen und Schreiben setzen voraus, dass man versteht, was die Lehrerin sagt. Unterricht in einer fremden Sprache hat hingegen oft zur Folge, dass Kinder nur auswendig lernen, ohne den Inhalt zu begreifen.\n\nDas heißt nicht, dass Englisch warten muss. In Indien ermöglicht es den Zugang zu Hochschulen und guten Berufen, weshalb viele Eltern eine englischsprachige Schule vorziehen. Meiner Erfahrung nach lässt sich beides verbinden, sofern die Rahmenbedingungen stimmen: An meiner Schule in Madurai haben wir zuerst auf Tamil lesen gelernt und Englisch Schritt für Schritt dazubekommen.\n\nIn einer Welt, in der Mehrsprachigkeit an Bedeutung gewinnt, wäre das ein Weg, von dem alle Kinder profitieren.\n\nMit freundlichen Grüßen\nMeena Sundaram"
+    },
+    {
+      "id": "s20",
+      "type": "story",
+      "title": "Nachspiel am Küchentisch",
+      "minutes": 3,
+      "text": "Später am Abend ist die Flasche leer, und Carla wird ernst. „Ich hoffe, du hast an meiner Hindi-Frage keinen [[Anstoß|c1-nv-067]] genommen.“\n\n„Im Gegenteil“, sagt Meena. „Ohne dich hätte ich keinen Einstieg gehabt.“\n\nJonas [[klagt|c1-vp-019a]] inzwischen über Halsschmerzen. „Ich glaube, ich [[leide|vp-036b]] an einer beginnenden Erkältung.“\n\n„Dann [[verstößt|vp-049]] du gerade gegen WG-Regel Nummer eins“, sagt Carla. „Wer hustet, bleibt der Küche fern.“\n\n„Die Regel hast du selbst [[aufgehoben|px-047]], als du im Dezember erkältet warst!“\n\n„Gegen diese Darstellung lege ich [[Berufung|c1-nv-034]] ein.“\n\nAnjali hat die ganze Zeit weitergezeichnet. Was auf dem Blatt entsteht, will sie nicht [[preisgeben|ws-v-021]]. „Erst wenn die Parteien es [[unterlassen|px-110]], sich zu streiten.“\n\nAm Ende [[einigen|vp-016]] sich alle auf Ingwertee für Jonas, und die [[Entscheidung über|np-020a]] die Hustenregel wird vertagt. Meena [[entschließt|vp-070]] sich zu einem feierlichen Akt: Sie wirft ihre zwölf Karteikarten ins Altpapier. Morgen früh holt sie vielleicht drei davon wieder heraus.",
+      "prompt": "Gegen welche Regel verstößt bei dir zu Hause oder in deiner WG ständig jemand? Erzähl in zwei Sätzen, wie ihr euch geeinigt habt."
+    },
+    {
+      "id": "s22",
+      "type": "wortschatz",
+      "title": "Wörter in Aktion: die zweite Runde",
+      "minutes": 6,
+      "lead": "Einige dieser Ausdrücke hast du gerade am Küchentisch gehört. Jetzt bist du dran: Ergänze die Präposition oder wähle das passende Wort.",
+      "items": [
+        { "text": "Frau Prof. Albrecht war {mit} dem Referat sehr zufrieden.", "card": "ap-006", "explanation": "zufrieden mit + Dat." },
+        { "text": "Carla ist {zu} allem entschlossen: Bis zum Sommer will sie zehn Sätze Tamil können.", "card": "ap-033", "explanation": "entschlossen zu + Dat.; „zu allem entschlossen“ heißt: Nichts kann sie aufhalten." },
+        { "text": "Wer {an} einer Pollenallergie leidet, fürchtet den Leipziger Frühling.", "choices": ["an", "von", "über"], "card": "vp-036b", "explanation": "leiden an + Dat.: eine Krankheit haben." },
+        { "text": "Wer im Lesesaal telefoniert, verstößt {gegen} die Hausordnung der Bibliothek.", "card": "vp-049", "explanation": "verstoßen gegen + Akk.: eine Regel nicht einhalten." },
+        { "text": "Im Januar klagen viele Studierende {über} Prüfungsstress.", "card": "c1-vp-019a", "explanation": "klagen über + Akk.: sagen, dass man Beschwerden oder Probleme hat." },
+        { "text": "Nach langem Zögern hat sich Jonas {zu} einem Arztbesuch durchgerungen.", "card": "c1-vp-038", "explanation": "sich durchringen zu + Dat.: sich nach langem Zögern endlich entscheiden." },
+        { "text": "Der Leipziger Januar ist arm {an} Sonnenstunden, was Meena am meisten zu schaffen macht.", "card": "c1-ap-018b", "explanation": "arm an + Dat.: Es gibt wenig davon. Das Gegenteil: reich an + Dat." },
+        { "text": "Bei der Themenwahl hat Meena der Sprachpolitik den Vorzug {gegeben}.", "choices": ["gegeben", "genommen", "gemacht"], "card": "c1-nv-048", "explanation": "einer Sache den Vorzug geben: sie lieber wählen als etwas anderes. Die Sache steht im Dativ." },
+        { "text": "Wer mit drei Sprachen aufwächst, spricht nicht {zwangsläufig} alle gleich gut.", "choices": ["zwangsläufig", "zwanghaft", "beiläufig"], "card": "ws-a-028", "explanation": "zwangsläufig: notwendigerweise, automatisch. „zwanghaft“ heißt dagegen: wie unter einem inneren Zwang." },
+        { "text": "Die Mensa schließt erst um 14 Uhr; {demnach} bleibt Meena nach dem Seminar noch genug Zeit zum Essen.", "choices": ["demnach", "hingegen", "dennoch"], "card": "ws-k-002", "explanation": "demnach = also, folglich: Der zweite Satz zieht einen Schluss aus dem ersten." }
+      ]
     },
     {
       "id": "s15",
@@ -263,8 +445,9 @@
       "points": [
         "In der Straßenbahn oder im Bus: Beschreib im Kopf drei Dinge mit Präposition + Relativpronomen. „Das ist die Haltestelle, an der ich immer umsteige.“ „Das ist der Laden, in dem es Curryblätter gibt.“",
         "Erklär jemandem ein Wort aus deiner Muttersprache mit einem Relativsatz: „Kolam ist ein Muster, das man morgens vor die Haustür zeichnet.“",
-        "Bereite drei Sätze für die Frage „Sprecht ihr nicht alle Hindi?“ vor, einer davon mit „wer …, der …“. Sag sie beim nächsten Mal freundlich und ohne zu zögern."
-      ]
+        "Bereite dich auf die Frage „Sprecht ihr nicht alle Hindi?“ vor: Leg dir drei Sätze zurecht, einen davon mit „wer …, der …“. Sag sie beim nächsten Mal freundlich und ohne zu zögern."
+      ],
+      "uses": ["vp-025"]
     }
   ]
 }

@@ -122,6 +122,9 @@
         var back = "<b>" + esc(card.back) + "</b>";
         if (card.example) back += "<br><br><i>" + esc(card.example) + "</i>";
         if (card.note) back += "<br><small>" + esc(card.note) + "</small>";
+        if (card.en) back += "<br><small>EN: " + esc(card.en) + "</small>";
+        if (card.register) back += "<br><small>" + esc(REGISTERS[card.register].label + ". " + (card.usage || "")) +
+          (card.alt && card.alt.length ? " Im Gespräch eher: " + esc(card.alt.join(" · ")) : "") + "</small>";
         var tags = ["deutsch-c1", deck.id, card.type, card.level].concat(card.lesson ? ["lektion-" + card.lesson] : []).join(" ");
         var front = esc(card.front) + (card.hint ? "<br><small>" + esc(card.hint) + "</small>" : "");
         lines.push([front, back, tags, "Deutsch C1::" + esc(deck.title)].join("\t"));
@@ -149,7 +152,27 @@
         deck.custom ? el("a", { class: "btn" + (c.total ? "" : " tinted"), href: "eigene.html" }, c.total ? "Verwalten" : "Erste Karte anlegen") : null));
   }
 
+  /** How a card's expression lives in spoken German: the three values of a card's `register` field. */
+  var REGISTERS = {
+    gesprochen: { label: "Im Gespräch ganz normal", color: "mint" },
+    neutral: { label: "Gesprochen und geschrieben üblich", color: "sky" },
+    geschrieben: { label: "Eher geschrieben und formell", color: "rose" }
+  };
+
+  /** The part of a card's back that says whether people say this, what they say instead, and the English meaning. */
+  function spokenInfo(card) {
+    var el = App.el, r = REGISTERS[card.register];
+    if (!r && !card.en) return null;
+    return el("div", { class: "card-extra" },
+      r ? el("p", { class: "register c-" + r.color },
+        el("span", { class: "chip hot" }, App.icon("chat"), r.label),
+        card.usage ? el("span", { lang: "de" }, card.usage) : null) : null,
+      card.alt && card.alt.length ? el("p", { class: "alt", lang: "de" }, el("b", null, "Im Gespräch eher: "), card.alt.join(" · ")) : null,
+      card.en ? el("p", { class: "en", lang: "en" }, el("b", { lang: "de" }, "Englisch: "), card.en) : null);
+  }
+
   window.Decks = {
+    REGISTERS: REGISTERS, spokenInfo: spokenInfo,
     loadAll: loadAll, settings: settings, saveSettings: saveSettings,
     progress: progress, saveProgress: saveProgress,
     today: today, saveToday: saveToday, newLeft: newLeft,
