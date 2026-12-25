@@ -20,6 +20,8 @@ Run from the repository root:
     .venv/bin/python scripts/generate_audio.py --pruefung          # the model tests and the exam training
     .venv/bin/python scripts/generate_audio.py --pruefung mt-01    # one model test (or "training")
 
+Runs with different ids can record at the same time (the list of recordings is updated under a lock).
+
 Both voices are published under CC0, so the recordings may be published with the site.
 """
 import argparse
@@ -134,14 +136,29 @@ def load_listed(folder, key):
     return out
 
 
+def update_manifest(path, change):
+    """Read the manifest, apply `change(manifest)` and write it back, under a lock: several runs may record at once."""
+    import fcntl
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+    with open(path, "a+", encoding="utf-8") as fh:
+        fcntl.flock(fh, fcntl.LOCK_EX)
+        fh.seek(0)
+        text = fh.read()
+        manifest = json.loads(text) if text.strip() else {}
+        change(manifest)
+        fh.seek(0)
+        fh.truncate()
+        json.dump(dict(sorted(manifest.items())), fh, ensure_ascii=False, indent=1)
+        fh.write("\n")
+    return manifest
+
+
 def record_exam(args):
-    """The listening texts of the model tests and the training: one MP3 per clip under assets/audio/pruefung/."""
+    """The listening texts of the model tests and the training: one MP3 per clip under assets/audio/pruefung/.
+    With ids (mt-01 …, training) only those are recorded, so several runs can work side by side on different ids."""
     clips = validate_exam.audio_clips(load_listed("data/tests", "tests"), load_listed("data/training", "tracks"))
     manifest_path = EXAM_OUT + "/index.json"
-    manifest = {}
-    if os.path.exists(manifest_path):
-        with open(manifest_path, encoding="utf-8") as fh:
-            manifest = json.load(fh)
+    manifest = update_manifest(manifest_path, lambda m: None)
     from piper import PiperVoice
     voices = {g: PiperVoice.load(os.path.join(args.voices_dir, spec["model"] + ".onnx")) for g, spec in VOICES.items()}
     for key, lines in sorted(clips.items()):
@@ -155,19 +172,17 @@ def record_exam(args):
                         for voice, text, variant in lines]
         with tempfile.TemporaryDirectory() as workdir:
             synthesise(spoken_lines, voices, path, workdir, EXAM_BITRATE)
-        manifest[key] = {"file": path, "hash": digest}
+        entry = {"file": path, "hash": digest}
+        update_manifest(manifest_path, lambda m: m.__setitem__(key, entry))   # after every clip: a run can be interrupted
         print("wrote", path, flush=True)
-        with open(manifest_path, "w", encoding="utf-8") as fh:   # after every clip: a long run can be interrupted
-            json.dump(dict(sorted(manifest.items())), fh, ensure_ascii=False, indent=1)
-            fh.write("\n")
-    for key in [k for k in manifest if k not in clips]:
-        if os.path.isfile(manifest[key]["file"]):
-            os.remove(manifest[key]["file"])
-        del manifest[key]
-    os.makedirs(EXAM_OUT, exist_ok=True)
-    with open(manifest_path, "w", encoding="utf-8") as fh:
-        json.dump(dict(sorted(manifest.items())), fh, ensure_ascii=False, indent=1)
-        fh.write("\n")
+    if not args.lessons:
+        # Forget recordings whose text no longer exists.
+        def forget(m):
+            for key in [k for k in m if k not in clips]:
+                if os.path.isfile(m[key]["file"]):
+                    os.remove(m[key]["file"])
+                del m[key]
+        update_manifest(manifest_path, forget)
     return 0
 
 
