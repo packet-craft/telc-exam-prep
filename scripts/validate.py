@@ -19,6 +19,9 @@ Checks, over the files tracked by git (plus new, not yet ignored files):
   7. Every lesson in data/lessons/ is listed in data/lessons/index.json, has
      the steps a lesson needs, and refers only to existing cards and texts;
      every card belongs to a lesson; recorded audio matches the lesson text.
+  8. Every model test in data/tests/ and every training track in data/training/
+     is listed in its index.json and has the parts, counts and text lengths of
+     the exam (see scripts/validate_exam.py).
 
 The schemas are documented in README.md.
 """
@@ -30,6 +33,9 @@ import re
 import subprocess
 import sys
 from urllib.parse import unquote, urlsplit
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import validate_exam  # noqa: E402
 
 # Folders that must never be committed (third-party, private-use-only files).
 FORBIDDEN_PREFIXES = ("reference/",)
@@ -753,6 +759,16 @@ def main():
     prompts = check_writing(errors)
     questions = check_reading(errors)
     lessons = check_lessons(errors)
+    tests, test_items = validate_exam.check_tests(check_listing("data/tests", "tests", errors), load, errors)
+    tracks, tasks = validate_exam.check_training(check_listing("data/training", "tracks", errors), load, errors)
+    validate_exam.check_audio(tests, tracks, load, errors)
+    for flag, folder in (("--test", "tests"), ("--training", "training")):
+        if flag in sys.argv:
+            # While one test or training track is being written: show only what concerns it.
+            name = sys.argv[sys.argv.index(flag) + 1]
+            errors = [e for e in errors if e.startswith(f"data/{folder}/{name}.json")]
+            if not os.path.exists(f"data/{folder}/{name}.json"):
+                errors.append(f"data/{folder}/{name}.json: does not exist")
     if "--lesson" in sys.argv:
         # While one lesson is being written: show only what concerns it, and how often each of its cards is used.
         lid = sys.argv[sys.argv.index("--lesson") + 1]
@@ -779,7 +795,8 @@ def main():
             print("  - " + e)
         return 1
     print(f"OK: {len(files)} files checked, {cards} flashcards, {items} exercise sentences, {prompts} writing prompts, "
-          f"{questions} reading questions, {lessons} lessons.")
+          f"{questions} reading questions, {lessons} lessons, {len(tests)} model tests ({test_items} items), "
+          f"{len(tracks)} training tracks ({tasks} tasks).")
     return 0
 
 

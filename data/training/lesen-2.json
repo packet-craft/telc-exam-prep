@@ -1,0 +1,822 @@
+{
+ "id": "lesen-2",
+ "title": "Leseverstehen 2: Selektives Lesen",
+ "part": "Leseverstehen, Teil 2",
+ "description": "Sechs Aussagen fünf Textabschnitten zuordnen: Du lernst, zuerst die Aussagen zu lesen, Kernideen statt Schlüsselwörter zu suchen, Umschreibungen zu erkennen und schnell zu entscheiden – von drei Abschnitten mit Hinweisen bis zur vollen Aufgabe mit Zeitlimit.",
+ "color": "mint",
+ "exam": "Ein Text von 650 bis 850 Wörtern in fünf Abschnitten (a bis e) und sechs Aussagen der Form „In welchem Abschnitt …?“. Ein Abschnitt kann mehrmals oder gar nicht passen. 2 Punkte pro Aussage, zusammen 12 Punkte. Leseverstehen und Sprachbausteine dauern gemeinsam 90 Minuten; für diesen Teil solltest du etwa 20 Minuten einplanen.",
+ "stages": [
+  {
+   "id": "st1",
+   "title": "Die Aufgabe verstehen",
+   "goal": "Ich kann erklären, was beim selektiven Lesen verlangt wird, und finde zu einer Aussage den passenden Abschnitt.",
+   "help": "viel",
+   "steps": [
+    {
+     "id": "s1",
+     "type": "info",
+     "title": "Was in Teil 2 verlangt wird",
+     "minutes": 5,
+     "text": "In Leseverstehen, Teil 2 liest du einen Text von 650 bis 850 Wörtern, der in fünf Abschnitte (a bis e) gegliedert ist. Alle Abschnitte behandeln dasselbe Oberthema – zum Beispiel fünf Projekte, fünf Personen oder fünf Seiten einer Frage.\n\nDazu gibt es sechs Aussagen, die alle mit „In welchem Abschnitt …“ beginnen. Du entscheidest für jede Aussage, in welchem Abschnitt sie zutrifft. Weil es sechs Aussagen und fünf Abschnitte gibt, passt mindestens ein Abschnitt zweimal; ein anderer kann ganz leer ausgehen.\n\nJede richtige Zuordnung bringt 2 Punkte, zusammen 12 Punkte. Plane etwa 20 Minuten ein.\n\nDu musst den Text nicht Wort für Wort verstehen. Geprüft wird, ob du gezielt eine bestimmte Information findest – und zwar auch dann, wenn sie im Text mit ganz anderen Worten ausgedrückt ist als in der Aussage.",
+     "rules": [
+      {
+       "rule": "Lies zuerst die sechs Aussagen, dann erst den Text.",
+       "example": "So weißt du beim Lesen schon, wonach du suchst."
+      },
+      {
+       "rule": "Halte bei jeder Aussage die Kernidee in eigenen Worten fest.",
+       "example": "„… wird ein finanzieller Nachteil erwähnt?“ → Irgendwo wird etwas teurer oder es bleibt weniger Geld."
+      },
+      {
+       "rule": "Suche die Idee, nicht das Wort.",
+       "example": "Die Aussage sagt „Nachteil“, der Text sagt „am Monatsende bleibt weniger übrig“."
+      },
+      {
+       "rule": "Belege jede Lösung mit einer Textstelle.",
+       "example": "Unterstreiche den Satz, auf den du dich stützt. Ohne Textstelle ist es nur ein Gefühl."
+      }
+     ],
+     "items": [
+      {
+       "question": "Was liest du in Teil 2 zuerst?",
+       "options": [
+        "den ganzen Text",
+        "die sechs Aussagen",
+        "nur Abschnitt a"
+       ],
+       "answer": 1,
+       "explanation": "Wer die Aussagen kennt, liest den Text mit einem Ziel und erkennt die gesuchten Stellen schon beim ersten Durchgang."
+      },
+      {
+       "question": "Du hast Abschnitt c schon einer Aussage zugeordnet. Kann er bei einer weiteren Aussage noch einmal die Lösung sein?",
+       "options": [
+        "Ja, ein Abschnitt kann mehrmals passen.",
+        "Nein, jeder Abschnitt passt genau einmal."
+       ],
+       "answer": 0,
+       "explanation": "Bei sechs Aussagen und fünf Abschnitten muss mindestens ein Abschnitt zweimal vorkommen. Streiche also keinen Abschnitt, nur weil du ihn schon verwendet hast."
+      },
+      {
+       "question": "In Abschnitt b steht dasselbe Wort wie in der Aussage. Was bedeutet das?",
+       "options": [
+        "Abschnitt b ist die Lösung.",
+        "Abschnitt b ist sicher nicht die Lösung.",
+        "Noch nichts – du musst prüfen, ob dort auch dieselbe Idee steht."
+       ],
+       "answer": 2,
+       "explanation": "Ein gemeinsames Wort ist nur ein Anlass, genauer zu lesen. Oft steht das Schlüsselwort gerade in einem Abschnitt, der etwas anderes aussagt."
+      }
+     ]
+    },
+    {
+     "id": "s2",
+     "type": "info",
+     "title": "Ein Beispiel, Schritt für Schritt",
+     "minutes": 7,
+     "text": "Die Aussage lautet: „In welchem Abschnitt wird ein finanzieller Nachteil erwähnt?“\n\nAbschnitt a: „Das Semesterticket gilt in allen Bussen und Bahnen der Region. Finanziell lohnt es sich schon für alle, die zweimal pro Woche zur Hochschule fahren.“\n\nAbschnitt b: „Wer im Wohnheim am Stadtrand wohnt, zahlt zwar weniger Miete, muss aber für das Auto aufkommen, ohne das man dort kaum auskommt – am Monatsende bleibt weniger übrig als bei einer teureren Wohnung im Zentrum.“\n\nSchritt 1 – die Kernidee: Irgendwo kostet etwas mehr, oder jemand hat weniger Geld.\n\nSchritt 2 – die Falle: Abschnitt a enthält das Schlüsselwort „finanziell“. Aber dort geht es um einen Vorteil („lohnt es sich“). Das Wort stimmt, die Idee nicht.\n\nSchritt 3 – die Lösung: Abschnitt b benutzt weder „finanziell“ noch „Nachteil“. Doch „am Monatsende bleibt weniger übrig“ ist genau die gesuchte Idee. Lösung: b.\n\nMerke: Die Aussage wiederholt fast nie die Wörter des Textes. Gesucht ist dieselbe Idee in anderen Worten; dasselbe Wort an anderer Stelle ist oft eine Falle.",
+     "lead": "Jetzt du: Welche Textstelle passt zur Aussage?",
+     "items": [
+      {
+       "question": "In welchem Abschnitt wird eine Erwartung enttäuscht?",
+       "options": [
+        "„Die Erwartungen an das neue Labor sind hoch.“",
+        "„Viele hatten auf kleinere Gruppen gehofft; tatsächlich sitzen nun vierzig Personen im Seminar.“",
+        "„Die Gruppe erwartet am Freitag Besuch aus Prag.“"
+       ],
+       "answer": 1,
+       "explanation": "„Hatten gehofft“ ist die Erwartung, „tatsächlich … vierzig Personen“ die Enttäuschung. Die beiden anderen Stellen enthalten nur das Wort „erwarten“."
+      },
+      {
+       "question": "In welchem Abschnitt wird vor einer Gefahr gewarnt?",
+       "options": [
+        "„Die Sicherheitsvorschriften hängen im Flur aus.“",
+        "„Gefahrstoffe lagern im Keller des Instituts.“",
+        "„Wer im Labor die Schutzbrille absetzt, riskiert sein Augenlicht.“"
+       ],
+       "answer": 2,
+       "explanation": "Nur hier wird gewarnt: „Wer …, riskiert …“. Die anderen Stellen gehören zum Thema Sicherheit, sprechen aber keine Warnung aus."
+      }
+     ]
+    },
+    {
+     "id": "s3",
+     "type": "teil",
+     "kind": "lv2",
+     "title": "Erster Versuch: drei Abschnitte",
+     "minutes": 7,
+     "intro": "Drei kurze Abschnitte, drei Aussagen. Lies zuerst die Aussagen und notiere dir zu jeder die Kernidee. Wenn du nicht weiterkommst, öffne die Hilfen.",
+     "hints": [
+      "Aussage 1: „schwanken“ heißt: mal mehr, mal weniger. Wo fällt Geld zu bestimmten Zeiten weg?",
+      "Aussage 2: Gesucht ist eine Arbeit, bei der man nebenbei Zeit für den Prüfungsstoff hat.",
+      "Aussage 3: Achte auf beide Teile – wenig Geld UND ein Nutzen für das Studium. Signalwort im Text: „Dafür“."
+     ],
+     "data": {
+      "title": "Drei Studierende, drei Nebenjobs",
+      "sections": [
+       "Leonie Brandt, 22, gibt zweimal pro Woche Nachhilfe in Mathematik. Die Bezahlung ist ordentlich, und die Termine legt sie selbst fest. Vor allem aber gefällt ihr, wie schnell sie bei den Kindern Fortschritte sieht. Nur in den Schulferien bleibt ihr Konto fast leer, denn dann sagen die meisten Familien ab.",
+       "Tarik Demirel, 24, arbeitet nachts an der Rezeption eines Hotels. Zwischen ein und fünf Uhr kommt kaum ein Gast, sodass er in Ruhe seine Skripte durcharbeiten kann. Den Preis dafür zahlt er am nächsten Tag: In der Vorlesung um acht Uhr fallen ihm regelmäßig die Augen zu. Trotzdem möchte er die Stelle bis zum Abschluss behalten.",
+       "Sophie Kühn, 21, ist studentische Hilfskraft am Lehrstuhl für Stadtplanung. Sie verdient weniger als ihre Freundinnen in der Gastronomie und kopiert manchmal stundenlang Aufsätze. Dafür kennt sie inzwischen alle Dozentinnen persönlich und hat durch die Stelle bereits ein Thema für ihre Abschlussarbeit gefunden."
+      ],
+      "items": [
+       {
+        "statement": "… schwankt das Einkommen im Lauf des Jahres stark?",
+        "answer": 0,
+        "explanation": "„Nur in den Schulferien bleibt ihr Konto fast leer“: In manchen Wochen verdient Leonie gut, in anderen fast nichts. In b und c ist von solchen Unterschieden keine Rede."
+       },
+       {
+        "statement": "… kann jemand während der Arbeitszeit für das eigene Studium lernen?",
+        "answer": 1,
+        "explanation": "„… sodass er in Ruhe seine Skripte durcharbeiten kann“: Tarik lernt, während er an der Rezeption sitzt."
+       },
+       {
+        "statement": "… bringt eine schlecht bezahlte Tätigkeit Vorteile für das weitere Studium?",
+        "answer": 2,
+        "explanation": "„Sie verdient weniger als ihre Freundinnen“ (schlecht bezahlt), „Dafür … ein Thema für ihre Abschlussarbeit gefunden“ (Vorteil für das Studium)."
+       }
+      ]
+     }
+    },
+    {
+     "id": "s4",
+     "type": "aufgaben",
+     "title": "Schlüsselwort-Fallen",
+     "minutes": 6,
+     "lead": "Zu jeder Aussage gibt es drei Textstellen. Zwei enthalten ein Wort aus der Aussage, aber nur eine enthält die Idee. Welche?",
+     "items": [
+      {
+       "question": "In welchem Abschnitt wird ein Vorurteil widerlegt?",
+       "options": [
+        "„Viele glauben, Fernstudierende seien weniger motiviert.“",
+        "„Vorurteile gegenüber dem Fernstudium halten sich hartnäckig.“",
+        "„Entgegen der verbreiteten Annahme brechen Fernstudierende ihr Studium nicht häufiger ab als andere.“"
+       ],
+       "answer": 2,
+       "explanation": "„Entgegen der verbreiteten Annahme … nicht häufiger“: Hier wird eine Meinung genannt und als falsch erwiesen. Die anderen Stellen nennen das Vorurteil nur, ohne es zu widerlegen."
+      },
+      {
+       "question": "In welchem Abschnitt wird eine Lösung vorgeschlagen?",
+       "options": [
+        "„Abhilfe könnte ein gemeinsamer Fahrdienst der drei Hochschulen schaffen.“",
+        "„Eine Lösung ist nicht in Sicht.“",
+        "„Das Problem ist seit Jahren bekannt.“"
+       ],
+       "answer": 0,
+       "explanation": "„Abhilfe könnte … schaffen“ ist ein Vorschlag, auch ohne das Wort „Lösung“. Der Satz mit „Lösung“ sagt gerade, dass es keine gibt."
+      },
+      {
+       "question": "In welchem Abschnitt wird auf den historischen Ursprung eines Verfahrens verwiesen?",
+       "options": [
+        "„Die Historische Fakultät nutzt das Verfahren bisher nicht.“",
+        "„Das Verfahren geht auf Experimente zurück, die bereits um 1900 durchgeführt wurden.“",
+        "„Mit dem Verfahren wurde Geschichte geschrieben.“"
+       ],
+       "answer": 1,
+       "explanation": "„Geht auf … zurück“ nennt den Ursprung, „um 1900“ die Zeit. „Geschichte schreiben“ ist eine Redewendung für einen großen Erfolg."
+      },
+      {
+       "question": "In welchem Abschnitt äußert jemand Zweifel am Nutzen einer Maßnahme?",
+       "options": [
+        "„Der Nutzen der Maßnahme ist durch mehrere Studien belegt.“",
+        "„Ob die zusätzlichen Sprechstunden wirklich etwas bringen, wagt die Studiendekanin nicht zu sagen.“",
+        "„Zweifellos war die Maßnahme teuer.“"
+       ],
+       "answer": 1,
+       "explanation": "„Ob … wirklich etwas bringen, wagt sie nicht zu sagen“ drückt Zweifel am Nutzen aus. „Zweifellos“ bedeutet dagegen „ganz sicher“."
+      },
+      {
+       "question": "Was hältst du bei einer Aussage fest, bevor du den Text liest?",
+       "options": [
+        "jedes Nomen der Aussage",
+        "die Kernidee in eigenen Worten, zum Beispiel „jemand ist unsicher, ob es hilft“",
+        "nur das Verb"
+       ],
+       "answer": 1,
+       "explanation": "Eine Idee in eigenen Worten erkennst du im Text auch dann wieder, wenn kein einziges Wort der Aussage vorkommt."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "st2",
+   "title": "Bausteine: Umschreibungen erkennen",
+   "goal": "Ich kann dieselbe Idee in anderen Worten wiedererkennen und zwischen Überfliegen und gezieltem Suchen wechseln.",
+   "help": "viel",
+   "steps": [
+    {
+     "id": "s5",
+     "type": "zuordnen",
+     "title": "Dieselbe Idee, andere Worte",
+     "minutes": 5,
+     "lead": "Links steht, wonach eine Aussage fragt, rechts ein Satz aus einem Text. Was gehört zusammen?",
+     "pairs": [
+      [
+       "ein finanzieller Anreiz",
+       "Wer teilnimmt, erhält 200 Euro."
+      ],
+      [
+       "eine gesetzliche Vorschrift",
+       "Seit 2022 ist die Prüfung für alle Betriebe verpflichtend."
+      ],
+      [
+       "ein unerwartetes Ergebnis",
+       "Damit hatte im Team niemand gerechnet."
+      ],
+      [
+       "eine Einschränkung",
+       "Das gilt allerdings nur für Vollzeitstudierende."
+      ],
+      [
+       "ein Vergleich mit dem Ausland",
+       "In den Niederlanden ist man in dieser Frage schon weiter."
+      ],
+      [
+       "eine Prognose",
+       "Bis 2040 dürfte sich die Zahl verdoppeln."
+      ],
+      [
+       "eine persönliche Erfahrung",
+       "Als ich selbst im ersten Semester war, ging es mir genauso."
+      ],
+      [
+       "Kritik an einer Entscheidung",
+       "Der Beschluss des Senats sei kurzsichtig, meint die Sprecherin."
+      ]
+     ]
+    },
+    {
+     "id": "s6",
+     "type": "aufgaben",
+     "title": "Synonyme und feste Wendungen",
+     "minutes": 6,
+     "lead": "Die Aussagen in Teil 2 sind oft abstrakt formuliert, der Text konkret – oder umgekehrt. Welche Formulierung bedeutet dasselbe?",
+     "items": [
+      {
+       "question": "„Der Vorschlag stößt auf Ablehnung.“",
+       "options": [
+        "Der Vorschlag wird nicht akzeptiert.",
+        "Der Vorschlag lehnt etwas ab.",
+        "Der Vorschlag wird angestoßen."
+       ],
+       "answer": 0,
+       "explanation": "„Auf Ablehnung stoßen“ heißt: Andere sind dagegen. Der Vorschlag selbst lehnt nichts ab."
+      },
+      {
+       "question": "„Die Nachfrage ist rückläufig.“",
+       "options": [
+        "Viele fragen noch einmal nach.",
+        "Die Nachfrage kehrt zurück.",
+        "Es interessieren sich immer weniger Menschen dafür."
+       ],
+       "answer": 2,
+       "explanation": "„Rückläufig“ bedeutet „abnehmend“. Im Text kann dafür stehen: „Die Kurse sind nur noch halb voll.“"
+      },
+      {
+       "question": "„Das Vorhaben ist gescheitert.“",
+       "options": [
+        "Das Vorhaben wurde verschoben.",
+        "Aus dem Plan ist nichts geworden.",
+        "Das Vorhaben ist umstritten."
+       ],
+       "answer": 1,
+       "explanation": "„Scheitern“ heißt: endgültig misslingen. Verschoben oder umstritten ist weniger als gescheitert."
+      },
+      {
+       "question": "„Die Leiterin räumt ein, dass Fehler gemacht wurden.“",
+       "options": [
+        "Sie beseitigt die Fehler.",
+        "Sie bestreitet die Fehler.",
+        "Sie gibt die Fehler zu."
+       ],
+       "answer": 2,
+       "explanation": "„Einräumen“ bedeutet hier „zugeben“. Eine Aussage dazu könnte lauten: „… wird ein Versäumnis eingestanden?“"
+      },
+      {
+       "question": "„Die Kosten halten sich in Grenzen.“",
+       "options": [
+        "Es ist nicht besonders teuer.",
+        "Die Kosten sind gesetzlich begrenzt.",
+        "Die Kosten entstehen an der Grenze."
+       ],
+       "answer": 0,
+       "explanation": "„Sich in Grenzen halten“ heißt: nicht sehr groß sein. Eine Aussage dazu: „… wird der geringe finanzielle Aufwand betont?“"
+      },
+      {
+       "question": "„An einer Reform führt kein Weg vorbei.“",
+       "options": [
+        "Die Reform ist gescheitert.",
+        "Die Reform ist unvermeidlich.",
+        "Die Reform wird umgangen."
+       ],
+       "answer": 1,
+       "explanation": "„Daran führt kein Weg vorbei“ bedeutet: Es muss sein. Eine Aussage dazu: „… wird eine Veränderung für notwendig gehalten?“"
+      },
+      {
+       "question": "„Das Angebot kommt vor allem Berufstätigen zugute.“",
+       "options": [
+        "Berufstätige müssen das Angebot bezahlen.",
+        "Berufstätige haben das Angebot entwickelt.",
+        "Berufstätige profitieren am meisten davon."
+       ],
+       "answer": 2,
+       "explanation": "„Jemandem zugutekommen“ heißt: für jemanden nützlich sein."
+      }
+     ]
+    },
+    {
+     "id": "s7",
+     "type": "info",
+     "title": "Überfliegen und gezielt suchen",
+     "minutes": 5,
+     "text": "In Teil 2 brauchst du zwei Lesearten, und zwar nacheinander.\n\nÜberfliegen (Skimming): Du liest jeden Abschnitt schnell, um zu wissen, worum es dort geht – etwa 30 Sekunden pro Abschnitt. Schreib dir an den Rand ein Stichwort: „a: Nachhilfe, Ferien“, „b: Nachtarbeit, müde“. Details sind jetzt unwichtig.\n\nGezielt suchen (Scanning): Du nimmst eine Aussage, überlegst mithilfe deiner Stichwörter, welche zwei Abschnitte infrage kommen, und liest nur dort genau – so lange, bis du den Satz findest, der die Aussage belegt.\n\nDer häufigste Fehler ist, den ganzen Text gründlich von vorn bis hinten zu lesen. Das kostet zehn Minuten, und danach weißt du trotzdem nicht mehr, was in Abschnitt a stand.",
+     "rules": [
+      {
+       "rule": "Erst die Aussagen, dann überfliegen, dann gezielt suchen.",
+       "example": "Aussagen lesen: 2 Minuten · alle Abschnitte überfliegen: 3 Minuten · suchen und belegen: 2 Minuten pro Aussage."
+      },
+      {
+       "rule": "Beim Überfliegen: Anfang und Ende jedes Abschnitts genauer lesen.",
+       "example": "Am Anfang steht meist das Thema, am Ende oft eine Einschränkung oder Bewertung („Allerdings …“, „Dennoch …“)."
+      },
+      {
+       "rule": "Beim Suchen: genau lesen, aber nur an der richtigen Stelle.",
+       "example": "Zahlen, Namen und Wörter wie „nur“, „kaum“ oder „dennoch“ entscheiden oft über die Lösung."
+      }
+     ],
+     "items": [
+      {
+       "question": "Du willst wissen, in welchem der fünf Abschnitte es überhaupt um Kosten geht. Welche Leseart brauchst du?",
+       "options": [
+        "überfliegen",
+        "Wort für Wort lesen"
+       ],
+       "answer": 0,
+       "explanation": "Für das Thema eines Abschnitts genügt ein schneller Blick. Genau liest du erst, wenn du weißt, wo."
+      },
+      {
+       "question": "Zwei Abschnitte handeln von Kosten. Die Aussage fragt, wo die Kosten „unterschätzt wurden“. Was tust du?",
+       "options": [
+        "den Abschnitt nehmen, in dem das Wort „Kosten“ öfter vorkommt",
+        "beide Abschnitte an den Stellen über Kosten genau lesen und den Satz suchen, der „unterschätzt“ belegt",
+        "den ganzen Text noch einmal von vorn lesen"
+       ],
+       "answer": 1,
+       "explanation": "Jetzt entscheidet das Detail: etwa „teurer als geplant“ oder „damit hatte niemand gerechnet“. Das findest du nur durch genaues Lesen der beiden Stellen."
+      },
+      {
+       "question": "Wozu dienen die Stichwörter am Rand?",
+       "options": [
+        "Sie ersetzen das genaue Lesen.",
+        "Sie werden in der Prüfung bewertet.",
+        "Sie zeigen dir schnell, in welchen Abschnitten du für eine Aussage suchen musst."
+       ],
+       "answer": 2,
+       "explanation": "Die Stichwörter sind deine Landkarte. Die Entscheidung triffst du trotzdem erst an der Textstelle."
+      }
+     ]
+    },
+    {
+     "id": "s8",
+     "type": "aufgaben",
+     "title": "Was leistet der Abschnitt?",
+     "minutes": 7,
+     "lead": "Aussagen in Teil 2 fragen oft nicht nach einem Inhalt, sondern nach dem, was im Abschnitt geschieht: Wird verglichen, kritisiert, eine Meinung geändert? Lies den kurzen Abschnitt und wähle die zutreffende Aussage.",
+     "items": [
+      {
+       "question": "„Die Hochschule Tannrode hat ihre Parkplätze halbiert und auf der frei gewordenen Fläche Obstbäume gepflanzt. Wer weiterhin mit dem Auto kommt, zahlt nun eine Gebühr; die Einnahmen fließen in Leihfahrräder.“ – In diesem Abschnitt …",
+       "options": [
+        "… wird gesagt, wofür eingenommenes Geld verwendet wird.",
+        "… wird die Kritik von Autofahrern wiedergegeben.",
+        "… wird der Erfolg einer Maßnahme mit Zahlen belegt."
+       ],
+       "answer": 0,
+       "explanation": "„Die Einnahmen fließen in Leihfahrräder“ nennt die Verwendung des Geldes. Von Kritik oder Erfolgszahlen steht nichts im Abschnitt."
+      },
+      {
+       "question": "„‚Anfangs hielt ich Lerngruppen für Zeitverschwendung‘, sagt die Chemiestudentin Ines Vogt. Erst als sie durch eine Klausur gefallen war, schloss sie sich einer an – und möchte sie heute nicht mehr missen.“ – In diesem Abschnitt …",
+       "options": [
+        "… wird von einer bestandenen Klausur berichtet.",
+        "… ändert jemand seine Meinung.",
+        "… wird eine Lerngruppe aufgelöst."
+       ],
+       "answer": 1,
+       "explanation": "„Anfangs hielt ich … für Zeitverschwendung“ gegenüber „möchte sie heute nicht mehr missen“: Die Einstellung hat sich umgekehrt. Die Klausur hat sie nicht bestanden."
+      },
+      {
+       "question": "„Die neue Regelung gilt zunächst für zwei Jahre. Danach will das Ministerium prüfen lassen, ob sich die Abbruchquote tatsächlich verringert hat, und erst dann über eine Verlängerung entscheiden.“ – In diesem Abschnitt …",
+       "options": [
+        "… wird festgestellt, dass die Abbruchquote gesunken ist.",
+        "… wird eine Regelung verlängert.",
+        "… wird eine befristete Maßnahme beschrieben, die später überprüft werden soll."
+       ],
+       "answer": 2,
+       "explanation": "„Zunächst für zwei Jahre“ ist die Befristung, „Danach … prüfen lassen“ die geplante Überprüfung. Ob die Quote sinkt und ob verlängert wird, ist noch offen."
+      },
+      {
+       "question": "„Während die Bibliothek in Aarfeld rund um die Uhr geöffnet ist, schließt die in Bornstedt bereits um 20 Uhr. Dafür findet man dort fast immer einen freien Platz.“ – In diesem Abschnitt …",
+       "options": [
+        "… wird über Platzmangel in beiden Bibliotheken geklagt.",
+        "… werden zwei Einrichtungen einander gegenübergestellt.",
+        "… werden längere Öffnungszeiten gefordert."
+       ],
+       "answer": 1,
+       "explanation": "„Während … , schließt die in Bornstedt …“ und „Dafür …“ vergleichen zwei Bibliotheken mit ihren Vor- und Nachteilen. Eine Forderung oder Klage wird nicht geäußert."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "st3",
+   "title": "Mit Gerüst",
+   "goal": "Ich kann fünf Aussagen vier Abschnitten zuordnen und zwei Abschnitte unterscheiden, die denselben Aspekt berühren.",
+   "help": "mittel",
+   "steps": [
+    {
+     "id": "s9",
+     "type": "teil",
+     "kind": "lv2",
+     "title": "Vier Abschnitte, fünf Aussagen",
+     "minutes": 11,
+     "intro": "Der Text ist etwa halb so lang wie in der Prüfung. Weil es mehr Aussagen als Abschnitte gibt, passt ein Abschnitt zweimal. Lies zuerst die Aussagen, überfliege dann die Abschnitte und notiere zu jedem ein Stichwort.",
+     "hints": [
+      "Aussage 1: Gesucht sind zwei Dinge – ein Vorwurf und eine Antwort darauf. Achte auf Verben wie „vorwerfen“ und „entgegnen“.",
+      "Aussage 2: Wer ist hier das Publikum, und warum ist es schwer, ihm etwas zu erklären?",
+      "Aussage 3: „Die Nachfrage übersteigt das Angebot“ heißt: Mehr Menschen wollen teilnehmen, als es Plätze gibt.",
+      "Aussage 4: Ausführlichkeit = Länge. In welchem Abschnitt wird die Länge gelobt?",
+      "Aussage 5: Nicht die Zuhörer sind gemeint, sondern die Menschen, die das Angebot herstellen. Was bekommen sie dafür?"
+     ],
+     "data": {
+      "title": "Vier Wege, Wissenschaft zu erklären",
+      "sections": [
+       "Zehn Minuten, eine Bühne, ein Mikrofon: Beim Science-Slam stellen junge Forschende ihr Thema so unterhaltsam wie möglich vor, und das Publikum kürt per Applaus den Sieger. Die Physikerin Jana Örtel hat auf diese Weise schon vor 600 Menschen über Supraleiter gesprochen. Manche Kollegen werfen dem Format vor, es belohne Witze statt Inhalte. Örtel entgegnet, wer lache, höre wenigstens zu – und das könne man von vielen Fachvorträgen nicht behaupten.",
+       "Der Podcast „Fußnote“ der Universität Lahnstein erscheint alle zwei Wochen und dauert selten weniger als eine Stunde. Gerade das schätzen die Hörerinnen und Hörer: Hier darf eine Historikerin in aller Ruhe erklären, warum eine Frage kompliziert ist, statt sie auf drei Sätze zu verkürzen. Produziert wird die Sendung von Studierenden der Medienwissenschaft, die sich die Mitarbeit als Praxismodul anrechnen lassen können. Geld verdient damit niemand.",
+       "Einmal im Monat gehört der größte Hörsaal den Acht- bis Zwölfjährigen. In der Kinderuni beantworten Professorinnen und Professoren Fragen wie „Warum fällt der Mond nicht herunter?“. Erwachsene müssen draußen bleiben. Viele Lehrende berichten, die Vorbereitung sei aufwendiger als für jede Fachtagung, denn Kinder ließen sich mit Fachbegriffen nicht abspeisen und fragten so lange nach, bis die Erklärung wirklich stimme.",
+       "Beim „Offenen Labor“ dürfen Besucher selbst pipettieren, mikroskopieren und messen. Die Biologin Dr. Runa Feddersen hält das für wirksamer als jeden Vortrag: Wer einmal erlebt habe, wie oft ein Versuch misslinge, verstehe, warum Forschung Zeit brauche. Aus Sicherheitsgründen können pro Termin allerdings nur zwanzig Personen teilnehmen, und wer sich heute anmeldet, kommt frühestens in einem halben Jahr an die Reihe."
+      ],
+      "items": [
+       {
+        "statement": "… wird ein Einwand gegen das Format zurückgewiesen?",
+        "answer": 0,
+        "explanation": "Einwand: Das Format „belohne Witze statt Inhalte“. Zurückweisung: „Örtel entgegnet, wer lache, höre wenigstens zu“. In d steht zwar „allerdings“, aber dort wird kein Vorwurf beantwortet."
+       },
+       {
+        "statement": "… stellt das Publikum besonders hohe Ansprüche an die Verständlichkeit?",
+        "answer": 2,
+        "explanation": "Kinder „ließen sich mit Fachbegriffen nicht abspeisen und fragten so lange nach, bis die Erklärung wirklich stimme“ – deshalb ist die Vorbereitung so aufwendig."
+       },
+       {
+        "statement": "… übersteigt die Nachfrage das Angebot bei Weitem?",
+        "answer": 3,
+        "explanation": "Nur zwanzig Plätze pro Termin, und wer sich anmeldet, wartet ein halbes Jahr. Die 600 Zuhörer in a zeigen nur, dass viele kommen, nicht, dass Plätze fehlen."
+       },
+       {
+        "statement": "… gilt gerade die Ausführlichkeit als Stärke?",
+        "answer": 1,
+        "explanation": "Der Podcast dauert „selten weniger als eine Stunde“, und „gerade das schätzen die Hörerinnen und Hörer“. Der Science-Slam in a ist mit zehn Minuten das Gegenteil."
+       },
+       {
+        "statement": "… haben diejenigen, die das Angebot gestalten, einen Nutzen für ihr Studium?",
+        "answer": 1,
+        "explanation": "Die Studierenden der Medienwissenschaft können sich „die Mitarbeit als Praxismodul anrechnen lassen“. Abschnitt b ist damit zweimal die Lösung."
+       }
+      ]
+     }
+    },
+    {
+     "id": "s10",
+     "type": "aufgaben",
+     "title": "Zwei Abschnitte, ein Thema",
+     "minutes": 6,
+     "lead": "Die schwierigsten Aussagen sind die, zu denen zwei Abschnitte etwas sagen. Dann entscheidet das genaue Wort in der Aussage. Lies beide Stellen und wähle den Abschnitt, auf den die Aussage wirklich zutrifft.",
+     "items": [
+      {
+       "question": "A: „Die Mieten im Viertel sind in fünf Jahren um ein Drittel gestiegen.“ – B: „Die Mieten im Viertel gelten als hoch, haben sich zuletzt aber kaum verändert.“ – In welchem Abschnitt wird eine Verteuerung beschrieben?",
+       "options": [
+        "Abschnitt A",
+        "Abschnitt B"
+       ],
+       "answer": 0,
+       "explanation": "Verteuerung heißt: Es wird teurer. Das sagt nur A („gestiegen“). In B sind die Mieten hoch, aber stabil."
+      },
+      {
+       "question": "A: „Das Stipendium deckt die Studiengebühren vollständig.“ – B: „Das Stipendium reicht für die Gebühren; für Miete und Bücher müssen die Geförderten selbst aufkommen.“ – In welchem Abschnitt wird deutlich, dass die Förderung nicht alle Kosten abdeckt?",
+       "options": [
+        "Abschnitt A",
+        "Abschnitt B"
+       ],
+       "answer": 1,
+       "explanation": "B nennt Kosten, die das Stipendium nicht trägt: Miete und Bücher. A spricht nur von den Gebühren und sagt nichts über weitere Kosten."
+      },
+      {
+       "question": "A: „Die Stadt hat angekündigt, bis 2030 drei neue Wohnheime zu bauen.“ – B: „Das Wohnheim an der Lindenallee wurde im Oktober bezogen.“ – In welchem Abschnitt ist von einem bereits abgeschlossenen Bauvorhaben die Rede?",
+       "options": [
+        "Abschnitt A",
+        "Abschnitt B"
+       ],
+       "answer": 1,
+       "explanation": "„Wurde bezogen“ bedeutet: Das Haus ist fertig und bewohnt. In A ist der Bau erst angekündigt."
+      },
+      {
+       "question": "A: „Die Studentin findet die Online-Sprechstunde praktisch, vermisst aber das persönliche Gespräch.“ – B: „Der Dozent hält die Online-Sprechstunde für einen vollwertigen Ersatz.“ – In welchem Abschnitt wird die Online-Sprechstunde ohne Einschränkung positiv bewertet?",
+       "options": [
+        "Abschnitt A",
+        "Abschnitt B"
+       ],
+       "answer": 1,
+       "explanation": "„Vollwertiger Ersatz“ ist ein Lob ohne Abstrich. In A schränkt „aber“ das Lob ein."
+      },
+      {
+       "question": "A: „Fachleute rechnen damit, dass die Nachfrage weiter wächst.“ – B: „Die Nachfrage ist im vergangenen Jahr erneut gewachsen.“ – In welchem Abschnitt wird eine Erwartung für die Zukunft geäußert?",
+       "options": [
+        "Abschnitt A",
+        "Abschnitt B"
+       ],
+       "answer": 0,
+       "explanation": "„Rechnen damit, dass … weiter wächst“ blickt in die Zukunft. B berichtet über das vergangene Jahr."
+      }
+     ]
+    },
+    {
+     "id": "s11",
+     "type": "zuordnen",
+     "title": "Signale für die Funktion eines Satzes",
+     "minutes": 4,
+     "lead": "Bestimmte Formulierungen verraten sofort, was im Abschnitt geschieht. Ordne der Formulierung zu, wonach eine Aussage dann fragen könnte.",
+     "pairs": [
+      [
+       "Kritiker halten dem entgegen, dass …",
+       "Ein Gegenargument wird genannt."
+      ],
+      [
+       "Dafür spricht vor allem, dass …",
+       "Eine Begründung wird gegeben."
+      ],
+      [
+       "Anders als erwartet …",
+       "Eine Annahme wird korrigiert."
+      ],
+      [
+       "Ob sich das ändert, ist ungewiss.",
+       "Die weitere Entwicklung bleibt offen."
+      ],
+      [
+       "Dem verdankt die Stadt ihren guten Ruf.",
+       "Eine positive Folge wird genannt."
+      ],
+      [
+       "Hier besteht Nachholbedarf.",
+       "Ein Mangel wird festgestellt."
+      ],
+      [
+       "Künftig soll … genügen.",
+       "Eine Erleichterung wird angekündigt."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "st4",
+   "title": "Fast allein",
+   "goal": "Ich kann fünf Abschnitte ohne Hinweise bearbeiten und mich bei jeder Aussage in höchstens zwei Minuten entscheiden.",
+   "help": "wenig",
+   "steps": [
+    {
+     "id": "s12",
+     "type": "teil",
+     "kind": "lv2",
+     "title": "Fünf Abschnitte, fünf Aussagen",
+     "minutes": 15,
+     "intro": "Jetzt sind es fünf Abschnitte wie in der Prüfung, nur etwas kürzer. Es gibt keine Hinweise mehr. Nimm dir etwa 14 Minuten.",
+     "tip": "Aussagen zuerst, Kernidee notieren, Abschnitte überfliegen, dann gezielt suchen. Ein Abschnitt kann zweimal passen, ein anderer gar nicht. Belege jede Lösung mit einem Satz.",
+     "data": {
+      "title": "Ein Zimmer zum Semesterstart: fünf Antworten auf die Wohnungsnot",
+      "sections": [
+       "Statt Miete zu zahlen, mäht Jonas Petzold den Rasen, kauft ein und erklärt seiner 84-jährigen Vermieterin das Tablet. Das Programm „Wohnen für Hilfe“ bringt Studierende mit älteren Menschen zusammen, die Platz haben, aber Unterstützung brauchen. Als Faustregel gilt: eine Stunde Hilfe im Monat pro Quadratmeter Wohnfläche. Die Vermittlungsstelle prüft vorab in Gesprächen, ob beide Seiten zueinanderpassen. Dennoch endet etwa jedes fünfte Wohnverhältnis vorzeitig, meist weil die Vorstellungen von Ordnung und Ruhe zu weit auseinanderliegen.",
+       "Am Rand des Campus von Oberhagen stehen seit zwei Jahren 120 umgebaute Schiffscontainer. Jeder bietet auf 26 Quadratmetern Bad, Kochnische und Schreibtisch. Aufgestellt war die Anlage in nur vier Monaten – ein gemauertes Wohnheim hätte Jahre gebraucht. Im Sommer allerdings heizen sich die Stahlwände stark auf, und die nachträglich eingebauten Klimageräte treiben die Nebenkosten in die Höhe. Die Stadt hat das Gelände für zehn Jahre zur Verfügung gestellt; was danach mit den Containern geschieht, ist noch nicht entschieden.",
+       "In Freistett haben Studierende die Sache selbst in die Hand genommen und eine Genossenschaft gegründet. Mit Krediten und vielen kleinen Einlagen kauften sie eine ehemalige Druckerei und bauten sie zu einem Haus für 60 Personen um. Über Miete, Hausordnung und neue Mitbewohner entscheidet die Vollversammlung. Das kostet Zeit, denn die Sitzungen dauern oft bis Mitternacht. Dafür liegt die Miete ein Viertel unter dem ortsüblichen Niveau, und niemand muss fürchten, dass das Haus eines Tages verkauft wird.",
+       "Wer in der Stadt nichts findet, weicht ins Umland aus. In Kleinstädten wie Mölzen stehen Wohnungen leer, und die Mieten betragen oft nur die Hälfte. Die Verkehrsforscherin Dr. Edda Lohmar warnt jedoch vor einer Milchmädchenrechnung: Rechne man Fahrkarte und Fahrzeit ein, schrumpfe der Vorteil erheblich. Zudem fahre der letzte Zug häufig schon vor 22 Uhr, sodass Abendveranstaltungen und spontane Treffen ausfielen. Viele Pendler zögen deshalb nach zwei Semestern doch in die Stadt.",
+       "Zu Beginn des Wintersemesters, wenn Tausende gleichzeitig suchen, richtet das Studierendenwerk Lauenfurt Notunterkünfte ein: Betten in einer Turnhalle und verbilligte Zimmer in einer Jugendherberge. Mehr als vier Wochen darf dort niemand wohnen. Gedacht ist das Angebot als Überbrückung, bis ein Zimmer gefunden ist – was den meisten bis Ende Oktober gelingt. Die Studierendenvertretung nennt die Notlösung ein Armutszeugnis und fordert, die dafür aufgewendeten Mittel des Landes lieber in dauerhafte Wohnheimplätze zu stecken."
+      ],
+      "items": [
+       {
+        "statement": "… bestimmen die Bewohner selbst über die Regeln des Zusammenlebens?",
+        "answer": 2,
+        "explanation": "„Über Miete, Hausordnung und neue Mitbewohner entscheidet die Vollversammlung“ – also die Bewohner selbst. In keinem anderen Abschnitt legen die Bewohner die Regeln gemeinsam fest."
+       },
+       {
+        "statement": "… ist die Dauer des Aufenthalts für die einzelnen Bewohner von vornherein eng begrenzt?",
+        "answer": 4,
+        "explanation": "„Mehr als vier Wochen darf dort niemand wohnen.“ Die zehn Jahre in b betreffen das Gelände, nicht den einzelnen Bewohner."
+       },
+       {
+        "statement": "… scheitert das Modell mitunter an unterschiedlichen Lebensgewohnheiten?",
+        "answer": 0,
+        "explanation": "Jedes fünfte Wohnverhältnis endet vorzeitig, „weil die Vorstellungen von Ordnung und Ruhe zu weit auseinanderliegen“."
+       },
+       {
+        "statement": "… erweist sich ein scheinbarer Preisvorteil bei genauerem Hinsehen als deutlich kleiner?",
+        "answer": 3,
+        "explanation": "„Milchmädchenrechnung“ heißt: eine Rechnung, die nicht aufgeht. Mit Fahrkarte und Fahrzeit „schrumpfe der Vorteil erheblich“. In c ist der Preisvorteil dagegen echt."
+       },
+       {
+        "statement": "… wird die Verwendung öffentlicher Gelder kritisiert?",
+        "answer": 4,
+        "explanation": "Die Studierendenvertretung fordert, die „aufgewendeten Mittel des Landes“ lieber anders einzusetzen. Abschnitt e passt damit zweimal; Abschnitt b bleibt ohne Aussage."
+       }
+      ]
+     }
+    },
+    {
+     "id": "s13",
+     "type": "aufgaben",
+     "title": "Schnell entscheiden",
+     "minutes": 5,
+     "lead": "Gib dir für jede Aufgabe höchstens 30 Sekunden. Zwei der drei Textstellen gehören zum Thema, aber nur eine belegt die Aussage.",
+     "items": [
+      {
+       "question": "In welchem Abschnitt wird ein Kompromiss beschrieben?",
+       "options": [
+        "„Die Fachschaft bestand auf ihrer Forderung.“",
+        "„Man einigte sich darauf, die Bibliothek sonntags zumindest halbtags zu öffnen.“",
+        "„Die Verhandlungen wurden ohne Ergebnis abgebrochen.“"
+       ],
+       "answer": 1,
+       "explanation": "„Man einigte sich“ und „zumindest halbtags“: Beide Seiten haben nachgegeben."
+      },
+      {
+       "question": "In welchem Abschnitt spielt der Zufall eine Rolle?",
+       "options": [
+        "„Auf das Thema stieß sie, als sie im Archiv eigentlich etwas ganz anderes suchte.“",
+        "„Das Thema hatte sie seit Jahren geplant.“",
+        "„Das Thema wurde ihr vom Betreuer vorgegeben.“"
+       ],
+       "answer": 0,
+       "explanation": "Sie suchte etwas anderes und fand das Thema nebenbei – das ist Zufall."
+      },
+      {
+       "question": "In welchem Abschnitt wird eine Vorschrift gelockert?",
+       "options": [
+        "„Die Arbeit muss nun zusätzlich digital eingereicht werden.“",
+        "„Die Regeln für die Abgabe bleiben unverändert.“",
+        "„Künftig genügt es, die Arbeit digital einzureichen; ein gedrucktes Exemplar ist nicht mehr nötig.“"
+       ],
+       "answer": 2,
+       "explanation": "„Genügt“ und „nicht mehr nötig“: Es wird weniger verlangt als bisher. „Zusätzlich“ wäre eine Verschärfung."
+      },
+      {
+       "question": "In welchem Abschnitt wird eine Ursache für einen Rückgang genannt?",
+       "options": [
+        "„Die Zahl der Gasthörer ging um 20 Prozent zurück.“",
+        "„Seit die Gebühren eingeführt wurden, melden sich deutlich weniger Gasthörer an.“",
+        "„Gasthörer zahlen 50 Euro pro Semester.“"
+       ],
+       "answer": 1,
+       "explanation": "Nur hier werden Rückgang und Ursache verbunden: „Seit die Gebühren eingeführt wurden …“. Der erste Satz nennt den Rückgang ohne Grund."
+      },
+      {
+       "question": "In welchem Abschnitt bereut jemand eine Entscheidung?",
+       "options": [
+        "„Er überlegt, den Studienort zu wechseln.“",
+        "„Er wechselte den Studienort nach zwei Semestern.“",
+        "„Heute würde er den Studienort nicht noch einmal wechseln.“"
+       ],
+       "answer": 2,
+       "explanation": "„Würde … nicht noch einmal“ zeigt: Er hat gewechselt und hält das im Rückblick für einen Fehler."
+      }
+     ]
+    },
+    {
+     "id": "s14",
+     "type": "info",
+     "title": "Zeit und Reihenfolge",
+     "minutes": 4,
+     "text": "Für Teil 2 solltest du etwa 20 Minuten einplanen: 2 Minuten für die Aussagen, 4 Minuten zum Überfliegen der fünf Abschnitte, gut 2 Minuten pro Aussage für das gezielte Suchen.\n\nBeginne mit den Aussagen, bei denen du nach dem Überfliegen schon einen Verdacht hast. Die schwierigen Aussagen werden leichter, wenn du die Abschnitte durch das Suchen besser kennst.\n\nVorsicht vor einem Denkfehler: „Abschnitt d habe ich noch nicht verwendet, also muss er hier passen.“ Das stimmt nicht – ein Abschnitt kann ganz ohne Aussage bleiben.",
+     "rules": [
+      {
+       "rule": "Keine Aussage ohne Belegstelle.",
+       "example": "Unterstreiche im Text den Satz und schreibe die Nummer der Aussage daneben."
+      },
+      {
+       "rule": "Kommen zwei Abschnitte infrage, lies die Aussage noch einmal Wort für Wort.",
+       "example": "„… wird ein Problem gelöst?“ ist etwas anderes als „… wird ein Problem benannt?“."
+      },
+      {
+       "rule": "Entscheide dich nach zwei Minuten und geh weiter.",
+       "example": "Markiere die Aussage mit einem Fragezeichen und komm am Ende zurück, wenn Zeit bleibt."
+      }
+     ],
+     "items": [
+      {
+       "question": "Nach fünf Aussagen hast du Abschnitt b noch nie gewählt. Was folgt daraus für die sechste Aussage?",
+       "options": [
+        "Die Lösung ist b.",
+        "Nichts – du suchst wie immer die Belegstelle.",
+        "Die Lösung kann nicht b sein."
+       ],
+       "answer": 1,
+       "explanation": "Ein Abschnitt kann leer ausgehen. Nur die Textstelle entscheidet."
+      },
+      {
+       "question": "Du findest zu einer Aussage in zwei Abschnitten eine mögliche Stelle. Was hilft am meisten?",
+       "options": [
+        "die Aussage noch einmal genau lesen und auf Wörter wie „nur“, „bereits“, „künftig“ oder „trotz“ achten",
+        "den längeren Abschnitt wählen",
+        "den Abschnitt wählen, der weiter vorn steht"
+       ],
+       "answer": 0,
+       "explanation": "Die kleinen Wörter der Aussage legen fest, was genau gesucht ist: etwas Abgeschlossenes oder Geplantes, eine Ausnahme oder die Regel."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "st5",
+   "title": "Wie in der Prüfung",
+   "goal": "Ich kann sechs Aussagen in 20 Minuten den fünf Abschnitten eines Prüfungstextes zuordnen.",
+   "help": "keine",
+   "steps": [
+    {
+     "id": "s15",
+     "type": "info",
+     "title": "Vor dem Start",
+     "minutes": 2,
+     "text": "Jetzt arbeitest du unter Prüfungsbedingungen: fünf Abschnitte in Prüfungslänge, sechs Aussagen, 20 Minuten. Es gibt keine Hinweise und keinen Tipp.\n\nArbeite ohne Wörterbuch und ohne Unterbrechung. Alle fünf Abschnitte behandeln dasselbe Thema, und mehrere berühren dieselben Aspekte – genau wie in der Prüfung. Entscheide dich bei jeder Aussage für einen Abschnitt, auch wenn du unsicher bist.\n\nLies nach der Auswertung alle Erklärungen und vergleiche sie mit deinen Belegstellen: Hast du dich auf denselben Satz gestützt?"
+    },
+    {
+     "id": "s16",
+     "type": "teil",
+     "kind": "lv2",
+     "title": "Selektives Lesen in Prüfungslänge",
+     "minutes": 20,
+     "seconds": 1200,
+     "data": {
+      "title": "Mehr als Ankreuzen: fünf Alternativen zur klassischen Klausur",
+      "sections": [
+       "An der Fakultät für Wirtschaftsrecht der Hochschule Brunsbach dürfen Studierende seit drei Jahren Gesetzestexte, Mitschriften und Lehrbücher mit in die Klausur nehmen. Wer glaubt, damit werde die Prüfung leichter, irrt: Gefragt wird nicht mehr nach Definitionen, die sich nachschlagen lassen, sondern nach der Lösung eines Falls, den es so in keinem Buch gibt. Studiendekan Prof. Volkmar Thiessen sieht darin eine Annäherung an den Berufsalltag, in dem schließlich auch niemand ohne Unterlagen arbeite. Die Durchschnittsnoten haben sich seit der Umstellung kaum verändert. Deutlich kleiner geworden ist dagegen die Zahl derer, die in der Woche vor der Klausur ganze Kapitel auswendig lernen und sie zwei Wochen später wieder vergessen haben. Einige Studierende geben allerdings zu, dass sie sich beim ersten Mal auf die erlaubten Hilfsmittel verlassen, zu wenig getan und in der Prüfung viel Zeit mit Blättern verloren hätten.",
+       "Zwanzig Minuten, zwei Prüfende, kein Blatt Papier: Das Institut für Mathematik in Ellerau prüft die Grundvorlesungen wieder mündlich. Dozentin Dr. Katalin Reuß schätzt daran, dass sie nachhaken kann. Ob jemand einen Beweis verstanden oder nur abgeschrieben habe, zeige sich spätestens bei der zweiten Rückfrage. Außerdem erfahren die Studierenden ihre Note sofort und nicht erst nach Wochen. Für das Institut bedeutet das Verfahren jedoch einen enormen Aufwand: Bei 300 Studierenden sind zwei Lehrende drei volle Wochen lang gebunden. Hinzu kommt ein Einwand, den die Fachschaft immer wieder vorbringt. Weil jede Kandidatin und jeder Kandidat andere Fragen erhält, hängt die Note auch vom Glück ab, und wer vor Aufregung kein Wort herausbringt, wird unter Wert beurteilt. Das Institut bietet deshalb vorab Probeprüfungen an, bei denen ältere Studierende die Rolle der Prüfenden übernehmen.",
+       "Im Lehramtsstudium an der Universität Wesermünde gibt es in den Fachdidaktiken keine Abschlussklausur mehr. Stattdessen sammeln die Studierenden über das ganze Semester hinweg eigene Arbeiten in einer Mappe: Unterrichtsentwürfe, Beobachtungsprotokolle und kurze Texte, in denen sie über ihre Fortschritte nachdenken. Zu jeder Abgabe erhalten sie eine kurze schriftliche Rückmeldung, die sie in die nächste Arbeit einfließen lassen sollen. Bewertet wird am Ende die gesamte Mappe. Die Leistung hängt damit nicht mehr von der Tagesform an einem einzigen Vormittag ab, was vor allem jene entlastet, die unter Prüfungsangst leiden. Die Kehrseite: Ruhige Phasen gibt es kaum noch, denn fast jede Woche ist etwas abzugeben. Auch die Lehrenden klagen, weil die Durchsicht von achtzig Mappen ein Vielfaches der Zeit kostet, die eine Klausur beansprucht. Eine erste Befragung ergab dennoch, dass drei Viertel der Studierenden das alte Verfahren nicht zurückhaben möchten.",
+       "Im Studiengang Umwelttechnik in Hohenrade bearbeiten Teams von vier bis fünf Personen ein Semester lang den Auftrag eines Unternehmens oder einer Gemeinde – etwa ein Konzept, wie sich die Abwärme eines Rechenzentrums nutzen lässt. Die Themen schlagen die Auftraggeber vor; die Lehrenden prüfen lediglich, ob sie sich in vierzehn Wochen bewältigen lassen. Am Ende stehen ein Bericht und eine Präsentation vor den Auftraggebern. Die Studierenden loben, dass ihre Arbeit nicht in einer Schublade verschwindet, sondern gelegentlich sogar umgesetzt wird. Schwierig bleibt die Benotung. Erhalten alle dieselbe Note, profitieren auch diejenigen, die sich kaum beteiligt haben. Der Studiengang verlangt deshalb inzwischen, dass jedes Teammitglied schriftlich festhält, was es selbst beigetragen hat, und dass die Gruppe diese Angaben bestätigt. Streit lässt sich damit nicht immer vermeiden; zweimal musste bereits die Schlichtungsstelle der Fakultät eingeschaltet werden.",
+       "Die Philosophische Fakultät in Karstädt verschickt ihre Prüfungsaufgaben per E-Mail: Die Studierenden haben 48 Stunden Zeit, zu Hause einen Essay zu verfassen. Niemand muss anreisen, und wer nachts am besten denkt, schreibt eben nachts. Erlaubt sind sämtliche Bücher und Aufsätze, sofern sie im Text angegeben werden. Zustande kam die Regelung eher unfreiwillig, als ein Wasserschaden die Hörsäle wochenlang unbenutzbar machte; inzwischen ist sie fest in der Prüfungsordnung verankert. Sorgen bereitet der Fakultät die Frage, wer den Text tatsächlich geschrieben hat. Seit Sprachprogramme auf Knopfdruck ganze Aufsätze liefern, lässt sich fremde Hilfe kaum noch nachweisen. Die Lehrenden reagieren darauf mit Aufgaben, die sich eng auf die Diskussionen im Seminar beziehen, und laden einzelne Studierende zu einem kurzen Gespräch über ihren Text ein. Ob das genügt, ist an der Fakultät umstritten."
+      ],
+      "items": [
+       {
+        "statement": "… wünscht sich die Mehrheit der Befragten trotz der Nachteile keine Rückkehr zur früheren Prüfungsform?",
+        "answer": 2,
+        "explanation": "„Eine erste Befragung ergab dennoch, dass drei Viertel der Studierenden das alte Verfahren nicht zurückhaben möchten.“ „Dennoch“ verweist auf die zuvor genannten Nachteile (ständige Abgaben, Aufwand)."
+       },
+       {
+        "statement": "… wurde die Prüfungsform ursprünglich aus einer Notlage heraus eingeführt?",
+        "answer": 4,
+        "explanation": "„Zustande kam die Regelung eher unfreiwillig, als ein Wasserschaden die Hörsäle wochenlang unbenutzbar machte.“ In den anderen Abschnitten war die Umstellung eine bewusste Entscheidung."
+       },
+       {
+        "statement": "… gilt es als ungerecht, dass nicht alle Geprüften dieselben Aufgaben bekommen?",
+        "answer": 1,
+        "explanation": "Der Einwand der Fachschaft: „Weil jede Kandidatin und jeder Kandidat andere Fragen erhält, hängt die Note auch vom Glück ab.“ In d geht es zwar ebenfalls um Gerechtigkeit, dort aber um die gleiche Note für ungleiche Beiträge."
+       },
+       {
+        "statement": "… haben manche die Anforderungen der neuen Prüfungsform anfangs unterschätzt?",
+        "answer": 0,
+        "explanation": "Einige geben zu, „dass sie sich beim ersten Mal auf die erlaubten Hilfsmittel verlassen, zu wenig getan und … viel Zeit mit Blättern verloren hätten“. Der Abschnitt beginnt schon mit der Warnung: „Wer glaubt, damit werde die Prüfung leichter, irrt.“"
+       },
+       {
+        "statement": "… ist unklar, ob die Vorkehrungen gegen Täuschung ausreichen?",
+        "answer": 4,
+        "explanation": "Die Lehrenden reagieren mit seminarnahen Aufgaben und Gesprächen; „ob das genügt, ist an der Fakultät umstritten“. In b wird Abschreiben zwar erwähnt, dort gilt die Rückfrage aber als wirksames Mittel."
+       },
+       {
+        "statement": "… müssen die Studierenden ihren persönlichen Anteil an einer gemeinsamen Leistung nachweisen?",
+        "answer": 3,
+        "explanation": "Jedes Teammitglied muss „schriftlich festhalten, was es selbst beigetragen hat“, und die Gruppe bestätigt die Angaben."
+       }
+      ]
+     }
+    },
+    {
+     "id": "s17",
+     "type": "info",
+     "title": "Auswertung: Wie geht es weiter?",
+     "minutes": 4,
+     "text": "Zähle deine richtigen Zuordnungen und rechne mit 2 Punkten pro Aussage.\n\n10 bis 12 Punkte (5 oder 6 richtig): Du beherrschst diesen Prüfungsteil. Versuche beim nächsten Mal, mit 17 oder 18 Minuten auszukommen – die gewonnene Zeit hilft dir in Teil 3.\n\n8 Punkte (4 richtig): Das reicht zum Bestehen (60 Prozent), lässt aber wenig Spielraum. Sieh dir die falschen Aussagen an: Hast du dich von einem Schlüsselwort leiten lassen, oder hast du zwei Abschnitte mit demselben Aspekt verwechselt?\n\n6 Punkte oder weniger: Wiederhole in Stufe 2 „Dieselbe Idee, andere Worte“ und „Was leistet der Abschnitt?“, in Stufe 3 „Zwei Abschnitte, ein Thema“. Bearbeite danach den Text aus Stufe 4 noch einmal und unterstreiche zu jeder Aussage die Belegstelle.\n\nWar die Zeit zu knapp, dann hast du vermutlich zu gründlich gelesen. Übe mit dem Text aus Stufe 3 noch einmal das Überfliegen: ein Stichwort pro Abschnitt in 30 Sekunden.\n\nDer nächste Schritt sind die Modelltests auf der Seite „Prüfung“. Dort bearbeitest du Teil 2 zusammen mit den anderen Leseteilen und den Sprachbausteinen in 90 Minuten.",
+     "rules": [
+      {
+       "rule": "Fehler durch ein Schlüsselwort?",
+       "example": "Wiederhole „Schlüsselwort-Fallen“ (Stufe 1) und „Synonyme und feste Wendungen“ (Stufe 2)."
+      },
+      {
+       "rule": "Zwei Abschnitte verwechselt?",
+       "example": "Wiederhole „Zwei Abschnitte, ein Thema“ (Stufe 3) und lies die Aussage künftig Wort für Wort."
+      },
+      {
+       "rule": "Zu langsam?",
+       "example": "Wiederhole „Überfliegen und gezielt suchen“ (Stufe 2) und „Schnell entscheiden“ (Stufe 4)."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

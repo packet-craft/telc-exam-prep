@@ -1,0 +1,953 @@
+{
+ "id": "mt-06",
+ "title": "Modelltest 6",
+ "description": "Ein Modelltest auf höchstem Niveau über Wissenschaftstheorie, Gerechtigkeitstheorien, die Replikationskrise, wissenschaftliches Publizieren, Drittmittel, Neuroethik und Epigenetik.",
+ "color": "rose",
+ "difficulty": "extrem",
+ "lv1": {
+  "title": "Wann ist eine Theorie widerlegt?",
+  "text": "Dass sich Wissenschaft von bloßer Spekulation unterscheidet, gilt als ausgemacht; worin dieser Unterschied besteht, ist dagegen alles andere als trivial. Lange meinte man, ihn in der Bestätigung zu finden: Eine Theorie sei umso wissenschaftlicher, je mehr Beobachtungen für sie sprächen. {1} Wer bislang nur weiße Schwäne gesehen hat, mag noch so viele gezählt haben – der Satz, alle Schwäne seien weiß, bleibt ungesichert, und ein einziger schwarzer genügt, um ihn zu Fall zu bringen.\n\nPopper zog aus dieser Asymmetrie eine radikale Konsequenz. Nicht die Bestätigung, sondern die Widerlegbarkeit zeichne wissenschaftliche Aussagen aus: Eine Theorie müsse von sich aus angeben, welche Beobachtungen mit ihr unvereinbar wären. {2} Eine Lehre hingegen, die sich mit jedem nur denkbaren Befund in Einklang bringen lässt, erkläre in Wahrheit nichts, so umfassend sie ihren Anhängern auch erscheinen möge.\n\nSo bestechend dieses Kriterium ist, so wenig entspricht es dem, was in Laboren tatsächlich geschieht. Scheitert eine Vorhersage, so steht keineswegs fest, dass die Theorie daran die Schuld trägt. {3} Ebenso gut könnte ein Messgerät falsch geeicht, eine Probe verunreinigt oder eine stillschweigend vorausgesetzte Hilfshypothese unzutreffend sein. Forschende pflegen deshalb zunächst an solchen Stellschrauben zu drehen, ehe sie ein bewährtes Gedankengebäude preisgeben – und handeln damit durchaus nicht unvernünftig.\n\nAn eben dieser Beobachtung setzte Thomas Kuhn an, der die Geschichte der Naturwissenschaften untersuchte, statt ihr Vorschriften zu machen. In ruhigen Zeiten, so sein Befund, arbeiteten Forschende innerhalb eines Paradigmas, eines Gefüges aus Grundannahmen, Methoden und Musterbeispielen, das festlege, welche Fragen überhaupt als sinnvoll gelten. {4} Erst wenn sich solche Unstimmigkeiten häufen und sich hartnäckig jedem Lösungsversuch widersetzen, gerate ein Fach in die Krise.\n\nWas dann folgt, beschrieb Kuhn als wissenschaftliche Revolution: Ein neues Paradigma verdrängt das alte. {5} Vielmehr verschöben sich mit den Grundbegriffen auch die Maßstäbe, an denen Theorien gemessen werden, sodass die Anhänger beider Lager bisweilen aneinander vorbeiredeten, obwohl sie dieselben Wörter gebrauchten.\n\nKritiker hielten dem entgegen, Kuhn liefere die Wissenschaft damit der Beliebigkeit aus. {6} Dass der Übergang nicht durch Logik allein erzwungen werde, heiße schließlich nicht, dass er grundlos erfolge: Genauigkeit, Einfachheit und Fruchtbarkeit blieben gute Gründe, auch wenn verschiedene Forschende sie unterschiedlich gewichteten. Heute begreifen viele die beiden Ansätze weniger als Gegensätze denn als Antworten auf verschiedene Fragen – der eine sagt, wie Forschung sein soll, der andere, wie sie tatsächlich verläuft.",
+  "options": [
+   "Abweichende Befunde würden in dieser Phase nicht als Widerlegung gewertet, sondern als Rätsel, die es noch zu lösen gelte.",
+   "Aus diesem Grund hielt er die Zahl der bestätigenden Fälle für das verlässlichste Gütezeichen einer wissenschaftlichen Theorie.",
+   "Gegen diese Auffassung wandte Karl Popper ein, dass sich aus noch so vielen Einzelfällen kein allgemeines Gesetz ableiten lasse.",
+   "Er selbst hat diesen Vorwurf zeitlebens als Missverständnis seiner Thesen zurückgewiesen.",
+   "Denn geprüft wird nie ein einzelner Satz für sich, sondern stets ein ganzes Geflecht von Annahmen.",
+   "In solchen Krisen greifen Forschende seiner Darstellung nach bereitwillig auf Poppers Kriterium zurück, um zwischen den Lagern zu entscheiden.",
+   "Je mehr mögliche Ereignisse sie auf diese Weise verbiete, desto gehaltvoller sei sie.",
+   "Dieser Wechsel vollziehe sich jedoch nicht einfach deshalb, weil die neue Sicht nachweislich besser zu den Daten passe."
+  ],
+  "answers": [
+   2,
+   6,
+   4,
+   0,
+   7,
+   3
+  ],
+  "explanations": [
+   "„Diese Auffassung“ greift die zuvor genannte Bestätigungsthese auf; das Schwanenbeispiel danach veranschaulicht Poppers Einwand, und „Popper“ im nächsten Absatz setzt voraus, dass er schon eingeführt ist.",
+   "„Sie“ ist die Theorie, „auf diese Weise“ meint das Angeben unvereinbarer Beobachtungen; das folgende „Eine Lehre hingegen“, die nichts ausschließt, bildet den Gegensatz zur gehaltvollen Theorie.",
+   "„Denn“ begründet, warum nicht feststeht, dass die Theorie schuld ist; „Ebenso gut könnte …“ zählt danach Glieder dieses „Geflechts von Annahmen“ auf.",
+   "„In dieser Phase“ bezieht sich auf die „ruhigen Zeiten“; „solche Unstimmigkeiten“ im Folgesatz verlangt, dass unmittelbar zuvor von abweichenden Befunden die Rede war.",
+   "„Dieser Wechsel“ nimmt die Verdrängung des alten Paradigmas auf; nur nach der Verneinung „nicht einfach deshalb“ ist der Anschluss mit „Vielmehr“ möglich.",
+   "„Diesen Vorwurf“ meint die Beliebigkeit, „er selbst“ ist Kuhn; der folgende Satz im Konjunktiv gibt wieder, womit er den Vorwurf zurückwies."
+  ]
+ },
+ "lv2": {
+  "title": "Was heißt gerecht? Fünf Antworten der politischen Philosophie",
+  "sections": [
+   "Gerecht ist dem Utilitarismus zufolge diejenige Ordnung, die das Wohlergehen aller Betroffenen in der Summe am stärksten mehrt. Der Reiz dieser Lehre liegt in ihrer Nüchternheit: Sie kommt ohne Berufung auf Überlieferung oder angeborene Rechte aus und verlangt lediglich, Vor- und Nachteile unparteiisch gegeneinander aufzurechnen, wobei das Glück eines Tagelöhners nicht weniger zählt als das eines Fabrikanten. Eben diese Aufrechnung ist freilich ihre Achillesferse. Solange die Bilanz insgesamt positiv ausfällt, hätte die Theorie in ihrer ursprünglichen Gestalt nichts dagegen einzuwenden, dass einer Minderheit erhebliche Lasten aufgebürdet werden, wenn nur die Mehrheit entsprechend profitiert. Spätere Vertreter haben die Lehre deshalb dahingehend abgewandelt, dass nicht mehr die einzelne Handlung, sondern allgemeine Regeln an ihren Folgen zu messen seien: Eine Regel, die den Schutz des Einzelnen preisgäbe, untergrübe auf Dauer das Vertrauen aller und damit eben jenes Gemeinwohl, um das es geht. Ob diese Spielart das Problem löst oder lediglich verschiebt, ist bis heute Gegenstand der Auseinandersetzung.",
+   "Als Gegenentwurf zu jeder bloßen Summenbildung versteht sich die Theorie der Gerechtigkeit als Fairness. Ihr Kern ist ein Gedankenexperiment: Man stelle sich vor, die Grundregeln einer Gesellschaft würden von Personen ausgehandelt, die nicht wissen, welchen Platz sie später darin einnehmen – ob sie begabt oder unbegabt, wohlhabend oder mittellos sein werden. Hinter diesem „Schleier des Nichtwissens“, so die Überlegung, würde niemand Grundsätze billigen, die ihn im ungünstigsten Fall ruinierten. Gewählt würden vielmehr gleiche Grundfreiheiten für alle sowie die Maßgabe, dass Unterschiede in Einkommen und Ansehen nur insoweit hinnehmbar seien, als sie auch den am schlechtesten Gestellten zum Vorteil gereichten. Beurteilt wird eine Ordnung demnach an der Lage ihrer schwächsten Mitglieder, nicht am Durchschnitt. Skeptiker bezweifeln indes, dass Menschen in der beschriebenen Lage tatsächlich derart vorsichtig entschieden; manch einer nähme, wie die Entscheidungsforschung nahelegt, für die Aussicht auf großen Gewinn durchaus ein Wagnis in Kauf. Trifft das zu, so gerät die Herleitung ins Wanken, wenngleich die Grundsätze selbst davon unberührt bleiben mögen.",
+   "Einen gänzlich anderen Ausgangspunkt wählt die libertäre Anspruchstheorie. Für sie ist es müßig, eine Gesellschaft daraufhin zu betrachten, wie Einkommen und Vermögen zu einem gegebenen Zeitpunkt gestreut sind; ein solches Standbild verrate nichts über Gerechtigkeit. Entscheidend sei allein, wie die jeweiligen Besitzstände entstanden seien: Wer etwas rechtmäßig erworben oder im freien Tausch erhalten habe, dem stehe es zu, gleichgültig, wie groß das Gefälle zwischen Arm und Reich dadurch werde. Jede staatliche Umverteilung, die über den Schutz von Leben, Eigentum und Verträgen hinausgeht, erscheint aus dieser Warte als Eingriff in die Freiheit, ja als erzwungene Arbeit für fremde Zwecke. Die offene Flanke der Theorie liegt auf der Hand: Kaum ein heutiges Vermögen lässt sich lückenlos auf eine einwandfreie Kette von Erwerb und Übertragung zurückführen, zu oft waren Gewalt, Betrug oder Vorrechte im Spiel. Zwar sieht die Lehre für solche Fälle seit jeher eine Berichtigung vergangenen Unrechts vor; wie diese aussehen soll, haben ihre Verfechter allerdings bis heute offengelassen.",
+   "Der Befähigungsansatz setzt bei einer Beobachtung an, die ebenso schlicht wie folgenreich ist: Menschen können aus denselben Ressourcen höchst Unterschiedliches machen. Wer auf einen Rollstuhl angewiesen ist, wer ein Kind stillt oder in einer abgelegenen Gegend lebt, benötigt mehr oder anderes als ein gesunder Stadtbewohner, um an denselben Punkt zu gelangen. Einkommen oder Grundgüter gleichmäßig zuzuteilen, verfehle daher das eigentliche Ziel; zu fragen sei vielmehr, was eine Person tatsächlich zu tun und zu sein vermag – ob sie sich ausreichend ernähren, lesen lernen, sich ohne Scham in der Öffentlichkeit bewegen und über ihr Leben mitbestimmen kann. Diese Blickverschiebung ist nicht akademisch geblieben: Kennziffern, mit denen der Entwicklungsstand von Ländern einander gegenübergestellt wird, berücksichtigen inzwischen neben der Wirtschaftsleistung auch Bildungsdauer und Lebenserwartung. Strittig ist hingegen, welche Befähigungen als unverzichtbar zu gelten haben. Während die einen einen verbindlichen Katalog fordern, halten andere dies für Bevormundung und wollen die Auswahl der öffentlichen Beratung in der jeweiligen Gesellschaft überlassen.",
+   "Die kommunitaristische Lehre von den Sphären der Gerechtigkeit hält schon die Suche nach der einen Formel für verfehlt. Güter, so ihr Argument, trügen ihre Verteilungsregel gleichsam in sich, weil sie in einer Gemeinschaft Bestimmtes bedeuteten: Ärztliche Hilfe gebühre den Kranken und nicht den Zahlungskräftigen, ein öffentliches Amt den Geeigneten, Zuneigung lasse sich ohnehin nicht zuteilen, und Waren möge man getrost dem Markt überlassen. Anstößig sei folglich nicht, dass manche mehr Geld besitzen als andere, sondern dass Geld Zutritt zu Bereichen verschaffe, in denen es nichts zu suchen habe – wenn sich also Studienplätze, Gerichtsurteile oder politischer Einfluss kaufen ließen. Gerechtigkeit bestünde demnach darin, die Grenzen zwischen den Sphären zu bewachen. Der Preis dieser Sichtweise ist ihre Bindung an das Selbstverständnis der jeweiligen Kultur. Was aber, wenn eine Gemeinschaft Frauen von Ämtern fernhält, weil es ihrer Überlieferung entspricht? Einen Standpunkt, von dem aus sich solche Bräuche als ungerecht verwerfen ließen, vermag die Theorie nur mit Mühe zu benennen."
+  ],
+  "items": [
+   {
+    "statement": "… wird geschildert, wie Anhänger einer Theorie auf einen gewichtigen Einwand mit deren Umbau reagiert haben?",
+    "answer": 0,
+    "explanation": "Abschnitt a: „Spätere Vertreter haben die Lehre deshalb dahingehend abgewandelt“, dass Regeln statt Einzelhandlungen bewertet werden. In c ist die Berichtigung „seit jeher“ vorgesehen und bleibt offen, in b und e bleibt der Einwand unbeantwortet."
+   },
+   {
+    "statement": "… wird eine Position vorgestellt, für die allein die Rechtmäßigkeit der Vorgeschichte zählt und nicht das Ausmaß der Ungleichheit?",
+    "answer": 2,
+    "explanation": "Abschnitt c: „Entscheidend sei allein, wie die jeweiligen Besitzstände entstanden seien“, „gleichgültig, wie groß das Gefälle“ werde. Abschnitt b beurteilt dagegen ausdrücklich das Ergebnis, nämlich die Lage der Schwächsten."
+   },
+   {
+    "statement": "… wird darauf hingewiesen, dass ein Ansatz in international vergleichende Messgrößen eingegangen ist?",
+    "answer": 3,
+    "explanation": "Abschnitt d: Kennziffern zum Entwicklungsstand von Ländern berücksichtigen „inzwischen“ auch Bildungsdauer und Lebenserwartung – eine Folge der „Blickverschiebung“."
+   },
+   {
+    "statement": "… wird ein Zweifel daran erwähnt, dass sich Menschen so verhalten würden, wie es eine tragende Annahme der Theorie unterstellt?",
+    "answer": 1,
+    "explanation": "Abschnitt b: Skeptiker bezweifeln, dass Menschen hinter dem Schleier „tatsächlich derart vorsichtig entschieden“. Die Einwände in a, c und e betreffen Folgen oder Lücken der Theorie, nicht das angenommene Verhalten."
+   },
+   {
+    "statement": "… wird bestritten, dass eine gleiche Ausstattung mit Mitteln schon gleiche Möglichkeiten zur Lebensführung verbürgt?",
+    "answer": 3,
+    "explanation": "Abschnitt d: Aus denselben Ressourcen lasse sich „höchst Unterschiedliches machen“; Einkommen oder Grundgüter gleichmäßig zuzuteilen, „verfehle daher das eigentliche Ziel“. Abschnitt e hält ungleichen Geldbesitz für unanstößig, sagt aber nichts über gleiche Ausstattung."
+   },
+   {
+    "statement": "… wird die Vorstellung verworfen, ein einziger Maßstab könne die Verteilung in sämtlichen Lebensbereichen regeln?",
+    "answer": 4,
+    "explanation": "Abschnitt e: Die Lehre hält „schon die Suche nach der einen Formel für verfehlt“; jedes Gut trage seine eigene Verteilungsregel in sich. In d ist nur die Liste der Befähigungen strittig, nicht der einheitliche Maßstab."
+   }
+  ]
+ },
+ "lv3": {
+  "title": "Wenn sich Befunde nicht wiederholen lassen",
+  "text": "Es gehört zu den Grundversprechen empirischer Wissenschaft, dass ein Befund nicht an der Person hängt, die ihn erhoben hat: Wer dieselbe Untersuchung unter denselben Bedingungen wiederholt, soll zum selben Ergebnis gelangen. Gemessen an diesem Anspruch fiel die Bilanz ernüchternd aus, die ein Zusammenschluss von rund 190 Forschenden um die Sozialpsychologin Henrike Vaupel vor gut einem Jahrzehnt vorlegte. Die Gruppe hatte 84 Experimente, die in drei angesehenen Fachzeitschriften erschienen waren, so originalgetreu wie möglich nachgestellt – vielfach in Absprache mit den ursprünglichen Autorinnen und Autoren. Lediglich in 31 Fällen zeigte sich der einst berichtete Effekt erneut, und selbst dort fiel er im Mittel nur etwa halb so stark aus wie in der Erstveröffentlichung. Dass sich darunter Befunde befanden, die längst Eingang in Einführungsvorlesungen gefunden hatten, verlieh dem Ergebnis zusätzliche Sprengkraft.\n\nSeither ist von einer „Replikationskrise“ die Rede, ein Begriff, der freilich mehr Eindeutigkeit vorspiegelt, als die Sachlage hergibt. Denn dass eine Wiederholung scheitert, beweist für sich genommen noch nicht, dass der ursprüngliche Befund ein Trugbild war. Ebenso denkbar ist, dass die Nachstellung ihrerseits zu wenige Versuchspersonen umfasste, dass sich unscheinbare Einzelheiten des Ablaufs unterschieden oder dass ein Effekt, der an nordamerikanischen Studierenden der Neunzigerjahre gewonnen wurde, eben nur für diese gilt. Vaupel selbst hat stets betont, ihre Zahlen taugten nicht als Maß dafür, wie viel von der Psychologie „stimme“; sie belegten lediglich, dass eine einzelne Veröffentlichung weit weniger Gewissheit verbürge, als Lehrbücher und Wissenschaftsseiten der Zeitungen es gemeinhin unterstellten.\n\nWorin aber liegt die Ursache dafür, dass so viele Ergebnisse auf tönernen Füßen stehen? Betrug im engeren Sinne, das Erfinden von Daten also, spielt nach übereinstimmender Einschätzung eine untergeordnete Rolle, wenngleich einige aufsehenerregende Fälle das öffentliche Bild geprägt haben. Weit folgenreicher ist ein Bündel von Gepflogenheiten, die lange als lässliche Sünden, ja als handwerkliches Geschick galten. Wer etwa nach der Erhebung so lange Teilgruppen bildet, Ausreißer ausschließt oder zwischen mehreren Messgrößen wählt, bis die Schwelle statistischer Signifikanz unterschritten ist, wird beinahe zwangsläufig fündig – nur dass der Fund dann häufig dem Zufall geschuldet ist. Verwandt damit ist die Unsitte, eine Hypothese erst zu formulieren, nachdem die Daten gesichtet sind, und sie anschließend so darzustellen, als habe man sie von Anfang an prüfen wollen. In einer anonymen Befragung des Methodikers Tilman Roggenkamp unter gut 2000 Angehörigen des Fachs räumte mehr als die Hälfte ein, mindestens eine dieser Praktiken schon angewandt zu haben; die meisten hielten ihr Vorgehen dabei für vertretbar.\n\nDass solche Praktiken gedeihen konnten, ist weniger individueller Gewissenlosigkeit anzulasten als einem Anreizsystem, das Überraschendes belohnt und Unscheinbares bestraft. Zeitschriften druckten jahrzehntelang bevorzugt Arbeiten, die einen Effekt nachwiesen; Studien ohne Befund verschwanden in der sprichwörtlichen Schublade, und bloße Wiederholungen galten als einfallslos. Für Nachwuchskräfte, deren befristete Verträge an der Länge der Publikationsliste hängen, war es unter diesen Umständen geradezu vernünftig, kleine Stichproben rasch auszuwerten und nur das Vorzeigbare einzureichen. Der Wissenschaftssoziologe Corvin Adebahr spricht deshalb von einer „Krise mit Ansage“: Schon in den Sechzigerjahren hätten Statistiker vorgerechnet, dass die in der Psychologie üblichen Stichproben zu klein seien, um Effekte der vermuteten Größe verlässlich aufzuspüren – geändert habe sich daraufhin nichts. Wer dem Einzelnen Vorhaltungen mache, so Adebahr, verkenne, dass sich hier Menschen schlicht so verhielten, wie es das System von ihnen verlange.\n\nInzwischen hat das Fach reagiert, und zwar gründlicher als manche Nachbardisziplin. Als wirksamstes Gegenmittel gilt die Präregistrierung: Hypothesen, Stichprobengröße und Auswertungsplan werden vor der Datenerhebung bei einem öffentlichen Register hinterlegt, sodass sich nachträgliche Kurskorrekturen zwar nicht verbieten, wohl aber erkennen lassen. Noch einen Schritt weiter geht das Format des „registrierten Berichts“, bei dem die Zeitschrift über die Annahme entscheidet, ehe ein einziges Ergebnis vorliegt – begutachtet werden Fragestellung und Methode, nicht der Ausgang. Ein Experiment, das keinen Effekt findet, wird unter diesen Voraussetzungen ebenso gedruckt wie eines, das die Erwartung bestätigt. Eine Auswertung von Roggenkamps Arbeitsgruppe legt nahe, dass dies Wirkung zeigt: Während in herkömmlichen Artikeln des Fachs rund neun von zehn Hypothesen als bestätigt ausgewiesen werden, war es unter 160 registrierten Berichten nicht einmal die Hälfte. Ob daraus bereits folgt, dass deren Befunde sich häufiger wiederholen lassen, ist allerdings noch nicht untersucht; fürs Erste steht lediglich fest, dass dort ehrlicher über Fehlschläge berichtet wird. Flankiert werden diese Neuerungen von Zeitschriften, die ihre Autorinnen und Autoren zur Offenlegung der Rohdaten verpflichten, sowie von Verbünden, in denen viele Labore dieselbe Studie gleichzeitig durchführen, um auf Stichproben zu kommen, die ein einzelnes Institut nie erreichte.\n\nUnumstritten sind die Reformen nicht. Die Entwicklungspsychologin Marlies Oberdieck, die Langzeitstudien mit Familien leitet, hält die neuen Standards für allzu sehr auf Laborexperimente zugeschnitten: Wer Kinder über fünfzehn Jahre begleite, könne weder seine Stichprobe nach Belieben vergrößern noch jede Auswertung vorab festlegen, zumal sich manche Fragen erst im Verlauf ergäben. Sie befürchtet, dass Förderer und Berufungskommissionen die Präregistrierung künftig schematisch als Gütesiegel behandeln und erkundende Forschung, aus der neue Hypothesen überhaupt erst hervorgehen, an den Rand gedrängt wird. Andere verweisen auf eine Schieflage ganz eigener Art: Groß angelegte Wiederholungsprojekte mit Dutzenden beteiligter Labore binden Mittel und Arbeitszeit, bringen aber den vielen Mitwirkenden, die in der Autorenliste an hinterer Stelle stehen, für ihre Laufbahn wenig ein.\n\nHinzu kommt ein Klima, das nicht jeder als förderlich empfindet. Wer erlebt, dass das eigene, vielzitierte Experiment öffentlich als nicht replizierbar gebrandmarkt wird, fühlt sich leicht an den Pranger gestellt; umgekehrt beklagen die Replizierenden, etablierte Kolleginnen und Kollegen wehrten berechtigte Zweifel reflexhaft mit dem Hinweis auf „verborgene Moderatoren“ ab, also auf nicht näher bestimmte Umstände, unter denen der Effekt angeblich doch auftrete. Ein solches Argument ist nicht von vornherein unredlich – Menschen sind keine Moleküle, und Zeitgeist wie Kultur können Verhalten tatsächlich verändern –, läuft aber Gefahr, eine Hypothese gegen jede Prüfung zu immunisieren. Dass manche Auseinandersetzung weniger in Fachzeitschriften als in sozialen Netzwerken ausgetragen wird, wo Zuspitzung mehr Aufmerksamkeit findet als Abwägung, hat den Ton nicht eben gemildert.\n\nBemerkenswert ist schließlich, dass die Psychologie mit ihrem Problem keineswegs allein steht. Ähnliche Befunde liegen aus der Krebsforschung, der Ökonomie und den Neurowissenschaften vor; dass gerade die Psychologie zum Sinnbild der Krise wurde, dürfte nicht etwa an einer besonderen Anfälligkeit liegen, sondern daran, dass sie als Erste systematisch nachgesehen hat. Man mag darin, wie Adebahr, eher ein Zeichen von Stärke als von Schwäche erblicken: Eine Disziplin, die ihre eigenen Lehrbuchweisheiten auf den Prüfstand stellt und dabei Verluste in Kauf nimmt, tut genau das, was man von Wissenschaft erwarten darf. Verfrüht wäre es indes, die Krise für überwunden zu erklären. Solange Berufungen und Fördergelder vorrangig nach der Zahl der Veröffentlichungen vergeben werden, bleibt der Anreiz bestehen, Ergebnisse zu schönen – und jede Reform der Methoden ein Kurieren an Symptomen.",
+  "items": [
+   {
+    "statement": "Auch in den erfolgreich wiederholten Experimenten war der Effekt durchschnittlich schwächer als ursprünglich berichtet.",
+    "answer": "r",
+    "explanation": "Der Text sagt, „selbst dort“, also in den 31 gelungenen Fällen, sei der Effekt „im Mittel nur etwa halb so stark“ ausgefallen wie in der Erstveröffentlichung."
+   },
+   {
+    "statement": "Nach Vaupels eigener Einschätzung lässt sich aus ihrer Erfolgsquote ablesen, welcher Anteil psychologischer Befunde zutrifft.",
+    "answer": "f",
+    "explanation": "Vaupel hat „stets betont“, ihre Zahlen taugten gerade nicht als Maß dafür, wie viel von der Psychologie „stimme“; sie zeigten nur die geringe Gewissheit einer Einzelveröffentlichung."
+   },
+   {
+    "statement": "In Roggenkamps Befragung räumten jüngere Forschende fragwürdige Praktiken häufiger ein als ältere.",
+    "answer": "n",
+    "explanation": "Genannt wird nur, dass insgesamt mehr als die Hälfte der gut 2000 Befragten solche Praktiken einräumte; eine Aufschlüsselung nach Alter gibt der Text nicht."
+   },
+   {
+    "statement": "Adebahr zufolge war das Problem zu kleiner Stichproben bekannt, lange bevor von einer Krise gesprochen wurde.",
+    "answer": "r",
+    "explanation": "„Krise mit Ansage“: Schon in den Sechzigerjahren hätten Statistiker vorgerechnet, dass die üblichen Stichproben zu klein seien – ohne dass sich etwas geändert habe."
+   },
+   {
+    "statement": "Der Anteil befristeter Verträge beim wissenschaftlichen Nachwuchs ist in den vergangenen Jahrzehnten gestiegen.",
+    "answer": "n",
+    "explanation": "Der Text erwähnt befristete Verträge, die an der Publikationsliste hängen, sagt aber nichts darüber, ob ihr Anteil zu- oder abgenommen hat."
+   },
+   {
+    "statement": "Wer eine Studie präregistriert hat, kann von seinem Auswertungsplan nachträglich nicht mehr abweichen.",
+    "answer": "f",
+    "explanation": "Nachträgliche Kurskorrekturen lassen sich durch die Präregistrierung „zwar nicht verbieten, wohl aber erkennen“ – Abweichen bleibt also möglich, wird nur sichtbar."
+   },
+   {
+    "statement": "Roggenkamps Auswertung belegt, dass die Ergebnisse registrierter Berichte häufiger replizierbar sind als die herkömmlicher Artikel.",
+    "answer": "f",
+    "explanation": "Die Auswertung zeigt nur, dass seltener Bestätigungen gemeldet werden; ob sich die Befunde häufiger wiederholen lassen, ist laut Text „noch nicht untersucht“ – von einem Beleg kann keine Rede sein."
+   },
+   {
+    "statement": "Oberdieck sieht die Gefahr, dass hypothesenbildende Forschung durch den schematischen Umgang mit den neuen Standards benachteiligt wird.",
+    "answer": "r",
+    "explanation": "Sie befürchtet, dass Präregistrierung „schematisch als Gütesiegel“ behandelt und „erkundende Forschung, aus der neue Hypothesen überhaupt erst hervorgehen, an den Rand gedrängt wird“."
+   },
+   {
+    "statement": "Oberdieck hat bei ihren eigenen Langzeitstudien bislang auf eine Präregistrierung verzichtet.",
+    "answer": "n",
+    "explanation": "Der Text gibt nur ihre Kritik wieder, man könne bei Langzeitstudien nicht „jede Auswertung vorab festlegen“; wie sie selbst verfährt, erfährt man nicht."
+   },
+   {
+    "statement": "Den Verweis auf unbekannte Einflussgrößen wertet der Text nicht grundsätzlich als unlauter.",
+    "answer": "r",
+    "explanation": "Das Argument der „verborgenen Moderatoren“ sei „nicht von vornherein unredlich“, es berge lediglich die Gefahr, eine Hypothese gegen Prüfung zu immunisieren."
+   },
+   {
+    "statement": "Der Text erklärt die Rolle der Psychologie als Sinnbild der Krise damit, dass ihre Befunde anfälliger seien als die anderer Fächer.",
+    "answer": "f",
+    "explanation": "Es liege „nicht etwa an einer besonderen Anfälligkeit“, sondern daran, dass die Psychologie „als Erste systematisch nachgesehen hat“."
+   }
+  ],
+  "gist": {
+   "options": [
+    "Präregistrierung – das Ende geschönter Ergebnisse in der Psychologie",
+    "Selbstprüfung mit offenem Ausgang: Die Psychologie und ihre nicht wiederholbaren Befunde",
+    "Eine Wissenschaft am Ende: Warum psychologischen Studien nicht mehr zu trauen ist"
+   ],
+   "answer": 1,
+   "explanation": "Der Text behandelt Ausmaß, Ursachen, Reformen und deren Grenzen und wertet die Selbstprüfung als Stärke, ohne die Krise für überwunden zu erklären. Die erste Überschrift greift nur ein Reformmittel heraus und verspricht zu viel, die dritte verkehrt die Haltung des Textes ins Gegenteil."
+  }
+ },
+ "sb": {
+  "title": "Wem gehört ein Fachaufsatz?",
+  "text": "Wer einen Fachaufsatz veröffentlicht, tritt dem Verlag in aller Regel weitreichende Nutzungsrechte ab – ein Vorgang, {1} Tragweite vielen Forschenden erst bewusst wird, wenn sie den eigenen Text auf ihrer Website einstellen wollen. Zwar bleibt die Urheberschaft als solche unveräußerlich, doch {2} die Verwertung verfügt fortan der Verlag. {3} stetig steigender Abonnementpreise sehen sich Bibliotheken seit Jahren außerstande, sämtliche einschlägigen Zeitschriften zu {4}. Die öffentliche Hand, so der oft erhobene Vorwurf, zahle gleich dreifach: Sie finanziere die Forschung, stelle unentgeltlich die Gutachter und {5} die Ergebnisse anschließend teuer zurückkaufen.\n\nAls Ausweg gilt der freie Zugang, bei dem Artikel für {6} unentgeltlich abrufbar sind. Der Gesetzgeber hat dem {7} getragen, indem er den Verfasserinnen und Verfassern überwiegend öffentlich geförderter Beiträge ein Zweitveröffentlichungsrecht einräumte: {8} anderslautender Vertragsklauseln dürfen sie die angenommene Manuskriptfassung nach Ablauf von zwölf Monaten öffentlich zugänglich machen. {9} diese Regelung auch für die gewöhnliche, aus Grundmitteln bestrittene Hochschulforschung gilt, ist unter Juristen allerdings umstritten.\n\nHinzu kommt, dass der freie Zugang keineswegs kostenlos {10} ist. Viele Verlage sind dazu {11}, statt der Leser die Verfasser zur Kasse zu bitten; Gebühren von mehreren tausend Euro je Artikel sind keine Seltenheit. Forschende ohne {12} Mittel, etwa an kleineren Hochschulen oder in ärmeren Ländern, laufen Gefahr, ins Hintertreffen zu {13}. Kritiker geben deshalb {14}, das neue Modell verlagere die Ungleichheit lediglich vom Lesen auf das Schreiben.\n\nBedenklicher noch ist das Aufkommen {15} Raubverlage, die gegen Bezahlung nahezu alles drucken, {16} eine ernstzunehmende Begutachtung stattfände. Ihre nur {17} wissenschaftlichen Zeitschriften sind für Unerfahrene kaum von etablierten Organen zu {18}, zumal sie deren Namen und Aufmachung oft täuschend nachahmen. Wer dort publiziert, setzt seinen Ruf {19} Spiel und entwertet im ungünstigsten Fall jahrelange Arbeit.\n\nHochschulen sind daher gut beraten, ihren Nachwuchs frühzeitig {20} aufzuklären, welche Rechte er mit seiner Unterschrift abtritt – und {21}. Denn ein einmal geschlossener Verlagsvertrag lässt sich im Nachhinein kaum {22} machen, und was auf den ersten Blick wie eine bloße Formalie aussieht, entscheidet mitunter darüber, ob die eigene Forschung überhaupt gelesen werden kann.",
+  "gaps": [
+   {
+    "options": [
+     "deren",
+     "dessen",
+     "wessen",
+     "dem"
+    ],
+    "answer": 1,
+    "explanation": "Relativpronomen im Genitiv, bezogen auf das Maskulinum „ein Vorgang“: „dessen Tragweite“. „Deren“ würde ein feminines oder pluralisches Bezugswort verlangen."
+   },
+   {
+    "options": [
+     "über",
+     "mit",
+     "an",
+     "für"
+    ],
+    "answer": 0,
+    "explanation": "Das Verb „verfügen“ verlangt die Präposition „über“ mit Akkusativ: über die Verwertung verfügen."
+   },
+   {
+    "options": [
+     "Entgegen",
+     "Gegenüber",
+     "Zufolge",
+     "Angesichts"
+    ],
+    "answer": 3,
+    "explanation": "„Steigender Abonnementpreise“ ist Genitiv Plural; nur „angesichts“ regiert den Genitiv. „Entgegen“, „gegenüber“ und „zufolge“ stehen mit dem Dativ (steigenden Preisen)."
+   },
+   {
+    "options": [
+     "erziehen",
+     "entziehen",
+     "beziehen",
+     "verziehen"
+    ],
+    "answer": 2,
+    "explanation": "Feste Verbindung: eine Zeitschrift beziehen (= im Abonnement erhalten). Die anderen Präfixverben ergeben hier keinen Sinn."
+   },
+   {
+    "options": [
+     "musste",
+     "müsse",
+     "müsste",
+     "muss"
+    ],
+    "answer": 1,
+    "explanation": "Der Vorwurf wird in indirekter Rede wiedergegeben; wie „zahle“, „finanziere“ und „stelle“ steht das Verb im Konjunktiv I: „müsse“. „Müsste“ (Konjunktiv II) bräche diese Reihe und stünde in der indirekten Rede nur, wenn der Konjunktiv I nicht vom Indikativ zu unterscheiden wäre; „muss“ und „musste“ sind Indikativ."
+   },
+   {
+    "options": [
+     "jeglichen",
+     "jedermanns",
+     "allesamt",
+     "jedermann"
+    ],
+    "answer": 3,
+    "explanation": "„Für“ verlangt den Akkusativ; das Indefinitpronomen lautet dort unverändert „jedermann“. „Jedermanns“ ist Genitiv, „jeglichen“ bräuchte ein Substantiv."
+   },
+   {
+    "options": [
+     "Rechnung",
+     "Rücksicht",
+     "Sorge",
+     "Beachtung"
+    ],
+    "answer": 0,
+    "explanation": "Funktionsverbgefüge „einer Sache (Dativ) Rechnung tragen“ = sie berücksichtigen. „Sorge tragen“ steht mit „für“, „Rücksicht“ verbindet sich mit „nehmen“."
+   },
+   {
+    "options": [
+     "Trotzdem",
+     "Entgegen",
+     "Ungeachtet",
+     "Obgleich"
+    ],
+    "answer": 2,
+    "explanation": "„Anderslautender Vertragsklauseln“ ist Genitiv Plural, also „ungeachtet“. „Entgegen“ verlangt den Dativ (anderslautenden Klauseln); „trotzdem“ und „obgleich“ sind keine Präpositionen."
+   },
+   {
+    "options": [
+     "Sofern",
+     "Inwieweit",
+     "Insofern",
+     "Soweit"
+    ],
+    "answer": 1,
+    "explanation": "Der Nebensatz ist Subjekt zu „ist umstritten“ und damit ein indirekter Fragesatz: „Inwieweit … gilt, ist umstritten“. „Sofern“ und „soweit“ leiten Bedingungssätze ein."
+   },
+   {
+    "options": [
+     "zu haben",
+     "gehabt",
+     "zu sein",
+     "haben"
+    ],
+    "answer": 0,
+    "explanation": "Passiversatz „sein + zu + Infinitiv“: Etwas ist kostenlos zu haben (= kann kostenlos bekommen werden)."
+   },
+   {
+    "options": [
+     "umgegangen",
+     "vorgegangen",
+     "eingegangen",
+     "übergegangen"
+    ],
+    "answer": 3,
+    "explanation": "„Dazu übergehen, etwas zu tun“ = eine neue Praxis beginnen. „Vorgehen“ und „umgehen“ lassen sich nicht mit „dazu“ + Infinitivsatz verbinden; „darauf eingehen“ hätte eine andere Präposition."
+   },
+   {
+    "options": [
+     "entsprechenden",
+     "entsprechender",
+     "entsprechende",
+     "entsprechendes"
+    ],
+    "answer": 2,
+    "explanation": "„Ohne“ regiert den Akkusativ; ohne Artikel trägt das Adjektiv im Akkusativ Plural die Endung -e: ohne entsprechende Mittel."
+   },
+   {
+    "options": [
+     "treten",
+     "geraten",
+     "stoßen",
+     "verfallen"
+    ],
+    "answer": 1,
+    "explanation": "Feste Wendung „ins Hintertreffen geraten“ = in Rückstand kommen. Mit den übrigen Verben ist die Wendung nicht gebräuchlich."
+   },
+   {
+    "options": [
+     "in Betracht",
+     "zur Kenntnis",
+     "zu bedenken",
+     "in Erwägung"
+    ],
+    "answer": 2,
+    "explanation": "„Zu bedenken geben“ = einen Einwand vorbringen. „In Betracht“ und „in Erwägung“ verbinden sich mit „ziehen“, „zur Kenntnis“ mit „nehmen“ oder „bringen“."
+   },
+   {
+    "options": [
+     "sogenannten",
+     "sogenannte",
+     "sogenannt",
+     "sogenannter"
+    ],
+    "answer": 3,
+    "explanation": "„Das Aufkommen“ verlangt ein Genitivattribut; ohne Artikel hat das Adjektiv im Genitiv Plural die Endung -er: sogenannter Raubverlage."
+   },
+   {
+    "options": [
+     "ohne dass",
+     "sodass",
+     "indem",
+     "zumal"
+    ],
+    "answer": 0,
+    "explanation": "Gemeint ist ein fehlender Begleitumstand: Gedruckt wird, ohne dass begutachtet würde – daher auch der Konjunktiv II „stattfände“. „Sodass“ und „zumal“ würden behaupten, die Begutachtung finde statt."
+   },
+   {
+    "options": [
+     "anscheinend",
+     "offenbar",
+     "scheinbar",
+     "augenfällig"
+    ],
+    "answer": 2,
+    "explanation": "„Scheinbar“ heißt: nur dem Anschein nach, in Wirklichkeit nicht – passend zu „nur“. „Anscheinend“ und „offenbar“ drücken eine Vermutung aus, dass es tatsächlich so ist."
+   },
+   {
+    "options": [
+     "unterschieden",
+     "unterscheiden",
+     "verschieden",
+     "abzuweichen"
+    ],
+    "answer": 1,
+    "explanation": "„Sein + zu + Infinitiv“: sind kaum von … zu unterscheiden. „Unterschieden“ ist das Partizip, „verschieden“ ein Adjektiv; „abzuweichen“ enthält bereits ein „zu“."
+   },
+   {
+    "options": [
+     "ins",
+     "zum",
+     "aufs",
+     "im"
+    ],
+    "answer": 2,
+    "explanation": "Feste Wendung „etwas aufs Spiel setzen“ = etwas riskieren. „Ins Spiel bringen“ und „im Spiel sein“ bedeuten etwas anderes und passen nicht zu „setzen“."
+   },
+   {
+    "options": [
+     "davon",
+     "darauf",
+     "dafür",
+     "darüber"
+    ],
+    "answer": 3,
+    "explanation": "„Jemanden über etwas aufklären“; vor dem folgenden Nebensatz steht das Pronominaladverb „darüber“."
+   },
+   {
+    "options": [
+     "wem",
+     "wessen",
+     "wen",
+     "woran"
+    ],
+    "answer": 0,
+    "explanation": "„Jemandem etwas abtreten“ – die Person steht im Dativ (vgl. „tritt dem Verlag … ab“ im ersten Satz), also „und wem“."
+   },
+   {
+    "options": [
+     "rückständig",
+     "rückläufig",
+     "rückwärtig",
+     "rückgängig"
+    ],
+    "answer": 3,
+    "explanation": "„Etwas rückgängig machen“ = aufheben, widerrufen. „Rückläufig“ heißt abnehmend, „rückständig“ veraltet, „rückwärtig“ hinten gelegen."
+   }
+  ]
+ },
+ "hv1": {
+  "topic": "Drittmittel und Wissenschaftsfreiheit: Macht fremdes Geld die Forschung abhängig?",
+  "speakers": [
+   {
+    "name": "Jonas Ehlert",
+    "voice": "m",
+    "text": "Also, ich promoviere in der Chemie, und meine Stelle zahlt ein Hersteller von Spezialkunststoffen. Ohne den gäbe es weder mich noch das Gerät, an dem ich messe, das muss man erst mal so nüchtern sagen. Bin ich deshalb gekauft? Na ja. Ich finde, die Frage ist falsch gestellt. Ob das Geld vom Staat kommt oder von einer Firma, sagt für sich genommen wenig. Worauf ich geachtet habe, bevor ich unterschrieben habe, war ein einziger Absatz im Vertrag: Darf die Firma verhindern, dass ich etwas publiziere, oder darf sie es nur ein paar Wochen vorher lesen? Bei uns ist es das Zweite. Wäre es das Erste gewesen, hätte ich, ehrlich gesagt, abgelehnt, so verlockend die Ausstattung auch ist."
+   },
+   {
+    "name": "Margarete Thönnes",
+    "voice": "f",
+    "text": "Ich bin Professorin für Literaturwissenschaft, und wenn Sie mich nach Abhängigkeit fragen, dann denke ich gar nicht zuerst an Konzerne. Bei uns klopft kein Konzern an. Mein Problem ist ein anderes. Ich habe im letzten Jahr drei Anträge geschrieben, jeder um die vierzig Seiten, mit Arbeitsplan, Finanzplan, Vorarbeiten. Einer ging durch. Das heißt, Monate meiner Zeit stecken in Papier, das niemand je wieder liest. Man sagt uns, das sei Wettbewerb und belebe das Geschäft. Mag sein. Aber das Buch, das ich seit Jahren schreiben will, liegt halb fertig in der Schublade, und meine Doktorandinnen sehen mich seltener, als mir lieb ist. Wenn ich ehrlich rechne, verwalte ich inzwischen mehr Forschung, als ich betreibe."
+   },
+   {
+    "name": "Deniz Karaca",
+    "voice": "m",
+    "text": "Ich studiere Politikwissenschaft und sitze im Studierendenparlament. Wir wollten im vergangenen Semester wissen, was eigentlich in dem Kooperationsvertrag steht, den unsere Uni mit einem Versicherungskonzern für ein neues Institut geschlossen hat. Antwort der Verwaltung: Geschäftsgeheimnis. Und da hört für mich der Spaß auf. Ich unterstelle ja gar nichts, vielleicht ist das alles vollkommen harmlos. Nur kann das eben niemand beurteilen, weder wir noch die Öffentlichkeit, die diese Hochschule zum größten Teil bezahlt. Gegen das Geld an sich habe ich nichts, das Institut macht, soweit ich sehe, ordentliche Arbeit. Aber eine staatliche Einrichtung, die Abmachungen in den Tresor legt, darf sich nicht wundern, wenn man ihr irgendwann nicht mehr glaubt."
+   },
+   {
+    "name": "Friederike Lohse",
+    "voice": "f",
+    "text": "Ich arbeite seit fünfzehn Jahren in der Forschungsverwaltung einer mittelgroßen Universität und sehe die Zahlen jeden Tag. Als ich anfing, kam bei uns ungefähr jeder fünfte Euro für Forschung von außen, heute ist es fast jeder zweite. Nun kann man sich über Geldgeber empören, über Anträge, über Verträge. Das greift mir aber alles zu kurz. Die Lehrstühle laufen doch nicht aus Begeisterung jedem Programm hinterher, sondern weil das, was das Land fest zuweist, kaum noch für Personal und Heizung reicht, von Geräten ganz zu schweigen. Wer auf festen Beinen steht, kann zu einem Angebot auch mal Nein sagen. Wer das nicht kann, ist erpressbar, und zwar ganz gleich, ob der Geldgeber privat ist oder öffentlich."
+   },
+   {
+    "name": "Henning Brodersen",
+    "voice": "m",
+    "text": "Ich leite die Entwicklung bei einem Maschinenbauer, gut vierhundert Beschäftigte, und wir vergeben regelmäßig Aufträge an zwei technische Hochschulen. Was ich in solchen Debatten höre, amüsiert mich manchmal. Als würden wir Professoren dafür bezahlen, dass sie uns nach dem Mund reden. Wozu denn? Wenn ich wissen will, ob eine neue Legierung nach zehntausend Lastwechseln reißt, dann brauche ich die Wahrheit, und zwar bevor wir die Anlage beim Kunden aufstellen. Ein Gutachten, das mir schmeichelt, kostet mich am Ende Millionen. Natürlich lesen wir Veröffentlichungen vorab, schon wegen der Patente, das ist üblich. Aber ein Ergebnis bestellen? Dafür ist mir mein Geld zu schade. Dann könnte ich mir die Hochschule gleich sparen."
+   },
+   {
+    "name": "Aylin Sezgin",
+    "voice": "f",
+    "text": "Ich forsche in der Pharmakologie, zwei meiner Projekte waren von Unternehmen finanziert. Und nein, mir hat nie jemand etwas verboten, die Verträge waren sauber, veröffentlichen durfte ich alles. Trotzdem würde ich nicht sagen, es sei nichts passiert. Es passiert leiser. Man sitzt am nächsten Antrag und überlegt, welche Frage wohl gut ankommt. Man formuliert einen unbequemen Befund eine Spur vorsichtiger, weil man die Leute inzwischen kennt und schätzt. Die Nebenwirkung, die man auch untersuchen könnte, stellt man zurück, erst mal, später vielleicht. Niemand verlangt das. Man tut es von sich aus, und man merkt es kaum. Deswegen helfen Vertragsklauseln und Offenlegung auch nur begrenzt, so richtig ich beides finde. Die Schere sitzt im eigenen Kopf."
+   },
+   {
+    "name": "Ruprecht Vosskuhl",
+    "voice": "m",
+    "text": "Ich bin Physiker und habe in dreißig Jahren sicher fünfzig Anträge geschrieben, die meisten an öffentliche Förderer. Ja, das kostet Zeit, da hat jede Kollegin recht, die klagt. Aber ich habe auch die Zeit davor erlebt, als ein Lehrstuhl sein Geld einfach bekam, Jahr für Jahr, gleichgültig, was dabei herauskam. Glauben Sie mir, das hat nicht jedem gutgetan. Ein Antrag zwingt mich, meine Idee so aufzuschreiben, dass fünf fremde Fachleute sie zerpflücken können. Die schwachen Stellen finde ich oft schon beim Schreiben. Und wenn ein Vorhaben abgelehnt wird, dann meistens nicht aus Willkür, sondern weil ein anderes überzeugender war. Dass dabei gelegentlich das Falsche gewinnt, bestreite ich nicht. Im Großen und Ganzen aber siebt das Verfahren ziemlich zuverlässig."
+   },
+   {
+    "name": "Carla Niemöller",
+    "voice": "f",
+    "text": "Ich studiere Philosophie und im Nebenfach Altorientalistik, also etwas, bei dem Verwandte gern fragen, was man damit später macht. Unser Institut hat noch eine einzige Professur. Die zweite wurde gestrichen, offiziell wegen der Auslastung, aber es hieß auch ziemlich offen, das Fach werbe zu wenig ein. Nur, bei wem denn? Die großen Programme heißen Künstliche Intelligenz, Energie, Gesundheit. Für Keilschrifttafeln gibt es keine Ausschreibung. Ich will das gar nicht gegeneinander ausspielen, das sind wichtige Themen. Aber wenn eine Hochschule ihre Fächer danach sortiert, wie viel Geld sie von außen hereinholen, dann bleibt irgendwann nur übrig, was sich gerade rechnet oder gerade in Mode ist. Und was einmal abgewickelt ist, kommt erfahrungsgemäß nicht wieder."
+   }
+  ],
+  "statements": [
+   "Der Wettbewerb um Fördergelder trägt alles in allem dazu bei, dass sich die besseren Vorhaben durchsetzen.",
+   "Privat finanzierte Forschung sollte an staatlichen Hochschulen grundsätzlich untersagt werden.",
+   "Die Gefahr liegt weniger in offenen Eingriffen der Geldgeber als in vorauseilender Anpassung der Forschenden.",
+   "Maßgeblich ist nicht die Herkunft des Geldes, sondern wer über die Veröffentlichung der Ergebnisse bestimmt.",
+   "Das Einwerben von Geldern verschlingt Zeit, die für die eigentliche wissenschaftliche Arbeit fehlt.",
+   "Drittmittelprojekte verbessern in erster Linie die Berufsaussichten der daran beteiligten Studierenden.",
+   "Die Wurzel der Abhängigkeit ist die unzureichende feste Ausstattung der Hochschulen.",
+   "Gebiete ohne absehbaren Nutzen drohen bei dieser Art der Finanzierung zu verschwinden.",
+   "Vereinbarungen zwischen Hochschulen und Geldgebern müssen für die Allgemeinheit einsehbar sein.",
+   "Auftraggeber aus der Wirtschaft haben an gefälligen Resultaten kein Interesse, weil diese ihnen schaden würden."
+  ],
+  "answers": [
+   3,
+   4,
+   8,
+   6,
+   9,
+   2,
+   0,
+   7
+  ],
+  "explanations": [
+   "Jonas Ehlert hält die Frage nach der Geldquelle für „falsch gestellt“ und achtete auf „einen einzigen Absatz“: ob die Firma eine Publikation verhindern darf. Offenlegung der Verträge (Karaca) fordert er nicht.",
+   "Margarete Thönnes rechnet vor, dass Monate ihrer Zeit in Anträgen stecken und ihr Buch liegen bleibt: Sie „verwalte“ mehr Forschung, als sie betreibe. Den Wettbewerb erwähnt sie nur skeptisch („Mag sein“).",
+   "Deniz Karaca kritisiert, dass der Kooperationsvertrag als „Geschäftsgeheimnis“ unter Verschluss bleibt; gegen das Geld selbst hat er nichts. Sein Punkt ist die fehlende Einsicht für die Öffentlichkeit.",
+   "Friederike Lohse findet die Empörung über Geldgeber und Anträge „zu kurz“ gegriffen: Erpressbar werde, wer mit der festen Landeszuweisung nicht auskomme – gleich, ob der Geldgeber privat oder öffentlich ist.",
+   "Henning Brodersen braucht „die Wahrheit“; ein schmeichelndes Gutachten koste ihn „am Ende Millionen“. Dass er Veröffentlichungen vorab liest, erwähnt er nur nebenbei.",
+   "Aylin Sezgin betont, niemand habe ihr etwas verboten; die Anpassung geschehe „von sich aus“ – „die Schere sitzt im eigenen Kopf“. Klauseln und Offenlegung hält sie deshalb für nur begrenzt wirksam.",
+   "Ruprecht Vosskuhl räumt den Zeitaufwand ein, hält aber dagegen, das Verfahren „siebt ziemlich zuverlässig“: Abgelehnt werde meist, weil ein anderes Vorhaben überzeugender war.",
+   "Carla Niemöller schildert die gestrichene Professur in einem Fach, für das es „keine Ausschreibung“ gibt, und warnt, es bleibe nur übrig, „was sich gerade rechnet“."
+  ]
+ },
+ "hv2": {
+  "title": "Das optimierte Gehirn – Interview mit einer Neuroethikerin",
+  "intro": "Sie hören ein Interview aus der Hochschulsendung „Campus und Forschung“. Der Moderator Tobias Renner spricht mit der Neuroethikerin Professorin Ilka Sandvoss über leistungssteigernde Medikamente und über Schnittstellen zwischen Gehirn und Computer.",
+  "speakers": {
+   "A": {
+    "name": "Tobias Renner",
+    "voice": "m"
+   },
+   "B": {
+    "name": "Ilka Sandvoss",
+    "voice": "f"
+   }
+  },
+  "transcript": [
+   {
+    "speaker": "A",
+    "text": "Herzlich willkommen bei „Campus und Forschung“. Pillen für die Prüfung, Elektroden im Kopf – was nach Zukunftsroman klingt, beschäftigt inzwischen ein eigenes Fach. Bei mir im Studio ist die Neuroethikerin Ilka Sandvoss. Frau Sandvoss, Ethik, da denken viele an erhobene Zeigefinger. Sind Sie diejenige, die den Hirnforschern sagt, was sie nicht dürfen?"
+   },
+   {
+    "speaker": "B",
+    "text": "Das wäre eine ziemlich undankbare Rolle, und sie stünde mir auch gar nicht zu. Über einzelne Vorhaben entscheiden Kommissionen, nicht ich. Nein, ich verstehe meine Arbeit eher als eine Art Vorausdenken. Eine Technik kommt ja nie über Nacht. Es gibt Jahre, in denen man absehen kann, was auf uns zukommt, und in dieser Zeit sollte man sortieren: Welche Fragen stellt uns das eigentlich? Wer ist betroffen, wer entscheidet, wer haftet? Wenn wir damit erst anfangen, sobald das Gerät im Handel ist, ist es zu spät. Warnen, das können andere besser und lauter."
+   },
+   {
+    "speaker": "A",
+    "text": "Dann fangen wir mit etwas an, das längst da ist. Man liest immer wieder, an den Hochschulen werde massenhaft zu Medikamenten gegriffen, um länger und konzentrierter zu lernen. Stimmt das?"
+   },
+   {
+    "speaker": "B",
+    "text": "In dieser Form nicht. Wir haben selbst an vier Hochschulen befragt, anonym, gut dreitausend Studierende. Dass sie schon einmal ein verschreibungspflichtiges Mittel genommen haben, nur um besser zu lernen, sagen ungefähr fünf von hundert. Schon einmal, wohlgemerkt. Wer das regelmäßig tut, also etwa in jeder Prüfungsphase, das ist nicht einmal jeder Hundertste. Die großen Zahlen, die Sie aus den Schlagzeilen kennen, dieses berühmte Drittel, kommen zustande, wenn man Koffeintabletten, Energiegetränke und pflanzliche Präparate mitzählt. Das kann man tun, nur redet man dann über etwas anderes. Und einen Anstieg über die Jahre sehe ich in den Daten übrigens auch nicht."
+   },
+   {
+    "speaker": "A",
+    "text": "Aber die, die es nehmen, versprechen sich ja etwas davon. Wirken diese Mittel denn bei Gesunden?"
+   },
+   {
+    "speaker": "B",
+    "text": "Sie wirken, nur nicht so, wie die Leute hoffen. Man bleibt wach, das ist unbestritten, und man hat mehr Lust auf eine öde Aufgabe. Das ist nicht nichts, wenn man nachts um drei vor einem Skript sitzt. Aber klüger wird man nicht. Bei anspruchsvollen Aufgaben, wo man Dinge verknüpfen oder umdenken muss, findet sich in den Versuchen so gut wie kein Gewinn, bei manchen Teilnehmern sogar ein Verlust. Was dagegen verlässlich steigt, ist die Überzeugung, großartig gearbeitet zu haben. Die Leute fühlen sich brillant und liefern Durchschnitt. Das finde ich, offen gestanden, den interessantesten Befund."
+   },
+   {
+    "speaker": "A",
+    "text": "Trotzdem empfinden viele das als Betrug, ähnlich wie Doping im Sport. Sie auch?"
+   },
+   {
+    "speaker": "B",
+    "text": "Der Vergleich liegt nahe, aber er trägt nicht weit. Eine Klausur ist kein Hundertmeterlauf, bei dem einer gewinnt und die anderen verlieren. Und ungleich sind die Voraussetzungen ohnehin: Die eine hat bezahlte Nachhilfe, der andere muss nebenher kellnern. Darüber regt sich niemand auf. Die Nebenwirkungen, Schlafstörungen, Herzrasen, die gibt es, die sind aber bekannt und stehen im Beipackzettel. Was mir wirklich Sorgen macht, ist etwas Drittes. Wenn in einer Lerngruppe zwei anfangen, fragen sich die übrigen irgendwann, ob sie es sich leisten können, darauf zu verzichten. Niemand zwingt sie, und doch ist die Entscheidung nicht mehr ganz frei."
+   },
+   {
+    "speaker": "A",
+    "text": "Müssten die Hochschulen dann nicht härter durchgreifen, kontrollieren, verbieten?"
+   },
+   {
+    "speaker": "B",
+    "text": "Verboten ist die Weitergabe dieser Mittel ja längst, die sind rezeptpflichtig. Und Kontrollen vor dem Hörsaal, das möchte ich mir nicht vorstellen, das wäre grotesk. Ich würde die Frage umdrehen. In unserer Befragung griffen vor allem jene zu, die angaben, den Stoff schlicht nicht zu schaffen, und die große Angst vor dem Scheitern hatten. Das ist doch ein Signal. Wenn in drei Wochen sieben Prüfungen liegen, dann sagt das mehr über den Studienplan als über die Moral der Studierenden. Da würde ich ansetzen, und zwar bevor man über Strafen spricht."
+   },
+   {
+    "speaker": "A",
+    "text": "Kommen wir zur zweiten Technik, zu den Schnittstellen zwischen Gehirn und Computer. Was können die heute tatsächlich?"
+   },
+   {
+    "speaker": "B",
+    "text": "Medizinisch Erstaunliches. Menschen, die vom Hals abwärts gelähmt sind, bewegen einen Zeiger über den Bildschirm oder schreiben Sätze, allerdings langsam, deutlich langsamer, als wir beide gerade sprechen. Wichtig ist, was da ausgelesen wird. Die Elektroden sitzen in dem Bereich, der Bewegungen plant. Der Patient stellt sich vor, die Hand zu bewegen oder ein Wort auszusprechen, und dieses Muster wird übersetzt. Das ist etwas ganz anderes, als einen stillen Gedanken abzugreifen. Was Sie über mich denken, während ich rede, das bleibt Ihr Geheimnis, und nach allem, was ich sehe, noch sehr lange."
+   },
+   {
+    "speaker": "A",
+    "text": "Dann ist die Angst vor dem Gedankenlesen übertrieben?"
+   },
+   {
+    "speaker": "B",
+    "text": "Bei den Implantaten ja. Niemand lässt sich ohne Not den Schädel öffnen, und in der Klinik gelten strenge Regeln. Aber, und da muss ich mich gleich selbst einschränken, das heißt nicht, dass es kein Problem gibt. Es liegt nur woanders. Sie können heute Stirnbänder und Kopfhörer kaufen, die Hirnströme von außen messen, zum Meditieren, zum Spielen, angeblich zum besseren Lernen. Die Signale sind grob, das stimmt. Aber Müdigkeit oder nachlassende Aufmerksamkeit lassen sich daraus durchaus ablesen. Und diese Daten liegen bei Firmen, für die das ärztliche Schweigegebot nicht gilt. Das halte ich für die drängendere Baustelle."
+   },
+   {
+    "speaker": "A",
+    "text": "Bleiben wir kurz bei den Patienten. Wer an so einer Studie teilnimmt, geht ein Operationsrisiko ein. Wird darüber ausreichend aufgeklärt?"
+   },
+   {
+    "speaker": "B",
+    "text": "Über die Operation in aller Regel ja, sehr gründlich sogar. Worüber zu wenig gesprochen wird, ist das Danach. Eine Studie läuft drei, vier Jahre. Und dann? Es hat Fälle gegeben, in denen der Hersteller die Entwicklung eingestellt hat oder zahlungsunfähig wurde. Die Menschen saßen da mit einem Gerät im Kopf, für das es keine Ersatzteile mehr gab und niemanden, der die Software pflegte. Manche haben eine Fähigkeit, die sie zurückgewonnen hatten, ein zweites Mal verloren. Ich finde, wer so eine Studie beginnt, muss vorher belegen, wie die Versorgung auf Dauer aussieht."
+   },
+   {
+    "speaker": "A",
+    "text": "Man hört auch, dass solche Eingriffe die Persönlichkeit verändern. Ist das nicht ein Grund, grundsätzlich die Finger davon zu lassen?"
+   },
+   {
+    "speaker": "B",
+    "text": "Solche Berichte gibt es, vor allem von der tiefen Hirnstimulation. Einzelne sagen: Ich erkenne mich nicht wieder. Das muss man ernst nehmen. Nur hört man seltener von den vielen, die das Gegenteil sagen, nämlich: Jetzt bin ich endlich wieder ich. Auch eine schwere Krankheit verändert einen Menschen ja. Die Frage ist für mich deshalb nicht, ob sich etwas verändert, sondern wer beurteilt, ob die Veränderung gut ist. Und das können weder der Arzt noch die Angehörigen abnehmen. Das muss die Person selbst sagen dürfen, und man muss das Gerät dann auch wieder abschalten können."
+   },
+   {
+    "speaker": "A",
+    "text": "Zum Schluss: Manche fordern neue Grundrechte, etwa ein Recht auf geistige Privatsphäre. Brauchen wir das?"
+   },
+   {
+    "speaker": "B",
+    "text": "Ich verstehe das Anliegen, bin aber zurückhaltend. Ein neues Grundrecht klingt großartig und ändert zunächst wenig. Das Persönlichkeitsrecht und der Datenschutz decken schon heute vieles ab. Was fehlt, ist Handfestes: Hirndaten müssten ausdrücklich zu den besonders geschützten Daten zählen, so wie Gesundheitsdaten, gleichgültig, ob ein Arzt sie erhebt oder ein Spielehersteller. Und wer solche Geräte verkauft, sollte nachweisen müssen, was er speichert. Das ließe sich in überschaubarer Zeit regeln. Auf eine Verfassungsdebatte würde ich nicht warten wollen."
+   },
+   {
+    "speaker": "A",
+    "text": "Frau Sandvoss, vielen Dank für das Gespräch."
+   }
+  ],
+  "items": [
+   {
+    "question": "Worin sieht Frau Sandvoss die Aufgabe ihres Fachs?",
+    "options": [
+     "Es soll über die Zulässigkeit einzelner Forschungsvorhaben entscheiden.",
+     "Es soll rechtzeitig klären, welche Fragen eine kommende Technik aufwirft.",
+     "Es soll die Öffentlichkeit möglichst deutlich vor neuen Techniken warnen."
+    ],
+    "answer": 1,
+    "explanation": "Sie spricht von „Vorausdenken“: In den Jahren, bevor eine Technik da ist, solle man „sortieren“, welche Fragen sie stellt. Entscheiden würden Kommissionen, und warnen könnten „andere besser“."
+   },
+   {
+    "question": "Was ergibt sich aus ihrer Befragung zur Einnahme von Medikamenten?",
+    "options": [
+     "Nur sehr wenige Studierende nehmen rezeptpflichtige Mittel regelmäßig zum Lernen.",
+     "Etwa ein Drittel der Studierenden hat schon rezeptpflichtige Mittel ausprobiert.",
+     "Die Einnahme rezeptpflichtiger Mittel hat in den letzten Jahren zugenommen."
+    ],
+    "answer": 0,
+    "explanation": "Regelmäßig nimmt sie „nicht einmal jeder Hundertste“. Das „Drittel“ entsteht nur, wenn man Koffein und pflanzliche Präparate mitzählt, und einen Anstieg sieht sie in den Daten nicht."
+   },
+   {
+    "question": "Wie wirken die Mittel nach Frau Sandvoss bei gesunden Menschen?",
+    "options": [
+     "Sie verbessern vor allem das Lösen anspruchsvoller Aufgaben.",
+     "Sie bleiben völlig wirkungslos, auch was die Wachheit betrifft.",
+     "Sie erhöhen eher die Zufriedenheit mit der eigenen Leistung als die Leistung selbst."
+    ],
+    "answer": 2,
+    "explanation": "Verlässlich steige „die Überzeugung, großartig gearbeitet zu haben“ – man fühle sich brillant und liefere Durchschnitt. Wach bleibt man durchaus, bei anspruchsvollen Aufgaben gibt es aber „so gut wie keinen Gewinn“."
+   },
+   {
+    "question": "Welches Bedenken wiegt für sie am schwersten?",
+    "options": [
+     "Wer solche Mittel nimmt, verschafft sich in Prüfungen einen unlauteren Vorsprung.",
+     "Andere könnten sich gedrängt fühlen, ebenfalls zu solchen Mitteln zu greifen.",
+     "Die gesundheitlichen Folgen sind bislang kaum erforscht."
+    ],
+    "answer": 1,
+    "explanation": "„Wirklich Sorgen“ macht ihr, dass sich die Übrigen fragen, ob sie verzichten können – die Entscheidung sei „nicht mehr ganz frei“. Den Dopingvergleich hält sie für schwach, die Nebenwirkungen für bekannt."
+   },
+   {
+    "question": "Welche Konsequenz sollten die Hochschulen ihrer Ansicht nach ziehen?",
+    "options": [
+     "Sie sollten zuerst prüfen, ob die Belastung im Studium zu hoch ist.",
+     "Sie sollten die Weitergabe der Mittel auf dem Campus verbieten.",
+     "Sie sollten vor Prüfungen stichprobenartig kontrollieren."
+    ],
+    "answer": 0,
+    "explanation": "Sie will „die Frage umdrehen“: Sieben Prüfungen in drei Wochen sagten mehr über den Studienplan als über die Moral; dort sei anzusetzen. Verboten ist die Weitergabe schon, Kontrollen nennt sie „grotesk“."
+   },
+   {
+    "question": "Was leisten Schnittstellen zwischen Gehirn und Computer heute?",
+    "options": [
+     "Sie erlauben Gelähmten, so schnell zu schreiben, wie Gesunde sprechen.",
+     "Sie machen unausgesprochene Gedanken für Außenstehende lesbar.",
+     "Sie übersetzen vorgestellte Bewegungen in Befehle an ein Gerät."
+    ],
+    "answer": 2,
+    "explanation": "Ausgelesen wird der Bereich, „der Bewegungen plant“: Der Patient stellt sich eine Bewegung vor, das Muster wird übersetzt. Das Schreiben geht „deutlich langsamer“ als Sprechen, stille Gedanken bleiben verborgen."
+   },
+   {
+    "question": "Wo sieht sie beim Schutz von Hirndaten den größeren Handlungsbedarf?",
+    "options": [
+     "Bei frei verkäuflichen Geräten, die Hirnströme von außen messen.",
+     "Bei Implantaten, die in Kliniken eingesetzt werden.",
+     "Bei Lernprogrammen, die die Aufmerksamkeit von Studierenden steigern sollen."
+    ],
+    "answer": 0,
+    "explanation": "Bei Implantaten hält sie die Angst für übertrieben; die „drängendere Baustelle“ seien Stirnbänder und Kopfhörer, deren Daten bei Firmen ohne ärztliche Schweigepflicht liegen."
+   },
+   {
+    "question": "Welches Versäumnis bemängelt sie bei Studien mit Implantaten?",
+    "options": [
+     "Die Teilnehmenden erfahren zu wenig über die Gefahren der Operation.",
+     "Die Studien dauern mit drei bis vier Jahren zu kurz für verlässliche Ergebnisse.",
+     "Es ist oft nicht gesichert, wer die Betroffenen nach Studienende weiter betreut."
+    ],
+    "answer": 2,
+    "explanation": "Über die Operation werde „sehr gründlich“ aufgeklärt; zu wenig gesprochen werde über „das Danach“, etwa wenn ein Hersteller aufgibt. Sie verlangt einen Beleg für die dauerhafte Versorgung."
+   },
+   {
+    "question": "Wie steht sie zu Berichten über veränderte Persönlichkeit?",
+    "options": [
+     "Sie hält sie für Einzelfälle, die man nicht überbewerten sollte.",
+     "Maßgeblich ist für sie, dass die Betroffenen selbst über die Veränderung urteilen.",
+     "Sie sieht darin einen Grund, auf solche Eingriffe vorerst zu verzichten."
+    ],
+    "answer": 1,
+    "explanation": "Die Frage sei, „wer beurteilt, ob die Veränderung gut ist“ – das müsse die Person selbst sagen dürfen. Die Berichte will sie ausdrücklich „ernst nehmen“, einen Verzicht leitet sie daraus nicht ab."
+   },
+   {
+    "question": "Was hält sie von der Forderung nach neuen Grundrechten?",
+    "options": [
+     "Sie zieht es vor, geltende Schutzregeln gezielt um Hirndaten zu erweitern.",
+     "Sie hält sie für unverzichtbar, weil bestehendes Recht nicht greift.",
+     "Sie findet jede Regelung verfrüht, solange die Signale so grob sind."
+    ],
+    "answer": 0,
+    "explanation": "Sie ist „zurückhaltend“: Bestehendes Recht decke vieles ab, es fehle „Handfestes“ – Hirndaten als besonders geschützte Daten und Nachweispflichten für Hersteller, ohne auf eine Verfassungsdebatte zu warten."
+   }
+  ]
+ },
+ "hv3": {
+  "title": "Epigenetik – wie die Umwelt Gene schaltet",
+  "intro": "Sie hören einen Vortrag aus der Ringvorlesung „Leben verstehen“. Die Molekularbiologin Dr. Vera Hallmann spricht über Epigenetik. Ergänzen Sie beim Hören die Notizen auf den Folien.",
+  "speakers": {
+   "A": {
+    "name": "Lennart Voigt",
+    "voice": "m"
+   },
+   "B": {
+    "name": "Vera Hallmann",
+    "voice": "f"
+   }
+  },
+  "transcript": [
+   {
+    "speaker": "A",
+    "text": "Guten Abend, meine Damen und Herren, und herzlich willkommen zur Ringvorlesung „Leben verstehen“. Unser Gast heute Abend ist die Molekularbiologin Doktor Vera Hallmann. Sie forscht seit vielen Jahren darüber, wie Zellen ihre Gene an- und abschalten, und sie hat versprochen, uns das ohne Formeln zu erklären. Frau Hallmann, Sie haben das Wort."
+   },
+   {
+    "speaker": "B",
+    "text": "Vielen Dank, Herr Voigt, und guten Abend Ihnen allen. Ich möchte mit einem Rätsel beginnen. Nehmen Sie eine Zelle aus Ihrer Leber und eine Nervenzelle aus Ihrem Gehirn. Die beiden sehen völlig verschieden aus und tun völlig Verschiedenes. Und doch steckt in beiden exakt dasselbe Erbgut: dieselben gut drei Milliarden Bausteine, dieselben rund zwanzigtausend Gene. Zwanzigtausend, das ist übrigens erstaunlich wenig, lange hatte man mit dem Fünffachen gerechnet. Aus diesem einen Bauplan entstehen beim Menschen mehr als zweihundert verschiedene Zelltypen. Wie geht das? Die Antwort lautet: Nicht jedes Gen ist in jeder Zelle eingeschaltet. Und alles, was über dieses Ein- und Ausschalten bestimmt, ohne dass sich die Abfolge der Bausteine selbst ändert, das nennen wir Epigenetik. Ich benutze gern ein Bild aus der Musik. Das Erbgut ist der Notentext. Die Epigenetik, das sind die Vortragszeichen: laut, leise, hier eine Pause. Die Noten bleiben dieselben, aber das Stück klingt anders."
+   },
+   {
+    "speaker": "B",
+    "text": "Ich gehe in drei Schritten vor. Zuerst zeige ich Ihnen die beiden wichtigsten Mechanismen. Dann kommen zwei Beispiele, eines aus dem Tierreich, eines aus der Geschichte. Und zum Schluss stelle ich die Frage, die Sie vermutlich am meisten interessiert, nämlich ob solche Schaltzustände vererbt werden, und sage noch ein Wort zur Medizin."
+   },
+   {
+    "speaker": "B",
+    "text": "Also, erster Mechanismus, die Methylierung. Ein Enzym hängt eine winzige chemische Gruppe an das Erbgut, eine Methylgruppe, das ist ein Kohlenstoffatom mit drei Wasserstoffatomen. Nun besteht das Erbgut ja aus vier verschiedenen Basen. Die Methylgruppe landet aber nicht an irgendeiner davon, bei uns Säugetieren jedenfalls nicht am Adenin, nicht am Guanin und nicht am Thymin, sondern fast ausschließlich am Cytosin. Sitzen im Startbereich eines Gens viele solcher Markierungen, dann kann die Zelle dieses Gen nicht mehr ablesen. Es ist stillgelegt. Als Faustregel dürfen Sie sich merken: methyliert heißt meistens aus."
+   },
+   {
+    "speaker": "B",
+    "text": "Der zweite Mechanismus hat mit der Verpackung zu tun. Würden Sie das Erbgut einer einzigen Zelle herausziehen und ausstrecken, dann hätten Sie einen Faden von ungefähr zwei Metern Länge. Zwei Meter, in einem Zellkern, der nur wenige Tausendstel Millimeter misst. Das geht nur, weil der Faden aufgewickelt ist, und zwar auf Eiweißkugeln, die Histone heißen, ähnlich wie Garn auf Spulen. Wo eng gewickelt ist, kommt die Zelle an die Gene nicht heran. Auch die Histone tragen nun chemische Anhängsel. Werden zum Beispiel Acetylgruppen angehängt, lockert sich die Wicklung, und das Gen wird zugänglich. Sie können sich das wie eine Bibliothek vorstellen: Die Bücher sind alle da, aber manche Regale sind zugestellt, und an andere kommt man bequem heran. Methylierung am Erbgut und Veränderungen an den Histonen arbeiten übrigens Hand in Hand, das sind keine getrennten Welten."
+   },
+   {
+    "speaker": "B",
+    "text": "So viel zur Theorie. Jetzt zu meinem Lieblingsbeispiel, der Honigbiene. Eine Königin und eine Arbeiterin unterscheiden sich gewaltig. Die Königin ist größer, sie legt an guten Tagen bis zu zweitausend Eier, und sie kann vier, manchmal fünf Jahre alt werden. Eine Arbeiterin, die im Sommer schlüpft, lebt dagegen nur etwa sechs Wochen. Sechs Wochen gegen mehrere Jahre. Und nun das Verblüffende: Genetisch gibt es zwischen den beiden keinen Unterschied. Aus jeder weiblichen Larve kann das eine oder das andere werden. Was entscheidet, ist das Futter. In den ersten drei Tagen bekommen alle Larven denselben Spezialsaft, das Gelée royale. Danach wird bei den künftigen Arbeiterinnen auf Pollen und Honig umgestellt. Nur die künftige Königin wird durchgehend mit Gelée royale ernährt. Dass dabei wirklich die Methylierung im Spiel ist, weiß man aus einem eleganten Versuch. Forschende haben bei Larven das Enzym gehemmt, das die Methylgruppen anhängt. Die meisten dieser Larven entwickelten sich zu Königinnen, und zwar ganz ohne das besondere Futter."
+   },
+   {
+    "speaker": "B",
+    "text": "Zweites Beispiel, und jetzt wird es ernster. Im Winter 1944 auf 1945 war der Westen der Niederlande von der Versorgung abgeschnitten. Die Rationen sanken zeitweise auf weniger als ein Drittel dessen, was ein Erwachsener braucht. Man spricht vom Hungerwinter. Weil die Not so klar begrenzt war, etwa ein halbes Jahr, und weil die Geburtenregister erhalten sind, konnte man die Kinder, die damals im Mutterleib waren, über Jahrzehnte begleiten. Für die Forschung war das, so bitter es klingt, ein unfreiwilliges Experiment, wie man es niemals planen dürfte. Das wichtigste Ergebnis: Es kommt auf den Zeitpunkt an. Hungerte die Mutter im letzten Drittel der Schwangerschaft, dann waren die Kinder bei der Geburt kleiner und leichter, später aber eher unauffällig. Fiel der Hunger dagegen ins erste Drittel, dann kamen die Kinder mit normalem Gewicht zur Welt. Aber als Erwachsene litten gerade sie deutlich häufiger an Übergewicht und an Erkrankungen von Herz und Kreislauf. Rund sechs Jahrzehnte später hat man bei ihnen an einem Wachstumsgen weniger Methylgruppen gefunden als bei ihren Geschwistern, die vor oder nach der Hungerzeit gezeugt wurden. Ich sage bewusst: gefunden. Das ist ein Zusammenhang. Dass diese Markierung die Krankheiten verursacht, ist damit noch nicht bewiesen."
+   },
+   {
+    "speaker": "B",
+    "text": "Damit bin ich beim dritten Teil, bei der Vererbung. Sie kennen die Schlagzeilen: Das Leid der Großeltern stecke in unseren Genen. Da bitte ich um Vorsicht. Kurz nach der Befruchtung räumt die Eizelle nämlich gründlich auf. Die allermeisten epigenetischen Markierungen werden gelöscht. Der Fachbegriff dafür ist Reprogrammierung. Und das passiert sogar zweimal, ein weiteres Mal, wenn im Embryo die späteren Keimzellen angelegt werden. Einiges entgeht dieser Löschung, das stimmt. Bei Pflanzen und bei Fadenwürmern ist eine Weitergabe über viele Generationen gut belegt, bei Mäusen gibt es ernst zu nehmende Hinweise. Beim Menschen ist sie bis heute nicht gesichert. Wenn Enkel ähnliche Leiden haben wie ihre Großeltern, kann das genauso gut an Erziehung, Ernährung oder Armut liegen. Das lässt sich kaum auseinanderhalten. Und Versuche wie bei Mäusen, die man über Generationen unter gleichen Bedingungen hält, verbieten sich beim Menschen von selbst."
+   },
+   {
+    "speaker": "B",
+    "text": "Zum Schluss das versprochene Wort zur Medizin. Epigenetische Markierungen sind, anders als Mutationen, im Prinzip umkehrbar. Das macht sie für die Behandlung interessant. Es gibt bereits Wirkstoffe, die die Methylierung hemmen und stillgelegte Schutzgene wieder wecken. Zugelassen sind sie bisher allerdings nur gegen bestimmte Formen von Blutkrebs. Bei Tumoren der Brust oder des Darms laufen Studien, mehr noch nicht. Der Haken dabei: Diese Wirkstoffe treffen nicht ein einzelnes Gen, sondern wirken im ganzen Erbgut, und entsprechend spürbar sind die Nebenwirkungen. Was nehmen Sie also mit? Unsere Gene sind kein unabänderliches Schicksal, die Umwelt redet mit. Aber beliebig formbar, wie manche Ratgeber behaupten, sind sie eben auch nicht. Vielen Dank."
+   },
+   {
+    "speaker": "A",
+    "text": "Herzlichen Dank, Frau Hallmann, für diesen klaren Überblick. Wir machen nun eine kurze Pause und beginnen danach mit Ihren Fragen."
+   }
+  ],
+  "slides": [
+   {
+    "heading": "1 Das Ausgangsrätsel",
+    "lines": [
+     "Alle Körperzellen: identisches Erbgut (ca. 3 Milliarden Bausteine)",
+     {
+      "label": "Zahl der Gene des Menschen: rund",
+      "solution": "20 000",
+      "accept": [
+       "20 000",
+       "20000",
+       "zwanzigtausend",
+       "20 tausend",
+       "20 tsd"
+      ]
+     },
+     {
+      "label": "Verschiedene Zelltypen: mehr als",
+      "solution": "200",
+      "accept": [
+       "200",
+       "zweihundert"
+      ]
+     },
+     "Epigenetik = Steuerung der Genaktivität bei unveränderter Abfolge der Bausteine"
+    ]
+   },
+   {
+    "heading": "2 Mechanismus I: Methylierung",
+    "lines": [
+     "Enzym hängt Methylgruppe an das Erbgut",
+     {
+      "label": "Betroffene Base fast ausschließlich:",
+      "solution": "Cytosin",
+      "accept": [
+       "cytosin",
+       "zytosin",
+       "cytosine"
+      ]
+     },
+     "Viele Markierungen im Startbereich: Gen stillgelegt"
+    ]
+   },
+   {
+    "heading": "3 Mechanismus II: Verpackung",
+    "lines": [
+     {
+      "label": "Länge des ausgestreckten Erbguts einer Zelle: etwa",
+      "solution": "zwei Meter",
+      "accept": [
+       "2 meter",
+       "zwei meter",
+       "2 m",
+       "zwei m"
+      ]
+     },
+     "Faden auf Histone gewickelt – eng gewickelt: Gene nicht erreichbar",
+     "Acetylgruppen an Histonen: Wicklung lockert sich"
+    ]
+   },
+   {
+    "heading": "4 Beispiel Honigbiene",
+    "lines": [
+     "Königin und Arbeiterin: genetisch gleich",
+     {
+      "label": "Lebensdauer einer Sommer-Arbeiterin: etwa",
+      "solution": "sechs Wochen",
+      "accept": [
+       "6 wochen",
+       "sechs wochen",
+       "6 wo",
+       "sechs wo"
+      ]
+     },
+     {
+      "label": "Dauernahrung der künftigen Königin:",
+      "solution": "Gelée royale",
+      "accept": [
+       "gel royal",
+       "gele royal",
+       "gelee",
+       "futtersaft",
+       "königinnenfutter"
+      ]
+     },
+     "Versuch: Methylierungs-Enzym gehemmt – Larven werden meist Königinnen"
+    ]
+   },
+   {
+    "heading": "5 Beispiel Mensch: der niederländische Hungerwinter",
+    "lines": [
+     {
+      "label": "Zeitraum: Winter",
+      "solution": "1944/45",
+      "accept": [
+       "1944",
+       "44 45",
+       "44 auf 45"
+      ]
+     },
+     "Kinder aus dieser Zeit über Jahrzehnte untersucht",
+     {
+      "label": "Spätere Erkrankungen vor allem nach Hunger im",
+      "solution": "ersten Drittel der Schwangerschaft",
+      "accept": [
+       "erste",
+       "1 drittel",
+       "früh",
+       "anfang",
+       "beginn",
+       "1 trimester"
+      ]
+     },
+     "Befund an einem Wachstumsgen: Zusammenhang, kein Beweis für Ursache"
+    ]
+   },
+   {
+    "heading": "6 Vererbung und Medizin",
+    "lines": [
+     {
+      "label": "Löschung der Markierungen nach der Befruchtung, Fachbegriff:",
+      "solution": "Reprogrammierung",
+      "accept": [
+       "reprogrammier",
+       "neuprogrammier",
+       "reprogramier",
+       "umprogrammier"
+      ]
+     },
+     "Weitergabe über Generationen: bei Pflanzen und Fadenwürmern belegt, beim Menschen nicht gesichert",
+     {
+      "label": "Methylierungshemmer bisher zugelassen gegen:",
+      "solution": "bestimmte Formen von Blutkrebs",
+      "accept": [
+       "blutkrebs",
+       "leukämie",
+       "blut krebs"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "sa": {
+  "topics": [
+   {
+    "title": "Darf Forschung alles, was sie kann?",
+    "task": "In einem Hochschulmagazin lesen Sie: „Was technisch möglich ist, wird früher oder später ohnehin gemacht – ethische Grenzen halten die Forschung nur auf.“ Schreiben Sie einen Text, in dem Sie das Für und Wider von Grenzen für die Forschung erörtern und Ihre eigene Position begründen.",
+    "points": [
+     "Argumente für eine möglichst ungehinderte Forschung",
+     "Risiken und Schäden, die Grenzen rechtfertigen könnten",
+     "Wer über solche Grenzen entscheiden sollte und auf welchem Weg",
+     "Ihre eigene, begründete Position"
+    ],
+    "outline": [
+     "Einleitung: aktuelle Möglichkeiten der Forschung, Leitfrage formulieren",
+     "Pro Freiheit: Nutzen unvorhersehbar, Wissen an sich neutral, Verbote lassen sich umgehen",
+     "Contra: Forschung und Anwendung nicht trennbar, unumkehrbare Schäden, Beispiel Keimbahn",
+     "Entkräftung des Auslandsarguments: gemeinsame Regeln sind möglich",
+     "Differenzierung: nicht ob, sondern wie – Kommissionen, Moratorien, Offenlegung",
+     "Eigene Position und Schluss: Freiheit mit begründeten, überprüfbaren Grenzen"
+    ],
+    "model": "Kaum eine Woche vergeht, ohne dass eine neue Möglichkeit der Forschung Schlagzeilen macht: Eingriffe in das Erbgut, lernende Maschinen, Versuche mit gefährlichen Erregern. Angesichts dessen stellt sich die Frage, ob die Wissenschaft alles tun darf, wozu sie imstande ist, oder ob ihr Grenzen gesetzt werden müssen.\n\nFür eine möglichst ungehinderte Forschung spricht zunächst, dass sich der Nutzen einer Entdeckung selten vorhersagen lässt. Manches Verfahren, das heute Leben rettet, galt anfangs als anstößig oder nutzlos; hätte man es verboten, wäre es nie entwickelt worden. Hinzu kommt, dass Wissen an sich weder gut noch böse ist – erst die Anwendung entscheidet. Schließlich wird häufig eingewandt, Verbote seien ohnehin wirkungslos: Was in einem Land untersagt sei, werde eben in einem anderen gemacht, nur mit weniger Kontrolle.\n\nDiese Argumente sind nicht von der Hand zu weisen, greifen meines Erachtens jedoch zu kurz. Erstens lassen sich Forschung und Anwendung nicht immer sauber trennen. Wer einen Erreger im Labor ansteckender macht, um ihn besser zu verstehen, hat das Risiko bereits geschaffen, gleichgültig, was später mit dem Wissen geschieht. Zweitens gibt es Schäden, die sich nicht rückgängig machen lassen. Eine Veränderung der menschlichen Keimbahn etwa würde an alle Nachkommen weitergegeben, die niemand um ihre Zustimmung bitten kann. Drittens überzeugt der Hinweis auf das Ausland nicht: Dass andere eine Grenze überschreiten, macht die Überschreitung nicht richtig, und internationale Abkommen zeigen, dass gemeinsame Regeln durchaus möglich sind.\n\nAllerdings kommt es darauf an, wer die Grenzen zieht und auf welche Weise. Pauschale Verbote, die aus Angst oder Unkenntnis erlassen werden, schaden mehr, als sie nützen. Sinnvoller erscheinen mir Verfahren, in denen Fachleute, Betroffene und Öffentlichkeit gemeinsam abwägen: Ethikkommissionen, befristete Moratorien, die Pflicht, Risiken offenzulegen. Solche Regeln bremsen die Forschung nicht bloß, sondern sichern ihr das Vertrauen, ohne das sie auf Dauer weder Geld noch Freiwillige für ihre Studien bekäme.\n\nIch bin daher der Auffassung, dass Forschung nicht alles darf, was sie kann. Die Freiheit der Wissenschaft ist ein hohes Gut, aber sie endet dort, wo die Würde und die Sicherheit anderer auf dem Spiel stehen. Entscheidend ist, dass Grenzen begründet, überprüfbar und veränderbar bleiben, damit sie neuen Erkenntnissen angepasst werden können. Eine Wissenschaft, die sich solchen Regeln stellt, verliert nichts von ihrer Größe – sie beweist vielmehr, dass sie Verantwortung für die Folgen ihres Tuns übernimmt."
+   },
+   {
+    "title": "Ist Leistung messbar? Rankings und Kennzahlen in der Wissenschaft",
+    "task": "An vielen Hochschulen entscheiden Zitationszahlen, eingeworbene Gelder und Ranglistenplätze über Stellen und Mittel. Kritiker meinen, gemessen werde dabei nur, was sich leicht zählen lässt, nicht aber die tatsächliche Qualität wissenschaftlicher Arbeit. Schreiben Sie einen Text, in dem Sie Vor- und Nachteile solcher Kennzahlen erörtern und Ihre eigene Position begründen.",
+    "points": [
+     "Welchen Nutzen Kennzahlen und Ranglisten haben können",
+     "Was sie nicht erfassen und welche Fehlanreize sie setzen",
+     "Unterschiede zwischen den Fächern",
+     "Ihr eigener Vorschlag für einen angemessenen Umgang"
+    ],
+    "outline": [
+     "Einleitung: In der Wissenschaft wird gezählt – ist das angemessen?",
+     "Pro: Nachvollziehbarkeit, Schutz vor Vetternwirtschaft, Überblick, Rechenschaft gegenüber der Öffentlichkeit",
+     "Contra 1: Zitate sind kein Maß für Qualität; Fächer sind nicht vergleichbar",
+     "Contra 2: Zahlen verändern Verhalten – Stückelung, Risikoscheu, Vernachlässigung der Lehre",
+     "Hochschulranglisten: Scheingenauigkeit, wenig Wert für Studieninteressierte",
+     "Position: Kennzahlen als Hinweis, nicht als Ersatz für das Urteil von Fachleuten"
+    ],
+    "model": "Wer sich heute um eine Professur bewirbt, wird nicht nur gelesen, sondern vor allem gezählt: Wie viele Aufsätze, wie oft zitiert, wie viel Geld eingeworben? Auch ganze Hochschulen werden in Ranglisten sortiert. Ob sich wissenschaftliche Leistung auf diese Weise angemessen erfassen lässt, ist jedoch umstritten.\n\nAuf den ersten Blick haben Kennzahlen einiges für sich. Sie machen Entscheidungen nachvollziehbar und schützen vor Vetternwirtschaft: Eine Kommission, die Zahlen vergleicht, kann schwerer nach persönlicher Sympathie urteilen. Außerdem erlauben sie einen raschen Überblick, wenn sich zweihundert Personen auf eine Stelle bewerben und niemand alle Arbeiten gründlich lesen kann. Nicht zuletzt hat die Öffentlichkeit, die Forschung bezahlt, ein berechtigtes Interesse daran zu erfahren, was mit ihrem Geld geschieht.\n\nDem steht allerdings entgegen, dass Zahlen nur erfassen, was sich zählen lässt. Die Anzahl der Zitate sagt wenig darüber, ob ein Aufsatz gut ist; auch fehlerhafte Arbeiten werden häufig erwähnt, nämlich dann, wenn man ihnen widerspricht. Zudem unterscheiden sich die Fächer erheblich: In der Medizin erscheinen kurze Artikel mit zwanzig Beteiligten, in der Geschichtswissenschaft arbeitet eine Person jahrelang an einem Buch. Wer beide mit demselben Maß misst, vergleicht Äpfel mit Birnen. Besonders bedenklich finde ich, dass Kennzahlen das Verhalten verändern. Sobald eine Zahl über Laufbahnen entscheidet, wird sie selbst zum Ziel: Ergebnisse werden in möglichst viele kleine Veröffentlichungen zerlegt, riskante Vorhaben gemieden, und die Lehre, die in kaum einer Rangliste angemessen vorkommt, gerät in den Hintergrund.\n\nRanglisten von Hochschulen verstärken diese Schwächen noch. Sie fassen höchst unterschiedliche Dinge in einem einzigen Platz zusammen und erwecken den Eindruck einer Genauigkeit, die es nicht gibt. Ob eine Universität auf Rang 80 oder 95 steht, hängt oft mehr von der Gewichtung der Merkmale ab als von der Qualität. Für Studieninteressierte, die wissen wollen, wie gut die Betreuung in ihrem Fach ist, sind solche Listen daher von geringem Wert.\n\nMeiner Ansicht nach sollte man Kennzahlen deshalb nicht abschaffen, wohl aber auf ihren Platz verweisen. Sie können ein erster Hinweis sein, dürfen das Urteil von Fachleuten jedoch nicht ersetzen. Sinnvoll wäre es etwa, dass Bewerberinnen und Bewerber ihre drei wichtigsten Arbeiten benennen und diese dann tatsächlich gelesen werden. Leistung in der Wissenschaft lässt sich beschreiben, begründen und vergleichen – vollständig in Zahlen ausdrücken lässt sie sich nicht. Wer das vergisst, belohnt am Ende nicht die beste Forschung, sondern die geschickteste Buchführung."
+   }
+  ]
+ },
+ "ma": {
+  "praesentation": [
+   {
+    "title": "Stellen Sie ein ethisches Dilemma vor, das in Ihrem Fachgebiet eine Rolle spielt.",
+    "points": [
+     "Worin besteht das Dilemma und wer ist davon betroffen?",
+     "Welche Werte oder Interessen stehen einander gegenüber?",
+     "Wie geht man in der Praxis bisher damit um?",
+     "Welche Lösung halten Sie selbst für vertretbar – und warum?"
+    ],
+    "outline": [
+     "Einstieg: ein konkreter Fall oder eine zugespitzte Frage aus dem eigenen Fach",
+     "Das Dilemma in einem Satz benennen; Betroffene und Beteiligte vorstellen",
+     "Seite A und Seite B: die widerstreitenden Werte mit je einem Beispiel",
+     "Bisheriger Umgang: Regeln, Kommissionen, Gewohnheiten – und deren Schwächen",
+     "Eigene Abwägung: Was wiegt für mich schwerer, unter welcher Bedingung?",
+     "Schluss: offene Frage an die Zuhörenden"
+    ]
+   },
+   {
+    "title": "Erläutern Sie, worin sich wissenschaftliche Erkenntnis von einer bloßen Meinung unterscheidet.",
+    "points": [
+     "Welche Merkmale machen eine Aussage wissenschaftlich?",
+     "Warum genügt persönliche Überzeugung oder Erfahrung nicht?",
+     "Ein Beispiel, bei dem Erkenntnis und verbreitete Meinung auseinanderfallen",
+     "Welche Grenzen hat auch wissenschaftliches Wissen?"
+    ],
+    "outline": [
+     "Einstieg: eine Alltagsbehauptung, der viele zustimmen, die aber nicht belegt ist",
+     "Merkmale: Überprüfbarkeit, offengelegte Methode, Wiederholbarkeit, Kritik durch Fachleute",
+     "Abgrenzung: Meinung beruft sich auf Gefühl, Einzelfall oder Autorität",
+     "Beispiel aus dem eigenen Fach oder aus der Gesundheitsdebatte",
+     "Einschränkung: Wissenschaft ist vorläufig und irrt – korrigiert sich aber selbst",
+     "Schluss: Was folgt daraus für den Umgang mit Informationen im Studium?"
+    ]
+   }
+  ],
+  "fragen": [
+   "Sie haben gesagt, eine Seite wiege für Sie schwerer. Unter welchen Umständen würden Sie anders entscheiden?",
+   "Können Sie ein Beispiel dafür nennen, dass sich eine gesicherte Erkenntnis später als falsch erwiesen hat?",
+   "Wer sollte Ihrer Meinung nach das letzte Wort haben, wenn Fachleute und Öffentlichkeit uneins sind?",
+   "Wie würden Sie jemandem antworten, der sagt, auch Wissenschaft sei letztlich nur eine Meinung unter vielen?"
+  ],
+  "diskussion": {
+   "these": "Jeder Fortschritt hat einen Preis, und meist bezahlen ihn nicht diejenigen, die den Nutzen davon haben.",
+   "pro": [
+    "Lasten fallen oft anderswo an: Rohstoffabbau und Elektroschrott in ärmeren Ländern, Nutzen in den reichen",
+    "Kosten werden in die Zukunft verschoben: Klimafolgen und Altlasten tragen kommende Generationen",
+    "Neue Technik entwertet Berufe; die Gewinne gehen an Unternehmen, die Verluste an die Beschäftigten",
+    "Wer von einer Neuerung profitiert, hat wenig Anreiz, über ihre Nebenfolgen zu sprechen"
+   ],
+   "contra": [
+    "Vieles kommt gerade den Schwächsten zugute: Impfstoffe, sauberes Wasser, billige Kommunikation",
+    "Die These ist zu pauschal: Oft tragen Nutzer selbst die Kosten, etwa durch Zeitdruck und ständige Erreichbarkeit",
+    "Lasten lassen sich politisch ausgleichen, zum Beispiel durch Abgaben, Haftungsregeln und Umschulung",
+    "Auch der Verzicht auf Fortschritt hat einen Preis – und den bezahlen ebenfalls meist die Ärmeren"
+   ]
+  }
+ }
+}

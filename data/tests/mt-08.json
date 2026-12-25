@@ -1,0 +1,969 @@
+{
+ "id": "mt-08",
+ "title": "Modelltest 8",
+ "description": "Mündigkeit im digitalen Zeitalter, Modelle der Demokratie, Geoengineering, befristete Wissenschaft, Tierversuche, Wirtschaftskrisen und tauender Permafrost.",
+ "color": "mint",
+ "difficulty": "extrem",
+ "lv1": {
+  "title": "Mündig auf Abruf",
+  "text": "Wer im achtzehnten Jahrhundert von Aufklärung sprach, meinte zunächst einen Mangel: Unmündig sei, so die berühmte Bestimmung Immanuel Kants, wer sich seines Verstandes nicht ohne die Leitung eines anderen zu bedienen vermöge. Die Ursache dieser Unmündigkeit sah der Königsberger Philosoph nicht in einem Mangel an Verstand, sondern in Faulheit und Mutlosigkeit. {1} Wer ein Buch besitzt, das für ihn Verstand hat, und einen Arzt, der für ihn die Diät beurteilt, braucht sich nach Kants Beobachtung nicht selbst zu bemühen.\n\nGut zweihundert Jahre später scheint sich die Lage in ihr Gegenteil verkehrt zu haben. Wissen, einst das Privileg weniger, ist in einem Ausmaß verfügbar, das die Enzyklopädisten des achtzehnten Jahrhunderts in Begeisterung versetzt hätte. {2} Denn Verfügbarkeit ist nicht dasselbe wie Aneignung, und wer jederzeit nachschlagen kann, hat deshalb noch nichts begriffen.\n\nHinzu kommt ein Umstand, den die klassische Aufklärung nicht vorhersehen konnte. Die Vormünder von heute treten nicht mehr als Autoritäten auf, die Gehorsam verlangen. Sie erscheinen als Dienstleister, die Wünsche erfüllen: Empfehlungssysteme wählen aus, was wir lesen, hören und kaufen, Navigationsprogramme bestimmen, wo wir abbiegen. {3} Gerade darin liegt ihre Wirksamkeit, denn gegen einen Befehl lässt sich aufbegehren, gegen eine Annehmlichkeit kaum.\n\nDie Medienphilosophin Henrike Solbach spricht deshalb von einer „komfortablen Unmündigkeit“. Anders als der Untertan des Absolutismus wisse der Nutzer digitaler Dienste durchaus, dass er Entscheidungen abgebe; er empfinde dies jedoch als Entlastung, nicht als Verlust. {4} Wer etwa den Weg durch eine fremde Stadt nie mehr selbst suchen muss, verlernt mit der Zeit, sich zu orientieren – und bemerkt es erst, wenn das Gerät ausfällt.\n\nNun wäre es wohlfeil, daraus eine Verfallsgeschichte zu stricken. Auch der Buchdruck stand einst im Verdacht, das Gedächtnis zu ruinieren, und die Klage über die denkfaule Jugend ist so alt wie das Denken selbst. {5} Ein Taschenrechner nimmt uns das Rechnen ab, ohne zu bestimmen, was wir ausrechnen wollen; ein Algorithmus, der Nachrichten sortiert, entscheidet dagegen mit darüber, was wir überhaupt für die Welt halten.\n\nMündigkeit im digitalen Zeitalter kann folglich nicht heißen, auf technische Hilfe zu verzichten. Ein solcher Purismus wäre weder durchzuhalten noch wünschenswert. {6} Dazu gehört das Wissen, nach welchen Kriterien eine Maschine auswählt, ebenso wie die Bereitschaft, ihr gelegentlich zu widersprechen. Kants Wahlspruch, man möge den Mut haben, sich des eigenen Verstandes zu bedienen, bedarf insofern keiner Korrektur, wohl aber einer Ergänzung: Es braucht heute auch den Mut, es sich unbequem zu machen.",
+  "options": [
+   "Was dabei schleichend verkümmere, seien just jene Fähigkeiten, deren Ausübung man an die Maschine delegiert habe.",
+   "Aus diesem Grund fordern manche Pädagogen, digitale Geräte ganz aus den Klassenzimmern zu verbannen.",
+   "Es sei, so spottete er, nun einmal überaus bequem, das lästige Geschäft des Denkens anderen zu überlassen.",
+   "Gemeint ist vielmehr die Fähigkeit, zu durchschauen, wem man sein Urteil überlässt, und es notfalls zurückzufordern.",
+   "Daraus auf einen entsprechenden Zuwachs an Mündigkeit zu schließen, wäre allerdings voreilig.",
+   "Diese hatten ihre Bände allerdings noch gegen den erbitterten Widerstand der Zensur durchsetzen müssen.",
+   "Dennoch besteht ein Unterschied zwischen Werkzeugen, die uns Arbeit abnehmen, und solchen, die für uns urteilen.",
+   "Keiner dieser Helfer zwingt uns zu irgendetwas; sie schlagen lediglich vor, und wir folgen ihnen gern."
+  ],
+  "answers": [
+   2,
+   4,
+   7,
+   0,
+   6,
+   3
+  ],
+  "explanations": [
+   "„er“ nimmt den „Königsberger Philosophen“ wieder auf, „bequem“ führt die „Faulheit“ aus; der Folgesatz (Buch, Arzt) liefert das Beispiel für das „Überlassen“ des Denkens. Das Präteritum „spottete“ passt nur zu Kant, nicht zum Nutzer in Absatz 4.",
+   "„Daraus“ bezieht sich auf die beispiellose Verfügbarkeit des Wissens, „entsprechend“ auf deren Ausmaß; das folgende „Denn“ begründet, warum der Schluss voreilig wäre. Der Satz über die Enzyklopädisten und die Zensur scheidet aus: „Denn Verfügbarkeit ist nicht dasselbe wie Aneignung“ begründet nichts, was mit Zensur zu tun hätte.",
+   "„dieser Helfer“ fasst Empfehlungssysteme und Navigationsprogramme zusammen; „Gerade darin“ im Folgesatz meint, dass sie nicht zwingen, sondern nur vorschlagen (Befehl gegenüber Annehmlichkeit).",
+   "Der Konjunktiv I setzt die Wiedergabe von Solbachs Position fort, „dabei“ meint das Abgeben von Entscheidungen; „Wer etwa …“ ist das Beispiel für eine verkümmernde Fähigkeit (Orientierung). „Maschine“ schließt den Kant-Absatz aus.",
+   "„Dennoch“ schränkt die vorherige Relativierung (Buchdruck, alte Klagen) ein; die Unterscheidung „Arbeit abnehmen“ gegenüber „für uns urteilen“ wird unmittelbar danach mit Taschenrechner und Nachrichten-Algorithmus veranschaulicht.",
+   "„vielmehr“ verlangt eine vorausgehende Verneinung („kann nicht heißen …“); „Dazu gehört“ im Folgesatz zählt auf, was zu dieser „Fähigkeit“ gehört. Die Forderung der Pädagogen widerspräche der Absage an den „Purismus“."
+  ]
+ },
+ "lv2": {
+  "title": "Wer soll entscheiden? Fünf Modelle der Demokratie",
+  "sections": [
+   "Dem Konkurrenzmodell zufolge erschöpft sich Demokratie im Wesentlichen in einem Verfahren: Rivalisierende Eliten werben in regelmäßigen Abständen um die Stimmen der Bürger, und wer die Mehrheit erringt, regiert auf Zeit. Dass die Wählerschaft in Sachfragen meist weder informiert noch sonderlich interessiert sei, gilt den Vertretern dieses Ansatzes nicht als Makel, sondern als Ausgangspunkt; vom Volk werde nicht erwartet, dass es regiere, sondern lediglich, dass es eine Regierung abberufen könne. Der Reiz des Modells liegt in seiner Nüchternheit: Es verspricht wenig und hält dieses Wenige zuverlässig. Hochfliegende Erwartungen an den mündigen, stets urteilsfähigen Bürger hält es für eine Überforderung, die zwangsläufig in Enttäuschung münde. Kritiker wenden ein, eine derart ausgedünnte Vorstellung degradiere den Bürger zum Konsumenten, der zwischen fertigen Angeboten wähle, ohne an deren Zustandekommen beteiligt zu sein. Dass die Wahlbeteiligung gerade dort sinkt, wo Parteien einander programmatisch immer ähnlicher werden, lässt sich jedenfalls kaum als Beleg für die Zufriedenheit der Regierten deuten, wenngleich manche Anhänger des Modells genau dies tun.",
+   "Wo das Volk nicht nur Personen wählt, sondern in Abstimmungen selbst über Sachfragen befindet, scheint das demokratische Versprechen am unmittelbarsten eingelöst. Befürworter verweisen darauf, dass Volksentscheide die Regierenden disziplinierten: Schon die bloße Möglichkeit eines Referendums zwinge Parlamente, absehbare Widerstände vorwegzunehmen. Zudem, so heißt es, steige mit der Aussicht auf echte Mitsprache das Interesse an politischen Fragen – eine Erwartung, die sich bislang nur in Teilen bestätigt hat. Die Einwände sind indes gewichtig. Komplexe Materien müssen auf ein Ja oder Nein verkürzt werden, was Kompromisse erschwert; gut organisierte und finanzstarke Gruppen können Kampagnen dominieren; und die Beteiligung fällt, wie Untersuchungen des Politologen Arvid Lohmeier nahelegen, sozial selektiv aus, sodass häufig eine gebildete und wohlhabende Minderheit im Namen aller entscheidet. Ob Abstimmungen Minderheiten gefährden, ist empirisch umstritten. Fest steht lediglich, dass direkte Verfahren dort am besten funktionieren, wo sie repräsentative Institutionen ergänzen, statt sie ersetzen zu wollen – ein Befund, den ihre glühendsten Verfechter ungern zur Kenntnis nehmen.",
+   "Die deliberative Theorie verlagert das Gewicht von der Abstimmung auf das, was ihr vorausgeht. Legitim sei eine Entscheidung nicht schon deshalb, weil eine Mehrheit sie trage, sondern erst dann, wenn sie aus einem Austausch von Gründen hervorgegangen sei, in dem allein das bessere Argument zähle. Präferenzen gelten hier nicht als feste Größen, die bloß zusammenzuzählen wären; sie sollen sich im Gespräch wandeln können. In der Praxis berufen sich auf dieses Ideal ganz unterschiedliche Formate, vom moderierten Bürgerdialog bis zur parlamentarischen Anhörung. Man hat diesem Modell vorgehalten, es setze einen herrschaftsfreien Raum voraus, den es nirgends gibt: Wer redegewandt ist und über Zeit verfügt, setzt sich auch in der vermeintlich offenen Debatte durch. Seine Fürsprecher räumen dies durchaus ein, verstehen ihr Ideal aber als Maßstab der Kritik, nicht als Beschreibung der Wirklichkeit. Ungeklärt bleibt freilich, was zu geschehen hat, wenn die Gründe erschöpft sind und der Dissens fortbesteht – irgendwann muss doch gezählt werden.",
+   "Eine alte Idee erlebt derzeit eine erstaunliche Wiederkehr: die Besetzung politischer Gremien durch das Los. Die historischen Vorbilder reichen bis in die Antike zurück, wo zahlreiche Ämter auf diese Weise vergeben wurden. Zufällig ausgewählte Bürgerräte, so das Argument, bildeten die Bevölkerung getreuer ab als jedes gewählte Parlament, in dem bestimmte Berufsgruppen und Bildungsschichten notorisch überrepräsentiert seien. Da die Ausgelosten keine Wiederwahl anstrebten, könnten sie zudem unbequeme Empfehlungen aussprechen, vor denen Berufspolitiker zurückschreckten. In einem von der Soziologin Mareile Tönnies begleiteten Bürgerrat zur Verkehrspolitik gab nach vier Wochenenden intensiver Beratung rund ein Drittel der Teilnehmenden die ursprüngliche Haltung auf. Skeptiker bemängeln, dass niemand die Ausgelosten zur Rechenschaft ziehen könne und dass ihre Abhängigkeit von den Fachleuten, die sie informieren, eine neue, schwer kontrollierbare Machtposition schaffe. Bislang haben solche Gremien denn auch fast überall nur beratende Funktion; ihre Empfehlungen verschwinden nicht selten in den Schubladen jener Parlamente, die sie einberufen haben.",
+   "In tief gespaltenen Gesellschaften – gespalten etwa entlang sprachlicher oder konfessioneller Linien – kann das Mehrheitsprinzip zur Bedrohung werden, weil dieselben Gruppen dauerhaft unterliegen. Die Konkordanzdemokratie zieht daraus die Konsequenz, möglichst alle relevanten Kräfte an der Regierung zu beteiligen und wichtige Entscheidungen an die Zustimmung jeder Gruppe zu binden. Als Musterbeispiele gelten Staaten, in denen mehrere Sprachgemeinschaften seit Langem unter einem Dach zusammenleben. Ihr unbestreitbares Verdienst besteht darin, Konflikte zu befrieden, die andernfalls leicht gewaltsam ausgetragen würden. Der Preis dafür ist allerdings beträchtlich: Verhandlungen ziehen sich hin, Reformen scheitern am Einspruch Einzelner, und da stets alle mitregieren, fehlt eine Opposition, der die Wähler die Macht übertragen könnten, wenn sie unzufrieden sind. Hinzu kommt, dass die Aushandlung meist hinter verschlossenen Türen zwischen den Spitzen der Lager stattfindet. Das Modell schützt demnach Gruppen, nicht notwendigerweise die Einzelnen in ihnen – und es verfestigt mitunter gerade jene Trennlinien, die es überbrücken soll."
+  ],
+  "items": [
+   {
+    "statement": "… wird ein Einwand angeführt, dessen Berechtigung die Anhänger des Modells selbst zugestehen?",
+    "answer": 2,
+    "explanation": "Abschnitt c: Den Vorwurf, Redegewandte setzten sich durch, „räumen“ die Fürsprecher „durchaus ein“. In Abschnitt b nehmen die Verfechter einen Befund dagegen nur „ungern zur Kenntnis“, in a, d und e sprechen allein die Kritiker."
+   },
+   {
+    "statement": "… wird ein Modell vorgestellt, das geringe Sachkenntnis der Bevölkerung von vornherein einkalkuliert?",
+    "answer": 0,
+    "explanation": "Abschnitt a: Dass die Wählerschaft „weder informiert noch sonderlich interessiert“ sei, gilt hier „nicht als Makel, sondern als Ausgangspunkt“. Abschnitt d spricht nur von der Abhängigkeit der Ausgelosten von Fachleuten – als Einwand, nicht als Prämisse."
+   },
+   {
+    "statement": "… wird angedeutet, dass ein Modell eben die Gegensätze vertiefen kann, die es entschärfen soll?",
+    "answer": 4,
+    "explanation": "Abschnitt e: Die Konkordanzdemokratie „verfestigt mitunter gerade jene Trennlinien, die es überbrücken soll“. Abschnitt d nennt eine neu entstehende Machtposition, also ein anderes, zusätzliches Problem."
+   },
+   {
+    "statement": "… heißt es, ein Instrument entfalte seine Wirkung bereits, ohne überhaupt zum Einsatz zu kommen?",
+    "answer": 1,
+    "explanation": "Abschnitt b: „Schon die bloße Möglichkeit eines Referendums“ zwinge die Parlamente, Widerstände vorwegzunehmen – die Abstimmung muss also gar nicht stattfinden."
+   },
+   {
+    "statement": "… findet sich ein Beleg aus der Praxis dafür, dass Menschen im gemeinsamen Beraten ihre Ansichten revidieren?",
+    "answer": 3,
+    "explanation": "Abschnitt d: Im Bürgerrat gab „rund ein Drittel der Teilnehmenden die ursprüngliche Haltung auf“. Abschnitt c formuliert nur den Anspruch, Präferenzen „sollen sich im Gespräch wandeln können“, liefert aber keinen empirischen Beleg."
+   },
+   {
+    "statement": "… wird als Schwäche benannt, dass unzufriedene Wähler keinen Machtwechsel herbeiführen können?",
+    "answer": 4,
+    "explanation": "Abschnitt e: Da „stets alle mitregieren, fehlt eine Opposition, der die Wähler die Macht übertragen könnten“. In Abschnitt a ist die Abberufung der Regierung gerade möglich; Abschnitt d betrifft die fehlende Rechenschaft Ausgeloster, nicht einen Regierungswechsel."
+   }
+  ]
+ },
+ "lv3": {
+  "title": "Der Thermostat des Planeten",
+  "text": "Es gehört zu den Ironien der Klimadebatte, dass ausgerechnet jene Idee, die jahrzehntelang als Hybris von Technokraten galt, inzwischen in den nüchternen Berichten wissenschaftlicher Gremien auftaucht: der gezielte Eingriff in das Klimasystem der Erde. Unter dem Sammelbegriff Geoengineering firmieren freilich Verfahren, die kaum mehr verbindet als die Größenordnung ihres Anspruchs. Wer sie über einen Kamm schert, wie es in der öffentlichen Auseinandersetzung nahezu regelmäßig geschieht, verfehlt den Kern der Kontroverse.\n\nZu unterscheiden sind zwei Familien. Die erste setzt bei der Ursache der Erwärmung an und will der Atmosphäre Kohlendioxid entziehen – sei es durch Aufforstung, durch die beschleunigte Verwitterung von Gesteinsmehl auf Ackerflächen oder durch Anlagen, die das Gas unmittelbar aus der Umgebungsluft filtern und in tiefen Gesteinsschichten einlagern. Die zweite Familie lässt die Konzentration der Treibhausgase unberührt und zielt stattdessen auf die Strahlungsbilanz: Ein Bruchteil des einfallenden Sonnenlichts soll zurück ins All gelenkt werden, bevor er die Erdoberfläche erwärmen kann. Während die Entnahmeverfahren langsam wirken, teuer sind und im Grunde nachholen, was die Emissionsminderung versäumt hat, verspricht das Strahlungsmanagement eine rasche, verhältnismäßig billige Abkühlung – und ist ebendeshalb das eigentlich brisante Vorhaben.\n\nErörtert werden etwa Vorschläge, tief hängende Meereswolken durch das Versprühen von Salzwasser aufzuhellen oder hoch liegende Eiswolken auszudünnen, damit mehr Wärme entweichen kann. Sie gelten als kleinräumiger steuerbar, sind aber noch kaum erforscht, sodass sich die Debatte fast ausschließlich an einer anderen Variante entzündet. Dieses am weitesten durchdachte Konzept sieht vor, Schwefelverbindungen in die Stratosphäre einzubringen, wo sie feine Schwebteilchen bilden, die das Sonnenlicht streuen. Dass dies im Prinzip funktioniert, ist unstrittig, denn die Natur hat das Experiment mehrfach vorgeführt: Nach dem Ausbruch des philippinischen Vulkans Pinatubo im Jahr 1991 sank die globale Mitteltemperatur vorübergehend um rund ein halbes Grad. Modellrechnungen der Arbeitsgruppe um die Atmosphärenphysikerin Friederike Asmus kommen zu dem Schluss, dass sich mit einer Flotte eigens konstruierter Flugzeuge eine vergleichbare Wirkung dauerhaft aufrechterhalten ließe. Die jährlichen Kosten veranschlagt die Gruppe auf einen niedrigen zweistelligen Milliardenbetrag – eine Summe, die, gemessen an den erwarteten Klimaschäden, geradezu lächerlich anmutet und die, was schwerer wiegt, ein einzelner mittelgroßer Staat aufzubringen vermöchte.\n\nHier beginnt das Unbehagen. Denn eine abgeschirmte Erde wäre keineswegs die Erde vor der Erwärmung. Die Schwebteilchen senken zwar die Durchschnittstemperatur, greifen aber in die Niederschlagsmuster ein, und zwar regional höchst ungleich. Mehrere Simulationen deuten darauf hin, dass sich die Monsunregen in Süd- und Ostasien abschwächen könnten; belastbar sind solche Aussagen einstweilen nicht, da die Modelle gerade bei regionalen Niederschlägen erheblich voneinander abweichen. Sicher ist hingegen, dass die Versauerung der Ozeane ungebremst fortschritte, weil sie von der Kohlendioxidkonzentration abhängt und nicht von der Temperatur. Das Strahlungsmanagement behandelt, um ein viel bemühtes Bild aufzugreifen, das Fieber, nicht die Infektion.\n\nSchwerer noch wiegt ein Einwand, der unter dem Stichwort des Abbruchschocks verhandelt wird. Die Schwebteilchen verbleiben nur ein bis zwei Jahre in der Stratosphäre und müssten folglich unablässig nachgeliefert werden – über Jahrzehnte, womöglich Jahrhunderte, jedenfalls so lange, bis die Treibhausgaskonzentration auf anderem Wege gesunken ist. Würde das Programm jäh unterbrochen, etwa infolge eines Krieges, einer Wirtschaftskrise oder schlicht eines politischen Kurswechsels, so kehrte die bis dahin unterdrückte Erwärmung binnen weniger Jahre zurück, und zwar mit einer Geschwindigkeit, an die sich weder Ökosysteme noch Landwirtschaft anzupassen vermöchten. Man verpflichtete also künftige Generationen auf die Fortführung einer Maßnahme, über die sie nie befunden haben.\n\nAm häufigsten wird gegen die Erforschung solcher Verfahren indes ein Argument ins Feld geführt, das gar nicht physikalischer, sondern psychologischer Natur ist: Schon die Aussicht auf eine technische Notbremse, so die Befürchtung, lasse den Willen erlahmen, Emissionen zu senken. Ob dieses sogenannte moralische Risiko tatsächlich besteht, ist allerdings weniger ausgemacht, als seine ständige Beschwörung vermuten lässt. In einer Befragung, die der Sozialpsychologe Carsten Wiebold mit gut zweitausend Teilnehmenden durchführte, zeigten sich jene, die zuvor über das Strahlungsmanagement informiert worden waren, nicht weniger, sondern tendenziell eher bereit, klimapolitische Maßnahmen zu unterstützen – vermutlich, so Wiebolds Deutung, weil ihnen die Drastik des Vorschlags den Ernst der Lage vor Augen geführt habe. Freilich misst eine solche Erhebung die Einstellungen von Einzelpersonen; wie Regierungen oder Unternehmen reagierten, denen sich ein bequemer Ausweg böte, lässt sich daraus nicht ablesen.\n\nDamit ist die Frage berührt, an der sich die Geister tatsächlich scheiden: Wer dürfte über den Thermostat des Planeten verfügen? Ein völkerrechtliches Regelwerk, das den Einsatz verbindlich ordnete, existiert nicht. Schon die Frage, welches Gremium eine solche Entscheidung überhaupt treffen dürfte – die Vereinten Nationen, eine eigens zu schaffende Behörde oder ein Kreis williger Staaten –, ist völlig offen. Die Politikwissenschaftlerin Ilka Renneberg hält es für wenig wahrscheinlich, dass sich die Staatengemeinschaft je auf eine Zieltemperatur einigen würde, zumal die Interessen offenkundig auseinanderfallen: Was einem von Dürre geplagten Land als Rettung erschiene, könnte ein anderes die Ernte kosten. Wahrscheinlicher sei, dass ein Staat oder eine kleine Koalition in einer akuten Notlage eigenmächtig handle – und damit jeden späteren Wetterschaden andernorts dem Verdacht aussetze, menschengemacht zu sein. Die Zuschreibung von Verantwortung, ohnehin eine der heikelsten Aufgaben der Klimaforschung, würde vollends zum Politikum.\n\nAus alledem ziehen Fachleute gegensätzliche Schlüsse. Eine Gruppe von Forschenden plädiert dafür, das Strahlungsmanagement durch ein internationales Abkommen zu ächten, vergleichbar dem Verbot bestimmter Waffengattungen; schon Freilandversuche seien zu unterlassen, da jede gewonnene Erkenntnis den Einsatz ein Stück näher rücke. Die Gegenseite, der sich auch Asmus zurechnet, hält ebendies für fahrlässig. Unwissen schütze nicht vor dem Einsatz, sondern lediglich vor dem informierten Einsatz; sollte eines Tages eine Regierung in höchster Not zur Tat schreiten, müsse die Wissenschaft wenigstens sagen können, womit zu rechnen sei. Vermittelnde Stimmen schlagen vor, die Forschung zuzulassen, sie aber an strenge Auflagen zu binden: öffentliche Finanzierung, Offenlegung sämtlicher Daten und Verzicht auf Patente, damit kein wirtschaftliches Interesse am Einsatz entstehe. Asmus selbst betont bei jeder Gelegenheit, sie hoffe, dass ihre Flugzeuge niemals abheben.\n\nBemerkenswert ist, wie sehr diese Kontroverse die erste Familie von Verfahren in den Schatten stellt, obwohl gerade sie längst in die Klimaplanung eingegangen ist. Nahezu alle Szenarien, in denen die Erwärmung auf deutlich unter zwei Grad begrenzt wird, setzen stillschweigend voraus, dass der Atmosphäre in der zweiten Jahrhunderthälfte Kohlendioxid in gewaltigem Umfang entzogen wird – mit Technologien, die bislang allenfalls im Pilotmaßstab existieren. Dass dafür Flächen und Energie in einer Größenordnung benötigt würden, die mit Landwirtschaft und Naturschutz in Konkurrenz träte, wird in den Zusammenfassungen für die Politik selten ausbuchstabiert. Die weltweit betriebenen Filteranlagen binden derzeit zusammen nur einen verschwindenden Bruchteil der jährlichen Emissionen. Hier, und nicht in den Flugzeugen der Stratosphärenforscher, liegt womöglich die größere Selbsttäuschung: in einer Wette auf die Zukunft, die bereits abgeschlossen wurde, ohne dass sie jemand so genannt hätte. Wer Geoengineering pauschal verdammt, übersieht, dass ein Teil davon bereits fest einkalkuliert ist; wer es pauschal begrüßt, verkennt, dass der andere Teil ein Problem zu lösen verspricht, indem er ein zweites schafft.",
+  "items": [
+   {
+    "statement": "In der öffentlichen Debatte werden die unterschiedlichen Verfahren nach Darstellung des Textes meist nicht hinreichend auseinandergehalten.",
+    "answer": "r",
+    "explanation": "Der Text sagt, die Verfahren würden „über einen Kamm“ geschoren, „wie es in der öffentlichen Auseinandersetzung nahezu regelmäßig geschieht“."
+   },
+   {
+    "statement": "Von den beiden Verfahrensgruppen stuft der Text die Entnahme von Kohlendioxid als die politisch heiklere ein.",
+    "answer": "f",
+    "explanation": "Als „das eigentlich brisante Vorhaben“ bezeichnet der Text das Strahlungsmanagement, gerade weil es rasch und billig wirkt; die Entnahme gilt als langsam und teuer."
+   },
+   {
+    "statement": "Die Modellrechnungen der Gruppe um Asmus beruhen auf Messdaten, die nach dem Ausbruch des Pinatubo gewonnen wurden.",
+    "answer": "n",
+    "explanation": "Der Text nennt den Pinatubo als Beleg dafür, dass das Prinzip funktioniert, und erwähnt danach die Modellrechnungen. Auf welche Daten sich diese stützen, wird nicht gesagt."
+   },
+   {
+    "statement": "Dass der Schwefeleintrag vergleichsweise wenig kosten würde, wertet der Text uneingeschränkt als Vorzug.",
+    "answer": "f",
+    "explanation": "Die geringe Summe könne „ein einzelner mittelgroßer Staat“ aufbringen, „was schwerer wiegt“ – und genau hier „beginnt das Unbehagen“. Die niedrigen Kosten sind also zugleich ein Risiko."
+   },
+   {
+    "statement": "Eine Abschwächung des asiatischen Monsuns infolge des Schwefeleintrags gilt als wissenschaftlich gesichert.",
+    "answer": "f",
+    "explanation": "Simulationen „deuten darauf hin“, dass der Monsun schwächer werden „könnte“; „belastbar sind solche Aussagen einstweilen nicht“."
+   },
+   {
+    "statement": "Die Versauerung der Meere ließe sich durch eine Abschirmung des Sonnenlichts nicht aufhalten.",
+    "answer": "r",
+    "explanation": "„Sicher ist hingegen, dass die Versauerung der Ozeane ungebremst fortschritte“, da sie von der Kohlendioxidkonzentration und nicht von der Temperatur abhängt."
+   },
+   {
+    "statement": "Ein abrupter Abbruch gilt unter Fachleuten als das wahrscheinlichste Ende eines solchen Programms.",
+    "answer": "n",
+    "explanation": "Der Text nennt mögliche Anlässe für einen Abbruch (Krieg, Wirtschaftskrise, Kurswechsel) und dessen Folgen. Wie wahrscheinlich ein solches Ende im Vergleich zu anderen ist, wird nicht gesagt."
+   },
+   {
+    "statement": "Der Text sieht durch Wiebolds Befragung die Sorge entkräftet, technische Auswege könnten den Klimaschutz insgesamt schwächen.",
+    "answer": "f",
+    "explanation": "Die Befragung erfasse nur „Einstellungen von Einzelpersonen“; wie Regierungen oder Unternehmen reagierten, lasse sich „daraus nicht ablesen“. Die Sorge ist also relativiert, nicht entkräftet."
+   },
+   {
+    "statement": "Renneberg rechnet eher mit dem Alleingang einzelner Staaten als mit einer weltweit abgestimmten Entscheidung.",
+    "answer": "r",
+    "explanation": "Eine Einigung auf eine Zieltemperatur hält sie für „wenig wahrscheinlich“; „wahrscheinlicher sei“, dass ein Staat oder eine kleine Koalition „eigenmächtig handle“."
+   },
+   {
+    "statement": "Die Befürworter einer Ächtung lehnen auch Experimente unter freiem Himmel ab.",
+    "answer": "r",
+    "explanation": "„Schon Freilandversuche seien zu unterlassen“, weil jede Erkenntnis den Einsatz näher rücke."
+   },
+   {
+    "statement": "Der großtechnischen Entnahme von Kohlendioxid steht vor allem der Mangel an geeigneten unterirdischen Lagerstätten entgegen.",
+    "answer": "n",
+    "explanation": "Der Text sagt lediglich, die Technologien existierten „allenfalls im Pilotmaßstab“ und bänden bislang nur einen verschwindenden Bruchteil der Emissionen. Über Lagerstätten als Hindernis äußert er sich nicht."
+   }
+  ],
+  "gist": {
+   "options": [
+    "Sonnenschirm für die Erde: Warum die Abkühlung der Atmosphäre technisch längst machbar ist",
+    "Zwischen Notbremse und Selbsttäuschung: Was Eingriffe ins Klimasystem versprechen und was sie verschweigen",
+    "Irrweg der Technokraten: Weshalb die Forschung zum Geoengineering eingestellt werden sollte"
+   ],
+   "answer": 1,
+   "explanation": "Der Text wägt Versprechen und Risiken beider Verfahrensfamilien ab und endet mit der Warnung vor pauschalem Verdammen wie pauschalem Begrüßen. Die erste Überschrift greift nur die Machbarkeit des Strahlungsmanagements heraus, die dritte unterstellt eine Ablehnung der Forschung, die der Text nicht vertritt."
+  }
+ },
+ "sb": {
+  "title": "Auf Zeit geforscht",
+  "text": "Dass die deutschen Hochschulen chronisch unterfinanziert seien, gehört zu den wenigen Aussagen, {1} die in der Wissenschaftspolitik Einigkeit herrscht. Strittig ist allenfalls, {2} dieser Zustand zurückzuführen ist. Während die Grundmittel, aus denen Dauerstellen bezahlt werden, seit Jahren kaum {3} mit den Studierendenzahlen halten, ist der Anteil befristet vergebener Drittmittel stetig gewachsen. Forschung wird damit zunehmend aus Töpfen bezahlt, die nach wenigen Jahren versiegen. Die Folgen liegen {4} der Hand: Wer sein Gehalt aus einem Projekt bezieht, {5} Laufzeit drei Jahre beträgt, kann schwerlich unbefristet eingestellt werden.\n\nSo kommt es, dass die überwiegende Mehrheit des wissenschaftlichen Personals unterhalb der Professur auf Zeit beschäftigt ist – {6} aller Beteuerungen, man wolle verlässliche Karrierewege schaffen. Die Befürworter des Systems machen {7}, nur die regelmäßige Erneuerung des Personals {8} die Forschung innovativ; andernfalls bliebe dem Nachwuchs der Zugang auf Jahre {9} versperrt. Dieses Argument {10} nicht einer gewissen Plausibilität, es übersieht jedoch, dass sich Daueraufgaben wie Lehre und Laborbetreuung nicht mit ständig wechselndem Personal {11}.\n\n{12} hat auch die Politik das Problem erkannt, jedenfalls deuten die seit Jahren angekündigten Reformen der einschlägigen Gesetze darauf hin. Die {13} Entwürfe stoßen freilich auf Widerstand von beiden Seiten: Den Gewerkschaften gehen sie nicht weit genug, die Hochschulleitungen {14} warnen vor einem Verlust an Flexibilität. Solange aber die Grundfinanzierung nicht angehoben wird, {15} jede Neuregelung der Befristung ins Leere laufen. Denn eine Universität, die nur über befristete Mittel {16}, kann beim besten Willen keine unbefristeten Verträge anbieten. Daran ändert auch der Hinweis nichts, andere Länder kämen mit weit weniger Befristungen aus.\n\nDie Leidtragenden sind {17} die Beschäftigten selbst, die {18} mit Anfang vierzig häufig gezwungen sehen, die Wissenschaft zu verlassen – in einem Alter, {19} der außeruniversitäre Arbeitsmarkt ihnen kaum noch offensteht. Dass darunter auch die Qualität der Forschung leidet, {20} kaum eines Beweises: Wer alle zwei Jahre um seine Weiterbeschäftigung {21} muss, wird riskante, langfristige Vorhaben meiden und stattdessen auf rasch {22} Ergebnisse setzen. Der Wissenschaft entgeht damit womöglich gerade das, was sie am dringendsten bräuchte.",
+  "gaps": [
+   {
+    "options": [
+     "an",
+     "über",
+     "von",
+     "um"
+    ],
+    "answer": 1,
+    "explanation": "„Einigkeit herrscht über etwas“ (Akkusativ): Aussagen, über die Einigkeit herrscht. „von“ verlangte den Dativ („von denen“), „an“ und „um“ verbinden sich nicht mit „Einigkeit herrschen“."
+   },
+   {
+    "options": [
+     "wodurch",
+     "woran",
+     "wozu",
+     "worauf"
+    ],
+    "answer": 3,
+    "explanation": "„zurückführen auf“ verlangt das Pronominaladverb „worauf“. Die anderen Formen passen zu „verursachen durch“, „liegen an“ oder „führen zu“, nicht aber zu „zurückzuführen sein“."
+   },
+   {
+    "options": [
+     "Schritt",
+     "Stand",
+     "Maß",
+     "Fuß"
+    ],
+    "answer": 0,
+    "explanation": "Feste Verbindung „mit etwas Schritt halten“ (= mithalten). „Maß halten“ und „standhalten“ stehen ohne „mit“, „Fuß fassen“ hat ein anderes Verb."
+   },
+   {
+    "options": [
+     "in",
+     "an",
+     "auf",
+     "bei"
+    ],
+    "answer": 2,
+    "explanation": "Redewendung „etwas liegt auf der Hand“ (= ist offensichtlich). „in der Hand liegen“ bräuchte einen Besitzer („in ihrer Hand“) und bedeutet etwas anderes."
+   },
+   {
+    "options": [
+     "deren",
+     "dem",
+     "welches",
+     "dessen"
+    ],
+    "answer": 3,
+    "explanation": "Relativpronomen im Genitiv zum Neutrum „Projekt“: ein Projekt, dessen Laufzeit … beträgt. „deren“ bezöge sich auf ein Femininum oder einen Plural."
+   },
+   {
+    "options": [
+     "zuwider",
+     "ungeachtet",
+     "abgesehen",
+     "trotzdem"
+    ],
+    "answer": 1,
+    "explanation": "„ungeachtet“ ist eine Präposition mit Genitiv („aller Beteuerungen“). „zuwider“ steht nach einem Dativ, „abgesehen“ braucht „von“, „trotzdem“ ist ein Adverb und keine Präposition."
+   },
+   {
+    "options": [
+     "gültig",
+     "Geltung",
+     "geltend",
+     "gelten"
+    ],
+    "answer": 2,
+    "explanation": "Funktionsverbgefüge „etwas geltend machen“ (= als Argument vorbringen). „gültig machen“ hieße „in Kraft setzen“, „Geltung“ verlangt „verschaffen“."
+   },
+   {
+    "options": [
+     "halten",
+     "halte",
+     "hielt",
+     "gehalten"
+    ],
+    "answer": 1,
+    "explanation": "Indirekte Rede nach „machen geltend“: Konjunktiv I, 3. Person Singular („die Erneuerung halte“). „halten“ wäre Plural, „hielt“ Indikativ Präteritum."
+   },
+   {
+    "options": [
+     "hinweg",
+     "hindurch",
+     "hinein",
+     "hinaus"
+    ],
+    "answer": 3,
+    "explanation": "Feste Verbindung „auf Jahre hinaus“ (= für lange Zeit). „hinweg“ steht mit „über“ („über Jahre hinweg“), „hindurch“ nach einem bloßen Akkusativ („Jahre hindurch“)."
+   },
+   {
+    "options": [
+     "entbehrt",
+     "verzichtet",
+     "fehlt",
+     "mangelt"
+    ],
+    "answer": 0,
+    "explanation": "„einer Sache entbehren“ regiert den Genitiv („einer gewissen Plausibilität“). „verzichten“ verlangt „auf“, „fehlen“ und „mangeln“ werden unpersönlich mit „an“ gebraucht („es mangelt an …“)."
+   },
+   {
+    "options": [
+     "bewältigt werden",
+     "zu bewältigen sind",
+     "bewältigen lassen",
+     "bewältigen können"
+    ],
+    "answer": 2,
+    "explanation": "Das „sich“ im Nebensatz verlangt die Passiversatzform „sich bewältigen lassen“. „bewältigt werden“ und „zu bewältigen sind“ wären ohne „sich“ richtig."
+   },
+   {
+    "options": [
+     "Scheinbar",
+     "Vorgeblich",
+     "Anschaulich",
+     "Anscheinend"
+    ],
+    "answer": 3,
+    "explanation": "„anscheinend“ drückt eine begründete Vermutung aus („jedenfalls deuten … darauf hin“). „scheinbar“ hieße, es sehe nur so aus und sei in Wahrheit anders; „vorgeblich“ unterstellte einen Vorwand."
+   },
+   {
+    "options": [
+     "bislang vorgelegten",
+     "bislang vorlegenden",
+     "bislang vorzulegenden",
+     "bislang vorgelegte"
+    ],
+    "answer": 0,
+    "explanation": "Partizip II als Attribut (passivisch, abgeschlossen), nach bestimmtem Artikel im Plural mit der Endung -en: „die bislang vorgelegten Entwürfe“. Das Gerundivum „vorzulegenden“ widerspräche „bislang“."
+   },
+   {
+    "options": [
+     "demnach",
+     "mithin",
+     "wider",
+     "wiederum"
+    ],
+    "answer": 3,
+    "explanation": "Das Adverb „wiederum“ (= ihrerseits, hingegen) stellt die Hochschulleitungen den Gewerkschaften gegenüber. „demnach“ und „mithin“ zögen eine Folgerung, wo ein Gegensatz gemeint ist; „wider“ ist eine Präposition mit der Bedeutung „gegen“."
+   },
+   {
+    "options": [
+     "dürfte",
+     "dürfe",
+     "bedürfte",
+     "durfte"
+    ],
+    "answer": 0,
+    "explanation": "„dürfte“ (Konjunktiv II von „dürfen“) drückt eine vorsichtige Vermutung aus. „dürfe“ wäre indirekte Rede, „durfte“ Vergangenheit, „bedürfte“ verlangte ein Genitivobjekt."
+   },
+   {
+    "options": [
+     "besitzt",
+     "verfügt",
+     "bezieht",
+     "erhält"
+    ],
+    "answer": 1,
+    "explanation": "Nur „verfügen“ wird mit „über“ + Akkusativ gebraucht; „besitzen“, „beziehen“ und „erhalten“ haben ein direktes Akkusativobjekt."
+   },
+   {
+    "options": [
+     "nicht zumindest",
+     "zuletzt nicht",
+     "nicht zuletzt",
+     "nicht letztens"
+    ],
+    "answer": 2,
+    "explanation": "Feste Wendung „nicht zuletzt“ (= ganz besonders auch). Die anderen Kombinationen existieren als Wendung nicht oder kehren den Sinn um."
+   },
+   {
+    "options": [
+     "ihnen",
+     "sich",
+     "sie",
+     "einander"
+    ],
+    "answer": 1,
+    "explanation": "„sich gezwungen sehen, etwas zu tun“ ist reflexiv; das Reflexivpronomen der 3. Person Plural lautet „sich“."
+   },
+   {
+    "options": [
+     "indem",
+     "in das",
+     "in dem",
+     "zu dem"
+    ],
+    "answer": 2,
+    "explanation": "Relativsatz zu „Alter“ (Neutrum, Dativ nach „in“ auf die Frage „wann?“): ein Alter, in dem … Die Konjunktion „indem“ (zusammengeschrieben) gibt ein Mittel an und passt hier nicht."
+   },
+   {
+    "options": [
+     "braucht",
+     "benötigt",
+     "erfordert",
+     "bedarf"
+    ],
+    "answer": 3,
+    "explanation": "Nur „bedürfen“ regiert den Genitiv („eines Beweises“); die drei anderen Verben verlangen den Akkusativ („einen Beweis“)."
+   },
+   {
+    "options": [
+     "befürchten",
+     "bangen",
+     "sorgen",
+     "scheuen"
+    ],
+    "answer": 1,
+    "explanation": "„um etwas bangen“ (= Angst haben, etwas zu verlieren). „befürchten“ und „scheuen“ sind transitiv, „sorgen“ stünde reflexiv („sich um etwas sorgen“)."
+   },
+   {
+    "options": [
+     "verwertende",
+     "verwerfliche",
+     "verwertbare",
+     "verwirkte"
+    ],
+    "answer": 2,
+    "explanation": "Die Ableitung auf „-bar“ drückt die Möglichkeit aus: Ergebnisse, die sich rasch verwerten lassen. „verwertende“ wäre aktivisch (die Ergebnisse verwerten nichts), „verwerflich“ heißt „moralisch zu verurteilen“, „verwirkt“ heißt „durch eigenes Verschulden verloren“."
+   }
+  ]
+ },
+ "hv1": {
+  "topic": "Tierversuche in der Forschung – notwendig, überschätzt oder nicht zu rechtfertigen?",
+  "speakers": [
+   {
+    "name": "Jonas Riedel",
+    "voice": "m",
+    "text": "Also, ich mache gerade meine Masterarbeit in einem Labor, das mit Organoiden arbeitet, das sind so winzige Gewebestrukturen aus menschlichen Zellen. Und ja, das ist faszinierend, man kann damit unglaublich viel testen, wofür man früher Mäuse gebraucht hätte. Trotzdem ärgert es mich, wenn in Talkshows so getan wird, als könnte man morgen alle Tierställe schließen. Ein Mini-Darm in der Petrischale hat nun mal kein Immunsystem, keinen Blutkreislauf, kein Gehirn, das mitredet. Wenn ich wissen will, wie ein Wirkstoff in der Leber abgebaut wird und was die Abbauprodukte dann, sagen wir, im Herzen anrichten, dann komme ich mit isolierten Zellen eben nicht weiter. Noch nicht, muss man vielleicht sagen. Aber dieses Noch kann dauern."
+   },
+   {
+    "name": "Marlene Kowalczyk",
+    "voice": "f",
+    "text": "Ich bin Tierärztin und sitze seit Jahren in einer Kommission, die Versuchsanträge prüft. Die Leute erwarten immer, dass ich entweder flammend dafür oder dagegen bin. Bin ich nicht. Was mich umtreibt, ist etwas anderes: Ich sehe Anträge, da sind die Gruppen so klein, dass am Ende statistisch gar nichts herauskommen kann. Oder es wird wiederholt, was woanders längst gemacht wurde, bloß hat es nie jemand veröffentlicht, weil das Ergebnis negativ war. Dann sind zwanzig, dreißig Tiere gestorben, und die Wissenschaft ist keinen Deut klüger. Über die große Grundsatzfrage kann man lange streiten, da hat jeder seine Haltung. Aber dass ein Versuch, wenn er schon stattfindet, wenigstens etwas taugen muss, darauf sollten wir uns doch einigen können."
+   },
+   {
+    "name": "Timo Brandstetter",
+    "voice": "m",
+    "text": "Ich höre in dieser Debatte immer dieselbe Rechnung: so und so viele Tiere auf der einen Seite, so und so viele gerettete Patienten auf der anderen. Und dann heißt es, na bitte, das lohnt sich doch. Mich überzeugt schon die Art der Rechnung nicht. Wir würden ja auch nicht an Menschen forschen, die nicht eingewilligt haben, selbst wenn der Ertrag gewaltig wäre – da sagen wir zu Recht, das geht nicht, Punkt. Warum soll das bei einem Wesen, das Schmerz und Angst empfindet, plötzlich eine Frage der Bilanz sein? Weil es nicht sprechen kann? Ich weiß, dass das unbequem ist, und ich nehme selbst Medikamente, die so getestet wurden. Aber dass etwas nützt, macht es eben noch nicht legitim."
+   },
+   {
+    "name": "Susanne Albers",
+    "voice": "f",
+    "text": "Meine Tochter hat eine seltene Stoffwechselerkrankung. Dass sie heute zur Schule geht, verdankt sie einer Therapie, die es ohne Versuche an Mäusen und, ja, auch an Hunden nicht gäbe. Ich sage das nicht, um jemandem den Mund zu verbieten; ich verstehe das Unbehagen, ich teile es sogar. Nur fällt mir auf, dass die Forderung nach einem Ausstieg meistens von Leuten kommt, die gesund sind. Das ist kein Vorwurf. Aber dann möchte ich, dass man den Satz zu Ende spricht: Ausstieg heißt, dass bestimmte Behandlungen später kommen oder gar nicht. Und das trifft nicht irgendwen, das trifft Kinder wie meine. Wenn jemand das weiß und trotzdem dabei bleibt, gut, dann können wir reden."
+   },
+   {
+    "name": "Emre Yıldız",
+    "voice": "m",
+    "text": "Im Pharmaziestudium lernt man ziemlich früh eine Zahl, die einen stutzig macht: Von den Wirkstoffen, die im Tier vielversprechend aussehen, scheitert der allergrößte Teil später in den klinischen Studien, je nach Gebiet neun von zehn. Manche wirken beim Menschen schlicht nicht, andere haben Nebenwirkungen, die keine Ratte je gezeigt hat. Das heißt nicht, dass das Tiermodell wertlos wäre, so weit würde ich nicht gehen. Aber wir behandeln es wie einen verlässlichen Türsteher, und das ist es offensichtlich nicht. Eine Maus ist kein kleiner Mensch, sie wird anders alt, sie verstoffwechselt anders. Bevor wir also darüber streiten, ob der Zweck die Mittel heiligt, sollten wir fragen, ob die Mittel den Zweck überhaupt erreichen."
+   },
+   {
+    "name": "Katharina Oberhofer",
+    "voice": "f",
+    "text": "Ich habe als Journalistin zwei Jahre gebraucht, um eine Genehmigung für Dreharbeiten in einer Versuchstierhaltung zu bekommen. Zwei Jahre! Und als ich dann drin war, war ich, ehrlich gesagt, überrascht – es war sehr viel unspektakulärer, als die Bilder im Kopf es nahegelegt hatten. Genau das ist der Punkt. Solange die Institute ihre Türen verrammeln, aus Angst vor Anfeindungen, was ich menschlich ja nachvollziehen kann, bestimmen eben heimlich gedrehte Aufnahmen von Aktivisten das Bild. Ich will damit gar nicht sagen, dass dann alles gut wäre oder dass die Leute es danach richtig fänden. Vielleicht fänden sie es sogar schlimmer. Aber eine Gesellschaft kann nur über etwas urteilen, das sie zu sehen bekommt."
+   },
+   {
+    "name": "Henrik Paulsen",
+    "voice": "m",
+    "text": "Ich war dreißig Jahre Tierpfleger an einem Forschungsinstitut, und ich bin auf Familienfeiern oft genug schief angeschaut worden. Wie kannst du nur, die armen Mäuse. Gesagt wurde das gern, während nebenan der Schweinebraten aufgetragen wurde. Ich will da niemandem den Appetit verderben. Aber rechnen Sie mal nach: In den Laboren hierzulande sind es ein paar Millionen Tiere im Jahr, in den Schlachthöfen ein Vielfaches davon, Hunderte Millionen. Und für die Maus gibt es eine Kommission, einen Antrag, eine Begründung; für das Masthuhn interessiert sich kein Mensch. Verstehen Sie mich nicht falsch, ich fand an meiner Arbeit nicht alles schön. Nur wer sich über das eine aufregt und beim anderen zugreift, den kann ich schwer ernst nehmen."
+   },
+   {
+    "name": "Lea Sommerfeld",
+    "voice": "f",
+    "text": "Was mich im Medizinstudium wirklich irritiert hat: Alle sagen, sie wollen weg vom Tierversuch, die Politik, die Unis, sogar die Industrie. Und dann schaut man, wohin das Fördergeld fließt, und für tierfreie Methoden bleibt ein Bruchteil, ein paar Prozent vielleicht. Dazu kommt, dass die Zulassungsbehörden für neue Medikamente nach wie vor Daten aus Tierstudien verlangen. Selbst wenn eine Firma ein besseres Verfahren hätte, müsste sie den Tierversuch also zusätzlich machen. Wer soll da umsteigen? Ich glaube gar nicht, dass es an gutem Willen fehlt oder dass die Methoden prinzipiell nichts taugen. Es fehlt an Anreizen. Solange das alte Verfahren vorgeschrieben und bezahlt wird, bleibt das neue eine Fleißarbeit für Idealisten."
+   }
+  ],
+  "statements": [
+   "Die Kritik an Tierversuchen wirkt widersprüchlich angesichts des üblichen Umgangs mit Nutztieren.",
+   "Gegner von Tierversuchen sollten die Konsequenzen ihrer Forderung für Kranke klar benennen.",
+   "Versuche für die Grundlagenforschung sind schwerer zu rechtfertigen als solche für konkrete Therapien.",
+   "Tierfreie Verfahren können das Zusammenspiel der Organe im Körper bislang nicht abbilden.",
+   "Fördermittel und Zulassungsregeln verhindern, dass sich Ersatzmethoden in der Praxis durchsetzen.",
+   "Viele Versuche sind methodisch so mangelhaft, dass die Tiere ohne Erkenntnisgewinn sterben.",
+   "Die Aussagekraft von Tierversuchen für den Menschen wird erheblich überschätzt.",
+   "Strengere Kontrollen haben die Zahl der Versuchstiere in den letzten Jahren deutlich gesenkt.",
+   "Auch ein großer medizinischer Ertrag rechtfertigt es nicht, empfindungsfähigen Wesen Leid zuzufügen.",
+   "Nur wenn Forschungseinrichtungen Einblick gewähren, kann sich die Öffentlichkeit ein begründetes Urteil bilden."
+  ],
+  "answers": [
+   3,
+   5,
+   8,
+   1,
+   6,
+   9,
+   0,
+   4
+  ],
+  "explanations": [
+   "Jonas Riedel lobt die Organoide, betont aber: kein Immunsystem, kein Blutkreislauf – wie ein Wirkstoff in der Leber abgebaut wird und was dann im Herzen geschieht, zeigen isolierte Zellen „noch nicht“. Dass Geld oder Vorschriften bremsen, sagt er nicht.",
+   "Marlene Kowalczyk lässt die Grundsatzfrage ausdrücklich offen; ihr Punkt sind zu kleine Gruppen und unnötige Wiederholungen: Tiere sterben, „und die Wissenschaft ist keinen Deut klüger“.",
+   "Timo Brandstetter lehnt schon die Kosten-Nutzen-Rechnung ab: „dass etwas nützt, macht es eben noch nicht legitim“ – bei Wesen, die „Schmerz und Angst“ empfinden.",
+   "Susanne Albers verlangt, „dass man den Satz zu Ende spricht“: Ein Ausstieg bedeute spätere oder fehlende Behandlungen für kranke Kinder. Sie fordert Ehrlichkeit über die Folgen, kein Redeverbot.",
+   "Emre Yıldız verweist darauf, dass die meisten im Tier erfolgreichen Wirkstoffe beim Menschen scheitern; das Tiermodell sei kein „verlässlicher Türsteher“. Er kritisiert die Übertragbarkeit, nicht die Planung einzelner Versuche.",
+   "Katharina Oberhofer kritisiert die verschlossenen Türen der Institute: „Eine Gesellschaft kann nur über etwas urteilen, das sie zu sehen bekommt.“ Ob das Urteil dann günstiger ausfiele, lässt sie offen.",
+   "Henrik Paulsen stellt die wenigen Millionen Versuchstiere den Hunderten Millionen Schlachttieren gegenüber: Wer sich über das eine aufregt „und beim anderen zugreift“, sei schwer ernst zu nehmen.",
+   "Lea Sommerfeld sieht das Hindernis in den Anreizen: wenig Fördergeld für tierfreie Methoden und Behörden, die weiterhin Tierstudien verlangen. Die Methoden selbst hält sie – anders als Jonas Riedel – nicht für das Problem."
+  ]
+ },
+ "hv2": {
+  "title": "Klüger nach dem Krach? Was sich aus Wirtschaftskrisen lernen lässt",
+  "intro": "Sie hören ein Radiogespräch mit der Wirtschaftshistorikerin Judith Kellermann über Krisen und die Frage, ob Gesellschaften aus ihnen lernen.",
+  "speakers": {
+   "A": {
+    "name": "Benedikt Hauser (Moderator)",
+    "voice": "m"
+   },
+   "B": {
+    "name": "Prof. Judith Kellermann",
+    "voice": "f"
+   }
+  },
+  "transcript": [
+   {
+    "speaker": "A",
+    "text": "Herzlich willkommen zu „Horizonte“, dem Wissenschaftsgespräch am Abend. Finanzkrisen, Inflationsschübe, Energieknappheit – man hat den Eindruck, die Krise sei zum Dauerzustand geworden. Und jedes Mal heißt es: Daraus müssen wir lernen. Ob das überhaupt geht, darüber spreche ich heute mit Judith Kellermann, Professorin für Wirtschaftsgeschichte. Frau Kellermann, lernen wir aus Krisen?"
+   },
+   {
+    "speaker": "B",
+    "text": "Guten Abend. Also, ich muss gestehen, bei der Formulierung zucke ich immer ein wenig zusammen. Nicht, weil ich sie für falsch hielte, sondern weil dahinter meist eine bestimmte Erwartung steckt: dass die Geschichte so etwas wie ein Rezeptbuch sei. Man schlägt nach, Seite 1929, und da steht dann, was zu tun ist. So funktioniert das leider nicht. Jede Krise hat ihre eigenen Umstände. Was die Geschichte liefert, sind keine Anweisungen, sondern eher, wie soll ich sagen, ein Vorrat an Fragen. Sie zeigt uns, was alles schiefgehen kann, und das ist schon eine ganze Menge wert."
+   },
+   {
+    "speaker": "A",
+    "text": "Aber es gibt doch Muster. Sonst könnten Sie als Historikerin ja gar nichts Allgemeines sagen."
+   },
+   {
+    "speaker": "B",
+    "text": "Doch, natürlich gibt es die. Nur liegen sie woanders, als man denkt. Viele suchen das Gemeinsame im Auslöser: Mal ist es eine neue Technik, auf die spekuliert wird, mal sind es Immobilien, mal Staatsschulden. Die Auslöser sind aber gerade das, was wechselt. Was sich erstaunlich hartnäckig wiederholt, ist die Stimmung davor, und ich meine nicht die Panik, die kommt ja erst hinterher. Vor nahezu jedem großen Zusammenbruch finden Sie in den Zeitungen, in den Reden, auch in der Fachliteratur die Überzeugung, man lebe in einer neuen Epoche, in der die alten Regeln außer Kraft gesetzt seien. In den zwanziger Jahren des letzten Jahrhunderts war das so, und in den Jahren vor 2008 klang es fast wortgleich."
+   },
+   {
+    "speaker": "A",
+    "text": "Bleiben wir bei diesen beiden Daten. 1929 und 2008 werden ja ständig verglichen. Hat die Politik 2008 denn etwas aus der Weltwirtschaftskrise gelernt?"
+   },
+   {
+    "speaker": "B",
+    "text": "Ja, und zwar ganz bewusst. Anfang der dreißiger Jahre haben Notenbanken und Regierungen zugesehen, wie Banken reihenweise zusammenbrachen, und sie haben obendrein gespart. Das hat aus einem Börsenkrach eine jahrelange Depression gemacht. Die Verantwortlichen von 2008 kannten diese Geschichte sehr genau, einige hatten selbst darüber geforscht. Sie haben also das Gegenteil getan: die Märkte mit Geld versorgt, Banken gestützt, Konjunkturprogramme aufgelegt. Und für die akute Phase, das möchte ich betonen, war das richtig. Die Arbeitslosigkeit ist zwar gestiegen, aber nirgends auch nur annähernd auf die Werte der dreißiger Jahre."
+   },
+   {
+    "speaker": "A",
+    "text": "Für die akute Phase, sagen Sie. Das klingt nach einem Aber."
+   },
+   {
+    "speaker": "B",
+    "text": "Das ist auch eines. Wer einmal gerettet wurde, rechnet damit, wieder gerettet zu werden. Wenn große Institute davon ausgehen können, dass der Staat sie im Ernstfall auffängt, dann gehen sie höhere Risiken ein, als sie es sonst täten. Die Gewinne behalten sie ja, die Verluste trägt im Zweifel die Allgemeinheit. Insofern hat die erfolgreiche Lehre aus der einen Krise womöglich den Boden für die nächste bereitet. Das meine ich gar nicht als Vorwurf, man hatte 2008 keine gute Alternative. Aber es zeigt: Eine Lehre ist nie umsonst zu haben."
+   },
+   {
+    "speaker": "A",
+    "text": "Nun wurden nach 1929 ja durchaus strenge Regeln für Banken eingeführt. Warum haben die nicht gehalten?"
+   },
+   {
+    "speaker": "B",
+    "text": "Sie haben gehalten, jahrzehntelang sogar, und genau das wurde ihnen zum Verhängnis. Man sagt oft, die Lehren würden vergessen, weil die Generation abtritt, die die Krise erlebt hat. Da ist etwas dran, aber es ist, glaube ich, nur die halbe Erklärung. Entscheidender ist ein Paradox: Wenn Schutzvorschriften funktionieren, passiert nichts. Und wenn lange nichts passiert, erscheinen die Vorschriften als überflüssige Last, als Bürokratie, die angeblich das Geschäft behindert. Dann werden sie gelockert, mit Argumenten, die im Moment durchaus einleuchten. Der Erfolg der Regel schafft also die Gründe für ihre Abschaffung."
+   },
+   {
+    "speaker": "A",
+    "text": "Es gibt ja auch den umgekehrten Fall: dass eine Gesellschaft etwas sehr gut im Gedächtnis behält. In Deutschland wird gern auf die Inflation von 1923 verwiesen."
+   },
+   {
+    "speaker": "B",
+    "text": "Ein sehr gutes Beispiel, und ein heikles. Die Hyperinflation ist bei uns tief im kollektiven Gedächtnis verankert, die Bilder von den Schubkarren voller Geldscheine kennt jedes Schulkind. Viel blasser ist die Erinnerung an die Jahre um 1931, als eine strikte Sparpolitik und fallende Preise die Massenarbeitslosigkeit verschärften. Dabei war es nach Auffassung der meisten meiner Kolleginnen und Kollegen eher diese zweite Erfahrung, die die Demokratie zermürbt hat. Erinnerung ist eben selektiv. Und eine Gesellschaft, die nur eine von zwei Katastrophen im Kopf hat, läuft Gefahr, sich aus Angst vor der einen der anderen auszuliefern."
+   },
+   {
+    "speaker": "A",
+    "text": "Wie steht es um die Ökonomen selbst? Die müssten doch die Hüter dieses Wissens sein."
+   },
+   {
+    "speaker": "B",
+    "text": "Müssten sie. Tatsächlich ist die Wirtschaftsgeschichte seit den achtziger Jahren an vielen Fakultäten aus den Pflichtveranstaltungen verschwunden, Lehrstühle wurden umgewidmet. Man konnte ein ausgezeichnetes Examen ablegen, ohne je von einem Bankensturm gehört zu haben. Die Studierenden lernten elegante Modelle, und gegen Eleganz habe ich gar nichts, aber sie lernten nicht die Situationen kennen, in denen diese Modelle versagt hatten. Ich will fair sein: Nach 2008 hat sich einiges gebessert, es gibt neue Kurse, auch auf Druck der Studierenden. Aber von einer echten Verankerung im Lehrplan sind wir weit entfernt."
+   },
+   {
+    "speaker": "A",
+    "text": "Dann frage ich Sie direkt: Können Historikerinnen die nächste Krise vorhersagen?"
+   },
+   {
+    "speaker": "B",
+    "text": "Nein. Und wer das behauptet, dem sollten Sie misstrauen. Ich vergleiche unsere Lage gern mit der Erdbebenforschung. Die Seismologie kann recht zuverlässig sagen, wo die Spannungen im Gestein groß sind. Wann es bebt, nächste Woche oder in vierzig Jahren, kann sie nicht sagen. Ähnlich können wir Verwundbarkeiten erkennen: schnell wachsende Schulden, neuartige Finanzprodukte, die kaum jemand durchschaut, eine allgemeine Sorglosigkeit. Den Zeitpunkt und den Anlass kennen wir nicht. Das heißt übrigens nicht, dass man machtlos wäre – in Erdbebengebieten baut man ja auch anders."
+   },
+   {
+    "speaker": "A",
+    "text": "Und wo sehen Sie heute solche Spannungen?"
+   },
+   {
+    "speaker": "B",
+    "text": "Sie möchten, dass ich einen Markt nenne, und den Gefallen tue ich Ihnen nicht, das wäre unseriös. Was mich aber tatsächlich beschäftigt, ist etwas Strukturelles: Nach 2008 hat man die Banken deutlich strenger reguliert, sie müssen mehr Eigenkapital vorhalten, und das ist gut so. Nur verschwindet Risiko nicht, es wandert. Ein beträchtlicher Teil der Kreditvergabe findet inzwischen bei Fonds und anderen Finanzfirmen statt, für die diese Regeln nicht gelten und über die die Aufsicht viel weniger weiß. Wir haben die Vordertür verriegelt, und nun schauen wir nicht mehr so genau hin, was an der Hintertür geschieht."
+   },
+   {
+    "speaker": "A",
+    "text": "Zum Schluss: Wenn die Geschichte kein Rezeptbuch ist, was wäre dann für Sie echtes Lernen aus Krisen?"
+   },
+   {
+    "speaker": "B",
+    "text": "Zunächst einmal Bescheidenheit. Wir werden Krisen nicht abschaffen, und jede Politik, die das verspricht, ist mir verdächtig. Echtes Lernen hieße, sich darauf einzurichten, dass etwas schiefgeht, von dem wir heute nichts ahnen. Also Puffer vorzuhalten: Reserven bei den Banken, Spielräume in den Staatshaushalten, Lagerbestände, die in guten Zeiten wie Verschwendung aussehen. Das ist unpopulär, weil es kostet und sich im besten Fall nie auszahlt. Aber ein System, das auf höchste Effizienz getrimmt ist, hat eben keine Reserven, wenn es darauf ankommt."
+   },
+   {
+    "speaker": "A",
+    "text": "Judith Kellermann, herzlichen Dank für das Gespräch."
+   },
+   {
+    "speaker": "B",
+    "text": "Ich danke Ihnen."
+   }
+  ],
+  "items": [
+   {
+    "question": "Weshalb steht Frau Kellermann der Formel vom „Lernen aus Krisen“ reserviert gegenüber?",
+    "options": [
+     "Weil sie suggeriert, die Vergangenheit halte fertige Handlungsanleitungen bereit.",
+     "Weil sich Krisen ihrer Ansicht nach grundsätzlich nicht miteinander vergleichen lassen.",
+     "Weil sie die Formel in der Sache für unzutreffend hält."
+    ],
+    "answer": 0,
+    "explanation": "Sie stört die Erwartung, die Geschichte sei „ein Rezeptbuch“; für falsch hält sie die Formel ausdrücklich nicht. Vergleichbar bleiben Krisen für sie durchaus, denn sie beschreibt gleich darauf wiederkehrende Muster."
+   },
+   {
+    "question": "Worin erkennt sie das wiederkehrende Muster großer Krisen?",
+    "options": [
+     "In der Spekulation auf neue Techniken, die fast jedem Zusammenbruch vorausgeht.",
+     "In dem zuvor verbreiteten Glauben, bewährte Regeln hätten ihre Gültigkeit verloren.",
+     "In der Panik, die sich kurz vor dem Zusammenbruch in der Presse ausbreitet."
+    ],
+    "answer": 1,
+    "explanation": "Gemeinsam sei die „Stimmung davor“: die Überzeugung, in einer neuen Epoche zu leben, in der „die alten Regeln außer Kraft gesetzt seien“. Die Auslöser wechseln gerade, und die Panik kommt nach ihren Worten erst hinterher."
+   },
+   {
+    "question": "Wie beurteilt sie das Handeln der Politik in der Krise von 2008?",
+    "options": [
+     "Als Wiederholung der Fehler, die Notenbanken schon in den dreißiger Jahren begangen hatten.",
+     "Als vollen Erfolg, da die Arbeitslosigkeit nirgends zugenommen habe.",
+     "Als für den Moment angemessen, weil man bewusst anders vorging als nach 1929."
+    ],
+    "answer": 2,
+    "explanation": "Die Verantwortlichen hätten „das Gegenteil“ von damals getan, und „für die akute Phase“ sei das richtig gewesen. Die Arbeitslosigkeit sei durchaus gestiegen, nur nicht auf die Werte der dreißiger Jahre."
+   },
+   {
+    "question": "Welche Kehrseite der Rettungspolitik beschreibt sie?",
+    "options": [
+     "Die Staaten haben sich so verschuldet, dass sie künftig nicht mehr eingreifen können.",
+     "Finanzinstitute neigen zu größeren Wagnissen, weil sie auf staatliche Hilfe zählen.",
+     "Die Banken mussten ihre Gewinne an die Allgemeinheit abführen und wurden geschwächt."
+    ],
+    "answer": 1,
+    "explanation": "„Wer einmal gerettet wurde, rechnet damit, wieder gerettet zu werden“ – und geht deshalb „höhere Risiken“ ein. Die Gewinne behalten die Institute gerade; von erschöpften Staatsfinanzen spricht sie nicht."
+   },
+   {
+    "question": "Was ist nach ihrer Auffassung der wichtigste Grund dafür, dass Bankenregeln nach Jahrzehnten gelockert wurden?",
+    "options": [
+     "Die Generation, die die Krise erlebt hatte, war aus dem Berufsleben ausgeschieden.",
+     "Die Regeln hatten sich als bürokratisch erwiesen und das Geschäft tatsächlich behindert.",
+     "Gerade weil die Regeln wirkten, erschienen sie mit der Zeit entbehrlich."
+    ],
+    "answer": 2,
+    "explanation": "Der Generationenwechsel sei „nur die halbe Erklärung“; „entscheidender“ sei das Paradox: „Der Erfolg der Regel schafft die Gründe für ihre Abschaffung.“ Dass die Regeln das Geschäft behinderten, nennt sie einen bloßen Eindruck („angeblich“)."
+   },
+   {
+    "question": "Was will sie am Beispiel der deutschen Erinnerung an 1923 zeigen?",
+    "options": [
+     "Dass einseitiges Erinnern den Blick für eine andere Gefahr verstellen kann.",
+     "Dass die Hyperinflation die Demokratie stärker beschädigt hat als die spätere Sparpolitik.",
+     "Dass die Inflationszeit im Schulunterricht zu wenig behandelt wird."
+    ],
+    "answer": 0,
+    "explanation": "Eine Gesellschaft, die „nur eine von zwei Katastrophen im Kopf hat“, liefere sich womöglich „aus Angst vor der einen der anderen“ aus. Die Demokratie habe eher die Deflationszeit um 1931 zermürbt; die Inflationsbilder kenne dagegen „jedes Schulkind“."
+   },
+   {
+    "question": "Was bemängelt sie an der Ausbildung von Ökonomen?",
+    "options": [
+     "Dass seit 2008 keine neuen Lehrangebote hinzugekommen sind.",
+     "Dass die vermittelten Modelle zu elegant und zu abstrakt sind.",
+     "Dass kaum vermittelt wird, unter welchen Umständen die Theorie gescheitert ist."
+    ],
+    "answer": 2,
+    "explanation": "Die Studierenden lernten Modelle, „aber nicht die Situationen, in denen diese Modelle versagt hatten“. Gegen Eleganz habe sie nichts, und neue Kurse seien nach 2008 durchaus entstanden."
+   },
+   {
+    "question": "Was soll der Vergleich mit der Erdbebenforschung verdeutlichen?",
+    "options": [
+     "Gefährdungen lassen sich benennen, nicht aber Zeitpunkt und Anlass des Ausbruchs.",
+     "Krisen sind wie Naturereignisse, denen die Politik machtlos gegenübersteht.",
+     "Historiker können den Zeitraum der nächsten Krise auf Jahrzehnte genau eingrenzen."
+    ],
+    "answer": 0,
+    "explanation": "Die Seismologie wisse, „wo die Spannungen groß sind“, nicht aber, wann es bebt; ebenso erkenne man „Verwundbarkeiten“, nicht „Zeitpunkt und Anlass“. Machtlosigkeit weist sie ausdrücklich zurück."
+   },
+   {
+    "question": "Welche Entwicklung der Gegenwart bereitet ihr Sorge?",
+    "options": [
+     "Dass die Banken nach wie vor zu wenig Eigenkapital vorhalten.",
+     "Dass ein bestimmter Markt überhitzt ist, den sie aus Vorsicht nicht nennt.",
+     "Dass sich Kreditgeschäfte in weniger streng beaufsichtigte Bereiche verlagert haben."
+    ],
+    "answer": 2,
+    "explanation": "„Risiko verschwindet nicht, es wandert“: Kredite würden zunehmend von Fonds und Finanzfirmen vergeben, für die die Bankenregeln nicht gelten. Die höheren Eigenkapitalvorgaben begrüßt sie; einen Markt zu nennen, lehnt sie als unseriös ab – ihre Sorge ist „etwas Strukturelles“."
+   },
+   {
+    "question": "Worin bestünde für sie echtes Lernen aus Krisen?",
+    "options": [
+     "Darin, Wirtschaft und Staat konsequent auf Effizienz auszurichten.",
+     "Darin, Reserven für Unvorhersehbares bereitzuhalten, auch wenn sie unwirtschaftlich erscheinen.",
+     "Darin, künftige Krisen durch vorausschauende Politik von vornherein auszuschließen."
+    ],
+    "answer": 1,
+    "explanation": "Echtes Lernen heiße, „Puffer vorzuhalten“, die „in guten Zeiten wie Verschwendung aussehen“. Krisen abzuschaffen hält sie für ein verdächtiges Versprechen, und höchste Effizienz bedeute gerade fehlende Reserven."
+   }
+  ]
+ },
+ "hv3": {
+  "title": "Permafrost – der gefrorene Boden taut",
+  "intro": "Sie hören einen Vortrag aus der Ringvorlesung „Erde im Wandel“. Ergänzen Sie beim Hören die Notizen auf den Folien.",
+  "speakers": {
+   "A": {
+    "name": "Moderator",
+    "voice": "m"
+   },
+   "B": {
+    "name": "Prof. Wiebke Thomsen",
+    "voice": "f"
+   }
+  },
+  "transcript": [
+   {
+    "speaker": "A",
+    "text": "Guten Abend, meine Damen und Herren, und herzlich willkommen zur Ringvorlesung „Erde im Wandel“. Unser heutiger Gast, Professorin Wiebke Thomsen, ist Geoökologin und verbringt seit vielen Jahren ihre Sommer auf Messstationen im hohen Norden. Sie spricht über einen Boden, den die meisten von uns nie betreten werden und der uns trotzdem alle angeht. Frau Thomsen, Sie haben das Wort."
+   },
+   {
+    "speaker": "B",
+    "text": "Vielen Dank für die freundliche Einführung, und guten Abend auch von mir. Wenn vom Klimawandel in der Arktis die Rede ist, dann denken die meisten an schmelzendes Meereis und an Eisbären auf zu kleinen Schollen. Ich möchte Ihren Blick heute nach unten lenken, in den Boden. Ich gehe dabei in vier Schritten vor. Zuerst kläre ich, was Permafrost überhaupt ist und wo er vorkommt. Zweitens geht es darum, warum er für das Weltklima eine so große Rolle spielt. Drittens schauen wir uns an, was beim Tauen eigentlich passiert, und das ist komplizierter, als man denkt. Und zum Schluss komme ich auf die Folgen für die Menschen vor Ort und wage einen Ausblick."
+   },
+   {
+    "speaker": "B",
+    "text": "Beginnen wir mit dem Begriff. Permafrost, das klingt nach ewigem Eis, aber Eis ist streng genommen gar nicht das Kriterium. Entscheidend ist allein die Temperatur. Wir sprechen von Permafrost, wenn ein Boden oder auch ein Fels höchstens null Grad warm ist, und zwar nicht bloß einen Winter lang, sondern mindestens zwei Jahre in Folge. Das ist die Definition, auf die sich die Fachwelt geeinigt hat. Wie viel Fläche betrifft das nun? Sie werden in älteren Lehrbüchern lesen, ein Viertel der Landfläche der Nordhalbkugel sei Permafrostgebiet. Das stimmt, wenn man alle Regionen meint, in denen Permafrost überhaupt vorkommt, also auch dort, wo er nur fleckenweise auftritt. Tatsächlich gefroren sind nach neueren Berechnungen rund fünfzehn Prozent der Landfläche. Das ist immer noch enorm, und der größte Teil davon liegt in Sibirien, in Kanada und in Alaska."
+   },
+   {
+    "speaker": "B",
+    "text": "Nun ist dieser Boden nicht von oben bis unten durchgefroren. Jeden Sommer taut die oberste Schicht auf, je nach Standort ein paar Dezimeter bis etwa zwei Meter tief, und im Herbst friert sie wieder zu. Diese Zone nennen wir die Auftauschicht. Manche sagen auch aktive Schicht, und das trifft es eigentlich gut, denn nur dort wachsen Wurzeln, nur dort leben Mikroorganismen. Darunter beginnt der eigentliche Permafrost, und der kann, wie in Teilen Ostsibiriens, viele hundert Meter in die Tiefe reichen."
+   },
+   {
+    "speaker": "B",
+    "text": "Damit bin ich beim zweiten Punkt: Warum sollte uns das hier in Mitteleuropa kümmern? Die Antwort lautet: Kohlenstoff. In den Permafrostböden lagern nach heutigem Kenntnisstand ungefähr eintausendfünfhundert Gigatonnen Kohlenstoff. Um das einzuordnen: Das ist etwa doppelt so viel, wie sich derzeit in der gesamten Atmosphäre befindet. Wie kommt eine solche Menge zustande? Nicht etwa, weil in der Tundra besonders viel wüchse, im Gegenteil, die Pflanzen wachsen dort ausgesprochen langsam. Der Grund ist, dass abgestorbene Pflanzenreste in der Kälte kaum zersetzt werden. Was in unseren Breiten binnen weniger Jahre verrottet, bleibt dort liegen, wird überdeckt, friert ein. Über Zehntausende von Jahren hat sich so ein riesiges Lager gebildet, eine Art Tiefkühltruhe, wenn Sie so wollen. Und wir sind gerade dabei, den Stecker zu ziehen."
+   },
+   {
+    "speaker": "B",
+    "text": "Denn, und das führt zum dritten Punkt, die Arktis erwärmt sich nicht im Gleichschritt mit dem Rest der Welt. Lange hieß es, sie erwärme sich doppelt so schnell wie der globale Durchschnitt. Diese Zahl ist überholt. Die Messreihen der letzten Jahrzehnte zeigen, dass es eher drei- bis viermal so schnell geht. Was das im Boden bedeutet, sehen wir an unseren eigenen Daten. An unserer Station im Norden Kanadas messen wir seit 1995 jeden Spätsommer, wie tief der Boden aufgetaut ist. Am Anfang dachten wir, wir sähen bloß Schwankungen von Jahr zu Jahr. Inzwischen ist der Trend eindeutig: Die Auftauschicht ist dort heute um zweiundzwanzig Zentimeter mächtiger als zu Beginn der Messungen. Das klingt nach wenig. Aber jeder dieser Zentimeter enthält Material, das seit Jahrtausenden gefroren war und nun den Mikroorganismen als Nahrung zur Verfügung steht."
+   },
+   {
+    "speaker": "B",
+    "text": "Dieses allmähliche Tauen von oben ist allerdings nur die eine Hälfte der Geschichte, und, wie wir heute wissen, womöglich die harmlosere. Viele Permafrostböden enthalten massives Eis, in Form von Keilen und Linsen. Schmilzt dieses Eis, dann verliert der Boden schlagartig an Volumen und sackt ein. Es entstehen Senken, Rutschungen, neue Seen, und zwar innerhalb weniger Jahre, manchmal innerhalb eines einzigen Sommers. Dieser Vorgang heißt Thermokarst. Er ist deshalb so tückisch, weil er Wärme und Wasser in Tiefen bringt, die das langsame Tauen erst in Jahrhunderten erreichen würde. Und er wird, das muss ich selbstkritisch sagen, von den meisten Klimamodellen bislang gar nicht abgebildet."
+   },
+   {
+    "speaker": "B",
+    "text": "Was wird nun freigesetzt? Das hängt vom Wasser ab. In trockenen, gut durchlüfteten Böden bauen die Mikroben den Kohlenstoff zu Kohlendioxid ab. In nassen Böden dagegen, am Grund der neuen Seen zum Beispiel, wo kein Sauerstoff hinkommt, entsteht Methan. Und Methan ist ein weitaus wirksameres Treibhausgas. Hier muss man mit den Zahlen aufpassen, weil Methan in der Atmosphäre relativ rasch abgebaut wird. Auf zwanzig Jahre gerechnet ist seine Wirkung rund achtzigmal so stark wie die von Kohlendioxid. Über den üblichen Vergleichszeitraum von hundert Jahren ist sie immer noch etwa dreißigmal so stark. Mengenmäßig überwiegt zwar das Kohlendioxid bei Weitem, aber das Methan trägt überproportional zur Erwärmung bei."
+   },
+   {
+    "speaker": "B",
+    "text": "Kommen wir zu den Menschen. In den Permafrostgebieten leben mehrere Millionen Menschen, und alles, was sie gebaut haben, steht auf einem Untergrund, der hart war wie Beton, solange er gefroren blieb. Taut er, verlieren Straßen, Rohrleitungen und Fundamente ihren Halt. Man hat sich früh etwas einfallen lassen: Gebäude werden auf Pfählen errichtet, mit einem Luftraum zwischen Haus und Erde, damit die Heizungswärme den Boden nicht erreicht. Nur reicht das eben nicht mehr, wenn die Wärme von außen kommt. Hinzu kommt die Küste: Wo das Meereis fehlt und der gefrorene Boden weich wird, trägt die Brandung das Ufer ab, mancherorts mehrere Meter pro Jahr, und ganze Dörfer müssen umgesiedelt werden."
+   },
+   {
+    "speaker": "B",
+    "text": "Zum Ausblick. Sie haben vielleicht den Ausdruck von der Kohlenstoffbombe gehört. Ich halte ihn für irreführend. Nach allem, was wir wissen, wird der Permafrost nicht auf einen Schlag seine Vorräte freigeben. Wahrscheinlicher ist eine stetige zusätzliche Quelle von Treibhausgasen, die über Jahrzehnte und Jahrhunderte fließt und die sich nicht mehr abstellen lässt, wenn sie einmal in Gang gekommen ist. Fachlich sprechen wir von einer positiven Rückkopplung: Die Erwärmung lässt den Boden tauen, das Tauen setzt Gase frei, und die Gase verstärken die Erwärmung. Wie stark dieser Effekt ausfällt, hängt aber ganz wesentlich davon ab, wie viel wir selbst noch ausstoßen. Den Permafrost direkt zu schützen, ist bei dieser Ausdehnung schlicht nicht möglich. Was wir können, ist, die Ursache zu begrenzen. Das ist keine originelle Botschaft, ich weiß, aber es ist die einzige, die ich Ihnen guten Gewissens mitgeben kann. Vielen Dank."
+   },
+   {
+    "speaker": "A",
+    "text": "Herzlichen Dank, Frau Thomsen, für diesen eindrucksvollen Vortrag. Wir haben nun noch etwas Zeit für Ihre Fragen."
+   }
+  ],
+  "slides": [
+   {
+    "heading": "Was ist Permafrost?",
+    "lines": [
+     "Kriterium: Boden oder Fels mit höchstens null Grad",
+     {
+      "label": "Mindestdauer:",
+      "solution": "zwei Jahre in Folge",
+      "accept": [
+       "zwei jahr",
+       "2 jahr"
+      ]
+     },
+     "Permafrostgebiete insgesamt: ein Viertel der Landfläche der Nordhalbkugel",
+     {
+      "label": "Tatsächlich gefrorene Landfläche:",
+      "solution": "rund 15 Prozent der Landfläche",
+      "accept": [
+       "15",
+       "fünfzehn"
+      ]
+     },
+     {
+      "label": "Bezeichnung der obersten Schicht:",
+      "solution": "Auftauschicht (aktive Schicht)",
+      "accept": [
+       "auftauschicht",
+       "auftau schicht",
+       "aktive schicht",
+       "auftauzone"
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "Ein gewaltiger Kohlenstoffspeicher",
+    "lines": [
+     {
+      "label": "Gespeicherter Kohlenstoff:",
+      "solution": "etwa 1500 Gigatonnen",
+      "accept": [
+       "1500",
+       "1 500",
+       "tausendfünfhundert",
+       "fünfzehnhundert",
+       "1,5 billionen"
+      ]
+     },
+     "Vergleich: etwa das Doppelte der Menge in der Atmosphäre",
+     {
+      "label": "Grund für die Anreicherung:",
+      "solution": "Pflanzenreste in der Kälte kaum zersetzt",
+      "accept": [
+       "zersetz",
+       "abgebaut",
+       "abbau",
+       "verrott",
+       "verwes",
+       "zerfall",
+       "kälte",
+       "kalt",
+       "friert",
+       "frier",
+       "gefror"
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "Die Arktis erwärmt sich",
+    "lines": [
+     {
+      "label": "Tempo im Vergleich zum globalen Durchschnitt:",
+      "solution": "drei- bis viermal so schnell",
+      "accept": [
+       "drei vier",
+       "3 4",
+       "dreimal",
+       "viermal",
+       "3 mal",
+       "4 mal",
+       "3x",
+       "4x",
+       "dreifach",
+       "vierfach"
+      ]
+     },
+     "Messstation in Nordkanada: jährliche Messung der Auftautiefe",
+     {
+      "label": "Zunahme der Auftautiefe seit Messbeginn:",
+      "solution": "22 Zentimeter",
+      "accept": [
+       "22",
+       "zweiundzwanzig"
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "Wie der Boden taut und was entweicht",
+    "lines": [
+     "Allmähliches Tauen von oben",
+     {
+      "label": "Abruptes Einsacken, wenn Bodeneis schmilzt:",
+      "solution": "Thermokarst",
+      "accept": [
+       "thermokarst",
+       "termokarst",
+       "thermo karst",
+       "thermocarst"
+      ]
+     },
+     "Trockene Böden: Kohlendioxid – nasse Böden: Methan",
+     {
+      "label": "Wirkung von Methan über 100 Jahre (im Vergleich zu Kohlendioxid):",
+      "solution": "etwa 30-mal so stark",
+      "accept": [
+       "30",
+       "dreißig",
+       "dreissig"
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "Folgen für die Menschen vor Ort",
+    "lines": [
+     "Straßen, Rohrleitungen und Fundamente verlieren ihren Halt",
+     {
+      "label": "Übliche Bauweise zum Schutz des Bodens:",
+      "solution": "Gebäude auf Pfählen",
+      "accept": [
+       "pfähl",
+       "pfahl",
+       "stelzen"
+      ]
+     },
+     "Küsten: Erosion, Umsiedlung ganzer Dörfer"
+    ]
+   },
+   {
+    "heading": "Ausblick",
+    "lines": [
+     "Keine „Kohlenstoffbombe“, sondern stetige zusätzliche Quelle",
+     "Positive Rückkopplung: Tauen verstärkt die Erwärmung",
+     "Einziger Hebel: die eigenen Emissionen begrenzen"
+    ]
+   }
+  ]
+ },
+ "sa": {
+  "topics": [
+   {
+    "title": "Ist direkte Demokratie der repräsentativen überlegen?",
+    "task": "„Wer dem Volk wichtige Entscheidungen vorenthält, misstraut ihm – und wer ihm misstraut, sollte nicht von Demokratie reden.“ So argumentieren Befürworter bundesweiter Volksabstimmungen. Schreiben Sie einen Text, in dem Sie das Für und Wider direkter Demokratie gegenüber der repräsentativen erörtern und Ihre eigene Position begründen.",
+    "points": [
+     "Welche Vorzüge hat es, wenn Bürgerinnen und Bürger selbst über Sachfragen abstimmen?",
+     "Welche Risiken und Grenzen haben Volksabstimmungen?",
+     "Was leistet die repräsentative Demokratie, was Abstimmungen nicht leisten?",
+     "Wie stehen Sie selbst dazu – und unter welchen Bedingungen?"
+    ],
+    "outline": [
+     "Einleitung: einleuchtende Forderung, wachsendes Misstrauen gegenüber Parteien – aber ist direkte Demokratie wirklich überlegen?",
+     "Pro: höhere Akzeptanz von Entscheidungen, disziplinierende Wirkung auf Regierende, mehr politisches Interesse",
+     "Contra: Verkürzung auf Ja oder Nein, sozial ungleiche Beteiligung, Einfluss finanzstarker Kampagnen",
+     "Stärken der Repräsentation: Sachkenntnis in Ausschüssen, Kompromisse, Verantwortlichkeit durch Abwahl",
+     "Eigene Position: Verbindung beider Formen, Abstimmungen als Korrektiv; Bedingungen (Information, Transparenz, Schutz der Grundrechte)",
+     "Schluss: weder Allheilmittel noch Gefahr – eingebettet stärkt direkte Demokratie das Vertrauen"
+    ],
+    "model": "Kaum eine politische Forderung klingt so einleuchtend wie die nach mehr direkter Demokratie. Wenn alle Staatsgewalt vom Volk ausgeht, warum sollte es dann nicht auch über Sachfragen selbst abstimmen dürfen? Angesichts sinkender Wahlbeteiligung und eines verbreiteten Misstrauens gegenüber Parteien gewinnt diese Frage an Dringlichkeit. Ob Volksabstimmungen der repräsentativen Demokratie jedoch tatsächlich überlegen sind, ist damit noch nicht entschieden.\n\nFür direkte Verfahren spricht zunächst ihre legitimierende Kraft. Eine Entscheidung, die die Bürgerinnen und Bürger selbst getroffen haben, wird eher akzeptiert als eine, die ihnen von oben verordnet erscheint – selbst von denen, die unterlegen sind. Hinzu kommt eine disziplinierende Wirkung: Wo ein Referendum droht, müssen Regierungen ihre Vorhaben besser begründen und Einwände frühzeitig berücksichtigen. Nicht zuletzt kann die Aussicht, wirklich etwas zu entscheiden, Menschen dazu bewegen, sich gründlicher mit Politik zu befassen, als es eine Wahl alle vier Jahre vermag.\n\nDiesen Vorzügen stehen allerdings erhebliche Bedenken gegenüber. Eine Abstimmung kennt nur Ja oder Nein, während gute Politik häufig im Kompromiss besteht, der verschiedene Interessen austariert. Komplexe Fragen, etwa der Steuer- oder Europapolitik, lassen sich nur um den Preis grober Vereinfachung auf einen Stimmzettel bringen. Zudem zeigt die Erfahrung, dass sich an Abstimmungen vor allem gut Gebildete und Wohlhabende beteiligen, sodass das Ergebnis keineswegs den Willen „des Volkes“ abbildet. Und schließlich sind es oft finanzstarke Gruppen, die mit zugespitzten Kampagnen die Stimmung prägen.\n\nDie repräsentative Demokratie ist demgegenüber langsamer und weniger glanzvoll, verfügt aber über Stärken, die leicht übersehen werden. Abgeordnete können sich in Ausschüssen in schwierige Materien einarbeiten, sie müssen Pakete schnüren, in denen auch Minderheiten berücksichtigt werden, und sie lassen sich zur Verantwortung ziehen: Wer schlecht regiert, wird abgewählt. Bei einem Volksentscheid hingegen haftet für die Folgen niemand.\n\nIch halte es deshalb für verfehlt, die beiden Formen gegeneinander auszuspielen. Überlegen ist meines Erachtens weder die eine noch die andere, sondern ihre kluge Verbindung. Volksabstimmungen sollten möglich sein, jedoch als Ergänzung und Korrektiv, nicht als Ersatz des Parlaments – etwa in Gestalt eines Vetos gegen bereits beschlossene Gesetze. Voraussetzung wäre freilich, dass ausgewogene Informationen bereitgestellt werden und die Finanzierung der Kampagnen offengelegt wird. Grundrechte und der Schutz von Minderheiten müssten zudem jeder Abstimmung entzogen bleiben.\n\nZusammenfassend lässt sich festhalten, dass direkte Demokratie das Vertrauen in die Politik stärken kann, sofern sie in ein repräsentatives System eingebettet bleibt. Wer in ihr ein Allheilmittel gegen Politikverdrossenheit sieht, überschätzt sie; wer sie rundheraus ablehnt, unterschätzt die Urteilskraft der Bürgerinnen und Bürger."
+   },
+   {
+    "title": "Technische Lösungen oder Verzicht: Wie begegnen wir der Klimakrise?",
+    "task": "Die einen setzen auf Innovation: saubere Energie, effizientere Maschinen, vielleicht sogar gezielte Eingriffe ins Klima. Die anderen halten dies für eine bequeme Ausrede und fordern, weniger zu konsumieren, zu fliegen und zu bauen. Schreiben Sie einen Text, in dem Sie beide Wege gegeneinander abwägen und Ihre eigene Position begründen.",
+    "points": [
+     "Was spricht dafür, vor allem auf technische Lösungen zu setzen?",
+     "Wo stoßen technische Lösungen an Grenzen?",
+     "Was kann Verzicht bewirken – und welche Schwierigkeiten bringt er mit sich?",
+     "Welchen Weg halten Sie für richtig?"
+    ],
+    "outline": [
+     "Einleitung: Ziel unstrittig, Weg umstritten – Technikoptimismus gegen Verzichtsforderung",
+     "Pro Technik: politisch leichter durchsetzbar, sinkende Kosten erneuerbarer Energien, exportierbar",
+     "Grenzen der Technik: Mehrverbrauch trotz Effizienz, unerprobte Verfahren, Aufschieben des Handelns",
+     "Pro Verzicht: wirkt sofort, kostet nichts",
+     "Grenzen des Verzichts: sozial ungleich, Freiwilligkeit reicht selten, Gefahr für politische Mehrheiten",
+     "Eigene Position: Verbindung beider Wege, zum Beispiel durch einen Preis für Emissionen mit sozialem Ausgleich",
+     "Schluss: Die Alternative ist falsch gestellt"
+    ],
+    "model": "Dass die Erderwärmung begrenzt werden muss, bestreitet kaum noch jemand; umso heftiger wird über den Weg gestritten. Während die einen darauf vertrauen, dass technischer Fortschritt das Problem lösen wird, ohne dass sich unser Lebensstil grundlegend ändern müsste, halten die anderen genau diese Hoffnung für den Kern des Problems. Im Folgenden möchte ich beide Positionen prüfen und darlegen, weshalb ich die Gegenüberstellung selbst für irreführend halte.\n\nFür den technischen Weg spricht vor allem seine politische Durchsetzbarkeit. Solaranlagen, Windräder und Wärmepumpen verlangen niemandem ab, auf Wohlstand zu verzichten, und lassen sich daher leichter vermitteln als Verbote. Die Entwicklung der letzten Jahre gibt den Optimisten teilweise recht: Strom aus erneuerbaren Quellen ist vielerorts billiger geworden als Strom aus Kohle. Darüber hinaus lässt sich Technik exportieren. Ein Land, das klimafreundliche Verfahren entwickelt, hilft auch jenen Staaten, deren Bevölkerung verständlicherweise erst einmal mehr Wohlstand anstrebt.\n\nAllerdings hat dieser Weg Grenzen, die seine Anhänger gern ausblenden. Effizientere Geräte führen häufig dazu, dass mehr von ihnen genutzt wird: Sparsamere Motoren haben nicht zu weniger Verbrauch geführt, sondern zu größeren Autos. Manche Technologien, auf die man baut, existieren zudem bislang nur im Versuchsmaßstab. Wer sich auf sie verlässt, schiebt das Handeln auf – und überlässt das Risiko den Nachgeborenen.\n\nDie Forderung nach Verzicht setzt genau hier an. Was nicht verbraucht wird, muss nicht erst aufwendig sauber erzeugt werden; weniger Flüge und weniger Fleisch wirken sofort und kosten nichts. Dennoch halte ich auch diese Position für unvollständig. Zum einen ist Verzicht ungleich verteilt: Wer wenig hat, kann kaum etwas einsparen, und moralische Appelle treffen oft die Falschen. Zum anderen lehrt die Erfahrung, dass freiwillige Zurückhaltung selten ausreicht. Eine Politik, die als Zumutung empfunden wird, verliert rasch ihre Mehrheit, und damit ist dem Klima am wenigsten gedient.\n\nMeiner Ansicht nach führt daher kein Weg an einer Verbindung beider Ansätze vorbei. Technik ist unverzichtbar, aber sie braucht Regeln, die verhindern, dass ihre Gewinne durch Mehrverbrauch aufgezehrt werden – etwa einen Preis für Emissionen, der klimaschädliches Verhalten verteuert. Ein solcher Preis verlangt Verzicht, ohne ihn zu predigen, und er belohnt zugleich Erfindungsgeist. Entscheidend ist, dass die Einnahmen sozial gerecht zurückverteilt werden, damit die Lasten nicht bei denen landen, die am wenigsten zum Problem beitragen.\n\nAbschließend bleibt festzuhalten: Die Alternative „Technik oder Verzicht“ ist falsch gestellt. Technik ohne Maß verpufft, Verzicht ohne Technik überfordert. Erst gemeinsam ergeben sie eine Strategie, die sowohl wirksam als auch mehrheitsfähig sein kann."
+   }
+  ]
+ },
+ "ma": {
+  "praesentation": [
+   {
+    "title": "Stellen Sie eine historische Entwicklung vor, deren Folgen bis heute spürbar sind.",
+    "points": [
+     "Um welche Entwicklung handelt es sich, und wann und wo hat sie sich vollzogen?",
+     "Was waren ihre Ursachen und ihr Verlauf?",
+     "Welche Folgen wirken bis in die Gegenwart nach?",
+     "Was lässt sich Ihrer Meinung nach daraus für heute ableiten?"
+    ],
+    "outline": [
+     "Einstieg: eine alltägliche Beobachtung, die sich nur historisch erklären lässt (z. B. Schichtarbeit, Stadtgrundriss, Sprachgrenze)",
+     "Einordnung: Zeitraum, Region, beteiligte Gruppen – zum Beispiel die Industrialisierung im 19. Jahrhundert",
+     "Ursachen und Verlauf in zwei bis drei Schritten, mit einem anschaulichen Beispiel",
+     "Folgen bis heute: wirtschaftlich, sozial, ökologisch – was davon ist sichtbar, was unsichtbar?",
+     "Eigene Bewertung: Was hätte anders verlaufen können, was lehrt die Entwicklung?",
+     "Schluss: Rückbezug auf den Einstieg und Überleitung zu den Fragen"
+    ]
+   },
+   {
+    "title": "Welche Verantwortung trägt die Wissenschaft gegenüber der Gesellschaft? Erläutern Sie dies an einem Beispiel.",
+    "points": [
+     "Was verstehen Sie unter der Verantwortung von Forschenden?",
+     "An welchem Beispiel aus Ihrem Fach oder aus der Geschichte wird sie besonders deutlich?",
+     "Wo endet die Verantwortung der Wissenschaft, wo beginnt die der Politik?",
+     "Wie sollte verantwortliche Forschung Ihrer Ansicht nach aussehen?"
+    ],
+    "outline": [
+     "Einstieg: provokante Frage – Ist Wissen neutral, und haftet nur, wer es anwendet?",
+     "Begriffsklärung: Verantwortung für Methoden, für Folgen und für die Vermittlung von Ergebnissen",
+     "Beispiel: etwa Gentechnik, künstliche Intelligenz oder Eingriffe ins Klima – Nutzen und Risiken",
+     "Abgrenzung: Forschende informieren und warnen, entscheiden muss die demokratisch legitimierte Politik",
+     "Eigene Position: Transparenz, Ethikkommissionen, verständliche Kommunikation als Mindestanforderungen",
+     "Schluss: zusammenfassende These und Überleitung zu den Fragen"
+    ]
+   }
+  ],
+  "fragen": [
+   "Sie haben ein Beispiel besonders hervorgehoben – warum gerade dieses und nicht ein näherliegendes?",
+   "Inwiefern lässt sich das, was Sie beschrieben haben, auf Ihr Heimatland übertragen?",
+   "Welchen Einwand gegen Ihre Position halten Sie selbst für den stärksten, und was entgegnen Sie darauf?",
+   "Wenn Sie an einer Stelle Ihrer Darstellung noch weiter forschen könnten: Welche Frage wäre das?"
+  ],
+  "diskussion": {
+   "these": "Die größte Gefahr für die Freiheit geht heute nicht von Verboten aus, sondern von unserer Bereitschaft, Entscheidungen aus Bequemlichkeit an andere abzugeben.",
+   "pro": [
+    "Empfehlungssysteme und Assistenten treffen täglich Vorentscheidungen, die wir kaum noch bemerken oder prüfen",
+    "Fähigkeiten, die man nicht ausübt, verkümmern: Orientierung, Urteilsvermögen, Geduld mit schwierigen Texten",
+    "Wer seine Daten für Komfort hergibt, macht sich berechenbar und damit beeinflussbar",
+    "Gegen offenen Zwang regt sich Widerstand, gegen Annehmlichkeiten nicht – deshalb wirken sie nachhaltiger"
+   ],
+   "contra": [
+    "In vielen Ländern bedrohen Zensur, Überwachung und Repression die Freiheit ganz unmittelbar – daneben wirkt Bequemlichkeit harmlos",
+    "Entlastung von Routineentscheidungen schafft erst den Freiraum für die wirklich wichtigen",
+    "Arbeitsteilung ist kein Freiheitsverlust: Niemand kann alles selbst beurteilen, Vertrauen in Fachleute ist vernünftig",
+    "Wer freiwillig delegiert, kann die Entscheidung jederzeit zurückholen – das unterscheidet Bequemlichkeit von Zwang"
+   ]
+  }
+ }
+}

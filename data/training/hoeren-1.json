@@ -1,0 +1,1033 @@
+{
+ "id": "hoeren-1",
+ "title": "Hörverstehen 1: Meinungen zuordnen",
+ "part": "Hörverstehen, Teil 1",
+ "color": "butter",
+ "description": "Acht Stimmen, zehn Aussagen, einmal hören: Du lernst, die Leseminute zu nutzen, Haltungen und Umschreibungen zu erkennen und die Hauptaussage von Nebensächlichem zu trennen.",
+ "exam": "Du hörst acht kurze Meinungen (je 100 bis 140 Wörter) zu einem Thema und ordnest jeder Person eine von zehn Aussagen zu; zwei Aussagen bleiben übrig. Vor dem Hören hast du eine Minute Zeit zum Lesen, alles wird nur einmal gespielt. Jede richtige Zuordnung zählt einen Punkt, zusammen 8 Punkte. Der Teil dauert rund zehn Minuten.",
+ "stages": [
+  {
+   "id": "st1",
+   "title": "Die Aufgabe verstehen",
+   "goal": "Ich kann erklären, wie Hörverstehen, Teil 1 abläuft, und unterscheide die Hauptaussage eines Sprechers von dem, was er nur nebenbei erwähnt.",
+   "help": "viel",
+   "steps": [
+    {
+     "id": "h1-1-1",
+     "type": "info",
+     "title": "Was auf dich zukommt",
+     "minutes": 5,
+     "text": "Das Hörverstehen dauert insgesamt etwa 40 Minuten und beginnt mit Teil 1: Du hörst acht Personen, die nacheinander ihre Meinung zu einem Thema sagen, zum Beispiel in einer Radioumfrage. Jede Äußerung ist 100 bis 140 Wörter lang, also knapp eine Minute.\n\nAuf dem Aufgabenblatt stehen zehn Aussagen. Du ordnest jeder Person die Aussage zu, die ihre Meinung am besten wiedergibt. Jede Aussage passt höchstens einmal, zwei Aussagen bleiben übrig. Für jede richtige Zuordnung gibt es einen Punkt, zusammen acht.\n\nZwei Dinge machen diesen Teil anspruchsvoll. Erstens: Du hörst alles nur einmal. Zweitens: Die Aussagen wiederholen nicht die Wörter der Sprecher, sondern fassen ihre Haltung mit anderen Worten zusammen. Du brauchst also keine Einzelheiten, sondern die Kernaussage: Wofür oder wogegen ist diese Person, und mit welchem Hauptargument?\n\nVor dem Hören hast du eine Minute Zeit, die zehn Aussagen zu lesen. Diese Minute entscheidet über den ganzen Teil, und du lernst in diesem Training, sie zu nutzen.",
+     "rules": [
+      {
+       "rule": "Acht Sprecherinnen und Sprecher, zehn Aussagen, zwei bleiben übrig.",
+       "example": "Jede Aussage darf nur einmal verwendet werden."
+      },
+      {
+       "rule": "Gesucht ist die Hauptaussage, nicht ein Detail.",
+       "example": "Eine Person erwähnt die Kosten, spricht aber vor allem über Zeitmangel: Die Aussage über Zeitmangel passt."
+      },
+      {
+       "rule": "Die Aussage umschreibt, was gesagt wird.",
+       "example": "Gehört: „Da zahlt man am Ende drauf.“ – Gelesen: „Es lohnt sich finanziell nicht.“"
+      },
+      {
+       "rule": "Du hörst alles nur einmal und entscheidest sofort.",
+       "example": "Zwischen zwei Sprechern liegen nur wenige Sekunden."
+      }
+     ]
+    },
+    {
+     "id": "h1-1-2",
+     "type": "info",
+     "title": "Ein Beispiel Schritt für Schritt",
+     "minutes": 6,
+     "text": "Thema der Umfrage: Arbeiten neben dem Studium. Eine Studentin sagt:\n\n„Klar, das Geld kann ich gut gebrauchen, das will ich gar nicht bestreiten. Aber was mir mein Job im Buchladen wirklich gebracht hat, ist etwas anderes: Ich habe gelernt, meine Woche zu planen. Seit ich arbeite, schiebe ich nichts mehr auf.“\n\nZur Wahl stehen: A – Ein Nebenjob ist nötig, um das Studium zu finanzieren. B – Durch einen Nebenjob lernt man, sich die Zeit einzuteilen. C – Ein Nebenjob lenkt vom Studium ab.\n\nSo denkst du beim Hören: Die Studentin beginnt mit dem Geld. Das Wort „Klar“ und der Zusatz „das will ich gar nicht bestreiten“ zeigen aber, dass sie hier nur etwas einräumt. Dann kommt „Aber“ und gleich darauf „was mir der Job wirklich gebracht hat“: Jetzt folgt ihre eigentliche Aussage. Sie hat gelernt, ihre Woche zu planen, sie schiebt nichts mehr auf. Das entspricht Aussage B, auch wenn dort ganz andere Wörter stehen.\n\nAussage A greift das Geld auf, aber die Studentin sagt nicht, dass der Job nötig sei, und es ist nicht ihr Hauptpunkt. Aussage C behauptet das Gegenteil dessen, was sie erlebt hat.",
+     "rules": [
+      {
+       "rule": "Was vor dem „aber“ steht, wird meist nur eingeräumt. Die Meinung kommt danach.",
+       "example": "„Klar, das Geld … Aber was mir der Job wirklich gebracht hat …“"
+      },
+      {
+       "rule": "Achte auf Ankündigungen der Hauptaussage.",
+       "example": "wirklich, eigentlich, im Grunde, vor allem, entscheidend ist, worum es mir geht"
+      },
+      {
+       "rule": "Ein gleiches Wort in Text und Aussage ist noch kein Beweis.",
+       "example": "„Geld“ kommt vor, aber Aussage A passt trotzdem nicht."
+      }
+     ],
+     "items": [
+      {
+       "question": "Welche Aussage gibt die Meinung der Studentin wieder?",
+       "options": [
+        "Ein Nebenjob ist nötig, um das Studium zu finanzieren.",
+        "Durch einen Nebenjob lernt man, sich die Zeit einzuteilen.",
+        "Ein Nebenjob lenkt vom Studium ab."
+       ],
+       "answer": 1,
+       "explanation": "Nach „Aber“ nennt sie, was der Job ihr „wirklich gebracht“ hat: Sie plant ihre Woche und schiebt nichts mehr auf."
+      },
+      {
+       "question": "Woran erkennst du, dass das Geld nicht ihr Hauptpunkt ist?",
+       "options": [
+        "Sie erwähnt das Geld gar nicht.",
+        "Sie räumt es mit „Klar“ nur ein und setzt dann mit „Aber“ neu an.",
+        "Sie sagt, dass sie das Geld nicht braucht."
+       ],
+       "answer": 1,
+       "explanation": "„Klar, … das will ich gar nicht bestreiten. Aber …“ ist das typische Muster: erst einräumen, dann die eigene Aussage."
+      }
+     ]
+    },
+    {
+     "id": "h1-1-3",
+     "type": "aufgaben",
+     "title": "Hauptaussage oder nur nebenbei erwähnt?",
+     "minutes": 8,
+     "lead": "Lies, was die Person sagt, und wähle die Aussage, die ihre Hauptaussage trifft. Vorsicht: Eine der falschen Aussagen greift immer etwas auf, das nur nebenbei vorkommt.",
+     "items": [
+      {
+       "question": "„Natürlich ist das Wohnheim billiger als eine Wohngemeinschaft, das weiß jeder. Aber deswegen bin ich nicht eingezogen. Mir ging es darum, schnell Leute kennenzulernen, und das hat vom ersten Abend an geklappt.“",
+       "options": [
+        "Im Wohnheim wohnt man günstiger.",
+        "Im Wohnheim findet man leicht Anschluss.",
+        "Im Wohnheim ist es zu laut zum Lernen."
+       ],
+       "answer": 1,
+       "explanation": "Den Preis räumt der Sprecher nur ein („Natürlich … Aber deswegen bin ich nicht eingezogen“). Sein Punkt: schnell Leute kennenlernen."
+      },
+      {
+       "question": "„Ich fahre fast nur mit dem Rad, also brauche ich das Semesterticket eigentlich kaum. Trotzdem finde ich es richtig, dass alle dafür zahlen. Nur so bleibt es für diejenigen bezahlbar, die jeden Tag pendeln müssen.“",
+       "options": [
+        "Das Semesterticket ist eine Frage der Solidarität.",
+        "Das Semesterticket sollte freiwillig sein.",
+        "Das Semesterticket fördert umweltfreundliche Mobilität."
+       ],
+       "answer": 0,
+       "explanation": "Nach „Trotzdem“ kommt die Meinung: Alle sollen zahlen, damit es für die Pendler bezahlbar bleibt. Dass die Sprecherin selbst das Ticket kaum braucht, ist nur der Ausgangspunkt."
+      },
+      {
+       "question": "„Klar, mit dem Laptop schreibt man schneller mit. Nur sehe ich in jeder Vorlesung, was auf den Bildschirmen vor mir läuft: Serien, Chats, Einkaufsseiten. Das lenkt nicht nur die Leute selbst ab, sondern auch alle, die dahinter sitzen.“",
+       "options": [
+        "Laptops erleichtern das Mitschreiben.",
+        "Laptops sollten im Hörsaal verboten werden.",
+        "Laptops im Hörsaal stören die Konzentration."
+       ],
+       "answer": 2,
+       "explanation": "Das schnellere Mitschreiben wird mit „Klar“ eingeräumt. Die Hauptaussage ist die Ablenkung. Ein Verbot fordert der Sprecher nicht – das wäre mehr, als er sagt."
+      },
+      {
+       "question": "„Mir persönlich würde ein rein vegetarisches Angebot nichts ausmachen, ich esse ohnehin kaum Fleisch. Aber ich finde, eine Mensa darf erwachsenen Menschen nicht vorschreiben, was auf ihrem Teller liegt. Anbieten ja, erziehen nein.“",
+       "options": [
+        "Vegetarisches Essen schmeckt den meisten nicht.",
+        "Die Mensa sollte den Studierenden die Wahl lassen.",
+        "Eine vegetarische Mensa wäre ein Vorbild für andere."
+       ],
+       "answer": 1,
+       "explanation": "Nach „Aber ich finde“ folgt die Meinung: nicht vorschreiben, sondern anbieten. Die eigenen Essgewohnheiten sind nur der Einstieg."
+      },
+      {
+       "question": "„Unsere Tutorin war selbst erst im fünften Semester, und fachlich wusste der Professor sicher mehr. Aber gerade deshalb habe ich mich getraut, Fragen zu stellen, die mir in der Vorlesung peinlich gewesen wären.“",
+       "options": [
+        "In Tutorien fällt es leichter, Fragen zu stellen.",
+        "Tutorinnen und Tutoren sind fachlich oft überfordert.",
+        "Tutorien sollten von Professoren geleitet werden."
+       ],
+       "answer": 0,
+       "explanation": "Dass die Tutorin weniger weiß als der Professor, wird eingeräumt. Entscheidend ist der Satz nach „Aber gerade deshalb“: Man traut sich zu fragen."
+      }
+     ]
+    },
+    {
+     "id": "h1-1-4",
+     "type": "teil",
+     "kind": "hv1",
+     "title": "Erster Versuch: drei Stimmen, vier Aussagen",
+     "minutes": 6,
+     "intro": "Drei kurze Meinungen zum Thema Anwesenheitspflicht. Lies zuerst die vier Aussagen und unterstreiche in jeder das Wort, das die Haltung trägt. Hier darfst du ausnahmsweise mehrmals hören, wenn du es brauchst.",
+     "hints": [
+      "Jonas: Achte auf „ich halte wenig davon“ und auf das Wort „erwachsen“.",
+      "Meryem: Vor „aber“ räumt sie etwas ein. Was kommt danach?",
+      "Tobias: Er vergleicht zwei Arten von Veranstaltungen. Ist er allgemein dafür oder dagegen?",
+      "Eine Aussage bleibt übrig: Von Arbeit oder Geldverdienen spricht niemand."
+     ],
+     "data": {
+      "topic": "Anwesenheitspflicht in Lehrveranstaltungen",
+      "speakers": [
+       {
+        "name": "Jonas",
+        "voice": "m",
+        "text": "Also ehrlich gesagt, ich halte wenig davon, dass man unsere Anwesenheit kontrolliert. Wir sind erwachsen und können selbst einschätzen, ob uns eine Sitzung etwas bringt. Wer lieber zu Hause mit dem Lehrbuch lernt, soll das tun dürfen. Am Ende zählt doch die Prüfung und nicht die Unterschrift auf einer Liste."
+       },
+       {
+        "name": "Meryem",
+        "voice": "f",
+        "text": "Ich verstehe zwar, dass sich manche kontrolliert fühlen, aber ein Seminar lebt nun einmal vom Gespräch. Wenn jede Woche andere Leute im Raum sitzen, fängt man jedes Mal wieder von vorn an. Letztes Semester waren wir am Ende noch zu fünft, und eine richtige Diskussion kam da einfach nicht mehr zustande."
+       },
+       {
+        "name": "Tobias",
+        "voice": "m",
+        "text": "Das kann man meiner Meinung nach nicht pauschal sagen. In einer Vorlesung mit dreihundert Leuten merkt niemand, ob ich fehle, da wäre eine Pflicht albern. Im Labor dagegen oder im Sprachkurs lernt man nur, wenn man wirklich da ist. Dort finde ich eine Liste völlig in Ordnung."
+       }
+      ],
+      "statements": [
+       "Ob eine Anwesenheitspflicht sinnvoll ist, hängt von der Art der Veranstaltung ab.",
+       "Eine Anwesenheitspflicht benachteiligt Studierende, die nebenbei arbeiten müssen.",
+       "Eine Anwesenheitspflicht bevormundet Studierende.",
+       "Ohne regelmäßige Teilnahme können Seminare nicht funktionieren."
+      ],
+      "answers": [
+       2,
+       3,
+       0
+      ],
+      "explanations": [
+       "Jonas lehnt die Kontrolle ab („ich halte wenig davon“) und begründet das mit der Eigenverantwortung: „Wir sind erwachsen und können selbst einschätzen …“. Das Wort „bevormunden“ fällt nicht, es fasst seine Haltung zusammen.",
+       "Meryem räumt mit „zwar“ ein, dass sich manche kontrolliert fühlen. Nach „aber“ kommt ihr Punkt: Ein Seminar „lebt vom Gespräch“, und mit wechselnden Teilnehmenden kam keine Diskussion zustande.",
+       "Tobias will es „nicht pauschal sagen“: In der Vorlesung findet er eine Pflicht albern, im Labor und im Sprachkurs in Ordnung. Es kommt also auf die Veranstaltung an."
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "st2",
+   "title": "Bausteine: Haltungen und Umschreibungen erkennen",
+   "goal": "Ich kann an typischen Wendungen hören, ob jemand zustimmt, ablehnt oder zweifelt, erkenne Umschreibungen wieder und nutze die Leseminute planvoll.",
+   "help": "viel",
+   "steps": [
+    {
+     "id": "h1-2-1",
+     "type": "redemittel",
+     "title": "Signale der Haltung im gesprochenen Deutsch",
+     "minutes": 8,
+     "intro": "Diese Wendungen musst du nicht selbst verwenden, aber beim ersten Hören sofort verstehen. Lies sie laut: Was man selbst ausgesprochen hat, erkennt man leichter wieder.",
+     "groups": [
+      {
+       "title": "Zustimmung",
+       "phrases": [
+        "Da kann ich nur zustimmen.",
+        "Das halte ich für absolut sinnvoll.",
+        "Ich wüsste nicht, was dagegen spricht.",
+        "Das möchte ich nicht mehr missen.",
+        "Dafür spricht aus meiner Sicht eine ganze Menge."
+       ]
+      },
+      {
+       "title": "Ablehnung",
+       "phrases": [
+        "Ich halte wenig davon.",
+        "Davon halte ich gar nichts.",
+        "Das kommt für mich nicht infrage.",
+        "Das geht meiner Meinung nach am Problem vorbei.",
+        "Darauf kann ich gut verzichten."
+       ]
+      },
+      {
+       "title": "Skepsis und Zweifel",
+       "phrases": [
+        "Da bin ich skeptisch.",
+        "Das wage ich zu bezweifeln.",
+        "Ob das wirklich etwas bringt, weiß ich nicht.",
+        "Ich frage mich, was das ändern soll.",
+        "Das halte ich für übertrieben."
+       ]
+      },
+      {
+       "title": "Einräumen – und dann die eigene Meinung",
+       "phrases": [
+        "Zwar … aber …",
+        "Das mag sein, nur …",
+        "Sicher, … Trotzdem …",
+        "Natürlich … Allerdings …",
+        "Ich will gar nicht bestreiten, dass … Aber …",
+        "Schön und gut, nur …"
+       ]
+      },
+      {
+       "title": "Jetzt kommt die Hauptaussage",
+       "phrases": [
+        "Im Grunde geht es doch um …",
+        "Ehrlich gesagt …",
+        "Entscheidend ist für mich …",
+        "Was mich wirklich stört, ist …",
+        "Unterm Strich …",
+        "Worauf es ankommt, ist …"
+       ]
+      },
+      {
+       "title": "Abwägen und einschränken",
+       "phrases": [
+        "Das kann man nicht pauschal sagen.",
+        "Das kommt ganz darauf an, …",
+        "An sich nicht verkehrt, allerdings nur, wenn …",
+        "Einerseits …, andererseits …",
+        "Das hängt davon ab, …"
+       ]
+      }
+     ],
+     "items": [
+      {
+       "text": "„{Zwar} ist das Angebot teuer, aber es lohnt sich.“ – Die Sprecherin räumt erst etwas ein.",
+       "choices": [
+        "Zwar",
+        "Trotzdem",
+        "Allerdings"
+       ],
+       "explanation": "zwar … aber: Der erste Teil wird eingeräumt, die Meinung steht nach „aber“."
+      },
+      {
+       "text": "„Mehr Kontrolle? Ich halte {wenig} davon.“ – Der Sprecher lehnt den Vorschlag ab.",
+       "choices": [
+        "viel",
+        "wenig",
+        "etwas"
+       ],
+       "explanation": "wenig von etwas halten = etwas ablehnen. „viel davon halten“ wäre Zustimmung."
+      },
+      {
+       "text": "„Das {mag} sein, nur hilft es mir im Alltag nicht.“ – Die Sprecherin lässt ein Argument gelten und widerspricht dann.",
+       "choices": [
+        "mag",
+        "muss",
+        "soll"
+       ],
+       "explanation": "„Das mag sein“ bedeutet: Vielleicht stimmt das – aber für mich zählt etwas anderes."
+      },
+      {
+       "text": "„Ob das die Lage verbessert? Da bin ich {skeptisch}.“ – Der Sprecher zweifelt.",
+       "choices": [
+        "sicher",
+        "skeptisch",
+        "dabei"
+       ],
+       "explanation": "skeptisch sein = zweifeln, ob etwas stimmt oder funktioniert."
+      }
+     ]
+    },
+    {
+     "id": "h1-2-2",
+     "type": "aufgaben",
+     "title": "Welche Haltung hörst du?",
+     "minutes": 8,
+     "lead": "Lies den gesprochenen Satz und entscheide, welche Haltung er ausdrückt.",
+     "tip": "Lies die Sätze halblaut, so wie man sie spricht. Die Betonung liegt fast immer auf dem Teil, der die Meinung trägt.",
+     "items": [
+      {
+       "question": "„Dass Noten im ersten Semester abgeschafft werden sollen – ehrlich gesagt, ich halte wenig davon.“",
+       "options": [
+        "Der Sprecher unterstützt den Vorschlag.",
+        "Der Sprecher lehnt den Vorschlag ab.",
+        "Der Sprecher hat keine Meinung dazu."
+       ],
+       "answer": 1,
+       "explanation": "„Ich halte wenig davon“ ist eine klare Ablehnung; „ehrlich gesagt“ kündigt die eigene Meinung an."
+      },
+      {
+       "question": "„Zwar kostet so ein Tutorium Geld, aber im Grunde ist es das Beste, was die Fakultät je eingeführt hat.“",
+       "options": [
+        "Die Sprecherin findet Tutorien zu teuer.",
+        "Die Sprecherin ist unentschieden.",
+        "Die Sprecherin bewertet Tutorien sehr positiv."
+       ],
+       "answer": 2,
+       "explanation": "Die Kosten werden mit „zwar“ eingeräumt. Nach „aber im Grunde“ folgt das Urteil: das Beste, was eingeführt wurde."
+      },
+      {
+       "question": "„Prüfungen am eigenen Rechner? Das lässt sich so pauschal nicht sagen. Bei einer Klausur ist das etwas ganz anderes als bei einem Referat.“",
+       "options": [
+        "Der Sprecher macht sein Urteil von der Prüfungsform abhängig.",
+        "Der Sprecher ist grundsätzlich dagegen.",
+        "Der Sprecher ist grundsätzlich dafür."
+       ],
+       "answer": 0,
+       "explanation": "„Nicht pauschal“ heißt: nicht allgemein. Der Sprecher unterscheidet zwischen Klausur und Referat."
+      },
+      {
+       "question": "„Die Idee mit den längeren Öffnungszeiten klingt gut, das mag sein. Nur glaube ich nicht, dass sie irgendein Problem löst.“",
+       "options": [
+        "Die Sprecherin begrüßt die längeren Öffnungszeiten.",
+        "Die Sprecherin bezweifelt den Nutzen der längeren Öffnungszeiten.",
+        "Die Sprecherin fordert noch längere Öffnungszeiten."
+       ],
+       "answer": 1,
+       "explanation": "„Das mag sein. Nur …“: Erst lässt sie das Argument gelten, dann kommt ihr Zweifel am Nutzen."
+      },
+      {
+       "question": "„Ich war anfangs skeptisch, was das Mentorenprogramm angeht, das gebe ich zu. Inzwischen möchte ich es nicht mehr missen.“",
+       "options": [
+        "Der Sprecher ist bis heute skeptisch.",
+        "Der Sprecher hat seine Meinung geändert und ist jetzt überzeugt.",
+        "Der Sprecher war früher begeistert und ist jetzt enttäuscht."
+       ],
+       "answer": 1,
+       "explanation": "„anfangs“ und „inzwischen“ zeigen den Wandel. „Nicht mehr missen möchten“ = sehr schätzen. Das Wort „skeptisch“ beschreibt nur die Vergangenheit."
+      },
+      {
+       "question": "„Ein Pflichtpraktikum hat sicher seine Schattenseiten. Trotzdem: Ich wüsste nicht, wo man sonst so viel lernt.“",
+       "options": [
+        "Die Sprecherin sieht vor allem die Nachteile.",
+        "Die Sprecherin hält das Pflichtpraktikum trotz Nachteilen für wertvoll.",
+        "Die Sprecherin weiß nicht, was man im Praktikum lernt."
+       ],
+       "answer": 1,
+       "explanation": "Nach „Trotzdem“ kommt die Meinung. „Ich wüsste nicht, wo sonst“ ist eine starke Zustimmung, kein Nichtwissen."
+      },
+      {
+       "question": "„Dass alle Erstsemester einen Schreibkurs belegen müssen, finde ich an sich nicht verkehrt – allerdings nur, wenn er nicht benotet wird.“",
+       "options": [
+        "Der Sprecher lehnt den Pflichtkurs ab.",
+        "Der Sprecher befürwortet den Pflichtkurs ohne Einschränkung.",
+        "Der Sprecher befürwortet den Pflichtkurs unter einer Bedingung."
+       ],
+       "answer": 2,
+       "explanation": "„Nicht verkehrt“ ist eine vorsichtige Zustimmung; „allerdings nur, wenn“ nennt die Bedingung."
+      },
+      {
+       "question": "„Mehr Geld für Sportangebote an der Uni? Schön und gut, nur fehlen uns seit Jahren Plätze in der Bibliothek.“",
+       "options": [
+        "Die Sprecherin findet, dass das Geld an anderer Stelle dringender gebraucht wird.",
+        "Die Sprecherin wünscht sich mehr Sportangebote.",
+        "Die Sprecherin findet die Bibliothek gut ausgestattet."
+       ],
+       "answer": 0,
+       "explanation": "„Schön und gut, nur …“ wertet den Vorschlag ab: Wichtiger wären ihr Plätze in der Bibliothek."
+      }
+     ]
+    },
+    {
+     "id": "h1-2-3",
+     "type": "zuordnen",
+     "title": "Gesagt und geschrieben: Umschreibungen erkennen",
+     "minutes": 6,
+     "intro": "Links steht, was jemand in der Umfrage sagt, rechts die sachliche Formulierung, wie sie auf dem Aufgabenblatt stehen könnte. Ordne zu.",
+     "pairs": [
+      [
+       "„Da zahlt man am Ende drauf.“",
+       "Es lohnt sich finanziell nicht."
+      ],
+      [
+       "„Das hat mir die Augen geöffnet.“",
+       "Dadurch hat sich die eigene Sichtweise verändert."
+      ],
+      [
+       "„Davon halte ich herzlich wenig.“",
+       "Der Vorschlag wird abgelehnt."
+      ],
+      [
+       "„Ohne das wäre ich aufgeschmissen.“",
+       "Das Angebot ist unverzichtbar."
+      ],
+      [
+       "„Das wird meiner Meinung nach überbewertet.“",
+       "Der Nutzen wird überschätzt."
+      ],
+      [
+       "„Da kommt man einfach nicht zum Lernen.“",
+       "Die Umgebung erschwert konzentriertes Arbeiten."
+      ],
+      [
+       "„Das bleibt immer an denselben hängen.“",
+       "Die Arbeit ist ungleich verteilt."
+      ],
+      [
+       "„Das muss jeder für sich selbst wissen.“",
+       "Die Entscheidung sollte dem Einzelnen überlassen bleiben."
+      ]
+     ],
+     "tip": "Die Aussagen auf dem Aufgabenblatt sind sachlich und allgemein formuliert, die Sprecher reden persönlich und bildhaft. Frag dich bei jeder Aussage schon beim Lesen: Wie würde jemand das im Gespräch sagen?"
+    },
+    {
+     "id": "h1-2-4",
+     "type": "info",
+     "title": "Die Leseminute nutzen",
+     "minutes": 7,
+     "text": "Eine Minute für zehn Aussagen: Das sind sechs Sekunden pro Aussage. Gründlich lesen kannst du in dieser Zeit nicht, aber du kannst dir einen Überblick verschaffen, der dir beim Hören die Suche erspart.\n\nUnterstreiche in jeder Aussage nur das, was die Haltung trägt: meist ein Verb, ein Adjektiv oder eine Verneinung. Das Thema selbst brauchst du nicht zu markieren, denn darüber sprechen alle acht.\n\nAchte außerdem auf Aussagen, die einander ähneln. Fast immer gibt es zwei, die dasselbe Stichwort enthalten, aber Verschiedenes behaupten. Verbinde sie mit einer Klammer: Bei diesen beiden musst du später genau hinhören.\n\nUnd schließlich: Setze ein Plus oder ein Minus an den Rand, je nachdem, ob die Aussage für oder gegen die Sache spricht. Wenn du dann eine Sprecherin hörst, die eindeutig dagegen ist, suchst du nur noch unter den Minus-Aussagen.",
+     "rules": [
+      {
+       "rule": "Unterstreiche die Haltung, nicht das Thema.",
+       "example": "Der Nutzen von Auslandserfahrung wird überschätzt. – unterstrichen: überschätzt"
+      },
+      {
+       "rule": "Klammere ähnliche Aussagen.",
+       "example": "„Gruppenarbeit kostet zu viel Zeit“ und „Die Terminabsprache ist bei Gruppenarbeit das Hauptproblem“ – beide sprechen von Zeit, aber nicht vom Gleichen."
+      },
+      {
+       "rule": "Plus und Minus an den Rand.",
+       "example": "+ unverzichtbar, bewährt, erleichtert / – überschätzt, benachteiligt, verleitet"
+      },
+      {
+       "rule": "Lies in der Minute alle zehn Aussagen, lieber flüchtig als nur sechs gründlich.",
+       "example": "Eine Aussage, die du nie gesehen hast, kannst du auch nicht zuordnen."
+      }
+     ],
+     "items": [
+      {
+       "question": "Welches Wort trägt die Haltung? „Der Nutzen von Auslandserfahrung für die Karriere wird überschätzt.“",
+       "options": [
+        "Auslandserfahrung",
+        "Karriere",
+        "überschätzt"
+       ],
+       "answer": 2,
+       "explanation": "Über Auslandserfahrung sprechen alle. Die Haltung steckt im Verb: überschätzt, also weniger wichtig als behauptet."
+      },
+      {
+       "question": "Welcher Teil trägt die Haltung? „Aufzeichnungen sollten die Vorlesung ergänzen, aber nicht ersetzen.“",
+       "options": [
+        "Aufzeichnungen",
+        "ergänzen, aber nicht ersetzen",
+        "die Vorlesung"
+       ],
+       "answer": 1,
+       "explanation": "Die Aussage ist eine Abwägung: ja zur Ergänzung, nein zum Ersatz. Beim Hören suchst du jemanden, der beides gut findet, aber eine Grenze zieht."
+      },
+      {
+       "question": "Plus oder Minus? „Gemeinsames Lernen verleitet dazu, sich auf andere zu verlassen.“",
+       "options": [
+        "Plus: spricht für gemeinsames Lernen",
+        "Minus: spricht gegen gemeinsames Lernen"
+       ],
+       "answer": 1,
+       "explanation": "„verleiten“ bedeutet: zu etwas Unerwünschtem bringen. Die Aussage nennt eine Gefahr."
+      },
+      {
+       "question": "Welche beiden Aussagen solltest du mit einer Klammer verbinden, weil sie leicht zu verwechseln sind?",
+       "options": [
+        "„Ein Nebenjob finanziert das Studium.“ und „Ein Nebenjob vermittelt Berufserfahrung.“",
+        "„Ein Nebenjob verlängert das Studium.“ und „Ein Nebenjob lässt zu wenig Zeit für Erholung.“",
+        "„Ein Nebenjob vermittelt Berufserfahrung.“ und „Ein Nebenjob lässt zu wenig Zeit für Erholung.“"
+       ],
+       "answer": 1,
+       "explanation": "Beide Aussagen handeln von Zeit, die fehlt – einmal für das Studium, einmal für die Erholung. Hier musst du genau hinhören, wofür die Zeit fehlt."
+      }
+     ]
+    },
+    {
+     "id": "h1-2-5",
+     "type": "ordnen",
+     "title": "Der Ablauf in der Prüfung",
+     "minutes": 4,
+     "intro": "Bring die Schritte in die Reihenfolge, in der du sie in der Prüfung ausführst.",
+     "items": [
+      {
+       "parts": [
+        "In der Leseminute alle zehn Aussagen überfliegen und in jeder das Wort unterstreichen, das die Haltung trägt.",
+        "Ähnliche Aussagen mit einer Klammer verbinden und Plus oder Minus an den Rand setzen.",
+        "Beim ersten Sprecher zuhören, bis klar ist, ob er dafür oder dagegen ist und warum.",
+        "Noch während er zu Ende spricht, unter den passenden Aussagen die beste auswählen und ihre Nummer notieren.",
+        "Die gewählte Aussage durchstreichen, damit du sie nicht noch einmal liest.",
+        "Den Blick sofort wieder auf die übrigen Aussagen richten und auf die nächste Stimme warten.",
+        "Am Ende prüfen, ob acht verschiedene Aussagen zugeordnet sind, und offene Stellen mit einer der übrigen Aussagen füllen."
+       ],
+       "explanation": "Erst lesen und markieren, dann hören und sofort entscheiden. Durchstreichen spart bei jedem weiteren Sprecher Lesezeit. Zum Schluss bleibt keine Zeile leer: Auch hier gibt es für eine falsche Zuordnung keinen Abzug."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "st3",
+   "title": "Mit Gerüst: fünf Stimmen",
+   "goal": "Ich kann fünf mittellange Meinungen beim einmaligen Hören zuordnen und falle nicht auf gleiche Wörter in Text und Aussage herein.",
+   "help": "mittel",
+   "steps": [
+    {
+     "id": "h1-3-1",
+     "type": "teil",
+     "kind": "hv1",
+     "title": "Fünf Stimmen, sechs Aussagen",
+     "minutes": 10,
+     "intro": "Fünf Meinungen von je etwa 75 Wörtern. Nimm dir 40 Sekunden für die sechs Aussagen: Haltung unterstreichen, Plus oder Minus setzen. Höre dann jede Person nur einmal. Die Hinweise sind für den Fall gedacht, dass du nach dem Hören bei einer Zuordnung unsicher bist.",
+     "hints": [
+      "Lena: Sie erwähnt Teamfähigkeit, aber nur als etwas, das „immer alle sagen“. Was hat sie selbst erlebt?",
+      "Karim: Sein Beispiel ist das Praktikum. Wozu war die Übung an der Uni gut?",
+      "Sophie: Dass alles länger dauert, räumt sie mit „das mag sein“ nur ein. Was ist für sie „das Beste“?",
+      "Daniel: „nicht die Arbeit selbst, sondern …“ – nach „sondern“ kommt sein Punkt.",
+      "Mira: Sie vergleicht zwei Seminare. Worin lag der Unterschied?",
+      "Übrig bleibt die Aussage, über die niemand spricht: Noten."
+     ],
+     "data": {
+      "topic": "Gruppenarbeit im Studium",
+      "speakers": [
+       {
+        "name": "Lena",
+        "voice": "f",
+        "text": "Ganz ehrlich, bei meinem letzten Gruppenreferat haben zwei von uns vieren die ganze Arbeit gemacht. Die anderen haben sich kaum gemeldet und am Vorabend noch schnell zwei Folien geschickt. Zwar sagen immer alle, man lerne dabei Teamfähigkeit, aber gelernt habe ich vor allem, dass man sich auf manche Leute nicht verlassen kann. Am Ende bleibt die Arbeit eben an denen hängen, denen das Ergebnis nicht egal ist."
+       },
+       {
+        "name": "Karim",
+        "voice": "m",
+        "text": "Ich weiß, dass Gruppenarbeit bei vielen unbeliebt ist, und klar, es läuft nicht immer rund. Aber im Beruf sucht man sich seine Kolleginnen und Kollegen später auch nicht aus. In meinem Praktikum in einem Ingenieurbüro habe ich fast nur in Projektteams gearbeitet. Da war ich froh, dass ich an der Uni schon geübt hatte, Aufgaben zu verteilen und mit unterschiedlichen Arbeitsweisen zurechtzukommen."
+       },
+       {
+        "name": "Sophie",
+        "voice": "f",
+        "text": "Für mich ist das Beste an der Gruppenarbeit, dass man einander Dinge erklären muss. Erst wenn ich versuche, einer Kommilitonin eine Theorie in eigenen Worten zu erläutern, merke ich, wo ich selbst noch Lücken habe. Allein am Schreibtisch überlese ich solche Stellen einfach. Natürlich dauert alles etwas länger, das mag sein, aber dafür sitzt der Stoff danach wirklich."
+       },
+       {
+        "name": "Daniel",
+        "voice": "m",
+        "text": "Das eigentliche Problem ist bei uns gar nicht die Arbeit selbst, sondern die Organisation. Einer hat dienstags Labor, die Nächste arbeitet abends, der Dritte pendelt zwei Stunden. Bis wir einen gemeinsamen Termin gefunden haben, ist die halbe Woche vorbei. Für ein Referat von zwanzig Minuten haben wir bestimmt dreißig Nachrichten hin und her geschrieben. Dieser Aufwand steht in keinem Verhältnis zum Ergebnis."
+       },
+       {
+        "name": "Mira",
+        "voice": "f",
+        "text": "Ob eine Gruppenarbeit funktioniert, hängt meiner Erfahrung nach stark von den Dozierenden ab. In einem Seminar bekamen wir nur ein Thema und einen Abgabetermin, und das Ergebnis war entsprechend chaotisch. In einem anderen gab es feste Rollen, Zwischenberichte und eine Sprechstunde für jede Gruppe. Da hat plötzlich alles geklappt. Einfach nur zu sagen, bildet mal Gruppen, reicht eben nicht."
+       }
+      ],
+      "statements": [
+       "Bei Gruppenarbeiten ist die Arbeit oft ungleich verteilt.",
+       "Gruppenarbeiten sollten grundsätzlich nicht benotet werden.",
+       "Wer anderen etwas erklärt, versteht den Stoff selbst besser.",
+       "Gruppenarbeit bereitet auf das Berufsleben vor.",
+       "Ob Gruppenarbeit gelingt, hängt von der Anleitung durch die Lehrenden ab.",
+       "Der organisatorische Aufwand ist bei Gruppenarbeit unverhältnismäßig hoch."
+      ],
+      "answers": [
+       0,
+       3,
+       2,
+       5,
+       4
+      ],
+      "explanations": [
+       "Lena: Zwei von vieren haben „die ganze Arbeit gemacht“, und die Arbeit „bleibt an denen hängen“, denen das Ergebnis wichtig ist – also ungleiche Verteilung. Die Teamfähigkeit erwähnt sie nur als Behauptung der anderen („Zwar sagen immer alle …“).",
+       "Karim räumt ein, dass es „nicht immer rund“ läuft. Nach „Aber“ folgt sein Punkt: Im Beruf arbeitet man ebenfalls im Team, und die Übung an der Uni hat ihm im Praktikum geholfen.",
+       "Sophie nennt „das Beste an der Gruppenarbeit“: Beim Erklären merkt sie die eigenen Lücken, danach „sitzt der Stoff“. Dass es länger dauert, lässt sie nur gelten („das mag sein“); der Aufwand ist nicht ihr Thema.",
+       "Daniel: „nicht die Arbeit selbst, sondern die Organisation“. Die Terminsuche und dreißig Nachrichten stehen „in keinem Verhältnis zum Ergebnis“ – das heißt unverhältnismäßig.",
+       "Mira sagt es gleich im ersten Satz: Es hängt „stark von den Dozierenden ab“. Der Vergleich der beiden Seminare zeigt, dass feste Rollen und Betreuung den Unterschied machen."
+      ]
+     }
+    },
+    {
+     "id": "h1-3-2",
+     "type": "aufgaben",
+     "title": "Der häufigste Fehler: die Schlüsselwort-Falle",
+     "minutes": 8,
+     "lead": "In jeder Äußerung kommt ein Wort vor, das auch in einer falschen Aussage steht. Wähle die Aussage, die wirklich die Meinung wiedergibt.",
+     "intro": "Wer nur auf einzelne Wörter hört, tappt in die häufigste Falle dieses Prüfungsteils: Die Sprecher nennen oft zuerst die Meinung der anderen und widersprechen ihr dann. Das gehörte Wort steht in einer Aussage, aber die Person meint das Gegenteil oder etwas anderes.",
+     "items": [
+      {
+       "question": "„Alle sagen, zu Hause lerne man produktiver. Ich nicht. Daheim räume ich erst die Küche auf, dann hänge ich Wäsche auf, und um vier habe ich noch keine Zeile geschrieben.“",
+       "options": [
+        "Zu Hause lernt man produktiver.",
+        "Zu Hause lässt man sich leicht ablenken.",
+        "Zu Hause fehlt der Austausch mit anderen."
+       ],
+       "answer": 1,
+       "explanation": "„produktiver“ ist die Meinung der anderen („Alle sagen …“). Mit „Ich nicht“ widerspricht die Sprecherin; ihre Beispiele zeigen Ablenkung."
+      },
+      {
+       "question": "„Gebühren schrecken ab, heißt es immer. In meinem Bekanntenkreis hat sich davon niemand abhalten lassen. Was mich stört, ist etwas anderes: Niemand kann mir sagen, wofür das Geld eigentlich verwendet wird.“",
+       "options": [
+        "Die Verwendung der Studiengebühren ist nicht nachvollziehbar.",
+        "Studiengebühren schrecken vom Studium ab.",
+        "Studiengebühren verbessern die Ausstattung."
+       ],
+       "answer": 0,
+       "explanation": "Die Abschreckung wird zitiert („heißt es immer“) und zurückgewiesen. „Was mich stört, ist etwas anderes“ kündigt die Hauptaussage an: fehlende Transparenz."
+      },
+      {
+       "question": "„Früher hätte ich gesagt, Noten motivieren. Heute sehe ich das anders: Seit unser Seminar unbenotet ist, lese ich die Texte zum ersten Mal aus Interesse und nicht, weil ich Punkte brauche.“",
+       "options": [
+        "Noten sind ein wichtiger Ansporn.",
+        "Ohne Noten strengt sich niemand an.",
+        "Ohne Notendruck lernt man aus echtem Interesse."
+       ],
+       "answer": 2,
+       "explanation": "„Früher hätte ich gesagt“ beschreibt eine überholte Meinung. Nach „Heute sehe ich das anders“ folgt die aktuelle: Lesen aus Interesse."
+      },
+      {
+       "question": "„Dass Englisch internationale Studierende anzieht, mag sein. Aber wer hier drei Jahre studiert und danach bleiben will, braucht Deutsch, und das lernt man nicht, wenn jede Veranstaltung auf Englisch stattfindet.“",
+       "options": [
+        "Englischsprachige Studiengänge machen die Hochschule attraktiver.",
+        "Englischsprachige Studiengänge erschweren den Erwerb des Deutschen.",
+        "Englischsprachige Studiengänge senken das fachliche Niveau."
+       ],
+       "answer": 1,
+       "explanation": "Die Attraktivität wird nur eingeräumt („mag sein“). Nach „Aber“ kommt das Argument: So lernt man kein Deutsch."
+      },
+      {
+       "question": "„Meine Schwester hat in sechs Semestern abgeschlossen, und alle haben sie bewundert. Ich habe zwei Semester länger gebraucht, weil ich im Fachschaftsrat war und ein Praktikum gemacht habe, und ich bereue keinen Tag davon.“",
+       "options": [
+        "Ein schneller Abschluss verdient Bewunderung.",
+        "Wer länger studiert, hat schlechtere Berufschancen.",
+        "Zusätzliche Semester können gut genutzte Zeit sein."
+       ],
+       "answer": 2,
+       "explanation": "Die Bewunderung gilt der Schwester und ist nur der Hintergrund. Die eigene Haltung steht am Schluss: „Ich bereue keinen Tag davon.“"
+      }
+     ]
+    },
+    {
+     "id": "h1-3-3",
+     "type": "info",
+     "title": "Wenn du einen Sprecher verpasst",
+     "minutes": 5,
+     "text": "Es passiert fast allen: Du bist noch bei Sprecherin drei, da redet schon der vierte. Oder ein Satz war so schnell, dass du den Faden verloren hast. Weil du alles nur einmal hörst, ist jetzt nicht die Frage, wie du die verpasste Stelle rettest, sondern wie du die folgenden nicht auch noch verlierst.\n\nDie Regel lautet: loslassen. Setze ein Fragezeichen neben die Nummer und richte die ganze Aufmerksamkeit auf die Stimme, die gerade spricht. Ein verlorener Punkt ist zu verschmerzen, drei verlorene Punkte wegen einer Kettenreaktion sind es nicht.\n\nAm Ende helfen dir die übrigen Aussagen. Hast du sieben sicher zugeordnet, bleiben drei Aussagen für die offene Stelle. Meist erinnerst du dich wenigstens daran, ob die Person dafür oder dagegen war, und dann bleibt oft nur eine Möglichkeit.\n\nUnd wenn du merkst, dass eine Aussage, die du schon vergeben hast, viel besser zu einer späteren Person passt? Dann ändere beide Zuordnungen am Ende in Ruhe, nicht mitten im Hören.",
+     "rules": [
+      {
+       "rule": "Verpasst? Fragezeichen setzen und sofort der nächsten Stimme zuhören.",
+       "example": "Nicht zurückdenken, während jemand spricht."
+      },
+      {
+       "rule": "Wenigstens die Richtung notieren: Plus oder Minus.",
+       "example": "„4: –“ reicht, um später unter den Minus-Aussagen zu wählen."
+      },
+      {
+       "rule": "Am Ende das Ausschlussverfahren nutzen.",
+       "example": "Sieben vergeben, drei übrig, die Person war dagegen: Oft passt nur noch eine."
+      },
+      {
+       "rule": "Kein Feld bleibt leer.",
+       "example": "Auch eine geratene Zuordnung kann einen Punkt bringen."
+      }
+     ],
+     "items": [
+      {
+       "question": "Sprecher fünf beginnt, aber du überlegst noch, welche Aussage zu Sprecherin vier passt. Was tust du?",
+       "options": [
+        "Ich überlege zu Ende, die ersten Sätze sind selten wichtig.",
+        "Ich setze bei vier ein Fragezeichen und höre sofort Sprecher fünf zu.",
+        "Ich ordne vier und fünf am Ende gemeinsam zu."
+       ],
+       "answer": 1,
+       "explanation": "Die Haltung wird oft schon im ersten Satz deutlich. Wer weitergrübelt, verliert zwei Punkte statt eines."
+      },
+      {
+       "question": "Nach dem Hören fehlt dir eine Zuordnung. Drei Aussagen sind noch frei, du erinnerst dich nur, dass die Person den Vorschlag gut fand. Was tust du?",
+       "options": [
+        "Ich lasse das Feld leer.",
+        "Ich wähle unter den freien Aussagen diejenige, die für den Vorschlag spricht.",
+        "Ich wähle eine Aussage, die ich schon vergeben habe."
+       ],
+       "answer": 1,
+       "explanation": "Die Richtung der Meinung schränkt die Auswahl ein. Eine bereits vergebene Aussage kann nicht noch einmal richtig sein."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "st4",
+   "title": "Fast allein: sechs Stimmen",
+   "goal": "Ich kann sechs Meinungen in fast voller Länge beim einmaligen Hören zuordnen, auch wenn die Haltung nur indirekt ausgedrückt wird.",
+   "help": "wenig",
+   "steps": [
+    {
+     "id": "h1-4-1",
+     "type": "aufgaben",
+     "title": "Aufwärmen: Haltung zwischen den Zeilen",
+     "minutes": 6,
+     "lead": "Sechs Äußerungen, in denen die Meinung nicht offen ausgesprochen wird. Welche Haltung steckt dahinter?",
+     "items": [
+      {
+       "question": "„Ich will nicht behaupten, dass Ranglisten von Hochschulen völlig nutzlos wären. Aber wer seine Studienwahl davon abhängig macht, ist meiner Meinung nach schlecht beraten.“",
+       "options": [
+        "Die Sprecherin hält Ranglisten für eine gute Entscheidungshilfe.",
+        "Die Sprecherin rät davon ab, sich bei der Studienwahl auf Ranglisten zu verlassen.",
+        "Die Sprecherin hält Ranglisten für völlig wertlos."
+       ],
+       "answer": 1,
+       "explanation": "„schlecht beraten sein“ = einen Fehler machen. Völlig nutzlos nennt sie die Ranglisten ausdrücklich nicht."
+      },
+      {
+       "question": "„Man kann über das duale Studium sagen, was man will – ohne die Verbindung von Betrieb und Hörsaal hätte ich längst hingeworfen.“",
+       "options": [
+        "Der Sprecher bewertet das duale Studium aus eigener Erfahrung positiv.",
+        "Der Sprecher hat sein duales Studium abgebrochen.",
+        "Der Sprecher ist unentschieden."
+       ],
+       "answer": 0,
+       "explanation": "„Man kann sagen, was man will“ wischt Einwände beiseite. Der Konjunktiv „hätte hingeworfen“ zeigt: Er hat gerade nicht abgebrochen, und zwar dank dieser Verbindung."
+      },
+      {
+       "question": "„Dass sich Studierende in Gremien engagieren, ist ja schön und gut. Nur frage ich mich, was sich dadurch je geändert hat.“",
+       "options": [
+        "Der Sprecher bewundert das Engagement.",
+        "Der Sprecher fordert mehr Mitbestimmung.",
+        "Der Sprecher bezweifelt, dass das Engagement etwas bewirkt."
+       ],
+       "answer": 2,
+       "explanation": "„Schön und gut. Nur frage ich mich …“ ist eine rhetorische Frage: Er meint, es habe sich nichts geändert."
+      },
+      {
+       "question": "„Ein Jahr Pause zwischen Schule und Studium? Da kann ich nur zuraten, auch wenn meine Eltern damals alles andere als begeistert waren.“",
+       "options": [
+        "Die Sprecherin empfiehlt die Pause.",
+        "Die Sprecherin teilt die Bedenken ihrer Eltern.",
+        "Die Sprecherin bereut die Pause."
+       ],
+       "answer": 0,
+       "explanation": "„Da kann ich nur zuraten“ = Ich empfehle es unbedingt. Die Eltern sind nur der Hintergrund („auch wenn“)."
+      },
+      {
+       "question": "„Ich habe nichts gegen Ankreuzklausuren, im Gegenteil, in der Anatomie sind sie völlig angemessen. Bei uns in der Philosophie halte ich sie allerdings für absurd.“",
+       "options": [
+        "Der Sprecher lehnt Ankreuzklausuren grundsätzlich ab.",
+        "Der Sprecher hält Ankreuzklausuren nur in bestimmten Fächern für sinnvoll.",
+        "Der Sprecher befürwortet Ankreuzklausuren in allen Fächern."
+       ],
+       "answer": 1,
+       "explanation": "Angemessen in der Anatomie, absurd in der Philosophie: Es kommt auf das Fach an. „allerdings“ leitet die Einschränkung ein."
+      },
+      {
+       "question": "„Sicher, ein Stipendium nur nach Noten zu vergeben, ist einfach und wirkt gerecht. Ob es das auch ist, wage ich zu bezweifeln.“",
+       "options": [
+        "Die Sprecherin hält das Verfahren für gerecht.",
+        "Die Sprecherin findet das Verfahren zu kompliziert.",
+        "Die Sprecherin zweifelt daran, dass das Verfahren gerecht ist."
+       ],
+       "answer": 2,
+       "explanation": "„wirkt gerecht“ – es sieht nur so aus. „Ob es das auch ist, wage ich zu bezweifeln“ drückt den Zweifel aus."
+      }
+     ]
+    },
+    {
+     "id": "h1-4-2",
+     "type": "teil",
+     "kind": "hv1",
+     "title": "Sechs Stimmen, acht Aussagen",
+     "minutes": 12,
+     "intro": "Sechs Meinungen von je etwa 100 Wörtern, acht Aussagen. Stell dir eine Uhr auf 50 Sekunden zum Lesen und höre dann jede Person genau einmal.",
+     "tip": "Haltung unterstreichen, ähnliche Aussagen klammern, beim Hören auf das achten, was nach „aber“ kommt. Verpasst? Fragezeichen setzen und weiter.",
+     "data": {
+      "topic": "Ein Semester im Ausland – lohnt sich das?",
+      "speakers": [
+       {
+        "name": "Hanna",
+        "voice": "f",
+        "text": "Ich war letztes Jahr ein Semester in Porto, und wenn ich ehrlich bin: Die Seminare dort waren auch nicht anders als zu Hause. Darum geht es aber im Grunde gar nicht. Ich musste zum ersten Mal alles allein regeln, ein Zimmer finden, mich auf Ämtern durchfragen, in einer fremden Umgebung Freundschaften schließen. Das hat mich selbstständiger und gelassener gemacht, als es jedes Seminar gekonnt hätte. Wenn heute etwas schiefgeht, denke ich: Du hast schon ganz andere Situationen gemeistert. Diese Erfahrung möchte ich auf keinen Fall missen."
+       },
+       {
+        "name": "Felix",
+        "voice": "m",
+        "text": "Bei mir war das Semester in Kanada leider ein teures Vergnügen, und zwar nicht nur finanziell. Vorher hieß es, die Kurse würden problemlos angerechnet. Nach meiner Rückkehr hat das Prüfungsamt dann von fünf Kursen genau zwei akzeptiert, weil die Inhalte angeblich nicht übereinstimmten. Die übrigen Module muss ich jetzt nachholen, und damit hänge ich ein ganzes Semester hinterher. Die Zeit dort war schön, keine Frage. Aber solange die Anerkennung so unsicher ist, sollte man sich gut überlegen, ob man diesen Preis zahlen will."
+       },
+       {
+        "name": "Aylin",
+        "voice": "f",
+        "text": "Alle reden davon, wie bereichernd so ein Auslandssemester ist, und das glaube ich auch gern. Nur fragt kaum jemand, wer es bezahlen soll. Das Stipendium, das ich bekommen hätte, deckt in einer Stadt wie Dublin nicht einmal die Miete. Gleichzeitig müsste ich meinen Nebenjob hier aufgeben, und ob ich ihn danach zurückbekomme, weiß niemand. Meine Eltern können mir nichts zuschießen. Für Leute wie mich bleibt das Auslandssemester deshalb ein schöner Traum, während andere ganz selbstverständlich fahren, weil zu Hause jemand die Rechnung übernimmt."
+       },
+       {
+        "name": "Moritz",
+        "voice": "m",
+        "text": "Mir wurde im ersten Semester gesagt, ohne Auslandserfahrung hätte man auf dem Arbeitsmarkt keine Chance. Da bin ich inzwischen skeptisch. Ich arbeite neben dem Studium in der Personalabteilung eines mittelständischen Unternehmens und sehe, worauf dort tatsächlich geachtet wird: auf Praxiserfahrung, auf Noten, auf den Eindruck im Gespräch. Ob jemand ein halbes Jahr in Valencia studiert hat, spielt bei der Auswahl so gut wie keine Rolle. Das mag bei internationalen Konzernen anders sein. Aber die Behauptung, ein Auslandssemester sei der Schlüssel zur Karriere, halte ich für stark übertrieben."
+       },
+       {
+        "name": "Clara",
+        "voice": "f",
+        "text": "Ich stand vor der Wahl: ein Semester an einer Partneruniversität in Lyon oder vier Monate Praktikum bei einem Verlag in Rotterdam. Ich habe mich für das Praktikum entschieden und würde es wieder tun. An der Uni im Ausland sitzt man doch wieder in Vorlesungen und bleibt meistens unter anderen Austauschstudierenden. Im Betrieb dagegen war ich die einzige Neue, musste vom ersten Tag an mitarbeiten und habe Abläufe kennengelernt, die in keinem Lehrbuch stehen. Wer wirklich etwas mitnehmen will, sollte meiner Ansicht nach lieber im Ausland arbeiten als dort studieren."
+       },
+       {
+        "name": "Paul",
+        "voice": "m",
+        "text": "Ich finde, die Debatte ist viel zu sehr auf das Wegfahren fixiert. An meiner Hochschule kommen die Studierenden aus über neunzig Ländern. Ich belege zwei Seminare auf Englisch, arbeite in einem Tandemprogramm mit einer Kommilitonin aus Südkorea und betreue als Mentor Erstsemester aus dem Ausland. Dabei lerne ich andere Sichtweisen kennen, ohne dass ich dafür ein Semester verliere oder mich verschulden muss. Natürlich ist das nicht dasselbe wie ein Leben in einem anderen Land. Aber wer behauptet, interkulturelle Erfahrung gebe es nur im Ausland, schaut auf dem eigenen Campus nicht richtig hin."
+       }
+      ],
+      "statements": [
+       "Für die berufliche Laufbahn wird der Wert eines Auslandssemesters überschätzt.",
+       "Internationale Erfahrungen lassen sich auch an der eigenen Hochschule sammeln.",
+       "Fremdsprachen lernt man im Ausland schneller als in jedem Kurs.",
+       "Ein Auslandssemester ist vor allem ein Gewinn für die Persönlichkeit.",
+       "Weil Leistungen nicht sicher anerkannt werden, kann sich das Studium verlängern.",
+       "Ein Auslandsaufenthalt sollte möglichst früh im Studium stattfinden.",
+       "Ein Praktikum im Ausland bringt mehr als ein Studienaufenthalt.",
+       "Ein Auslandssemester können sich nicht alle leisten."
+      ],
+      "answers": [
+       3,
+       4,
+       7,
+       0,
+       6,
+       1
+      ],
+      "explanations": [
+       "Hanna: Fachlich war es wie zu Hause, aber „darum geht es im Grunde gar nicht“. Sie ist „selbstständiger und gelassener“ geworden – ein Gewinn für die Persönlichkeit.",
+       "Felix: Nur zwei von fünf Kursen wurden akzeptiert, er hängt „ein ganzes Semester hinterher“ und warnt wegen der unsicheren Anerkennung. Das Geld erwähnt er nur nebenbei („nicht nur finanziell“), deshalb passt die Aussage über die Kosten nicht zu ihm.",
+       "Aylin: „Nur fragt kaum jemand, wer es bezahlen soll.“ Stipendium, Nebenjob, Eltern – für „Leute wie mich“ bleibt es ein Traum. Die Bereicherung räumt sie nur ein.",
+       "Moritz ist „skeptisch“: In der Personalabteilung spielt das Auslandssemester „so gut wie keine Rolle“, die Behauptung vom Schlüssel zur Karriere sei „stark übertrieben“ – also überschätzt.",
+       "Clara hat das Praktikum dem Studienaufenthalt vorgezogen und rät am Schluss, „lieber im Ausland arbeiten als dort studieren“.",
+       "Paul: Die Debatte sei „auf das Wegfahren fixiert“; Seminare auf Englisch, Tandem und Mentorenprogramm zeigen, dass es interkulturelle Erfahrung auch „auf dem eigenen Campus“ gibt. Verlorene Semester und Schulden nennt er nur nebenbei."
+      ]
+     }
+    },
+    {
+     "id": "h1-4-3",
+     "type": "zuordnen",
+     "title": "Umschreibungen für Fortgeschrittene",
+     "minutes": 5,
+     "intro": "Bildhafte Wendungen, wie sie in den Meinungen vorkommen, und ihre sachliche Entsprechung auf dem Aufgabenblatt.",
+     "pairs": [
+      [
+       "„Da hat man mir zu viel versprochen.“",
+       "Die Erwartungen wurden enttäuscht."
+      ],
+      [
+       "„Das steht und fällt mit den Lehrenden.“",
+       "Der Erfolg hängt von der Betreuung ab."
+      ],
+      [
+       "„Das ist in meinen Augen reine Augenwischerei.“",
+       "Die Maßnahme löst das eigentliche Problem nicht."
+      ],
+      [
+       "„Da wird an der falschen Stelle gespart.“",
+       "Die Kürzungen treffen einen wichtigen Bereich."
+      ],
+      [
+       "„Unterm Strich hat es sich ausgezahlt.“",
+       "Insgesamt überwiegen die Vorteile."
+      ],
+      [
+       "„Das geht an der Lebenswirklichkeit völlig vorbei.“",
+       "Die Regelung berücksichtigt den Alltag der Betroffenen nicht."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "st5",
+   "title": "Wie in der Prüfung",
+   "goal": "Ich kann acht Meinungen in voller Länge nach einmaligem Hören den zehn Aussagen zuordnen, ohne Hilfe und in der Prüfungszeit.",
+   "help": "keine",
+   "steps": [
+    {
+     "id": "h1-5-1",
+     "type": "info",
+     "title": "Vor dem Start",
+     "minutes": 2,
+     "text": "Jetzt gelten die Bedingungen der Prüfung: acht Stimmen, zehn Aussagen, eine Minute zum Lesen, jede Äußerung genau einmal. Es gibt keine Hinweise und kein Zurück.\n\nSorge für Ruhe, benutze Kopfhörer oder Lautsprecher in normaler Lautstärke und leg dir Stift und Papier bereit, falls du dir Plus und Minus notieren möchtest. Die Uhr läuft, sobald du die Aufgabe öffnest: Die erste Minute gehört den Aussagen, danach startest du die erste Stimme und hörst alle acht ohne Unterbrechung nacheinander.",
+     "rules": [
+      {
+       "rule": "Leseminute: Haltung unterstreichen, ähnliche Aussagen klammern, Plus oder Minus.",
+       "example": "Alle zehn Aussagen wenigstens einmal ansehen."
+      },
+      {
+       "rule": "Beim Hören: Was kommt nach „aber“? Sofort entscheiden, Aussage streichen, weiter.",
+       "example": "Verpasst? Fragezeichen und Richtung notieren."
+      },
+      {
+       "rule": "Am Schluss: acht verschiedene Aussagen, kein Feld leer.",
+       "example": "Offene Stellen über das Ausschlussverfahren füllen."
+      }
+     ]
+    },
+    {
+     "id": "h1-5-2",
+     "type": "teil",
+     "kind": "hv1",
+     "title": "Generalprobe: acht Stimmen, zehn Aussagen",
+     "minutes": 12,
+     "seconds": 720,
+     "data": {
+      "topic": "Sollten Vorlesungen aufgezeichnet und ins Netz gestellt werden?",
+      "speakers": [
+       {
+        "name": "Nils",
+        "voice": "m",
+        "text": "In der Mathematikvorlesung schreibt unser Professor die Beweise so schnell an die Tafel, dass ich im Hörsaal oft schon nach zehn Minuten den Faden verloren habe. Früher saß ich dann den Rest der Zeit nur noch da und habe abgeschrieben, ohne etwas zu verstehen. Seit die Vorlesung aufgezeichnet wird, sehe ich mir die schwierigen Stellen abends noch einmal an. Ich halte das Video an, rechne einen Schritt selbst nach und spule zurück, wenn es sein muss, auch dreimal. Im Hörsaal kann ich schlecht rufen: Bitte noch einmal von vorn! Zu Hause geht das. Ich gehe übrigens trotzdem weiter hin, aber wirklich verstanden habe ich den Stoff erst durch die Aufzeichnung."
+       },
+       {
+        "name": "Frau Doktor Brandt",
+        "voice": "f",
+        "text": "Ich lehre seit fünfzehn Jahren Wirtschaftsgeschichte, und seit meine Vorlesung im Netz steht, spreche ich vor halb leeren Reihen. Im Oktober sitzen noch zweihundert Leute im Saal, im Dezember sind es vielleicht vierzig. Man mag einwenden, die anderen würden sich das Video ansehen, das mag sein. Aber eine Vorlesung ist doch kein Film. Ich sehe an den Gesichtern, ob etwas verstanden wurde, ich reagiere auf Zwischenfragen, ich ändere spontan ein Beispiel. All das fällt weg, wenn niemand mehr kommt. Und für die wenigen, die noch da sind, ist die Atmosphäre in einem fast leeren Hörsaal, offen gesagt, ziemlich trostlos. Darunter leidet am Ende die Lehre selbst."
+       },
+       {
+        "name": "Jana",
+        "voice": "f",
+        "text": "Ich studiere Soziale Arbeit, habe eine dreijährige Tochter und arbeite zwanzig Stunden in der Woche in einer Wohngruppe. Wenn die Kita anruft, weil die Kleine Fieber hat, kann ich nicht sagen: Moment, ich habe gerade Vorlesung. Ohne die Aufzeichnungen hätte ich das Studium vermutlich längst abgebrochen. Ich höre mir die Sitzungen an, wenn meine Tochter schläft, manchmal um zehn Uhr abends, manchmal am Sonntagmorgen. Mir ist schon klar, dass es schöner wäre, im Hörsaal zu sitzen und danach mit den anderen in die Mensa zu gehen. Aber diese Wahl habe ich schlicht nicht. Für Leute in meiner Situation sind die Videos kein bequemer Luxus, sondern die Voraussetzung dafür, überhaupt studieren zu können."
+       },
+       {
+        "name": "David",
+        "voice": "m",
+        "text": "In unserem Seminar zur politischen Theorie wird seit diesem Semester ebenfalls alles mitgeschnitten, und ich merke, wie sich die Stimmung verändert hat. Früher hat man auch mal eine gewagte These in den Raum gestellt, einfach um zu sehen, was die anderen dazu sagen. Jetzt überlegt sich jeder dreimal, ob er sich meldet. Schließlich weiß man nicht, wer sich das Video später ansieht und was damit geschieht. Selbst unsere Dozentin formuliert vorsichtiger als früher und verkneift sich manche zugespitzte Bemerkung. Technisch funktioniert das alles tadellos, daran liegt es nicht. Aber wo eine Kamera läuft, redet eben niemand mehr frei, und genau davon lebt eine Diskussion doch."
+       },
+       {
+        "name": "Marie",
+        "voice": "f",
+        "text": "Ich muss gestehen, dass mir die Aufzeichnungen nicht gutgetan haben. Am Anfang des Semesters dachte ich noch: wunderbar, dann schlafe ich montags aus und sehe mir die Vorlesung später an. Später hieß dann am Wochenende, dann nächste Woche, und im Januar hatte ich elf Sitzungen vor mir, die ich in zwei Wochen nachholen wollte. Das hat natürlich nicht funktioniert. Ein fester Termin im Hörsaal zwingt mich dazu, dranzubleiben, ein Video dagegen läuft mir nicht weg. Ich kenne einige, denen es genauso ging. Ich sage nicht, dass man die Aufzeichnungen abschaffen soll. Aber man sollte ehrlich zu sich sein, ob man die nötige Disziplin dafür mitbringt."
+       },
+       {
+        "name": "Emre",
+        "voice": "m",
+        "text": "Ich finde, in dieser Debatte wird ein falscher Gegensatz aufgebaut. Es geht doch nicht darum, ob wir Präsenz oder Videos wollen. Ich gehe in jede Vorlesung, weil ich dort Fragen stellen kann und nach der Sitzung mit anderen ins Gespräch komme. Und trotzdem bin ich froh, dass es die Aufzeichnung gibt, etwa wenn ich krank war oder vor der Klausur ein Kapitel wiederholen will. Problematisch wird es erst, wenn eine Hochschule auf die Idee kommt, Räume und Personal zu sparen und Veranstaltungen ganz ins Netz zu verlegen. Davon halte ich gar nichts. Das Video soll die Vorlesung begleiten, wie ein gutes Skript, aber sie nicht überflüssig machen."
+       },
+       {
+        "name": "Frau Professor Seidel",
+        "voice": "f",
+        "text": "Als meine Fakultät die Aufzeichnung eingeführt hat, war ich zunächst alles andere als begeistert. Inzwischen sehe ich das anders, und zwar aus einem Grund, mit dem ich selbst nicht gerechnet hatte. Wer weiß, dass jede Sitzung dauerhaft abrufbar ist, bereitet sich gründlicher vor. Ich habe meine Folien überarbeitet, veraltete Beispiele ersetzt und achte viel stärker auf einen klaren Aufbau. Außerdem habe ich mir einige meiner eigenen Vorlesungen angesehen, was übrigens kein Vergnügen ist, und dabei gemerkt, wo ich zu schnell werde oder mich wiederhole. Von Kolleginnen und Kollegen höre ich Ähnliches. So gesehen hat die Kamera meiner Lehre gutgetan, auch wenn der Aufwand am Anfang beträchtlich war."
+       },
+       {
+        "name": "Thanh",
+        "voice": "m",
+        "text": "Ich komme aus Vietnam und studiere seit zwei Jahren Maschinenbau in Deutschland. Mein Deutsch ist im Alltag inzwischen ganz ordentlich, aber eine Vorlesung ist etwas anderes. Manche Professoren sprechen sehr schnell oder mit starkem Dialekt, und wenn dann drei Fachbegriffe hintereinander kommen, die ich nicht kenne, verstehe ich den ganzen Satz nicht mehr. In der Aufzeichnung kann ich mir solche Wörter heraussuchen, nachschlagen und den Abschnitt noch einmal hören. Bei manchen Videos gibt es sogar Untertitel, das hilft enorm. Meine deutschen Kommilitonen brauchen das vielleicht nicht. Für uns, die wir nicht in unserer Muttersprache studieren, macht es aber oft den Unterschied zwischen Bestehen und Durchfallen."
+       }
+      ],
+      "statements": [
+       "Aufzeichnungen verleiten dazu, das Lernen immer weiter aufzuschieben.",
+       "Wer in einer Fremdsprache studiert, ist auf Aufzeichnungen besonders angewiesen.",
+       "Die Technik für Aufzeichnungen ist für die meisten Hochschulen zu teuer.",
+       "Wenn Vorlesungen im Netz stehen, bleiben die Hörsäle leer, und das schadet der Lehre.",
+       "Mit einer Aufzeichnung lassen sich schwierige Inhalte im eigenen Tempo nacharbeiten.",
+       "Wo aufgezeichnet wird, äußern sich die Beteiligten weniger offen.",
+       "Aufzeichnungen sollten nach dem Ende des Semesters gelöscht werden.",
+       "Für Studierende mit familiären und beruflichen Verpflichtungen sind Aufzeichnungen unverzichtbar.",
+       "Die Aufzeichnung führt dazu, dass Lehrende ihre Veranstaltungen sorgfältiger gestalten.",
+       "Aufzeichnungen sollen die Präsenzveranstaltung ergänzen, aber nicht ersetzen."
+      ],
+      "answers": [
+       4,
+       3,
+       7,
+       5,
+       0,
+       9,
+       8,
+       1
+      ],
+      "explanations": [
+       "Nils verliert im Hörsaal den Faden; mit dem Video hält er an, rechnet nach und spult zurück, „wenn es sein muss, auch dreimal“ – er arbeitet die schwierigen Stellen im eigenen Tempo nach. Dass er weiter in die Vorlesung geht, sagt er nur nebenbei („übrigens“), es ist nicht sein Punkt.",
+       "Frau Doktor Brandt spricht „vor halb leeren Reihen“; ohne Publikum fallen Blickkontakt und Zwischenfragen weg, und „darunter leidet am Ende die Lehre selbst“. Den Einwand, die anderen sähen das Video, lässt sie nur gelten („das mag sein“).",
+       "Jana hat ein Kind und eine Arbeitsstelle; ohne Aufzeichnungen hätte sie „längst abgebrochen“. Die Videos sind für sie „die Voraussetzung dafür, überhaupt studieren zu können“ – also unverzichtbar.",
+       "David: „Jetzt überlegt sich jeder dreimal, ob er sich meldet“, auch die Dozentin formuliert vorsichtiger; „wo eine Kamera läuft, redet eben niemand mehr frei“. Die Technik nennt er nur, um sie als Ursache auszuschließen.",
+       "Marie hat das Ansehen immer weiter verschoben („später … am Wochenende … nächste Woche“), bis elf Sitzungen offen waren. Abschaffen will sie die Aufzeichnungen ausdrücklich nicht; es geht ihr um die Gefahr des Aufschiebens.",
+       "Emre besucht jede Vorlesung und ist „trotzdem froh“ über die Aufzeichnung. Veranstaltungen ganz ins Netz zu verlegen lehnt er ab: Das Video soll die Vorlesung „begleiten“, aber „nicht überflüssig machen“ – ergänzen, nicht ersetzen. Von leeren Hörsälen spricht er nicht.",
+       "Frau Professor Seidel war erst dagegen, sieht es aber „inzwischen anders“: Wer weiß, dass alles abrufbar bleibt, „bereitet sich gründlicher vor“; die Kamera habe ihrer Lehre „gutgetan“.",
+       "Thanh studiert nicht in seiner Muttersprache: schnelles Sprechen, Dialekt, unbekannte Fachbegriffe. Auch er hört Abschnitte noch einmal, aber sein Grund ist die Sprache, und er sagt ausdrücklich, deutsche Kommilitonen bräuchten das vielleicht nicht. Deshalb passt die Aussage über das Studium in einer Fremdsprache genauer als die über das eigene Tempo."
+      ]
+     }
+    },
+    {
+     "id": "h1-5-3",
+     "type": "info",
+     "title": "Auswerten und weitermachen",
+     "minutes": 5,
+     "text": "Zähle deine richtigen Zuordnungen. In der Prüfung bringt dieser Teil acht von insgesamt 48 Punkten im Hörverstehen; er ist der kürzeste Hörteil und derjenige, in dem man mit einer guten Leseminute am meisten gewinnt.\n\nMit sieben oder acht Punkten bist du prüfungsreif. Mit fünf oder sechs fehlt meist nur eines: Du hast dich von einem gehörten Wort leiten lassen oder zwei ähnliche Aussagen verwechselt. Mit weniger als fünf Punkten lohnt es sich, die Stufen 2 und 3 zu wiederholen, vor allem die Signale der Haltung und die Schlüsselwort-Falle.\n\nSieh dir zu jeder falschen Zuordnung die Erklärung an und lies die Äußerung nach. Frag dich: Wo genau steht die Hauptaussage? Was hat mich abgelenkt – ein Wort, das auch in der Aussage vorkam, eine Einräumung vor dem „aber“, oder war ich in Gedanken noch bei der Person davor?\n\nHöre anschließend die Stimmen noch einmal, ohne auf die Aussagen zu sehen, und fasse jede Meinung in einem eigenen Satz zusammen. Das ist die beste Übung für diesen Teil: Wer die Kernaussage selbst formulieren kann, erkennt sie auch auf dem Aufgabenblatt.\n\nMach dann mit den Modelltests auf der Seite „Prüfung“ weiter. Dort folgen auf Teil 1 sofort das Interview und der Vortrag, und du übst, die Konzentration über das ganze Hörverstehen zu halten.",
+     "rules": [
+      {
+       "rule": "7 bis 8 Punkte: prüfungsreif.",
+       "example": "Weiter mit den Modelltests."
+      },
+      {
+       "rule": "5 bis 6 Punkte: fast am Ziel.",
+       "example": "Fehler einordnen: Schlüsselwort, Einräumung oder ähnliche Aussagen? Dann die passende Übung der Stufen 2 bis 4 wiederholen."
+      },
+      {
+       "rule": "Unter 5 Punkten: Grundlagen festigen.",
+       "example": "Stufen 2 und 3 wiederholen, danach die Aufgaben mit fünf und sechs Stimmen noch einmal hören."
+      },
+      {
+       "rule": "Tägliche Übung ohne Aufgabenblatt.",
+       "example": "Eine Radioumfrage oder einen Kommentar hören und nach jeder Stimme in einem Satz sagen: Diese Person ist dafür oder dagegen, weil …"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

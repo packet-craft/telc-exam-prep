@@ -1,0 +1,1346 @@
+{
+ "id": "schreiben",
+ "title": "Schriftlicher Ausdruck: Erörterung",
+ "part": "Schriftlicher Ausdruck",
+ "description": "Von den ersten Redemitteln bis zum ganzen Prüfungstext: Du lernst den Bauplan einer Erörterung, übst jeden Textteil einzeln und schreibst am Ende allein, in 70 Minuten, mindestens 350 Wörter.",
+ "color": "mint",
+ "exam": "In der Prüfung: 70 Minuten, zwei Themen zur Wahl, ein argumentativer Text (Erörterung oder Stellungnahme) von mindestens 350 Wörtern, ohne Hilfsmittel.\n\nBewertet wird nach vier Kriterien – Aufgabengerechtheit, Korrektheit, Repertoire und Kommunikative Gestaltung –, jeweils von A bis D. Insgesamt gibt es bis zu 48 Punkte.",
+ "stages": [
+  {
+   "id": "st1",
+   "title": "Die Aufgabe verstehen",
+   "goal": "Ich kann erklären, was im Schriftlichen Ausdruck verlangt wird, wie ein Text bewertet wird und wie ich ihn in zehn Minuten plane.",
+   "help": "viel",
+   "steps": [
+    {
+     "id": "s1-aufgabe",
+     "type": "info",
+     "title": "Was dich erwartet: 70 Minuten, ein Thema, ein Text",
+     "minutes": 6,
+     "text": "Im Schriftlichen Ausdruck bekommst du zwei Themen und wählst eines davon. Dazu schreibst du in 70 Minuten einen argumentativen Text von mindestens 350 Wörtern – eine Erörterung oder Stellungnahme. Hilfsmittel wie Wörterbuch oder Handy sind nicht erlaubt. Für den Text gibt es bis zu 48 Punkte.\n\nJedes Thema besteht aus zwei Teilen: einer kurzen Aussage, die ein strittiges Problem beschreibt, und einer Arbeitsanweisung, die dir sagt, was du tun sollst. Eine Erörterung ist kein Erlebnisbericht und kein Brief: Du stellst Argumente dar, wägst sie gegeneinander ab und kommst zu einem begründeten Urteil. Die Leserin soll am Ende wissen, was du denkst und warum.\n\nDer Text hat immer drei Teile: eine Einleitung, die zum Thema hinführt, einen Hauptteil mit Argumenten und Gegenargumenten und einen Schluss mit deiner Position. In diesem Kurs baust du diese Teile einzeln auf und setzt sie dann zusammen.",
+     "rules": [
+      {
+       "rule": "Lies beide Themen und entscheide dich in zwei Minuten. Wähle das Thema, zu dem dir sofort Argumente und Beispiele einfallen – nicht das, das dich am meisten interessiert.",
+       "example": "Zu „Pflichtpraktikum“ fallen dir drei Argumente und ein eigenes Erlebnis ein, zu „Forschungsfinanzierung“ nur eine Meinung: Nimm das Praktikum."
+      },
+      {
+       "rule": "Unterstreiche in der Arbeitsanweisung jedes Verb. Jedes Verb ist ein Auftrag, den dein Text erfüllen muss.",
+       "example": "„Erörtern Sie Vor- und Nachteile und nehmen Sie begründet Stellung.“ → drei Aufträge: Vorteile, Nachteile, eigene Position mit Begründung."
+      },
+      {
+       "rule": "350 Wörter sind die Untergrenze. Wer deutlich darunter bleibt, verliert Punkte; wer 600 schreibt, hat keine Zeit mehr zum Korrigieren. Ziel: 370 bis 420 Wörter.",
+       "example": "Zähle einmal zu Hause, wie viele Wörter bei dir in eine handgeschriebene Zeile passen. Bei neun Wörtern pro Zeile brauchst du etwa 42 Zeilen."
+      }
+     ],
+     "items": [
+      {
+       "question": "In der Prüfung musst du zu beiden Themen einen Text schreiben.",
+       "options": [
+        "Richtig",
+        "Falsch"
+       ],
+       "answer": 1,
+       "explanation": "Falsch: Du bekommst zwei Themen und wählst eines davon aus."
+      },
+      {
+       "question": "Die Anweisung lautet: „Wägen Sie die Argumente ab und begründen Sie Ihre Position.“ Was fehlt in einem Text, der nur erklärt, warum die Verfasserin dafür ist?",
+       "options": [
+        "die Darstellung der Gegenseite",
+        "eine persönliche Anrede",
+        "eine Überschrift mit Datum"
+       ],
+       "answer": 0,
+       "explanation": "„Abwägen“ heißt, beide Seiten zu zeigen. Ein Text ohne Gegenargumente erfüllt nur die Hälfte der Aufgabe. Anrede und Datum gehören in einen Brief, nicht in eine Erörterung."
+      },
+      {
+       "question": "Welcher Zeitplan ist für die 70 Minuten sinnvoll?",
+       "options": [
+        "10 Minuten planen, 50 schreiben, 10 korrigieren",
+        "sofort losschreiben und am Ende alles ins Reine schreiben",
+        "30 Minuten planen, 40 schreiben"
+       ],
+       "answer": 0,
+       "explanation": "Zum Abschreiben eines ganzen Textes reicht die Zeit nicht, und 30 Minuten Planung sind zu viel. Bewährt hat sich: 10 – 50 – 10."
+      }
+     ]
+    },
+    {
+     "id": "s1-kriterien",
+     "type": "info",
+     "title": "Wie dein Text bewertet wird",
+     "minutes": 8,
+     "text": "Die Prüfenden bewerten deinen Text nach vier Kriterien, jeweils von A (voll erfüllt) bis D (nicht erfüllt). Wenn du die Kriterien kennst, weißt du, wofür es Punkte gibt – und kannst deinen eigenen Text später selbst danach prüfen.\n\nWichtig: Nur eines der vier Kriterien betrifft die Fehler. Ein fehlerarmer, aber einfacher und unverbundener Text ist kein C1-Text. Umgekehrt darf ein gut aufgebauter Text mit reichem Wortschatz durchaus einige Fehler enthalten.",
+     "rules": [
+      {
+       "rule": "Aufgabengerechtheit: Passt der Text zur Aufgabe? Geprüft wird, ob du beim Thema bleibst, alle Aufträge der Anweisung erfüllst, eine Erörterung schreibst (und keinen Brief) und die Länge erreichst.",
+       "example": "Thema „Studiengebühren“: Wer zwei Absätze über sein Lieblingsfach schreibt oder keine eigene Position nennt, verliert hier Punkte."
+      },
+      {
+       "rule": "Korrektheit: Wie sicher sind Grammatik, Rechtschreibung und Zeichensetzung? Entscheidend ist, ob Fehler selten sind und das Verstehen nicht stören.",
+       "example": "Typische Punktverluste: „weil die Mieten sind hoch“, „wegen dem Aufwand“, „Ich denke, das die Regel …“."
+      },
+      {
+       "rule": "Repertoire: Wie reich und wie genau ist deine Sprache? Erwartet werden ein breiter, zum Thema passender Wortschatz, unterschiedliche Satzstrukturen und ein sachlicher, wissenschaftsnaher Stil.",
+       "example": "Statt dreimal „Ich finde, das ist gut“: „Für diese Regelung spricht …“, „Besonders schwer wiegt …“, „Meines Erachtens überwiegen …“."
+      },
+      {
+       "rule": "Kommunikative Gestaltung: Ist der Text ein Ganzes? Geprüft wird der Aufbau in Einleitung, Hauptteil und Schluss, die Gliederung in Absätze und die Verknüpfung der Sätze und Gedanken.",
+       "example": "Ein Absatz pro Argument, dazu Wörter wie „zunächst“, „darüber hinaus“, „allerdings“, „folglich“ – so kann man dem Gedankengang ohne Mühe folgen."
+      }
+     ],
+     "tip": "Merke dir die vier Kriterien als vier Fragen: Habe ich die Aufgabe erfüllt? Ist es richtig? Ist es reich? Hängt es zusammen?",
+     "items": [
+      {
+       "question": "Eine Prüferin notiert: „Die Argumente stehen unverbunden nebeneinander, es gibt keine Absätze.“ Welches Kriterium meint sie?",
+       "options": [
+        "Kommunikative Gestaltung",
+        "Korrektheit",
+        "Aufgabengerechtheit"
+       ],
+       "answer": 0,
+       "explanation": "Absätze und Verknüpfungen gehören zum Aufbau des Textes, also zur Kommunikativen Gestaltung."
+      },
+      {
+       "question": "„Der Text enthält nur Hauptsätze mit ‚und‘ und ‚aber‘; viele Wörter wiederholen sich.“ Welches Kriterium ist betroffen?",
+       "options": [
+        "Repertoire",
+        "Korrektheit",
+        "Aufgabengerechtheit"
+       ],
+       "answer": 0,
+       "explanation": "Die Sätze können alle richtig sein – es fehlt aber die Breite an Wortschatz und Satzstrukturen. Das ist das Repertoire."
+      },
+      {
+       "question": "„Die Kandidatin beschreibt ausführlich die Nachteile, nimmt aber nicht selbst Stellung.“ Welches Kriterium ist betroffen?",
+       "options": [
+        "Aufgabengerechtheit",
+        "Kommunikative Gestaltung",
+        "Repertoire"
+       ],
+       "answer": 0,
+       "explanation": "Ein Auftrag der Arbeitsanweisung („nehmen Sie Stellung“) ist nicht erfüllt. Das betrifft die Aufgabengerechtheit."
+      },
+      {
+       "question": "„Mehrfach steht das Verb im Nebensatz an zweiter Stelle; ‚dass‘ und ‚das‘ werden verwechselt.“ Welches Kriterium ist betroffen?",
+       "options": [
+        "Korrektheit",
+        "Repertoire",
+        "Kommunikative Gestaltung"
+       ],
+       "answer": 0,
+       "explanation": "Wortstellung und Rechtschreibung sind Fragen der Korrektheit."
+      }
+     ]
+    },
+    {
+     "id": "s1-aufbau",
+     "type": "ordnen",
+     "title": "Bauplan einer Erörterung: Bring den Mustertext in Ordnung",
+     "minutes": 10,
+     "intro": "Thema des Mustertextes: „An vielen Hochschulen wird darüber gestritten, ob Studierende zur Anwesenheit in Seminaren verpflichtet werden sollten. Erörtern Sie Vor- und Nachteile und nehmen Sie Stellung.“ Die sechs Absätze sind durcheinandergeraten. Achte auf die Signale am Absatzanfang: Was führt hin, was reiht an, was widerspricht, was wägt ab, was schließt?",
+     "items": [
+      {
+       "parts": [
+        "In den letzten Jahren ist an vielen Hochschulen eine Debatte darüber entbrannt, ob Studierende zur Teilnahme an Seminaren verpflichtet werden sollten. Während die einen in der Anwesenheitspflicht eine Bevormundung erwachsener Menschen sehen, halten die anderen sie für eine Voraussetzung guter Lehre. Im Folgenden soll daher erörtert werden, was für und was gegen eine solche Pflicht spricht.",
+        "Für eine Anwesenheitspflicht spricht zunächst, dass Seminare vom Austausch leben. Anders als eine Vorlesung lässt sich eine Diskussion nicht nachlesen, denn sie entsteht erst durch die Beiträge der Teilnehmenden. Erscheinen zu einer Sitzung nur fünf von dreißig Angemeldeten, so kommt kaum ein Gespräch zustande, und auch diejenigen, die gekommen sind, lernen weniger. Die Pflicht schützt also nicht zuletzt die Qualität der Veranstaltung.",
+        "Ein weiteres Argument besteht darin, dass regelmäßige Teilnahme den Studienerfolg erhöht. So ergab eine Erhebung an einer süddeutschen Hochschule, dass Studierende, die fast keine Sitzung versäumten, ihre Hausarbeiten im Durchschnitt deutlich besser abschlossen als ihre Kommilitonen. Gerade Studienanfängern, denen es noch schwerfällt, ihre Zeit selbst einzuteilen, gibt eine feste Verpflichtung demnach Halt.",
+        "Diesen Vorteilen stehen allerdings gewichtige Einwände gegenüber. Zwar mag die Pflicht den Seminarraum füllen, aber körperliche Anwesenheit bedeutet noch keine geistige Beteiligung. Hinzu kommt, dass viele Studierende neben dem Studium arbeiten oder Angehörige pflegen müssen; für sie kann eine starre Regelung das Studium erheblich verlängern. Nicht zu unterschätzen ist schließlich der Grundsatz, dass ein Studium zur Selbstständigkeit erziehen soll, was mit Kontrolle nur schwer vereinbar ist.",
+        "Wägt man beide Seiten gegeneinander ab, so überwiegen meines Erachtens die Gründe für eine maßvolle Regelung. Eine Pflicht ist dort berechtigt, wo die Veranstaltung ohne die Gruppe nicht funktioniert, also in Seminaren, Übungen und Laborpraktika. In Vorlesungen hingegen, deren Inhalte sich ebenso gut anhand von Aufzeichnungen erarbeiten lassen, halte ich sie für überflüssig. Entscheidend ist außerdem, dass begründete Fehlzeiten, etwa wegen Krankheit oder Erwerbsarbeit, großzügig anerkannt werden.",
+        "Zusammenfassend lässt sich festhalten, dass die Anwesenheitspflicht weder ein Allheilmittel noch ein Angriff auf die akademische Freiheit ist. Sinnvoll eingesetzt, sichert sie den Austausch, von dem gute Lehre lebt. Es bleibt jedoch zu hoffen, dass Hochschulen künftig weniger auf Zwang und stärker auf Veranstaltungen setzen, die niemand versäumen möchte."
+       ],
+       "explanation": "Der Bauplan: (1) Einleitung – hinführen („In den letzten Jahren …“), Positionen andeuten, Fragestellung nennen („Im Folgenden soll … erörtert werden“). (2) Erstes Pro-Argument, erkennbar an „spricht zunächst“. (3) Zweites Pro-Argument: „Ein weiteres Argument …“ reiht an. (4) Gegenseite: „Diesen Vorteilen stehen allerdings … gegenüber“ setzt voraus, dass die Vorteile schon genannt sind. (5) Eigene Position: „Wägt man beide Seiten gegeneinander ab …“ ist erst möglich, wenn beide Seiten dastehen. (6) Schluss: „Zusammenfassend …“ und ein Ausblick („Es bleibt zu hoffen …“)."
+      }
+     ],
+     "tip": "Dieser Aufbau – Einleitung, eine Seite, andere Seite, Position, Schluss – trägt bei fast jedem Prüfungsthema. Lerne ihn wie ein Formular, das du nur noch ausfüllst."
+    },
+    {
+     "id": "s1-funktion",
+     "type": "aufgaben",
+     "title": "Was leistet dieser Satz?",
+     "minutes": 8,
+     "intro": "In einer guten Erörterung hat jeder Satz eine Aufgabe. Alle Sätze stammen aus dem Mustertext zur Anwesenheitspflicht, den du gerade geordnet hast.",
+     "lead": "Welche Funktion hat der Satz im Text?",
+     "items": [
+      {
+       "question": "„Im Folgenden soll daher erörtert werden, was für und was gegen eine solche Pflicht spricht.“",
+       "options": [
+        "Er nennt die Fragestellung und kündigt das Vorgehen an.",
+        "Er nennt die Meinung der Verfasserin.",
+        "Er fasst die Argumente zusammen."
+       ],
+       "answer": 0,
+       "explanation": "„Im Folgenden soll … erörtert werden“ blickt nach vorn: Der Satz sagt, was der Text tun wird. Eine Meinung enthält er noch nicht – sie gehört nicht in die Einleitung."
+      },
+      {
+       "question": "„Für eine Anwesenheitspflicht spricht zunächst, dass Seminare vom Austausch leben.“",
+       "options": [
+        "Er stellt die Behauptung eines Arguments auf.",
+        "Er gibt ein Beispiel.",
+        "Er räumt einen Einwand ein."
+       ],
+       "answer": 0,
+       "explanation": "Der Satz eröffnet das erste Argument mit einer Behauptung. Begründung („denn sie entsteht erst durch die Beiträge …“) und Beispiel („nur fünf von dreißig“) folgen erst danach."
+      },
+      {
+       "question": "„So ergab eine Erhebung an einer süddeutschen Hochschule, dass Studierende, die fast keine Sitzung versäumten, ihre Hausarbeiten im Durchschnitt deutlich besser abschlossen …“",
+       "options": [
+        "Er belegt die Behauptung.",
+        "Er führt ein neues Argument ein.",
+        "Er leitet zur Gegenseite über."
+       ],
+       "answer": 0,
+       "explanation": "„So“ am Satzanfang kündigt einen Beleg für das eben Gesagte an: Die Erhebung stützt die Behauptung, dass regelmäßige Teilnahme den Studienerfolg erhöht."
+      },
+      {
+       "question": "„Die Pflicht schützt also nicht zuletzt die Qualität der Veranstaltung.“",
+       "options": [
+        "Er zieht die Folgerung und bindet das Argument an das Thema zurück.",
+        "Er nennt ein Gegenargument.",
+        "Er führt zum Thema hin."
+       ],
+       "answer": 0,
+       "explanation": "„also“ zeigt eine Folgerung an. Der Satz schließt den Absatz, indem er sagt, was das Argument für die Frage „Pflicht – ja oder nein?“ bedeutet."
+      },
+      {
+       "question": "„Zwar mag die Pflicht den Seminarraum füllen, aber körperliche Anwesenheit bedeutet noch keine geistige Beteiligung.“",
+       "options": [
+        "Er räumt etwas ein und schränkt es sofort ein.",
+        "Er nennt die Fragestellung.",
+        "Er gibt einen Ausblick."
+       ],
+       "answer": 0,
+       "explanation": "„Zwar …, aber …“ ist das klassische Muster der Einräumung: Der erste Teil gibt der Gegenseite recht, der zweite – der wichtigere – widerspricht."
+      },
+      {
+       "question": "„Wägt man beide Seiten gegeneinander ab, so überwiegen meines Erachtens die Gründe für eine maßvolle Regelung.“",
+       "options": [
+        "Er formuliert die eigene Position.",
+        "Er belegt ein Argument mit einem Beispiel.",
+        "Er führt ein weiteres Pro-Argument an."
+       ],
+       "answer": 0,
+       "explanation": "„meines Erachtens“ kennzeichnet die Meinung der Verfasserin; „Wägt man … ab“ zeigt, dass sie aus dem Vergleich beider Seiten entsteht."
+      },
+      {
+       "question": "„Es bleibt jedoch zu hoffen, dass Hochschulen künftig weniger auf Zwang und stärker auf Veranstaltungen setzen, die niemand versäumen möchte.“",
+       "options": [
+        "Er gibt einen Ausblick.",
+        "Er nennt ein Gegenargument.",
+        "Er begründet eine Behauptung."
+       ],
+       "answer": 0,
+       "explanation": "„Es bleibt zu hoffen“ und „künftig“ weisen in die Zukunft: Der Text endet mit einem Wunsch, nicht mit einem neuen Argument."
+      }
+     ]
+    },
+    {
+     "id": "s1-planen",
+     "type": "info",
+     "title": "Zehn Minuten Planung: Aufgabe zerlegen, Stoff sammeln, gliedern",
+     "minutes": 12,
+     "text": "Die ersten zehn Minuten entscheiden über den Text. Wer plant, schreibt danach schneller, wiederholt sich nicht und vergisst keinen Teil der Aufgabe. Am Beispiel: „Viele Hochschulen zeichnen ihre Vorlesungen auf und stellen sie online bereit. Manche fordern, dies zur Pflicht zu machen. Erörtern Sie Vor- und Nachteile und nehmen Sie begründet Stellung.“\n\nSchritt 1 – die Aufgabe zerlegen (2 Minuten). Schlüsselwörter: „Vorlesungen aufzeichnen“, „online bereitstellen“, „zur Pflicht machen“. Aufträge: Vorteile, Nachteile, Stellung mit Begründung. Die strittige Frage in deinen eigenen Worten: Sollten Hochschulen verpflichtet werden, alle Vorlesungen aufzuzeichnen?\n\nSchritt 2 – Stoff sammeln (4 Minuten). Zeichne zwei Spalten und schreibe Stichwörter, keine Sätze. Pro: Wiederholen vor Prüfungen; Studierende mit Job, Kind oder Krankheit; Nichtmuttersprachler können anhalten und nachschlagen. Contra: leere Hörsäle, weniger Austausch; man schiebt das Anschauen auf; Lehrende sprechen weniger frei, wenn alles gespeichert wird. Frage bei jedem Stichwort: Wer ist betroffen – Studierende, Lehrende, Hochschule, Gesellschaft? So findest du auch Argumente, wenn dir zuerst nichts einfällt. Notiere zu jedem Argument ein Beispiel.\n\nSchritt 3 – auswählen und gliedern (4 Minuten). Streiche schwache Punkte: Zwei bis drei Argumente pro Seite genügen. Dann entscheide dich für einen Aufbau. Lautet die Anweisung „Erörtern Sie Vor- und Nachteile“, brauchst du den dialektischen Aufbau: Beide Seiten bekommen eigene Absätze, danach wägst du ab. Die sichere Reihenfolge ist die der Aufgabe – erst die Vorteile, dann die Nachteile, dann dein Urteil; sie passt besonders gut, wenn deine Position ein „Ja, aber“ ist. Hast du eine eindeutige Meinung, ist eine zweite Reihenfolge noch überzeugender: erst die Seite, der du nicht zustimmst, dann deine eigene – so endet der Hauptteil mit den Argumenten, die zu deinem Urteil führen. Lautet die Anweisung nur „Begründen Sie Ihre Meinung“, genügt der lineare Aufbau: Du reihst die Argumente für deine Position, vom schwächsten zum stärksten, und entkräftest mindestens einen Einwand.\n\nDer Zeitplan für die 70 Minuten: 10 Minuten planen – 50 Minuten schreiben – 10 Minuten korrigieren. Schreibe gleich ins Reine; zum Abschreiben reicht die Zeit nicht.",
+     "rules": [
+      {
+       "rule": "Dialektischer Aufbau (Pro und Contra): Einleitung – die eine Seite – die andere Seite – Abwägung und Position – Schluss. Bei einer eindeutigen Meinung steht die Gegenseite zuerst.",
+       "example": "Du bist klar für die Aufzeichnungspflicht: erst „leere Hörsäle“ und „Aufschieben“, dann „Wiederholen“ und „Vereinbarkeit mit Job und Familie“."
+      },
+      {
+       "rule": "Linearer Aufbau (steigernd): Einleitung mit deiner These – Argument 1 (wichtig) – Argument 2 (wichtiger) – Argument 3 (am wichtigsten) – ein Einwand und seine Entkräftung – Schluss.",
+       "example": "„Zunächst … Darüber hinaus … Vor allem aber …“ – das stärkste Argument steht zuletzt, weil man sich an das Letzte am besten erinnert."
+      },
+      {
+       "rule": "Jedes Argument besteht aus Behauptung, Begründung und Beispiel. Eine Behauptung allein ist nur eine Meinung.",
+       "example": "Behauptung: Aufzeichnungen helfen Nichtmuttersprachlern. Begründung: Sie können anhalten und Fachwörter nachschlagen. Beispiel: eine Kommilitonin im ersten Semester Maschinenbau."
+      }
+     ],
+     "tip": "Dein Gliederungszettel für die Prüfung hat fünf Zeilen: Einleitung – Seite 1 – Seite 2 – Position – Schluss, dazu pro Argument ein Stichwort und ein Beispiel. Mehr brauchst du nicht.",
+     "items": [
+      {
+       "question": "Die Anweisung lautet: „Wägen Sie Vor- und Nachteile gegeneinander ab und begründen Sie Ihre eigene Position.“ Welcher Aufbau ist verlangt?",
+       "options": [
+        "der dialektische Aufbau",
+        "der lineare Aufbau",
+        "ein Aufbau in Briefform"
+       ],
+       "answer": 0,
+       "explanation": "„Vor- und Nachteile abwägen“ verlangt beide Seiten, also den dialektischen Aufbau. Linear reicht nur, wenn allein die eigene Meinung zu begründen ist."
+      },
+      {
+       "question": "Du bist eindeutig gegen die Aufzeichnungspflicht und möchtest, dass der Hauptteil auf dein Urteil zuläuft. Welche Argumente stehen im Hauptteil zuerst?",
+       "options": [
+        "die Argumente für die Pflicht",
+        "die Argumente gegen die Pflicht",
+        "das stärkste Argument gegen die Pflicht"
+       ],
+       "answer": 0,
+       "explanation": "Die Seite, der du nicht zustimmst, steht dann zuerst. So lesen die Prüfenden deine Argumente zuletzt, und deine Position ergibt sich wie von selbst."
+      },
+      {
+       "question": "Im linearen Aufbau steht das stärkste Argument …",
+       "options": [
+        "am Ende des Hauptteils",
+        "gleich nach der Einleitung",
+        "im Schluss"
+       ],
+       "answer": 0,
+       "explanation": "Die Argumente werden gesteigert; das stärkste steht zuletzt. In den Schluss gehört kein neues Argument mehr."
+      },
+      {
+       "question": "Welche Notiz ist ein vollständiges Argument?",
+       "options": [
+        "Aufzeichnungen entlasten Berufstätige – sie können abends lernen – z. B. Pflegekraft im Teilzeitstudium",
+        "Aufzeichnungen sind modern",
+        "Ich finde Aufzeichnungen gut"
+       ],
+       "answer": 0,
+       "explanation": "Nur die erste Notiz enthält Behauptung, Begründung und Beispiel. „Modern“ und „gut“ sind bloße Wertungen ohne Begründung."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "st2",
+   "title": "Bausteine: Redemittel für jeden Textteil",
+   "goal": "Ich kann für Einleitung, Argumente, Gegenargumente, eigene Position und Schluss passende Redemittel sicher und grammatisch richtig einsetzen.",
+   "help": "viel",
+   "steps": [
+    {
+     "id": "s2-einleitung",
+     "type": "redemittel",
+     "title": "Redemittel für die Einleitung",
+     "minutes": 6,
+     "intro": "Die Einleitung hat drei Aufgaben: zum Thema hinführen, die strittigen Positionen andeuten, die Fragestellung nennen. Drei bis vier Sätze genügen. Deine eigene Meinung verrätst du hier noch nicht. Grammatik: „angesichts“ verlangt den Genitiv („angesichts steigender Kosten“).",
+     "groups": [
+      {
+       "title": "Zum Thema hinführen",
+       "phrases": [
+        "In den letzten Jahren wird zunehmend darüber diskutiert, ob …",
+        "Kaum ein Thema wird derzeit so kontrovers diskutiert wie …",
+        "Angesichts dieser Entwicklung stellt sich die Frage, ob …",
+        "Die Frage, ob …, gewinnt zunehmend an Bedeutung.",
+        "Vor diesem Hintergrund wird immer wieder gefordert, … zu …"
+       ]
+      },
+      {
+       "title": "Die Positionen andeuten",
+       "phrases": [
+        "Während die einen …, befürchten die anderen …",
+        "Befürworter verweisen auf …, Kritiker hingegen warnen vor …",
+        "Ob …, ist jedoch umstritten."
+       ]
+      },
+      {
+       "title": "Fragestellung und Vorgehen nennen",
+       "phrases": [
+        "Im Folgenden soll erörtert werden, ob …",
+        "Im Folgenden werden zunächst die Vorteile, anschließend die Nachteile dargestellt.",
+        "Dieser Frage soll im Folgenden nachgegangen werden."
+       ]
+      }
+     ],
+     "tip": "Schreib die Aussage aus der Aufgabe nicht wörtlich ab. Gib sie mit eigenen Worten wieder – das zeigt Repertoire schon im ersten Satz."
+    },
+    {
+     "id": "s2-einleitung-drill",
+     "type": "aufgaben",
+     "title": "Einleitungssätze ergänzen",
+     "minutes": 6,
+     "lead": "Wähle das Wort, das den Einleitungssatz richtig ergänzt.",
+     "items": [
+      {
+       "text": "{Angesichts} steigender Mieten in den Universitätsstädten stellt sich die Frage, ob Hochschulen selbst mehr Wohnheime bauen sollten.",
+       "choices": [
+        "Angesichts",
+        "Trotzdem",
+        "Indem"
+       ],
+       "explanation": "„angesichts“ ist eine Präposition mit Genitiv („steigender Mieten“). „Trotzdem“ ist ein Adverb, „indem“ leitet einen Nebensatz ein – beide können nicht vor einer Nominalgruppe stehen."
+      },
+      {
+       "text": "Kaum ein Thema wird an den Hochschulen derzeit so {kontrovers} diskutiert wie die Frage, ob Klausuren am eigenen Rechner geschrieben werden dürfen.",
+       "choices": [
+        "kontrovers",
+        "umstritten",
+        "fraglich"
+       ],
+       "explanation": "Feste Verbindung: „etwas kontrovers diskutieren“. „Umstritten“ und „fraglich“ beschreiben das Thema selbst („ein umstrittenes Thema“), nicht die Art des Diskutierens."
+      },
+      {
+       "text": "{Während} die einen darin eine Entlastung sehen, befürchten die anderen einen Verlust an Qualität.",
+       "choices": [
+        "Während",
+        "Dagegen",
+        "Jedoch"
+       ],
+       "explanation": "Das Verb „sehen“ steht am Ende: Es ist ein Nebensatz, also braucht man die Subjunktion „während“. Nach „dagegen“ oder „jedoch“ stünde das Verb an zweiter Stelle."
+      },
+      {
+       "text": "Im Folgenden soll {erörtert} werden, ob Studiengebühren ein geeignetes Mittel sind, die Lehre zu verbessern.",
+       "choices": [
+        "erörtert",
+        "erörtern",
+        "zu erörtern"
+       ],
+       "explanation": "Passiv mit Modalverb: „soll“ + Partizip II + „werden“. Dieses unpersönliche Passiv ist typisch für die Wissenschaftssprache."
+      },
+      {
+       "text": "Die Frage, ob ein Studium auch ohne Abitur möglich sein sollte, {gewinnt} zunehmend an Bedeutung.",
+       "choices": [
+        "gewinnt",
+        "nimmt",
+        "bekommt"
+       ],
+       "explanation": "Feste Verbindung: „an Bedeutung gewinnen“ (Gegenteil: „an Bedeutung verlieren“)."
+      },
+      {
+       "text": "Dieser Frage soll im Folgenden {nachgegangen} werden.",
+       "choices": [
+        "nachgegangen",
+        "untersucht",
+        "behandelt"
+       ],
+       "explanation": "„Dieser Frage“ ist Dativ – das passt nur zu „einer Frage nachgehen“. Bei „untersuchen“ und „behandeln“ müsste es „Diese Frage soll … werden“ heißen."
+      }
+     ]
+    },
+    {
+     "id": "s2-argumente",
+     "type": "redemittel",
+     "title": "Argumente einführen, gewichten und belegen",
+     "minutes": 9,
+     "intro": "Im Hauptteil führst du Argumente ein, zeigst, welches dir wichtiger ist, und stützt jedes mit einem Beispiel oder Beleg. In der Prüfung brauchst du keine genauen Zahlen: Allgemein Bekanntes und eigene Erfahrungen – auch aus deinem Heimatland – sind gute Belege. Grammatik: „sich zeigen an“ steht mit Dativ („an den Erstsemestern“), „denken an“ mit Akkusativ („an die Erstsemester“), „zufolge“ steht hinter dem Nomen im Dativ („Studien zufolge“).",
+     "groups": [
+      {
+       "title": "Ein Argument einführen und anreihen",
+       "phrases": [
+        "Für … spricht zunächst, dass …",
+        "Ein wesentliches Argument für … ist, dass …",
+        "Ein weiteres Argument besteht darin, dass …",
+        "Hinzu kommt, dass …",
+        "Darüber hinaus ist zu bedenken, dass …"
+       ]
+      },
+      {
+       "title": "Argumente gewichten",
+       "phrases": [
+        "Besonders schwer wiegt, dass …",
+        "Von entscheidender Bedeutung ist, dass …",
+        "Nicht zu unterschätzen ist …",
+        "Vor allem aber …",
+        "Weniger ins Gewicht fällt hingegen, dass …"
+       ]
+      },
+      {
+       "title": "Beispiele anführen",
+       "phrases": [
+        "Dies zeigt sich beispielsweise an …",
+        "Ein anschauliches Beispiel dafür ist …",
+        "Man denke nur an …",
+        "So … etwa …"
+       ]
+      },
+      {
+       "title": "Belege und Erfahrungen nennen",
+       "phrases": [
+        "Studien zufolge …",
+        "Wie Untersuchungen zeigen, …",
+        "Dies lässt sich damit belegen, dass …",
+        "Aus eigener Erfahrung kann ich bestätigen, dass …",
+        "In meinem Heimatland ist zu beobachten, dass …"
+       ]
+      }
+     ],
+     "items": [
+      {
+       "text": "{Studien} zufolge lernen Studierende in kleinen Gruppen nachhaltiger als in überfüllten Hörsälen.",
+       "choices": [
+        "Studien",
+        "Studie",
+        "Den Studien nach"
+       ],
+       "explanation": "„zufolge“ steht hinter dem Nomen und verlangt den Dativ: „Studien zufolge“, „einer Studie zufolge“. Der bloße Singular „Studie“ ohne Artikel ist nicht möglich."
+      },
+      {
+       "text": "Ein weiteres Argument besteht {darin}, dass Tutorien den Einstieg ins Studium erleichtern.",
+       "choices": [
+        "darin",
+        "daraus",
+        "daran"
+       ],
+       "explanation": "„bestehen in“ (= sein): „Das Argument besteht darin, dass …“. „Bestehen aus“ nennt dagegen Bestandteile („Die Prüfung besteht aus vier Teilen“)."
+      },
+      {
+       "text": "Man denke nur {an die} zahlreichen Erstsemester, die monatelang kein Zimmer finden.",
+       "choices": [
+        "an die",
+        "an den",
+        "über die"
+       ],
+       "explanation": "„denken an“ + Akkusativ: „an die zahlreichen Erstsemester“. „Man denke“ ist Konjunktiv I – eine elegante Aufforderung an die Leser."
+      }
+     ]
+    },
+    {
+     "id": "s2-argumente-drill",
+     "type": "zuordnen",
+     "title": "Welche Wendung leistet was?",
+     "minutes": 5,
+     "intro": "Ordne jeder Absicht die passende Wendung zu.",
+     "pairs": [
+      [
+       "das erste Argument einführen",
+       "Für diese Regelung spricht zunächst, dass …"
+      ],
+      [
+       "ein Argument anreihen",
+       "Hinzu kommt, dass …"
+      ],
+      [
+       "das stärkste Argument hervorheben",
+       "Besonders schwer wiegt, dass …"
+      ],
+      [
+       "ein Argument als weniger wichtig einstufen",
+       "Weniger ins Gewicht fällt hingegen, dass …"
+      ],
+      [
+       "ein Beispiel geben",
+       "Man denke nur an …"
+      ],
+      [
+       "sich auf Forschung stützen",
+       "Studien zufolge …"
+      ],
+      [
+       "eine eigene Beobachtung einbringen",
+       "Aus eigener Erfahrung kann ich bestätigen, dass …"
+      ]
+     ]
+    },
+    {
+     "id": "s2-gegen",
+     "type": "redemittel",
+     "title": "Gegenargumente nennen, einräumen, entkräften",
+     "minutes": 8,
+     "intro": "Hier entscheidet sich, ob dein Text C1 ist: Du zeigst, dass du die Gegenseite kennst, gibst ihr teilweise recht und erklärst, warum sie dich trotzdem nicht überzeugt. Achte auf die Wortstellung: „Zwar“ steht auf Position 1, das Verb folgt direkt („Zwar ist …“); „aber“ verändert die Wortstellung nicht; „doch“ kann wie „aber“ gebraucht werden oder – gehobener – selbst Position 1 besetzen („…, doch fehlt ihnen der Austausch“). „Wenngleich“ und „auch wenn“ leiten Nebensätze ein: Das Verb steht am Ende.",
+     "groups": [
+      {
+       "title": "Ein Gegenargument nennen",
+       "phrases": [
+        "Dagegen lässt sich einwenden, dass …",
+        "Gegen … spricht jedoch, dass …",
+        "Kritiker geben zu bedenken, dass …",
+        "Diesen Vorteilen stehen allerdings Nachteile gegenüber."
+       ]
+      },
+      {
+       "title": "Einräumen und einschränken",
+       "phrases": [
+        "Zwar …, aber …",
+        "Es trifft zwar zu, dass …, doch …",
+        "Wenngleich …, … doch …",
+        "Auch wenn …, …",
+        "Sicherlich …, allerdings …"
+       ]
+      },
+      {
+       "title": "Ein Gegenargument entkräften",
+       "phrases": [
+        "Dem ist entgegenzuhalten, dass …",
+        "Dieses Argument greift jedoch zu kurz, denn …",
+        "Dabei wird übersehen, dass …",
+        "Dieser Einwand überzeugt nur auf den ersten Blick."
+       ]
+      }
+     ],
+     "tip": "„Obwohl“ kennst du seit B1. Zeig in der Prüfung mindestens einmal „zwar …, aber …“ und einmal „wenngleich“ oder „Dem ist entgegenzuhalten, dass …“."
+    },
+    {
+     "id": "s2-gegen-drill",
+     "type": "aufgaben",
+     "title": "Einräumen und widersprechen",
+     "minutes": 9,
+     "lead": "Ergänze die Sätze. Steht ein Ausgangssatz darüber, forme ihn mit der vorgegebenen Wendung um.",
+     "items": [
+      {
+       "text": "{Zwar} sparen Fernkurse Zeit, aber der persönliche Kontakt zu den Lehrenden geht verloren.",
+       "choices": [
+        "Zwar",
+        "Obwohl",
+        "Wenngleich"
+       ],
+       "explanation": "Das Verb „sparen“ folgt direkt auf die Lücke und der zweite Teil beginnt mit „aber“: Das ist das Muster „Zwar …, aber …“. Nach „obwohl“ und „wenngleich“ stünde das Verb am Ende."
+      },
+      {
+       "text": "{Wenngleich} ein Stipendium finanzielle Sicherheit bietet, erhöht es doch den Leistungsdruck.",
+       "choices": [
+        "Wenngleich",
+        "Zwar",
+        "Trotzdem"
+       ],
+       "explanation": "„bietet“ steht am Ende des ersten Teilsatzes – ein Nebensatz, eingeleitet durch die Subjunktion „wenngleich“ (gehoben für „obwohl“)."
+      },
+      {
+       "text": "Kritiker behaupten, Gruppenarbeit sei ungerecht. Dem ist {entgegenzuhalten}, dass Zusammenarbeit im Berufsleben unverzichtbar ist.",
+       "choices": [
+        "entgegenzuhalten",
+        "entgegengehalten",
+        "entgegenhalten"
+       ],
+       "explanation": "„sein + zu + Infinitiv“ (hier: „ist entgegenzuhalten“ = „muss man entgegenhalten“). Bei trennbaren Verben steht „zu“ zwischen Vorsilbe und Verb."
+      },
+      {
+       "text": "Es {trifft} zwar zu, dass Fernstudierende flexibler sind, doch fehlt ihnen häufig der Austausch.",
+       "choices": [
+        "trifft",
+        "stimmt",
+        "gilt"
+       ],
+       "explanation": "„zutreffen“ ist trennbar: „Es trifft zu, dass …“. „Es stimmt, dass …“ gäbe es auch, aber ohne „zu“."
+      },
+      {
+       "text": "Dieses Argument greift jedoch zu {kurz}, denn es berücksichtigt nur die Kosten und nicht den Nutzen.",
+       "choices": [
+        "kurz",
+        "knapp",
+        "wenig"
+       ],
+       "explanation": "Feste Wendung: „zu kurz greifen“ = nicht alles Wichtige erfassen."
+      },
+      {
+       "source": "Obwohl Exkursionen Zeit kosten, vertiefen sie das Gelernte.",
+       "text": "Zwar {kosten Exkursionen Zeit}, aber sie vertiefen das Gelernte.",
+       "explanation": "„Zwar“ besetzt Position 1, also folgt sofort das Verb: „Zwar kosten Exkursionen Zeit“. Nach „aber“ bleibt die normale Wortstellung („sie vertiefen“)."
+      },
+      {
+       "source": "Lehrbücher sind teuer, aber sie sind unverzichtbar.",
+       "text": "Wenngleich Lehrbücher {teuer sind}, sind sie doch unverzichtbar.",
+       "explanation": "„Wenngleich“ leitet einen Nebensatz ein: Das Verb rückt ans Ende („teuer sind“). Der Hauptsatz danach beginnt mit dem Verb („sind sie …“)."
+      },
+      {
+       "source": "Manche sagen, mündliche Prüfungen seien subjektiv. Aber man übersieht dabei, dass auch Klausuren unterschiedlich bewertet werden.",
+       "text": "Manche sagen, mündliche Prüfungen seien subjektiv. Dabei wird {übersehen}, dass auch Klausuren unterschiedlich bewertet werden.",
+       "explanation": "„Dabei wird übersehen, dass …“: unpersönliches Passiv, „übersehen“ ist untrennbar (Partizip II ohne „ge-“)."
+      }
+     ]
+    },
+    {
+     "id": "s2-position",
+     "type": "redemittel",
+     "title": "Eigene Position, Fazit und Ausblick",
+     "minutes": 6,
+     "intro": "Im letzten Teil wägst du ab, sagst klar, wofür du bist, fasst zusammen und blickst nach vorn. Neue Argumente gehören nicht mehr hierher. Nach „Meines Erachtens“ und „Aus meiner Sicht“ steht kein Komma, das Verb folgt direkt: „Meines Erachtens ist diese Regelung sinnvoll.“ Statt immer „meiner Meinung nach“ kannst du auf C1 abwechseln.",
+     "groups": [
+      {
+       "title": "Abwägen",
+       "phrases": [
+        "Wägt man die Argumente gegeneinander ab, so …",
+        "Nach Abwägung aller Argumente …",
+        "Alles in allem überwiegen die Vorteile."
+       ]
+      },
+      {
+       "title": "Die eigene Position formulieren",
+       "phrases": [
+        "Meines Erachtens …",
+        "Aus meiner Sicht …",
+        "Ich bin der Überzeugung, dass …",
+        "Ich vertrete die Auffassung, dass …",
+        "Daher halte ich … für sinnvoll."
+       ]
+      },
+      {
+       "title": "Zusammenfassen",
+       "phrases": [
+        "Zusammenfassend lässt sich festhalten, dass …",
+        "Abschließend lässt sich sagen, dass …",
+        "Es hat sich gezeigt, dass …"
+       ]
+      },
+      {
+       "title": "Ausblick und Forderung",
+       "phrases": [
+        "Es bleibt zu hoffen, dass …",
+        "Es bleibt abzuwarten, ob …",
+        "Wünschenswert wäre, dass …",
+        "Künftig sollte …"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s2-position-drill",
+     "type": "aufgaben",
+     "title": "Position und Schluss: Sätze ergänzen",
+     "minutes": 6,
+     "lead": "Wähle die richtige Ergänzung.",
+     "items": [
+      {
+       "text": "Meines Erachtens {sollten Hochschulen} mehr Teilzeitstudiengänge anbieten.",
+       "choices": [
+        "sollten Hochschulen",
+        "Hochschulen sollten"
+       ],
+       "explanation": "„Meines Erachtens“ besetzt Position 1, das Verb steht an Position 2: „Meines Erachtens sollten Hochschulen …“. Ein Komma steht nicht."
+      },
+      {
+       "text": "Wägt man die Argumente gegeneinander {ab}, so sprechen die besseren Gründe für eine Reform der Sprechstunden.",
+       "choices": [
+        "ab",
+        "aus",
+        "auf"
+       ],
+       "explanation": "„abwägen“ ist trennbar. Der Satz mit dem Verb an erster Stelle („Wägt man … ab, so …“) ist ein Bedingungssatz ohne „wenn“ – sehr typisch für die Schriftsprache."
+      },
+      {
+       "text": "Ich {vertrete} die Auffassung, dass Bildung keine Ware sein darf.",
+       "choices": [
+        "vertrete",
+        "bin",
+        "halte"
+       ],
+       "explanation": "„die Auffassung vertreten, dass …“. Mit „sein“ hieße es „Ich bin der Auffassung“ (Genitiv), mit „halten“: „Ich halte es für richtig, dass …“."
+      },
+      {
+       "text": "Zusammenfassend {lässt} sich festhalten, dass beide Modelle ihre Berechtigung haben.",
+       "choices": [
+        "lässt",
+        "kann",
+        "ist"
+       ],
+       "explanation": "„sich lassen + Infinitiv“ ersetzt das Passiv mit „können“: „lässt sich festhalten“ = „kann festgehalten werden“."
+      },
+      {
+       "text": "Es bleibt {abzuwarten}, ob die neue Prüfungsordnung die Studierenden tatsächlich entlastet.",
+       "choices": [
+        "abzuwarten",
+        "zu hoffen",
+        "abwarten"
+       ],
+       "explanation": "Vor „ob“ passt nur „abwarten“: Man wartet ab, ob etwas geschieht. „Hoffen“ verlangt einen dass-Satz („Es bleibt zu hoffen, dass …“)."
+      },
+      {
+       "text": "{Wünschenswert} wäre, dass Lehrende mehr Zeit für Rückmeldungen erhalten.",
+       "choices": [
+        "Wünschenswert",
+        "Gewünscht",
+        "Wunschgemäß"
+       ],
+       "explanation": "„wünschenswert“ = so, dass man es sich wünschen sollte. Mit dem Konjunktiv II („wäre“) formulierst du eine höfliche Forderung."
+      }
+     ]
+    },
+    {
+     "id": "s2-konnektoren",
+     "type": "info",
+     "title": "Konnektoren: der rote Faden",
+     "minutes": 9,
+     "text": "Konnektoren zeigen, wie zwei Aussagen zusammenhängen: als Grund, Folge, Gegensatz, Bedingung oder Ergänzung. Sie sind das wichtigste Mittel für das Kriterium „Kommunikative Gestaltung“. Entscheidend ist, dass du weißt, zu welcher der drei Gruppen ein Konnektor gehört – davon hängt die Stellung des Verbs ab.\n\nFür den Text gilt: Verknüpfe nicht jeden Satz, aber jeden Absatz. Der erste Satz eines Absatzes sollte zeigen, wie er zum vorigen steht („Darüber hinaus …“, „Dem steht jedoch gegenüber …“).",
+     "rules": [
+      {
+       "rule": "Konjunktionen (denn, aber, sondern, doch, und, oder) stehen zwischen zwei Hauptsätzen auf Position 0: Die Wortstellung danach bleibt unverändert.",
+       "example": "Die Reform ist umstritten, denn sie belastet vor allem kleine Fächer."
+      },
+      {
+       "rule": "Subjunktionen (da, weil, sodass, während, sofern, obwohl, wenngleich, indem) leiten Nebensätze ein: Das Verb steht am Ende.",
+       "example": "Die Reform ist umstritten, da sie vor allem kleine Fächer belastet."
+      },
+      {
+       "rule": "Konjunktionaladverbien (daher, folglich, demnach, dennoch, allerdings, hingegen, zudem, außerdem, somit) sind Satzglieder: Sie stehen auf Position 1 oder im Mittelfeld, das Verb bleibt auf Position 2.",
+       "example": "Die Reform belastet kleine Fächer; folglich ist sie umstritten. / Sie ist folglich umstritten."
+      },
+      {
+       "rule": "„sondern“ steht nur nach einer Verneinung und korrigiert; „aber“ schränkt ein.",
+       "example": "Das Tutorium ist nicht Pflicht, sondern ein Angebot. – Das Tutorium ist freiwillig, aber sehr zu empfehlen."
+      }
+     ],
+     "items": [
+      {
+       "text": "Viele Studierende arbeiten neben dem Studium; {folglich} bleibt ihnen weniger Zeit zum Lernen.",
+       "choices": [
+        "folglich",
+        "denn",
+        "sodass"
+       ],
+       "explanation": "Das Verb „bleibt“ folgt direkt auf die Lücke: Hier steht ein Konjunktionaladverb auf Position 1. Nach „denn“ käme erst das Subjekt, nach „sodass“ stünde das Verb am Ende."
+      },
+      {
+       "text": "Das Seminar war überfüllt, {sodass} nicht alle einen Platz fanden.",
+       "choices": [
+        "sodass",
+        "deshalb",
+        "denn"
+       ],
+       "explanation": "„fanden“ steht am Ende – ein Nebensatz der Folge mit „sodass“. Mit „deshalb“ hieße es: „…, deshalb fanden nicht alle einen Platz.“"
+      },
+      {
+       "text": "Der Lesesaal wurde für viel Geld modernisiert. {Dennoch} bleiben viele Arbeitsplätze unbesetzt.",
+       "choices": [
+        "Dennoch",
+        "Obwohl",
+        "Aber"
+       ],
+       "explanation": "„Dennoch“ besetzt Position 1, das Verb folgt. Nach „Aber“ müsste das Subjekt vor dem Verb stehen („Aber viele Arbeitsplätze bleiben …“), „obwohl“ verlangt Endstellung."
+      },
+      {
+       "text": "In den Naturwissenschaften sind Laborpraktika Pflicht; in den Geisteswissenschaften {hingegen} steht die eigenständige Lektüre im Mittelpunkt.",
+       "choices": [
+        "hingegen",
+        "sondern",
+        "während"
+       ],
+       "explanation": "„hingegen“ kann direkt hinter dem ersten Satzglied stehen und betont den Gegensatz. „sondern“ braucht eine Verneinung davor, „während“ einen Nebensatz."
+      },
+      {
+       "text": "Ein Stipendium entlastet nicht nur finanziell, {sondern} stärkt auch das Selbstvertrauen.",
+       "choices": [
+        "sondern",
+        "aber",
+        "jedoch"
+       ],
+       "explanation": "Zweiteiliger Konnektor: „nicht nur …, sondern auch …“."
+      },
+      {
+       "text": "{Sofern} die Finanzierung gesichert ist, soll das Mentorenprogramm im Herbst beginnen.",
+       "choices": [
+        "Sofern",
+        "Somit",
+        "Sonst"
+       ],
+       "explanation": "„ist“ steht am Ende: ein Bedingungssatz mit der Subjunktion „sofern“ (= wenn, vorausgesetzt dass). „Somit“ und „sonst“ sind Adverbien."
+      },
+      {
+       "text": "Die Zahl der Bewerbungen ist gesunken. Dies ist {darauf} zurückzuführen, dass die Zulassungshürden erhöht wurden.",
+       "choices": [
+        "darauf",
+        "dadurch",
+        "deswegen"
+       ],
+       "explanation": "„etwas auf etwas zurückführen“: „Dies ist darauf zurückzuführen, dass …“ – eine wissenschaftssprachliche Alternative zu „Das liegt daran, dass …“."
+      }
+     ]
+    },
+    {
+     "id": "s2-register",
+     "type": "info",
+     "title": "Nominalstil und Register: von der Alltagssprache zur Wissenschaftssprache",
+     "minutes": 12,
+     "text": "Eine Erörterung für die Hochschule klingt anders als eine Nachricht an Freunde: sachlich, genau, unpersönlich. Prüfende achten darauf beim Kriterium „Repertoire“. Vier Werkzeuge helfen dir, den Ton zu treffen.\n\nÜbertreib es aber nicht: Ein Satz mit drei Nominalisierungen ist schwer zu lesen und fehleranfällig. Eine Nominalgruppe pro Satz genügt, und zwischen Nominalstil und klaren Nebensätzen darfst du wechseln.",
+     "rules": [
+      {
+       "rule": "Nebensatz → Präposition + Nomen. weil → aufgrund / wegen (+ Genitiv); obwohl → trotz (+ Genitiv); wenn → bei (+ Dativ); um … zu → zur / zum (+ Nomen).",
+       "example": "Weil die Kosten steigen, … → Aufgrund steigender Kosten … / Obwohl es Kritik gab, … → Trotz der Kritik …"
+      },
+      {
+       "rule": "Nomen-Verb-Verbindungen statt einfacher Verben.",
+       "example": "beachten → in Betracht ziehen; kritisieren → Kritik üben an; beeinflussen → Einfluss nehmen auf; fragen → die Frage aufwerfen"
+      },
+      {
+       "rule": "Unpersönlich formulieren: Passiv, „sich lassen“, „sein + zu + Infinitiv“ statt „man muss“ und „ich“.",
+       "example": "Man muss das genau prüfen. → Dies ist genau zu prüfen. / Das kann man leicht erklären. → Dies lässt sich leicht erklären."
+      },
+      {
+       "rule": "Umgangssprache ersetzen.",
+       "example": "kriegen → erhalten; super → vorteilhaft; echt viele Leute → ein Großteil der Studierenden; Ich finde … → Meines Erachtens …; Das bringt nichts. → Dies ist wenig zielführend."
+      }
+     ],
+     "lead": "Über jeder Aufgabe steht ein Satz in Alltagssprache. Ergänze die wissenschaftssprachliche Fassung.",
+     "items": [
+      {
+       "source": "Weil die Studierendenzahlen steigen, fehlen Seminarräume.",
+       "text": "{Aufgrund|Wegen|Infolge} steigender Studierendenzahlen fehlen Seminarräume.",
+       "explanation": "Der weil-Satz wird zur Nominalgruppe: „aufgrund“ (auch „wegen“, „infolge“) + Genitiv. Das Verb „steigen“ wird zum Partizip „steigender“."
+      },
+      {
+       "source": "Obwohl die Universität viel investiert hat, ist die Ausstattung veraltet.",
+       "text": "Trotz {hoher Investitionen|großer Investitionen|erheblicher Investitionen|der hohen Investitionen} der Universität ist die Ausstattung veraltet.",
+       "explanation": "„obwohl“ → „trotz“ + Genitiv; „viel investieren“ → „hohe Investitionen“. Ohne Artikel trägt das Adjektiv die Genitivendung -er."
+      },
+      {
+       "source": "Die Uni kriegt immer mehr Geld von Firmen.",
+       "text": "Die Universität {erhält} zunehmend Mittel von Unternehmen.",
+       "choices": [
+        "erhält",
+        "kriegt",
+        "holt sich"
+       ],
+       "explanation": "„kriegen“ ist umgangssprachlich; „erhalten“ ist das sachliche Verb. Beachte auch: „Uni“ → „Universität“, „Geld“ → „Mittel“, „Firmen“ → „Unternehmen“."
+      },
+      {
+       "source": "Man muss die Kosten beachten.",
+       "text": "Die Kosten sind in {Betracht|Erwägung} zu ziehen.",
+       "explanation": "Nomen-Verb-Verbindung „in Betracht ziehen“ (auch: „in Erwägung ziehen“) und unpersönliches „sein + zu + Infinitiv“ statt „man muss“."
+      },
+      {
+       "source": "Wenn man die Ergebnisse vergleicht, sieht man große Unterschiede.",
+       "text": "Beim {Vergleich|Vergleichen} der Ergebnisse zeigen sich erhebliche Unterschiede.",
+       "explanation": "„wenn man vergleicht“ → „beim Vergleich“ (bei + Dativ); „man sieht“ → „es zeigen sich“; „groß“ → „erheblich“."
+      },
+      {
+       "source": "Die Leute haben echt keine Lust mehr auf lange Vorlesungen.",
+       "text": "Das {Interesse} an langen Vorlesungen nimmt deutlich ab.",
+       "choices": [
+        "Interesse",
+        "Lust",
+        "Spaß"
+       ],
+       "explanation": "Sachlich und nominal: „das Interesse an (+ Dativ) nimmt ab“. „Lust“ und „Spaß“ sind alltagssprachlich – und passen auch nicht zum Artikel „das“."
+      },
+      {
+       "source": "Ich finde, dass der Plan total danebengegangen ist.",
+       "text": "Meines Erachtens ist das Vorhaben {gescheitert}.",
+       "choices": [
+        "gescheitert",
+        "danebengegangen",
+        "in die Hose gegangen"
+       ],
+       "explanation": "„scheitern“ ist das neutrale Verb. „danebengehen“ und „in die Hose gehen“ gehören in ein Gespräch unter Freunden, nicht in eine Erörterung."
+      },
+      {
+       "source": "Es ist klar, dass man mehr Wohnheimplätze braucht.",
+       "text": "Der {Bedarf|Mangel} an Wohnheimplätzen ist offensichtlich.",
+       "explanation": "„brauchen“ → „der Bedarf an (+ Dativ)“; auch „der Mangel an“ wäre möglich. „klar“ → „offensichtlich“."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "st3",
+   "title": "Mit Gerüst: einzelne Textteile schreiben",
+   "goal": "Ich kann eine Einleitung, einen Argumentabsatz, einen Absatz mit Einräumung und einen Schluss jeweils für sich schreiben.",
+   "help": "mittel",
+   "steps": [
+    {
+     "id": "s3-einleitung",
+     "type": "schreiben",
+     "title": "Nur die Einleitung",
+     "minutes": 12,
+     "intro": "Du schreibst noch keinen ganzen Text, sondern nur den Anfang. Die Satzanfänge kannst du antippen; die Redemittel werden abgehakt, sobald du sie verwendest.",
+     "task": "Thema: „Ein Semester im Ausland sollte für alle Studierenden verpflichtend sein.“ Erörtern Sie Vor- und Nachteile dieser Forderung und nehmen Sie Stellung.",
+     "scope": "Nur die Einleitung · etwa 60 Wörter",
+     "words": 60,
+     "points": [
+      "Satz 1–2: Führe zum Thema hin. Warum ist die Frage gerade aktuell?",
+      "Satz 3: Deute beide Positionen an, ohne dich zu entscheiden.",
+      "Satz 4: Nenne die Fragestellung oder kündige dein Vorgehen an."
+     ],
+     "phrases": [
+      "… wird zunehmend darüber diskutiert, ob …",
+      "Während die einen …, … die anderen …",
+      "Im Folgenden soll erörtert werden, ob …"
+     ],
+     "starters": [
+      "In einer zunehmend vernetzten Arbeitswelt …",
+      "Angesichts dieser Entwicklung wird zunehmend darüber diskutiert, ob …",
+      "Während die einen darin …",
+      "Im Folgenden soll erörtert werden, ob …"
+     ],
+     "checklist": [
+      "Meine Einleitung führt zum Thema hin, statt die Aufgabe abzuschreiben.",
+      "Beide Positionen sind angedeutet.",
+      "Die Fragestellung ist genannt.",
+      "Meine eigene Meinung kommt noch nicht vor.",
+      "Die Verben stehen richtig: am Ende nach „ob“ und „während“."
+     ],
+     "model": "In einer zunehmend vernetzten Arbeitswelt gelten Auslandserfahrungen als wertvolle Qualifikation. Angesichts dieser Entwicklung wird zunehmend darüber diskutiert, ob ein Semester im Ausland für alle Studierenden verpflichtend sein sollte. Während die einen darin eine einzigartige Chance zur persönlichen und fachlichen Entwicklung sehen, befürchten die anderen eine finanzielle und organisatorische Überforderung. Im Folgenden soll erörtert werden, ob eine solche Pflicht tatsächlich sinnvoll ist."
+    },
+    {
+     "id": "s3-argument",
+     "type": "schreiben",
+     "title": "Ein Argumentabsatz: Behauptung – Begründung – Beispiel – Rückbezug",
+     "minutes": 15,
+     "intro": "Ein Absatz, ein Argument. Er hat vier Schritte: Du behauptest etwas, begründest es, zeigst es an einem Beispiel und sagst am Ende, was daraus für die Streitfrage folgt.",
+     "task": "Thema: „Ein Nebenjob schadet dem Studium nicht, er bereichert es.“ Schreib einen Absatz mit einem Argument für diese Aussage.",
+     "scope": "Ein Argumentabsatz · etwa 90 Wörter",
+     "words": 90,
+     "outline": [
+      "Behauptung: Im Nebenjob erwirbt man Fähigkeiten, die das Studium kaum vermittelt.",
+      "Begründung: Warum ist das so? (Zeit einteilen, Verantwortung, Umgang mit Menschen)",
+      "Beispiel: eine Person, die du kennst, oder deine eigene Erfahrung",
+      "Rückbezug: Was folgt daraus für das Studium?"
+     ],
+     "phrases": [
+      "Für … spricht zunächst, dass …",
+      "Dies zeigt sich beispielsweise an …",
+      "… demnach …"
+     ],
+     "starters": [
+      "Für eine Erwerbstätigkeit neben dem Studium spricht zunächst, dass …",
+      "Wer regelmäßig arbeitet, muss nämlich …",
+      "Dies zeigt sich beispielsweise an …",
+      "Ein Nebenjob schult demnach …"
+     ],
+     "checklist": [
+      "Der erste Satz enthält eine klare Behauptung.",
+      "Die Begründung erklärt, warum die Behauptung stimmt.",
+      "Das Beispiel ist konkret: Man kann es sich vorstellen.",
+      "Der letzte Satz führt zur Streitfrage zurück.",
+      "Die Sätze sind verknüpft (nämlich, demnach, daher …)."
+     ],
+     "model": "Für eine Erwerbstätigkeit neben dem Studium spricht zunächst, dass Studierende dabei Fähigkeiten erwerben, die im Hörsaal kaum vermittelt werden. Wer regelmäßig arbeitet, muss nämlich seine Zeit genau einteilen, Verantwortung übernehmen und mit ganz unterschiedlichen Menschen zurechtkommen. Dies zeigt sich beispielsweise an einer Kommilitonin von mir, die in einer Buchhandlung aushilft: Seit sie nur noch an drei Tagen pro Woche lernen kann, bereitet sie ihre Seminare deutlich konzentrierter vor als früher und schiebt nichts mehr auf. Ein Nebenjob schult demnach genau jene Fähigkeit zur Selbstorganisation, die auch für ein erfolgreiches Studium unverzichtbar ist."
+    },
+    {
+     "id": "s3-gegen",
+     "type": "schreiben",
+     "title": "Ein Gegenargument mit Einräumung",
+     "minutes": 15,
+     "intro": "Jetzt der anspruchsvollste Absatz: Du nennst einen Einwand gegen deine Position, gibst ihm teilweise recht und zeigst dann, warum er nicht überzeugt.",
+     "task": "Thema: „Im ersten Studienjahr sollte es keine Noten geben.“ Nimm an, du bist für diese Forderung. Schreib den Absatz, in dem du den wichtigsten Einwand der Gegenseite behandelst.",
+     "scope": "Ein Absatz mit Einräumung · etwa 90 Wörter",
+     "words": 90,
+     "outline": [
+      "Einwand nennen: Ohne Noten weiß niemand, wo er steht; die Anstrengung lässt nach.",
+      "Einräumen: Für manche sind Noten tatsächlich ein Ansporn.",
+      "Entkräften: Eine Zahl sagt nicht, was man verbessern soll – eine schriftliche Rückmeldung schon.",
+      "Folgerung: Was motiviert wirklich?"
+     ],
+     "phrases": [
+      "… lässt sich einwenden, dass …",
+      "Es trifft zwar zu, dass …, doch …",
+      "Dabei wird … übersehen, dass …",
+      "… entgegenzuhalten, dass …"
+     ],
+     "starters": [
+      "Gegen einen Verzicht auf Noten lässt sich einwenden, dass …",
+      "Es trifft zwar zu, dass …",
+      "Dabei wird nämlich übersehen, dass …",
+      "Dem Einwand ist also entgegenzuhalten, dass …"
+     ],
+     "checklist": [
+      "Der Einwand der Gegenseite ist fair und verständlich dargestellt.",
+      "Ich räume etwas ein (zwar, es trifft zu, wenngleich …).",
+      "Ich entkräfte den Einwand mit einer Begründung, nicht nur mit „Das stimmt nicht“.",
+      "Nach „dass“ und „wenngleich“ steht das Verb am Ende.",
+      "Der letzte Satz zeigt, dass meine Position bestehen bleibt."
+     ],
+     "model": "Gegen einen Verzicht auf Noten lässt sich einwenden, dass Studierende ohne Bewertung nicht wüssten, wo sie stehen, und sich deshalb weniger anstrengten. Es trifft zwar zu, dass Noten für manche ein Ansporn sind, doch greift dieses Argument zu kurz. Dabei wird nämlich übersehen, dass eine Zahl kaum etwas darüber aussagt, was genau verbessert werden sollte. Eine ausführliche schriftliche Rückmeldung leistet dies weitaus besser, wenngleich sie für die Lehrenden mit erheblich mehr Aufwand verbunden ist. Dem Einwand ist also entgegenzuhalten, dass nicht die Note motiviert, sondern das Gefühl, Fortschritte zu machen und ernst genommen zu werden."
+    },
+    {
+     "id": "s3-schluss",
+     "type": "schreiben",
+     "title": "Nur der Schluss: abwägen, Position, Ausblick",
+     "minutes": 12,
+     "intro": "Der Hauptteil ist schon geschrieben – du findest seine Argumente unten in Stichworten. Schreib nur den Schluss. Er bringt kein neues Argument, sondern zieht die Summe.",
+     "task": "Thema: „Wer länger studiert als vorgesehen, sollte Gebühren zahlen.“ Im Hauptteil standen diese Argumente:",
+     "scope": "Nur der Schluss · etwa 60 Wörter",
+     "words": 60,
+     "points": [
+      "Dafür: Kürzere Studienzeiten entlasten die öffentlichen Haushalte; Studienplätze werden schneller frei.",
+      "Dagegen: Betroffen wären vor allem Studierende, die arbeiten müssen, Kinder haben oder sich ehrenamtlich engagieren.",
+      "Dagegen: Druck beseitigt die Ursachen langer Studienzeiten nicht (fehlende Beratung, überfüllte Pflichtkurse).",
+      "Deine Aufgabe: abwägen – Position nennen – zusammenfassen – Ausblick oder Forderung."
+     ],
+     "phrases": [
+      "Wägt man … gegeneinander ab, so …",
+      "meines Erachtens",
+      "Zusammenfassend lässt sich festhalten, dass …",
+      "Wünschenswert wäre …"
+     ],
+     "starters": [
+      "Wägt man die Argumente gegeneinander ab, so …",
+      "Zwar …",
+      "Zusammenfassend lässt sich festhalten, dass …",
+      "Wünschenswert wäre vielmehr, dass …"
+     ],
+     "checklist": [
+      "Meine Position ist eindeutig: Man weiß, wofür ich bin.",
+      "Ich begründe sie mit den Argumenten aus dem Hauptteil.",
+      "Der Schluss enthält kein neues Argument.",
+      "Der letzte Satz blickt nach vorn (Wunsch, Forderung oder offene Frage)."
+     ],
+     "model": "Wägt man die Argumente gegeneinander ab, so überwiegen meines Erachtens die Bedenken gegen Gebühren für Langzeitstudierende. Zwar entlasten kürzere Studienzeiten die öffentlichen Haushalte, aber eine solche Regelung träfe vor allem diejenigen, die arbeiten müssen oder sich ehrenamtlich engagieren. Zusammenfassend lässt sich festhalten, dass Druck allein kein Studium beschleunigt. Wünschenswert wäre vielmehr, dass Hochschulen die Beratung ausbauen und so die Ursachen langer Studienzeiten bekämpfen."
+    }
+   ]
+  },
+  {
+   "id": "st4",
+   "title": "Der erste ganze Text – mit voller Gliederung",
+   "goal": "Ich kann mit einer vorgegebenen Gliederung und einer Redemittelliste eine vollständige Erörterung von 300 Wörtern schreiben.",
+   "help": "mittel",
+   "steps": [
+    {
+     "id": "s4-text",
+     "type": "schreiben",
+     "title": "Ganzer Text mit Gliederung, Redemitteln und Satzanfängen",
+     "minutes": 60,
+     "intro": "Jetzt setzt du die Bausteine zusammen. Die Planung ist dir abgenommen: Die Gliederung steht, die Redemittel liegen bereit. Die Gliederung geht davon aus, dass du für eine Erlaubnis unter Auflagen bist – deshalb steht die Gegenseite zuerst. Wenn du anderer Meinung bist, tausche die Absätze 2 und 3–4. Schreib ohne Uhr, aber in einem Zug.",
+     "task": "Immer mehr Studierende nutzen Programme der künstlichen Intelligenz, wenn sie Hausarbeiten schreiben. Manche Hochschulen verbieten dies, andere erlauben es unter Auflagen. Erörtern Sie Vor- und Nachteile einer Erlaubnis und nehmen Sie begründet Stellung.",
+     "scope": "Ganzer Text · mindestens 300 Wörter",
+     "words": 300,
+     "outline": [
+      "Einleitung: Die Programme haben den Studienalltag verändert – die einen sehen eine Arbeitshilfe, die anderen das Ende des eigenen Denkens – Fragestellung.",
+      "Gegenseite: Eine Hausarbeit soll das eigene Denken und Schreiben schulen; die Programme erfinden Quellen und machen Fehler.",
+      "Dein erstes Argument: Die Programme gehören längst zum Berufsleben; man muss lernen, ihre Ergebnisse zu prüfen.",
+      "Dein zweites Argument: Sprachliche Hürden fallen weg (Beispiel: internationale Studierende); einen Einwand einräumen und entkräften.",
+      "Abwägung und Position: Kein Verbot, sondern Erlaubnis mit Auflagen (Offenlegung; in den ersten Semestern Prüfungen ohne Hilfsmittel).",
+      "Schluss: Zusammenfassung in einem Satz und Ausblick (klare, einheitliche Regeln)."
+     ],
+     "phrases": [
+      "Angesichts … stellt sich die Frage, ob …",
+      "Während die einen …, … die anderen …",
+      "Im Folgenden soll erörtert werden, …",
+      "… lässt sich einwenden, dass …",
+      "Besonders schwer wiegt, dass …",
+      "Für … spricht … zunächst, dass …",
+      "Hinzu kommt, dass …",
+      "Dies zeigt sich beispielsweise an …",
+      "Es trifft zwar zu, dass …, doch …",
+      "Wägt man … gegeneinander ab, so …",
+      "Meines Erachtens …",
+      "Zusammenfassend lässt sich festhalten, dass …",
+      "Es bleibt zu hoffen, dass …"
+     ],
+     "starters": [
+      "Angesichts dieser Entwicklung stellt sich die Frage, ob …",
+      "Im Folgenden soll erörtert werden, …",
+      "Gegen eine Erlaubnis lässt sich einwenden, dass …",
+      "Besonders schwer wiegt, dass …",
+      "Für eine Erlaubnis spricht dagegen zunächst, dass …",
+      "Hinzu kommt, dass …",
+      "Es trifft zwar zu, dass …",
+      "Wägt man die Argumente gegeneinander ab, so …",
+      "Zusammenfassend lässt sich festhalten, dass …"
+     ],
+     "tip": "Mach nach jedem Punkt der Gliederung einen Absatz. Wenn du bei einem Satz hängst, schreib ihn einfacher – und schreib weiter.",
+     "checklist": [
+      "Aufgabe: Ich habe Vorteile und Nachteile dargestellt und selbst Stellung genommen.",
+      "Aufbau: Mein Text hat Einleitung, Hauptteil und Schluss, und jeder Gedanke hat einen eigenen Absatz.",
+      "Jedes Argument hat eine Begründung und mindestens eines ein konkretes Beispiel.",
+      "Ich habe mindestens einmal etwas eingeräumt (zwar … aber, es trifft zu …, wenngleich).",
+      "Ich habe mindestens acht Redemittel aus der Liste verwendet.",
+      "Ich habe den Text einmal nur auf Verbstellung und Endungen durchgelesen."
+     ],
+     "model": "Programme der künstlichen Intelligenz, die in Sekunden ganze Absätze formulieren, haben den Studienalltag in kurzer Zeit verändert. Angesichts dieser Entwicklung stellt sich die Frage, ob Hochschulen den Einsatz solcher Werkzeuge beim Verfassen von Hausarbeiten erlauben sollten. Während die einen darin eine zeitgemäße Arbeitshilfe sehen, befürchten die anderen das Ende des selbstständigen Denkens. Im Folgenden soll erörtert werden, welche Argumente für und welche gegen eine Erlaubnis sprechen.\n\nGegen eine Erlaubnis lässt sich einwenden, dass eine Hausarbeit gerade das eigene Denken und Schreiben schulen soll. Besonders schwer wiegt, dass niemand lernt, einen Gedankengang aufzubauen, wenn er diese Arbeit von Anfang an einer Maschine überlässt. Kritiker geben außerdem zu bedenken, dass die Programme Quellen erfinden und Fehler überzeugend formulieren. Wer ihnen blind vertraut, gibt demnach eine Arbeit ab, deren Inhalt er selbst nicht beurteilen kann.\n\nFür eine Erlaubnis spricht dagegen zunächst, dass diese Programme längst zum Berufsleben gehören. Wer später in einem Unternehmen oder einer Behörde arbeitet, wird sie selbstverständlich nutzen und sollte daher gelernt haben, ihre Ergebnisse kritisch zu prüfen. Ein Studium, das diese Fähigkeit nicht vermittelt, bereitet nur unzureichend auf die Praxis vor.\n\nHinzu kommt, dass die Programme sprachliche Hürden abbauen können. Dies zeigt sich beispielsweise an internationalen Studierenden, die ihre Gedanken zwar klar entwickeln, sie aber noch nicht fehlerfrei auf Deutsch ausdrücken können. Hilft ihnen ein Programm bei der Formulierung, so wird endlich ihr fachliches Wissen bewertet und nicht ihre Grammatik. Es trifft zwar zu, dass sich auf diese Weise auch fremde Gedanken als eigene ausgeben lassen, doch war Täuschung schon immer möglich; sie lässt sich durch Offenheit besser bekämpfen als durch Verbote, die niemand kontrollieren kann.\n\nWägt man die Argumente gegeneinander ab, so halte ich ein vollständiges Verbot weder für sinnvoll noch für durchsetzbar. Meines Erachtens sollten Hochschulen den Einsatz erlauben, sofern Studierende offenlegen, wofür sie ein Programm verwendet haben. In den ersten Semestern wären zusätzlich Prüfungsformen angebracht, bei denen ohne Hilfsmittel geschrieben wird, damit die Grundlagen gesichert sind.\n\nZusammenfassend lässt sich festhalten, dass künstliche Intelligenz das wissenschaftliche Schreiben nicht ersetzt, wohl aber verändert. Entscheidend ist nicht das Werkzeug, sondern der verantwortungsvolle Umgang damit. Es bleibt zu hoffen, dass die Hochschulen klare und einheitliche Regeln entwickeln, statt die Entscheidung jedem einzelnen Lehrenden zu überlassen."
+    }
+   ]
+  },
+  {
+   "id": "st5",
+   "title": "Fast allein: schreiben, dann überarbeiten",
+   "goal": "Ich kann in 70 Minuten ohne Gliederungshilfe eine Erörterung von 350 Wörtern schreiben und meine typischen Fehler selbst finden.",
+   "help": "wenig",
+   "steps": [
+    {
+     "id": "s5-text",
+     "type": "schreiben",
+     "title": "Ganzer Text mit Leitfragen",
+     "minutes": 75,
+     "task": "Viele Arbeitgeber beklagen, Hochschulabsolventen fehle die praktische Erfahrung. Deshalb wird gefordert, in jedem Studiengang ein mehrmonatiges Pflichtpraktikum einzuführen. Erörtern Sie Vor- und Nachteile dieser Forderung und begründen Sie Ihre eigene Position.",
+     "scope": "Ganzer Text · mindestens 350 Wörter · 70 Minuten",
+     "words": 350,
+     "seconds": 4200,
+     "points": [
+      "Was lernt man in einem Praktikum, das eine Vorlesung nicht vermitteln kann?",
+      "Wen würde eine Pflicht belasten – und warum?",
+      "Gilt dasselbe für alle Fächer, etwa für Maschinenbau und für Philosophie?",
+      "Unter welchen Bedingungen wäre eine Pflicht für dich annehmbar?"
+     ],
+     "tip": "Starte die Uhr und halte dich an 10 – 50 – 10: Aufträge unterstreichen, zwei Spalten Stichwörter, sechs Zeilen Gliederung – erst dann schreiben. Die letzten zehn Minuten gehören der Korrektur.",
+     "checklist": [
+      "Aufgabengerechtheit: Ich habe Vorteile, Nachteile und meine begründete Position dargestellt und mindestens 350 Wörter geschrieben.",
+      "Kommunikative Gestaltung: Einleitung, Hauptteil und Schluss sind erkennbar; jeder Absatz beginnt mit einem Signal (zunächst, darüber hinaus, allerdings …).",
+      "Repertoire: Ich habe Redemittel für Argumente, Einräumung und Fazit verwendet und Alltagssprache vermieden.",
+      "Korrektheit: Ich habe Verbstellung, Kasus nach Präpositionen, Kommas und das/dass geprüft.",
+      "Zeit: Ich bin mit Planung, Schreiben und Korrektur in 70 Minuten fertig geworden."
+     ],
+     "model": "Kaum ein Vorwurf wird Hochschulen so häufig gemacht wie der, sie bildeten an den Bedürfnissen des Arbeitsmarktes vorbei aus. Vor diesem Hintergrund wird immer wieder gefordert, in jedem Studiengang ein mehrmonatiges Pflichtpraktikum zu verankern. Ob eine solche Verpflichtung tatsächlich hält, was sie verspricht, ist jedoch umstritten. Dieser Frage soll im Folgenden nachgegangen werden.\n\nEin wesentliches Argument für ein Pflichtpraktikum ist, dass Studierende ihr theoretisches Wissen erstmals anwenden müssen. Erst im Betrieb zeigt sich, ob man eine statistische Methode wirklich verstanden oder sie lediglich für die Klausur auswendig gelernt hat. Aus eigener Erfahrung kann ich bestätigen, dass ein einziges Projekt in einem Ingenieurbüro mir mehr über meine Wissenslücken verraten hat als zwei Semester Vorlesungen.\n\nDarüber hinaus erleichtert ein Praktikum die berufliche Orientierung. Viele Studierende haben nur eine vage Vorstellung davon, welche Tätigkeiten sie nach dem Abschluss erwarten. Wer hingegen einige Monate in einem Verlag, einem Labor oder einer Verwaltung verbracht hat, kann seine Schwerpunkte gezielter wählen und knüpft zudem Kontakte, die den Berufseinstieg erheblich erleichtern. Nicht selten ergibt sich aus einem gelungenen Praktikum sogar das Thema der Abschlussarbeit oder ein erstes Stellenangebot.\n\nDiesen Vorteilen stehen allerdings ernst zu nehmende Nachteile gegenüber. Zunächst verlängert ein mehrmonatiges Praktikum das Studium, was vor allem diejenigen belastet, die ihren Lebensunterhalt selbst finanzieren. Besonders schwer wiegt, dass viele Praktika nicht oder nur gering vergütet werden; eine Pflicht würde demnach ausgerechnet Studierende aus einkommensschwachen Familien benachteiligen. Nicht zu unterschätzen ist ferner, dass es in Fächern wie Philosophie oder Mathematik kaum genügend geeignete Plätze gibt. Wenngleich sich manche dieser Probleme durch gute Organisation lösen ließen, bliebe doch die Gefahr bestehen, dass Praktikanten als billige Arbeitskräfte eingesetzt werden.\n\nNach Abwägung aller Argumente bin ich der Überzeugung, dass ein Pflichtpraktikum sinnvoll ist, allerdings nur unter bestimmten Bedingungen. Es muss angemessen bezahlt, von der Hochschule betreut und auf die Studienzeit angerechnet werden. Wo diese Voraussetzungen fehlen, sollte es bei einer Empfehlung bleiben, denn eine Pflicht, die sich nur ein Teil der Studierenden leisten kann, verfehlt ihren Zweck.\n\nAbschließend lässt sich sagen, dass Praxiserfahrung ein Studium bereichert, sofern sie nicht zum Vorrecht derjenigen wird, die sie sich leisten können. Wünschenswert wäre daher, dass Hochschulen und Unternehmen gemeinsam verbindliche Standards für Praktika vereinbaren und deren Einhaltung auch überprüfen."
+    },
+    {
+     "id": "s5-fehler",
+     "type": "aufgaben",
+     "title": "Typische C1-Fehler finden und verbessern",
+     "minutes": 12,
+     "intro": "Diese Fehler kosten in der Prüfung am häufigsten Punkte bei der Korrektheit. Wenn über der Aufgabe ein Satz steht, enthält er einen Fehler: Schreib die richtige Form in die Lücke.",
+     "lead": "Finde den Fehler und ergänze die richtige Fassung.",
+     "items": [
+      {
+       "source": "Deshalb viele Studierende wohnen noch bei ihren Eltern.",
+       "text": "Deshalb {wohnen viele Studierende} noch bei ihren Eltern.",
+       "explanation": "Verbstellung: „Deshalb“ besetzt Position 1, das Verb muss auf Position 2 folgen, erst dann kommt das Subjekt."
+      },
+      {
+       "source": "Viele ziehen an den Stadtrand, weil die Mieten im Zentrum sind zu hoch.",
+       "text": "Viele ziehen an den Stadtrand, weil die Mieten im Zentrum {zu hoch sind}.",
+       "explanation": "Verbstellung im Nebensatz: Nach „weil“ steht das konjugierte Verb am Ende."
+      },
+      {
+       "source": "Wenn die Gebühren steigen, viele können sich das Studium nicht mehr leisten.",
+       "text": "Wenn die Gebühren steigen, {können sich viele|können viele sich} das Studium nicht mehr leisten.",
+       "explanation": "Steht der Nebensatz vorn, besetzt er Position 1 – der Hauptsatz beginnt dann mit dem Verb: „…, können sich viele …“."
+      },
+      {
+       "source": "Wegen dem hohen Aufwand verzichten viele Lehrende auf mündliche Prüfungen.",
+       "text": "Wegen {des hohen Aufwands|des hohen Aufwandes} verzichten viele Lehrende auf mündliche Prüfungen.",
+       "explanation": "Kasus: „wegen“ steht in der Schriftsprache mit dem Genitiv – ebenso „trotz“, „während“, „aufgrund“, „angesichts“."
+      },
+      {
+       "source": "Entgegen die Erwartungen der Hochschulleitung ist die Zahl der Bewerbungen gestiegen.",
+       "text": "Entgegen {den} Erwartungen der Hochschulleitung ist die Zahl der Bewerbungen gestiegen.",
+       "choices": [
+        "den",
+        "die",
+        "der"
+       ],
+       "explanation": "Kasus: „entgegen“ verlangt den Dativ, im Plural also „den Erwartungen“. Dativ verlangen auch „laut“, „zufolge“, „gemäß“ und „entsprechend“."
+      },
+      {
+       "source": "Die Reform hat großen Einfluss an die Lehre.",
+       "text": "Die Reform hat großen Einfluss {auf die} Lehre.",
+       "choices": [
+        "auf die",
+        "an der",
+        "über die"
+       ],
+       "explanation": "Nomen mit fester Präposition: „Einfluss auf“ + Akkusativ. Lerne solche Verbindungen immer mit Präposition und Kasus."
+      },
+      {
+       "question": "In welchem Satz stehen die Kommas richtig?",
+       "options": [
+        "Viele Studierende, die nebenbei arbeiten, brauchen länger für ihr Studium.",
+        "Viele Studierende, die nebenbei arbeiten brauchen länger für ihr Studium.",
+        "Viele Studierende die nebenbei arbeiten, brauchen länger für ihr Studium."
+       ],
+       "answer": 0,
+       "explanation": "Ein eingeschobener Nebensatz (hier ein Relativsatz) wird vorn und hinten durch Komma abgetrennt. Das zweite Komma wird besonders oft vergessen."
+      },
+      {
+       "question": "In welchem Satz steht das Komma richtig?",
+       "options": [
+        "Um die Lehre zu verbessern, stellt die Universität zusätzliche Tutoren ein.",
+        "Um die Lehre zu verbessern stellt, die Universität zusätzliche Tutoren ein.",
+        "Um die Lehre, zu verbessern stellt die Universität zusätzliche Tutoren ein."
+       ],
+       "answer": 0,
+       "explanation": "Eine Infinitivgruppe mit „um … zu“, „ohne … zu“, „statt … zu“ wird immer durch Komma abgetrennt. Das Komma steht dort, wo die Gruppe endet, also nach „verbessern“."
+      },
+      {
+       "text": "Ein Problem, {das} häufig übersehen wird, besteht darin, {dass} in vielen Städten Wohnheimplätze fehlen.",
+       "choices": [
+        "das",
+        "dass"
+       ],
+       "explanation": "„das“ ist Relativpronomen und lässt sich durch „welches“ ersetzen („ein Problem, welches …“). „dass“ ist Subjunktion und leitet einen Inhaltssatz ein („besteht darin, dass …“)."
+      },
+      {
+       "source": "Ich finde, die Idee ist echt super.",
+       "text": "Meines Erachtens ist dieser Vorschlag {überzeugend}.",
+       "choices": [
+        "überzeugend",
+        "echt super",
+        "voll in Ordnung"
+       ],
+       "explanation": "Register: „echt super“ und „voll in Ordnung“ sind Alltagssprache. In der Erörterung wertest du sachlich: überzeugend, sinnvoll, vorteilhaft, problematisch, fragwürdig."
+      }
+     ]
+    },
+    {
+     "id": "s5-korrektur",
+     "type": "info",
+     "title": "Die letzten zehn Minuten: Korrekturlesen mit System",
+     "minutes": 8,
+     "text": "Wer seinen Text einfach noch einmal durchliest, findet fast nichts: Man liest, was man gemeint hat, nicht, was dasteht. Lies deshalb mehrmals, jedes Mal mit nur einer Frage. Vier kurze Durchgänge finden mehr Fehler als ein langer.\n\nVerbessere sauber: Streich das falsche Wort mit einem Strich durch und schreib das richtige darüber. Schreib nichts neu ab – dafür fehlt die Zeit, und beim Abschreiben entstehen neue Fehler. Lass schon beim Schreiben einen breiten Rand, damit du Platz für Korrekturen hast.\n\nNimm dir jetzt deinen Text aus dem vorigen Schritt und geh die vier Durchgänge einmal durch. Zähle dabei, welche Fehlerart bei dir am häufigsten vorkommt: Das ist dein persönlicher Schwerpunkt für die Prüfung.",
+     "rules": [
+      {
+       "rule": "Durchgang 1 – Aufgabe (2 Minuten): Ist jeder Auftrag der Anweisung erfüllt? Ist deine Position eindeutig? Hat jeder Gedanke einen Absatz? Sind es mindestens 350 Wörter?",
+       "example": "Zähle die Wörter in drei Zeilen, bilde den Durchschnitt und rechne mit der Zeilenzahl hoch."
+      },
+      {
+       "rule": "Durchgang 2 – Verben (3 Minuten): Tippe in jedem Satz mit dem Stift auf das konjugierte Verb. Steht es richtig – Position 2 im Hauptsatz, am Ende im Nebensatz? Passt es zum Subjekt?",
+       "example": "„Die Zahl der Studierenden steigen“ → „steigt“ (Subjekt ist „die Zahl“)."
+      },
+      {
+       "rule": "Durchgang 3 – Endungen (3 Minuten): Prüfe nach jeder Präposition den Kasus und in jeder Nominalgruppe Artikel und Adjektivendung.",
+       "example": "„wegen dem Aufwand“ → „wegen des Aufwands“; „mit große Sorgfalt“ → „mit großer Sorgfalt“."
+      },
+      {
+       "rule": "Durchgang 4 – Zeichen und Schreibung (2 Minuten): Komma vor dass, weil, ob, obwohl und vor Relativpronomen; das oder dass; Nomen und Nominalisierungen großgeschrieben.",
+       "example": "„beim vergleichen“ → „beim Vergleichen“; „Ich denke das es …“ → „Ich denke, dass es …“."
+      }
+     ],
+     "tip": "Führe eine Liste deiner fünf häufigsten Fehler und lies sie am Prüfungsmorgen noch einmal. In der Korrekturzeit suchst du genau diese fünf zuerst.",
+     "items": [
+      {
+       "question": "Dir bleiben noch zehn Minuten, und dein Text hat einige durchgestrichene Wörter. Was tust du?",
+       "options": [
+        "Ich lese in mehreren Durchgängen Korrektur und verbessere sauber im Text.",
+        "Ich schreibe den ganzen Text noch einmal ordentlich ab.",
+        "Ich füge am Ende noch ein neues Argument an."
+       ],
+       "answer": 0,
+       "explanation": "Sauber durchgestrichene Wörter kosten keine Punkte. Abschreiben dauert zu lange und erzeugt neue Fehler; ein neues Argument nach dem Schluss zerstört den Aufbau."
+      },
+      {
+       "text": "Die Zahl der Teilzeitstudierenden {ist} in den letzten Jahren deutlich gestiegen.",
+       "choices": [
+        "ist",
+        "sind"
+       ],
+       "explanation": "Durchgang 2: Das Subjekt ist „die Zahl“ (Singular), nicht „der Teilzeitstudierenden“ – also „ist … gestiegen“."
+      },
+      {
+       "text": "Trotz {großer} Bedenken hat der Senat der neuen Prüfungsordnung zugestimmt.",
+       "choices": [
+        "großer",
+        "große",
+        "großen"
+       ],
+       "explanation": "Durchgang 3: „trotz“ + Genitiv; ohne Artikel trägt das Adjektiv im Genitiv Plural die Endung -er."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "st6",
+   "title": "Wie in der Prüfung",
+   "goal": "Ich kann unter Prüfungsbedingungen eines von zwei Themen wählen und dazu in 70 Minuten eine Erörterung von mindestens 350 Wörtern schreiben.",
+   "help": "keine",
+   "steps": [
+    {
+     "id": "s6-pruefung",
+     "type": "schreiben",
+     "title": "Prüfungssimulation: zwei Themen, 70 Minuten",
+     "minutes": 70,
+     "task": "Wählen Sie eines der beiden Themen und schreiben Sie dazu einen Text von mindestens 350 Wörtern.\n\nThema A: An vielen deutschen Hochschulen entscheidet vor allem die Abiturnote darüber, wer einen Studienplatz in besonders begehrten Fächern wie Medizin oder Pharmazie erhält. Kritiker halten dieses Verfahren für ungerecht und fordern, auch andere Auswahlkriterien zu berücksichtigen. Erörtern Sie Vor- und Nachteile der Zulassung nach Abiturnote und nehmen Sie begründet Stellung.\n\nThema B: Wissenschaftliche Ergebnisse werden häufig in Fachzeitschriften veröffentlicht, deren Abonnements für Bibliotheken und Privatpersonen sehr teuer sind. Deshalb wird gefordert, dass alle mit öffentlichen Mitteln finanzierten Forschungsergebnisse kostenlos und für alle im Internet zugänglich sein müssen. Wägen Sie die Argumente für und gegen diese Forderung ab und begründen Sie Ihre eigene Position.",
+     "scope": "Prüfung · mindestens 350 Wörter · 70 Minuten",
+     "words": 350,
+     "seconds": 4200,
+     "checklist": [
+      "Aufgabengerechtheit: Habe ich alle Aufträge der Anweisung erfüllt, eine eindeutige Position bezogen und mindestens 350 Wörter geschrieben?",
+      "Korrektheit: Stören meine Fehler das Verstehen nicht – stimmen Verbstellung, Kasus, Kommas und Rechtschreibung weitgehend?",
+      "Repertoire: Ist mein Wortschatz genau und abwechslungsreich, mein Stil sachlich, und nutze ich unterschiedliche Satzstrukturen?",
+      "Kommunikative Gestaltung: Hat mein Text Einleitung, Hauptteil und Schluss, klare Absätze und einen roten Faden durch Konnektoren?"
+     ],
+     "model": "Mustertext zu Thema A\n\nWer in Deutschland Medizin studieren möchte, braucht vor allem eines: ein hervorragendes Abiturzeugnis. Angesichts tausender Bewerberinnen und Bewerber, die Jahr für Jahr leer ausgehen, wird zunehmend darüber diskutiert, ob die Abiturnote ein geeignetes Auswahlkriterium ist. Im Folgenden werden zunächst die Vorzüge, anschließend die Schwächen dieses Verfahrens dargestellt, bevor ich meine eigene Position begründe.\n\nFür die Auswahl nach Noten spricht zunächst ihre Transparenz. Jede Bewerberin weiß im Voraus, welche Leistung erwartet wird, und die Entscheidung lässt sich jederzeit überprüfen. Verfahren, die auf Gesprächen beruhen, sind dagegen anfällig für persönliche Vorlieben der Prüfenden.\n\nEin weiteres Argument besteht darin, dass die Abiturnote den Studienerfolg vergleichsweise zuverlässig vorhersagt. Untersuchungen zufolge brechen Studierende mit sehr guten Schulnoten ihr Studium seltener ab. Dies ist kaum verwunderlich, denn die Note spiegelt nicht eine einzelne Prüfung wider, sondern Fleiß und Ausdauer über mehrere Jahre hinweg – Eigenschaften, die auch ein anspruchsvolles Studium verlangt.\n\nGegen dieses Verfahren lässt sich jedoch einwenden, dass Noten nur bedingt vergleichbar sind. Die Anforderungen unterscheiden sich von Bundesland zu Bundesland und sogar von Schule zu Schule, sodass dieselbe Leistung zu unterschiedlichen Ergebnissen führt. Besonders schwer wiegt, dass die Schulnote in hohem Maße von der Herkunft abhängt: Wer sich Nachhilfe leisten kann und zu Hause ein ruhiges Arbeitszimmer hat, ist klar im Vorteil. Hinzu kommt, dass ein Zeugnis nichts über Eigenschaften aussagt, die für manche Berufe unverzichtbar sind. Man denke nur an das Einfühlungsvermögen, das eine gute Ärztin braucht. Zwar ließe sich entgegnen, solche Fähigkeiten könne man im Studium erwerben, aber ob jemand dazu bereit ist, verrät keine Mathematiknote.\n\nWägt man beide Seiten gegeneinander ab, so sollte die Abiturnote meines Erachtens ein wichtiges, jedoch nicht das einzige Kriterium bleiben. Ich halte eine Kombination für sinnvoll, bei der neben der Note ein fachbezogener Eignungstest und praktische Erfahrungen, etwa eine Ausbildung in der Pflege, berücksichtigt werden. Auf diese Weise bliebe das Verfahren überprüfbar und würde zugleich Bewerbern eine Chance eröffnen, deren Stärken sich im Zeugnis nicht abbilden.\n\nZusammenfassend lässt sich festhalten, dass die Abiturnote zwar transparent und aussagekräftig, als alleiniger Maßstab aber zu eng ist. Es bleibt zu hoffen, dass die Hochschulen ihre Auswahl künftig breiter anlegen, denn von einer gerechten Zulassung profitieren letztlich nicht nur die Studierenden, sondern auch die Gesellschaft, die auf gute Fachkräfte angewiesen ist."
+    },
+    {
+     "id": "s6-auswertung",
+     "type": "info",
+     "title": "Auswerten und weitermachen",
+     "minutes": 10,
+     "text": "Leg den Text eine Stunde weg, bevor du ihn bewertest – mit Abstand siehst du mehr. Dann geh so vor: Zähle die Wörter. Markiere mit drei Farben Einleitung, Hauptteil und Schluss. Unterstreiche jedes Redemittel und jeden Konnektor. Zähle die Fehler, die du selbst findest, getrennt nach Verbstellung, Kasus, Zeichensetzung und Rechtschreibung. Vergleiche erst danach mit dem Mustertext (er behandelt Thema A): Nicht der Inhalt muss übereinstimmen, sondern der Bauplan.\n\nGib dir für jedes der vier Kriterien eine Stufe von A bis D. Bestanden ist die Prüfung, wenn du in der schriftlichen und in der mündlichen Prüfung jeweils 60 Prozent der Punkte erreichst; der Schriftliche Ausdruck trägt dazu bis zu 48 Punkte bei. Als Faustregel für diesen Kurs: Wenn du dir bei keinem Kriterium ein D und höchstens einmal ein C geben musst, bist du auf einem guten Weg. Noch besser: Bitte eine Lehrkraft oder eine Person mit Deutsch als Muttersprache, deinen Text nach denselben vier Fragen zu beurteilen.\n\nDu bist mit diesem Kurs fertig – aber Schreiben bleibt Übungssache. Geh jetzt zu den Modelltests auf der Seite „Prüfung“: Jeder der zehn Tests enthält zwei neue Themen für den Schriftlichen Ausdruck. Schreib jede Woche einen Text unter Prüfungsbedingungen und wechsle dabei zwischen Themen, die dir liegen, und solchen, die dir schwerfallen.",
+     "rules": [
+      {
+       "rule": "Zu kurz oder ein Auftrag vergessen? Wiederhole Stufe 1 (Planung) und plane fünf Themen nur auf dem Papier – je zehn Minuten, ohne den Text zu schreiben.",
+       "example": "Übung: Nimm ein Thema aus einem Modelltest, unterstreiche die Aufträge, sammle Pro und Contra, schreib sechs Zeilen Gliederung. Stopp."
+      },
+      {
+       "rule": "Wenige Redemittel, einfache Sätze, Alltagssprache? Wiederhole Stufe 2 und lerne aus jeder Gruppe zwei Wendungen auswendig, die du immer verwendest.",
+       "example": "Dein fester Vorrat könnte sein: „Für … spricht zunächst, dass …“, „Besonders schwer wiegt, dass …“, „Es trifft zwar zu, dass …, doch …“, „Wägt man … ab, so …“."
+      },
+      {
+       "rule": "Die Argumente bleiben Behauptungen, die Gegenseite fehlt? Wiederhole Stufe 3 und schreib zu drei neuen Themen jeweils nur einen Argumentabsatz und einen Absatz mit Einräumung.",
+       "example": "Prüfe jeden Absatz mit vier Fingern: Behauptung – Begründung – Beispiel – Rückbezug."
+      },
+      {
+       "rule": "Viele Fehler oder keine Zeit zum Korrigieren? Wiederhole in Stufe 5 die Fehlerübung und die vier Korrekturdurchgänge – und kürze beim nächsten Text die Schreibzeit bewusst auf 50 Minuten.",
+       "example": "Lieber 370 Wörter, die du geprüft hast, als 500, die du nicht mehr lesen konntest."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

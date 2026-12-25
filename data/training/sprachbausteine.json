@@ -1,0 +1,2150 @@
+{
+ "id": "sprachbausteine",
+ "title": "Sprachbausteine",
+ "part": "Sprachbausteine",
+ "color": "lavender",
+ "description": "Von der einzelnen Lücke zum ganzen Prüfungstext: Du lernst, was jede Lücke prüft, übst die typischen Lückenarten einzeln und löst am Ende 22 Lücken in 15 Minuten.",
+ "exam": "Ein Sachtext von 320 bis 350 Wörtern mit 22 Lücken, zu jeder Lücke vier Möglichkeiten. Geprüft werden Grammatik (12 bis 16 Lücken), Wortschatz (4 bis 8) und Rechtschreibung (1 bis 4). Jede richtige Lösung zählt einen Punkt, zusammen 22 Punkte; für Fehler gibt es keinen Abzug. Die Sprachbausteine teilen sich 90 Minuten mit dem Leseverstehen – plane etwa 15 Minuten ein.",
+ "stages": [
+  {
+   "id": "st1",
+   "title": "Die Aufgabe verstehen",
+   "goal": "Ich kann erklären, was die Sprachbausteine verlangen, und erkenne bei jeder Lücke, was sie prüft.",
+   "help": "viel",
+   "steps": [
+    {
+     "id": "sb-1-1",
+     "type": "info",
+     "title": "Was auf dich zukommt",
+     "minutes": 5,
+     "text": "Die Sprachbausteine sind der vierte Teil der schriftlichen Prüfung und gehören zeitlich zum Leseverstehen: Für die drei Leseteile und die Sprachbausteine hast du zusammen 90 Minuten. Du bekommst einen Sachtext von 320 bis 350 Wörtern mit 22 Lücken. Zu jeder Lücke gibt es vier Möglichkeiten, von denen genau eine passt.\n\nJede richtige Lösung bringt einen Punkt, zusammen also 22 Punkte. Für falsche Antworten wird nichts abgezogen. Das heißt: Eine Lücke leer zu lassen ist immer die schlechteste Entscheidung.\n\nGeprüft wird nicht, ob du den Text inhaltlich verstehst, sondern ob du die Sprache sicher beherrschst. Etwa 12 bis 16 Lücken prüfen Grammatik, 4 bis 8 den Wortschatz und 1 bis 4 die Rechtschreibung. Wer das weiß, kann gezielt üben, und genau das tust du in diesem Training.\n\nPlane für die Sprachbausteine etwa 15 Minuten ein. Das sind rund 40 Sekunden pro Lücke. Die Zeit, die du hier sparst, brauchst du für den langen Text im Leseverstehen, Teil 3.",
+     "rules": [
+      {
+       "rule": "Grammatik (12 bis 16 Lücken): Konnektoren und Wortstellung, Präpositionen und Kasus, Relativpronomen, Konjunktiv, Passiv, Partizipien, Endungen.",
+       "example": "___ die Kosten hoch sind, wird das Projekt fortgesetzt. – Obwohl / Trotzdem / Dennoch / Trotz"
+      },
+      {
+       "rule": "Wortschatz (4 bis 8 Lücken): feste Verbindungen aus Nomen und Verb, Wörter mit fester Präposition, bedeutungsähnliche Wörter.",
+       "example": "eine Entscheidung ___ – treffen / machen / nehmen / ziehen"
+      },
+      {
+       "rule": "Rechtschreibung (1 bis 4 Lücken): Groß- und Kleinschreibung, das oder dass, wider oder wieder, seit oder seid.",
+       "example": "beim ___ der Daten – Auswerten / auswerten / Auswehrten / auswerden"
+      },
+      {
+       "rule": "Kein Punktabzug für Fehler: Kreuze immer etwas an.",
+       "example": "Bei vier Möglichkeiten triffst du selbst beim Raten in einem von vier Fällen. Kannst du zwei ausschließen, steht es schon eins zu eins."
+      }
+     ]
+    },
+    {
+     "id": "sb-1-2",
+     "type": "aufgaben",
+     "title": "Was prüft die Lücke?",
+     "minutes": 6,
+     "lead": "Sieh dir zuerst die vier Möglichkeiten an: Sie verraten dir, worum es geht. Entscheide bei jeder Lücke, was geprüft wird.",
+     "intro": "Sind die vier Möglichkeiten verschiedene Wortarten oder Formen (obwohl – trotzdem – trotz), geht es um Grammatik. Sind es vier Wörter derselben Art mit ähnlicher Bedeutung (treffen – machen – nehmen), geht es um Wortschatz. Unterscheiden sie sich nur in der Schreibung, geht es um Rechtschreibung.",
+     "items": [
+      {
+       "question": "„… die Stichprobe klein war, gelten die Ergebnisse als zuverlässig.“ – Obwohl / Trotzdem / Dennoch / Trotz",
+       "options": [
+        "Grammatik",
+        "Wortschatz",
+        "Rechtschreibung"
+       ],
+       "answer": 0,
+       "explanation": "Alle vier Wörter drücken einen Gegensatz aus, aber sie gehören zu verschiedenen Wortarten: Subjunktion, Adverb, Präposition. Entscheidend ist der Satzbau – das Verb „war“ steht am Ende."
+      },
+      {
+       "question": "„Die Kommission hat noch keine Entscheidung …“ – getroffen / gemacht / genommen / gezogen",
+       "options": [
+        "Grammatik",
+        "Wortschatz",
+        "Rechtschreibung"
+       ],
+       "answer": 1,
+       "explanation": "Viermal ein Partizip II, grammatisch passen alle. Es geht um die feste Verbindung „eine Entscheidung treffen“."
+      },
+      {
+       "question": "„Beim … der Arbeit hilft ein Zeitplan.“ – Schreiben / schreiben / Schreibens / schreibend",
+       "options": [
+        "Grammatik",
+        "Wortschatz",
+        "Rechtschreibung"
+       ],
+       "answer": 2,
+       "explanation": "Nach „beim“ (bei dem) steht ein nominalisiertes Verb, und das schreibt man groß: beim Schreiben. Der Kern der Aufgabe ist die Groß- und Kleinschreibung."
+      },
+      {
+       "question": "„Die Autorin, … Buch gerade erschienen ist, lehrt in Graz.“ – deren / dessen / denen / die",
+       "options": [
+        "Grammatik",
+        "Wortschatz",
+        "Rechtschreibung"
+       ],
+       "answer": 0,
+       "explanation": "Vier Formen des Relativpronomens: Es geht um Genus, Numerus und Kasus, also um Grammatik."
+      },
+      {
+       "question": "„Der Zusammenhang ist nur … eindeutig; tatsächlich beruht er auf Zufall.“ – scheinbar / anscheinend / offenbar / vermutlich",
+       "options": [
+        "Grammatik",
+        "Wortschatz",
+        "Rechtschreibung"
+       ],
+       "answer": 1,
+       "explanation": "Vier Adverbien, die grammatisch alle passen. Es kommt auf die genaue Bedeutung an: „scheinbar“ heißt, dass etwas nur so aussieht."
+      },
+      {
+       "question": "„Das Ergebnis steht im … zu früheren Studien.“ – Widerspruch / Wiederspruch / widerspruch / Wiedersprechen",
+       "options": [
+        "Grammatik",
+        "Wortschatz",
+        "Rechtschreibung"
+       ],
+       "answer": 2,
+       "explanation": "Die Möglichkeiten unterscheiden sich vor allem in der Schreibung: „wider“ (gegen) ohne e, und als Nomen groß."
+      },
+      {
+       "question": "„Die im Vorjahr … Daten werden jetzt ausgewertet.“ – erhobenen / erhebenden / erhobene / erhoben",
+       "options": [
+        "Grammatik",
+        "Wortschatz",
+        "Rechtschreibung"
+       ],
+       "answer": 0,
+       "explanation": "Viermal dasselbe Verb, aber verschiedene Partizipien und Endungen: Das ist Grammatik."
+      }
+     ]
+    },
+    {
+     "id": "sb-1-3",
+     "type": "info",
+     "title": "In vier Schritten zur Lösung",
+     "minutes": 7,
+     "text": "Gute Kandidatinnen und Kandidaten raten nicht nach Gefühl, sondern gehen jede Lücke gleich an. Sieh dir das Vorgehen an einem Beispiel an:\n\n„Die Zahl der Bewerbungen ist stark gestiegen, ___ die Hochschule zusätzliche Studienplätze einrichten musste.“ – a) deshalb, b) sodass, c) weil, d) wegen\n\nSchritt 1, den ganzen Satz lesen: Nach der Lücke kommt ein Teilsatz, dessen Verb „musste“ ganz am Ende steht. Also ist es ein Nebensatz.\n\nSchritt 2, bestimmen, was geprüft wird: Vier verschiedene Wortarten – es geht um Grammatik, genauer um Konnektoren.\n\nSchritt 3, ausschließen: „deshalb“ ist ein Adverb, danach stünde das Verb an zweiter Stelle (deshalb musste die Hochschule …). „wegen“ ist eine Präposition und verlangt ein Nomen im Genitiv. Beide fallen weg.\n\nSchritt 4, die Bedeutung prüfen und den Satz im Kopf laut lesen: Bleiben „sodass“ und „weil“. Mehr Bewerbungen sind der Grund, mehr Studienplätze die Folge. „weil“ würde das Verhältnis umdrehen. Richtig ist b) sodass.\n\nSo gehst du in der Prüfung jedes Mal vor. Mit etwas Übung dauert das nur Sekunden.",
+     "rules": [
+      {
+       "rule": "Lies immer bis zum Punkt, nie nur bis zur Lücke.",
+       "example": "Oft entscheidet erst das Satzende: Steht das Verb am Schluss, brauchst du eine Subjunktion."
+      },
+      {
+       "rule": "Schließe zuerst aus, was grammatisch unmöglich ist, und vergleiche dann die Bedeutung der übrigen Möglichkeiten.",
+       "example": "deshalb und wegen sind wegen des Satzbaus unmöglich; zwischen sodass und weil entscheidet die Logik."
+      },
+      {
+       "rule": "Setze die Lösung ein und sprich den Satz innerlich. Klingt er vollständig und sinnvoll?",
+       "example": "… ist stark gestiegen, sodass die Hochschule zusätzliche Studienplätze einrichten musste."
+      },
+      {
+       "rule": "Unsicher? Markiere die Lücke, kreuze trotzdem etwas an und komm am Ende zurück.",
+       "example": "Mehr als eine Minute pro Lücke lohnt sich nicht: Jede bringt nur einen Punkt."
+      }
+     ],
+     "items": [
+      {
+       "question": "„Die Bibliothek bleibt am Montag geschlossen, ___ die Lüftung repariert wird.“ – a) deshalb, b) weil, c) wegen, d) sodass. Woran erkennst du zuerst, dass a) und c) nicht passen?",
+       "options": [
+        "Am Verb „wird“ am Satzende: Es muss ein Nebensatz sein.",
+        "An der Bedeutung von „geschlossen“.",
+        "Am Komma vor der Lücke."
+       ],
+       "answer": 0,
+       "explanation": "Das Verb „wird“ steht am Ende, also leitet die Lücke einen Nebensatz ein. Ein Adverb (deshalb) oder eine Präposition (wegen) kann das nicht."
+      },
+      {
+       "question": "Welche Lösung ist richtig: „Die Bibliothek bleibt am Montag geschlossen, ___ die Lüftung repariert wird.“",
+       "options": [
+        "sodass",
+        "weil",
+        "deshalb"
+       ],
+       "answer": 1,
+       "explanation": "Die Reparatur ist der Grund für die Schließung, nicht ihre Folge: weil."
+      }
+     ]
+    },
+    {
+     "id": "sb-1-4",
+     "type": "teil",
+     "kind": "sb",
+     "title": "Erster Versuch: sechs Lücken",
+     "minutes": 8,
+     "intro": "Ein kurzer Text mit sechs Lücken. Nimm dir Zeit und geh bei jeder Lücke die vier Schritte durch. Wenn du nicht weiterkommst, sieh dir die Hinweise an.",
+     "hints": [
+      "Lücke 1: Das Verb „gedacht war“ steht am Ende. Welches der vier Wörter leitet einen Nebensatz ein?",
+      "Lücke 2: Welche Präposition gehört fest zum Nomen „Nachfrage“?",
+      "Lücke 3: Nach „darauf hinweisen“ folgt ein Nebensatz mit einer Aussage. Achte auf die Schreibung.",
+      "Lücke 4: Nach der Lücke steht ein Genitiv (der hohen Ausgaben), und im Satz steht „dennoch“.",
+      "Lücke 5: Das Bezugswort ist „eine Befragung“ – feminin. Gesucht ist die Form für „die Ergebnisse der Befragung“.",
+      "Lücke 6: Vor der Lücke stehen Artikel und Adjektiv: das lange …"
+     ],
+     "data": {
+      "title": "Lernen um Mitternacht",
+      "text": "Seit dem Wintersemester ist die Zentralbibliothek der Universität Lindberg rund um die Uhr geöffnet. Wer nachts um zwei noch an seiner Hausarbeit sitzt, findet dort Licht, Ruhe und einen freien Tisch. {1} die Maßnahme zunächst nur als Versuch gedacht war, hat sie sich rasch bewährt. Vor allem in den Prüfungswochen ist die Nachfrage {2} Arbeitsplätzen enorm gestiegen. Die Bibliotheksleitung weist allerdings darauf hin, {3} der Nachtbetrieb mit erheblichen Kosten verbunden ist. {4} der hohen Ausgaben für Sicherheitspersonal und Heizung soll das Angebot dennoch fortgeführt werden. Eine Befragung, {5} Ergebnisse im Frühjahr veröffentlicht wurden, zeigt nämlich, dass gerade berufstätige Studierende auf die späten Stunden angewiesen sind. Ob sich das lange {6} in der Bibliothek auch in besseren Noten niederschlägt, ist bislang allerdings nicht untersucht worden.",
+      "gaps": [
+       {
+        "options": [
+         "Trotzdem",
+         "Obwohl",
+         "Dennoch",
+         "Trotz"
+        ],
+        "answer": 1,
+        "explanation": "Grammatik: Das Verb „gedacht war“ steht am Ende, also braucht man eine Subjunktion. „Trotzdem“ und „Dennoch“ sind Adverbien (Verb an zweiter Stelle), „Trotz“ ist eine Präposition."
+       },
+       {
+        "options": [
+         "für",
+         "an",
+         "nach",
+         "auf"
+        ],
+        "answer": 2,
+        "explanation": "Wortschatz: Das Nomen „Nachfrage“ verlangt die Präposition „nach“ (die Nachfrage nach Arbeitsplätzen)."
+       },
+       {
+        "options": [
+         "das",
+         "was",
+         "ob",
+         "dass"
+        ],
+        "answer": 3,
+        "explanation": "Rechtschreibung und Grammatik: Nach „darauf hinweisen“ folgt ein Nebensatz mit der Subjunktion „dass“. „das“ wäre Artikel oder Pronomen, „ob“ würde eine offene Frage einleiten."
+       },
+       {
+        "options": [
+         "Trotz",
+         "Obwohl",
+         "Wegen",
+         "Statt"
+        ],
+        "answer": 0,
+        "explanation": "Grammatik: Es folgt ein Nomen im Genitiv, also eine Präposition. Das „dennoch“ im Satz zeigt den Gegensatz: Trotz der Ausgaben wird das Angebot fortgeführt. „Wegen“ und „Statt“ ergeben keinen Sinn, „Obwohl“ braucht einen Nebensatz."
+       },
+       {
+        "options": [
+         "dessen",
+         "denen",
+         "deren",
+         "die"
+        ],
+        "answer": 2,
+        "explanation": "Grammatik: Das Relativpronomen im Genitiv richtet sich nach dem Bezugswort „eine Befragung“ (feminin): deren Ergebnisse."
+       },
+       {
+        "options": [
+         "lernen",
+         "Lernen",
+         "lernend",
+         "gelernt"
+        ],
+        "answer": 1,
+        "explanation": "Rechtschreibung: Nach Artikel und Adjektiv (das lange …) steht ein nominalisiertes Verb, und das schreibt man groß: das lange Lernen."
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "st2",
+   "title": "Bausteine I: Grammatik",
+   "goal": "Ich kann die häufigsten Grammatiklücken sicher lösen: Konnektoren, Präpositionen, Relativpronomen, Konjunktiv und Passiv, Partizipien und Endungen.",
+   "help": "viel",
+   "steps": [
+    {
+     "id": "sb-2-1",
+     "type": "info",
+     "title": "Konnektoren und ihre Wortstellung",
+     "minutes": 10,
+     "text": "Keine Lücke kommt so häufig vor wie die Konnektorenlücke. Fast immer stehen unter den vier Möglichkeiten Wörter mit ähnlicher Bedeutung, aber verschiedener Wortart. Deshalb fragst du zuerst: Wo steht das Verb?\n\nSteht das konjugierte Verb am Ende des Teilsatzes, brauchst du eine Subjunktion. Steht es direkt nach der Lücke, brauchst du ein Adverb. Folgt gar kein Verb, sondern nur ein Nomen, brauchst du eine Präposition. Erst danach prüfst du die Bedeutung.",
+     "rules": [
+      {
+       "rule": "Subjunktionen schicken das Verb ans Ende: obwohl, wenngleich, während, sofern, zumal, indem.",
+       "example": "Obwohl die Methode aufwendig ist, wird sie häufig eingesetzt."
+      },
+      {
+       "rule": "Adverbien stehen auf Position 1 oder im Mittelfeld, das Verb bleibt an zweiter Stelle: trotzdem, dennoch, dagegen, allerdings.",
+       "example": "Die Methode ist aufwendig. Trotzdem wird sie häufig eingesetzt. / Sie wird dennoch häufig eingesetzt."
+      },
+      {
+       "rule": "obwohl und wenngleich räumen etwas ein; wenngleich ist die gehobene Variante.",
+       "example": "Wenngleich die Ergebnisse vorläufig sind, erlauben sie erste Schlüsse."
+      },
+      {
+       "rule": "während stellt zwei Dinge gegenüber (Nebensatz); dagegen und hingegen tun dasselbe im Hauptsatz.",
+       "example": "Während die Mieten steigen, bleibt die Förderung gleich. / Die Mieten steigen; die Förderung dagegen bleibt gleich."
+      },
+      {
+       "rule": "sofern nennt eine Bedingung (= falls).",
+       "example": "Die Arbeit wird angenommen, sofern sie fristgerecht eingereicht wird."
+      },
+      {
+       "rule": "zumal nennt einen zusätzlichen, besonders gewichtigen Grund (= vor allem weil).",
+       "example": "Das Ergebnis überrascht, zumal frühere Studien das Gegenteil nahelegten."
+      },
+      {
+       "rule": "indem nennt das Mittel oder die Art und Weise (= dadurch, dass).",
+       "example": "Man spart Zeit, indem man zuerst die Möglichkeiten vergleicht."
+      }
+     ],
+     "items": [
+      {
+       "text": "{Obwohl} die Studie methodisch umstritten ist, wird sie häufig zitiert.",
+       "choices": [
+        "Trotzdem",
+        "Obwohl",
+        "Dennoch",
+        "Trotz"
+       ],
+       "explanation": "Das Verb „ist“ steht am Ende des Teilsatzes: Subjunktion. Nur „obwohl“ leitet einen Nebensatz ein."
+      },
+      {
+       "text": "Die Stichprobe war klein; {dennoch} gelten die Ergebnisse als aussagekräftig.",
+       "choices": [
+        "obwohl",
+        "wenngleich",
+        "dennoch",
+        "zumal"
+       ],
+       "explanation": "Das Verb „gelten“ steht direkt nach der Lücke, also an zweiter Stelle: Hier passt nur das Adverb „dennoch“."
+      },
+      {
+       "text": "Die Bewerbung wird berücksichtigt, {sofern} alle Unterlagen fristgerecht eingehen.",
+       "choices": [
+        "indem",
+        "dennoch",
+        "sofern",
+        "dagegen"
+       ],
+       "explanation": "Verb am Ende, und der Nebensatz nennt eine Bedingung: sofern (= falls). „indem“ würde ein Mittel nennen."
+      },
+      {
+       "text": "Sie verbesserte ihr Hörverstehen, {indem} sie täglich Vorlesungen im Netz verfolgte.",
+       "choices": [
+        "sofern",
+        "indem",
+        "obwohl",
+        "trotzdem"
+       ],
+       "explanation": "Der Nebensatz sagt, auf welche Weise sie ihr Hörverstehen verbesserte: indem (= dadurch, dass)."
+      },
+      {
+       "text": "Eine weitere Verlängerung ist kaum möglich, {zumal} die Frist bereits zweimal verschoben wurde.",
+       "choices": [
+        "sofern",
+        "indem",
+        "dennoch",
+        "zumal"
+       ],
+       "explanation": "Der Nebensatz liefert einen zusätzlichen, gewichtigen Grund: zumal. „dennoch“ ist ein Adverb und passt nicht zum Verb am Ende."
+      },
+      {
+       "text": "In den Naturwissenschaften steigen die Bewerberzahlen; in den Geisteswissenschaften {dagegen} gehen sie zurück.",
+       "choices": [
+        "während",
+        "dagegen",
+        "obwohl",
+        "sofern"
+       ],
+       "explanation": "Es ist ein Hauptsatz (Verb „gehen“ an zweiter Stelle), der einen Gegensatz ausdrückt: dagegen. „während“ würde das Verb ans Ende schicken."
+      },
+      {
+       "text": "{Wenngleich} das Verfahren teuer ist, hat es sich in der Praxis durchgesetzt.",
+       "choices": [
+        "Dennoch",
+        "Trotzdem",
+        "Wenngleich",
+        "Allerdings"
+       ],
+       "explanation": "Verb „ist“ am Ende: Subjunktion. „Wenngleich“ bedeutet dasselbe wie „obwohl“; die drei anderen sind Adverbien."
+      }
+     ]
+    },
+    {
+     "id": "sb-2-2",
+     "type": "info",
+     "title": "Präpositionen mit Genitiv",
+     "minutes": 9,
+     "text": "In wissenschaftlichen Texten stehen viele Präpositionen, die im Alltag selten sind. Fast alle verlangen den Genitiv. In der Prüfung musst du zweierlei erkennen: welche Präposition zur Bedeutung passt und welcher Kasus auf sie folgt.\n\nEin guter Test: Ersetze die Präposition durch eine einfache Umschreibung. Wenn der Satz dann noch sinnvoll ist, hast du die richtige gefunden.",
+     "rules": [
+      {
+       "rule": "aufgrund + Genitiv: Grund (= wegen)",
+       "example": "Aufgrund der hohen Nachfrage wurde ein zweiter Kurs eingerichtet."
+      },
+      {
+       "rule": "infolge + Genitiv: Folge eines Ereignisses (= als Folge von)",
+       "example": "Infolge des Stromausfalls gingen Messdaten verloren."
+      },
+      {
+       "rule": "anhand + Genitiv: Grundlage, an der man etwas zeigt oder prüft (= mit Hilfe von)",
+       "example": "Anhand eines Beispiels erläutert die Autorin ihre These."
+      },
+      {
+       "rule": "mittels + Genitiv: Werkzeug oder Verfahren (= mit, durch)",
+       "example": "Die Daten wurden mittels eines Fragebogens erhoben."
+      },
+      {
+       "rule": "hinsichtlich + Genitiv: Bezug (= was … betrifft)",
+       "example": "Hinsichtlich der Kosten gibt es noch keine Einigung."
+      },
+      {
+       "rule": "zugunsten + Genitiv: Vorteil für jemanden",
+       "example": "Das Gericht entschied zugunsten der Studentin."
+      },
+      {
+       "rule": "ungeachtet + Genitiv: Gegensatz (= trotz)",
+       "example": "Ungeachtet der Kritik hält das Institut an dem Verfahren fest."
+      },
+      {
+       "rule": "Im Genitiv ohne Artikel endet das Adjektiv im Plural und im Femininum auf -er, im Maskulinum und Neutrum auf -en.",
+       "example": "trotz hoher Kosten, aufgrund großer Nachfrage, infolge schlechten Wetters"
+      }
+     ],
+     "items": [
+      {
+       "text": "{Aufgrund} eines technischen Defekts musste der Versuch abgebrochen werden.",
+       "choices": [
+        "Anhand",
+        "Zugunsten",
+        "Aufgrund",
+        "Hinsichtlich"
+       ],
+       "explanation": "Der Defekt ist der Grund für den Abbruch: aufgrund (= wegen)."
+      },
+      {
+       "text": "Die Hypothese wurde {anhand} zweier Fallbeispiele überprüft.",
+       "choices": [
+        "anhand",
+        "infolge",
+        "ungeachtet",
+        "zugunsten"
+       ],
+       "explanation": "Die Fallbeispiele sind die Grundlage der Prüfung: anhand (= mit Hilfe von)."
+      },
+      {
+       "text": "{Ungeachtet} aller Warnungen wurde das Projekt fortgesetzt.",
+       "choices": [
+        "Aufgrund",
+        "Mittels",
+        "Anhand",
+        "Ungeachtet"
+       ],
+       "explanation": "Warnungen und Fortsetzung stehen im Gegensatz: ungeachtet (= trotz). Mit „aufgrund“ wäre der Satz unlogisch."
+      },
+      {
+       "text": "Die Kommission entschied {zugunsten} der Antragstellerin.",
+       "choices": [
+        "infolge",
+        "zugunsten",
+        "mittels",
+        "anhand"
+       ],
+       "explanation": "Die Entscheidung ist ein Vorteil für die Antragstellerin: zugunsten."
+      },
+      {
+       "text": "{Infolge} des Streiks fielen zahlreiche Lehrveranstaltungen aus.",
+       "choices": [
+        "Zugunsten",
+        "Ungeachtet",
+        "Infolge",
+        "Hinsichtlich"
+       ],
+       "explanation": "Der Ausfall ist die Folge des Streiks: infolge. „Ungeachtet“ würde einen Gegensatz behaupten."
+      },
+      {
+       "text": "Die Proben wurden {mittels} eines neuen Verfahrens untersucht.",
+       "choices": [
+        "mittels",
+        "infolge",
+        "zugunsten",
+        "ungeachtet"
+       ],
+       "explanation": "Das Verfahren ist das Werkzeug der Untersuchung: mittels (= mit, durch)."
+      },
+      {
+       "text": "{Hinsichtlich} der Finanzierung bestehen noch offene Fragen.",
+       "choices": [
+        "Mittels",
+        "Infolge",
+        "Zugunsten",
+        "Hinsichtlich"
+       ],
+       "explanation": "Die Fragen beziehen sich auf die Finanzierung: hinsichtlich (= was die Finanzierung betrifft)."
+      },
+      {
+       "text": "Trotz {des hohen Aufwands} lohnt sich die Methode.",
+       "choices": [
+        "dem hohen Aufwands",
+        "des hohen Aufwands",
+        "den hohen Aufwand",
+        "der hohe Aufwand"
+       ],
+       "explanation": "„trotz“ verlangt in der Schriftsprache den Genitiv: des hohen Aufwands (Artikel des, Adjektiv auf -en, Nomen auf -s)."
+      }
+     ]
+    },
+    {
+     "id": "sb-2-3",
+     "type": "info",
+     "title": "Relativpronomen: dessen, deren, was, worüber",
+     "minutes": 8,
+     "text": "Bei Relativpronomen stellst du drei Fragen. Erstens: Worauf bezieht sich das Pronomen, und welches Genus und welchen Numerus hat dieses Wort? Zweitens: Welche Rolle spielt das Pronomen im Relativsatz, also welcher Kasus ist nötig? Drittens: Steht eine Präposition davor?\n\nDie häufigste Falle ist der Genitiv. dessen und deren richten sich nach dem Bezugswort vor dem Komma, nicht nach dem Nomen, das dahinter steht.",
+     "rules": [
+      {
+       "rule": "dessen: Bezugswort maskulin oder neutral im Singular",
+       "example": "der Forscher, dessen Studie … / das Institut, dessen Leiterin …"
+      },
+      {
+       "rule": "deren: Bezugswort feminin oder im Plural",
+       "example": "die Autorin, deren Buch … / die Studierenden, deren Anträge …"
+      },
+      {
+       "rule": "Dativ Plural: denen",
+       "example": "die Kollegen, mit denen sie zusammenarbeitet"
+      },
+      {
+       "rule": "Die Präposition des Verbs steht vor dem Relativpronomen.",
+       "example": "sich stützen auf → die Methode, auf die sich die Autorin stützt"
+      },
+      {
+       "rule": "was nach alles, nichts, etwas, vieles, nach das + Superlativ und wenn sich der Relativsatz auf den ganzen Satz bezieht",
+       "example": "alles, was wir wissen / das Beste, was passieren konnte / Er kam zu spät, was alle ärgerte."
+      },
+      {
+       "rule": "wo(r) + Präposition, wenn sich der Relativsatz auf den ganzen Satz bezieht und das Verb eine Präposition verlangt",
+       "example": "Die Frist wurde verlängert, worüber sich alle freuten. (sich freuen über)"
+      }
+     ],
+     "items": [
+      {
+       "text": "Der Autor, {dessen} Thesen heftig diskutiert werden, lehrt in Graz.",
+       "choices": [
+        "deren",
+        "dem",
+        "dessen",
+        "den"
+       ],
+       "explanation": "Bezugswort „der Autor“ (maskulin Singular), Genitiv: dessen. Dass „Thesen“ im Plural steht, spielt keine Rolle."
+      },
+      {
+       "text": "Die Studierenden, {deren} Anträge bewilligt wurden, erhalten in dieser Woche Bescheid.",
+       "choices": [
+        "deren",
+        "dessen",
+        "denen",
+        "die"
+       ],
+       "explanation": "Bezugswort „die Studierenden“ (Plural), Genitiv: deren Anträge."
+      },
+      {
+       "text": "Das ist alles, {was} wir bisher darüber wissen.",
+       "choices": [
+        "das",
+        "dass",
+        "welches",
+        "was"
+       ],
+       "explanation": "Nach „alles“ steht das Relativpronomen „was“."
+      },
+      {
+       "text": "Die Förderung wurde gestrichen, {worüber} sich viele Beteiligte empörten.",
+       "choices": [
+        "darüber",
+        "worüber",
+        "was",
+        "über die"
+       ],
+       "explanation": "Der Relativsatz bezieht sich auf den ganzen Satz, und „sich empören“ verlangt „über“: worüber. Nach „darüber“ stünde das Verb an zweiter Stelle."
+      },
+      {
+       "text": "Die Kolleginnen, mit {denen} sie das Labor teilt, kommen aus Lyon.",
+       "choices": [
+        "deren",
+        "die",
+        "denen",
+        "welche"
+       ],
+       "explanation": "„mit“ verlangt den Dativ, das Bezugswort steht im Plural: mit denen."
+      },
+      {
+       "text": "Das Beste, {was} die Tagung zu bieten hatte, war der Abschlussvortrag.",
+       "choices": [
+        "was",
+        "dass",
+        "wer",
+        "welche"
+       ],
+       "explanation": "Nach einem nominalisierten Superlativ (das Beste) steht „was“."
+      },
+      {
+       "text": "Die Methode, auf {die} sich die Autorin stützt, ist umstritten.",
+       "choices": [
+        "der",
+        "deren",
+        "das",
+        "die"
+       ],
+       "explanation": "„sich stützen auf“ verlangt den Akkusativ, das Bezugswort „die Methode“ ist feminin: auf die."
+      }
+     ]
+    },
+    {
+     "id": "sb-2-4",
+     "type": "info",
+     "title": "Konjunktiv, Passiv und Passiversatz",
+     "minutes": 10,
+     "text": "Sachtexte geben oft wieder, was andere gesagt haben, und sie beschreiben Vorgänge, ohne die handelnde Person zu nennen. Deshalb sind Konjunktiv und Passiv in den Sprachbausteinen fast immer vertreten.\n\nAchte bei Passivlücken darauf, welches Hilfsverb schon im Satz steht und ob ein Modalverb vorkommt. Bei der indirekten Rede hilft der Blick auf das Subjekt: Singular oder Plural?",
+     "rules": [
+      {
+       "rule": "Indirekte Rede: Konjunktiv I (er habe, sie sei, es werde, man könne).",
+       "example": "Der Sprecher erklärte, das Institut habe die Mittel beantragt."
+      },
+      {
+       "rule": "Ist der Konjunktiv I mit dem Indikativ identisch (vor allem im Plural), nimmt man den Konjunktiv II.",
+       "example": "Die Forscher sagten, sie hätten (nicht: haben) die Daten geprüft. / … die Artikel würden häufiger gelesen."
+      },
+      {
+       "rule": "Passiv: werden + Partizip II. Mit Modalverb: Partizip II + werden + Modalverb.",
+       "example": "Die Daten werden ausgewertet. / Die Daten müssen ausgewertet werden."
+      },
+      {
+       "rule": "Passiv Perfekt: sein + Partizip II + worden (nicht: geworden).",
+       "example": "Der Antrag ist genehmigt worden."
+      },
+      {
+       "rule": "sich lassen + Infinitiv = kann … werden",
+       "example": "Das Problem lässt sich lösen. (= kann gelöst werden)"
+      },
+      {
+       "rule": "sein + zu + Infinitiv = muss oder kann … werden",
+       "example": "Die Arbeit ist bis Freitag abzugeben. (= muss abgegeben werden)"
+      },
+      {
+       "rule": "Adjektive auf -bar = kann … werden",
+       "example": "Die Schrift ist kaum lesbar. (= kann kaum gelesen werden)"
+      }
+     ],
+     "items": [
+      {
+       "text": "Die Rektorin erklärte, die Hochschule {habe} die Mittel bereits beantragt.",
+       "choices": [
+        "haben",
+        "gehabt",
+        "sei",
+        "habe"
+       ],
+       "explanation": "Indirekte Rede, Subjekt im Singular, Perfekt mit „haben“: Konjunktiv I habe."
+      },
+      {
+       "text": "Die Forscher betonten, die Daten {seien} noch nicht vollständig ausgewertet.",
+       "choices": [
+        "sei",
+        "seien",
+        "worden",
+        "habe"
+       ],
+       "explanation": "Indirekte Rede, Subjekt „die Daten“ im Plural: Konjunktiv I seien."
+      },
+      {
+       "text": "Die Ergebnisse müssen noch von einer zweiten Arbeitsgruppe {überprüft werden}.",
+       "choices": [
+        "überprüfen werden",
+        "überprüft worden",
+        "überprüft werden",
+        "zu überprüfen"
+       ],
+       "explanation": "Passiv mit Modalverb: müssen + Partizip II + werden."
+      },
+      {
+       "text": "Dieser Widerspruch {lässt} sich nicht ohne Weiteres auflösen.",
+       "choices": [
+        "kann",
+        "lässt",
+        "ist",
+        "wird"
+       ],
+       "explanation": "„sich“ und der Infinitiv zeigen den Passiversatz: lässt sich auflösen (= kann aufgelöst werden)."
+      },
+      {
+       "text": "Die Anmeldung {ist} bis zum 15. Januar einzureichen.",
+       "choices": [
+        "wird",
+        "lässt",
+        "kann",
+        "ist"
+       ],
+       "explanation": "sein + zu + Infinitiv drückt eine Notwendigkeit aus: ist einzureichen (= muss eingereicht werden)."
+      },
+      {
+       "text": "Die handschriftlichen Notizen sind in der Kopie kaum {lesbar}.",
+       "choices": [
+        "lesbar",
+        "lesend",
+        "leslich",
+        "lesen"
+       ],
+       "explanation": "Adjektiv auf -bar als Passiversatz: kaum lesbar (= können kaum gelesen werden)."
+      },
+      {
+       "text": "Der Antrag ist vor drei Wochen genehmigt {worden}.",
+       "choices": [
+        "geworden",
+        "werden",
+        "worden",
+        "wurde"
+       ],
+       "explanation": "Passiv Perfekt: ist + Partizip II + worden. „geworden“ steht nur, wenn „werden“ Vollverb ist (Sie ist Ärztin geworden)."
+      }
+     ]
+    },
+    {
+     "id": "sb-2-5",
+     "type": "info",
+     "title": "Partizipialattribute und Adjektivendungen",
+     "minutes": 9,
+     "text": "Wissenschaftliche Texte packen viel Information vor das Nomen: die im vergangenen Jahr an drei Hochschulen erhobenen Daten. Zwischen Artikel und Nomen steht dann ein Partizip mit seinen Ergänzungen. In der Prüfung musst du entscheiden, welches Partizip passt und welche Endung es trägt.\n\nSo löst du solche Lücken: Verwandle das Attribut in einen Relativsatz. Die Daten, die erhoben wurden → Passiv, abgeschlossen → Partizip II. Die Kosten, die steigen → Aktiv, gleichzeitig → Partizip I. Die Unterlagen, die eingereicht werden müssen → zu + Partizip I.",
+     "rules": [
+      {
+       "rule": "Partizip I (Infinitiv + d): aktiv, läuft gerade",
+       "example": "die steigenden Kosten = die Kosten, die steigen"
+      },
+      {
+       "rule": "Partizip II: passiv oder abgeschlossen",
+       "example": "die erhobenen Daten = die Daten, die erhoben wurden"
+      },
+      {
+       "rule": "zu + Partizip I: Notwendigkeit oder Möglichkeit",
+       "example": "die zu prüfenden Anträge = die Anträge, die geprüft werden müssen"
+      },
+      {
+       "rule": "Das Partizip bekommt dieselbe Endung wie ein Adjektiv an dieser Stelle.",
+       "example": "die erhobenen Daten, mit den erhobenen Daten, eine erhobene Zahl"
+      },
+      {
+       "rule": "Ohne Artikel übernimmt das Adjektiv die Endung des Artikels (Ausnahme: Genitiv maskulin und neutral auf -en).",
+       "example": "mit großem Interesse (wie: mit dem), trotz hoher Kosten (wie: der)"
+      },
+      {
+       "rule": "Nach ein, kein, mein im Dativ und Genitiv immer -en.",
+       "example": "an einem vielversprechenden Ansatz, wegen eines kleinen Fehlers"
+      }
+     ],
+     "items": [
+      {
+       "text": "Die im letzten Jahr {erhobenen} Daten werden nun ausgewertet.",
+       "choices": [
+        "erhebenden",
+        "erhobenen",
+        "erhobene",
+        "zu erhebenden"
+       ],
+       "explanation": "Die Daten, die im letzten Jahr erhoben wurden: Partizip II. Nominativ Plural mit Artikel: -en."
+      },
+      {
+       "text": "Die an dem Projekt {mitwirkenden} Studierenden erhalten ein Zertifikat.",
+       "choices": [
+        "mitgewirkten",
+        "mitwirkende",
+        "mitwirkenden",
+        "mitzuwirkenden"
+       ],
+       "explanation": "Die Studierenden, die mitwirken: aktiv, also Partizip I. Nominativ Plural mit Artikel: -en."
+      },
+      {
+       "text": "Eine Liste der bis Freitag noch {einzureichenden} Unterlagen finden Sie auf der Website.",
+       "choices": [
+        "eingereichten",
+        "einreichenden",
+        "einzureichende",
+        "einzureichenden"
+       ],
+       "explanation": "Unterlagen, die noch eingereicht werden müssen: zu + Partizip I. Genitiv Plural mit Artikel: -en. Das „noch“ schließt „eingereichten“ aus."
+      },
+      {
+       "text": "Trotz {hoher} Kosten wurde das Gerät angeschafft.",
+       "choices": [
+        "hohen",
+        "hohe",
+        "hoher",
+        "hohem"
+       ],
+       "explanation": "Genitiv Plural ohne Artikel: Das Adjektiv trägt die Endung des Artikels „der“ – hoher Kosten."
+      },
+      {
+       "text": "Sie arbeitet an einem {vielversprechenden} Ansatz.",
+       "choices": [
+        "vielversprechendem",
+        "vielversprechender",
+        "vielversprechende",
+        "vielversprechenden"
+       ],
+       "explanation": "Dativ nach „einem“: Der Artikel zeigt den Kasus schon, das Adjektiv endet auf -en."
+      },
+      {
+       "text": "Mit {großem} Interesse verfolgen wir Ihre Forschung.",
+       "choices": [
+        "großem",
+        "großen",
+        "großes",
+        "großer"
+       ],
+       "explanation": "Dativ Neutrum ohne Artikel: Das Adjektiv übernimmt die Endung von „dem“ – mit großem Interesse."
+      },
+      {
+       "text": "Die von der Kommission {vorgeschlagene} Lösung überzeugt nicht alle.",
+       "choices": [
+        "vorschlagende",
+        "vorgeschlagene",
+        "vorgeschlagenen",
+        "vorschlagenden"
+       ],
+       "explanation": "Die Lösung, die von der Kommission vorgeschlagen wurde: Partizip II (das „von“ zeigt das Passiv). Nominativ Singular feminin mit Artikel: -e."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "st3",
+   "title": "Bausteine II: Wortschatz und Rechtschreibung",
+   "goal": "Ich kann feste Präpositionen, Nomen-Verb-Verbindungen und leicht verwechselbare Wörter sicher wählen und richtig schreiben.",
+   "help": "viel",
+   "steps": [
+    {
+     "id": "sb-3-1",
+     "type": "info",
+     "title": "Verben, Nomen und Adjektive mit fester Präposition",
+     "minutes": 9,
+     "text": "Welche Präposition zu einem Wort gehört, kann man nicht ableiten, man muss es wissen. In der Prüfung erkennst du diese Lücken daran, dass vier Präpositionen zur Wahl stehen und im Satz ein Verb, Nomen oder Adjektiv steht, das eine Ergänzung verlangt.\n\nSuche deshalb zuerst das Wort, zu dem die Präposition gehört. Es steht oft weit entfernt, bei trennbaren Verben sogar erst am Satzende. Lerne solche Wörter immer zusammen mit Präposition und Kasus.",
+     "rules": [
+      {
+       "rule": "Verben: abhängen von (D), beruhen auf (D), sich befassen mit (D), hinweisen auf (A), beitragen zu (D), verfügen über (A), sich auswirken auf (A), bestehen aus (D) / auf (D) / in (D)",
+       "example": "Die Studie beruht auf einer Befragung. / Das Team verfügt über viel Erfahrung."
+      },
+      {
+       "rule": "Nomen: der Bedarf an (D), die Nachfrage nach (D), der Einfluss auf (A), der Zugang zu (D), das Interesse an (D), der Grund für (A), der Zweifel an (D), das Vertrauen in (A)",
+       "example": "der Bedarf an Fachkräften, aber: die Nachfrage nach Fachkräften"
+      },
+      {
+       "rule": "Adjektive: angewiesen auf (A), abhängig von (D), interessiert an (D), geeignet für (A), beteiligt an (D), verantwortlich für (A), typisch für (A)",
+       "example": "Viele sind auf ein Stipendium angewiesen."
+      },
+      {
+       "rule": "Nomen und Verb derselben Familie haben meist dieselbe Präposition, aber nicht immer.",
+       "example": "sich interessieren für, aber: das Interesse an / interessiert an"
+      }
+     ],
+     "items": [
+      {
+       "text": "Der Erfolg hängt wesentlich {von} der Vorbereitung ab.",
+       "choices": [
+        "an",
+        "von",
+        "auf",
+        "mit"
+       ],
+       "explanation": "Das trennbare Verb steht erst am Satzende: abhängen von."
+      },
+      {
+       "text": "Die Studie befasst sich {mit} den Folgen des Schlafmangels.",
+       "choices": [
+        "mit",
+        "über",
+        "um",
+        "an"
+       ],
+       "explanation": "sich befassen mit (Dativ)."
+      },
+      {
+       "text": "Viele Studierende sind {auf} finanzielle Unterstützung angewiesen.",
+       "choices": [
+        "an",
+        "von",
+        "für",
+        "auf"
+       ],
+       "explanation": "angewiesen sein auf (Akkusativ). Vergleiche: abhängig sein von."
+      },
+      {
+       "text": "Der Bedarf {an} qualifizierten Lehrkräften wächst.",
+       "choices": [
+        "nach",
+        "für",
+        "an",
+        "auf"
+       ],
+       "explanation": "der Bedarf an (Dativ). „nach“ gehört zu „Nachfrage“: die Nachfrage nach Lehrkräften."
+      },
+      {
+       "text": "Die Autorin weist {auf} einen Widerspruch in der Argumentation hin.",
+       "choices": [
+        "an",
+        "auf",
+        "zu",
+        "über"
+       ],
+       "explanation": "hinweisen auf (Akkusativ); „hin“ steht am Satzende."
+      },
+      {
+       "text": "Das Institut ist {an} einer langfristigen Zusammenarbeit interessiert.",
+       "choices": [
+        "für",
+        "auf",
+        "in",
+        "an"
+       ],
+       "explanation": "interessiert sein an (Dativ). Nur das Verb verlangt „für“: sich interessieren für."
+      },
+      {
+       "text": "Die Ergebnisse beruhen {auf} einer Befragung von 800 Personen.",
+       "choices": [
+        "auf",
+        "an",
+        "in",
+        "von"
+       ],
+       "explanation": "beruhen auf (Dativ)."
+      },
+      {
+       "text": "Der Einfluss des Elternhauses {auf} den Bildungserfolg ist gut belegt.",
+       "choices": [
+        "an",
+        "über",
+        "auf",
+        "zu"
+       ],
+       "explanation": "der Einfluss auf (Akkusativ)."
+      }
+     ]
+    },
+    {
+     "id": "sb-3-2",
+     "type": "info",
+     "title": "Nomen-Verb-Verbindungen und akademische Kollokationen",
+     "minutes": 9,
+     "text": "In Sachtexten heißt es selten „entscheiden“ oder „kritisieren“, sondern „eine Entscheidung treffen“ und „Kritik üben“. In solchen Verbindungen trägt das Nomen die Bedeutung, und das Verb ist festgelegt: Man kann es nicht durch ein ähnliches ersetzen.\n\nIn der Prüfung fehlt entweder das Verb oder das Nomen. Die vier Möglichkeiten sind dann grammatisch alle denkbar – es zählt allein, welche Verbindung im Deutschen üblich ist.",
+     "rules": [
+      {
+       "rule": "treffen: eine Entscheidung, eine Auswahl, Maßnahmen, Vorbereitungen, eine Vereinbarung",
+       "example": "Die Leitung hat Maßnahmen getroffen."
+      },
+      {
+       "rule": "ziehen: einen Schluss, Konsequenzen, einen Vergleich, eine Bilanz, etwas in Betracht / in Zweifel",
+       "example": "Daraus lassen sich zwei Schlüsse ziehen."
+      },
+      {
+       "rule": "stellen: eine Frage, einen Antrag, eine Forderung, etwas infrage / zur Verfügung / unter Beweis",
+       "example": "Die Befunde stellen das Modell infrage."
+      },
+      {
+       "rule": "leisten: einen Beitrag, Hilfe, Widerstand; üben: Kritik; spielen: eine Rolle; aufwerfen: Fragen",
+       "example": "Die Arbeit leistet einen Beitrag zur Debatte und wirft neue Fragen auf."
+      },
+      {
+       "rule": "kommen und bringen: zur Sprache, zum Ausdruck, zu einem Ergebnis, zum Abschluss",
+       "example": "Die Studie kommt zu dem Ergebnis, dass … / Das Thema kam zur Sprache."
+      },
+      {
+       "rule": "Weitere feste Verbindungen: in Kraft treten, in Anspruch nehmen, Bezug nehmen auf, zur Folge haben, an Bedeutung gewinnen, unter Druck stehen, die Rede sein von",
+       "example": "Die Regelung tritt am 1. April in Kraft."
+      },
+      {
+       "rule": "Typische Verben der Wissenschaft: Daten erheben, eine Studie durchführen, eine These vertreten, Erkenntnisse gewinnen, einen Nachweis erbringen",
+       "example": "Die Daten wurden an drei Hochschulen erhoben."
+      }
+     ],
+     "items": [
+      {
+       "text": "Die neue Prüfungsordnung tritt am 1. April in {Kraft}.",
+       "choices": [
+        "Gang",
+        "Kraft",
+        "Gebrauch",
+        "Betrieb"
+       ],
+       "explanation": "in Kraft treten = gültig werden. „in Gang“ verbindet sich mit „kommen“ oder „setzen“, „in Betrieb“ mit „gehen“ oder „nehmen“."
+      },
+      {
+       "text": "Die Ergebnisse stellen die bisherige Theorie in {Frage}.",
+       "choices": [
+        "Zweifel",
+        "Kritik",
+        "Frage",
+        "Diskussion"
+       ],
+       "explanation": "etwas in Frage stellen (auch: infrage). „in Zweifel“ verbindet sich mit „ziehen“."
+      },
+      {
+       "text": "Die Untersuchung {leistet} einen wichtigen Beitrag zur aktuellen Debatte.",
+       "choices": [
+        "macht",
+        "gibt",
+        "bringt",
+        "leistet"
+       ],
+       "explanation": "einen Beitrag leisten."
+      },
+      {
+       "text": "In der Sitzung kam auch die Finanzierung zur {Sprache}.",
+       "choices": [
+        "Sprache",
+        "Rede",
+        "Frage",
+        "Aussage"
+       ],
+       "explanation": "zur Sprache kommen = besprochen werden. Mit „Rede“ heißt es: Davon war die Rede."
+      },
+      {
+       "text": "Aus diesen Zahlen lässt sich der Schluss {ziehen}, dass das Programm wirkt.",
+       "choices": [
+        "nehmen",
+        "ziehen",
+        "machen",
+        "treffen"
+       ],
+       "explanation": "einen Schluss ziehen."
+      },
+      {
+       "text": "Die Kommission hat noch keine Entscheidung {getroffen}.",
+       "choices": [
+        "gemacht",
+        "genommen",
+        "gezogen",
+        "getroffen"
+       ],
+       "explanation": "eine Entscheidung treffen."
+      },
+      {
+       "text": "Die Studie {wirft} mehr Fragen auf, als sie beantwortet.",
+       "choices": [
+        "stellt",
+        "wirft",
+        "zieht",
+        "bringt"
+       ],
+       "explanation": "Fragen aufwerfen; das Präfix „auf“ steht am Ende des Teilsatzes."
+      },
+      {
+       "text": "Soziale Herkunft {spielt} bei der Studienwahl nach wie vor eine große Rolle.",
+       "choices": [
+        "spielt",
+        "macht",
+        "hat",
+        "nimmt"
+       ],
+       "explanation": "eine Rolle spielen."
+      }
+     ]
+    },
+    {
+     "id": "sb-3-3",
+     "type": "info",
+     "title": "Verwechselbare Wörter und Rechtschreibung",
+     "minutes": 8,
+     "text": "Ein bis vier Lücken prüfen die Rechtschreibung. Es sind fast immer dieselben Fälle, und alle lassen sich mit einer kurzen Probe entscheiden. Diese Punkte sind die sichersten der ganzen Prüfung, wenn du die Proben kennst.",
+     "rules": [
+      {
+       "rule": "das oder dass: Kannst du dieses, jenes oder welches einsetzen, schreibst du das. Sonst dass.",
+       "example": "Das Ergebnis, das (welches) überrascht. / Es zeigt sich, dass die Annahme stimmt."
+      },
+      {
+       "rule": "seit (Zeit) oder seid (ihr seid)",
+       "example": "Seit dem Sommer wohne ich hier. / Ihr seid zu spät."
+      },
+      {
+       "rule": "wider = gegen: widersprechen, der Widerspruch, widerlegen, widerspiegeln, der Widerstand. wieder = noch einmal: wiederholen, wiederkommen.",
+       "example": "Die Zahlen spiegeln den Trend wider. / Die Messung wurde wiederholt."
+      },
+      {
+       "rule": "scheinbar = es sieht nur so aus, ist aber nicht so. anscheinend = vermutlich ist es so.",
+       "example": "Die Aufgabe war nur scheinbar leicht. / Er ist anscheinend krank."
+      },
+      {
+       "rule": "Nominalisierte Verben schreibt man groß. Signale: Artikel, Präposition mit Artikel (beim, zum, im, vom), Adjektiv davor.",
+       "example": "das Lesen, beim Schreiben, zum Lernen, langes Warten"
+      },
+      {
+       "rule": "Nominalisierte Adjektive schreibt man groß, vor allem nach etwas, nichts, viel, wenig und in festen Wendungen.",
+       "example": "etwas Neues, im Allgemeinen, im Wesentlichen, des Weiteren"
+      },
+      {
+       "rule": "Superlativ mit am schreibt man klein.",
+       "example": "am besten, am häufigsten"
+      }
+     ],
+     "items": [
+      {
+       "text": "{Seit} dem Wintersemester gilt eine neue Prüfungsordnung.",
+       "choices": [
+        "Seid",
+        "Seit"
+       ],
+       "explanation": "Zeitangabe: seit. „seid“ ist eine Form von „sein“ (ihr seid)."
+      },
+      {
+       "text": "Es ist bekannt, {dass} das Verfahren fehleranfällig ist.",
+       "choices": [
+        "dass",
+        "das"
+       ],
+       "explanation": "„welches“ lässt sich nicht einsetzen: Subjunktion dass. Das zweite „das“ im Satz ist der Artikel."
+      },
+      {
+       "text": "Das Ergebnis spiegelt den aktuellen Stand der Forschung {wider}.",
+       "choices": [
+        "wieder",
+        "wider"
+       ],
+       "explanation": "widerspiegeln: Das Bild wird „gegen“ den Spiegel geworfen – ohne e."
+      },
+      {
+       "text": "Die Lösung war nur {scheinbar} einfach; in Wirklichkeit brauchte das Team dafür Wochen.",
+       "choices": [
+        "scheinbar",
+        "anscheinend"
+       ],
+       "explanation": "Es sah nur so aus, war aber nicht so („in Wirklichkeit“): scheinbar."
+      },
+      {
+       "text": "Das {Auswerten} der Daten nimmt viel Zeit in Anspruch.",
+       "choices": [
+        "auswerten",
+        "Auswerten"
+       ],
+       "explanation": "Nach dem Artikel „das“ steht ein nominalisiertes Verb: groß."
+      },
+      {
+       "text": "Beim {Schreiben} der Arbeit hilft ein fester Zeitplan.",
+       "choices": [
+        "Schreiben",
+        "schreiben"
+       ],
+       "explanation": "beim = bei dem: Der Artikel steckt in der Präposition, das Verb ist nominalisiert."
+      },
+      {
+       "text": "Die Ergebnisse sind im {Wesentlichen} bestätigt worden.",
+       "choices": [
+        "wesentlichen",
+        "Wesentlichen"
+       ],
+       "explanation": "Feste Wendung mit nominalisiertem Adjektiv: im Wesentlichen."
+      },
+      {
+       "text": "Der Vortrag war {anscheinend} gut besucht – sicher weiß ich es nicht, ich war nicht dort.",
+       "choices": [
+        "anscheinend",
+        "scheinbar"
+       ],
+       "explanation": "Eine Vermutung, die wahrscheinlich stimmt: anscheinend."
+      },
+      {
+       "text": "Diese Erklärung überzeugt mich am {wenigsten}.",
+       "choices": [
+        "Wenigsten",
+        "wenigsten"
+       ],
+       "explanation": "Superlativ mit „am“: klein."
+      }
+     ]
+    },
+    {
+     "id": "sb-3-4",
+     "type": "aufgaben",
+     "title": "Gemischte Runde",
+     "minutes": 7,
+     "lead": "Jetzt alle Bausteine durcheinander, wie im Prüfungstext. Bestimme bei jeder Lücke zuerst, was geprüft wird, und wähle dann.",
+     "tip": "Wenn du bei einer Lücke zögerst, schau in dem Baustein nach, zu dem sie gehört, bevor du die Lösung ansiehst.",
+     "items": [
+      {
+       "text": "Die Teilnahme ist kostenlos, {sofern} man sich bis Ende Mai anmeldet.",
+       "choices": [
+        "sofern",
+        "zumal",
+        "dennoch",
+        "infolge"
+       ],
+       "explanation": "Konnektor: Verb am Ende, Bedingung – sofern."
+      },
+      {
+       "text": "Das Gutachten, auf {das} sich die Ministerin beruft, ist bislang unveröffentlicht.",
+       "choices": [
+        "dem",
+        "dessen",
+        "das",
+        "was"
+       ],
+       "explanation": "Relativpronomen: sich berufen auf + Akkusativ, Bezugswort neutral – auf das."
+      },
+      {
+       "text": "{Infolge} sinkender Einnahmen muss die Fakultät zwei Stellen streichen.",
+       "choices": [
+        "Zugunsten",
+        "Infolge",
+        "Anhand",
+        "Obwohl"
+       ],
+       "explanation": "Präposition mit Genitiv: Die Streichung ist die Folge – infolge. „Obwohl“ braucht einen Nebensatz."
+      },
+      {
+       "text": "Die Hochschule will in den kommenden Jahren stärker {auf} digitale Lehre setzen.",
+       "choices": [
+        "an",
+        "in",
+        "für",
+        "auf"
+       ],
+       "explanation": "Feste Präposition: auf etwas setzen."
+      },
+      {
+       "text": "Der Leiter des Labors sagte, man {werde} die Vorwürfe sorgfältig prüfen.",
+       "choices": [
+        "werde",
+        "werden",
+        "worden",
+        "wurde"
+       ],
+       "explanation": "Indirekte Rede, Subjekt „man“ im Singular: Konjunktiv I werde."
+      },
+      {
+       "text": "Solche Fehler {lassen} sich durch eine zweite Messung vermeiden.",
+       "choices": [
+        "können",
+        "sind",
+        "lassen",
+        "werden"
+       ],
+       "explanation": "Passiversatz: sich lassen + Infinitiv (= können vermieden werden)."
+      },
+      {
+       "text": "Die Preisträgerin nahm in ihrer Rede {Bezug} auf die Proteste des Vorjahres.",
+       "choices": [
+        "Sicht",
+        "Bezug",
+        "Rücksicht",
+        "Anspruch"
+       ],
+       "explanation": "Nomen-Verb-Verbindung: Bezug nehmen auf. „Rücksicht nehmen auf“ hieße: schonend behandeln."
+      },
+      {
+       "text": "Für das {Erstellen} der Grafiken wurde eine freie Software verwendet.",
+       "choices": [
+        "erstellen",
+        "Erstellen",
+        "erstellte",
+        "Erstellens"
+       ],
+       "explanation": "Rechtschreibung: nominalisiertes Verb nach Artikel – groß. Nach „für“ steht der Akkusativ: das Erstellen."
+      },
+      {
+       "text": "Die Zahl der an der Umfrage {beteiligten} Hochschulen hat sich verdoppelt.",
+       "choices": [
+        "beteiligenden",
+        "beteiligte",
+        "beteiligten",
+        "zu beteiligenden"
+       ],
+       "explanation": "Partizipialattribut: Hochschulen, die beteiligt waren – Partizip II, Genitiv Plural mit Artikel: -en."
+      },
+      {
+       "text": "Die Behauptung wurde durch neuere Messungen {widerlegt}.",
+       "choices": [
+        "wiederlegt",
+        "widerlegt",
+        "wiedergelegt",
+        "widergelegt"
+       ],
+       "explanation": "Rechtschreibung: widerlegen (= gegen etwas einen Beweis führen) ohne e; untrennbar, daher ohne -ge-."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "st4",
+   "title": "Mit Gerüst: zwölf Lücken",
+   "goal": "Ich kann einen mittellangen Text mit zwölf Lücken lösen und verwechsle Subjunktion, Adverb und Präposition nicht mehr.",
+   "help": "mittel",
+   "steps": [
+    {
+     "id": "sb-4-1",
+     "type": "aufgaben",
+     "title": "Der häufigste Fehler: Subjunktion, Adverb oder Präposition?",
+     "minutes": 8,
+     "lead": "Dieselbe Bedeutung, drei Wortarten. Sieh auf das Verb und auf das, was direkt nach der Lücke steht, und wähle.",
+     "intro": "Gegensatz: obwohl (Nebensatz) – trotzdem (Hauptsatz) – trotz (Nomen im Genitiv). Grund: weil, da – deshalb, daher – wegen, aufgrund. Zeit: nachdem – danach – nach; bevor – vorher, zuvor – vor; während – währenddessen – während (+ Genitiv). Gegenüberstellung: während – dagegen, hingegen – im Gegensatz zu.",
+     "items": [
+      {
+       "text": "Das Verfahren ist teuer. {Trotzdem} wird es in vielen Kliniken eingesetzt.",
+       "choices": [
+        "Obwohl",
+        "Trotz",
+        "Trotzdem",
+        "Wenngleich"
+       ],
+       "explanation": "Hauptsatz, das Verb „wird“ steht an zweiter Stelle: Adverb trotzdem."
+      },
+      {
+       "text": "{Trotz} zahlreicher Einwände wurde der Plan verabschiedet.",
+       "choices": [
+        "Trotz",
+        "Obwohl",
+        "Dennoch",
+        "Trotzdem"
+       ],
+       "explanation": "Nach der Lücke steht ein Nomen im Genitiv und kein eigenes Verb: Präposition trotz."
+      },
+      {
+       "text": "Die Förderung läuft aus; {deshalb} sucht das Team nach neuen Geldgebern.",
+       "choices": [
+        "weil",
+        "wegen",
+        "da",
+        "deshalb"
+       ],
+       "explanation": "Hauptsatz mit dem Verb an zweiter Stelle: Adverb deshalb."
+      },
+      {
+       "text": "{Nachdem} die Daten bereinigt worden waren, begann die eigentliche Auswertung.",
+       "choices": [
+        "Danach",
+        "Nach",
+        "Nachdem",
+        "Nachher"
+       ],
+       "explanation": "Das Verb „waren“ steht am Ende: Subjunktion nachdem."
+      },
+      {
+       "text": "{Während} der Prüfungszeit sind die Lesesäle bis Mitternacht geöffnet.",
+       "choices": [
+        "Währenddessen",
+        "Während",
+        "Indem",
+        "Dagegen"
+       ],
+       "explanation": "Es folgt ein Nomen im Genitiv: Präposition während. „Währenddessen“ ist ein Adverb und steht ohne Nomen."
+      },
+      {
+       "text": "Die Kontrollgruppe erhielt kein Training; ihre Leistung blieb {daher} unverändert.",
+       "choices": [
+        "weil",
+        "daher",
+        "aufgrund",
+        "zumal"
+       ],
+       "explanation": "Die Lücke steht im Mittelfeld eines Hauptsatzes: Adverb daher."
+      },
+      {
+       "text": "{Bevor} die Ergebnisse veröffentlicht werden, prüfen zwei Gutachter das Manuskript.",
+       "choices": [
+        "Vorher",
+        "Vor",
+        "Zuvor",
+        "Bevor"
+       ],
+       "explanation": "Das Verb „werden“ steht am Ende: Subjunktion bevor."
+      },
+      {
+       "text": "Ältere Befragte bevorzugen gedruckte Bücher, {während} jüngere häufiger am Bildschirm lesen.",
+       "choices": [
+        "dagegen",
+        "hingegen",
+        "während",
+        "jedoch"
+       ],
+       "explanation": "Das Verb „lesen“ steht am Ende: Subjunktion während. Die Adverbien dagegen, hingegen und jedoch ließen das Verb an zweiter Stelle."
+      }
+     ]
+    },
+    {
+     "id": "sb-4-2",
+     "type": "teil",
+     "kind": "sb",
+     "title": "Zwölf Lücken mit Hinweisen",
+     "minutes": 14,
+     "intro": "Ein Text von knapp 200 Wörtern mit zwölf Lücken. Versuche es zuerst ohne Hilfe und öffne die Hinweise nur für die Lücken, bei denen du unsicher bist. Richtwert: zehn Minuten.",
+     "hints": [
+      "Lücke 1: Bezugswort im Plural (Schiffstagebücher), gesucht ist der Genitiv.",
+      "Lücke 2: Passiv mit Modalverb – was steht vor „werden können“?",
+      "Lücke 3: beitragen + Präposition; das Pronomen kündigt den Infinitivsatz an.",
+      "Lücke 4: Hauptsatz, die Lücke steht im Mittelfeld. Welche Möglichkeit ist ein Adverb?",
+      "Lücke 5: sich fragen leitet eine indirekte Frage ohne Fragewort ein.",
+      "Lücke 6: indirekte Rede im Passiv; das Subjekt „jeder Eintrag“ steht im Singular.",
+      "Lücke 7: „Prüfung“ ist feminin; Präposition und Artikel sind verschmolzen.",
+      "Lücke 8: Die niedrige Fehlerquote ist ein positives Ergebnis des Verfahrens.",
+      "Lücke 9: Das Verb „steht“ ist schon da. Welche Möglichkeit ist kein Nebensatzeinleiter?",
+      "Lücke 10: Infinitiv mit zu bei einem trennbaren Verb – wo steht das „zu“?",
+      "Lücke 11: Welches Verb verbindet sich fest mit „Erkenntnisse“?",
+      "Lücke 12: Feste Wendung mit nominalisiertem Adjektiv."
+     ],
+     "data": {
+      "title": "Wenn Laien forschen",
+      "text": "In den Archiven europäischer Hafenstädte lagern Tausende von Schiffstagebüchern, {1} Wetteraufzeichnungen für die Klimaforschung von unschätzbarem Wert sind. Da die handschriftlichen Einträge von keinem Computerprogramm zuverlässig {2} werden können, setzen Forschende zunehmend auf die Hilfe von Freiwilligen. Im Projekt „Logbuch“ des Instituts für Klimageschichte in Bredstedt haben mehr als 9000 Bürgerinnen und Bürger {3} beigetragen, rund zwei Millionen Messwerte zu erfassen. Sie lesen am heimischen Bildschirm eingescannte Seiten und tragen Temperatur, Luftdruck und Windrichtung in eine Datenbank ein.\n\nDie Beteiligung von Laien ist {4} nicht unumstritten. Kritiker fragen sich, {5} Menschen ohne fachliche Ausbildung verlässliche Daten liefern können. Die Projektleiterin Dr. Henrike Paulsen hält dem entgegen, dass jeder Eintrag von mindestens drei Personen unabhängig voneinander übertragen {6}. Weichen die Ergebnisse voneinander ab, so wird die betreffende Seite erneut {7} Prüfung vorgelegt. {8} dieses Verfahrens liege die Fehlerquote unter einem Prozent. Auffällige Werte würden zusätzlich von Fachleuten kontrolliert.\n\nFür die Freiwilligen selbst steht {9} weniger der wissenschaftliche Ertrag im Vordergrund als die Erfahrung, an echter Forschung {10}. Viele berichten, sie hätten erst durch das Projekt verstanden, wie mühsam Erkenntnisse {11} werden. Ob solche Vorhaben das Vertrauen in die Wissenschaft im {12} stärken, lässt sich allerdings noch nicht abschließend beurteilen.",
+      "gaps": [
+       {
+        "options": [
+         "dessen",
+         "deren",
+         "denen",
+         "die"
+        ],
+        "answer": 1,
+        "explanation": "Grammatik: Relativpronomen im Genitiv, Bezugswort „Schiffstagebücher“ im Plural – deren Wetteraufzeichnungen."
+       },
+       {
+        "options": [
+         "lesen",
+         "zu lesen",
+         "gelesen",
+         "lesbar"
+        ],
+        "answer": 2,
+        "explanation": "Grammatik: Passiv mit Modalverb – Partizip II + werden + können: gelesen werden können. Das „von keinem Computerprogramm“ nennt den Handelnden."
+       },
+       {
+        "options": [
+         "daran",
+         "dafür",
+         "damit",
+         "dazu"
+        ],
+        "answer": 3,
+        "explanation": "Wortschatz: beitragen zu – „dazu“ kündigt den Infinitivsatz an (dazu beigetragen, … zu erfassen)."
+       },
+       {
+        "options": [
+         "allerdings",
+         "obwohl",
+         "sondern",
+         "zwar"
+        ],
+        "answer": 0,
+        "explanation": "Grammatik: Im Mittelfeld eines Hauptsatzes kann nur ein Adverb stehen, das eine Einschränkung ausdrückt. „zwar“ würde ein folgendes „aber“ verlangen, der Satz endet jedoch."
+       },
+       {
+        "options": [
+         "dass",
+         "ob",
+         "wenn",
+         "falls"
+        ],
+        "answer": 1,
+        "explanation": "Grammatik: „sich fragen“ leitet eine indirekte Entscheidungsfrage ein – ob. „wenn“ und „falls“ nennen Bedingungen."
+       },
+       {
+        "options": [
+         "werden",
+         "worden",
+         "werde",
+         "wurden"
+        ],
+        "answer": 2,
+        "explanation": "Grammatik: Die Aussage der Projektleiterin wird wiedergegeben, das Subjekt „jeder Eintrag“ steht im Singular – Konjunktiv I Passiv: übertragen werde. „werden“ und „wurden“ sind Plural, „worden“ ist keine finite Form."
+       },
+       {
+        "options": [
+         "zu",
+         "zur",
+         "für",
+         "in"
+        ],
+        "answer": 1,
+        "explanation": "Grammatik: zur Prüfung vorlegen – zu + der (feminin, Dativ). Ohne Artikel wäre der Ausdruck unvollständig."
+       },
+       {
+        "options": [
+         "Trotz",
+         "Statt",
+         "Dank",
+         "Anhand"
+        ],
+        "answer": 2,
+        "explanation": "Grammatik und Bedeutung: Die niedrige Fehlerquote ist dem Verfahren zu verdanken – dank. „trotz“ und „statt“ würden einen Gegensatz ausdrücken, „anhand“ nennt eine Grundlage, an der man etwas zeigt."
+       },
+       {
+        "options": [
+         "indem",
+         "sofern",
+         "indes",
+         "sodass"
+        ],
+        "answer": 2,
+        "explanation": "Grammatik: Die Lücke steht nach dem Verb im Hauptsatz, also passt nur ein Adverb. „indes“ bedeutet jedoch; die drei anderen leiten Nebensätze ein."
+       },
+       {
+        "options": [
+         "mitwirken",
+         "mitzuwirken",
+         "zu mitwirken",
+         "mitgewirkt"
+        ],
+        "answer": 1,
+        "explanation": "Grammatik: Infinitiv mit zu nach „die Erfahrung“; bei trennbaren Verben steht „zu“ zwischen Präfix und Stamm – mitzuwirken."
+       },
+       {
+        "options": [
+         "gemacht",
+         "genommen",
+         "gezogen",
+         "gewonnen"
+        ],
+        "answer": 3,
+        "explanation": "Wortschatz: Erkenntnisse gewinnen ist die feste Verbindung."
+       },
+       {
+        "options": [
+         "allgemeinen",
+         "Allgemeinen",
+         "allgemein",
+         "Allgemeinem"
+        ],
+        "answer": 1,
+        "explanation": "Rechtschreibung: feste Wendung mit nominalisiertem Adjektiv – im Allgemeinen (groß, Dativ auf -en)."
+       }
+      ]
+     }
+    },
+    {
+     "id": "sb-4-3",
+     "type": "info",
+     "title": "Deine Zeit: 15 Minuten für 22 Lücken",
+     "minutes": 4,
+     "text": "Für Leseverstehen und Sprachbausteine hast du zusammen 90 Minuten, und niemand sagt dir, wann du wechseln sollst. Viele verlieren Punkte nicht aus Unwissen, sondern weil sie bei den Sprachbausteinen zu lange grübeln oder gar nicht mehr dazu kommen.\n\nBewährt hat sich dieser Plan: Du gehst den Text einmal zügig durch und löst alles, was du sofort weißt. Das sind meist 14 bis 16 Lücken in sieben bis acht Minuten. Im zweiten Durchgang nimmst du dir die markierten Lücken vor und schließt aus. In der letzten Minute prüfst du, ob auf dem Antwortbogen wirklich 22 Kreuze stehen.\n\nManche beginnen die 90 Minuten sogar mit den Sprachbausteinen, weil sie schnelle, sichere Punkte bringen. Probiere in den Modelltests aus, welche Reihenfolge dir liegt.",
+     "rules": [
+      {
+       "rule": "Erster Durchgang: lesen und sofort lösen, was sicher ist. Unsichere Lücken markieren.",
+       "example": "etwa 8 Minuten"
+      },
+      {
+       "rule": "Zweiter Durchgang: markierte Lücken – ausschließen, Satz innerlich sprechen, entscheiden.",
+       "example": "etwa 5 Minuten"
+      },
+      {
+       "rule": "Kontrolle: 22 Kreuze? Keine Zeile verrutscht?",
+       "example": "etwa 2 Minuten"
+      },
+      {
+       "rule": "Ändere eine Antwort nur, wenn du einen Grund nennen kannst.",
+       "example": "„Das Verb steht am Ende, also doch obwohl“ ist ein Grund. „Klingt irgendwie komisch“ ist keiner."
+      }
+     ],
+     "items": [
+      {
+       "question": "Du hast noch zwei Minuten und bei drei Lücken keine Ahnung. Was tust du?",
+       "options": [
+        "Ich lasse sie leer, damit ich keinen Fehler mache.",
+        "Ich kreuze bei allen dreien etwas an.",
+        "Ich verwende die ganze Zeit auf eine der drei Lücken."
+       ],
+       "answer": 1,
+       "explanation": "Für falsche Antworten gibt es keinen Abzug. Eine leere Lücke bringt sicher null Punkte, ein Kreuz vielleicht einen."
+      },
+      {
+       "question": "Bei einer Lücke schwankst du seit einer Minute zwischen zwei Möglichkeiten. Was ist sinnvoll?",
+       "options": [
+        "Weiter überlegen, bis ich sicher bin.",
+        "Die Lücke markieren, vorläufig ankreuzen und weitergehen.",
+        "Die Lücke überspringen und später entscheiden, ohne etwas anzukreuzen."
+       ],
+       "answer": 1,
+       "explanation": "Jede Lücke zählt nur einen Punkt. Mit einem vorläufigen Kreuz ist der Punkt möglich, auch wenn du später nicht mehr zurückkommst."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "st5",
+   "title": "Fast allein: siebzehn Lücken",
+   "goal": "Ich kann einen fast prüfungslangen Text in zwölf Minuten bearbeiten und meine Fehler selbst einordnen.",
+   "help": "wenig",
+   "steps": [
+    {
+     "id": "sb-5-1",
+     "type": "aufgaben",
+     "title": "Aufwärmen: acht Lücken in drei Minuten",
+     "minutes": 4,
+     "lead": "Acht Lücken aus allen Bereichen. Arbeite zügig: höchstens zwanzig Sekunden pro Satz.",
+     "items": [
+      {
+       "text": "Die Mieten sind stark gestiegen, {zumal} in den Stadtteilen rund um den Campus.",
+       "choices": [
+        "sofern",
+        "zumal",
+        "indem",
+        "obwohl"
+       ],
+       "explanation": "zumal kann auch ohne Verb stehen und bedeutet dann „vor allem“. Die anderen drei brauchen einen vollständigen Nebensatz."
+      },
+      {
+       "text": "Die Firma, für {deren} Produkte geworben wird, hat die Studie selbst bezahlt.",
+       "choices": [
+        "dessen",
+        "die",
+        "deren",
+        "denen"
+       ],
+       "explanation": "Genitiv, Bezugswort „die Firma“ (feminin): deren Produkte. Die Präposition „für“ gehört zu „Produkte“."
+      },
+      {
+       "text": "Die Frage, ob das Modell übertragbar ist, {ist} noch zu klären.",
+       "choices": [
+        "hat",
+        "wird",
+        "ist",
+        "lässt"
+       ],
+       "explanation": "sein + zu + Infinitiv: ist zu klären (= muss geklärt werden)."
+      },
+      {
+       "text": "Der Verband übte scharfe {Kritik} an den geplanten Kürzungen.",
+       "choices": [
+        "Kritik",
+        "Meinung",
+        "Frage",
+        "Ablehnung"
+       ],
+       "explanation": "Kritik üben an. Die anderen Nomen verbinden sich nicht mit „üben“."
+      },
+      {
+       "text": "Die Ergebnisse sind nur bedingt auf andere Länder {übertragbar}.",
+       "choices": [
+        "übertragend",
+        "übertragen",
+        "übertragbar",
+        "zu übertragend"
+       ],
+       "explanation": "Adjektiv auf -bar: Sie können nur bedingt übertragen werden."
+      },
+      {
+       "text": "Sie zweifelt {an} der Aussagekraft so kleiner Stichproben.",
+       "choices": [
+        "über",
+        "an",
+        "von",
+        "auf"
+       ],
+       "explanation": "zweifeln an (Dativ)."
+      },
+      {
+       "text": "Nach langem {Zögern} stimmte der Senat dem Antrag zu.",
+       "choices": [
+        "zögern",
+        "Zögern",
+        "gezögert",
+        "zögernd"
+       ],
+       "explanation": "Präposition und Adjektiv vor der Lücke zeigen: nominalisiertes Verb, also groß."
+      },
+      {
+       "text": "Die Teilnehmenden gaben an, sie {hätten} von dem Angebot nichts gewusst.",
+       "choices": [
+        "haben",
+        "hätten",
+        "habe",
+        "seien"
+       ],
+       "explanation": "Indirekte Rede im Plural: Der Konjunktiv I „haben“ ist vom Indikativ nicht zu unterscheiden, deshalb Konjunktiv II hätten."
+      }
+     ]
+    },
+    {
+     "id": "sb-5-2",
+     "type": "teil",
+     "kind": "sb",
+     "title": "Siebzehn Lücken ohne Hinweise",
+     "minutes": 16,
+     "intro": "Ein Text von rund 250 Wörtern mit siebzehn Lücken. Stell dir eine Uhr auf zwölf Minuten.",
+     "tip": "Zwei Durchgänge: erst alles lösen, was du sofort weißt, dann die markierten Lücken. Lies jeden Satz bis zum Punkt und lass keine Lücke leer.",
+     "data": {
+      "title": "Wissen für alle?",
+      "text": "Wer eine wissenschaftliche Zeitschrift lesen möchte, stößt häufig auf eine Bezahlschranke. Dabei wird ein Großteil der Forschung, {1} Ergebnisse dort erscheinen, aus Steuermitteln finanziert. Die Öffentlichkeit zahlt also doppelt: zunächst für die Forschung selbst und anschließend für den Zugang {2} ihren Ergebnissen. Vor diesem Hintergrund {3} die Forderung nach freiem Zugang, dem sogenannten Open Access, seit Jahren an Gewicht.\n\nDie Befürworter argumentieren, frei verfügbare Aufsätze {4} häufiger gelesen und zitiert als kostenpflichtige. {5} profitierten Forschende in ärmeren Ländern, deren Bibliotheken sich teure Abonnements nicht leisten können. Eine Untersuchung der Hochschule Tannrode kommt zu dem {6}, dass frei zugängliche Artikel im Durchschnitt um ein Drittel häufiger heruntergeladen werden. Auch Lehrkräfte, Ärztinnen oder Journalisten, die keiner Hochschule angehören, erhalten auf diese Weise Zugang zum aktuellen Stand der Forschung.\n\n{7} überzeugend diese Argumente klingen, so wenig ist die Frage der Finanzierung geklärt. Verlage verlangen von den Autorinnen und Autoren inzwischen Gebühren, {8} sich bei renommierten Zeitschriften auf mehrere Tausend Euro belaufen. Für Nachwuchsforschende ohne eigenes Budget stellt dies ein {9} Hindernis dar. Hinzu kommt, {10} sogenannte Raubverlage das Modell ausnutzen: Sie veröffentlichen gegen Bezahlung nahezu jeden Text, {11} ihn fachlich prüfen zu lassen. Für Laien ist kaum zu erkennen, ob eine Zeitschrift seriös arbeitet.\n\nEinige Universitäten haben {12} eigene Publikationsfonds eingerichtet, aus denen die Gebühren beglichen werden. Ob diese Mittel {13} Dauer ausreichen, ist fraglich, {14} die Zahl der Veröffentlichungen stetig wächst. Langfristig {15} sich das Problem wohl nur lösen, wenn Hochschulen und Förderorganisationen die Verhandlungen mit den Verlagen gemeinsam führen. Bis dahin bleibt Forschenden nichts anderes {16}, als bei jeder Veröffentlichung abzuwägen, welcher Weg den eigenen Zielen am {17} entspricht.",
+      "gaps": [
+       {
+        "options": [
+         "dessen",
+         "derer",
+         "deren",
+         "denen"
+        ],
+        "answer": 2,
+        "explanation": "Grammatik: Relativpronomen im Genitiv, Bezugswort „die Forschung“ (feminin) – deren Ergebnisse. „derer“ steht nur als vorausweisendes Demonstrativpronomen (die Zahl derer, die …)."
+       },
+       {
+        "options": [
+         "an",
+         "zu",
+         "für",
+         "auf"
+        ],
+        "answer": 1,
+        "explanation": "Wortschatz: der Zugang zu (Dativ)."
+       },
+       {
+        "options": [
+         "nimmt",
+         "bekommt",
+         "erhält",
+         "gewinnt"
+        ],
+        "answer": 3,
+        "explanation": "Wortschatz: an Gewicht gewinnen (wie: an Bedeutung gewinnen). Mit „nimmt“ müsste am Satzende „zu“ stehen."
+       },
+       {
+        "options": [
+         "würden",
+         "wurden",
+         "worden",
+         "wird"
+        ],
+        "answer": 0,
+        "explanation": "Grammatik: indirekte Rede nach „argumentieren“ im Plural. Der Konjunktiv I „werden“ wäre vom Indikativ nicht zu unterscheiden, deshalb Konjunktiv II: würden … gelesen. Auch „profitierten“ im nächsten Satz ist Konjunktiv II."
+       },
+       {
+        "options": [
+         "Zumal",
+         "Indem",
+         "Zudem",
+         "Trotzdem"
+        ],
+        "answer": 2,
+        "explanation": "Grammatik: Das Verb „profitierten“ steht direkt nach der Lücke, also ein Adverb. Es folgt ein weiteres Argument derselben Seite: zudem. „Trotzdem“ würde einen Gegensatz behaupten, „Zumal“ und „Indem“ leiten Nebensätze ein."
+       },
+       {
+        "options": [
+         "Ereignis",
+         "Ergebnis",
+         "Erzeugnis",
+         "Erlebnis"
+        ],
+        "answer": 1,
+        "explanation": "Wortschatz: zu dem Ergebnis kommen, dass …"
+       },
+       {
+        "options": [
+         "Wie",
+         "Als",
+         "Zwar",
+         "So"
+        ],
+        "answer": 3,
+        "explanation": "Grammatik: die Entsprechung „So … (auch), so …“ drückt einen Gegensatz aus – So überzeugend die Argumente klingen, so wenig ist … geklärt."
+       },
+       {
+        "options": [
+         "deren",
+         "die",
+         "denen",
+         "welchen"
+        ],
+        "answer": 1,
+        "explanation": "Grammatik: Das Relativpronomen ist Subjekt des Relativsatzes (Die Gebühren belaufen sich auf …) – Nominativ Plural: die."
+       },
+       {
+        "options": [
+         "erheblicher",
+         "erheblichen",
+         "erhebliches",
+         "erhebliche"
+        ],
+        "answer": 2,
+        "explanation": "Grammatik: „ein Hindernis“ ist neutral und steht im Akkusativ; nach „ein“ trägt das Adjektiv die Endung -es."
+       },
+       {
+        "options": [
+         "das",
+         "dass",
+         "weil",
+         "was"
+        ],
+        "answer": 1,
+        "explanation": "Rechtschreibung und Grammatik: „Hinzu kommt, dass …“ – Subjunktion mit ss. Ein Bezugswort für das Relativpronomen „das“ gibt es nicht."
+       },
+       {
+        "options": [
+         "als",
+         "damit",
+         "ohne",
+         "indem"
+        ],
+        "answer": 2,
+        "explanation": "Grammatik: Am Ende steht ein Infinitiv mit zu (prüfen zu lassen). Nur „ohne“ leitet einen solchen Infinitivsatz ein; „damit“ und „indem“ verlangen ein konjugiertes Verb."
+       },
+       {
+        "options": [
+         "weshalb",
+         "deshalb",
+         "weil",
+         "denn"
+        ],
+        "answer": 1,
+        "explanation": "Grammatik: Die Lücke steht im Mittelfeld des Hauptsatzes, also ein Adverb: deshalb. „weshalb“ und „weil“ leiten Nebensätze ein, „denn“ steht zwischen zwei Hauptsätzen."
+       },
+       {
+        "options": [
+         "für",
+         "in",
+         "über",
+         "auf"
+        ],
+        "answer": 3,
+        "explanation": "Wortschatz: auf Dauer = langfristig."
+       },
+       {
+        "options": [
+         "obwohl",
+         "sodass",
+         "zumal",
+         "dennoch"
+        ],
+        "answer": 2,
+        "explanation": "Grammatik und Bedeutung: Verb am Ende, also Subjunktion; die wachsende Zahl ist ein zusätzlicher Grund für den Zweifel – zumal. „obwohl“ und „sodass“ ergäben keinen Sinn."
+       },
+       {
+        "options": [
+         "kann",
+         "lässt",
+         "ist",
+         "wird"
+        ],
+        "answer": 1,
+        "explanation": "Grammatik: „sich“ + Infinitiv „lösen“ – Passiversatz mit lassen: lässt sich lösen (= kann gelöst werden)."
+       },
+       {
+        "options": [
+         "über",
+         "offen",
+         "übrig",
+         "zurück"
+        ],
+        "answer": 2,
+        "explanation": "Wortschatz: jemandem bleibt nichts anderes übrig, als …"
+       },
+       {
+        "options": [
+         "Besten",
+         "besten",
+         "bessten",
+         "bestem"
+        ],
+        "answer": 1,
+        "explanation": "Rechtschreibung: Superlativ mit „am“ schreibt man klein – am besten."
+       }
+      ]
+     }
+    },
+    {
+     "id": "sb-5-3",
+     "type": "info",
+     "title": "Fehler einordnen",
+     "minutes": 5,
+     "text": "Sieh dir jetzt jede Lücke an, die du falsch hattest, und ordne sie einer der drei Gruppen zu. So weißt du genau, was du vor der Generalprobe noch einmal üben musst.\n\nNotiere dir außerdem jede Verbindung, die du nicht kanntest, als ganzen Ausdruck: nicht „Gewicht“, sondern „an Gewicht gewinnen“. Fünf solche Ausdrücke pro Text ergeben in zehn Texten fünfzig feste Verbindungen – genau der Wortschatz, den dieser Prüfungsteil verlangt.",
+     "rules": [
+      {
+       "rule": "Satzbau nicht beachtet (Lücken 4, 5, 7, 11, 12, 14, 15): Du hast nach der Bedeutung gewählt, ohne auf das Verb zu sehen.",
+       "example": "Wiederhole „Konnektoren und ihre Wortstellung“ und „Der häufigste Fehler“."
+      },
+      {
+       "rule": "Form falsch (Lücken 1, 8, 9): Bezugswort, Kasus oder Endung nicht bestimmt.",
+       "example": "Wiederhole „Relativpronomen“ und „Partizipialattribute und Adjektivendungen“."
+      },
+      {
+       "rule": "Verbindung nicht gekannt (Lücken 2, 3, 6, 13, 16): Das ist Wortschatz und lässt sich nicht ableiten.",
+       "example": "Schreib den ganzen Ausdruck mit einem eigenen Beispielsatz auf."
+      },
+      {
+       "rule": "Schreibung (Lücken 10, 17): Probe nicht gemacht.",
+       "example": "dass: Lässt sich „welches“ einsetzen? am besten: Superlativ mit am, also klein."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "st6",
+   "title": "Wie in der Prüfung",
+   "goal": "Ich kann einen vollständigen Prüfungstext mit 22 Lücken in 15 Minuten ohne Hilfe bearbeiten.",
+   "help": "keine",
+   "steps": [
+    {
+     "id": "sb-6-1",
+     "type": "info",
+     "title": "Vor dem Start",
+     "minutes": 2,
+     "text": "Jetzt arbeitest du wie in der Prüfung: ein Text von gut 320 Wörtern, 22 Lücken, 15 Minuten, keine Hinweise. Leg das Handy weg, schließ andere Fenster und nimm dir vor, nichts nachzuschlagen.\n\nDie Uhr läuft, sobald du die Aufgabe öffnest. Wenn die Zeit abgelaufen ist, zählt, was angekreuzt ist – genau wie auf dem Antwortbogen.",
+     "rules": [
+      {
+       "rule": "Ganzen Satz lesen, Lückentyp bestimmen, ausschließen, innerlich sprechen.",
+       "example": "Etwa 40 Sekunden pro Lücke."
+      },
+      {
+       "rule": "Keine Lücke bleibt leer.",
+       "example": "22 Kreuze, bevor die Zeit abläuft."
+      }
+     ]
+    },
+    {
+     "id": "sb-6-2",
+     "type": "teil",
+     "kind": "sb",
+     "title": "Generalprobe: 22 Lücken in 15 Minuten",
+     "minutes": 15,
+     "seconds": 900,
+     "data": {
+      "title": "Wenn sich Ergebnisse nicht wiederholen lassen",
+      "text": "Wissenschaftliche Erkenntnisse gelten erst dann als gesichert, wenn sie von anderen Forschenden unter vergleichbaren Bedingungen bestätigt worden {1}. Genau daran mangelt es jedoch häufiger, {2} lange angenommen wurde. Als ein Team der Universität Hallstedt vor einigen Jahren hundert viel zitierte Studien wiederholte, ließ sich nicht einmal die Hälfte der ursprünglichen Befunde {3}. Seither ist in der Fachwelt von einer Vertrauenskrise die {4}. Betroffen sind keineswegs nur einzelne Fächer; ähnliche Befunde liegen inzwischen aus der Medizin, den Wirtschaftswissenschaften und der Bildungsforschung vor.\n\nDie Ursachen sind vielfältig. Zum einen stehen Forschende {5} erheblichem Druck, möglichst viel zu veröffentlichen, {6} ihre Karriere maßgeblich von der Zahl ihrer Aufsätze abhängt. Zum anderen bevorzugen Fachzeitschriften überraschende Ergebnisse, {7} unspektakuläre Bestätigungen kaum Aussicht auf Veröffentlichung haben. Wer eine bereits {8} Untersuchung lediglich wiederholt, kann damit selten Ansehen gewinnen. Hinzu kommen statistische Verfahren, {9} Schwächen seit Langem bekannt sind: Wird ein Datensatz nur oft genug ausgewertet, findet sich fast immer ein Zusammenhang, der {10} bedeutsam ist, tatsächlich aber auf Zufall beruht.\n\n{11} dieser Befunde haben zahlreiche Einrichtungen Konsequenzen {12}. So verlangen immer mehr Zeitschriften, dass Hypothesen und Auswertungspläne vor Beginn der Datenerhebung öffentlich hinterlegt werden. Auf diese Weise soll verhindert werden, dass Forschende ihre Fragestellung nachträglich an die Ergebnisse {13}. Darüber hinaus werden Rohdaten zunehmend frei zugänglich gemacht, {14} andere sie überprüfen können. Einige Förderorganisationen stellen inzwischen sogar eigene Mittel bereit, mit denen ausschließlich Wiederholungsstudien finanziert werden.\n\nManche Fachleute warnen {15} davor, die Lage zu dramatisieren. Dass sich ein Befund nicht bestätigen lässt, {16} nicht zwangsläufig, dass die ursprüngliche Studie fehlerhaft war; mitunter unterscheiden sich schlicht die untersuchten Gruppen. Die Soziologin Professor Irene Vasold gibt außerdem zu {17}, dass strengere Regeln vor allem kleine Arbeitsgruppen belasten, {18} es an Personal und Geld fehlt. Ein Labor mit drei Beschäftigten könne den zusätzlichen Aufwand kaum bewältigen.\n\nEinig ist man sich immerhin {19}, dass Wiederholungsstudien stärker gewürdigt werden müssen. Solange das {20} bekannter Ergebnisse als zweitklassige Arbeit gilt, wird sich an den Anreizen wenig ändern. Erst wenn Sorgfalt ebenso belohnt wird {21} Originalität, dürfte das Vertrauen {22} die Forschung wieder wachsen. Bis dahin bleibt jede einzelne Studie, was sie immer war: ein vorläufiger Beitrag, kein endgültiger Beweis.",
+      "gaps": [
+       {
+        "options": [
+         "haben",
+         "sind",
+         "werden",
+         "wurden"
+        ],
+        "answer": 1,
+        "explanation": "Grammatik: Passiv Perfekt – Partizip II + worden + sein: bestätigt worden sind."
+       },
+       {
+        "options": [
+         "wie",
+         "denn",
+         "als",
+         "so"
+        ],
+        "answer": 2,
+        "explanation": "Grammatik: Nach dem Komparativ „häufiger“ steht „als“."
+       },
+       {
+        "options": [
+         "bestätigt",
+         "bestätigen",
+         "zu bestätigen",
+         "bestätigend"
+        ],
+        "answer": 1,
+        "explanation": "Grammatik: Passiversatz sich lassen + Infinitiv ohne zu – ließ sich … bestätigen."
+       },
+       {
+        "options": [
+         "Sprache",
+         "Aussage",
+         "Meinung",
+         "Rede"
+        ],
+        "answer": 3,
+        "explanation": "Wortschatz: von etwas ist die Rede. Mit „Sprache“ hieße es: etwas kommt zur Sprache."
+       },
+       {
+        "options": [
+         "unter",
+         "in",
+         "bei",
+         "vor"
+        ],
+        "answer": 0,
+        "explanation": "Wortschatz: unter Druck stehen."
+       },
+       {
+        "options": [
+         "denn",
+         "deshalb",
+         "nämlich",
+         "da"
+        ],
+        "answer": 3,
+        "explanation": "Grammatik: Das Verb „abhängt“ steht am Ende, also eine Subjunktion: da. Nach „denn“ stünde das Verb an zweiter Stelle; „deshalb“ und „nämlich“ sind Adverbien."
+       },
+       {
+        "options": [
+         "dagegen",
+         "während",
+         "jedoch",
+         "hingegen"
+        ],
+        "answer": 1,
+        "explanation": "Grammatik: Alle vier drücken einen Gegensatz aus, aber das Verb „haben“ steht am Ende – nur „während“ ist eine Subjunktion."
+       },
+       {
+        "options": [
+         "durchführende",
+         "durchgeführten",
+         "durchgeführte",
+         "durchzuführende"
+        ],
+        "answer": 2,
+        "explanation": "Grammatik: eine Untersuchung, die bereits durchgeführt wurde – Partizip II; Akkusativ feminin nach „eine“: -e."
+       },
+       {
+        "options": [
+         "dessen",
+         "deren",
+         "denen",
+         "die"
+        ],
+        "answer": 1,
+        "explanation": "Grammatik: Relativpronomen im Genitiv, Bezugswort „Verfahren“ im Plural (das Verb „kommen“ zeigt es) – deren Schwächen."
+       },
+       {
+        "options": [
+         "anscheinend",
+         "offenbar",
+         "scheinbar",
+         "vermutlich"
+        ],
+        "answer": 2,
+        "explanation": "Wortschatz: Der Zusammenhang sieht nur bedeutsam aus, „tatsächlich aber“ beruht er auf Zufall – scheinbar. Die drei anderen würden sagen, dass er wahrscheinlich bedeutsam ist."
+       },
+       {
+        "options": [
+         "Entgegen",
+         "Zugunsten",
+         "Mittels",
+         "Angesichts"
+        ],
+        "answer": 3,
+        "explanation": "Grammatik und Bedeutung: Die Befunde sind der Anlass für die Konsequenzen – angesichts + Genitiv. „Entgegen“ verlangt den Dativ und einen Gegensatz, „zugunsten“ und „mittels“ passen inhaltlich nicht."
+       },
+       {
+        "options": [
+         "gezogen",
+         "genommen",
+         "gemacht",
+         "gebracht"
+        ],
+        "answer": 0,
+        "explanation": "Wortschatz: Konsequenzen ziehen."
+       },
+       {
+        "options": [
+         "anpasst",
+         "angepasst",
+         "anpassen",
+         "anzupassen"
+        ],
+        "answer": 2,
+        "explanation": "Grammatik: dass-Satz mit dem Subjekt „Forschende“ im Plural; das konjugierte Verb steht ungetrennt am Ende – anpassen."
+       },
+       {
+        "options": [
+         "um",
+         "dafür",
+         "dazu",
+         "damit"
+        ],
+        "answer": 3,
+        "explanation": "Grammatik: Finalsatz mit eigenem Subjekt („andere“) und konjugiertem Verb – damit. „um“ verlangt einen Infinitiv mit zu; „dafür“ und „dazu“ leiten keinen Nebensatz ein."
+       },
+       {
+        "options": [
+         "obwohl",
+         "allerdings",
+         "sondern",
+         "wenngleich"
+        ],
+        "answer": 1,
+        "explanation": "Grammatik: Die Lücke steht im Mittelfeld eines Hauptsatzes – dort kann nur das Adverb „allerdings“ stehen."
+       },
+       {
+        "options": [
+         "bedeuten",
+         "bedeutend",
+         "bedeutet",
+         "gedeutet"
+        ],
+        "answer": 2,
+        "explanation": "Grammatik: Subjekt ist der vorangestellte dass-Satz, das Verb steht deshalb in der 3. Person Singular – bedeutet."
+       },
+       {
+        "options": [
+         "Bedenken",
+         "bedenken",
+         "bedacht",
+         "Bedenkens"
+        ],
+        "answer": 1,
+        "explanation": "Rechtschreibung: „zu bedenken geben“ – hier ist „bedenken“ ein Infinitiv mit zu und wird kleingeschrieben."
+       },
+       {
+        "options": [
+         "deren",
+         "die",
+         "denen",
+         "welche"
+        ],
+        "answer": 2,
+        "explanation": "Grammatik: „es fehlt jemandem an etwas“ verlangt den Dativ; Bezugswort „Arbeitsgruppen“ im Plural – denen."
+       },
+       {
+        "options": [
+         "daran",
+         "darin",
+         "dazu",
+         "davon"
+        ],
+        "answer": 1,
+        "explanation": "Wortschatz: sich einig sein in – „darin“ kündigt den dass-Satz an."
+       },
+       {
+        "options": [
+         "wiederholen",
+         "Widerholen",
+         "Wiederholen",
+         "widerholen"
+        ],
+        "answer": 2,
+        "explanation": "Rechtschreibung: nominalisiertes Verb nach dem Artikel „das“ – groß; „wieder“ (= noch einmal) mit ie."
+       },
+       {
+        "options": [
+         "als",
+         "wie",
+         "so",
+         "denn"
+        ],
+        "answer": 1,
+        "explanation": "Grammatik: Gleichheit wird mit „ebenso … wie“ ausgedrückt; „als“ steht nur nach dem Komparativ."
+       },
+       {
+        "options": [
+         "an",
+         "auf",
+         "in",
+         "für"
+        ],
+        "answer": 2,
+        "explanation": "Wortschatz: das Vertrauen in (Akkusativ) – das Vertrauen in die Forschung."
+       }
+      ]
+     }
+    },
+    {
+     "id": "sb-6-3",
+     "type": "info",
+     "title": "Auswerten und weitermachen",
+     "minutes": 5,
+     "text": "Zähle deine Punkte. Zum Bestehen brauchst du in der schriftlichen Prüfung insgesamt 60 Prozent; die Sprachbausteine sind dabei der Teil, in dem sich mit gezieltem Üben am schnellsten Punkte gewinnen lassen.\n\nAb 18 Punkten bist du sehr sicher: Halte das Niveau, indem du in jedem Modelltest auf die Zeit achtest. Mit 14 bis 17 Punkten bist du auf gutem Weg; meist fehlt es dann an einem bestimmten Lückentyp. Mit weniger als 14 Punkten solltest du die Bausteine der Stufen 2 und 3 noch einmal durcharbeiten, bevor du weitergehst.\n\nGeh auch diesmal jede falsche Lücke durch und frag dich: Habe ich den Satzbau übersehen, die Form nicht bestimmt, die Verbindung nicht gekannt oder die Schreibprobe nicht gemacht? Wiederhole dann genau den passenden Baustein.\n\nWenn du mit der Zeit nicht ausgekommen bist, übe die beiden Durchgänge: erst das Sichere, dann das Markierte. Mach anschließend mit den Modelltests auf der Seite „Prüfung“ weiter. Dort stehen die Sprachbausteine neben dem Leseverstehen, und du übst, dir die 90 Minuten selbst einzuteilen.",
+     "rules": [
+      {
+       "rule": "18 bis 22 Punkte: prüfungsreif.",
+       "example": "Weiter mit den Modelltests; achte auf die Zeit."
+      },
+      {
+       "rule": "14 bis 17 Punkte: solide, mit einer Schwachstelle.",
+       "example": "Fehler einordnen und den passenden Baustein wiederholen, dann Modelltests."
+      },
+      {
+       "rule": "Unter 14 Punkten: Grundlagen festigen.",
+       "example": "Stufen 2 und 3 wiederholen, danach die Texte mit zwölf und siebzehn Lücken noch einmal lösen."
+      },
+      {
+       "rule": "Sammle feste Verbindungen aus jedem Text.",
+       "example": "die Rede sein von, unter Druck stehen, Konsequenzen ziehen, zu bedenken geben, sich einig sein in"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

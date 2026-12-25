@@ -1,0 +1,952 @@
+{
+ "id": "mt-01",
+ "title": "Modelltest 1",
+ "description": "Ein Modelltest auf Prüfungsniveau rund um Schlaf und Gedächtnis, studentisches Wohnen, Bürgerwissenschaft, Stipendien, Anwesenheitspflicht, Studienzweifel und die Bibliothek im Wandel.",
+ "color": "sky",
+ "difficulty": "pruefung",
+ "lv1": {
+  "title": "Lernen über Nacht: Was der Schlaf mit dem Gelernten macht",
+  "text": "Wer vor einer wichtigen Prüfung steht, kennt die Versuchung: noch eine Nacht durcharbeiten, um den Stoff endlich in den Kopf zu bekommen. {1} Denn was tagsüber gelernt wurde, ist am Abend noch keineswegs sicher gespeichert. Ob es bleibt oder verloren geht, entscheidet sich zu einem guten Teil in den Stunden danach.\n\nNeue Informationen gelangen zunächst in den Hippocampus, eine Hirnregion, die wie ein Zwischenspeicher arbeitet. Seine Kapazität ist begrenzt, und die dort abgelegten Inhalte sind störanfällig: Schon das nächste Erlebnis kann sie überlagern. {2} Erst dort, in der Großhirnrinde, werden sie mit vorhandenem Wissen verknüpft und können über Jahre hinweg erhalten bleiben.\n\nDiese Übertragung findet vor allem im Tiefschlaf statt. Während der Körper ruht, spielt das Gehirn die Erlebnisse des Tages noch einmal durch, und zwar in stark beschleunigter Form. {3} Die Tiere, die tagsüber einen Weg durch ein Labyrinth gelernt hatten, zeigten im Schlaf dieselben Muster von Nervenaktivität wie zuvor beim Laufen.\n\nDass der Vorgang auch beim Menschen eine Rolle spielt, legen zahlreiche Experimente nahe. In einer typischen Untersuchung lernen zwei Gruppen von Versuchspersonen am Abend dieselbe Liste von Vokabeln. Die eine Gruppe darf anschließend schlafen, die andere bleibt die ganze Nacht wach. {4} Der Unterschied bleibt sogar bestehen, wenn die Wachgebliebenen den versäumten Schlaf in der folgenden Nacht nachholen dürfen. Was in der ersten Nacht nicht gefestigt wurde, lässt sich später offenbar nur noch teilweise retten.\n\nAllerdings wird im Schlaf nicht alles gleichermaßen gefestigt. Das Gehirn trifft offenbar eine Auswahl. {5} Wer also weiß, dass er den Stoff bald brauchen wird, behält ihn besser als jemand, der ohne erkennbares Ziel lernt. Auch Gefühle wirken wie eine Markierung: Was uns bewegt hat, wird eher aufbewahrt als Gleichgültiges.\n\nFür den Studienalltag lassen sich daraus einfache Schlüsse ziehen. Es lohnt sich, schwierigen Stoff am Abend zu wiederholen und danach bald zu Bett zu gehen. Ebenso sinnvoll ist es, das Lernen über mehrere Tage zu verteilen, damit zwischen den Einheiten jeweils eine Nacht liegt. {6} Zwanzig Minuten am frühen Nachmittag genügen in manchen Studien bereits, um die Leistung messbar zu verbessern.\n\nVor übertriebenen Erwartungen warnen Forschende dennoch. Die Hoffnung, man könne sich im Schlaf völlig neues Wissen aneignen, etwa indem man nachts eine Sprachaufnahme laufen lässt, hat sich bislang nicht erfüllt. Schlaf ersetzt das Lernen nicht, er vollendet es.",
+  "options": [
+   "Bevorzugt gesichert werden jene Inhalte, die zuvor als wichtig für die Zukunft eingestuft wurden.",
+   "Diese Ergebnisse ließen sich in späteren Versuchen mit älteren Teilnehmern allerdings nicht bestätigen.",
+   "Aus Sicht der Schlafforschung ist genau das jedoch die schlechteste aller Strategien.",
+   "Beobachtet wurde dieses nächtliche Wiederholen zuerst bei Ratten, deren Hirnaktivität man im Schlaf aufzeichnete.",
+   "Selbst ein kurzer Mittagsschlaf kann Untersuchungen zufolge einen ähnlichen Effekt haben.",
+   "Dauerhaft behalten werden sie nur, wenn sie rechtzeitig in den Langzeitspeicher des Gehirns übertragen werden.",
+   "Im Traumschlaf dagegen verarbeitet das Gehirn vor allem Bewegungsabläufe, etwa beim Erlernen eines Instruments.",
+   "Bei der Abfrage am nächsten Abend erinnern sich die Ausgeschlafenen an deutlich mehr Wörter."
+  ],
+  "answers": [
+   2,
+   5,
+   3,
+   7,
+   0,
+   4
+  ],
+  "explanations": [
+   "„Genau das“ greift die Versuchung auf, die Nacht durchzuarbeiten; „jedoch“ widerspricht ihr, und der Folgesatz mit „Denn“ liefert die Begründung für dieses Urteil.",
+   "„Sie“ bezieht sich auf die störanfälligen Inhalte im Zwischenspeicher; der „Langzeitspeicher“ wird im nächsten Satz mit „Erst dort, in der Großhirnrinde“ wieder aufgenommen.",
+   "„Dieses nächtliche Wiederholen“ verweist auf das Durchspielen der Erlebnisse im Satz davor; „Die Tiere“ im Satz danach braucht die Ratten als Bezug.",
+   "Nach der Beschreibung des Versuchs fehlt das Ergebnis; „Der Unterschied“ im Folgesatz setzt voraus, dass die Ausgeschlafenen besser abschneiden als die Wachgebliebenen.",
+   "Der Satz erklärt, worin die „Auswahl“ des Gehirns besteht; die Folgerung „Wer also weiß, dass er den Stoff bald brauchen wird“ baut auf „wichtig für die Zukunft“ auf.",
+   "„Selbst“ und „einen ähnlichen Effekt“ führen die Reihe der Lerntipps fort; die „zwanzig Minuten am frühen Nachmittag“ danach beziehen sich auf den Mittagsschlaf."
+  ]
+ },
+ "lv2": {
+  "title": "Wo wohnen im Studium? Fünf Wohnformen im Vergleich",
+  "sections": [
+   "Das Wohnheim ist für viele die erste Adresse am Studienort, und das aus gutem Grund: Die Miete liegt deutlich unter dem, was auf dem freien Markt verlangt wird, und sie enthält in der Regel bereits Strom, Heizung und Internet. Hinzu kommt die Lage, denn die meisten Häuser stehen in der Nähe des Campus. Wer neu in der Stadt ist, findet auf dem Flur und in der Gemeinschaftsküche schnell Anschluss, oft auch an Studierende aus anderen Ländern. Die Zimmer sind allerdings klein, und in den Wochen vor den Prüfungen ist es nicht überall so still, wie man es sich wünschen würde. Der größte Haken liegt jedoch vor dem Einzug: Die Plätze reichen bei Weitem nicht für alle. Wer seinen Antrag erst stellt, wenn die Zulassung im Briefkasten liegt, landet meist auf einer langen Warteliste und muss sich für das erste Semester etwas anderes suchen.",
+   "In einer Wohngemeinschaft teilen sich mehrere Personen Küche, Bad und Kosten. Das macht auch größere Wohnungen in guter Lage bezahlbar, die sich allein niemand leisten könnte. Viele schätzen an der WG, dass immer jemand da ist, mit dem man kochen oder über das Seminar vom Vormittag reden kann. Freilich will das Zusammenleben geübt sein: Der Streit um den Putzplan ist sprichwörtlich, und wer vor einer Klausur Ruhe braucht, während nebenan gefeiert wird, lernt schnell, Kompromisse auszuhandeln. Schon der Weg ins Zimmer führt häufig über ein Auswahlgespräch, bei dem die Bewohner prüfen, ob jemand zu ihnen passt. Unterschätzt wird oft die vertragliche Seite. Steht nur ein Bewohner als Hauptmieter im Vertrag, so haftet er gegenüber dem Vermieter für die gesamte Miete und für Schäden, auch wenn ein Mitbewohner sie verursacht hat oder plötzlich auszieht.",
+   "Eine eigene kleine Wohnung verspricht, was die anderen Wohnformen nur eingeschränkt bieten: Unabhängigkeit. Niemand redet einem in den Tagesablauf hinein, die Küche sieht so aus, wie man sie hinterlassen hat, und zum Lernen muss man nicht in die Bibliothek ausweichen. Dieser Komfort ist freilich die teuerste Lösung. In vielen Hochschulstädten verschlingt ein Apartment mehr als die Hälfte des monatlichen Budgets, und wer keine großzügige Unterstützung von zu Hause erhält, muss die Differenz selbst erwirtschaften. Zwei oder drei Arbeitsschichten pro Woche fehlen dann als Lernzeit, was sich spätestens in der Prüfungsphase bemerkbar macht. Auch die Stille hat ihre Kehrseite. Gerade zu Beginn des Studiums, wenn man noch kaum jemanden kennt, kann die eigene Wohnung zu einem einsamen Ort werden. Wer allein wohnt, sollte sich deshalb bewusst um Gesellschaft bemühen, etwa im Hochschulsport oder in einer Lerngruppe.",
+   "Ein beträchtlicher Teil der Studierenden bleibt zunächst im Elternhaus wohnen. Finanziell ist das kaum zu schlagen: Miete fällt nicht an, der Kühlschrank ist gefüllt, und das vertraute Zimmer bietet meist gute Bedingungen zum Arbeiten. Der Preis dafür wird in Stunden bezahlt. Wer täglich eine Stunde oder länger zur Hochschule pendelt, richtet seinen Tag nach dem Fahrplan aus und verabschiedet sich oft gerade dann, wenn es interessant wird: Abendvorträge, Treffen der Fachschaft oder das spontane Zusammensitzen nach dem Seminar finden ohne die Pendler statt. Viele berichten, dass sie die Hochschule eher wie eine Schule erleben, zu der man morgens fährt und die man nachmittags wieder verlässt. Hinzu kommt, dass sich an den Rollen in der Familie wenig ändert. Wer mit Anfang zwanzig noch gefragt wird, wann er nach Hause kommt, hat es schwerer, einen eigenen Lebensrhythmus zu entwickeln.",
+   "Weniger bekannt ist das Modell „Wohnen für Hilfe“, das in vielen Hochschulstädten vom Studierendenwerk vermittelt wird. Ältere Menschen, deren Wohnung nach dem Auszug der Kinder zu groß geworden ist, stellen ein Zimmer zur Verfügung. Statt Miete zu zahlen, unterstützen die Studierenden sie im Alltag: beim Einkaufen, im Garten oder am Computer. Als Maßstab gilt meist eine Stunde Unterstützung im Monat für jeden Quadratmeter des Zimmers; lediglich die Nebenkosten werden in Geld beglichen. Was genau zu tun ist, halten beide Seiten vor dem Einzug schriftlich fest. Eine Grenze ziehen die Vermittlungsstellen überall: Pflegerische Aufgaben, etwa Hilfe beim Waschen oder bei der Einnahme von Medikamenten, gehören nicht zur Vereinbarung und dürfen auch nicht nachträglich eingefordert werden. Das Modell eignet sich für Menschen, die verlässlich sind und Freude am Kontakt zwischen den Generationen haben. Wer vor allem seine Ruhe sucht, wird hier nicht glücklich."
+  ],
+  "items": [
+   {
+    "statement": "… wird deutlich, dass es zu spät sein kann, sich erst nach der Zusage für den Studienplatz um die Unterkunft zu kümmern?",
+    "answer": 0,
+    "explanation": "Abschnitt a: Wer den Antrag erst stellt, „wenn die Zulassung im Briefkasten liegt“, landet auf der Warteliste. Das Auswahlgespräch in b betrifft die Eignung, nicht den Zeitpunkt."
+   },
+   {
+    "statement": "… wird erwähnt, dass die Vereinbarung bestimmte Tätigkeiten ausdrücklich ausschließt?",
+    "answer": 4,
+    "explanation": "Abschnitt e: Pflegerische Aufgaben „gehören nicht zur Vereinbarung und dürfen auch nicht nachträglich eingefordert werden“."
+   },
+   {
+    "statement": "… ist von einem finanziellen Risiko die Rede, das eine Person stellvertretend für andere trägt?",
+    "answer": 1,
+    "explanation": "Abschnitt b: Der Hauptmieter haftet für die gesamte Miete und für Schäden, auch wenn ein Mitbewohner sie verursacht hat. In c geht es um hohe Kosten, aber nur um die eigenen."
+   },
+   {
+    "statement": "… wird beschrieben, dass der Weg zur Hochschule die Teilnahme am studentischen Leben einschränkt?",
+    "answer": 3,
+    "explanation": "Abschnitt d: Wer pendelt, verpasst Abendvorträge, Fachschaftstreffen und das Zusammensitzen nach dem Seminar. Die Einsamkeit in c hat nichts mit dem Weg zu tun."
+   },
+   {
+    "statement": "… wird eingeräumt, dass die Wohnform zu Erwerbsarbeit zwingen kann, die dem Studium Zeit entzieht?",
+    "answer": 2,
+    "explanation": "Abschnitt c: Wer die teure Wohnung selbst finanzieren muss, dem fehlen „zwei oder drei Arbeitsschichten pro Woche“ als Lernzeit. Die Hilfe in e ist Gegenleistung für das Zimmer, keine Erwerbsarbeit, und ein Nachteil für das Studium wird dort nicht genannt."
+   },
+   {
+    "statement": "… wird eine Faustregel genannt, nach der sich der Umfang der Gegenleistung bemisst?",
+    "answer": 4,
+    "explanation": "Abschnitt e: „eine Stunde Unterstützung im Monat für jeden Quadratmeter des Zimmers“. Nur hier wird die Gegenleistung nicht in Geld, sondern nach einer Regel in Zeit berechnet."
+   }
+  ]
+ },
+ "lv3": {
+  "title": "Wenn Laien mitforschen",
+  "text": "Sonntagmorgen, kurz nach neun, in einer Kleingartenanlage am Stadtrand. Herbert Kühn, pensionierter Berufsschullehrer, geht langsam den Hauptweg entlang, bleibt an einem Sommerflieder stehen und zückt sein Telefon. Ein Tagpfauenauge, zwei Kohlweißlinge, ein Falter, bei dem er sich nicht sicher ist und den er deshalb fotografiert. Fünfzehn Minuten dauert sein Rundgang, wie jede Woche, dann schickt er seine Liste ab. Kühn ist einer von rund viertausend Freiwilligen, die für das Projekt „Falterblick“ Schmetterlinge zählen. Ausgewertet werden die Meldungen an einem Institut für Biodiversitätsforschung, dessen Mitarbeiter die meisten dieser Helfer nie persönlich kennenlernen werden.\n\nWas Kühn betreibt, heißt in der Fachsprache „Citizen Science“, auf Deutsch Bürgerwissenschaft: Menschen, die nicht beruflich in der Forschung tätig sind, wirken an wissenschaftlichen Vorhaben mit. Das klingt nach einer Erfindung des Internetzeitalters, ist es aber nicht. Bis weit ins neunzehnte Jahrhundert hinein wurde Forschung zu einem großen Teil von Privatleuten betrieben: von Pfarrern, die das Wetter aufzeichneten, von Ärzten, die Pflanzen sammelten, von Lehrern, die Sterne beobachteten. Erst als die Wissenschaft zum Beruf wurde und in Institute und Labore einzog, gerieten die Amateure an den Rand. Neu ist heute also nicht die Idee, sondern das Ausmaß. Seit beinahe jeder ein Gerät in der Tasche trägt, das fotografieren, den Standort bestimmen und Daten versenden kann, lassen sich Tausende von Helfern mit geringem Aufwand einbinden.\n\nDabei ist die Beteiligung sehr unterschiedlich tief. In der großen Mehrzahl der Vorhaben beschränkt sie sich auf das Sammeln: Die Freiwilligen zählen Vögel, messen die Luftqualität vor ihrer Haustür oder melden, wann im Frühjahr die ersten Apfelbäume blühen. In einem Vorhaben zur Lichtverschmutzung etwa schätzen Teilnehmende ab, wie viele Sterne sie nachts über ihrem Wohnort noch erkennen können. Seltener werden sie an der Auswertung beteiligt, etwa wenn sie am Bildschirm Aufnahmen ferner Galaxien nach ihrer Form sortieren oder handschriftliche Schiffstagebücher aus vergangenen Jahrhunderten abtippen, damit Klimaforscher die darin enthaltenen Wetterdaten nutzen können. Und nur in wenigen Projekten entscheiden Laien von Anfang an mit, welche Fragen überhaupt untersucht werden sollen.\n\nFür die Wissenschaft liegt der Nutzen auf der Hand. „Wir sind zwölf Leute“, sagt die Biologin Katrin Wessel, die „Falterblick“ leitet. „Wenn wir selbst hinausgingen, könnten wir vielleicht dreißig Standorte im Jahr betreuen. Unsere Freiwilligen decken mehr als zweitausend ab, und zwar Woche für Woche.“ Im vergangenen Jahr seien auf diese Weise mehr als achtzigtausend einzelne Beobachtungen zusammengekommen. Daten in dieser Dichte und über eine solche Fläche hinweg ließen sich mit bezahltem Personal schlicht nicht erheben, kein Geldgeber würde das finanzieren. Besonders wertvoll seien lange Zeitreihen: Erst wenn über viele Jahre am selben Ort gezählt werde, lasse sich erkennen, ob eine Art wirklich seltener werde oder nur ein schlechtes Jahr gehabt habe.\n\nDoch wie verlässlich sind Daten, die von Ungeübten stammen? Die Skepsis in Fachkreisen war lange groß, und sie ist nicht unbegründet. Zum einen werden ähnliche Arten verwechselt. Der Zitronenfalter ist unverwechselbar, bei den kleinen braunen Dickkopffaltern dagegen tun sich selbst Geübte schwer. Zum anderen, und das wiegt schwerer, beobachten Freiwillige nicht zufällig. Sie gehen bei Sonnenschein hinaus und nicht bei Nieselregen, sie zählen dort, wo sie wohnen, also eher in Städten als in abgelegenen Mooren, und sie melden mit Vorliebe, was ihnen auffällig oder besonders vorkommt, während das Alltägliche unter den Tisch fällt. So entsteht ein verzerrtes Bild, selbst wenn jede einzelne Meldung stimmt.\n\nDie Projekte haben darauf reagiert. Bei „Falterblick“ durchlaufen alle Neuen eine Schulung, zweifelhafte Funde müssen mit einem Foto belegt werden, das eine Fachkraft überprüft, und die festen Zählstrecken sorgen dafür, dass auch dann gezählt wird, wenn wenig fliegt. Was übrig bleibt, wird mit statistischen Verfahren korrigiert. Dass sich der Aufwand lohnt, zeigt eine Vergleichsstudie, für die Wessels Gruppe Freiwillige und ausgebildete Biologen dieselben Strecken ablaufen ließ. Bei den häufigen Arten kamen beide Gruppen zu nahezu gleichen Ergebnissen. Bei den seltenen dagegen lagen die Laien deutlich öfter daneben, weshalb solche Meldungen bis heute grundsätzlich nachgeprüft werden.\n\nGern wird betont, dass auch die Freiwilligen selbst profitieren. Sie lernen Arten kennen, und sie erfahren aus eigener Anschauung, wie mühsam gesichertes Wissen entsteht. Manche Befürworter erhoffen sich davon nichts Geringeres als ein neues Vertrauen der Gesellschaft in die Forschung. Der Soziologe Jonas Brandt, der Teilnehmende mehrerer Projekte befragt hat, dämpft diese Erwartung. Die Freiwilligen seien im Durchschnitt älter und formal höher gebildet als die Gesamtbevölkerung, und fast alle hätten sich schon vorher für Wissenschaft interessiert. „Wer der Forschung misstraut, zählt keine Schmetterlinge“, sagt Brandt. „Wir predigen zu den Bekehrten.“ Das spreche nicht gegen die Projekte, wohl aber gegen die allzu großen Versprechen, mit denen mancher Förderantrag geschmückt werde.\n\nAuch an anderer Stelle gibt es Kritik. Manche Beobachter sehen in der Bürgerwissenschaft eine elegante Methode, unbezahlte Arbeit einzuwerben, während an den Hochschulen Stellen gestrichen werden. Hinzu kommt die Frage der Anerkennung. In den Fachaufsätzen, die aus den Daten hervorgehen, stehen als Verfasser in aller Regel nur die Berufswissenschaftler; die Freiwilligen tauchen, wenn überhaupt, als anonyme Gruppe in der Danksagung auf. Einige Projekte versuchen gegenzusteuern, indem sie sämtliche Daten frei zugänglich machen und die Beteiligten regelmäßig über Ergebnisse informieren. Ein weiteres Problem ist die Finanzierung. Fördergelder werden meist für drei Jahre bewilligt, lange Zeitreihen aber brauchen Jahrzehnte. Läuft ein Projekt aus, bleiben Helfer zurück, die sich mit Recht fragen, wofür sie gezählt haben. Auch „Falterblick“ ist vorerst nur bis zum Ende des übernächsten Jahres gesichert; was danach kommt, weiß Wessel nicht.\n\nUnd dann ist da die Technik. Programme zur automatischen Bilderkennung bestimmen viele Arten inzwischen erstaunlich treffsicher. Manche Projekte setzen sie bereits ein, um eingesandte Fotos vorzusortieren, bevor ein Mensch sie ansieht. Werden die Freiwilligen damit überflüssig? Katrin Wessel schüttelt den Kopf. Die Software nehme den Menschen das Bestimmen ab, nicht das Beobachten. „Irgendjemand muss am Sonntagmorgen in diesen Garten gehen“, sagt sie. Eher würden sich die Aufgaben verschieben: weg vom Erkennen, hin zum genauen Hinsehen, wann, wo und unter welchen Umständen ein Tier auftaucht.\n\nBürgerwissenschaft ist demnach weder ein Allheilmittel noch eine Spielerei. Sie liefert Daten, die anders nicht zu bekommen wären, verlangt dafür aber sorgfältige Planung, ehrliche Kommunikation und einen langen Atem. Herbert Kühn hat seine Liste inzwischen abgeschickt. Der unbekannte Falter, schreibt ihm das Institut zwei Tage später, war ein Kleiner Fuchs.",
+  "items": [
+   {
+    "statement": "Herbert Kühn zählt für das Projekt Schmetterlinge, seit er im Ruhestand ist.",
+    "answer": "n",
+    "explanation": "Der Text nennt Kühn einen pensionierten Berufsschullehrer, der „wie jede Woche“ zählt. Seit wann er mitmacht, wird nicht gesagt."
+   },
+   {
+    "statement": "Dass Menschen ohne wissenschaftlichen Beruf forschen, ist eine Erscheinung der letzten Jahrzehnte.",
+    "answer": "f",
+    "explanation": "Das „klingt nach einer Erfindung des Internetzeitalters, ist es aber nicht“: Schon bis ins neunzehnte Jahrhundert forschten Pfarrer, Ärzte und Lehrer. Neu ist nur das Ausmaß."
+   },
+   {
+    "statement": "In den meisten Projekten besteht die Aufgabe der Freiwilligen allein darin, Daten zu erheben.",
+    "answer": "r",
+    "explanation": "„In der großen Mehrzahl der Vorhaben beschränkt sie sich auf das Sammeln“; Auswertung und Mitbestimmung sind seltener."
+   },
+   {
+    "statement": "Nach Darstellung von Katrin Wessel wäre eine Erhebung im heutigen Umfang mit angestellten Kräften nicht zu bezahlen.",
+    "answer": "r",
+    "explanation": "Daten in dieser Dichte ließen sich „mit bezahltem Personal schlicht nicht erheben, kein Geldgeber würde das finanzieren“."
+   },
+   {
+    "statement": "Freiwillige neigen dazu, eher Ungewöhnliches als Gewöhnliches zu melden.",
+    "answer": "r",
+    "explanation": "Sie melden „mit Vorliebe, was ihnen auffällig oder besonders vorkommt, während das Alltägliche unter den Tisch fällt“."
+   },
+   {
+    "statement": "Die Schulungen für neue Freiwillige finden bei „Falterblick“ überwiegend im Internet statt.",
+    "answer": "n",
+    "explanation": "Der Text sagt nur, dass alle Neuen eine Schulung durchlaufen. In welcher Form sie stattfindet, bleibt offen."
+   },
+   {
+    "statement": "In der Vergleichsstudie bestimmten die Laien auch seltene Arten etwa so zuverlässig wie die Fachleute.",
+    "answer": "f",
+    "explanation": "Nur bei den häufigen Arten waren die Ergebnisse nahezu gleich; bei den seltenen „lagen die Laien deutlich öfter daneben“."
+   },
+   {
+    "statement": "Laut Jonas Brandt gewinnen die Projekte vor allem Menschen, die der Wissenschaft zuvor fernstanden.",
+    "answer": "f",
+    "explanation": "Im Gegenteil: Fast alle Befragten hätten sich schon vorher für Wissenschaft interessiert, „wir predigen zu den Bekehrten“."
+   },
+   {
+    "statement": "Die Mehrheit der Freiwilligen würde sich für ihre Mitarbeit eine Bezahlung wünschen.",
+    "answer": "n",
+    "explanation": "Kritiker sprechen von unbezahlter Arbeit; was die Freiwilligen selbst sich wünschen, erfährt man nicht."
+   },
+   {
+    "statement": "Freiwillige werden in den wissenschaftlichen Veröffentlichungen üblicherweise namentlich als Mitverfasser genannt.",
+    "answer": "f",
+    "explanation": "Als Verfasser stehen „in aller Regel nur die Berufswissenschaftler“; die Freiwilligen erscheinen höchstens als anonyme Gruppe in der Danksagung."
+   },
+   {
+    "statement": "Katrin Wessel rechnet nicht damit, dass automatische Bilderkennung die Freiwilligen ersetzen wird.",
+    "answer": "r",
+    "explanation": "Sie „schüttelt den Kopf“: Die Software nehme das Bestimmen ab, nicht das Beobachten; die Aufgaben würden sich lediglich verschieben."
+   }
+  ],
+  "gist": {
+   "options": [
+    "Schmetterlinge zählen per App: Wie ein Naturschutzprojekt seine Helfer gewinnt",
+    "Forschen mit vielen Händen: Was Bürgerwissenschaft leistet und wo sie an Grenzen stößt",
+    "Laien statt Labor: Warum die Forschung künftig auf Berufswissenschaftler verzichten kann"
+   ],
+   "answer": 1,
+   "explanation": "Der Text wägt Nutzen (Datenmenge, Zeitreihen) und Probleme (Datenqualität, Reichweite, Anerkennung, Finanzierung) der Bürgerwissenschaft ab. Die erste Überschrift greift nur das Beispielprojekt auf, und wie Helfer gewonnen werden, ist gar nicht Thema; die dritte behauptet etwas, das der Text ausdrücklich verneint: Bürgerwissenschaft ergänzt die Forschung, sie ersetzt sie nicht."
+  }
+ },
+ "sb": {
+  "title": "Stipendien: mehr Chancen, als viele denken",
+  "text": "Viele Studierende gehen davon {1}, dass Stipendien nur für Überflieger mit Bestnoten gedacht sind. Dieser Irrtum {2} sich hartnäckig, {3} die Förderlandschaft in Deutschland weitaus vielfältiger ist, {4} gemeinhin angenommen wird. Neben den großen Begabtenförderungswerken gibt es Hunderte kleinerer Stiftungen, {5} Programme sich an ganz bestimmte Gruppen richten: an Studierende eines Fachs, einer Region oder mit einer besonderen Lebensgeschichte.\n\nBei der Auswahl spielen die Noten {6} eine Rolle, entscheidend ist jedoch häufig das gesellschaftliche Engagement. Wer sich ehrenamtlich für andere einsetzt, etwa in einem Verein oder in der Fachschaft, hat gute Aussichten, {7}. Auch Bewerberinnen und Bewerber, die als Erste in ihrer Familie studieren, werden von manchen Stiftungen gezielt {8}. Selbst wer nur durchschnittliche Leistungen vorweisen kann, sollte sich deshalb nicht von vornherein entmutigen lassen.\n\nDie Bewerbung selbst ist allerdings mit einigem Aufwand {9}. In der Regel müssen ein Lebenslauf, ein Motivationsschreiben {10} ein Gutachten einer Lehrperson eingereicht werden. Einige Stiftungen laden die Bewerber anschließend zu einem persönlichen Gespräch ein. {11} sorgfältiger diese Unterlagen vorbereitet sind, desto größer sind die {12}. Fachleute raten {13}, sich frühzeitig über die Fristen zu informieren, denn eine {14} Bewerbung wird meist gar nicht erst geprüft. {15} dieses Aufwands lohnt sich die Mühe.\n\nWer ein Stipendium erhält, profitiert nämlich nicht nur finanziell. Über die monatliche Zahlung {16} bieten viele Förderwerke Seminare, Sprachkurse und Kontakte zu Ehemaligen an, {17} sich später bei der Stellensuche als hilfreich erweisen kann. Manche Programme vermitteln außerdem Mentorinnen und Mentoren, die bei Fragen zum Studium oder zum Berufseinstieg weiterhelfen. Anders als ein Studienkredit muss ein Stipendium zudem nicht zurückgezahlt werden.\n\nDennoch sollte man sich nicht allein {18} diese Geldquelle verlassen. Selbst wenn alle formalen Voraussetzungen erfüllt sind, {19} kein Anspruch auf Förderung. Es empfiehlt sich daher, mehrere Wege der Finanzierung in {20} zu ziehen und rechtzeitig einen Plan aufzustellen. {21} mehr Studierende den Mut, sich zu bewerben, würden nicht Jahr für Jahr Fördergelder ungenutzt bleiben. Die Studienberatung der Hochschulen steht Interessierten {22} zur Seite und hilft dabei, aus der Fülle der Angebote das passende auszuwählen.",
+  "gaps": [
+   {
+    "options": [
+     "auf",
+     "aus",
+     "vor",
+     "an"
+    ],
+    "answer": 1,
+    "explanation": "Feste Verbindung: „davon ausgehen, dass …“ (= annehmen). Die anderen Partikeln bilden mit „gehen davon“ kein passendes Verb."
+   },
+   {
+    "options": [
+     "bleibt",
+     "steht",
+     "trägt",
+     "hält"
+    ],
+    "answer": 3,
+    "explanation": "Kollokation „etwas hält sich hartnäckig“ (ein Gerücht, ein Irrtum). „Bleiben“ und „stehen“ sind hier nicht reflexiv möglich."
+   },
+   {
+    "options": [
+     "obwohl",
+     "weil",
+     "sodass",
+     "damit"
+    ],
+    "answer": 0,
+    "explanation": "Der Nebensatz nennt einen Gegengrund (die Vielfalt spricht gegen den Irrtum), also konzessiv: „obwohl“."
+   },
+   {
+    "options": [
+     "wie",
+     "so",
+     "als",
+     "dass"
+    ],
+    "answer": 2,
+    "explanation": "Nach dem Komparativ „vielfältiger“ steht in der Standardsprache „als“, nicht „wie“."
+   },
+   {
+    "options": [
+     "dessen",
+     "deren",
+     "denen",
+     "die"
+    ],
+    "answer": 1,
+    "explanation": "Relativpronomen im Genitiv Plural mit Bezug auf „Stiftungen“: „deren Programme“. „Dessen“ wäre Maskulinum oder Neutrum Singular."
+   },
+   {
+    "options": [
+     "zwar",
+     "weder",
+     "denn",
+     "etwa"
+    ],
+    "answer": 0,
+    "explanation": "Zweiteiliger Konnektor „zwar … jedoch“: Erst wird etwas eingeräumt, dann eingeschränkt. „Weder“ verlangt „noch“."
+   },
+   {
+    "options": [
+     "zu berücksichtigen",
+     "berücksichtigt werden",
+     "berücksichtigt zu werden",
+     "berücksichtigt worden"
+    ],
+    "answer": 2,
+    "explanation": "Nach „Aussichten haben“ folgt ein Infinitiv mit „zu“, hier im Passiv: Die Person wird berücksichtigt. Der aktive Infinitiv hätte kein Objekt."
+   },
+   {
+    "options": [
+     "angeredet",
+     "besprochen",
+     "zugesprochen",
+     "angesprochen"
+    ],
+    "answer": 3,
+    "explanation": "„Eine Zielgruppe gezielt ansprechen“ = sich an sie wenden, sie gewinnen wollen. „Anreden“ meint nur die Form der Anrede, „besprechen“ hat Themen als Objekt."
+   },
+   {
+    "options": [
+     "gebunden",
+     "verbunden",
+     "verwickelt",
+     "angeschlossen"
+    ],
+    "answer": 1,
+    "explanation": "Feste Wendung „mit Aufwand, Kosten, Risiken verbunden sein“. „Gebunden“ verlangt „an“, „verwickelt“ „in“."
+   },
+   {
+    "options": [
+     "sowohl",
+     "als auch",
+     "außer",
+     "sowie"
+    ],
+    "answer": 3,
+    "explanation": "„Sowie“ schließt das letzte Glied einer Aufzählung an (= und auch). „Als auch“ braucht ein vorausgehendes „sowohl“."
+   },
+   {
+    "options": [
+     "Umso",
+     "Desto",
+     "Je",
+     "Wie"
+    ],
+    "answer": 2,
+    "explanation": "Proportionalgefüge „je + Komparativ …, desto + Komparativ …“. „Umso“ und „desto“ leiten den Hauptsatz ein, nicht den Nebensatz."
+   },
+   {
+    "options": [
+     "Erfolgschancen",
+     "Erfolgchancen",
+     "Erfolgeschancen",
+     "Erfolgenchancen"
+    ],
+    "answer": 0,
+    "explanation": "Zusammensetzungen mit „Erfolg“ haben ein Fugen-s: Erfolgschance, Erfolgsaussicht, Erfolgsrezept."
+   },
+   {
+    "options": [
+     "darauf",
+     "dafür",
+     "daran",
+     "dazu"
+    ],
+    "answer": 3,
+    "explanation": "Valenz: „jemandem zu etwas raten“, daher das Korrelat „dazu“ vor dem Infinitivsatz."
+   },
+   {
+    "options": [
+     "verspätet einreichende",
+     "verspätet eingereichte",
+     "verspätet eingereichten",
+     "verspätete eingereicht"
+    ],
+    "answer": 1,
+    "explanation": "Partizipialattribut mit Partizip II (die Bewerbung wurde eingereicht) und der Endung -e nach „eine“ im Nominativ Femininum; „verspätet“ bleibt als Adverb unflektiert."
+   },
+   {
+    "options": [
+     "Obwohl",
+     "Dennoch",
+     "Trotz",
+     "Entgegen"
+    ],
+    "answer": 2,
+    "explanation": "„Dieses Aufwands“ ist ein Genitiv, den nur die Präposition „trotz“ regiert. „Obwohl“ leitet einen Nebensatz ein, „dennoch“ ist ein Adverb, „entgegen“ steht mit Dativ."
+   },
+   {
+    "options": [
+     "hinaus",
+     "hinweg",
+     "hinzu",
+     "heraus"
+    ],
+    "answer": 0,
+    "explanation": "„Über etwas (Akkusativ) hinaus“ = zusätzlich zu etwas. „Über … hinweg“ bezeichnet eine Strecke oder Dauer."
+   },
+   {
+    "options": [
+     "das",
+     "die",
+     "was",
+     "welche"
+    ],
+    "answer": 2,
+    "explanation": "Das Relativpronomen bezieht sich auf den ganzen vorausgehenden Satz, deshalb „was“. Für einen Bezug auf „Kontakte“ müsste das Verb im Plural stehen („können“)."
+   },
+   {
+    "options": [
+     "an",
+     "auf",
+     "über",
+     "in"
+    ],
+    "answer": 1,
+    "explanation": "Valenz: „sich auf jemanden oder etwas verlassen“ (mit Akkusativ)."
+   },
+   {
+    "options": [
+     "steht",
+     "liegt",
+     "gibt",
+     "besteht"
+    ],
+    "answer": 3,
+    "explanation": "Nomen-Verb-Verbindung „es besteht (k)ein Anspruch auf etwas“. „Gibt“ würde „es“ und den Akkusativ „keinen Anspruch“ verlangen."
+   },
+   {
+    "options": [
+     "Betracht",
+     "Ansicht",
+     "Rücksicht",
+     "Aussicht"
+    ],
+    "answer": 0,
+    "explanation": "Funktionsverbgefüge „etwas in Betracht ziehen“ (= erwägen). Mit „Aussicht“ heißt es „in Aussicht stellen“, mit „Rücksicht“ „Rücksicht nehmen“."
+   },
+   {
+    "options": [
+     "Haben",
+     "Hatten",
+     "Hätten",
+     "Wären"
+    ],
+    "answer": 2,
+    "explanation": "Irrealer Bedingungssatz ohne „wenn“: Das Verb steht im Konjunktiv II an erster Stelle („Hätten … den Mut, würden …“). „Mut“ verbindet sich mit „haben“, nicht mit „sein“."
+   },
+   {
+    "options": [
+     "beraten",
+     "beratend",
+     "beratet",
+     "beratenen"
+    ],
+    "answer": 1,
+    "explanation": "Das Partizip I wird hier als Adverb gebraucht: „jemandem beratend zur Seite stehen“ (= indem man berät)."
+   }
+  ]
+ },
+ "hv1": {
+  "topic": "Anwesenheitspflicht in Lehrveranstaltungen: sinnvoll oder überholt?",
+  "speakers": [
+   {
+    "name": "Lena Hartwig",
+    "voice": "f",
+    "text": "Also ehrlich gesagt, ich finde diese Diskussion ein bisschen merkwürdig. Wir sind doch keine Schulkinder mehr. Ich bin dreiundzwanzig, ich wähle, ich zahle Miete, ich organisiere mein Leben, und dann soll mir jemand vorschreiben, dass ich dienstags um acht in einem Seminarraum sitzen muss? Ich weiß selbst am besten, wie ich lerne. Manche Texte verstehe ich viel schneller, wenn ich sie allein zu Hause durcharbeite, und für andere Themen gehe ich gern in die Veranstaltung, weil ich Fragen habe. Das ist dann aber meine Entscheidung. Und wenn ich mich falsch entscheide und durch die Prüfung falle, dann ist das eben auch meine Verantwortung. Genau das gehört für mich zum Studium dazu: dass man lernt, für sich selbst zu sorgen, ohne dass jemand eine Liste führt."
+   },
+   {
+    "name": "Bernd Albrecht",
+    "voice": "m",
+    "text": "Ich unterrichte seit gut zwanzig Jahren Literaturwissenschaft, und ich sage Ihnen: Bei einer großen Vorlesung ist es mir ziemlich gleich, wer da sitzt. Das kann man nachlesen. Aber ein Seminar ist etwas anderes. Da trage nicht ich etwas vor, da erarbeiten wir einen Text gemeinsam, da widerspricht einer dem anderen, und daraus entsteht etwas. Wenn jede Woche andere zwölf Leute kommen, fange ich jedes Mal wieder von vorn an, und diejenigen, die immer da sind, langweilen sich. Deswegen bestehe ich in meinen Seminaren darauf, dass man höchstens zweimal fehlt. Der Aufwand ist übrigens lächerlich gering, die Liste geht einmal durch die Reihen, das dauert zwei Minuten. Es geht mir nicht um Kontrolle. Es geht darum, dass ein Gespräch nur funktioniert, wenn die Gesprächspartner auch erscheinen."
+   },
+   {
+    "name": "Meryem Aydın",
+    "voice": "f",
+    "text": "Ich studiere Lehramt, und ich arbeite zwanzig Stunden in der Woche in einer Bäckerei, weil ich sonst meine Miete nicht bezahlen kann. Meine Schichten bekomme ich oft erst eine Woche vorher, und meine Chefin fragt nicht, ob ich da gerade ein Seminar habe. Wenn dann eine Dozentin sagt, wer dreimal fehlt, ist raus, dann habe ich ein echtes Problem. Dann muss ich den Kurs im nächsten Jahr wiederholen, und alles verschiebt sich. Kommilitonen, die von ihren Eltern unterstützt werden, kennen diese Sorge gar nicht. Für die ist so eine Regel vielleicht lästig, mehr nicht. Ich finde, wer über Anwesenheitspflicht redet, sollte sich klarmachen, dass nicht alle die gleichen Voraussetzungen haben. Solche Vorschriften treffen am Ende immer dieselben, nämlich die, die es ohnehin schwerer haben."
+   },
+   {
+    "name": "Tobias Reuter",
+    "voice": "m",
+    "text": "Ich weiß, das hört man unter Studenten nicht so gern, aber ich bin für die Pflicht. Ich spreche da aus Erfahrung. Im ersten Semester Maschinenbau war alles freiwillig, und ich habe mir gesagt: Die Folien stehen ja im Netz, das schaue ich mir später an. Später kam dann nie. Nach drei Monaten hatte ich keine Ahnung mehr, worum es überhaupt ging, und zwei Klausuren habe ich gar nicht erst mitgeschrieben. Erst als ich im zweiten Semester Übungen hatte, bei denen man anwesend sein musste, bin ich wieder hineingekommen. Dieser feste Termin, dieses Gefühl, da wartet jemand auf mich, das hat mir geholfen. Natürlich gibt es Leute, die sich wunderbar selbst organisieren. Aber es gibt eben auch viele wie mich, und die gehen ohne einen gewissen Zwang einfach verloren."
+   },
+   {
+    "name": "Claudia Sommer",
+    "voice": "f",
+    "text": "Ich berate Lehrende in Fragen der Hochschuldidaktik, und für mich ist die Anwesenheitspflicht vor allem ein Symptom. Wenn ein Hörsaal leer bleibt, sollte man sich zuerst fragen, warum. Meist liegt es daran, dass vorne jemand neunzig Minuten lang Folien vorliest, die man genauso gut zu Hause lesen kann. Eine Pflicht füllt dann zwar die Stühle, aber nicht die Köpfe. Die Leute sitzen da und schauen auf ihr Telefon. Es stimmt schon, es gibt Untersuchungen, nach denen Anwesende bessere Noten haben, aber das beweist nicht, dass man sie zwingen muss. Ich erlebe es immer wieder: Wo Lehrende Fragen stellen, Aufgaben bearbeiten lassen, auf die Studierenden eingehen, da sind die Räume voll, ganz ohne Liste. Wer gute Veranstaltungen anbietet, braucht keine Vorschrift, und wer sie braucht, sollte an seiner Lehre arbeiten."
+   },
+   {
+    "name": "Jan Kowalski",
+    "voice": "m",
+    "text": "Ich studiere Informatik im fünften Semester, und bei uns wird fast jede Vorlesung aufgezeichnet. Für mich ist das ideal. Wenn ich eine Herleitung nicht verstehe, halte ich das Video an und schaue mir die Stelle dreimal an. Im Hörsaal geht das nicht, da redet der Professor einfach weiter, und ich habe den Faden verloren. Umgekehrt kann ich Stellen, die ich schon kenne, schneller abspielen. Ich brauche für neunzig Minuten Vorlesung vielleicht siebzig und habe am Ende mehr verstanden. Dazu kommt, dass ich morgens um acht einfach nicht aufnahmefähig bin, abends um zehn aber schon. Warum soll ich also in einen überfüllten Raum fahren, um dort schlechter zu lernen? Die Technik ist längst da. Man sollte sie nutzen, statt an Formen festzuhalten, die aus einer Zeit ohne Internet stammen."
+   },
+   {
+    "name": "Ingrid Paulsen",
+    "voice": "f",
+    "text": "Ich leite die Personalabteilung eines mittelständischen Unternehmens und stelle jedes Jahr Absolventinnen und Absolventen ein. Fachlich sind die meisten gut, daran liegt es nicht. Was mir auffällt, ist etwas anderes: Viele tun sich schwer damit, dass eine Besprechung um neun beginnt und nicht um Viertel nach, oder dass man einen Termin nicht einfach absagt, weil man gerade keine Lust hat. Im Team verlassen sich andere auf einen. Woher soll man das können, wenn man fünf Jahre lang kommen und gehen durfte, wie es einem passte? Ich verlange nicht, dass die Universität zur Kaserne wird. Aber ein gewisses Maß an Verbindlichkeit gehört für mich zur Ausbildung dazu. Eine Hochschule bereitet schließlich nicht nur auf Prüfungen vor, sondern auf ein Arbeitsleben, in dem Anwesenheit selbstverständlich ist."
+   },
+   {
+    "name": "Felix Brandner",
+    "voice": "m",
+    "text": "Ich studiere Chemie, und bei uns stellt sich die Frage eigentlich gar nicht, jedenfalls nicht im Labor. Wie man eine Lösung richtig ansetzt, wie man mit gefährlichen Stoffen umgeht, wie man ein Messgerät einstellt, das kann man nicht nachlesen, und auch kein Video ersetzt das. Das muss man mit den eigenen Händen gemacht haben, und zwar mehrmals, unter Aufsicht. Ich möchte später auch nicht neben jemandem arbeiten, der die Hälfte der Versuche verpasst hat. Bei den Vorlesungen sehe ich das lockerer, da bin ich selbst nicht immer da. Aber im Praktikum gilt: Wer fehlt, holt den Versuchstag nach, ohne Ausnahme. Das finden bei uns übrigens alle richtig, da beschwert sich niemand. Handwerk lernt man eben nur, indem man es tut."
+   }
+  ],
+  "statements": [
+   "Manche Studierende brauchen äußeren Druck, um im Studium nicht den Anschluss zu verlieren.",
+   "Die Kontrolle der Anwesenheit kostet die Lehrenden zu viel Zeit und Verwaltungsaufwand.",
+   "Die Hochschule sollte auch die Verlässlichkeit einüben, die später im Beruf erwartet wird.",
+   "Erwachsene Menschen sollten selbst bestimmen dürfen, auf welchem Weg sie sich den Stoff aneignen.",
+   "Mit Aufzeichnungen im Netz lässt sich wirksamer lernen als in der Vorlesung im Hörsaal.",
+   "Weil Anwesende bessere Noten erzielen, ist eine Pflicht zur Teilnahme gerechtfertigt.",
+   "Eine Teilnahmepflicht trifft diejenigen besonders hart, die neben dem Studium Geld verdienen müssen.",
+   "Veranstaltungen, die vom gemeinsamen Gespräch leben, gelingen nur bei regelmäßiger Teilnahme.",
+   "Praktische Fertigkeiten lassen sich nur erwerben, wenn man vor Ort selbst mitarbeitet.",
+   "Wo die Lehre überzeugt, erübrigt sich jede Verpflichtung zur Teilnahme."
+  ],
+  "answers": [
+   3,
+   7,
+   6,
+   0,
+   9,
+   4,
+   2,
+   8
+  ],
+  "explanations": [
+   "Lena Hartwig betont, Studierende seien „keine Schulkinder mehr“ und sie wisse selbst am besten, wie sie lerne; ob sie hingeht, sei ihre Entscheidung und ihre Verantwortung.",
+   "Bernd Albrecht unterscheidet Vorlesung und Seminar: Im Seminar wird gemeinsam erarbeitet, und ein Gespräch funktioniere nur, „wenn die Gesprächspartner auch erscheinen“. Den Aufwand der Kontrolle nennt er ausdrücklich gering.",
+   "Meryem Aydın arbeitet zwanzig Stunden pro Woche, um die Miete zu zahlen; feste Fehlzeitenregeln treffen aus ihrer Sicht jene, „die es ohnehin schwerer haben“.",
+   "Tobias Reuter verlor ohne Pflicht im ersten Semester den Überblick; viele wie er „gehen ohne einen gewissen Zwang einfach verloren“.",
+   "Claudia Sommer hält die Pflicht für ein Symptom schlechter Lehre: „Wer gute Veranstaltungen anbietet, braucht keine Vorschrift.“ Den Zusammenhang mit besseren Noten erwähnt sie nur, um ihn als Begründung zurückzuweisen.",
+   "Jan Kowalski kann Videos anhalten, wiederholen und schneller abspielen und hat am Ende „mehr verstanden“ als im überfüllten Hörsaal.",
+   "Ingrid Paulsen vermisst als Personalleiterin Verbindlichkeit bei Absolventen; die Hochschule bereite auch auf ein Arbeitsleben vor, „in dem Anwesenheit selbstverständlich ist“.",
+   "Felix Brandner spricht über das Labor: Den Umgang mit Stoffen und Geräten müsse man „mit den eigenen Händen gemacht haben“; bei Vorlesungen sieht er es lockerer."
+  ]
+ },
+ "hv2": {
+  "title": "Zweifel am Studium: weitermachen, wechseln oder aufhören?",
+  "intro": "Sie hören ein Radiointerview aus der Sendung „Campus und Karriere“. Der Moderator Markus Thiel spricht mit der Studienberaterin Sabine Vogt über Studienzweifel und Studienabbruch.",
+  "speakers": {
+   "A": {
+    "name": "Markus Thiel",
+    "voice": "m"
+   },
+   "B": {
+    "name": "Sabine Vogt",
+    "voice": "f"
+   }
+  },
+  "transcript": [
+   {
+    "speaker": "A",
+    "text": "Herzlich willkommen zu „Campus und Karriere“. Bin ich hier eigentlich richtig? Diese Frage stellen sich viele Studierende irgendwann. Darüber spreche ich heute mit Sabine Vogt. Sie arbeitet seit fünfzehn Jahren in der Studienberatung einer großen Universität. Frau Vogt, wie verbreitet sind solche Zweifel?"
+   },
+   {
+    "speaker": "B",
+    "text": "Sehr verbreitet, Herr Thiel. Ich würde sogar sagen: Wer in fünf Jahren Studium nie gezweifelt hat, der hat vermutlich nicht richtig hingeschaut. Das gehört einfach dazu. Und es betrifft keineswegs nur die Erstsemester, wie man oft denkt. Zu mir kommen auch Leute, die kurz vor der Abschlussarbeit stehen und plötzlich nicht mehr wissen, wozu sie das alles machen. Wichtig ist mir: Zweifeln heißt noch lange nicht abbrechen. Die allermeisten, die mit Zweifeln zu uns kommen, studieren am Ende weiter."
+   },
+   {
+    "speaker": "A",
+    "text": "Wann kommen die Studierenden denn zu Ihnen? Gleich, wenn die ersten Fragen auftauchen?"
+   },
+   {
+    "speaker": "B",
+    "text": "Leider nein, und das ist eigentlich mein größter Kummer. Viele warten viel zu lange. Die sitzen dann bei mir und erzählen, dass sie seit einem halben Jahr keine Veranstaltung mehr besucht haben. Die Eltern wissen nichts, die Freunde wissen nichts, und jeden Morgen tun sie so, als gingen sie zur Uni. Dahinter steckt meistens Scham. Man will nicht zugeben, dass etwas nicht läuft. Aber in diesem halben Jahr ist aus einer Frage, die man gut hätte klären können, ein richtiger Knoten geworden. Je früher jemand kommt, desto mehr Möglichkeiten haben wir."
+   },
+   {
+    "speaker": "A",
+    "text": "Was sind denn die Ursachen? Ich hätte vermutet: Das Studium ist einfach zu schwer."
+   },
+   {
+    "speaker": "B",
+    "text": "Das vermuten die meisten, und natürlich gibt es das, gerade in Fächern mit viel Mathematik. Aber an erster Stelle steht bei uns etwas anderes, nämlich enttäuschte Erwartungen. Jemand beginnt Psychologie, weil er Menschen helfen möchte, und sitzt dann drei Semester lang in Statistik. Oder jemand liebt Bücher, studiert Germanistik und stellt fest, dass es dort um Theorie geht und nicht ums Schmökern. Das Bild, das man sich vorher gemacht hat, und das, was man vorfindet, passen nicht zusammen. Geldsorgen kommen manchmal hinzu, die verschärfen die Lage, aber sie sind selten der eigentliche Auslöser."
+   },
+   {
+    "speaker": "A",
+    "text": "Nun hat ja jeder mal eine schlechte Phase. Wie unterscheide ich eine vorübergehende Krise von der Erkenntnis: Dieses Fach ist nichts für mich?"
+   },
+   {
+    "speaker": "B",
+    "text": "Das ist die entscheidende Frage. Ich bitte die Leute immer, genau hinzusehen, was sie eigentlich stört. Ist es die Stadt, in der ich mich nicht wohlfühle? Ist es die Prüfungsphase, die mich gerade erdrückt? Ist es diese eine Dozentin? Das alles sind Umstände, und Umstände lassen sich ändern. Eine verpatzte Klausur sagt übrigens auch wenig aus, die kann man wiederholen. Anders ist es, wenn mir jemand sagt: Ich schlage das Lehrbuch auf, und egal welches Kapitel, es lässt mich völlig kalt. Wenn also die Sache selbst mich nicht mehr interessiert, auch in ruhigen Zeiten nicht, dann ist das ein ernstes Zeichen."
+   },
+   {
+    "speaker": "A",
+    "text": "Und wie finde ich das für mich heraus? Das ist ja im Alltag gar nicht so leicht zu trennen."
+   },
+   {
+    "speaker": "B",
+    "text": "Stimmt, und deshalb gebe ich fast allen zuerst dieselbe kleine Aufgabe mit. Schreiben Sie zwei, drei Wochen lang jeden Abend auf, wann Sie an diesem Tag gern bei der Sache waren und wann Sie sich gequält haben. Ganz kurz, drei Zeilen. Danach sieht man Muster. Manche stellen fest: Eigentlich mag ich die Inhalte, mir fehlen nur die Leute, mit denen ich lernen kann. Andere merken, dass es in drei Wochen keinen einzigen guten Moment gab. Mit so einem Protokoll kann man viel besser entscheiden als aus dem Bauch heraus. Von schnellen Lösungen wie einem Urlaubssemester halte ich am Anfang wenig, denn das verschiebt die Frage nur."
+   },
+   {
+    "speaker": "A",
+    "text": "Sie haben die Eltern schon erwähnt. Welche Rolle spielen sie?"
+   },
+   {
+    "speaker": "B",
+    "text": "Eine große, vor allem im Kopf der Studierenden. Viele haben das Gefühl, sie dürften niemanden enttäuschen, erst recht, wenn die Eltern das Studium bezahlen oder selbst nie studieren konnten. Ich rate trotzdem immer dazu, früh und offen zu reden. Und ich kann Ihnen sagen: In den allermeisten Fällen bekomme ich danach die Rückmeldung, es sei viel glimpflicher verlaufen als gedacht. Die Eltern waren besorgt, ja, aber nicht wütend. Oft hatten sie längst gespürt, dass etwas nicht stimmt. Das Gespräch, vor dem man sich monatelang gefürchtet hat, dauert dann eine Viertelstunde."
+   },
+   {
+    "speaker": "A",
+    "text": "Nehmen wir an, jemand kommt zu dem Schluss: Das Fach passt wirklich nicht. Ist ein Wechsel dann ein Scheitern?"
+   },
+   {
+    "speaker": "B",
+    "text": "Überhaupt nicht. Ein Wechsel nach dem zweiten oder dritten Semester ist eine Korrektur, mehr nicht. Häufig lässt sich sogar ein Teil der Leistungen anrechnen, nicht alles, aber darum geht es den meisten auch gar nicht. Worauf ich allerdings dringend hinweise, ist das Geld. Wer eine staatliche Förderung oder ein Stipendium bekommt, muss vorher klären, ob das nach dem Wechsel weiterläuft. Da gibt es Fristen, und wer die verpasst, steht unter Umständen ohne Unterstützung da. Also bitte: erst zur Beratung, dann den Antrag stellen, nicht umgekehrt."
+   },
+   {
+    "speaker": "A",
+    "text": "Und wenn jemand ganz aufhört? Viele haben Angst, danach als Versager dazustehen, gerade bei Bewerbungen."
+   },
+   {
+    "speaker": "B",
+    "text": "Diese Angst kann ich den Leuten inzwischen guten Gewissens nehmen. Früher hieß es schnell, wer abbricht, hält nichts durch. Dieses Vorurteil begegnet mir bei Betrieben kaum noch. Im Gegenteil, viele Unternehmen werben gezielt um ehemalige Studierende. Die sind ein paar Jahre älter, sie haben gelernt, selbstständig zu arbeiten, und sie wissen jetzt genauer, was sie wollen. Oft kann die Ausbildung sogar verkürzt werden. Ich kenne etliche, die nach einem abgebrochenen Studium in der Ausbildung regelrecht aufgeblüht sind."
+   },
+   {
+    "speaker": "A",
+    "text": "Gibt es umgekehrt Fälle, in denen Sie sagen: Halten Sie durch?"
+   },
+   {
+    "speaker": "B",
+    "text": "Ja, die gibt es. Wenn jemandem noch zwei Prüfungen und die Abschlussarbeit fehlen, dann sage ich: Nehmen Sie den Abschluss mit, auch wenn Sie später etwas ganz anderes machen wollen. Ein fertiges Studium öffnet Türen, ein fast fertiges leider nicht. Die bisherigen Noten spielen bei diesem Rat übrigens keine Rolle. Eine Einschränkung mache ich aber: Wenn jemand schon krank ist vor Druck, wenn er nicht mehr schläft, dann geht die Gesundheit vor. Dann reden wir zuerst über eine Pause und über Hilfe, und erst danach über das Zeugnis."
+   },
+   {
+    "speaker": "A",
+    "text": "Zum Schluss, Frau Vogt: Was möchten Sie Zweifelnden unbedingt mitgeben?"
+   },
+   {
+    "speaker": "B",
+    "text": "Dass sie die Entscheidung kleiner machen dürfen, als sie sich anfühlt. Mit neunzehn glaubt man, die Wahl des Studienfachs bestimme das ganze Leben. Das tut sie nicht. Berufswege verlaufen heute selten gerade, man kann umsteigen, etwas draufsetzen, später noch einmal neu anfangen. Niemand muss sich dabei beeilen, aber man sollte auch nicht ewig allein grübeln. Kommen Sie vorbei und reden Sie mit uns."
+   },
+   {
+    "speaker": "A",
+    "text": "Sabine Vogt, Studienberaterin, vielen Dank für das Gespräch."
+   }
+  ],
+  "items": [
+   {
+    "question": "Wie schätzt Frau Vogt Zweifel am Studium grundsätzlich ein?",
+    "options": [
+     "Sie treten vor allem bei Studierenden im ersten Semester auf.",
+     "Sie sind ein gewöhnlicher Teil nahezu jedes Studiums.",
+     "Sie enden in den meisten Fällen mit einem Abbruch."
+    ],
+    "answer": 1,
+    "explanation": "Sie sagt: „Das gehört einfach dazu.“ Es betreffe „keineswegs nur die Erstsemester“, und die allermeisten Zweifelnden studierten am Ende weiter."
+   },
+   {
+    "question": "Was bedauert Frau Vogt besonders?",
+    "options": [
+     "Viele suchen die Beratung erst auf, wenn sich das Problem verfestigt hat.",
+     "Viele kommen nur auf Drängen ihrer Eltern in die Beratung.",
+     "Viele besuchen trotz ihrer Zweifel weiter alle Veranstaltungen."
+    ],
+    "answer": 0,
+    "explanation": "Ihr „größter Kummer“: Viele warten zu lange, bis aus einer klärbaren Frage „ein richtiger Knoten“ geworden ist. Die Eltern wissen in diesen Fällen gerade nichts."
+   },
+   {
+    "question": "Was nennt Frau Vogt als häufigsten Anlass für Studienzweifel?",
+    "options": [
+     "Die fachlichen Anforderungen sind zu hoch.",
+     "Das Studium lässt sich nicht mehr finanzieren.",
+     "Die Vorstellungen vom Fach stimmen nicht mit der Wirklichkeit überein."
+    ],
+    "answer": 2,
+    "explanation": "„An erster Stelle“ stehen enttäuschte Erwartungen: Das vorher gemachte Bild und das, was man vorfindet, passen nicht zusammen. Überforderung gebe es auch, Geldsorgen seien selten der Auslöser."
+   },
+   {
+    "question": "Woran erkennt man laut Frau Vogt, dass das Fach selbst nicht passt?",
+    "options": [
+     "Man fühlt sich am Studienort dauerhaft unwohl.",
+     "Man hat eine wichtige Klausur nicht bestanden.",
+     "Die Inhalte wecken auch ohne Prüfungsdruck kein Interesse mehr."
+    ],
+    "answer": 2,
+    "explanation": "Ein ernstes Zeichen sei es, wenn „die Sache selbst“ nicht mehr interessiert, „auch in ruhigen Zeiten nicht“. Stadt und Klausur zählt sie zu den Umständen, die sich ändern lassen."
+   },
+   {
+    "question": "Was empfiehlt Frau Vogt Ratsuchenden als ersten Schritt?",
+    "options": [
+     "sich eine Lerngruppe zu suchen",
+     "eine Zeit lang täglich festzuhalten, wie es ihnen im Studium ergangen ist",
+     "ein Urlaubssemester einzulegen, um Abstand zu gewinnen"
+    ],
+    "answer": 1,
+    "explanation": "Sie gibt „fast allen“ die Aufgabe, zwei, drei Wochen lang jeden Abend gute und quälende Momente aufzuschreiben. Vom Urlaubssemester hält sie am Anfang wenig; die Lerngruppe ist nur ein mögliches Ergebnis."
+   },
+   {
+    "question": "Was berichtet Frau Vogt über Gespräche mit den Eltern?",
+    "options": [
+     "Sie verlaufen meist weniger schlimm, als die Studierenden befürchtet haben.",
+     "Sie sollten am besten in der Beratungsstelle stattfinden.",
+     "Sie führen oft dazu, dass die Eltern die Finanzierung einstellen."
+    ],
+    "answer": 0,
+    "explanation": "Sie bekommt meist die Rückmeldung, es sei „viel glimpflicher verlaufen als gedacht“: Die Eltern waren besorgt, aber nicht wütend."
+   },
+   {
+    "question": "Worauf sollte man vor einem Fachwechsel unbedingt achten?",
+    "options": [
+     "dass sämtliche bisherigen Leistungen anerkannt werden",
+     "dass man den Wechsel spätestens im zweiten Semester vollzieht",
+     "welche Folgen der Wechsel für die finanzielle Unterstützung hat"
+    ],
+    "answer": 2,
+    "explanation": "„Dringend“ weist sie auf das Geld hin: Wer Förderung oder ein Stipendium erhält, muss vorher klären, ob es weiterläuft. Die Anrechnung sei für die meisten nicht das Entscheidende."
+   },
+   {
+    "question": "Wie beurteilen Betriebe nach Frau Vogts Erfahrung ehemalige Studierende?",
+    "options": [
+     "Sie zweifeln an deren Durchhaltevermögen.",
+     "Sie schätzen deren Reife und Selbstständigkeit.",
+     "Sie erwarten, dass diese die volle Ausbildungszeit durchlaufen."
+    ],
+    "answer": 1,
+    "explanation": "Viele Unternehmen „werben gezielt“ um sie: Sie sind älter, arbeiten selbstständig und wissen, was sie wollen. Das Vorurteil mangelnder Ausdauer begegne ihr „kaum noch“, und die Ausbildung könne oft verkürzt werden."
+   },
+   {
+    "question": "In welchem Fall rät Frau Vogt dazu, das Studium trotz Zweifeln zu beenden?",
+    "options": [
+     "wenn die bisherigen Noten gut sind",
+     "wenn bis zum Abschluss nur noch wenig fehlt und die Gesundheit nicht leidet",
+     "wenn man danach ohnehin in demselben Bereich arbeiten möchte"
+    ],
+    "answer": 1,
+    "explanation": "Wem nur noch zwei Prüfungen und die Abschlussarbeit fehlen, soll den Abschluss mitnehmen, selbst wenn er später etwas anderes macht; nur die Gesundheit geht vor. Die Noten spielten keine Rolle."
+   },
+   {
+    "question": "Welche Botschaft gibt Frau Vogt am Ende mit?",
+    "options": [
+     "Die Wahl des Studienfachs legt den Lebensweg nicht endgültig fest.",
+     "Wer zweifelt, sollte sich möglichst rasch entscheiden.",
+     "Mit neunzehn ist man für eine Studienwahl noch zu jung."
+    ],
+    "answer": 0,
+    "explanation": "Man dürfe die Entscheidung „kleiner machen“: Die Fachwahl bestimme nicht das ganze Leben, Berufswege verliefen selten gerade. Beeilen müsse sich niemand."
+   }
+  ]
+ },
+ "hv3": {
+  "title": "Die wissenschaftliche Bibliothek im Wandel",
+  "intro": "Sie hören einen Vortrag aus der Ringvorlesung „Die Universität von morgen“. Ergänzen Sie beim Hören die Notizen auf den Folien.",
+  "speakers": {
+   "A": {
+    "name": "Eva Lindner, Moderatorin",
+    "voice": "f"
+   },
+   "B": {
+    "name": "Henrik Lorenz, Bibliotheksdirektor",
+    "voice": "m"
+   }
+  },
+  "transcript": [
+   {
+    "speaker": "A",
+    "text": "Guten Abend, meine Damen und Herren, und herzlich willkommen zur Ringvorlesung „Die Universität von morgen“. Unser heutiger Gast kennt einen Ort, den Sie alle regelmäßig aufsuchen, besser als jeder andere: Henrik Lorenz leitet seit acht Jahren unsere Universitätsbibliothek. Er spricht darüber, wie sich die wissenschaftliche Bibliothek verändert hat und wohin sie sich entwickelt. Herr Lorenz, bitte sehr."
+   },
+   {
+    "speaker": "B",
+    "text": "Vielen Dank, Frau Lindner, und guten Abend. Wenn ich auf Feiern erzähle, dass ich eine Bibliothek leite, bekomme ich oft eine mitleidige Frage: Braucht man das denn noch, wo doch alles im Internet steht? Meine Antwort lautet: mehr denn je, aber anders als früher. Das möchte ich Ihnen heute in vier Schritten zeigen. Ich beginne mit einem kurzen Blick zurück auf die Bibliothek, wie sie die meiste Zeit ihrer Geschichte war. Zweitens geht es um den Übergang vom gedruckten zum elektronischen Bestand. Drittens spreche ich über ein Phänomen, das viele überrascht, nämlich den vollen Lesesaal. Und viertens stelle ich Ihnen Aufgaben vor, die neu hinzugekommen sind, bevor ich mit einem Ausblick schließe."
+   },
+   {
+    "speaker": "B",
+    "text": "Beginnen wir also mit dem Rückblick. Über Jahrhunderte hatte eine wissenschaftliche Bibliothek drei Aufgaben: Bücher sammeln, sie erschließen, also auffindbar machen, und sie bereitstellen. Die Bücher standen größtenteils im Magazin, das heißt in geschlossenen Räumen, die Sie als Benutzer nicht betreten durften. Wer etwas suchte, ging zum wichtigsten Werkzeug des Hauses, und das war der Zettelkatalog: lange Schränke mit Schubladen, darin für jedes Buch eine Karte. Sie füllten einen Bestellschein aus und bekamen Ihr Buch, wenn es gut lief, am nächsten Tag. Das änderte sich erst mit dem Computer. An unserer Bibliothek ging der erste Online-Katalog im Jahr neunzehnhundertvierundneunzig in Betrieb. Damals konnte man ihn nur an einigen wenigen Geräten in der Eingangshalle benutzen, und trotzdem war das eine kleine Revolution. Zum ersten Mal ließ sich der gesamte Bestand in Sekunden durchsuchen."
+   },
+   {
+    "speaker": "B",
+    "text": "Damit komme ich zum zweiten Punkt, dem Weg vom Regal ins Netz. Der Katalog war nur der Anfang. Bald wurden die Inhalte selbst elektronisch: zuerst die Zeitschriften, dann die Lehrbücher. Wie weit das inzwischen geht, zeigt eine einzige Zahl. Von dem Geld, das wir jedes Jahr für neue Medien ausgeben, fließen heute gut siebzig Prozent in elektronische Angebote. Für gedruckte Bücher bleibt also weniger als ein Drittel. Für Sie ist das bequem. Sie können nachts von zu Hause aus einen Aufsatz lesen, und ein Lehrbuch kann von vielen Personen gleichzeitig benutzt werden. Es gibt aber eine Kehrseite, die kaum jemand kennt, und die ist rechtlicher Art. Ein gedrucktes Buch, das wir kaufen, gehört uns, und zwar für immer. Bei elektronischen Medien erwerben wir dagegen meistens nur eine Lizenz. Wir mieten sozusagen den Zugang, wir werden nicht Eigentümer. Kündigt der Verlag den Vertrag oder können wir ihn nicht mehr bezahlen, dann ist der Zugang weg, unter Umständen auch zu den älteren Jahrgängen. Eine Bibliothek, die eigentlich sammelt und bewahrt, wird so ein Stück weit zu einer Vermittlerin von Zugängen auf Zeit."
+   },
+   {
+    "speaker": "B",
+    "text": "Nun könnte man meinen: Wenn alles im Netz steht, bleibt das Gebäude leer. Das ist mein dritter Punkt, und hier erleben wir das genaue Gegenteil. Vor fünfzehn Jahren zählten wir an einem gewöhnlichen Tag im Semester etwa viertausend Besuche. Heute sind es rund sechstausend, obwohl deutlich weniger Bücher ausgeliehen werden. Die Menschen kommen also nicht mehr wegen der Bücher. Weshalb dann? Wir haben im vergangenen Jahr nachgefragt. Die Antwort, die mit Abstand am häufigsten genannt wurde, lautete: weil ich mich hier konzentrieren kann. Zu Hause lenken das Telefon, die Mitbewohner oder der Kühlschrank ab. In der Bibliothek sitzen hundert andere, die ebenfalls arbeiten, und das wirkt ansteckend. Erst an zweiter Stelle folgte das stabile Netz und an dritter die Möglichkeit, sich mit einer Lerngruppe zu treffen. Wir haben darauf reagiert. Regale wurden abgebaut, um Platz für Arbeitsplätze zu schaffen. Es gibt jetzt Zonen, in denen absolute Stille herrscht, und Räume, in denen Gruppen laut diskutieren dürfen. Und in der Prüfungszeit haben wir bis Mitternacht geöffnet. Die Bibliothek ist, wenn Sie so wollen, vom Bücherspeicher zum Lernort geworden."
+   },
+   {
+    "speaker": "B",
+    "text": "Ich komme zum vierten Punkt, den neuen Aufgaben. Ich nenne Ihnen drei. Die erste betrifft Forschungsdaten. In fast allen Fächern entstehen heute riesige Mengen an Daten: Messreihen, Umfragen, Interviews. Die Regeln guter wissenschaftlicher Praxis verlangen, dass solche Daten mindestens zehn Jahre lang aufbewahrt werden, damit Ergebnisse überprüft werden können. Einzelne Forschende sind damit überfordert, eine Festplatte in der Schreibtischschublade ist keine Lösung. Also übernehmen wir das: Wir speichern die Daten, beschreiben sie und sorgen dafür, dass man sie wiederfindet. Im Grunde ist das unser altes Handwerk mit neuem Material."
+   },
+   {
+    "speaker": "B",
+    "text": "Die zweite Aufgabe heißt Open Access, also der freie Zugang zu wissenschaftlichen Veröffentlichungen. Die Idee ist einfach: Forschung, die mit Steuergeld bezahlt wurde, soll jeder lesen können, ohne Abonnement. Aber irgendjemand muss die Veröffentlichung ja finanzieren. Bei diesem Modell bezahlt nicht mehr die Leserin oder der Leser, sondern die Autorin oder der Autor, genauer gesagt deren Hochschule. Wir als Bibliothek verwalten den Fonds, aus dem diese Gebühren beglichen werden, und beraten die Forschenden bei der Wahl einer seriösen Zeitschrift."
+   },
+   {
+    "speaker": "B",
+    "text": "Die dritte Aufgabe ist die Vermittlung von Informationskompetenz. Wer im Netz sucht, findet immer etwas, nur leider nicht immer etwas Brauchbares. Deshalb bieten wir Kurse an: zur Recherche in Fachdatenbanken, zur Bewertung von Quellen und zum richtigen Zitieren. Am stärksten gefragt sind übrigens nicht die Recherchekurse, sondern die Schulungen zu Programmen für die Literaturverwaltung. Die sind regelmäßig schon nach wenigen Stunden ausgebucht, vor allem kurz bevor die Abschlussarbeiten beginnen."
+   },
+   {
+    "speaker": "B",
+    "text": "Lassen Sie mich mit einem Ausblick schließen. Was macht uns für die kommenden Jahre die meisten Sorgen? Nicht die Technik und auch nicht der Platz. Es sind die Preise, die die großen Wissenschaftsverlage für ihre Zeitschriften verlangen. Sie steigen Jahr für Jahr stärker als unser Etat, und das bedeutet, dass wir immer wieder Titel abbestellen müssen, die Sie eigentlich brauchen. Hier wird es ohne gemeinsame Verhandlungen der Hochschulen nicht gehen. Trotzdem bin ich zuversichtlich. Die Bibliothek hat den Wechsel von der Handschrift zum Druck überstanden und den vom Zettel zum Bildschirm. Ihre Aufgabe ist dieselbe geblieben: verlässliches Wissen zugänglich zu machen. Nur die Mittel ändern sich. Ich danke Ihnen für Ihre Aufmerksamkeit."
+   },
+   {
+    "speaker": "A",
+    "text": "Herzlichen Dank, Herr Lorenz, für diesen Einblick. Wir haben jetzt noch Zeit für Ihre Fragen."
+   }
+  ],
+  "slides": [
+   {
+    "heading": "Die Bibliothek gestern",
+    "lines": [
+     "Aufgaben: sammeln, erschließen, bereitstellen",
+     "Bücher überwiegend im geschlossenen Magazin",
+     {
+      "label": "Wichtigstes Suchinstrument:",
+      "solution": "Zettelkatalog",
+      "accept": [
+       "zettelkatalog",
+       "zettel katalog",
+       "kartenkatalog",
+       "zettelkasten"
+      ]
+     },
+     {
+      "label": "Erster Online-Katalog an dieser Bibliothek (Jahr):",
+      "solution": "1994",
+      "accept": [
+       "1994",
+       "neunzehnhundertvierundneunzig"
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "Vom Regal ins Netz",
+    "lines": [
+     "Erst Zeitschriften, dann Lehrbücher elektronisch",
+     {
+      "label": "Anteil elektronischer Angebote an den Ausgaben für neue Medien:",
+      "solution": "gut 70 Prozent",
+      "accept": [
+       "70",
+       "siebzig"
+      ]
+     },
+     "Vorteil: Zugriff jederzeit, für viele gleichzeitig",
+     {
+      "label": "Rechtliche Kehrseite: Die Bibliothek erwirbt meist",
+      "solution": "nur eine Lizenz, kein Eigentum",
+      "accept": [
+       "lizenz",
+       "kein eigentum",
+       "nicht eigentümer",
+       "miet",
+       "zugang auf zeit",
+       "nur zugang"
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "Der volle Lesesaal",
+    "lines": [
+     "Vor 15 Jahren: etwa 4000 Besuche pro Tag",
+     {
+      "label": "Heute:",
+      "solution": "rund 6000 Besuche pro Tag",
+      "accept": [
+       "6000",
+       "6 000",
+       "sechstausend"
+      ]
+     },
+     {
+      "label": "Meistgenannter Grund für den Besuch:",
+      "solution": "sich konzentrieren können",
+      "accept": [
+       "konzentr",
+       "ablenkung",
+       "abgelenkt",
+       "ungestört",
+       "ruhe"
+      ]
+     },
+     "Reaktion: Regale abgebaut, mehr Arbeitsplätze, verschiedene Zonen"
+    ]
+   },
+   {
+    "heading": "Neue Aufgabe 1: Forschungsdaten",
+    "lines": [
+     "Daten speichern, beschreiben, auffindbar halten",
+     {
+      "label": "Aufbewahrung nach den Regeln guter wissenschaftlicher Praxis:",
+      "solution": "mindestens zehn Jahre",
+      "accept": [
+       "zehn",
+       "10"
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "Neue Aufgaben 2 und 3: Open Access und Informationskompetenz",
+    "lines": [
+     "Open Access: freier Zugang zu Veröffentlichungen",
+     {
+      "label": "Die Kosten der Veröffentlichung trägt:",
+      "solution": "Autor bzw. dessen Hochschule",
+      "accept": [
+       "autor",
+       "verfasser",
+       "hochschule",
+       "uni",
+       "forschende",
+       "wissenschaftler"
+      ]
+     },
+     "Kurse: Recherche, Bewertung von Quellen, Zitieren",
+     {
+      "label": "Am stärksten nachgefragte Schulung:",
+      "solution": "Programme zur Literaturverwaltung",
+      "accept": [
+       "literaturverwalt",
+       "literatur verwalt"
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "Ausblick",
+    "lines": [
+     {
+      "label": "Größte Sorge für die kommenden Jahre:",
+      "solution": "steigende Preise der Verlage",
+      "accept": [
+       "preis",
+       "teur",
+       "verlag kosten",
+       "zeitschrift kosten",
+       "verlag gebühr"
+      ]
+     },
+     "Aufgabe bleibt: verlässliches Wissen zugänglich machen"
+    ]
+   }
+  ]
+ },
+ "sa": {
+  "topics": [
+   {
+    "title": "Studiengebühren",
+    "task": "„Wer studiert, verdient später überdurchschnittlich gut und sollte deshalb selbst für seine Ausbildung bezahlen.“ Mit dieser Begründung wird immer wieder gefordert, an allen staatlichen Hochschulen wieder allgemeine Studiengebühren einzuführen. Schreiben Sie einen Text, in dem Sie das Für und Wider erörtern und Ihre eigene Position begründen.",
+    "points": [
+     "Welche Argumente sprechen für Studiengebühren?",
+     "Welche Folgen könnten Gebühren für Studierende und für die Gesellschaft haben?",
+     "Wie ist die Situation in Ihrem Heimatland oder in einem anderen Land, das Sie kennen?",
+     "Welche Position vertreten Sie selbst, und warum?"
+    ],
+    "outline": [
+     "Einleitung: gebührenfreies Studium ist nicht überall selbstverständlich; die Debatte kehrt wieder, wenn den Hochschulen Geld fehlt",
+     "Pro 1: Gerechtigkeit – Akademiker verdienen mehr, Nichtakademiker finanzieren über Steuern mit",
+     "Pro 2: zusätzliche Mittel für bessere Lehre; wer zahlt, studiert angeblich zielstrebiger",
+     "Contra 1: Chancengleichheit – Angst vor Schulden schreckt Jugendliche aus ärmeren Familien ab",
+     "Contra 2: mehr Nebenjobs, längere Studienzeiten; die Gesellschaft profitiert von Absolventen, die später höhere Steuern zahlen",
+     "Eigene Position: gegen allgemeine Gebühren, Beispiel aus dem Heimatland; allenfalls einkommensabhängiger Beitrag nach dem Abschluss",
+     "Schluss: Bildung als öffentliche Aufgabe, der Staat soll ausreichend finanzieren"
+    ],
+    "model": "In vielen Ländern ist es selbstverständlich, dass Studierende für ihre Ausbildung bezahlen, während das Studium an staatlichen Hochschulen hierzulande weitgehend gebührenfrei ist. Dennoch flammt die Debatte regelmäßig neu auf, vor allem dann, wenn den Hochschulen das Geld fehlt. Im Folgenden möchte ich die wichtigsten Argumente beider Seiten abwägen und anschließend meine eigene Haltung darlegen.\n\nFür Gebühren spricht zunächst ein Gedanke der Gerechtigkeit. Akademikerinnen und Akademiker verdienen im Laufe ihres Berufslebens im Durchschnitt deutlich mehr als Menschen ohne Hochschulabschluss. Es erscheint daher fragwürdig, dass eine Krankenpflegerin mit ihren Steuern das Studium einer künftigen Anwältin mitfinanziert. Hinzu kommt, dass zusätzliche Einnahmen den Hochschulen unmittelbar zugutekämen: Überfüllte Seminare, veraltete Labore und zu kurze Öffnungszeiten der Bibliotheken ließen sich mit diesem Geld beheben. Nicht zuletzt wird behauptet, wer zahle, studiere zielstrebiger und stelle höhere Ansprüche an die Lehre.\n\nDiesen Überlegungen stehen jedoch gewichtige Einwände gegenüber. Der wichtigste betrifft die Chancengleichheit. Schon heute entscheidet die Herkunft stark darüber, wer ein Studium aufnimmt. Jugendliche aus Familien mit geringem Einkommen schrecken vor Schulden weit eher zurück als Kinder wohlhabender Eltern, selbst wenn ihnen Kredite angeboten werden. Gebühren würden also gerade diejenigen abhalten, die man eigentlich gewinnen möchte. Darüber hinaus müssten viele Studierende noch mehr arbeiten, um die Beiträge aufzubringen, was die Studienzeiten verlängern würde. Zu bedenken ist außerdem, dass von gut ausgebildeten Menschen nicht nur diese selbst profitieren: Eine Gesellschaft braucht Ärztinnen, Lehrer und Ingenieurinnen, und wer später gut verdient, zahlt ohnehin höhere Steuern.\n\nWägt man beide Seiten gegeneinander ab, so überzeugen mich die Argumente gegen allgemeine Gebühren mehr. Zwar halte ich den Hinweis auf die Gerechtigkeit für berechtigt, doch lässt sich dieses Problem über das Steuersystem lösen, ohne jemanden vom Studium abzuschrecken. In meinem Heimatland habe ich erlebt, wie begabte Mitschüler auf ein Studium verzichteten, weil ihre Familien die Kosten nicht tragen konnten. Dieses Potenzial ging nicht nur ihnen, sondern dem ganzen Land verloren. Denkbar wäre für mich allenfalls ein Modell, bei dem Absolventen erst dann einen Beitrag leisten, wenn ihr Einkommen eine bestimmte Grenze überschreitet.\n\nAbschließend lässt sich festhalten, dass Studiengebühren zwar kurzfristig Geld in die Kassen der Hochschulen bringen, langfristig aber Bildungschancen ungleicher verteilen würden. Bildung sollte meiner Überzeugung nach als öffentliche Aufgabe verstanden werden, deren Ertrag allen zugutekommt. Deshalb sollte der Staat seine Hochschulen ausreichend finanzieren, statt die Last auf die Studierenden abzuwälzen."
+   },
+   {
+    "title": "Studieren ohne Noten?",
+    "task": "An einigen Hochschulen wird diskutiert, in den ersten Semestern auf Noten zu verzichten und Leistungen nur noch mit „bestanden“ oder „nicht bestanden“ zu bewerten. Befürworter versprechen sich davon weniger Druck und mehr Freude am Lernen. Schreiben Sie einen Text, in dem Sie Vor- und Nachteile erörtern und Ihre eigene Position begründen.",
+    "points": [
+     "Welche Vorteile hätte ein Studienbeginn ohne Noten?",
+     "Welche Aufgaben erfüllen Noten, und wer ist auf sie angewiesen?",
+     "Welche Erfahrungen haben Sie selbst mit Noten und anderen Formen der Rückmeldung gemacht?",
+     "Wie stehen Sie zu dem Vorschlag?"
+    ],
+    "outline": [
+     "Einleitung: Noten entscheiden über Stipendien, Masterplatz und Berufseinstieg; der Vorschlag ist deshalb bemerkenswert",
+     "Pro 1: weniger Druck, Lernen um zu verstehen statt um zu bestehen; Mut zu anspruchsvollen Kursen",
+     "Pro 2: begrenzte Aussagekraft – Bewertung schwankt nach Fach, Hochschule und Prüfer",
+     "Contra 1: Noten als Rückmeldung und als Ansporn",
+     "Contra 2: Orientierung für Arbeitgeber und Auswahlkommissionen; Ersatzkriterien wären kaum gerechter",
+     "Eigene Position: Verzicht im ersten Studienjahr, aber nur mit ausführlicher Rückmeldung; eigenes Beispiel; später differenzierte Bewertung",
+     "Schluss: Noten weder so objektiv noch so schädlich wie behauptet; Mittelweg"
+    ],
+    "model": "Kaum ein Thema beschäftigt Studierende so sehr wie ihre Noten. Sie entscheiden über Stipendien, über den Zugang zum Masterstudium und nicht selten über den ersten Arbeitsplatz. Umso bemerkenswerter ist der Vorschlag, zumindest in den ersten Semestern ganz auf sie zu verzichten und nur noch zwischen „bestanden“ und „nicht bestanden“ zu unterscheiden. Ob das sinnvoll wäre, soll im Folgenden erörtert werden.\n\nDie Befürworter verweisen vor allem auf den Druck, unter dem viele Studienanfänger stehen. Wer von der ersten Klausur an um jede Zehntelnote kämpft, lernt häufig nicht, um zu verstehen, sondern um zu bestehen: Der Stoff wird auswendig gelernt und nach der Prüfung rasch vergessen. Ohne Noten, so das Argument, könnten sich Studierende eher auf schwierige Themen einlassen und auch einmal einen Kurs wählen, der sie interessiert, obwohl er als anspruchsvoll gilt. Außerdem ist die Aussagekraft von Noten begrenzt. Dieselbe Leistung wird je nach Fach, Hochschule und Prüfer sehr unterschiedlich bewertet, sodass eine scheinbar genaue Zahl oft eine Genauigkeit vortäuscht, die es nicht gibt.\n\nAuf der anderen Seite erfüllen Noten Aufgaben, die sich nicht ohne Weiteres ersetzen lassen. Zum einen geben sie eine Rückmeldung: Wer nur erfährt, dass er bestanden hat, weiß nicht, ob er den Stoff sicher beherrscht oder gerade eben durchgekommen ist. Zum anderen spornen sie an. Nicht wenige Studierende würden vermutlich nur noch das Nötigste tun, wenn sich zusätzlicher Einsatz nirgends niederschlägt. Schließlich brauchen auch Dritte eine Orientierung. Arbeitgeber und Auswahlkommissionen müssten sich andere Kriterien suchen, etwa den Ruf der Hochschule oder persönliche Beziehungen, und das wäre gewiss nicht gerechter.\n\nMeiner Ansicht nach liegt die vernünftigste Lösung zwischen den Extremen. Ich halte es für sinnvoll, im ersten Studienjahr auf Noten zu verzichten, weil diese Phase der Orientierung dient und viele erst lernen müssen, wie man an einer Hochschule arbeitet. Entscheidend ist allerdings, dass an die Stelle der Zahl etwas Besseres tritt, nämlich eine ausführliche schriftliche oder mündliche Rückmeldung. Aus eigener Erfahrung weiß ich, dass mir der Kommentar einer Dozentin zu meiner ersten Hausarbeit mehr geholfen hat als die Note darunter. In den höheren Semestern dagegen sollten Leistungen weiterhin differenziert bewertet werden, da sie dann tatsächlich über den weiteren Weg entscheiden.\n\nZusammenfassend lässt sich sagen, dass Noten weder so objektiv sind, wie ihre Verteidiger glauben, noch so schädlich, wie ihre Kritiker behaupten. Ein Verzicht zu Studienbeginn, verbunden mit gründlicher Rückmeldung, könnte den Einstieg erleichtern, ohne die Vergleichbarkeit am Ende des Studiums aufzugeben."
+   }
+  ]
+ },
+ "ma": {
+  "praesentation": [
+   {
+    "title": "Stellen Sie eine Erfindung vor, die den Alltag der Menschen verändert hat.",
+    "points": [
+     "Um welche Erfindung handelt es sich, und wie kam es zu ihr?",
+     "Wie sah der Alltag vor dieser Erfindung aus, und was hat sich geändert?",
+     "Welche Vorteile und welche Nachteile hat sie gebracht?",
+     "Welche Bedeutung hat sie für Sie persönlich oder in Ihrem Heimatland?"
+    ],
+    "outline": [
+     "Einstieg: eine Frage an die Zuhörenden, z. B. „Wann haben Sie zuletzt einen Tag ohne … verbracht?“, dann Thema und Gliederung nennen",
+     "Die Erfindung kurz vorstellen: was sie ist, wann und wozu sie entwickelt wurde",
+     "Vorher und nachher: ein anschauliches Beispiel aus dem Alltag, etwa aus der Zeit der Großeltern",
+     "Vorteile und Nachteile gegenüberstellen: Zeitgewinn, Bequemlichkeit, aber auch Abhängigkeit oder Folgen für die Umwelt",
+     "Persönlicher Bezug: die eigene Nutzung, die Rolle im Heimatland",
+     "Schluss: eigene Bewertung in einem Satz, Dank und Einladung zu Fragen"
+    ]
+   },
+   {
+    "title": "Beschreiben Sie einen Ort, der für Sie ideal zum Lernen ist.",
+    "points": [
+     "Welcher Ort ist es, und wie sieht er aus?",
+     "Warum können Sie gerade dort gut lernen?",
+     "Welche Lernorte eignen sich für Sie weniger, und weshalb?",
+     "Was würden Sie anderen Studierenden bei der Wahl ihres Lernortes raten?"
+    ],
+    "outline": [
+     "Einstieg: eine kurze persönliche Szene, z. B. der missglückte Versuch, im Wohnheim zu lernen; Thema und Aufbau ankündigen",
+     "Den Ort beschreiben: Lage, Einrichtung, Geräusche, Licht, Tageszeit",
+     "Gründe nennen: Konzentration, feste Gewohnheit, Arbeitsatmosphäre durch andere, Materialien in Reichweite",
+     "Vergleich mit anderen Orten wie Café, Zug oder dem eigenen Zimmer: was dort stört",
+     "Verallgemeinern: Menschen lernen verschieden; Kriterien für einen guten Lernort",
+     "Schluss: ein Rat an die Zuhörenden, Dank und Überleitung zu den Fragen"
+    ]
+   }
+  ],
+  "fragen": [
+   "Sie haben vor allem Vorteile genannt. Was wäre für Sie der wichtigste Nachteil, und wie gehen Sie damit um?",
+   "Könnten Sie an einem Beispiel genauer erläutern, was Sie mit dem letzten Punkt gemeint haben?",
+   "Sehen das die Menschen in Ihrem Heimatland ähnlich, oder gibt es Unterschiede, etwa zwischen den Generationen?",
+   "Wenn Sie an die Zeit in zehn Jahren denken: Was wird sich Ihrer Meinung nach an diesem Thema verändert haben?"
+  ],
+  "diskussion": {
+   "these": "Lebenslanges Lernen ist heute keine persönliche Entscheidung mehr, sondern eine Pflicht: Wer nach der Ausbildung aufhört zu lernen, hat seine berufliche Zukunft bereits verspielt.",
+   "pro": [
+    "Wissen veraltet schneller als früher; viele Berufe verändern sich durch neue Technik innerhalb weniger Jahre grundlegend",
+    "Kaum jemand bleibt noch ein Arbeitsleben lang im selben Betrieb; jeder Wechsel verlangt neue Kenntnisse",
+    "Lernen hält geistig beweglich und stärkt das Selbstvertrauen, auch außerhalb des Berufs",
+    "Eine Gesellschaft, in der sich viele weiterbilden, kann Fachkräftemangel und Strukturwandel besser bewältigen"
+   ],
+   "contra": [
+    "Der Begriff „Pflicht“ erzeugt Dauerdruck: Wer immer lernen muss, darf nie das Gefühl haben, etwas zu können",
+    "Nicht alle haben Zeit und Geld für Weiterbildung, etwa Alleinerziehende oder Menschen mit körperlich anstrengender Arbeit",
+    "Berufserfahrung und Routine sind ebenfalls wertvoll und lassen sich durch Kurse nicht ersetzen",
+    "Die Verantwortung wird auf den Einzelnen abgewälzt, obwohl auch Arbeitgeber und Staat Weiterbildung ermöglichen müssten"
+   ]
+  }
+ }
+}

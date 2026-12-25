@@ -1,0 +1,952 @@
+{
+ "id": "mt-09",
+ "title": "Modelltest 9",
+ "description": "Ein Modelltest auf höchstem Niveau zu sozialer Beschleunigung, Übersetzungstheorie, Darmmikrobiom, Wissenschaftssprache, Exzellenzuniversitäten, Haftung autonomer Systeme und Stadtklima.",
+ "color": "peach",
+ "difficulty": "extrem",
+ "lv1": {
+  "title": "Die gesparte Zeit, die niemand hat",
+  "text": "Kaum ein Befund der Zeitsoziologie wirkt auf den ersten Blick so widersinnig wie dieser: Je mehr Zeit wir mithilfe der Technik einsparen, desto weniger scheinen wir davon zu besitzen. Waschmaschine, Schnellzug und elektronische Post verkürzen Vorgänge, die frühere Generationen Stunden oder gar Tage kosteten. {1} Stattdessen klagen in Befragungen gerade die Bewohner hochtechnisierter Gesellschaften am lautesten über Zeitnot.\n\nDie Auflösung des Rätsels liegt in einer Unterscheidung, die im Alltagsdenken meist unterbleibt. Technische Beschleunigung verkürzt die Dauer, die ein einzelner Vorgang beansprucht; über die Zahl der Vorgänge, die wir in einem Tag unterzubringen suchen, sagt sie nichts. {2} Wer früher zehn Briefe in zwei Stunden schrieb, erledigt heute vierzig Nachrichten in einer einzigen – und müsste, um Schritt zu halten, eigentlich sechzig beantworten.\n\nDass die Menge der Aufgaben derart anschwillt, ist freilich kein Naturgesetz. Die Technik erzwingt nichts; sie eröffnet lediglich Möglichkeiten. {3} Erst wo es üblich geworden ist, binnen Stunden zu antworten, gerät das Zögern eines Tages zur Unhöflichkeit, und aus dem, was man tun kann, wird das, was man zu tun hat. Die Beschleunigung des Lebenstempos ist insofern weniger eine Folge der Technik als eine der Maßstäbe, die eine Gesellschaft mit ihrer Hilfe aufrichtet.\n\nHinzu tritt ein zweiter Antrieb, der mit Geräten gar nichts zu tun hat. In einer Kultur, die das gute Leben als ein möglichst erfülltes begreift, gilt jede ausgeschlagene Gelegenheit als Verlust. {4} Da aber die Zahl der Optionen rascher zunimmt als die Fähigkeit, sie zu verwirklichen, wächst mit jeder gewonnenen Stunde vor allem der Berg dessen, was man versäumt.\n\nDie Folgen beschränken sich nicht auf das subjektive Gefühl der Hetze. Sie reichen bis in die Lebensläufe hinein: Berufe, Wohnorte und Bindungen, die einst ein Leben lang hielten, werden heute mehrfach gewechselt. Wissen und Fertigkeiten veralten in immer kürzeren Abständen, sodass Erfahrung, einst das Kapital der Älteren, zusehends an Wert verliert. {5} Wer damit aufhört und stehen bleibt, fällt zurück, ohne sich bewegt zu haben – ein Zustand, den man treffend mit dem Lauf auf einer abwärts fahrenden Rolltreppe verglichen hat.\n\nWas daraus folgt, ist umstritten. Ratgeber empfehlen Entschleunigung: das Telefon abschalten, Termine streichen, bewusst langsam essen. {6} Solange nämlich Arbeitsmärkte, Bildungswege und soziale Anerkennung auf Steigerung angelegt sind, bezahlt der Einzelne seinen Rückzug mit Nachteilen, die er sich leisten können muss. Aussichtsreicher erscheint es daher, kollektive Schutzräume zu vereinbaren – etwa verbindliche Zeiten der Nichterreichbarkeit –, die niemanden zum Außenseiter stempeln, der sie nutzt.",
+  "options": [
+   "Zum Zwang werden diese erst durch die Erwartungen, die sich an sie heften.",
+   "Dieser hat seinen Ursprung allerdings in der Erfindung der mechanischen Uhr im späten Mittelalter.",
+   "Man muss daher fortwährend dazulernen, nur um die einmal erreichte Stellung zu behaupten.",
+   "Demnach müsste sich im Alltag ein stetig wachsender Vorrat an freien Stunden ansammeln.",
+   "Solche Rezepte verkennen indes, dass das Problem kein individuelles, sondern ein strukturelles ist.",
+   "Wächst diese schneller, als jene schrumpft, so verknappt sich die Zeit trotz aller Ersparnis.",
+   "Älteren verschafft dieser Wertverlust paradoxerweise mehr Ansehen, als sie je zuvor genossen haben.",
+   "Wer doppelt so schnell lebt, so die stille Verheißung, kann in ein einziges Dasein zwei hineinpacken."
+  ],
+  "answers": [
+   3,
+   5,
+   0,
+   7,
+   2,
+   4
+  ],
+  "explanations": [
+   "„Demnach müsste …“ zieht die naheliegende Folgerung aus den verkürzten Vorgängen; das folgende „Stattdessen“ verlangt genau eine solche enttäuschte Erwartung unmittelbar davor.",
+   "„Diese“ greift das zuletzt genannte Bezugswort auf (die Zahl der Vorgänge), „jene“ das entferntere (die Dauer); das Rechenbeispiel mit Briefen und Nachrichten veranschaulicht anschließend genau dieses Verhältnis.",
+   "„Diese“ bezieht sich auf die „Möglichkeiten“ am Ende des Vorsatzes, „Zwang“ nimmt „erzwingt nichts“ auf; das folgende „Erst wo es üblich geworden ist …“ führt die „Erwartungen“ am Beispiel aus.",
+   "Die „stille Verheißung“ erläutert, warum eine ausgeschlagene Gelegenheit als Verlust gilt; das folgende „Da aber …“ braucht ein Versprechen, dem es widersprechen kann. Der Satz mit „Dieser“ scheitert hier: Der Antrieb hat laut Text „mit Geräten gar nichts zu tun“, kann also nicht aus der Uhr stammen.",
+   "„Daher“ zieht die Folge aus dem Veralten des Wissens; „damit“ im Folgesatz („Wer damit aufhört und stehen bleibt …“) meint das Dazulernen, und „die einmal erreichte Stellung behaupten“ wird durch das Bild der Rolltreppe fortgeführt. Nach dem Satz über das Ansehen der Älteren hätte „damit aufhört“ keinen Bezug; er widerspricht zudem dem Wertverlust der Erfahrung.",
+   "„Solche Rezepte“ fasst die drei Ratschläge der Ratgeber zusammen; das folgende „Solange nämlich …“ begründet, warum das Problem „strukturell“ ist."
+  ]
+ },
+ "lv2": {
+  "title": "Was heißt gut übersetzen? Fünf Ansätze der Übersetzungstheorie",
+  "sections": [
+   "Am Anfang der wissenschaftlichen Beschäftigung mit dem Übersetzen stand die Überzeugung, eine Übersetzung habe dem Original gleichwertig zu sein. Die sprachwissenschaftlich geprägte Forschung der Nachkriegsjahrzehnte suchte diese Gleichwertigkeit zunächst auf der Ebene des Wortes und des Satzes, später auf der des gesamten Textes und seiner Wirkung: Ein Zieltext sei dann gelungen, wenn er bei seinen Lesern dasselbe auslöse wie die Vorlage bei den ihren. Treue zum Original war das oberste Gebot, die Abweichung der erklärungsbedürftige Sonderfall. So einleuchtend das Programm klang, so hartnäckig entzog sich sein Kernbegriff der Festlegung. Mit jeder neuen Einteilung – formal, inhaltlich, stilistisch, pragmatisch – wuchs weniger die Klarheit als die Zahl der Unterarten, und was im Konfliktfall Vorrang haben solle, blieb offen. Gleichwohl wäre es voreilig, den Ansatz für erledigt zu erklären: In der Qualitätssicherung von Fachübersetzungen und in der Entwicklung maschineller Systeme, deren Ergebnisse an Vergleichstexten gemessen werden, lebt der Gedanke, wenngleich unter anderen Namen, munter fort.",
+   "In den späten Siebzigerjahren lenkte eine Gruppe deutschsprachiger Übersetzungswissenschaftler den Blick entschieden vom Ausgangs- auf den Zieltext. Übersetzen, so ihre These, sei zielgerichtetes Handeln; folglich bestimme nicht die Vorlage, sondern die Aufgabe, die der neue Text in seiner Verwendungssituation zu erfüllen habe, wie zu verfahren sei. Der Ausgangstext wird dadurch vom unantastbaren Maßstab zu einem Angebot herabgestuft, aus dem der Übersetzer auswählt. Eine Bedienungsanleitung dürfe gekürzt, ein Werbetext umgedichtet werden, ein Vertrag dagegen sei peinlich genau wiederzugeben – je nachdem, wofür der Besteller ihn brauche. Der Übersetzer rückt damit vom Diener des Originals zum verantwortlichen Fachmann für Verständigung auf, was dem Berufsstand ein neues Selbstbewusstsein verlieh. Gegner halten dem entgegen, wer den Zweck zum alleinigen Richter mache, könne am Ende jede Entstellung rechtfertigen, sofern sie nur dem Kunden nütze. Die Verfechter erwidern, Loyalität gegenüber dem Autor gehöre durchaus zu einem verantwortlich bestimmten Zweck; ob diese nachgeschobene Sicherung das Grundproblem behebt oder bloß verdeckt, ist bis heute umstritten.",
+   "Einen anderen Weg schlug die beschreibende Übersetzungsforschung ein, die sich seit den Achtzigerjahren von der Frage verabschiedete, was eine gute Übersetzung sei. Ihr Gegenstand sind Übersetzungen, wie sie tatsächlich vorliegen: Anhand umfangreicher Sammlungen veröffentlichter Texte ermittelt sie, welchen ungeschriebenen Regeln die Übersetzer einer bestimmten Epoche gefolgt sind – ob sie etwa Anstößiges tilgten, Dialekte einebneten oder fremde Namen anpassten. Solche Regelmäßigkeiten verraten oft mehr über die Zielkultur als über die übersetzten Werke. Als Übersetzung gilt dabei schlicht, was in der aufnehmenden Kultur als solche behandelt wird; ein Urteil darüber, ob die jeweilige Praxis zu billigen sei, wird ausdrücklich nicht gefällt. Diese Zurückhaltung hat dem Fach erstmals ein belastbares empirisches Fundament verschafft und es für die Literatur- und Kulturgeschichte anschlussfähig gemacht. Sie hat freilich ihren Preis: Angehende Übersetzer, die wissen wollen, wie sie sich im konkreten Fall entscheiden sollen, erhalten von dieser Schule Befunde, aber keinen Rat – ein Umstand, den manche als wissenschaftliche Redlichkeit, andere als bequeme Enthaltsamkeit deuten.",
+   "Gegen die stillschweigende Annahme, die beste Übersetzung sei jene, der man das Übersetztsein nicht anmerke, wendet sich eine Richtung, die an Gedanken der Romantik anknüpft und in den Neunzigerjahren neuen Auftrieb erhielt. Ein Text, der sich so lese, als sei er in der Zielsprache entstanden, täusche über seine Herkunft hinweg und mache die Arbeit des Übersetzers ebenso unsichtbar wie die Andersartigkeit der fremden Kultur. Gefordert wird daher ein Übersetzen, das Widerstände stehen lässt: ungewohnte Satzmuster, unübersetzte Begriffe, Brüche im Ton. Der Leser solle sich zum Autor hinbewegen, nicht umgekehrt. Treue bedeutet hier nicht Gleichwertigkeit der Wirkung, sondern Achtung vor dem, was sich der eigenen Sprache widersetzt. Dass Verlage, die verkäufliche Bücher wünschen, solchen Zumutungen wenig abgewinnen können, versteht sich; die Vertreter des Ansatzes sehen darin eher eine Bestätigung als einen Einwand. Schwerer wiegt die Frage, ob ein Verfahren, dessen Reiz sich nur philologisch geschulten Lesern erschließt, dem Fremden wirklich zu mehr Gehör verhilft – oder lediglich einem kleinen Publikum zu dem Gefühl, anspruchsvoll zu lesen.",
+   "Die jüngste der hier vorgestellten Richtungen interessiert sich weniger für Texte als für Köpfe. Sie will wissen, was in Übersetzern vorgeht, während sie arbeiten: wo sie zögern, was sie nachschlagen, wann sie eine bereits getippte Lösung wieder verwerfen. Ließ man Versuchspersonen anfangs einfach laut denken, so zeichnen heute Programme jeden Tastenanschlag auf, und Kameras verfolgen die Bewegungen der Augen zwischen Vorlage und Entwurf. Erhoben werden die Daten meist im Labor, seltener am Arbeitsplatz von Berufsübersetzern. Auf diese Weise ließ sich etwa zeigen, dass Erfahrene nicht schneller, sondern anders arbeiten – sie planen größere Einheiten und überarbeiten gezielter –, woraus Hochschulen inzwischen handfeste Folgerungen für die Ausbildung ziehen. Die Grenzen liegen auf der Hand: Wer weiß, dass er beobachtet wird, übersetzt womöglich anders als am heimischen Schreibtisch, und die meist kleinen Stichproben erlauben kaum Verallgemeinerungen. Auch erfasst das Verfahren nur, wie eine Entscheidung zustande kommt, nicht aber, ob sie taugt – hierfür bleibt es auf Maßstäbe angewiesen, die es anderen Ansätzen entlehnen muss."
+  ],
+  "items": [
+   {
+    "statement": "… gilt gerade ein mühelos lesbarer Zieltext als irreführend?",
+    "answer": 3,
+    "explanation": "Abschnitt d: Ein Text, der sich so lese, als sei er in der Zielsprache entstanden, „täusche über seine Herkunft hinweg“. In keinem anderen Abschnitt wird Lesbarkeit negativ bewertet."
+   },
+   {
+    "statement": "… richtet sich das Vorgehen danach, wozu die Übersetzung später dienen soll?",
+    "answer": 1,
+    "explanation": "Abschnitt b: Nicht die Vorlage, sondern „die Aufgabe, die der neue Text in seiner Verwendungssituation zu erfüllen habe“, bestimme das Verfahren. In a ist die Vorlage der Maßstab, c gibt gar keine Vorgaben."
+   },
+   {
+    "statement": "… stützen sich die Erkenntnisse auf Beobachtungen, die während des Übersetzens selbst gewonnen werden?",
+    "answer": 4,
+    "explanation": "Abschnitt e: lautes Denken, aufgezeichnete Tastenanschläge und Augenbewegungen, „während sie arbeiten“. Abschnitt c ist zwar ebenfalls empirisch, wertet aber fertige, veröffentlichte Texte aus."
+   },
+   {
+    "statement": "… heißt es, ein Leitgedanke wirke fort, obwohl er sich theoretisch nie genau fassen ließ?",
+    "answer": 0,
+    "explanation": "Abschnitt a: Der Kernbegriff „entzog sich der Festlegung“, dennoch „lebt der Gedanke … munter fort“ (Qualitätssicherung, maschinelle Systeme)."
+   },
+   {
+    "statement": "… hängt es allein von der Sicht der empfangenden Gesellschaft ab, ob ein Text überhaupt als Übersetzung zählt?",
+    "answer": 2,
+    "explanation": "Abschnitt c: „Als Übersetzung gilt dabei schlicht, was in der aufnehmenden Kultur als solche behandelt wird.“ Abschnitt b blickt zwar ebenfalls auf die Zielseite, fragt aber nach dem Zweck, nicht danach, was als Übersetzung gilt."
+   },
+   {
+    "statement": "… wird der Vorwurf wiedergegeben, der Ansatz könne beliebige Eingriffe in die Vorlage legitimieren?",
+    "answer": 1,
+    "explanation": "Abschnitt b: Gegner sagen, wer den Zweck zum alleinigen Richter mache, „könne am Ende jede Entstellung rechtfertigen“. Die Einwände in c (kein Rat), d (kleines Publikum) und e (Laborsituation) zielen auf anderes."
+   }
+  ]
+ },
+ "lv3": {
+  "title": "Bauchgefühl mit Vorbehalt",
+  "text": "Wer in einer Buchhandlung die Regale mit Gesundheitsratgebern abschreitet, könnte meinen, die Psychiatrie stehe vor einer Umwälzung, die im Verdauungstrakt beginnt. Joghurt gegen Schwermut, Ballaststoffe gegen Angst, Bakterienkapseln für die Konzentration: Was dort versprochen wird, beruft sich auf ein Forschungsfeld, das binnen zweier Jahrzehnte von einer belächelten Randerscheinung zu einem der meistzitierten Gebiete der Biomedizin aufgestiegen ist. Dass die Billionen von Mikroorganismen, die den menschlichen Dickdarm besiedeln, mit dem Gehirn in Verbindung stehen, bezweifelt heute kaum noch jemand. Strittig ist, was aus dieser Verbindung folgt – und ob sich die Hoffnungen, die sich an sie knüpfen, auf mehr stützen als auf eine eindrucksvolle Reihe von Tierversuchen.\n\nDie Wege, auf denen Darm und Gehirn Signale austauschen, sind in ihren Grundzügen bekannt. Da ist zum einen der Vagusnerv, dessen Fasern überwiegend nicht vom Kopf in den Bauch, sondern in umgekehrter Richtung melden. Da sind zum anderen Stoffwechselprodukte der Bakterien, allen voran kurzkettige Fettsäuren, die beim Abbau pflanzlicher Fasern entstehen und über das Blut in entfernte Gewebe gelangen. Und da ist schließlich das Immunsystem, dessen Zellen zu einem großen Teil in der Darmwand sitzen und auf die Zusammensetzung der Flora mit der Ausschüttung entzündungsfördernder oder entzündungshemmender Botenstoffe reagieren. Gern wird in diesem Zusammenhang angeführt, der Löwenanteil des körpereigenen Serotonins werde im Darm gebildet. Das trifft zu, verleitet aber zu einem Fehlschluss: Der dort hergestellte Botenstoff vermag die Schranke zwischen Blut und Gehirn nicht zu überwinden, kann die Stimmung also allenfalls auf Umwegen beeinflussen.\n\nDen stärksten Eindruck haben Experimente mit Nagetieren hinterlassen. Mäuse, die unter sterilen Bedingungen ohne jeden Keim aufwachsen, reagieren auf Belastungen mit einer überschießenden Ausschüttung von Stresshormonen; besiedelt man ihren Darm früh genug mit einer gewöhnlichen Flora, normalisiert sich die Reaktion, später gelingt dies nicht mehr. Offenbar gibt es in der Entwicklung eine Phase, in der die Flora die Stressachse gleichsam eicht. Noch mehr Aufsehen erregten Versuche, in denen Ratten der Stuhl depressiver Patienten übertragen wurde: Die Tiere zeigten daraufhin weniger Interesse an Zuckerwasser und verharrten in ungewohnter Umgebung länger regungslos – Verhaltensweisen, die in der Forschung als Entsprechungen von Freudlosigkeit und Ängstlichkeit gelten. Ob eine Ratte, die Zuckerwasser verschmäht, etwas erlebt, das menschlicher Niedergeschlagenheit auch nur ähnelt, steht freilich auf einem anderen Blatt. Hinzu kommt, dass keimfreie Tiere in nahezu jeder Hinsicht von gewöhnlichen abweichen, vom Bau der Darmwand bis zur Reifung des Immunsystems; sie sind weniger ein Modell für den Menschen mit gestörter Flora als ein biologischer Sonderfall.\n\nBeim Menschen ist die Lage unübersichtlicher. Zwar finden zahlreiche Vergleichsstudien bei depressiven Patienten eine andere Zusammensetzung der Darmflora als bei Gesunden, häufig eine geringere Vielfalt und einen Mangel an Arten, die Buttersäure bilden. Auch bei Angststörungen, bei Autismus und bei der Parkinson-Krankheit wurden Abweichungen beschrieben, was die einen als Beleg für die überragende Bedeutung der Darmflora werten, die anderen als Hinweis darauf, dass eine veränderte Besiedlung eine recht unspezifische Begleiterscheinung von Krankheit überhaupt sein könnte. Doch welche Gattungen im Einzelnen vermindert oder vermehrt sind, unterscheidet sich von Untersuchung zu Untersuchung so stark, dass von einer mikrobiellen Signatur der Depression keine Rede sein kann. Vor allem aber lässt ein solcher Vergleich offen, was Ursache und was Wirkung ist. Wer niedergeschlagen ist, isst anders, bewegt sich weniger, schläft schlechter und nimmt nicht selten Medikamente ein, von denen etliche – Antidepressiva eingeschlossen – das Wachstum bestimmter Bakterien hemmen. Die veränderte Flora könnte demnach ebenso gut Folge wie Auslöser der Erkrankung sein, oder beides hinge von einem Dritten ab.\n\nAufschlussreicher sind Langzeitbeobachtungen. Eine Arbeitsgruppe um die Neurogastroenterologin Friederike Anhalt verfolgte über sechs Jahre knapp 2400 anfangs beschwerdefreie Erwachsene und fand, dass Teilnehmer mit besonders artenarmer Flora im Beobachtungszeitraum etwas häufiger an einer Depression erkrankten. Der Unterschied war gering: Von hundert Personen mit artenarmer Flora erkrankten rechnerisch neun, von hundert mit artenreicher sechs. Der Zusammenhang blieb bestehen, nachdem Ernährung, Körpergewicht und Medikamente rechnerisch berücksichtigt worden waren, schrumpfte dabei allerdings auf etwa die Hälfte. Anhalt selbst warnt davor, den Befund zu überdehnen: Er lege nahe, dass die Veränderung der Flora der Erkrankung vorausgehen könne, belege aber keineswegs, dass sie diese hervorrufe; nicht erfasste Einflüsse, etwa frühe Belastungen in der Kindheit, seien als gemeinsame Wurzel nicht auszuschließen.\n\nDen härtesten Prüfstein bilden Behandlungsversuche. Präparate mit lebenden Bakterienstämmen, für die sich die werbewirksame Bezeichnung Psychobiotika eingebürgert hat, wurden inzwischen in Dutzenden kontrollierter Studien erprobt. Zusammenfassende Auswertungen kommen zu einem ernüchternd bescheidenen Ergebnis: Bei Patienten mit diagnostizierter Depression, die die Kapseln zusätzlich zur üblichen Therapie erhielten, besserten sich die Beschwerden im Mittel geringfügig stärker als unter einem Scheinpräparat; bei Gesunden, die lediglich ihre Stimmung heben wollten, war kein verlässlicher Effekt nachzuweisen. Die meisten Untersuchungen umfassten weniger als hundert Teilnehmer, dauerten selten länger als acht Wochen und verwendeten jeweils andere Stämme in anderer Dosierung, was den Vergleich erschwert. Hinzu kommt ein bekanntes Ärgernis der klinischen Forschung: Kleine Studien mit günstigem Ausgang werden eher veröffentlicht als solche, die nichts finden, sodass der wahre Effekt eher unter als über dem berichteten liegen dürfte. Bemerkenswert ist zudem, dass sich die verabreichten Keime im Darm in der Regel nicht dauerhaft ansiedeln; wenige Wochen nach dem Absetzen sind sie nicht mehr nachweisbar.\n\nVielversprechender, wenngleich weniger spektakulär, erscheint der Weg über den Teller. In einer kleinen, aber sorgfältig angelegten Studie wurden depressive Patienten angeleitet, zwölf Wochen lang nach mediterranem Muster zu essen – viel Gemüse, Hülsenfrüchte, Vollkorn, wenig stark Verarbeitetes –, während eine Vergleichsgruppe ebenso viele Gespräche ohne Ernährungsbezug erhielt. In der Ernährungsgruppe gingen die Beschwerden deutlich stärker zurück. Ob dies auf die Darmbakterien zurückzuführen ist, die von den zusätzlichen Pflanzenfasern zehren, oder auf ganz andere Mechanismen, hat die Studie indes nicht untersucht. Denkbar wäre ebenso, dass schlicht das Gefühl, selbst etwas für die eigene Gesundheit zu tun, oder die Gewichtsabnahme den Ausschlag gab. Dass eine Kost, die ohnehin dem Herzen und den Gefäßen zugutekommt, womöglich auch dem Gemüt nützt, ist eine Empfehlung, die sich vertreten lässt, auch ohne dass man ihren Wirkungsweg kennt.\n\nWas bleibt, ist ein Forschungsfeld, das zwischen begründeter Neugier und voreiligem Versprechen schwankt. Dass ausgerechnet ein Organ, über das man ungern spricht, zum Hoffnungsträger der Seelenheilkunde aufgestiegen ist, entbehrt dabei nicht der Ironie. Die Vorstellung, seelisches Leiden lasse sich durch den Griff zur richtigen Kapsel beheben, bedient das verbreitete Bedürfnis nach einer einfachen, körperlichen Erklärung – und entlastet nebenbei von der Frage nach Lebensumständen, die sich nicht in Tablettenform ändern lassen. Für die Wissenschaft liegt die eigentliche Aufgabe darin, vom Tier zum Menschen und von der Korrelation zum Mechanismus zu gelangen: mit größeren, längeren Studien, mit einheitlichen Messverfahren und mit der Bereitschaft, auch enttäuschende Ergebnisse zu veröffentlichen. Bis dahin gilt für das Bauchgefühl, was für jedes Gefühl gilt: Man sollte es ernst nehmen, ihm aber nicht blind vertrauen.",
+  "items": [
+   {
+    "statement": "Die Erforschung der Verbindung von Darmflora und Gehirn wurde anfangs von vielen nicht ernst genommen.",
+    "answer": "r",
+    "explanation": "Das Feld sei von einer „belächelten Randerscheinung“ zu einem der meistzitierten Gebiete aufgestiegen."
+   },
+   {
+    "statement": "Der Vagusnerv übermittelt vorwiegend Signale vom Gehirn an den Verdauungstrakt.",
+    "answer": "f",
+    "explanation": "Seine Fasern melden „überwiegend nicht vom Kopf in den Bauch, sondern in umgekehrter Richtung“."
+   },
+   {
+    "statement": "Kurzkettige Fettsäuren sind in der Lage, die Blut-Hirn-Schranke zu überwinden.",
+    "answer": "n",
+    "explanation": "Der Text sagt nur, dass sie über das Blut „in entfernte Gewebe gelangen“. Die Schranke wird allein beim Serotonin erwähnt; ob die Fettsäuren sie passieren, bleibt offen."
+   },
+   {
+    "statement": "Die übersteigerte Stressreaktion keimfreier Mäuse lässt sich nur innerhalb eines frühen Zeitfensters korrigieren.",
+    "answer": "r",
+    "explanation": "Bei Besiedlung „früh genug“ normalisiert sich die Reaktion, „später gelingt dies nicht mehr“."
+   },
+   {
+    "statement": "Ratten, denen der Stuhl gesunder Spender übertragen wurde, verhielten sich in diesen Versuchen unauffällig.",
+    "answer": "n",
+    "explanation": "Berichtet wird nur von Tieren, die den Stuhl depressiver Patienten erhielten. Über eine Vergleichsgruppe mit gesunden Spendern sagt der Text nichts, so naheliegend sie wäre."
+   },
+   {
+    "statement": "Vergleichsstudien haben bei depressiven Menschen ein einheitliches bakterielles Muster ermittelt, das als Erkennungsmerkmal dienen kann.",
+    "answer": "f",
+    "explanation": "Die Befunde unterscheiden sich so stark, „dass von einer mikrobiellen Signatur der Depression keine Rede sein kann“."
+   },
+   {
+    "statement": "In der Langzeitstudie hob die statistische Berücksichtigung von Ernährung, Gewicht und Medikamenten den Zusammenhang zwischen Artenarmut und Depression auf.",
+    "answer": "f",
+    "explanation": "Der Zusammenhang „blieb bestehen“ und schrumpfte lediglich „auf etwa die Hälfte“."
+   },
+   {
+    "statement": "Anhalt deutet ihre Daten als Hinweis auf eine mögliche zeitliche Abfolge, nicht als Nachweis einer Verursachung.",
+    "answer": "r",
+    "explanation": "Der Befund „lege nahe“, dass die Veränderung der Flora der Erkrankung „vorausgehen könne“, „belege aber keineswegs“, dass sie diese hervorrufe."
+   },
+   {
+    "statement": "Die Studien zu Psychobiotika wurden mehrheitlich von den Herstellern der Präparate finanziert.",
+    "answer": "n",
+    "explanation": "Der Text nennt die Bezeichnung „werbewirksam“ und beschreibt Größe, Dauer und Uneinheitlichkeit der Studien; wer sie bezahlt hat, erfährt man nicht."
+   },
+   {
+    "statement": "Die in Kapseln zugeführten Bakterien bleiben nach dem Ende der Einnahme meist nicht im Darm erhalten.",
+    "answer": "r",
+    "explanation": "Die Keime siedeln sich „in der Regel nicht dauerhaft“ an und sind wenige Wochen nach dem Absetzen „nicht mehr nachweisbar“."
+   },
+   {
+    "statement": "Die Ernährungsstudie hat gezeigt, dass die Besserung der Beschwerden über eine veränderte Darmflora zustande kam.",
+    "answer": "f",
+    "explanation": "Ob die Besserung auf die Darmbakterien oder auf andere Mechanismen zurückgeht, „hat die Studie indes nicht untersucht“; gezeigt hat sie es also gerade nicht."
+   }
+  ],
+  "gist": {
+   "options": [
+    "Psychobiotika im Test: Warum Bakterienkapseln gegen Depressionen wirkungslos bleiben",
+    "Darm und Psyche: Eine gesicherte Verbindung, aus der sich bislang nur vorsichtige Schlüsse ziehen lassen",
+    "Der Durchbruch aus dem Bauch: Wie Darmbakterien unsere Stimmung steuern"
+   ],
+   "answer": 1,
+   "explanation": "Der Text erkennt die Verbindung an, betont aber durchgehend die Grenzen der Belege (Tierversuche, Korrelation, kleine Effekte). Die erste Überschrift ist zu eng und überzeichnet (ein kleiner Effekt wird genannt), die dritte verkehrt die skeptische Haltung ins Gegenteil."
+  }
+ },
+ "sb": {
+  "title": "Forschen nur noch auf Englisch?",
+  "text": "Wer um 1900 Chemie oder Medizin studierte, kam {1} umhin, Deutsch zu lernen: Ein beträchtlicher Teil der maßgeblichen Fachliteratur erschien in dieser Sprache, und manche Universität im Ausland verlangte von ihren Doktoranden entsprechende Lesekenntnisse. Heute {2} sich das Verhältnis ins Gegenteil verkehrt. In den Naturwissenschaften wird nahezu ausschließlich auf Englisch veröffentlicht, und auch in den Sozialwissenschaften gerät das Deutsche zunehmend {3} Hintertreffen.\n\nFür diese Entwicklung gibt es Gründe, {4} Gewicht sich niemand verschließen kann. Eine gemeinsame Sprache erleichtert den Austausch über Ländergrenzen hinweg; Ergebnisse, die nur auf Deutsch vorliegen, {5} Gefahr, international nicht {6} Kenntnis genommen zu werden. {7} dessen ist es nur folgerichtig, dass Nachwuchsforscher ihre Aufsätze von vornherein auf Englisch verfassen. Überdies zählen in Ranglisten und Berufungsverfahren englischsprachige Veröffentlichungen weit mehr als deutsche.\n\nGleichwohl ist die Sprachenfrage nur {8} eine rein praktische Angelegenheit. Sprachen sind keine neutralen Etiketten, die man den fertigen Gedanken nur noch aufzukleben {9}. Wer in einer fremden Sprache schreibt, verfügt {10} über weniger Zwischentöne, und Begriffe wie „Bildung“ oder „Öffentlichkeit“ lassen sich nicht ohne Bedeutungsverlust {11}. {12} kommt, dass eine Wissenschaft, die sich {13} Landessprache entledigt, den Kontakt zu der sie {14} Gesellschaft zu verlieren droht. Wie sollen Bürger über Gentechnik oder Geldpolitik mitreden, wenn die {15} Erkenntnisse in einer Sprache formuliert sind, die viele nur unzureichend beherrschen?\n\nFachleute plädieren deshalb für eine Mehrsprachigkeit, die der Eigenart des jeweiligen Faches {16} trägt. In der Physik fordert kaum jemand ernsthaft die Rückkehr zum Deutschen; in der Rechtswissenschaft oder der Germanistik {17} käme der Verzicht darauf einem Widersinn {18}. Entscheidend sei, dass keine Fachsprache verkümmere: {19} ein Gebiet über Jahrzehnte hinweg nur noch auf Englisch gelehrt, so gehe der Landessprache der Wortschatz verloren, dessen es bedürfe, um darüber zu sprechen. Einige Hochschulen {20} daher inzwischen Wert darauf, dass auch in englischsprachigen Studiengängen deutsche Fachbegriffe vermittelt werden. Ob solche Maßnahmen ausreichen, bleibt {21}. Fest steht nur: Eine Sprache, in der nicht mehr geforscht wird, büßt auf {22} auch die Fähigkeit ein, Neues zu benennen.",
+  "gaps": [
+   {
+    "options": [
+     "nichts",
+     "kein",
+     "nicht",
+     "ohne"
+    ],
+    "answer": 2,
+    "explanation": "Die feste Wendung lautet „nicht umhinkommen, etwas zu tun“ (= etwas tun müssen); „umhin“ steht nur mit „nicht“."
+   },
+   {
+    "options": [
+     "hat",
+     "ist",
+     "wird",
+     "wurde"
+    ],
+    "answer": 0,
+    "explanation": "Reflexive Verben bilden das Perfekt mit „haben“: „hat sich … verkehrt“. Mit „ist“, „wird“ oder „wurde“ ergibt „sich … verkehrt“ keine korrekte Form."
+   },
+   {
+    "options": [
+     "im",
+     "zum",
+     "aufs",
+     "ins"
+    ],
+    "answer": 3,
+    "explanation": "Feste Verbindung mit Richtungsakkusativ: „ins Hintertreffen geraten“."
+   },
+   {
+    "options": [
+     "denen",
+     "deren",
+     "dessen",
+     "derer"
+    ],
+    "answer": 1,
+    "explanation": "Relativpronomen im Genitiv Plural vor einem Substantiv: „Gründe, deren Gewicht …“. „Derer“ steht nie vor einem Substantiv, „dessen“ wäre Singular."
+   },
+   {
+    "options": [
+     "gehen",
+     "stehen",
+     "laufen",
+     "geraten"
+    ],
+    "answer": 2,
+    "explanation": "Nomen-Verb-Verbindung „Gefahr laufen, etwas zu tun“. „Geraten“ verlangte „in Gefahr“."
+   },
+   {
+    "options": [
+     "zur",
+     "in",
+     "zu",
+     "zum"
+    ],
+    "answer": 0,
+    "explanation": "Funktionsverbgefüge „etwas zur Kenntnis nehmen“ („Kenntnis“ ist feminin; ohne Artikel wäre es falsch)."
+   },
+   {
+    "options": [
+     "Anhand",
+     "Anstelle",
+     "Anlässlich",
+     "Angesichts"
+    ],
+    "answer": 3,
+    "explanation": "„Angesichts dessen“ (Genitiv) = in Anbetracht dieser Lage. „Anhand“ nennt ein Hilfsmittel, „anstelle“ einen Ersatz, „anlässlich“ ein Ereignis – nichts davon begründet eine Folgerung."
+   },
+   {
+    "options": [
+     "anscheinend",
+     "scheinbar",
+     "offenbar",
+     "augenscheinlich"
+    ],
+    "answer": 1,
+    "explanation": "„Scheinbar“ = nur dem Schein nach, in Wirklichkeit nicht; genau das meint der Satz (es folgt die Widerlegung). Die drei anderen Wörter drücken aus, dass etwas vermutlich wirklich so ist, und vertragen sich nicht mit „nur“."
+   },
+   {
+    "options": [
+     "muss",
+     "braucht",
+     "kann",
+     "darf"
+    ],
+    "answer": 1,
+    "explanation": "Nur „brauchen“ steht (mit „nur“ oder einer Verneinung) mit dem Infinitiv mit „zu“: „nur noch aufzukleben braucht“. Modalverben verlangen den Infinitiv ohne „zu“."
+   },
+   {
+    "options": [
+     "naturgetreu",
+     "naturhaft",
+     "naturell",
+     "naturgemäß"
+    ],
+    "answer": 3,
+    "explanation": "„Naturgemäß“ = der Natur der Sache entsprechend, zwangsläufig. „Naturgetreu“ heißt „der Wirklichkeit genau nachgebildet“, „naturhaft“ heißt „wie in der Natur“, „naturell“ ist kein Adverb."
+   },
+   {
+    "options": [
+     "übertragen",
+     "zu übertragen",
+     "übertragbar",
+     "übertragen werden"
+    ],
+    "answer": 0,
+    "explanation": "Passiversatz „sich lassen + Infinitiv“ ohne „zu“: „lassen sich nicht … übertragen“ (= können nicht übertragen werden)."
+   },
+   {
+    "options": [
+     "Zudem",
+     "Hinaus",
+     "Hinzu",
+     "Überdies"
+    ],
+    "answer": 2,
+    "explanation": "Feste Wendung „Hinzu kommt, dass …“ (Verb „hinzukommen“). „Zudem“ und „überdies“ sind Adverbien, die nicht mit „kommt, dass“ verbunden werden."
+   },
+   {
+    "options": [
+     "der",
+     "die",
+     "von der",
+     "aus der"
+    ],
+    "answer": 0,
+    "explanation": "„Sich einer Sache entledigen“ regiert den Genitiv: „sich der Landessprache entledigt“."
+   },
+   {
+    "options": [
+     "getragenen",
+     "tragende",
+     "zu tragenden",
+     "tragenden"
+    ],
+    "answer": 3,
+    "explanation": "Partizip I als Attribut mit aktiver Bedeutung, Dativ nach „zu“: „zu der sie tragenden Gesellschaft“ (= zu der Gesellschaft, die sie trägt). Das Partizip II oder die Form mit „zu“ könnte kein Akkusativobjekt „sie“ bei sich haben."
+   },
+   {
+    "options": [
+     "einschlagenden",
+     "einschlägigen",
+     "eingeschlagenen",
+     "beschlagenen"
+    ],
+    "answer": 1,
+    "explanation": "„Einschlägig“ = zu dem betreffenden Gebiet gehörend („einschlägige Erkenntnisse, Literatur“). Die anderen Formen gehören zu „einschlagen“ bzw. „beschlagen“ und passen nicht zu „Erkenntnisse“."
+   },
+   {
+    "options": [
+     "Rücksicht",
+     "Berechnung",
+     "Rechnung",
+     "Abrechnung"
+    ],
+    "answer": 2,
+    "explanation": "Funktionsverbgefüge „einer Sache Rechnung tragen“ (= sie berücksichtigen). „Rücksicht“ verbindet sich mit „nehmen auf“."
+   },
+   {
+    "options": [
+     "hingegen",
+     "entgegen",
+     "wogegen",
+     "gegenüber"
+    ],
+    "answer": 0,
+    "explanation": "Das Adverb „hingegen“ markiert den Gegensatz zur Physik und kann im Mittelfeld stehen. „Entgegen“ und „gegenüber“ sind Präpositionen, „wogegen“ leitet einen Nebensatz ein."
+   },
+   {
+    "options": [
+     "zugleich",
+     "vergleichbar",
+     "gleichsam",
+     "gleich"
+    ],
+    "answer": 3,
+    "explanation": "Verb „einer Sache gleichkommen“ (mit Dativ): „käme … einem Widersinn gleich“."
+   },
+   {
+    "options": [
+     "Wenn",
+     "Werde",
+     "Falls",
+     "Ob"
+    ],
+    "answer": 1,
+    "explanation": "Uneingeleiteter Bedingungssatz mit dem Verb an erster Stelle, in der indirekten Rede im Konjunktiv I: „Werde ein Gebiet … gelehrt, so gehe …“. Nach „wenn“ oder „falls“ fehlte am Satzende das finite Verb."
+   },
+   {
+    "options": [
+     "setzen",
+     "stellen",
+     "legen",
+     "geben"
+    ],
+    "answer": 2,
+    "explanation": "Feste Verbindung „Wert auf etwas legen“."
+   },
+   {
+    "options": [
+     "abgewartet",
+     "abzuwarten",
+     "abwarten",
+     "zu erwarten"
+    ],
+    "answer": 1,
+    "explanation": "„Bleiben + zu + Infinitiv“ als Passiversatz: „bleibt abzuwarten“ (= muss abgewartet werden). „Zu erwarten“ würde bedeuten, dass man damit rechnet – das Gegenteil der offenen Frage."
+   },
+   {
+    "options": [
+     "Dauer",
+     "Weile",
+     "Frist",
+     "Länge"
+    ],
+    "answer": 0,
+    "explanation": "Feste Wendung „auf Dauer“ (= langfristig). Die anderen Substantive bilden mit „auf“ keine solche Wendung."
+   }
+  ]
+ },
+ "hv1": {
+  "topic": "Exzellenzuniversitäten und Elitenförderung: Was bringt der Wettbewerb um die besten Köpfe?",
+  "speakers": [
+   {
+    "name": "Jonas Wetzel",
+    "voice": "m",
+    "text": "Also, ich studiere Maschinenbau an einer Uni, die sich seit ein paar Jahren mit diesem Titel schmücken darf, und ja, man merkt das schon – an den neuen Laborgebäuden, an den Stellenausschreibungen für irgendwelche Forschungsverbünde. Nur, wenn ich ehrlich bin: In meinem Alltag hat sich, na ja, eigentlich gar nichts verändert. Wir sitzen in der Thermodynamik immer noch zu dreihundert in einem Hörsaal für zweihundert, und auf die Korrektur einer Hausarbeit warte ich drei Monate. Die berühmten Professoren, mit denen geworben wird, die sehe ich im Bachelor überhaupt nicht, die sind ja gerade von der Lehre freigestellt. Ich will das gar nicht schlechtreden, gute Forschung ist wichtig. Aber dass wir Studierenden davon etwas hätten, das kann ich beim besten Willen nicht behaupten."
+   },
+   {
+    "name": "Marlene Opitz",
+    "voice": "f",
+    "text": "Ich bin Physikerin und habe zwei solcher Antragsrunden mitgemacht, eine davon haben wir verloren. Und trotzdem, oder vielleicht gerade deshalb, sage ich: Das Verfahren hat uns gutgetan. Zum ersten Mal mussten sich Fächer, die jahrzehntelang nebeneinanderher gearbeitet hatten, an einen Tisch setzen und fragen: Worin sind wir eigentlich gut? Was können wir, was andere nicht können? Das war unbequem, manche Kollegen haben dabei Dinge gehört, die sie nicht hören wollten. Natürlich kostet das Zeit, das bestreite ich gar nicht, und das Geld hätten wir auch gern gehabt. Aber die Zusammenarbeit, die damals entstanden ist, die gibt es bis heute, ganz ohne Titel. Insofern halte ich den Wettbewerb, bei allen Schwächen, für nützlicher als sein Ergebnis."
+   },
+   {
+    "name": "Tarik Demirel",
+    "voice": "m",
+    "text": "Ich promoviere in einem dieser großen Verbünde, und ich bin dankbar für die Stelle, das vorweg. Aber was ich in den letzten zwei Jahren gesehen habe, hat mich schon ernüchtert. Meine Betreuerin, eine wirklich brillante Biochemikerin, hat – ich übertreibe nicht – fast ein ganzes Jahr lang kaum im Labor gestanden, weil sie am Folgeantrag saß. Hunderte Seiten, Begehungen, Probeläufe für die Begutachtung, sogar ein Rhetoriktraining. Und wir Doktoranden haben Abbildungen geliefert, statt Experimente zu machen. Am Ende wurde der Antrag bewilligt, schön. Nur frage ich mich: Wie viele Entdeckungen sind in dieser Zeit eben nicht gemacht worden? Es heißt immer, der Wettbewerb bringe die Forschung voran. Ich würde sagen, er beschäftigt sie vor allem."
+   },
+   {
+    "name": "Ingrid Lohse",
+    "voice": "f",
+    "text": "Ich habe fast vierzig Jahre am Gymnasium unterrichtet und Hunderte Abiturienten beraten. Und was ich denen immer sagen konnte, war: Geht dahin, wo euch das Fach und die Stadt gefallen – ein Abschluss aus einer kleinen Universitätsstadt ist so viel wert wie einer aus der Metropole. Darum haben uns andere Länder beneidet, glauben Sie mir. Anderswo entscheidet der Name der Hochschule über den halben Lebensweg. Und jetzt führen wir, ohne Not, genau diese Rangordnung ein. Noch mögen die Personalabteilungen nicht darauf achten, das mag sein. Aber ein Etikett, das einmal in der Welt ist, das wirkt. In zehn, fünfzehn Jahren wird man fragen: Wo haben Sie studiert? Und nicht mehr: Was können Sie? Das wäre ein Verlust, den kein Forschungspreis aufwiegt."
+   },
+   {
+    "name": "Fabian Reuter",
+    "voice": "m",
+    "text": "Ich leite die Personalabteilung eines Anlagenbauers mit gut zweitausend Beschäftigten, und ich höre oft die Sorge, wir würden bald nur noch Leute von den ausgezeichneten Unis nehmen. Ich kann da wirklich beruhigen. Wenn ich eine Bewerbung lese, schaue ich auf Praktika, auf die Abschlussarbeit, darauf, ob jemand mal ein Projekt zu Ende gebracht hat. Ob die Hochschule diesen Titel trägt, weiß ich in den meisten Fällen nicht einmal – der wird ja ohnehin für Forschung vergeben, nicht für Ausbildung. Bei internationalen Konzernen mag das anders aussehen, das will ich nicht ausschließen. Aber bei uns, und ich glaube bei den allermeisten Arbeitgebern hierzulande, zählt, was jemand kann. Unsere beste Ingenieurin kommt übrigens von einer Fachhochschule, die kaum jemand kennt."
+   },
+   {
+    "name": "Chiara Benedetti",
+    "voice": "f",
+    "text": "Ich komme aus Bologna und mache hier meinen Master in Neurowissenschaften. Wenn man im Ausland sitzt und überlegt, wohin man geht, dann kennt man ehrlich gesagt zwei, drei englische Namen, ein paar amerikanische – und aus Deutschland? Nichts. Nicht, weil die Unis schlecht wären, im Gegenteil, sondern weil sie von außen alle irgendwie gleich aussehen. Dieses Siegel war für mich der erste Anhaltspunkt überhaupt, so bin ich auf meine jetzige Uni gestoßen. Ob die Lehre hier besser ist als anderswo – keine Ahnung, vermutlich nicht. Und dass die Deutschen selbst so darüber streiten, finde ich fast rührend. Aber wer von draußen kommt, braucht ein paar Adressen, die er sich merken kann. Sonst fährt er eben woandershin."
+   },
+   {
+    "name": "Henrik Paulsen",
+    "voice": "m",
+    "text": "Ich bin Bürgermeister einer Stadt mit vierzigtausend Einwohnern und einer kleinen Universität, die für uns, ich sage das ohne Übertreibung, überlebenswichtig ist. Und ich beobachte seit Jahren, wie die besten Leute abwandern. Nicht, weil es ihnen hier nicht gefiele, sondern weil die großen Standorte nach jeder Förderrunde mit einer Ausstattung locken können, bei der wir schlicht nicht mithalten. Erst geht die Professorin, dann gehen ihre Mitarbeiter, dann bleiben die Studienanfänger aus. Verstehen Sie mich nicht falsch: Ich verlange keine Gießkanne, Spitzenforschung darf etwas kosten. Aber wer Hunderte Millionen in fünf, sechs Metropolen lenkt, der sollte wenigstens zur Kenntnis nehmen, was er anderswo anrichtet. Eine Hochschule in der Fläche ist mehr als ein Forschungsbetrieb – sie hält eine ganze Region am Leben."
+   },
+   {
+    "name": "Svenja Krüger",
+    "voice": "f",
+    "text": "Mich stört weniger der Titel für die Unis als das, was unter Elitenförderung für Einzelne läuft – diese Stipendien, die Begabtenwerke. Ich bin die Erste in meiner Familie, die studiert, und ich habe mich im zweiten Semester beworben. Im Auswahlgespräch saß ich zwischen lauter Leuten, die schon mit sechzehn im Ausland waren, Geige spielen, deren Eltern Ärzte sind. Die wussten, wie man da redet. Ich nicht. Gefördert wird angeblich Begabung, aber gemessen wird, glaube ich, vor allem Selbstsicherheit – und die bringt man von zu Hause mit oder eben nicht. Das Geld bekommen dann diejenigen, die es am wenigsten brauchen. Ich bin übrigens später doch noch aufgenommen worden, über einen Dozenten, der mich vorgeschlagen hat. Aber das war Zufall, kein System."
+   }
+  ],
+  "statements": [
+   "Ein bisheriger Vorzug des Hochschulsystems, die Gleichrangigkeit der Abschlüsse, wird leichtfertig preisgegeben.",
+   "Die Fördermittel sollten gleichmäßig auf alle Hochschulen verteilt werden, statt wenige zu bevorzugen.",
+   "Programme für Einzelne belohnen eher die soziale Herkunft als die tatsächliche Begabung.",
+   "Das Auswahlverfahren nützt einer Hochschule selbst dann, wenn sie am Ende leer ausgeht.",
+   "Für die Einstellungspraxis der meisten Arbeitgeber ist die Auszeichnung einer Hochschule ohne Belang.",
+   "Von den zusätzlichen Mitteln für die Forschung haben die Studierenden im Alltag nichts.",
+   "Die Bündelung der Gelder geht zulasten kleinerer Standorte und ihres Umlands.",
+   "Unternehmen stellen schon heute bevorzugt Absolventen ausgezeichneter Universitäten ein.",
+   "Erst die Auszeichnung gibt Studieninteressierten aus dem Ausland eine Orientierung.",
+   "Das Antragswesen hält Wissenschaftler von ihrer eigentlichen Arbeit ab."
+  ],
+  "answers": [
+   5,
+   3,
+   9,
+   0,
+   4,
+   8,
+   6,
+   2
+  ],
+  "explanations": [
+   "Jonas Wetzel sieht neue Labore und Forschungsstellen, aber volle Hörsäle und lange Korrekturzeiten: „dass wir Studierenden davon etwas hätten, das kann ich … nicht behaupten“.",
+   "Marlene Opitz hat eine Runde verloren und sagt dennoch, das Verfahren habe „gutgetan“; der Wettbewerb sei „nützlicher als sein Ergebnis“. Den Zeitaufwand räumt sie nur nebenbei ein – er ist nicht ihr Hauptpunkt.",
+   "Tarik Demirel schildert, wie seine Betreuerin ein Jahr am Folgeantrag saß, statt zu forschen: Der Wettbewerb „beschäftigt“ die Forschung vor allem.",
+   "Ingrid Lohse lobt, dass bisher jeder Abschluss gleich viel wert war, und kritisiert, man führe „ohne Not“ eine Rangordnung ein. Dass Arbeitgeber schon heute auswählen, sagt sie gerade nicht („Noch mögen die Personalabteilungen nicht darauf achten“).",
+   "Fabian Reuter weiß meist nicht einmal, ob eine Hochschule den Titel trägt; bei den „allermeisten Arbeitgebern“ zähle, was jemand kann.",
+   "Chiara Benedetti: Das Siegel war für sie „der erste Anhaltspunkt überhaupt“, weil deutsche Hochschulen von außen alle gleich aussehen.",
+   "Henrik Paulsen beschreibt die Abwanderung aus seiner kleinen Universitätsstadt und die Folgen für die Region. Eine gleichmäßige Verteilung fordert er ausdrücklich nicht („Ich verlange keine Gießkanne“).",
+   "Svenja Krüger: Gemessen werde vor allem Selbstsicherheit, „und die bringt man von zu Hause mit“; das Geld bekämen die, die es am wenigsten brauchen."
+  ]
+ },
+ "hv2": {
+  "title": "Wer haftet, wenn die Maschine entscheidet?",
+  "intro": "Sie hören ein Radiointerview mit einem Rechtsphilosophen über die Haftung für Entscheidungen autonomer Systeme.",
+  "speakers": {
+   "A": {
+    "name": "Katrin Sommerfeld",
+    "voice": "f"
+   },
+   "B": {
+    "name": "Leonhard Brandis",
+    "voice": "m"
+   }
+  },
+  "transcript": [
+   {
+    "speaker": "A",
+    "text": "Herzlich willkommen zu „Wissenschaft im Gespräch“. Ein Lieferroboter verletzt eine Fußgängerin, eine Diagnosesoftware übersieht einen Tumor, ein Kreditprogramm lehnt reihenweise Anträge ab – wer steht dafür gerade? Darüber spreche ich heute mit dem Rechtsphilosophen Leonhard Brandis. Herr Brandis, warum tut sich das Recht mit solchen Fällen eigentlich so schwer?"
+   },
+   {
+    "speaker": "B",
+    "text": "Weil unser Haftungsrecht, vereinfacht gesagt, auf einen Menschen zugeschnitten ist, der etwas hätte anders machen können. Jemand war unaufmerksam, jemand hat eine Schraube nicht angezogen. Bei lernenden Systemen fehlt uns dieser Jemand oft. Der Hersteller sagt: Das Verhalten hat sich erst im Betrieb herausgebildet, das konnten wir nicht absehen. Und das ist, wohlgemerkt, keine Ausrede, das stimmt häufig – selbst die Entwickler können nicht im Einzelnen vorhersagen, was so ein System in einer neuen Lage tun wird. Dass es schneller rechnet als wir, ist dabei gar nicht der Punkt. Der Betreiber wiederum sagt: Ich habe es nur eingeschaltet. Und das System selbst kann man nicht verklagen. Dafür hat sich der Begriff der Verantwortungslücke eingebürgert."
+   },
+   {
+    "speaker": "A",
+    "text": "Ist diese Lücke denn wirklich so neu, wie es oft heißt?"
+   },
+   {
+    "speaker": "B",
+    "text": "Da muss ich mich gleich selbst ein wenig korrigieren, denn: nein, so neu ist sie nicht. Nehmen Sie den Hundehalter. Der weiß auch nicht, wann sein Tier zubeißt, er kann es nicht steuern, und trotzdem haftet er – ohne dass man ihm irgendein Verschulden nachweisen müsste. Dasselbe gilt für den Halter eines Autos. Juristen nennen das Gefährdungshaftung: Wer eine Gefahrenquelle in die Welt setzt und den Nutzen daraus zieht, der trägt auch den Schaden. Das Recht kennt also längst eine Haftung, die ohne Vorhersehbarkeit und ohne Schuld auskommt. Ich sage das nicht, weil ich Maschinen mit Tieren gleichsetzen wollte, sondern weil, wer behauptet, wir stünden vor einem völlig unbestellten Feld, schlicht übertreibt."
+   },
+   {
+    "speaker": "A",
+    "text": "Dann wäre die Sache mit der Gefährdungshaftung also erledigt?"
+   },
+   {
+    "speaker": "B",
+    "text": "Schön wär’s. Beim Hund ist klar, wer der Halter ist. Bei einem autonomen System haben wir eine lange Kette: Ein Unternehmen entwickelt das Grundmodell, ein zweites trainiert es mit eigenen Daten, ein drittes baut es in ein Gerät ein, ein viertes betreibt dieses Gerät, und am Ende gibt noch ein Nutzer Anweisungen. Jeder hat ein bisschen beigetragen, keiner hat das Ganze in der Hand. In der Ethik spricht man vom Problem der vielen Hände. Die Schwierigkeit ist also nicht, dass das Instrument nicht passte oder die Systeme nicht gefährlich genug wären, sondern dass wir nicht wissen, wem von all diesen Beteiligten wir das Risiko zuschreiben sollen."
+   },
+   {
+    "speaker": "A",
+    "text": "Es gibt den Vorschlag, das System selbst zum Rechtssubjekt zu machen, zur sogenannten elektronischen Person. Was halten Sie davon?"
+   },
+   {
+    "speaker": "B",
+    "text": "Wenig, aber nicht aus dem Grund, den man meistens hört. Es heißt ja, eine Maschine habe kein Bewusstsein, also könne sie keine Person sein. Das überzeugt mich nicht – eine Aktiengesellschaft hat auch kein Bewusstsein und ist trotzdem Rechtsperson. Rechtlich konstruieren ließe sich das durchaus. Nur: Was hätten wir gewonnen? Eine elektronische Person ohne Vermögen ist eine leere Hülle, bei der nichts zu holen ist. Also müsste man sie mit einem Haftungsfonds ausstatten, und den müssten wieder Hersteller und Betreiber füllen. Dann haben wir eine Versicherung unter anderem Namen, auf einem ziemlich umständlichen Umweg. Und ich sehe die Gefahr, dass sich die Hersteller hinter dieser Kunstfigur verstecken: Nicht wir waren es, die elektronische Person war es."
+   },
+   {
+    "speaker": "A",
+    "text": "Viele Geschädigte scheitern ja schon daran, überhaupt etwas zu beweisen."
+   },
+   {
+    "speaker": "B",
+    "text": "Und genau da liegt für mich der eigentliche Kern, mehr als in all den Grundsatzfragen. Auf dem Papier lässt sich fast immer jemand finden, der haftet, an Gesetzen fehlt es weniger, als man denkt. Aber die Geschädigte muss darlegen, dass der Schaden auf einen Fehler des Systems zurückgeht – und in dieses System kann sie nicht hineinschauen. Übrigens liegt das nicht an den Gerichten; Richter können Sachverständige bestellen, das tun sie in jedem Bauprozess. Es liegt daran, dass die Daten beim Gegner liegen. Deshalb plädiere ich für Aufzeichnungspflichten: Das System muss protokollieren, was es getan hat. Und wer diese Protokolle nicht vorlegen kann oder will, gegen den wird eben vermutet, dass der Fehler bei ihm lag."
+   },
+   {
+    "speaker": "A",
+    "text": "Nehmen wir die Medizin. Eine Software empfiehlt eine Diagnose, die Ärztin folgt ihr, und die Diagnose ist falsch."
+   },
+   {
+    "speaker": "B",
+    "text": "Dann haftet nach heutigem Verständnis die Ärztin, denn sie trifft die Entscheidung, die Software gilt als bloßes Hilfsmittel. Das klingt vernünftig, führt aber in eine Zwickmühle. Angenommen, das Programm liegt statistisch häufiger richtig als ein Mensch. Folgt die Ärztin ihm und es irrt, heißt es: Sie hätten selbst prüfen müssen. Weicht sie ab und liegt falsch, heißt es: Warum haben Sie die bessere Empfehlung missachtet? Abweichen darf sie also durchaus – nur trägt sie das Risiko in beiden Fällen, ohne die Entscheidung wirklich noch zu beherrschen. Der Mensch wird, wenn Sie so wollen, zur Knautschzone: Er ist dazu da, den rechtlichen Aufprall abzufangen."
+   },
+   {
+    "speaker": "A",
+    "text": "Kritiker aus der Wirtschaft warnen, eine strenge Haftung würge Innovation ab."
+   },
+   {
+    "speaker": "B",
+    "text": "Dieses Argument kommt so verlässlich wie das Amen in der Kirche, es kam beim Automobil, es kam bei der Produkthaftung. Abgewürgt wurde nichts. Im Gegenteil: Klare Regeln machen ein Risiko berechenbar und damit versicherbar, während Unklarheit für Unternehmen das eigentlich Teure ist. Insofern halte ich den Einwand im Großen und Ganzen für unbegründet. Wo ich ihn allerdings ernst nehme, das sind kleine Entwicklerfirmen und Leute, die ihre Programme frei zur Verfügung stellen. Ein Konzern kann ein Haftungsrisiko schultern, ein Betrieb mit fünf Leuten kann das nicht. Da braucht es Abstufungen."
+   },
+   {
+    "speaker": "A",
+    "text": "Wäre eine Pflichtversicherung die Lösung, wie beim Auto?"
+   },
+   {
+    "speaker": "B",
+    "text": "Für riskante Anwendungen ja, unbedingt. Das hat sogar einen hübschen Nebeneffekt: Versicherer wollen wissen, was sie versichern, sie verlangen Prüfungen und Sicherheitsstandards und werden so zu einer Art privater Aufsicht. An den Prämien wird es, glaube ich, nicht scheitern. Aber man darf die Versicherung nicht überschätzen. Sie gleicht den Schaden aus, mehr nicht. Wer einen Angehörigen verloren hat, will nicht nur Geld, er will wissen, warum es passiert ist und wer dafür einsteht. Eine Überweisung beantwortet diese Frage nicht."
+   },
+   {
+    "speaker": "A",
+    "text": "Dann einmal ganz grundsätzlich gefragt: Kann eine Maschine schuld sein?"
+   },
+   {
+    "speaker": "B",
+    "text": "Nein. Schuld setzt voraus, dass jemand Gründe versteht und sich nach ihnen hätte richten können. Ein System optimiert eine Zielgröße, es verantwortet nichts. Mich beunruhigt aber eher der umgekehrte Fehler: dass Menschen sagen, der Algorithmus habe entschieden, und damit sei die Sache erledigt. Irgendjemand hat ja beschlossen, diese Entscheidung einer Maschine zu überlassen, in diesem Bereich, mit diesen Daten, ohne diese Kontrolle. Ich will das Überlassen nicht verbieten, verstehen Sie mich recht. Aber es ist selbst eine Handlung, und zwar eine, die man einem Menschen zurechnen kann und muss. Sonst organisieren wir Unverantwortlichkeit."
+   },
+   {
+    "speaker": "A",
+    "text": "Zum Schluss: Was sollte der Gesetzgeber als Erstes tun?"
+   },
+   {
+    "speaker": "B",
+    "text": "Nicht auf den großen Wurf warten, auf das eine umfassende Gesetzbuch für alle Fälle. Ich würde mit drei bescheidenen Dingen anfangen: Aufzeichnungspflichten, Erleichterungen beim Beweis, Pflichtversicherung für riskante Anwendungen. Und dann, das ist mir fast das Wichtigste, diese Regeln mit einem Verfallsdatum versehen, sodass sie alle paar Jahre überprüft werden müssen. Die Technik wird in fünf Jahren anders aussehen als heute. Eine unvollkommene Regel jetzt, die man nachbessert, ist mir lieber als eine vollkommene in zehn Jahren."
+   },
+   {
+    "speaker": "A",
+    "text": "Herr Brandis, ich danke Ihnen für das Gespräch."
+   }
+  ],
+  "items": [
+   {
+    "question": "Worin sieht Brandis die Besonderheit lernender Systeme für das Haftungsrecht?",
+    "options": [
+     "Ihr Verhalten lässt sich selbst von denen, die sie bauen, nicht genau voraussagen.",
+     "Sie rechnen so schnell, dass ein Mensch nicht mehr rechtzeitig eingreifen kann.",
+     "Hersteller benutzen die Unvorhersehbarkeit als Ausrede, um sich der Haftung zu entziehen."
+    ],
+    "answer": 0,
+    "explanation": "„Selbst die Entwickler können nicht im Einzelnen vorhersagen, was so ein System … tun wird.“ Das sei ausdrücklich „keine Ausrede“, und die Geschwindigkeit sei „gar nicht der Punkt“."
+   },
+   {
+    "question": "Wozu führt Brandis das Beispiel des Hundehalters an?",
+    "options": [
+     "Um zu zeigen, dass Maschinen rechtlich wie Tiere behandelt werden sollten.",
+     "Um zu belegen, dass Tiere noch schwerer zu kontrollieren sind als Maschinen.",
+     "Um deutlich zu machen, dass Haftung ohne Verschulden dem Recht längst vertraut ist."
+    ],
+    "answer": 2,
+    "explanation": "Das Recht kenne „längst eine Haftung, die ohne Vorhersehbarkeit und ohne Schuld auskommt“. Eine Gleichsetzung von Maschinen und Tieren weist er ausdrücklich zurück."
+   },
+   {
+    "question": "Warum löst die Gefährdungshaftung das Problem nach Brandis nicht ohne Weiteres?",
+    "options": [
+     "Weil autonome Systeme im Vergleich zu Tieren oder Autos als zu ungefährlich gelten.",
+     "Weil unklar ist, welchem der vielen Beteiligten das Risiko zuzuordnen wäre.",
+     "Weil der Nutzer am Ende der Kette stets die entscheidende Anweisung gibt."
+    ],
+    "answer": 1,
+    "explanation": "Entwickler, Trainer, Hersteller, Betreiber, Nutzer – „keiner hat das Ganze in der Hand“; man wisse nicht, „wem von all diesen Beteiligten wir das Risiko zuschreiben sollen“."
+   },
+   {
+    "question": "Wie beurteilt Brandis die Idee einer „elektronischen Person“?",
+    "options": [
+     "Sie scheitert daran, dass Maschinen kein Bewusstsein besitzen.",
+     "Sie wäre eine sinnvolle Ergänzung, sofern ein Haftungsfonds eingerichtet wird.",
+     "Sie ist rechtlich denkbar, bringt aber nichts ein und könnte Hersteller entlasten."
+    ],
+    "answer": 2,
+    "explanation": "„Rechtlich konstruieren ließe sich das durchaus“, aber es sei ein „umständlicher Umweg“ zur Versicherung, hinter dem sich Hersteller „verstecken“ könnten. Das Bewusstseinsargument überzeugt ihn gerade nicht."
+   },
+   {
+    "question": "Was ist für Brandis das eigentliche Kernproblem?",
+    "options": [
+     "Geschädigte können kaum nachweisen, was im System geschehen ist.",
+     "Den Gerichten fehlt der technische Sachverstand für solche Verfahren.",
+     "Es gibt bislang keine Gesetze, nach denen jemand haften würde."
+    ],
+    "answer": 0,
+    "explanation": "Die Geschädigte müsse den Fehler darlegen, könne aber „nicht hineinschauen“, weil „die Daten beim Gegner liegen“. An den Gerichten liege es nicht, und an Gesetzen fehle es „weniger, als man denkt“."
+   },
+   {
+    "question": "In welche Lage geraten Ärztinnen und Ärzte, die mit Diagnosesoftware arbeiten?",
+    "options": [
+     "Sie dürfen von der Empfehlung des Programms nicht mehr abweichen.",
+     "Sie tragen das rechtliche Risiko, gleichgültig, ob sie der Software folgen oder nicht.",
+     "Sie haften nicht mehr, weil die Software statistisch zuverlässiger ist als sie."
+    ],
+    "answer": 1,
+    "explanation": "Folgen oder abweichen – „sie trägt das Risiko in beiden Fällen“; der Mensch werde zur „Knautschzone“. Abweichen „darf sie durchaus“."
+   },
+   {
+    "question": "Wie steht Brandis zu dem Einwand, strenge Haftung behindere Innovation?",
+    "options": [
+     "Er hält ihn für berechtigt, weil Unternehmen Risiken nicht mehr berechnen könnten.",
+     "Er weist ihn vollständig zurück, da er schon beim Automobil falsch gewesen sei.",
+     "Er hält ihn weitgehend für unbegründet, sieht aber bei kleinen Anbietern ein echtes Problem."
+    ],
+    "answer": 2,
+    "explanation": "„Im Großen und Ganzen“ unbegründet, aber: „Wo ich ihn allerdings ernst nehme, das sind kleine Entwicklerfirmen“ – deshalb „Abstufungen“. Also keine vollständige Zurückweisung."
+   },
+   {
+    "question": "Wo sieht Brandis die Grenze einer Pflichtversicherung?",
+    "options": [
+     "Sie ersetzt den Schaden, klärt aber nicht, warum er entstand und wer dafür einsteht.",
+     "Sie wird an den hohen Prämien für riskante Anwendungen scheitern.",
+     "Sie macht die Versicherer zu einer Aufsicht, die niemand kontrolliert."
+    ],
+    "answer": 0,
+    "explanation": "„Sie gleicht den Schaden aus, mehr nicht“; Betroffene wollen wissen, „warum es passiert ist und wer dafür einsteht“. Die private Aufsicht nennt er einen „hübschen Nebeneffekt“, an den Prämien werde es nicht scheitern."
+   },
+   {
+    "question": "Was meint Brandis zur Übertragung von Entscheidungen an Maschinen?",
+    "options": [
+     "Sie sollte in sensiblen Bereichen grundsätzlich untersagt werden.",
+     "Der Entschluss dazu bleibt eine menschliche Handlung, für die jemand einzustehen hat.",
+     "Sie führt dazu, dass Maschinen in eingeschränktem Sinn Schuld tragen können."
+    ],
+    "answer": 1,
+    "explanation": "Das Überlassen sei „selbst eine Handlung …, die man einem Menschen zurechnen kann und muss“. Verbieten will er es nicht, und Schuld einer Maschine verneint er."
+   },
+   {
+    "question": "Was empfiehlt Brandis dem Gesetzgeber?",
+    "options": [
+     "Abzuwarten, bis sich die Technik in einigen Jahren gefestigt hat.",
+     "Ein umfassendes Gesetzbuch zu schaffen, das alle Fälle abdeckt.",
+     "Bald einige begrenzte Regeln zu erlassen und sie regelmäßig zu überprüfen."
+    ],
+    "answer": 2,
+    "explanation": "„Drei bescheidene Dinge“ jetzt, versehen mit einem „Verfallsdatum“: lieber eine unvollkommene Regel sofort als eine vollkommene in zehn Jahren."
+   }
+  ]
+ },
+ "hv3": {
+  "title": "Stadtklima und städtische Hitzeinseln",
+  "intro": "Sie hören einen Vortrag aus einer Ringvorlesung. Ergänzen Sie die Notizen auf den Folien.",
+  "speakers": {
+   "A": {
+    "name": "Miriam Castell",
+    "voice": "f"
+   },
+   "B": {
+    "name": "Arne Thomsen",
+    "voice": "m"
+   }
+  },
+  "transcript": [
+   {
+    "speaker": "A",
+    "text": "Guten Abend und herzlich willkommen zur Ringvorlesung „Stadt im Wandel“. Unser heutiger Gast ist Professor Arne Thomsen, der seit vielen Jahren zum Klima unserer Städte forscht. Er spricht über städtische Hitzeinseln: woher sie kommen und was sich gegen sie tun lässt. Herr Thomsen, Sie haben das Wort."
+   },
+   {
+    "speaker": "B",
+    "text": "Vielen Dank, und guten Abend. Wenn Sie an einem Sommerabend mit dem Rad aus der Innenstadt hinaus ins Grüne fahren, dann spüren Sie irgendwann, meistens ziemlich plötzlich, dass die Luft kühler wird. Was Sie da am eigenen Körper messen, ist mein Thema. Ich gehe in vier Schritten vor. Erstens: Was ist eine städtische Wärmeinsel überhaupt? Zweitens: Wie entsteht sie? Drittens: Warum ist sie ein Problem? Und viertens: Was können Städte dagegen tun, und wo geraten sie dabei in Zielkonflikte?"
+   },
+   {
+    "speaker": "B",
+    "text": "Zum Ersten. Von einer Wärmeinsel sprechen wir, wenn die bebaute Stadt wärmer ist als ihr unbebautes Umland. Der Befund ist übrigens alt: Schon im neunzehnten Jahrhundert fiel Beobachtern auf, dass Thermometer in der Stadt höhere Werte anzeigten als draußen vor den Toren. Nun würden die meisten vermuten, dieser Unterschied sei mittags am größten, wenn die Sonne am höchsten steht. Das ist ein Irrtum. Tagsüber sind die Unterschiede oft erstaunlich gering. Am stärksten ausgeprägt ist die Wärmeinsel nachts, genauer gesagt in klaren, windstillen Nächten, einige Stunden nach Sonnenuntergang. Das Umland kühlt dann rasch aus, die Stadt eben nicht. Und zur Größenordnung: Im Jahresmittel liegt eine Großstadt vielleicht ein bis zwei Grad über ihrer Umgebung, das klingt harmlos. In einzelnen Sommernächten aber kann der Unterschied in großen Städten bis zu zehn Grad betragen. Diese zehn Grad, nicht das Jahresmittel, sind die Zahl, die Sie sich merken sollten."
+   },
+   {
+    "speaker": "B",
+    "text": "Damit zum zweiten Punkt, den Ursachen. Ich fasse sie in zwei Gruppen zusammen. Die erste Gruppe betrifft die Oberflächen und die Form der Bebauung. Entscheidend ist hier, wie viel Sonnenstrahlung eine Fläche zurückwirft, statt sie aufzunehmen. Die Kenngröße dafür heißt Albedo. Eine Wiese wirft ungefähr ein Viertel der Strahlung zurück, frischer Asphalt nur etwa fünf Prozent, der Rest wird geschluckt und als Wärme gespeichert. Beton, Ziegel und Asphalt sind nämlich hervorragende Wärmespeicher. Sie laden sich tagsüber auf und geben die Wärme nachts wieder ab, wie ein Kachelofen."
+   },
+   {
+    "speaker": "B",
+    "text": "Hinzu kommt die Geometrie. In einer engen Straße zwischen hohen Häusern sieht eine Fläche nur einen schmalen Streifen Himmel. Wir messen das mit dem sogenannten Himmelssichtfaktor. Er gibt an, welchen Anteil des Himmels man von einem Punkt am Boden aus sehen kann: auf freiem Feld eins, in einer tiefen Straßenschlucht vielleicht null Komma drei. Je kleiner dieser Himmelssichtfaktor, desto schlechter kann die Wärme nachts nach oben abstrahlen. Sie bleibt zwischen den Fassaden regelrecht gefangen. Und noch etwas, das ich nur streife: Gebäude bremsen den Wind. Die mittlere Windgeschwindigkeit ist in der Stadt deutlich geringer als im Freiland, und damit wird die warme Luft auch schlechter abtransportiert."
+   },
+   {
+    "speaker": "B",
+    "text": "Die zweite Gruppe von Ursachen: das fehlende Wasser und die Abwärme. Auf dem Land fließt ein großer Teil der Sonnenenergie gar nicht in die Erwärmung der Luft, sondern in die Verdunstung, aus dem Boden und über die Blätter der Pflanzen. Verdunstung verbraucht Energie und kühlt. In der Stadt fällt dieser Kühlprozess weitgehend aus, weil der Regen sofort in die Kanalisation abläuft. Bundesweit sind etwa fünfundvierzig Prozent der Siedlungs- und Verkehrsflächen versiegelt; in dicht bebauten Innenstädten liegt der Anteil aber häufig bei über achtzig Prozent. Die Abwärme aus Verkehr, Industrie und Gebäuden kommt noch obendrauf. Ich will sie aber nicht überbewerten: Im Sommer macht sie in unseren Breiten nur wenige Prozent der Energiebilanz aus. Der Hauptgrund ist und bleibt, was wir gebaut haben, nicht, was wir verbrennen."
+   },
+   {
+    "speaker": "B",
+    "text": "Drittens: Warum ist das ein Problem? Man könnte ja sagen, im Winter spart die Wärmeinsel Heizkosten, und das stimmt sogar. Das Problem sind die Sommernächte. Der menschliche Körper braucht die nächtliche Abkühlung, um sich von der Hitze des Tages zu erholen. Meteorologen sprechen von einem Hitzetag, wenn das Thermometer auf dreißig Grad oder mehr steigt, und von einer Tropennacht, wenn die Temperatur nicht unter zwanzig Grad sinkt. Während eine Tropennacht im Umland nach wie vor selten ist, zählen wir an innerstädtischen Messstationen in heißen Sommern inzwischen mehr als fünfundzwanzig davon. Und genau in diesen Nächten steigt die Sterblichkeit, vor allem bei alten Menschen, bei Menschen mit Herz- und Kreislauferkrankungen, bei Alleinlebenden in Dachgeschosswohnungen. Dazu kommt die Luftqualität: Bei Hitze und starker Sonneneinstrahlung bildet sich in Bodennähe vermehrt Ozon, das die Atemwege reizt. Die Hitze trifft im Übrigen nicht alle gleich: Dicht bebaute Viertel mit wenig Grün sind häufig auch die mit den niedrigeren Einkommen."
+   },
+   {
+    "speaker": "B",
+    "text": "Viertens, die Gegenmaßnahmen. Ich beginne mit der Luft. Nachts bildet sich über Wiesen und Äckern im Umland kühle Luft, die, weil sie schwerer ist, hangabwärts in Richtung Stadt fließt, sofern man sie lässt. Die Bahnen, auf denen sie einströmt, nennen wir Kaltluftschneisen. Werden diese Schneisen durch quer stehende Gebäuderiegel verbaut, ist der Effekt dahin, und zwar auf Jahrzehnte. Stadtplanung heißt hier also zunächst einmal: etwas nicht tun."
+   },
+   {
+    "speaker": "B",
+    "text": "Dann das Grün. Bäume kühlen doppelt, durch Schatten und durch Verdunstung. Ein Park wirkt allerdings nicht beliebig weit. Als Faustregel gilt: Damit eine Grünfläche überhaupt ein eigenes Klima ausbildet, sollte sie mindestens einen Hektar groß sein, und ihre Kühlwirkung reicht dann etwa dreihundert Meter in die umliegende Bebauung hinein, nicht weiter. Daraus folgt etwas Wichtiges: Viele kleinere, gut verteilte Parks nützen einer Stadt mehr als ein einziger großer. Dach- und Fassadenbegrünung hilft ebenfalls, vor allem dem Gebäude selbst. Für die Temperatur unten auf der Straße wird ihr Beitrag, ehrlich gesagt, oft überschätzt. Ein Wort noch zu hellen Oberflächen, weil ich danach immer gefragt werde. Ja, ein weißes Dach wirft mehr Strahlung zurück und heizt sich weniger auf. Aber helle Plätze und Fassaden werfen die Strahlung auch auf die Menschen zurück, die dort unterwegs sind; für den Fußgänger kann es dadurch sogar unangenehmer werden."
+   },
+   {
+    "speaker": "B",
+    "text": "Und schließlich das Wasser. Das Leitbild heißt hier Schwammstadt. Die Stadt soll Regenwasser nicht möglichst schnell ableiten, sondern wie ein Schwamm aufnehmen, speichern und langsam wieder verdunsten lassen, über durchlässige Beläge, über Mulden, über unterirdische Speicher unter Baumstandorten. Das kühlt und entlastet nebenbei die Kanalisation bei Starkregen."
+   },
+   {
+    "speaker": "B",
+    "text": "Ich will aber nicht verschweigen, dass es Zielkonflikte gibt. Wir wollen kompakte Städte mit kurzen Wegen, um Verkehr und Flächenverbrauch zu senken, also verdichten wir nach. Zugleich sollen wir Freiflächen und Schneisen offen halten. Beides zugleich geht nicht überall. Und Bäume, die kühlen sollen, brauchen in Dürresommern selbst Wasser, das dann knapp ist. Mein Fazit: Die Wärmeinsel ist kein Schicksal. Sie ist gebaut, und was gebaut ist, lässt sich umbauen, nur eben nicht von heute auf morgen. Was wir jetzt planen, bestimmt das Klima der Stadt in fünfzig Jahren. Vielen Dank."
+   },
+   {
+    "speaker": "A",
+    "text": "Herzlichen Dank, Herr Thomsen, für diesen anschaulichen Vortrag. Wir kommen nun zu Ihren Fragen."
+   }
+  ],
+  "slides": [
+   {
+    "heading": "1. Das Phänomen",
+    "lines": [
+     "Städtische Wärmeinsel: bebaute Stadt wärmer als Umland",
+     {
+      "label": "Am stärksten ausgeprägt:",
+      "solution": "in klaren, windstillen Nächten",
+      "accept": [
+       "nacht",
+       "nächt",
+       "sonnenuntergang",
+       "windstill"
+      ]
+     },
+     "Jahresmittel: nur geringer Unterschied",
+     {
+      "label": "Spitzenwert des Unterschieds in großen Städten:",
+      "solution": "bis zu 10 Grad",
+      "accept": [
+       "10",
+       "zehn"
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "2. Ursachen I: Oberflächen und Bebauung",
+    "lines": [
+     {
+      "label": "Kenngröße für das Rückstrahlvermögen:",
+      "solution": "Albedo",
+      "accept": [
+       "albedo"
+      ]
+     },
+     "Beton, Ziegel, Asphalt: speichern Wärme, geben sie später wieder ab",
+     {
+      "label": "Maß für die Enge der Bebauung:",
+      "solution": "Himmelssichtfaktor",
+      "accept": [
+       "himmelssicht",
+       "himmelsicht",
+       "himmel faktor",
+       "sky view"
+      ]
+     },
+     "Folge: Wärme kann schlecht nach oben abstrahlen"
+    ]
+   },
+   {
+    "heading": "3. Ursachen II: Wasser und Abwärme",
+    "lines": [
+     {
+      "label": "In der Stadt fehlender Kühlprozess:",
+      "solution": "Verdunstung",
+      "accept": [
+       "verdunst",
+       "verdampf",
+       "evapo",
+       "transpir"
+      ]
+     },
+     {
+      "label": "Versiegelte Fläche in dichten Innenstädten:",
+      "solution": "über 80 Prozent",
+      "accept": [
+       "80",
+       "achtzig"
+      ]
+     },
+     "Abwärme: im Sommer nur geringer Beitrag"
+    ]
+   },
+   {
+    "heading": "4. Folgen",
+    "lines": [
+     "Winter: geringere Heizkosten",
+     {
+      "label": "Tropennacht: Temperatur sinkt nicht unter",
+      "solution": "20 Grad",
+      "accept": [
+       "20",
+       "zwanzig"
+      ]
+     },
+     "Höhere Sterblichkeit, v. a. Ältere, Kranke, Alleinlebende",
+     "Soziale Ungleichheit der Belastung"
+    ]
+   },
+   {
+    "heading": "5. Gegenmaßnahmen: Luft und Grün",
+    "lines": [
+     {
+      "label": "Kühle Luft aus dem Umland strömt ein über:",
+      "solution": "Kaltluftschneisen",
+      "accept": [
+       "schneise",
+       "kaltluftbahn",
+       "luftbahn",
+       "luftleitbahn",
+       "korridor"
+      ]
+     },
+     "Parks: Mindestgröße 1 Hektar",
+     {
+      "label": "Reichweite der Kühlwirkung eines Parks:",
+      "solution": "etwa 300 Meter",
+      "accept": [
+       "300",
+       "dreihundert"
+      ]
+     },
+     "Besser viele kleine als ein großer Park"
+    ]
+   },
+   {
+    "heading": "6. Wasser und Zielkonflikte",
+    "lines": [
+     {
+      "label": "Leitbild für den Umgang mit Regenwasser:",
+      "solution": "Schwammstadt",
+      "accept": [
+       "schwamm"
+      ]
+     },
+     "Konflikt: Nachverdichtung gegen Freiflächen",
+     "Konflikt: Bäume brauchen Wasser in Dürresommern",
+     "Fazit: gebaut, also umbaubar – aber langfristig"
+    ]
+   }
+  ]
+ },
+ "sa": {
+  "topics": [
+   {
+    "title": "Soll Englisch die alleinige Sprache der Wissenschaft sein?",
+    "task": "„Wer in der Forschung wahrgenommen werden will, muss auf Englisch veröffentlichen – nationale Wissenschaftssprachen sind ein Luxus von gestern.“ So lautet eine an vielen Hochschulen verbreitete Auffassung. Schreiben Sie einen Text, in dem Sie das Für und Wider einer einzigen Wissenschaftssprache erörtern und Ihre eigene Position begründen.",
+    "points": [
+     "Vorteile einer gemeinsamen Sprache für die Forschung",
+     "Folgen für Forschende und Studierende mit anderer Muttersprache",
+     "Bedeutung der Landessprache für Lehre und Öffentlichkeit",
+     "Ihre eigene Erfahrung oder die Lage in Ihrem Fach"
+    ],
+    "outline": [
+     "Einleitung: Englisch beherrscht Zeitschriften und Tagungen – soll es die einzige Sprache sein?",
+     "Pro: schneller weltweiter Austausch, einheitliche Begutachtung, Mobilität",
+     "Contra 1: ungleiche Chancen für Nichtmuttersprachler (eigenes Beispiel)",
+     "Contra 2: Begriffe sind an Denktraditionen gebunden, Bedeutungsverlust",
+     "Contra 3: Abstand zur Gesellschaft, die Forschung bezahlt",
+     "Eigene Position: Arbeitsteilung – Englisch für Veröffentlichung, Landessprache für Lehre und Vermittlung",
+     "Schluss: gemeinsame Sprache ja, einzige Sprache nein"
+    ],
+    "model": "In nahezu allen Naturwissenschaften erscheinen die wichtigsten Zeitschriften heute auf Englisch, und selbst auf Tagungen in Berlin oder Wien wird häufig Englisch gesprochen. Daraus leiten manche die Forderung ab, die Wissenschaft solle sich ganz auf diese eine Sprache beschränken. Ob das wünschenswert wäre, ist jedoch keineswegs ausgemacht.\n\nFür eine gemeinsame Sprache spricht zunächst ihr praktischer Nutzen. Forschung ist international: Eine Virologin in Seoul muss lesen können, was ein Kollege in São Paulo herausgefunden hat, und zwar möglichst ohne Verzögerung. Müsste jedes Ergebnis erst übersetzt werden, ginge wertvolle Zeit verloren, und manche Erkenntnis bliebe unbeachtet. Hinzu kommt, dass eine einheitliche Sprache die Begutachtung von Arbeiten und die Mobilität von Forschenden erleichtert. Wer Englisch beherrscht, kann sich überall bewerben.\n\nDem stehen allerdings gewichtige Nachteile gegenüber. Erstens ist der Wettbewerb nicht fair: Wer in seiner Muttersprache schreibt, formuliert schneller und genauer als jemand, der jede Wendung nachschlagen muss. Ich selbst habe erlebt, wie viel Zeit es kostet, einen Gedanken, der mir in meiner Erstsprache völlig klar ist, in einer Fremdsprache ebenso präzise auszudrücken. Zweitens sind Sprachen mehr als Werkzeuge. Gerade in den Geistes- und Sozialwissenschaften sind Begriffe eng mit einer bestimmten Denktradition verbunden; übersetzt man sie, geht oft ein Teil ihrer Bedeutung verloren. Drittens wird Wissenschaft überwiegend aus Steuermitteln finanziert. Wenn Forschende ihre Ergebnisse nur noch in einer Sprache mitteilen, die ein großer Teil der Bevölkerung nicht sicher versteht, entfernen sie sich von der Gesellschaft, die sie trägt. Eine Ärztin etwa, die ihr Fach ausschließlich auf Englisch gelernt hat, wird Mühe haben, ihren Patienten eine Diagnose verständlich zu erklären.\n\nWägt man diese Gesichtspunkte gegeneinander ab, so halte ich die Alternative „Englisch oder Landessprache“ für falsch gestellt. Meiner Ansicht nach ist Englisch als Sprache der internationalen Veröffentlichung unverzichtbar, als alleinige Sprache der Wissenschaft aber ungeeignet. Sinnvoll erscheint mir eine Arbeitsteilung: Ergebnisse, die sich an die weltweite Fachgemeinschaft richten, werden auf Englisch veröffentlicht, während Lehre, Lehrbücher und die Vermittlung an die Öffentlichkeit auch in der Landessprache stattfinden. Dazu müssten Hochschulen allerdings bereit sein, Übersetzungen und mehrsprachige Veröffentlichungen ebenso anzuerkennen wie englische Aufsätze.\n\nZusammenfassend lässt sich sagen, dass eine gemeinsame Sprache den Austausch erleichtert, eine einzige Sprache ihn jedoch verarmen ließe. Eine Wissenschaft, die mehrere Sprachen pflegt, ist zwar aufwendiger, aber sie bleibt genauer im Denken und näher an den Menschen, für die sie letztlich da ist."
+   },
+   {
+    "title": "Macht technischer Fortschritt unser Leben wirklich leichter?",
+    "task": "Waschmaschine, Navigationsgerät, Sprachassistent: Technik nimmt uns immer mehr Arbeit ab. Dennoch klagen viele Menschen heute mehr denn je über Stress und Zeitmangel. Macht technischer Fortschritt unser Leben tatsächlich leichter? Schreiben Sie einen Text, in dem Sie Argumente für beide Seiten erörtern und Ihre eigene Position begründen.",
+    "points": [
+     "Bereiche, in denen Technik den Alltag eindeutig erleichtert",
+     "Neue Belastungen und Abhängigkeiten durch Technik",
+     "Gründe, warum gewonnene Zeit oft nicht als freie Zeit erlebt wird",
+     "Ihre eigene Erfahrung im Umgang mit Technik"
+    ],
+    "outline": [
+     "Einleitung: Beispiel Waschtag früher und heute – die Antwort scheint klar",
+     "Pro: weniger schwere Arbeit, Medizin, Kommunikation, Selbstständigkeit für Menschen mit Behinderung",
+     "Contra 1: gewonnene Zeit wird mit mehr Aufgaben gefüllt, Erwartungen steigen",
+     "Contra 2: Geräte verlangen selbst Aufmerksamkeit; Abhängigkeit",
+     "Eigene Position: einzelne Tätigkeiten ja, das Leben insgesamt nur bei bewusstem Umgang (eigenes Beispiel)",
+     "Schluss: Fortschritt als Angebot, nicht als Versprechen"
+    ],
+    "model": "Noch unsere Urgroßeltern verbrachten einen ganzen Tag mit der Wäsche, für die heute eine Maschine zwei Stunden braucht, während wir etwas anderes tun. Angesichts solcher Beispiele scheint die Antwort auf der Hand zu liegen: Selbstverständlich erleichtert Technik das Leben. Bei näherem Hinsehen erweist sich die Frage jedoch als schwieriger.\n\nUnbestreitbar ist, dass technische Neuerungen uns körperlich schwere und gefährliche Arbeit abgenommen haben. Kaum jemand möchte auf fließendes warmes Wasser, auf moderne Medizin oder auf die Möglichkeit verzichten, mit Angehörigen auf einem anderen Kontinent zu sprechen. Für Menschen mit Behinderungen bedeuten Sprachsteuerung oder Vorleseprogramme zudem ein Maß an Selbstständigkeit, das früher undenkbar war. In dieser Hinsicht hat der Fortschritt das Leben nicht nur leichter, sondern auch länger und sicherer gemacht.\n\nAuf der anderen Seite lässt sich beobachten, dass die gewonnene Zeit selten als freie Zeit bei uns ankommt. Weil eine E-Mail in Sekunden geschrieben ist, schreiben wir nicht weniger, sondern viel mehr Nachrichten als früher Briefe, und es wird erwartet, dass wir umgehend antworten. Mit den Möglichkeiten wachsen also die Ansprüche. Hinzu kommt, dass jedes neue Gerät selbst Aufmerksamkeit verlangt: Es muss eingerichtet, aktualisiert und repariert werden, und wer ein Passwort vergisst, verliert schnell einen halben Vormittag. Schließlich macht uns Technik abhängig. Wer sich nur noch vom Navigationsgerät leiten lässt, findet ohne es kaum mehr den Weg, und ein Stromausfall legt heute einen ganzen Haushalt lahm.\n\nMeines Erachtens muss man deshalb zwischen zwei Dingen unterscheiden. Technik macht einzelne Tätigkeiten leichter, daran besteht kein Zweifel. Ob dadurch auch das Leben insgesamt leichter wird, hängt aber davon ab, was wir mit der ersparten Mühe anfangen. Solange wir jede gewonnene Stunde sofort mit neuen Aufgaben füllen, fühlen wir uns trotz aller Hilfsmittel gehetzt. Das ist allerdings kein Fehler der Geräte, sondern eine Frage der Erwartungen, die wir selbst und andere an uns stellen. In meinem Studium habe ich zum Beispiel festgestellt, dass ich konzentrierter arbeite, seit ich das Telefon während des Lernens in ein anderes Zimmer lege.\n\nAbschließend möchte ich festhalten, dass der technische Fortschritt ein Angebot ist und kein Versprechen. Er kann unser Leben erleichtern, wenn wir bewusst entscheiden, wofür wir ihn nutzen und wann wir auf ihn verzichten. Überlassen wir diese Entscheidung dagegen der Gewohnheit oder dem Druck der anderen, so wird aus dem Helfer leicht ein weiterer Antreiber."
+   }
+  ]
+ },
+ "ma": {
+  "praesentation": [
+   {
+    "title": "Stellen Sie eine Methode Ihres Fachs vor und erläutern Sie, wo ihre Grenzen liegen.",
+    "points": [
+     "Worin besteht die Methode und wofür wird sie eingesetzt?",
+     "Welche Erkenntnisse verdankt Ihr Fach dieser Methode?",
+     "Was kann die Methode nicht leisten, und welche Fehlerquellen gibt es?",
+     "Wie gehen Sie selbst oder Ihr Fach mit diesen Grenzen um?"
+    ],
+    "outline": [
+     "Einstieg: ein konkretes Beispiel oder eine Frage, die sich nur mit dieser Methode beantworten lässt",
+     "Die Methode in zwei, drei Sätzen erklären, ohne Fachjargon",
+     "Leistung: ein wichtiges Ergebnis, das ohne sie nicht möglich gewesen wäre",
+     "Grenzen: was sie nicht erfasst, typische Fehler, Voraussetzungen, die oft nicht erfüllt sind",
+     "Umgang damit: Verbindung mit anderen Verfahren, vorsichtige Deutung der Ergebnisse",
+     "Schluss: eigene Einschätzung in einem Satz und Überleitung zu Fragen"
+    ]
+   },
+   {
+    "title": "Wie können Städte auf den Klimawandel reagieren?",
+    "points": [
+     "Welche Folgen des Klimawandels treffen Städte besonders?",
+     "Welche Maßnahmen können Städte ergreifen?",
+     "Welche Hindernisse und Zielkonflikte gibt es dabei?",
+     "Welches Beispiel aus Ihrer Heimat oder Ihrem Studienort kennen Sie?"
+    ],
+    "outline": [
+     "Einstieg: eigenes Erlebnis, etwa eine Hitzewelle oder ein Starkregen in der Stadt",
+     "Probleme: Hitze, Überflutung, Wasserknappheit – warum Städte besonders verwundbar sind",
+     "Maßnahmen: mehr Grün und Schatten, entsiegelte Flächen, Regenwasser speichern, Frischluftbahnen freihalten",
+     "Hindernisse: Kosten, knapper Wohnraum, lange Planungszeiten",
+     "Beispiel: eine Stadt, die etwas ausprobiert hat, und was man daraus lernen kann",
+     "Schluss: Was sollte zuerst geschehen? Überleitung zu Fragen"
+    ]
+   }
+  ],
+  "fragen": [
+   "Sie haben die Grenzen betont. Würden Sie die Methode trotzdem jemandem empfehlen, der neu im Fach ist?",
+   "Können Sie an einem Beispiel zeigen, wie ein Ergebnis falsch gedeutet wurde?",
+   "Welche der genannten Maßnahmen halten Sie für am leichtesten umsetzbar, und warum?",
+   "Wer sollte Ihrer Meinung nach die Kosten tragen: die Stadt, der Staat oder die Eigentümer?"
+  ],
+  "diskussion": {
+   "these": "Wer nie Zeit zum Nichtstun hat, bringt auch nichts wirklich Neues hervor: Muße ist keine Belohnung für geleistete Arbeit, sondern ihre Voraussetzung.",
+   "pro": [
+    "Einfälle kommen oft gerade dann, wenn man nicht an der Aufgabe sitzt: beim Spazierengehen, unter der Dusche",
+    "Dauernde Auslastung führt zu Fehlern und Erschöpfung; Erholung erhält die Leistungsfähigkeit",
+    "Wer immer nur abarbeitet, hat keinen Abstand, um zu prüfen, ob er das Richtige tut",
+    "Wissenschaft und Kunst sind historisch dort entstanden, wo Menschen von unmittelbarer Arbeit freigestellt waren"
+   ],
+   "contra": [
+    "Neues entsteht vor allem durch beharrliche Arbeit und Übung, nicht durch Warten auf den Einfall",
+    "Muße muss man sich leisten können; für viele Studierende mit Nebenjob ist die Forderung wirklichkeitsfern",
+    "Zeitdruck kann helfen, sich zu konzentrieren und eine Arbeit überhaupt abzuschließen",
+    "Freie Zeit wird heute oft mit Ablenkung gefüllt und führt dann gerade nicht zu neuen Gedanken"
+   ]
+  }
+ }
+}

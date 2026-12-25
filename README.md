@@ -14,6 +14,8 @@ This is an unofficial study aid. All example sentences are original.
 | Meine Karten | `eigene.html`: the learner adds, pastes in, edits and deletes their own cards. They are stored in the browser and behave like a fifth deck (FSRS, filters, Anki export, backup). |
 | Schreibtraining | `schreiben.html`: 30 writing tasks. Each one comes with five expressions from cards the learner has studied; the page ticks them off as they appear in the text, then asks for a self-rating against the model sentences. It does not correct the text; finished texts can be copied out for a teacher. |
 | Lesetexte | `lesen.html`: the fourteen essays of the lessons, about 330 words each. Each uses about 20 expressions from the decks; tapping a highlighted expression shows its card. After each text come 15 questions: reading comprehension, grammar and vocabulary. |
+| Prüfung | `pruefung.html`: ten model tests in the format of telc Deutsch C1 Hochschule (three reading parts, Sprachbausteine, three listening parts with recorded audio, writing, speaking) with a timer, automatic marking, explanations and transcripts. Tests 1 to 3 are at exam level, 4 and 5 harder, 6 to 10 deliberately above the exam. Writing and speaking come with model texts and a self-rating on the official criteria. |
+| Prüfungstraining | `training.html`: ten tracks, one per exam part. Each leads in stages from explanations, Redemittel and drills through scaffolded tasks to a full exam-format task done alone and on time. |
 | Anki & FSRS | `anki.html`, linked from the home and flashcard pages: export of every deck for Anki, and how to switch on FSRS there |
 
 ## File tree
@@ -26,6 +28,8 @@ exercises.html           Exercises (list, or one set via ?set=adjektivdeklinatio
 eigene.html              Own cards: add, paste in, edit, delete
 lesen.html               Reading texts with exercises
 schreiben.html           Writing training
+pruefung.html            Model tests: overview, one test, one section (?test=mt-01&teil=lesen)
+training.html            Exam training: one track per exam part (?kurs=schreiben)
 anki.html                FSRS explained, Anki export and setup guide
 assets/css/style.css     All styles; colours are custom properties (light and dark)
 assets/js/common.js      Shared helpers: storage, element builder, data loading, download
@@ -40,14 +44,21 @@ assets/js/mycards.js     Own cards page
 assets/js/reading.js     Reading page
 assets/js/writing.js     Writing training page
 assets/js/home.js        Home page
+assets/js/exam.js        The exam parts as building blocks: marking, audio player, timer
+assets/js/pruefung.js    Model test page
+assets/js/training.js    Exam training page
 assets/js/anki.js        Export buttons on the Anki page
 data/decks/              One JSON file per deck, listed in index.json
 data/exercises/          One JSON file per exercise set, listed in index.json
 data/reading/*.json      One reading text per file, listed in data/reading/index.json
 data/writing/prompts.json  Writing tasks (id, type, title, task, points)
+data/tests/              One JSON file per model test, listed in index.json
+data/training/           One JSON file per training track, listed in index.json
 data/lessons/            One JSON file per lesson, listed in index.json in learning order
+assets/audio/pruefung/   Recorded listening texts of the model tests and the training
 assets/audio/lessons/    Recorded listening texts, pronunciation items and dictations (index.json lists them)
 scripts/validate.py      Data and link checks (run by CI)
+scripts/validate_exam.py Checks for the model tests and the training (used by validate.py)
 scripts/assign_lessons.py  Gives new flashcards a lesson
 scripts/generate_audio.py  Records the spoken texts with Piper
 .github/workflows/       CI and GitHub Pages deployment
@@ -182,6 +193,57 @@ Every card has a `lesson` field. `python3 scripts/assign_lessons.py` fills it fo
 `scripts/generate_audio.py` reads the listening texts, pronunciation items and dictation sentences aloud with the Piper voices and writes MP3 files to `assets/audio/lessons/`, listed in `assets/audio/lessons/index.json`. Without a recording the page uses the browser's German voice. The validator fails when a text changed after it was recorded.
 
 Saved lesson state lives under `c1:lessons` and is part of the backup file.
+
+## Model tests
+
+`data/tests/mt-01.json` … `mt-10.json`, listed in `data/tests/index.json`. Each file is one complete model test in the format of telc Deutsch C1 Hochschule; `pruefung.html?test=mt-01` runs it. All texts are original, all people and institutions in them are invented.
+
+Header: `id` (the file name), `title`, `description` (one sentence naming the topics), `color`, `difficulty`: `pruefung` (the level of the real exam), `schwer` (upper C1) or `extrem` (C1 to C2: denser texts, closer distractors).
+
+| Part | Exam | Fields |
+| --- | --- | --- |
+| `lv1` | Leseverstehen 1, Textrekonstruktion, 6 items, 12 points | `title`, `text` with the gaps `{1}` … `{6}` (each stands for one whole sentence), `options`: 8 sentences (two fit nowhere), `answers`: for each gap the index of its sentence in `options`, `explanations`: one per gap, naming the cue in the text |
+| `lv2` | Leseverstehen 2, selektives Verstehen, 6 items, 12 points | `title`, `sections`: 5 texts (shown as a to e), `items`: 6 × `{ statement, answer, explanation }`. A statement continues "In welchem Abschnitt …"; `answer` is the index of the section |
+| `lv3` | Leseverstehen 3, Detail- und Globalverstehen, 12 items, 24 points | `title`, `text`, `items`: 11 × `{ statement, answer, explanation }` with `answer` `r` (richtig), `f` (falsch) or `n` (nicht im Text), in the order of the text; `gist`: `{ options (3 headings), answer, explanation }` |
+| `sb` | Sprachbausteine, 22 items, 22 points | `title`, `text` with the gaps `{1}` … `{22}`, `gaps`: 22 × `{ options (4), answer, explanation }` |
+| `hv1` | Hörverstehen 1, 8 items, 8 points | `topic`, `speakers`: 8 × `{ name, voice ("m" or "f"), text }`, `statements`: 10 (two fit nobody), `answers`: for each speaker the index of the statement, `explanations`: one per speaker |
+| `hv2` | Hörverstehen 2, interview, 10 items, 20 points | `title`, `intro`, `speakers`: `{ "A": { name, voice }, … }`, `transcript`: list of `{ speaker, text }`, `items`: 10 × `{ question, options (3), answer, explanation }` in the order of the interview |
+| `hv3` | Hörverstehen 3, lecture with notes, 10 items, 20 points | `title`, `intro`, `speakers` (the host and the lecturer), `transcript`, `slides`: 5 to 7 × `{ heading, lines }`. A line is a string (shown as it is) or a gap `{ label?, solution, accept }`; there are 10 gaps, in the order of the lecture |
+| `sa` | Schriftlicher Ausdruck, 48 points | `topics`: 2 × `{ title, task, points, outline, model }`; the model text has 350 words or more |
+| `ma` | Mündlicher Ausdruck, 48 points | `praesentation`: 2 × `{ title, points, outline }`, `fragen`: follow-up questions a partner might ask, `diskussion`: `{ these, pro, contra }` |
+
+A gap on a slide is a note of a few words. `accept` lists what counts as right: each entry is a set of key words, and a note is accepted when it contains every key word of one entry (case and punctuation are ignored, a key word may be part of a longer word: `"40 prozent"` accepts "ca. 40 Prozent der Studierenden"; a number must stand alone, so `"3"` does not accept "30"). The learner can overrule the page's verdict.
+
+The validator checks the counts above and the shortest text lengths (in words): `lv1` 320, `lv2` 620, `lv3` 950, `sb` 300, each `hv1` speaker 90 to 170, `hv2` and `hv3` 950.
+
+Answers and results are saved under `c1:test:<id>`.
+
+## Exam training
+
+`data/training/<id>.json`, listed in `data/training/index.json`: one track per part of the exam. A track leads in stages from much help to none; `training.html?kurs=<id>` shows it.
+
+Header: `id`, `title`, `part` (the name of the exam part), `description`, `color`, `exam` (what the task is in the exam: time, points, what is expected), `stages`.
+
+A stage has `id` (`st1`, …), `title`, `goal` (a sentence starting with "Ich kann …"), `help` (`viel`, `mittel`, `wenig` or `keine`; the first stage is `viel`, the last `keine`) and `steps`. Every step has `id` (unique in the track), `type`, `title` and `minutes`; optional `intro`, `lead`, `tip`.
+
+| `type` | Fields |
+| --- | --- |
+| `info` | `text` (paragraphs), optional `rules`: list of `{ rule, example }`, optional `items` (tasks as in the lessons) |
+| `redemittel` | `groups`: list of `{ title, phrases }`; optional `items` |
+| `aufgaben` | `lead`, `items`: four or more gap sentences or choice questions |
+| `zuordnen` | `pairs`: four to eight `[left, right]` |
+| `ordnen` | `items`: list of `{ parts, explanation }`; `parts` are sentences or paragraphs in the right order (the page shuffles them) |
+| `teil` | `kind` (`lv1` … `hv3`) and `data`: one exam part in the shape of the model tests, with any number of items; optional `hints` (shown on request), optional `seconds` (a time limit) |
+| `schreiben` | `task`, `scope` (what to write in this step, e.g. only the introduction), `words` (shortest text), `checklist`, `model`; optional `points`, `phrases` (Redemittel that are ticked off when they occur), `starters` (sentence beginnings to tap into the text), `outline`, `seconds` |
+| `sprechen` | `task`, `seconds`, `checklist`; optional `points`, `phrases`, `outline`, `prep` (seconds of preparation), `model` (a model answer to read and listen to) |
+
+Progress is saved under `c1:training`, the text of a writing step under `c1:training-draft:<track>:<step>`.
+
+While writing one file, `python3 scripts/validate.py --test mt-01` or `--training schreiben` shows only that file's problems.
+
+### Recorded audio for the exam parts
+
+`python scripts/generate_audio.py --pruefung` records the listening texts of the model tests and the training to `assets/audio/pruefung/` (listed in its `index.json`). Without a recording the page uses the browser's German voice.
 
 ## Using the decks in Anki
 

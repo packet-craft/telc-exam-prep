@@ -1,0 +1,957 @@
+{
+ "id": "mt-04",
+ "title": "Modelltest 4",
+ "description": "Ein Modelltest über Peer-Review, die Technik der Energiewende, Nudging, Open Access, das Grundeinkommen, Einsamkeit in der Großstadt und Mikroplastik.",
+ "color": "lavender",
+ "difficulty": "schwer",
+ "lv1": {
+  "title": "Geprüft von Gleichen",
+  "text": "Wer heute einen wissenschaftlichen Aufsatz veröffentlichen will, muss ihn zunächst dem Urteil anderer Fachleute aussetzen. Das Verfahren, bei dem unabhängige Gutachterinnen und Gutachter ein Manuskript vor dem Druck prüfen, heißt Peer-Review und gilt vielen als das Gütesiegel seriöser Forschung schlechthin. {1} Tatsächlich ist die systematische Begutachtung durch Fachkollegen in ihrer heutigen Form kaum älter als ein halbes Jahrhundert.\n\nZwar ließen gelehrte Gesellschaften schon im 18. Jahrhundert eingereichte Abhandlungen von einzelnen Mitgliedern beurteilen, bevor sie in ihren Schriften erschienen. {2} Über Annahme oder Ablehnung entschied in aller Regel der Herausgeber allein, und er tat dies nicht selten nach persönlichem Geschmack oder aus Rücksicht auf befreundete Autoren.\n\nDass sich dies änderte, hatte weniger mit einem gewachsenen Qualitätsbewusstsein zu tun als mit schlichter Überforderung. Nach dem Zweiten Weltkrieg flossen in vielen Ländern erhebliche öffentliche Mittel in die Forschung, die Zahl der Wissenschaftler vervielfachte sich und mit ihr die Zahl der eingereichten Manuskripte. {3} Sie begannen daher, die Prüfung an auswärtige Spezialisten abzugeben, und was als Notbehelf gedacht war, verfestigte sich binnen weniger Jahrzehnte zur Norm.\n\nDer Ablauf ist seither im Kern gleich geblieben. Die Redaktion prüft zunächst, ob eine Arbeit überhaupt in das Profil der Zeitschrift passt, und leitet sie dann an zwei oder drei Fachleute weiter. Diese beurteilen Fragestellung, Methode und Schlüssigkeit der Ergebnisse und empfehlen Annahme, Überarbeitung oder Ablehnung. {4} Bei manchen Zeitschriften erfahren umgekehrt auch die Gutachter nicht, wessen Arbeit sie vor sich haben.\n\nSo selbstverständlich das Verfahren geworden ist, so deutlich treten inzwischen seine Schwächen zutage. Gutachten kosten Zeit, werden nicht vergütet und verzögern die Veröffentlichung oft um Monate. {5} In einem Versuch schleuste die Redaktion einer medizinischen Fachzeitschrift absichtlich acht Fehler in ein Manuskript ein; im Durchschnitt entdeckten die Prüfer nicht einmal ein Drittel davon. Hinzu kommt der Verdacht, dass es unkonventionelle Ideen schwerer haben als solche, die sich in den Stand der Forschung einfügen, weil über sie ausgerechnet jene urteilen, deren Lehrmeinung sie infrage stellen.\n\nDeshalb wird seit einigen Jahren mit Alternativen experimentiert. Einige Zeitschriften veröffentlichen die Gutachten samt den Namen ihrer Verfasser, andere stellen Manuskripte sofort ins Netz und lassen sie erst danach öffentlich kommentieren. {6} Solange niemand ein besseres Instrument vorweisen kann, bleibt die Prüfung durch Gleiche das, was sie von Anfang an war: eine unvollkommene, aber praktikable Lösung.",
+  "options": [
+   "Die Herausgeber sahen sich außerstande, die Flut immer speziellerer Beiträge noch selbst zu beurteilen.",
+   "Aus diesem Grund lehnen es die meisten Verlage bis heute ab, Gutachter für ihre Arbeit zu bezahlen.",
+   "Entsprechend verbreitet ist die Annahme, es habe die Wissenschaft seit ihren Anfängen begleitet.",
+   "Flächendeckend durchgesetzt hat sich bislang allerdings keines dieser neuen Modelle.",
+   "In der Regel bleiben sie dabei anonym, damit sie ihr Urteil ohne Furcht vor Nachteilen abgeben können.",
+   "Diese Geheimhaltung hatte zur Folge, dass die Zahl der eingereichten Manuskripte spürbar zurückging.",
+   "Von einem geregelten Verfahren mit festen Maßstäben konnte dabei jedoch keine Rede sein.",
+   "Schwerer wiegt, dass selbst sorgfältige Prüfer grobe Mängel erstaunlich häufig übersehen."
+  ],
+  "answers": [
+   2,
+   6,
+   0,
+   4,
+   7,
+   3
+  ],
+  "explanations": [
+   "„es“ nimmt „das Verfahren“ wieder auf, und die „Annahme“, es sei uralt, wird im Folgesatz mit „Tatsächlich … kaum älter als ein halbes Jahrhundert“ richtiggestellt.",
+   "Das „Zwar“ des Vorsatzes verlangt eine Einschränkung („jedoch“); „dabei“ bezieht sich auf die frühe Beurteilung durch einzelne Mitglieder, und der Folgesatz belegt das Fehlen fester Regeln (der Herausgeber entschied allein).",
+   "Die „Flut“ greift die vervielfachte Zahl der Manuskripte auf; „Sie begannen daher“ im Folgesatz braucht „die Herausgeber“ als Bezug und deren Überforderung als Grund.",
+   "„sie“ sind die zuvor genannten Fachleute; nur nach einem Satz über deren Anonymität ergibt „umgekehrt auch die Gutachter nicht“ einen Sinn.",
+   "„Schwerer wiegt“ steigert die zuvor genannten Nachteile (Zeit, fehlende Vergütung, Verzögerung); der Versuch mit den acht eingebauten Fehlern ist das Beispiel für übersehene Mängel.",
+   "„dieser neuen Modelle“ fasst die beiden zuvor genannten Alternativen zusammen; „allerdings“ leitet zum Schluss über, dass das alte Verfahren vorerst bleibt."
+  ]
+ },
+ "lv2": {
+  "title": "Fünf Bausteine der Energiewende",
+  "sections": [
+   "Windkraft auf See: Auf dem Meer weht der Wind stärker und vor allem gleichmäßiger als an Land, weshalb Anlagen dort fast doppelt so viele Volllaststunden erreichen. Moderne Turbinen überragen mit ihren Rotorblättern inzwischen so manchen Fernsehturm, und eine einzige Umdrehung genügt, um einen Haushalt einen Tag lang zu versorgen. Der Preis dafür ist ein enormer technischer Aufwand: Fundamente müssen in bis zu vierzig Metern Wassertiefe verankert, Kabel über Dutzende Kilometer zum Festland verlegt werden. Dass die Kosten pro Kilowattstunde dennoch seit Jahren sinken, verdankt die Branche vor allem der schieren Größe der Anlagen. Als eigentlicher Engpass gilt inzwischen nicht mehr die Erzeugung, sondern der Weitertransport: Solange leistungsfähige Trassen in den Süden fehlen, müssen Windparks bei Starkwind immer wieder abgeregelt werden – der Strom, den sie liefern könnten, wird schlicht nicht erzeugt. Widerstand aus der Bevölkerung, an Land ein Dauerthema, spielt weit draußen vor der Küste dagegen kaum eine Rolle.",
+   "Grüner Wasserstoff: Wo sich Prozesse nicht unmittelbar mit Strom betreiben lassen, etwa in der Stahlerzeugung oder im Schiffsverkehr, soll Wasserstoff die fossilen Brennstoffe ersetzen. Gewonnen wird er durch Elektrolyse: Strom aus erneuerbaren Quellen spaltet Wasser in seine Bestandteile. Das Verfahren ist seit mehr als hundert Jahren bekannt, wurde aber nie in großem Maßstab betrieben, weil Erdgas billiger war. Kritiker verweisen auf die Verluste: Von der eingesetzten Energie bleibt nach Herstellung, Transport und Rückverwandlung in Strom oft weniger als ein Drittel übrig. Befürworter halten dem entgegen, dass sich Wasserstoff anders als Strom über Monate lagern lasse und damit jene Lücke schließe, die im Winter bei Windstille entsteht. Einig sind sich beide Seiten darin, dass der Stoff auf absehbare Zeit knapp bleiben wird. Ihn zum Heizen von Wohnhäusern oder im Pkw zu verwenden, wäre daher Verschwendung; er gehört dorthin, wo es keine Alternative gibt.",
+   "Batteriegroßspeicher: Containergroße Batterien, zu Hunderten auf ehemaligen Kraftwerksgeländen aufgereiht, nehmen mittags überschüssigen Solarstrom auf und geben ihn am Abend wieder ab. Ihr Vorzug ist die Geschwindigkeit: Binnen Millisekunden gleichen sie Schwankungen aus, für die ein Gaskraftwerk Minuten bräuchte. Auch der Wirkungsgrad überzeugt, denn rund neun Zehntel der eingespeicherten Energie stehen später wieder zur Verfügung. Für die Überbrückung längerer Flauten taugen die Anlagen allerdings nicht, da sie nach wenigen Stunden entladen sind. Sorgen bereitete lange die Herkunft der Rohstoffe, namentlich Lithium und Kobalt, deren Abbau mit erheblichen ökologischen und sozialen Lasten verbunden ist. Neuere Zelltypen auf Natriumbasis kommen ohne beide Metalle aus, speichern pro Kilogramm jedoch weniger – ein Nachteil, der bei ortsfesten Anlagen kaum ins Gewicht fällt. Die Preise sind binnen eines Jahrzehnts so stark gefallen, dass sich Speicher mittlerweile ohne staatliche Zuschüsse rechnen.",
+   "Wärmepumpen: Eine Wärmepumpe erzeugt Wärme nicht, sie sammelt sie ein: Der Außenluft, dem Erdreich oder dem Grundwasser entzieht sie Energie und hebt sie mithilfe von Strom auf ein nutzbares Temperaturniveau. Aus einer Kilowattstunde Strom werden so drei bis vier Kilowattstunden Wärme – eine Bilanz, die kein Heizkessel erreicht. Im Neubau ist die Technik längst Standard. Schwieriger liegt der Fall im Bestand, wo schlecht gedämmte Wände und kleine Heizkörper hohe Vorlauftemperaturen verlangen und die Effizienz entsprechend sinkt. Hinzu kommen Anschaffungskosten, die jene einer Gasheizung um ein Mehrfaches übersteigen und sich erst über Jahre amortisieren. Dass der Absatz zuletzt hinter den Erwartungen zurückblieb, führen Fachleute indes weniger auf die Technik zurück als auf eine verunsicherte Öffentlichkeit: Wechselnde Förderregeln und ein hitzig geführter Streit zwischen den Parteien hätten viele Eigentümer bewogen, die Entscheidung aufzuschieben. Zudem fehlt es an Handwerkern, die die Geräte fachgerecht einbauen können.",
+   "Intelligente Stromnetze: Das herkömmliche Netz wurde für wenige große Kraftwerke gebaut, deren Strom in eine Richtung floss: zum Verbraucher. Heute speisen Millionen kleiner Anlagen ein, und der Strom fließt mal in die eine, mal in die andere Richtung. Intelligente Netze sollen dieses Durcheinander ordnen, indem sie Erzeugung und Verbrauch fortlaufend messen und aufeinander abstimmen. Das Elektroauto lädt dann, wenn viel Wind weht; die Kühlanlage im Supermarkt pausiert für einige Minuten, wenn Strom knapp ist. Statt immer neue Leitungen zu verlegen, lastet man also die vorhandenen besser aus. Voraussetzung sind digitale Zähler in jedem Haushalt – und eben hier hinkt Deutschland vielen Nachbarländern hinterher. Datenschützer geben überdies zu bedenken, dass sich aus Verbrauchswerten im Viertelstundentakt ablesen lasse, wann jemand zu Hause ist, kocht oder schläft. Je stärker die Steuerung digitalisiert wird, desto größer wird außerdem die Angriffsfläche für Sabotage von außen."
+  ],
+  "items": [
+   {
+    "statement": "… wird die schleppende Verbreitung einer Technik vor allem auf politische Unstimmigkeiten zurückgeführt?",
+    "answer": 3,
+    "explanation": "Abschnitt d: Den schwachen Absatz führen Fachleute „weniger auf die Technik“ zurück als auf wechselnde Förderregeln und den Streit zwischen den Parteien. In e wird der Rückstand bei den Zählern nur festgestellt, nicht begründet."
+   },
+   {
+    "statement": "… ist davon die Rede, dass mögliche Erträge wegen unzureichender Leitungen verloren gehen?",
+    "answer": 0,
+    "explanation": "Abschnitt a: Weil Trassen in den Süden fehlen, werden Windparks abgeregelt – Strom, „den sie liefern könnten“, wird nicht erzeugt. In e geht es umgekehrt darum, neue Leitungen zu vermeiden."
+   },
+   {
+    "statement": "… wird ein Einwand genannt, der die Privatsphäre der Nutzer betrifft?",
+    "answer": 4,
+    "explanation": "Abschnitt e: Aus den Verbrauchswerten lasse sich ablesen, „wann jemand zu Hause ist, kocht oder schläft“."
+   },
+   {
+    "statement": "… wird von bestimmten Verwendungen in Haushalt und Alltag ausdrücklich abgeraten?",
+    "answer": 1,
+    "explanation": "Abschnitt b: Wasserstoff zum Heizen von Wohnhäusern oder im Pkw zu verwenden, wäre „Verschwendung“. In d wird der Einsatz im Altbau nur als schwieriger beschrieben, nicht abgelehnt."
+   },
+   {
+    "statement": "… wird ein Problem bei den Ausgangsmaterialien erwähnt, für das es inzwischen einen Ausweg gibt?",
+    "answer": 2,
+    "explanation": "Abschnitt c: Der problematische Abbau von Lithium und Kobalt wird durch Zellen auf Natriumbasis umgangen, die „ohne beide Metalle“ auskommen."
+   },
+   {
+    "statement": "… werden die Sichtweisen von Gegnern und Anhängern einander gegenübergestellt?",
+    "answer": 1,
+    "explanation": "Abschnitt b: „Kritiker verweisen auf die Verluste“, „Befürworter halten dem entgegen“, dass sich Wasserstoff lange lagern lasse. In e und d kommt jeweils nur eine Seite zu Wort."
+   }
+  ]
+ },
+ "lv3": {
+  "title": "Der sanfte Schubs",
+  "text": "In der Mensa einer norddeutschen Hochschule wurde vor einigen Jahren die Essensausgabe umgebaut. Obst und Salat rückten auf Augenhöhe an den Anfang der Theke, die Süßspeisen wanderten in eine schlecht ausgeleuchtete Ecke hinter der Kasse. Verboten wurde nichts, verteuert auch nicht. Dennoch stieg der Absatz von Salat innerhalb eines Semesters um ein knappes Fünftel, während der von Pudding spürbar zurückging. Die Studierenden hatten, so schien es, aus freien Stücken getan, was Ernährungsberater ihnen seit Jahrzehnten vergeblich predigen.\n\nSolche Eingriffe heißen in der Fachsprache „Nudges“, zu Deutsch etwa: Stupser. Der Begriff geht auf ein 2008 erschienenes Buch zweier amerikanischer Wissenschaftler zurück, eines Ökonomen und eines Juristen. Er bezeichnet jede Gestaltung einer Entscheidungssituation, die das Verhalten von Menschen in eine vorhersehbare Richtung lenkt, ohne Wahlmöglichkeiten auszuschließen oder wirtschaftliche Anreize nennenswert zu verändern. Ein Warnhinweis auf der Zigarettenschachtel wäre demnach ein Nudge, eine höhere Tabaksteuer nicht. Wer anders will, kann anders – er muss sich nur ein wenig mehr anstrengen.\n\nDas theoretische Fundament lieferte die Verhaltensökonomie, die seit den Siebzigerjahren an einem Grundpfeiler der klassischen Wirtschaftslehre rüttelt: dem Homo oeconomicus, jenem stets vernünftig kalkulierenden Wesen, das alle Informationen verarbeitet und unbeirrt seinen Nutzen mehrt. In zahllosen Experimenten zeigte sich, dass wirkliche Menschen von diesem Ideal abweichen. Sie gewichten Verluste stärker als gleich hohe Gewinne, sie urteilen über einen Eingriff anders, je nachdem, ob man ihnen eine Überlebenschance von neunzig oder ein Sterberisiko von zehn Prozent nennt, sie schieben unangenehme Entscheidungen auf, und sie bleiben mit erstaunlicher Trägheit bei dem, was ihnen als Ausgangszustand vorgegeben wird. Entscheidend ist, dass diese Abweichungen nicht zufällig streuen, sondern einem Muster folgen – und was einem Muster folgt, lässt sich nutzen.\n\nAm eindrucksvollsten gelingt das bei Voreinstellungen. In Ländern, in denen jeder Bürger als Organspender gilt, sofern er nicht widerspricht, liegt der Anteil der möglichen Spender an der Bevölkerung regelmäßig über neunzig Prozent; wo man sich eigens eintragen muss, erreicht er oft kaum ein Fünftel. Ähnliches wurde bei der betrieblichen Altersvorsorge beobachtet: Werden Beschäftigte automatisch in einen Sparplan aufgenommen, aus dem sie jederzeit austreten können, bleiben die allermeisten dabei. An den Überzeugungen der Menschen ändert die Voreinstellung wenig. Sie macht sich lediglich zunutze, dass Nichtstun der bequemste Weg ist.\n\nKein Wunder, dass die Politik aufmerksam wurde. Seit den 2010er-Jahren haben Regierungen in zahlreichen Ländern eigene Arbeitsstäbe eingerichtet, die verhaltenswissenschaftliche Erkenntnisse in Verwaltungshandeln übersetzen sollen. Steuerbescheide enthalten seither mancherorts den Hinweis, dass neun von zehn Nachbarn bereits gezahlt haben; Stromrechnungen vergleichen den eigenen Verbrauch mit dem des Viertels. Auch Krankenhäuser, Verkehrsbetriebe und Rentenkassen erproben Erinnerungsschreiben, vereinfachte Formulare und geschickt gesetzte Fristen. Der Reiz für Regierende liegt auf der Hand: Nudges kosten fast nichts, sie bedürfen meist keiner Gesetzesänderung, und sie ersparen der Politik den Vorwurf der Bevormundung, den Verbote und Steuern unweigerlich nach sich ziehen.\n\nEben dieser Vorwurf wird freilich auch gegen das Nudging selbst erhoben. Die Rechtsphilosophin Henrike Solbach hält die von seinen Erfindern gewählte Bezeichnung „libertärer Paternalismus“ für einen Etikettenschwindel. Wer die Schwächen der menschlichen Urteilskraft ausnutze, statt sie zu beheben, behandle Bürger nicht als mündige Personen, sondern als steuerbare Objekte. Ein Verbot sei wenigstens sichtbar; man könne dagegen protestieren und die Verantwortlichen abwählen. Der Stupser hingegen wirke gerade deshalb, weil er unbemerkt bleibe. Hinzu komme die Frage, wer eigentlich festlege, was für die Gestupsten „gut“ sei – und ob die Planer selbst gegen jene Denkfehler gefeit seien, die sie anderen bescheinigen. Nicht zuletzt, so Solbach, verlerne, wer fortwährend sanft gelenkt werde, eigene Entscheidungen zu treffen und für sie einzustehen.\n\nBefürworter halten dem entgegen, eine neutrale Gestaltung gebe es schlechterdings nicht. Irgendwo müsse der Salat stehen, irgendein Kästchen auf dem Formular sei immer angekreuzt oder eben nicht. Wer auf bewusste Gestaltung verzichte, überlasse das Ergebnis dem Zufall – oder, schlimmer, den Werbeabteilungen, die sich derselben Mechanismen seit Langem bedienen, ohne nach dem Wohl der Kunden zu fragen. Der Verhaltensökonom Tilman Reuschle schlägt deshalb ein Transparenzgebot vor: Zulässig sei ein Nudge nur, wenn die Behörde ihn öffentlich bekannt machen könne, ohne dass er dadurch seine Wirkung einbüße. Erste Studien deuten darauf hin, dass dies bei Voreinstellungen tatsächlich der Fall ist: Versuchspersonen, denen man offen mitteilte, die Vorauswahl solle sie zu einer bestimmten Entscheidung bewegen, blieben kaum seltener bei ihr als uninformierte.\n\nWährend die ethische Debatte anhält, hat die empirische an Schärfe gewonnen. Eine groß angelegte Zusammenschau von mehr als zweihundert Einzelstudien bescheinigte den Stupsern zunächst eine beachtliche durchschnittliche Wirkung. Kurz darauf rechneten andere Forscher nach und berücksichtigten dabei, dass Experimente mit enttäuschendem Ausgang seltener den Weg in Fachzeitschriften finden. Diese Verzerrung betrifft keineswegs nur die Verhaltensforschung, fällt hier aber besonders ins Gewicht, weil viele Befunde auf kleinen Stichproben beruhen. Nach dieser Korrektur schrumpfte der Effekt beträchtlich; bei manchen Arten von Nudges war er statistisch nicht mehr von null zu unterscheiden. Auch dort, wo Stupser nachweislich wirken, bleibt offen, wie lange. In der eingangs erwähnten Mensa hatte sich der Salatabsatz nach zwei Jahren wieder dem alten Niveau angenähert – die Gäste hatten schlicht gelernt, wo der Pudding steht.\n\nSchwerer noch wiegt ein anderer Einwand, den unter anderem die Soziologin Marit Vandenhoek vorbringt. Nudges setzten beim Einzelnen an und ließen die Verhältnisse unangetastet. Eine Regierung, die ihre Bürger mit farbigen Aufklebern zum Energiesparen anhalte, könne sich den Anschein der Tatkraft geben und zugleich unpopuläre, aber wirksamere Maßnahmen – eine Abgabe auf Kohlendioxid etwa – auf die lange Bank schieben. Vandenhoek spricht von einer „Privatisierung der Verantwortung“: Was als Problem der Allgemeinheit politisch zu lösen wäre, werde zu einer Frage richtigen oder falschen Verhaltens einzelner Verbraucher umgedeutet. In einem Experiment von Vandenhoeks Arbeitsgruppe sank die Zustimmung der Befragten zu einer solchen Abgabe merklich, sobald ihnen zuvor ein Nudge als Alternative vorgestellt worden war. Der sanfte Schubs wäre dann nicht Ergänzung, sondern Ersatz von Politik.\n\nWas folgt daraus? Die anfängliche Euphorie ist einer nüchterneren Sicht gewichen. Kaum jemand im Fach behauptet heute noch, mit geschickter Formulargestaltung ließen sich Klimakrise oder Altersarmut bewältigen. Ebenso wenig überzeugt aber die pauschale Verdammung, denn wo eine Voreinstellung ohnehin unvermeidlich ist, spricht wenig dagegen, sie mit Bedacht zu wählen. Gefragt ist demnach weniger ein Grundsatzurteil als die Prüfung im Einzelfall: Welches Ziel wird verfolgt, wer hat es festgelegt, und ließe es sich auf anderem Wege verlässlicher erreichen? Als Werkzeug unter mehreren, offen eingesetzt und regelmäßig auf seine Wirkung überprüft, hat der Stupser seinen Platz. Als Wundermittel taugt er nicht.",
+  "items": [
+   {
+    "statement": "Nach dem Umbau der Essensausgabe wurden in der Mensa weniger Süßspeisen verkauft als zuvor.",
+    "answer": "r",
+    "explanation": "Der Absatz von Salat stieg, „während der von Pudding spürbar zurückging“."
+   },
+   {
+    "statement": "Von einem Nudge spricht man der Definition zufolge auch dann, wenn eine unerwünschte Option deutlich verteuert wird.",
+    "answer": "f",
+    "explanation": "Ein Nudge lenkt gerade, „ohne … wirtschaftliche Anreize nennenswert zu verändern“; eine deutliche Verteuerung fällt also nicht darunter."
+   },
+   {
+    "statement": "Den Experimenten zufolge schmerzt ein eingebüßter Betrag mehr, als ein gleich großer Zugewinn erfreut.",
+    "answer": "r",
+    "explanation": "Menschen „gewichten Verluste stärker als gleich hohe Gewinne“ – die Aussage umschreibt genau das."
+   },
+   {
+    "statement": "In Ländern mit Widerspruchsregelung werden tatsächlich mehr Organe verpflanzt als in den übrigen.",
+    "answer": "n",
+    "explanation": "Der Text nennt nur den Anteil der möglichen Spender (über neunzig Prozent gegenüber kaum einem Fünftel); über die Zahl der tatsächlichen Transplantationen sagt er nichts."
+   },
+   {
+    "statement": "Die automatische Aufnahme in einen Sparplan führt dazu, dass Beschäftigte der Altersvorsorge einen höheren Wert beimessen.",
+    "answer": "f",
+    "explanation": "„An den Überzeugungen der Menschen ändert die Voreinstellung wenig“; sie nutzt lediglich die Bequemlichkeit des Nichtstuns."
+   },
+   {
+    "statement": "Nudges sind für Regierungen unter anderem deshalb reizvoll, weil dafür in der Regel keine neuen Gesetze nötig sind.",
+    "answer": "r",
+    "explanation": "Zu den genannten Vorzügen gehört: „sie bedürfen meist keiner Gesetzesänderung“."
+   },
+   {
+    "statement": "Henrike Solbach sieht einen Vorzug von Verboten darin, dass man sich offen gegen sie zur Wehr setzen kann.",
+    "answer": "r",
+    "explanation": "Ein Verbot sei „wenigstens sichtbar; man könne dagegen protestieren und die Verantwortlichen abwählen“ – anders als der unbemerkte Stupser."
+   },
+   {
+    "statement": "Tilman Reuschle hat selbst in einem staatlichen Arbeitsstab für verhaltenswissenschaftliche Fragen mitgewirkt.",
+    "answer": "n",
+    "explanation": "Der Text erwähnt solche Arbeitsstäbe und Reuschles Vorschlag eines Transparenzgebots, sagt aber nichts über seine berufliche Laufbahn."
+   },
+   {
+    "statement": "Ersten Studien zufolge wirken Voreinstellungen kaum noch, sobald die Betroffenen über deren Zweck aufgeklärt werden.",
+    "answer": "f",
+    "explanation": "Im Gegenteil: Offen informierte Versuchspersonen „blieben kaum seltener“ bei der Vorauswahl als uninformierte."
+   },
+   {
+    "statement": "Die nachträgliche Korrektur der großen Auswertung ergab, dass Nudges insgesamt keine messbare Wirkung haben.",
+    "answer": "f",
+    "explanation": "Der Effekt schrumpfte „beträchtlich“, war aber nur „bei manchen Arten von Nudges“ nicht mehr von null zu unterscheiden – nicht bei allen."
+   },
+   {
+    "statement": "In Vandenhoeks Experiment sprach sich die Mehrheit der Befragten gegen eine Abgabe auf Kohlendioxid aus.",
+    "answer": "n",
+    "explanation": "Der Text sagt nur, dass die Zustimmung „merklich“ sank; wie hoch sie war und ob eine Mehrheit dagegen war, bleibt offen."
+   }
+  ],
+  "gist": {
+   "options": [
+    "Wie eine Hochschulmensa ihre Gäste zu gesünderem Essen brachte",
+    "Nudging auf dem Prüfstand: brauchbares Werkzeug, aber kein Allheilmittel",
+    "Warum sanfte Verhaltenslenkung Verbote und Steuern überflüssig macht"
+   ],
+   "answer": 1,
+   "explanation": "Der Text stellt Idee, Kritik und empirische Zweifel vor und schließt: „Als Werkzeug unter mehreren … hat der Stupser seinen Platz. Als Wundermittel taugt er nicht.“ Die Mensa ist nur das Einstiegsbeispiel, und dass Nudges Verbote und Steuern ersetzen könnten, wird im Text gerade bezweifelt."
+  }
+ },
+ "sb": {
+  "title": "Wissen für alle? Der Streit um Open Access",
+  "text": "Wissenschaftliche Erkenntnisse werden überwiegend mit öffentlichen Geldern gewonnen. Umso erstaunlicher ist es, {1} ein großer Teil der Ergebnisse lange Zeit hinter Bezahlschranken verschwand. Forschende, {2} Hochschule kein Abonnement der betreffenden Zeitschrift besaß, mussten für einen einzigen Artikel oft dreißig Euro und mehr bezahlen. Die Bibliotheken wiederum sahen sich Preissteigerungen {3}, die ihre Etats Jahr für Jahr stärker belasteten.\n\nVor diesem Hintergrund entstand um die Jahrtausendwende die Open-Access-Bewegung. Sie {4} die Forderung, Forschungsergebnisse im Internet für jedermann kostenlos zugänglich zu machen. {5} anfänglicher Skepsis vieler Verlage hat sich die Idee inzwischen weitgehend durchgesetzt: Zahlreiche Förderorganisationen machen ihre Unterstützung heute davon {6}, dass die Resultate frei verfügbar veröffentlicht werden.\n\nGrundsätzlich lassen sich zwei Wege unterscheiden. Beim sogenannten goldenen Weg erscheint der Aufsatz unmittelbar in einer frei zugänglichen Zeitschrift, {7} die Kosten nicht mehr von den Lesern, sondern von den Autoren oder ihren Einrichtungen getragen werden. Beim grünen Weg {8} veröffentlichen die Forschenden zunächst auf herkömmliche Weise und stellen eine Kopie ihres Textes nach Ablauf einer Sperrfrist auf einem Hochschulserver {9}.\n\nSo überzeugend das Prinzip klingt, so wenig ist es frei von Nebenwirkungen. Die {10} Gebühren von mitunter mehreren tausend Euro pro Artikel können sich Forschende aus ärmeren Ländern kaum leisten; an die Stelle der Lesebarriere {11} damit eine Publikationsbarriere getreten. Hinzu kommt, dass ein Geschäftsmodell, bei {12} die Einnahmen mit jedem angenommenen Manuskript steigen, wenig Anreiz bietet, streng auszuwählen. Tatsächlich ist in den vergangenen Jahren eine Vielzahl unseriöser Zeitschriften entstanden, die gegen Bezahlung nahezu alles drucken, {13} die Texte ernsthaft begutachtet würden.\n\nKritiker ziehen daraus den Schluss, das Problem {14} lediglich verlagert, nicht gelöst worden. Dem ist {15}, dass auch das alte Modell Fehlanreize kannte und der freie Zugang nachweislich dazu {16}, dass Arbeiten häufiger gelesen und zitiert werden. {17} profitieren nicht zuletzt Ärztinnen, Lehrer und Journalisten, die keiner Universität angehören.\n\nAls Ausweg {18} Modelle, bei denen Bibliotheken und Förderer Zeitschriften gemeinsam finanzieren, {19} weder Leser noch Autoren zahlen müssen. Ob sich dieser Ansatz auf {20} trägt, hängt freilich davon ab, ob die Einrichtungen bereit sind, dauerhaft Mittel zur Verfügung {21}. Fest steht, dass sich die Frage, wem Wissen gehört, nicht {22} unter wirtschaftlichen Gesichtspunkten beantworten lässt.",
+  "gaps": [
+   {
+    "options": [
+     "ob",
+     "dass",
+     "damit",
+     "als"
+    ],
+    "answer": 1,
+    "explanation": "„Es ist erstaunlich, dass …“: Der Nebensatz nennt eine Tatsache, also „dass“. „ob“ stünde bei Ungewissheit, „damit“ bei einem Zweck."
+   },
+   {
+    "options": [
+     "dessen",
+     "denen",
+     "deren",
+     "die"
+    ],
+    "answer": 2,
+    "explanation": "Relativpronomen im Genitiv zu einem Bezugswort im Plural („Forschende“): „deren Hochschule“. „dessen“ bezöge sich auf ein maskulines oder neutrales Wort im Singular."
+   },
+   {
+    "options": [
+     "ausgesetzt",
+     "ausgestellt",
+     "ausgelegt",
+     "abgesetzt"
+    ],
+    "answer": 0,
+    "explanation": "Feste Wendung „sich einer Sache (Dativ) ausgesetzt sehen“ = mit etwas Unangenehmem konfrontiert sein."
+   },
+   {
+    "options": [
+     "legte",
+     "übte",
+     "führte",
+     "erhob"
+    ],
+    "answer": 3,
+    "explanation": "Nomen-Verb-Verbindung „eine Forderung erheben“. „Kritik üben“ und „ein Gespräch führen“ sind andere feste Verbindungen."
+   },
+   {
+    "options": [
+     "Obwohl",
+     "Dennoch",
+     "Trotz",
+     "Wegen"
+    ],
+    "answer": 2,
+    "explanation": "Vor der Nominalgruppe „anfänglicher Skepsis“ (Genitiv) steht eine Präposition mit einräumender Bedeutung: „trotz“. „Obwohl“ leitet einen Nebensatz ein, „dennoch“ ist ein Adverb; „wegen“ ergäbe einen Grund statt eines Gegensatzes."
+   },
+   {
+    "options": [
+     "abhängend",
+     "abhängig",
+     "bedingt",
+     "angewiesen"
+    ],
+    "answer": 1,
+    "explanation": "„etwas von etwas abhängig machen“ ist die feste Verbindung; „angewiesen“ verlangt „auf“, „bedingt“ „durch“."
+   },
+   {
+    "options": [
+     "worüber",
+     "wozu",
+     "worauf",
+     "wobei"
+    ],
+    "answer": 3,
+    "explanation": "„wobei“ fügt einen begleitenden Umstand hinzu (dabei tragen die Autoren die Kosten). Die anderen Pronominaladverbien bräuchten ein Verb mit „über“, „zu“ oder „auf“."
+   },
+   {
+    "options": [
+     "hingegen",
+     "sondern",
+     "trotzdem",
+     "sowohl"
+    ],
+    "answer": 0,
+    "explanation": "„hingegen“ markiert den Gegensatz zum goldenen Weg und kann direkt nach dem ersten Satzglied stehen. „sondern“ setzt eine Verneinung voraus, „sowohl“ ein „als auch“."
+   },
+   {
+    "options": [
+     "an",
+     "fest",
+     "bereit",
+     "dar"
+    ],
+    "answer": 2,
+    "explanation": "„etwas bereitstellen“ = zur Nutzung verfügbar machen. „feststellen“, „darstellen“ und „anstellen“ haben andere Bedeutungen."
+   },
+   {
+    "options": [
+     "dafür angefallen",
+     "dafür anfallende",
+     "dafür anzufallenden",
+     "dafür anfallenden"
+    ],
+    "answer": 3,
+    "explanation": "Partizipialattribut mit Partizip I, nach dem bestimmten Artikel im Plural mit der Endung -en: „die dafür anfallenden Gebühren“."
+   },
+   {
+    "options": [
+     "hat",
+     "ist",
+     "wird",
+     "wurde"
+    ],
+    "answer": 1,
+    "explanation": "„treten“ bildet das Perfekt mit „sein“: „ist … an die Stelle getreten“."
+   },
+   {
+    "options": [
+     "dem",
+     "das",
+     "dessen",
+     "denen"
+    ],
+    "answer": 0,
+    "explanation": "„bei“ verlangt den Dativ; das Bezugswort „Geschäftsmodell“ ist Neutrum Singular: „bei dem“."
+   },
+   {
+    "options": [
+     "als dass",
+     "sodass",
+     "ohne dass",
+     "außer dass"
+    ],
+    "answer": 2,
+    "explanation": "„ohne dass“ drückt aus, dass etwas Erwartetes ausbleibt (keine Begutachtung); der Konjunktiv II „würden“ ist dabei üblich. „als dass“ bräuchte ein „zu“ + Adjektiv im Hauptsatz."
+   },
+   {
+    "options": [
+     "habe",
+     "werde",
+     "seien",
+     "sei"
+    ],
+    "answer": 3,
+    "explanation": "Indirekte Rede im Konjunktiv I, Passiv Perfekt: „sei … verlagert worden“. Das Subjekt „das Problem“ steht im Singular, also nicht „seien“."
+   },
+   {
+    "options": [
+     "entgegengehalten",
+     "entgegenzuhalten",
+     "entgegenhalten",
+     "entgegenhaltend"
+    ],
+    "answer": 1,
+    "explanation": "Passiversatz „sein + zu + Infinitiv“: „Dem ist entgegenzuhalten“ = Dem muss/kann man entgegenhalten."
+   },
+   {
+    "options": [
+     "beiträgt",
+     "bewirkt",
+     "ermöglicht",
+     "verursacht"
+    ],
+    "answer": 0,
+    "explanation": "Nur „beitragen“ verbindet sich mit „dazu, dass“ (zu etwas beitragen). „bewirken“, „ermöglichen“ und „verursachen“ haben ein Akkusativobjekt und kein „dazu“."
+   },
+   {
+    "options": [
+     "Daran",
+     "Dafür",
+     "Davon",
+     "Darauf"
+    ],
+    "answer": 2,
+    "explanation": "„profitieren von“ → Pronominaladverb „davon“."
+   },
+   {
+    "options": [
+     "halten",
+     "gelten",
+     "zählen",
+     "sehen"
+    ],
+    "answer": 1,
+    "explanation": "„als etwas gelten“ = für etwas gehalten werden. „halten“ und „sehen“ bräuchten ein Objekt („man hält sie für …“), „zählen“ die Präposition „zu“."
+   },
+   {
+    "options": [
+     "indem",
+     "obgleich",
+     "bevor",
+     "sodass"
+    ],
+    "answer": 3,
+    "explanation": "Der Nebensatz nennt die Folge der gemeinsamen Finanzierung: „sodass“. „indem“ würde das Mittel nennen, „obgleich“ einen Gegensatz."
+   },
+   {
+    "options": [
+     "Dauer",
+     "Länge",
+     "Frist",
+     "Zeit"
+    ],
+    "answer": 0,
+    "explanation": "Feste Wendung „auf Dauer“ = langfristig. „auf Zeit“ bedeutet im Gegenteil „befristet“."
+   },
+   {
+    "options": [
+     "stellen",
+     "zu setzen",
+     "zu stellen",
+     "zu geben"
+    ],
+    "answer": 2,
+    "explanation": "Funktionsverbgefüge „zur Verfügung stellen“; nach „bereit sein“ folgt der Infinitiv mit „zu“."
+   },
+   {
+    "options": [
+     "ausschließlig",
+     "auschließlich",
+     "ausschlieslich",
+     "ausschließlich"
+    ],
+    "answer": 3,
+    "explanation": "Rechtschreibung: aus + schließlich. An der Wortfuge treffen zwei s zusammen (aus-schließlich), nach dem langen „ie“ steht „ß“, und die Endung lautet „-lich“."
+   }
+  ]
+ },
+ "hv1": {
+  "topic": "Bedingungsloses Grundeinkommen: Sollte jeder Mensch monatlich Geld vom Staat bekommen, ohne etwas dafür tun zu müssen?",
+  "speakers": [
+   {
+    "name": "Jana Brockhoff",
+    "voice": "f",
+    "text": "Also, ich habe vor drei Jahren meine feste Stelle gekündigt und eine kleine Softwarefirma gegründet. Ehrlich gesagt: Das ging nur, weil mein Partner gut verdient hat und wir notfalls von seinem Gehalt leben konnten. Viele in meinem Bekanntenkreis haben tolle Ideen, aber sie trauen sich nicht, weil ihnen die Miete im Nacken sitzt. Genau da sehe ich die Stärke eines Grundeinkommens. Es wäre so eine Art Sicherheitsnetz, mit dem man mal etwas ausprobieren kann, eine Firma, eine Weiterbildung, einen Berufswechsel. Klar, das kostet viel Geld, darüber muss man reden. Aber eine Gesellschaft, in der die Leute aus Angst in Jobs bleiben, die sie längst nicht mehr wollen, verschenkt doch auch eine Menge. Mut muss man sich leisten können, und das können im Moment eben nur wenige."
+   },
+   {
+    "name": "Leonard Achterberg",
+    "voice": "m",
+    "text": "Ich studiere Volkswirtschaft, und bei uns im Seminar wurde das Thema ziemlich heftig diskutiert. Die Idee finde ich sympathisch, wirklich. Nur: Sobald man anfängt zu rechnen, wird es schwierig. Wenn jeder Erwachsene tausend Euro im Monat bekommen soll, reden wir über eine Summe, die größer ist als der gesamte Bundeshaushalt. Dann heißt es immer, man spart ja bei der Verwaltung und bei den anderen Sozialleistungen. Stimmt, aber das reicht bei Weitem nicht. Also müssten die Steuern massiv steigen, und was das mit der Wirtschaft macht, kann niemand seriös vorhersagen. Solange mir keiner ein Modell zeigt, das aufgeht, bleibt das Grundeinkommen für mich ein schöner Gedanke, mehr nicht. Die Frage, ob die Leute dann noch arbeiten, halte ich dagegen für zweitrangig."
+   },
+   {
+    "name": "Hatice Demirkan",
+    "voice": "f",
+    "text": "Ich habe zwei Kinder großgezogen und pflege seit vier Jahren meinen Vater, der nach einem Schlaganfall nicht mehr allein zurechtkommt. Das ist ein Vollzeitjob, glauben Sie mir, nur dass ich dafür kein Gehalt bekomme und später kaum Rente. In den Statistiken tauche ich als nicht erwerbstätig auf, so als würde ich den ganzen Tag nichts tun. Ein Grundeinkommen wäre für Menschen wie mich zum ersten Mal ein Zeichen, dass diese Arbeit etwas zählt. Es geht mir gar nicht nur ums Geld, obwohl wir es gut brauchen könnten. Es geht darum, dass eine Gesellschaft sagt: Was ihr zu Hause leistet, ist uns etwas wert. Ob das Ganze am Ende die Ämter entlastet oder nicht, das sollen andere beurteilen."
+   },
+   {
+    "name": "Wilhelm Kressin",
+    "voice": "m",
+    "text": "Ich führe einen Dachdeckerbetrieb mit zwölf Leuten, und ich sage Ihnen, wie es ist: Schon heute finde ich kaum jemanden, der im November bei Regen aufs Dach steigt. Wenn jetzt jeder jeden Monat Geld bekommt, einfach so, wer macht dann noch die harten Jobs? Wer leert die Mülltonnen, wer steht nachts in der Backstube? Natürlich könnte ich höhere Löhne zahlen, um die Leute zu halten. Aber dann kostet ein neues Dach eben das Doppelte, und das kann sich kein normaler Kunde mehr leisten. Ich will niemandem unterstellen, dass er faul ist. Die meisten würden schon irgendetwas tun. Nur eben nicht unbedingt das, was dringend gebraucht wird. Und davon lebt ein Land nun mal."
+   },
+   {
+    "name": "Rebekka Thalmeier",
+    "voice": "f",
+    "text": "Ich arbeite seit fünfzehn Jahren in einer Beratungsstelle für Wohnungslose. Da sehe ich jeden Tag Menschen, denen tausend Euro im Monat überhaupt nicht reichen würden, weil sie krank sind, Schulden haben oder eine Therapie brauchen. Und gleichzeitig soll der Zahnarzt mit seinem Einfamilienhaus dasselbe bekommen? Das will mir nicht in den Kopf. Für mich ist das Gießkannenprinzip, und zwar in Reinform. Ich fände es viel sinnvoller, das Geld dort einzusetzen, wo die Not am größten ist, also mehr Betreuung, bessere Hilfen, höhere Sätze für die, die wirklich nichts haben. Dass die Anträge heute zu kompliziert sind, bestreite ich gar nicht, das erlebe ich ja selbst. Aber das löst man, indem man die Formulare vereinfacht, nicht indem man allen Geld überweist."
+   },
+   {
+    "name": "Malte Oppermann",
+    "voice": "m",
+    "text": "Was mich an der Debatte stört, ist dieses Menschenbild: Kaum gibt es Geld ohne Gegenleistung, legen sich angeblich alle aufs Sofa. Ich studiere Psychologie, und alles, was wir über Motivation wissen, spricht dagegen. Menschen wollen gebraucht werden, sie wollen etwas können und dazugehören. Fragen Sie mal Leute, die ihre Stelle verloren haben. Denen fehlt nicht nur das Gehalt, denen fehlt der Grund, morgens aufzustehen. Sogar viele Lottogewinner gehen weiter zur Arbeit. Ich glaube deshalb, die große Faulheit bleibt aus. Vielleicht würden manche ein paar Stunden reduzieren, na und? Ob das Ganze bezahlbar ist, kann ich nicht beurteilen, da bin ich kein Fachmann. Aber das Argument mit der Hängematte, das überzeugt mich einfach nicht."
+   },
+   {
+    "name": "Friederike Lohse",
+    "voice": "f",
+    "text": "Ich forsche selbst zu sozialer Sicherung und muss sagen: Wir wissen erstaunlich wenig. Es gab ja einige Pilotprojekte, hierzulande und im Ausland. Aber da haben meist ein paar hundert Leute für zwei, drei Jahre Geld bekommen, und alle wussten, dass es wieder aufhört. Daraus kann man nicht ableiten, wie sich ein ganzes Land verhält, wenn die Zahlung ein Leben lang gilt. Kündigen die Leute dann? Steigen die Mieten, weil die Vermieter wissen, dass mehr Geld da ist? Keiner kann das sagen. Deswegen ärgern mich beide Lager, die Begeisterten genauso wie die Schwarzmaler. Was wir brauchen, sind Versuche mit ganzen Regionen und über mindestens zehn Jahre. Erst dann hätten wir eine Grundlage, auf der die Politik verantwortlich entscheiden kann."
+   },
+   {
+    "name": "Jürgen Pawelczyk",
+    "voice": "m",
+    "text": "Ich sitze seit über zwanzig Jahren in einem Jobcenter, und ich kann Ihnen sagen, womit wir unsere Zeit verbringen: mit Prüfen. Wer wohnt mit wem zusammen, wer hat wie viel auf dem Sparbuch, ist die Wohnung drei Quadratmeter zu groß. Für jeden Fall gibt es Akten, Bescheide, Widersprüche, und am Ende landen viele Sachen vor Gericht. Das bindet Tausende von Mitarbeitern, die eigentlich Menschen in Arbeit vermitteln sollten. Bei einem Grundeinkommen fiele das alles weg. Jeder bekommt denselben Betrag, fertig, keine Kontrolle, kein Misstrauen. Ich behaupte nicht, dass sich das Ganze damit schon finanziert, so naiv bin ich nicht. Aber ein Staat, der seinen Bürgern nicht mehr hinterherschnüffeln muss, wäre für mich schon für sich genommen ein großer Gewinn."
+   }
+  ],
+  "statements": [
+   "Mit einem Grundeinkommen blieben gerade die unangenehmen, aber unverzichtbaren Tätigkeiten liegen.",
+   "Ein Grundeinkommen würde dazu führen, dass die Löhne in einfachen Berufen sinken.",
+   "Finanzielle Absicherung würde Menschen ermutigen, beruflich etwas Neues zu wagen.",
+   "Erst umfangreiche und langfristige Erprobungen können zeigen, wie ein Grundeinkommen wirkt.",
+   "Unbezahlte Arbeit in der Familie würde durch ein Grundeinkommen endlich gewürdigt.",
+   "Wer ein Grundeinkommen bezieht, sollte dafür eine gemeinnützige Gegenleistung erbringen.",
+   "Der größte Vorteil wäre, dass der Staat seine Bürger nicht mehr aufwendig überprüfen müsste.",
+   "Das entscheidende Hindernis ist, dass bisher niemand eine tragfähige Finanzierung vorgelegt hat.",
+   "Die Befürchtung, kaum jemand würde mehr arbeiten, verkennt, was Arbeit Menschen bedeutet.",
+   "Öffentliche Mittel sollten gezielt den Bedürftigsten zugutekommen und nicht an alle gleich verteilt werden."
+  ],
+  "answers": [
+   2,
+   7,
+   4,
+   0,
+   9,
+   8,
+   3,
+   6
+  ],
+  "explanations": [
+   "Jana Brockhoff sieht das Grundeinkommen als „Sicherheitsnetz, mit dem man mal etwas ausprobieren kann“ – Firma, Weiterbildung, Berufswechsel. Die Kosten erwähnt sie nur am Rand.",
+   "Leonard Achterberg: Sobald man rechnet, „wird es schwierig“; solange kein Modell „aufgeht“, bleibt es ein schöner Gedanke. Die Arbeitsmoral nennt er ausdrücklich zweitrangig.",
+   "Hatice Demirkan geht es um das „Zeichen, dass diese Arbeit etwas zählt“ – Kindererziehung und Pflege zu Hause. Die Bürokratie überlässt sie dem Urteil anderer.",
+   "Wilhelm Kressin fragt, wer „dann noch die harten Jobs“ macht; die meisten täten zwar etwas, aber nicht das, „was dringend gebraucht wird“. Höhere (nicht sinkende) Löhne hält er für unbezahlbar; eine Gegenleistung fordert er nicht.",
+   "Rebekka Thalmeier lehnt das „Gießkannenprinzip“ ab und will das Geld dort einsetzen, „wo die Not am größten ist“. Komplizierte Anträge will sie vereinfachen, nicht durch Geld für alle ersetzen.",
+   "Malte Oppermann hält das „Argument mit der Hängematte“ für falsch: Menschen wollen gebraucht werden, Arbeit gibt einen „Grund, morgens aufzustehen“. Zur Bezahlbarkeit äußert er sich bewusst nicht.",
+   "Friederike Lohse: Die bisherigen Pilotprojekte waren zu klein und zu kurz; nötig seien „Versuche mit ganzen Regionen und über mindestens zehn Jahre“.",
+   "Jürgen Pawelczyk beschreibt den Prüfaufwand im Jobcenter, der beim Grundeinkommen wegfiele; ein Staat, der nicht mehr „hinterherschnüffeln“ muss, wäre für ihn „schon für sich genommen ein großer Gewinn“."
+  ]
+ },
+ "hv2": {
+  "title": "Allein unter Millionen",
+  "intro": "Sie hören ein Radiointerview mit der Stadtsoziologin Annegret Sievers über Einsamkeit in der Großstadt.",
+  "speakers": {
+   "A": {
+    "name": "Carsten Witte (Moderator)",
+    "voice": "m"
+   },
+   "B": {
+    "name": "Annegret Sievers (Stadtsoziologin)",
+    "voice": "f"
+   }
+  },
+  "transcript": [
+   {
+    "speaker": "A",
+    "text": "Herzlich willkommen zu unserer Sendung „Campus und Gesellschaft“. Millionen Menschen auf engem Raum, und trotzdem fühlen sich viele allein. Über Einsamkeit in der Großstadt spreche ich heute mit der Stadtsoziologin Annegret Sievers, die seit Jahren dazu forscht. Frau Sievers, schön, dass Sie da sind."
+   },
+   {
+    "speaker": "B",
+    "text": "Danke für die Einladung."
+   },
+   {
+    "speaker": "A",
+    "text": "Fangen wir mit den Begriffen an. Einsam, allein, ist das nicht dasselbe?"
+   },
+   {
+    "speaker": "B",
+    "text": "Nein, und die Unterscheidung ist für uns zentral. Alleinsein ist ein Zustand, den man von außen beobachten kann: Jemand ist ohne Gesellschaft. Einsamkeit dagegen ist ein Gefühl. Sie entsteht, wenn die Beziehungen, die ich habe, nicht denen entsprechen, die ich mir wünsche. Das kann die Zahl betreffen, viel häufiger aber die Qualität. Deshalb gibt es Menschen, die tagelang allein sind und sich pudelwohl fühlen, und andere, die in einer Wohngemeinschaft leben, jeden Abend Leute treffen und sich trotzdem zutiefst einsam fühlen. Wenn wir nur zählen würden, wie viele Kontakte jemand hat, würden wir das Phänomen schlicht verfehlen."
+   },
+   {
+    "speaker": "A",
+    "text": "Nun gilt die Großstadt ja als der Ort der Einsamkeit schlechthin. Anonyme Hochhäuser, niemand kennt seinen Nachbarn. Stimmt das Bild?"
+   },
+   {
+    "speaker": "B",
+    "text": "So pauschal nicht. Wenn man sich die großen Befragungen anschaut, dann sind Städter im Durchschnitt nicht einsamer als Menschen auf dem Land. Das überrascht viele. Auf dem Dorf kennt man sich zwar, aber wer dort nicht dazugehört, hat kaum Ausweichmöglichkeiten. In der Stadt finde ich eher Gleichgesinnte. Was sich unterscheidet, ist nicht das Ausmaß, sondern die Verteilung: In der Stadt ballt sich die Einsamkeit in bestimmten Lebensphasen und in bestimmten Vierteln."
+   },
+   {
+    "speaker": "A",
+    "text": "In welchen Lebensphasen denn? Ich hätte jetzt spontan an alte Menschen gedacht."
+   },
+   {
+    "speaker": "B",
+    "text": "Das dachten wir auch. In unserer eigenen Erhebung, wir haben in drei Großstädten rund viertausend Personen befragt, waren die Hochbetagten tatsächlich stark betroffen, vor allem nach dem Tod des Partners. Aber die höchsten Werte hatten nicht sie, sondern die Achtzehn- bis Neunundzwanzigjährigen, und unter ihnen besonders diejenigen, die in den letzten zwei Jahren zugezogen waren. Also Studienanfänger, Berufseinsteiger. Das hat uns, ehrlich gesagt, selbst erstaunt."
+   },
+   {
+    "speaker": "A",
+    "text": "Woran liegt das? Gerade junge Leute sind doch ständig vernetzt, haben Freunde, mit denen sie täglich schreiben."
+   },
+   {
+    "speaker": "B",
+    "text": "Genau, und die engen Freunde gehen ihnen durch den Umzug auch gar nicht verloren. Die sind ja per Telefon oder Videoanruf erreichbar. Was wegbricht, ist etwas anderes, nämlich das, was wir schwache Bindungen nennen. Die Verkäuferin beim Bäcker, die einen kennt. Der Nachbar, mit dem man im Flur drei Sätze wechselt. Die Leute, die man jede Woche beim Training sieht. Solche beiläufigen Kontakte nimmt man kaum wahr, solange man sie hat. Aber sie geben einem das Gefühl, an einem Ort vorzukommen, dazuzugehören. Und die lassen sich eben nicht mitnehmen, die muss man an jedem neuen Ort mühsam wieder aufbauen."
+   },
+   {
+    "speaker": "A",
+    "text": "Sie haben vorhin auch von bestimmten Vierteln gesprochen. Spielt es eine Rolle, wie wir bauen?"
+   },
+   {
+    "speaker": "B",
+    "text": "Eine erhebliche. Uns interessieren vor allem die sogenannten Schwellenräume. Das sind Orte, die weder ganz privat noch ganz öffentlich sind: das Treppenhaus, der Hof, die Bank vor dem Hauseingang, der Waschkeller. Dort begegnet man sich, ohne sich verabreden zu müssen. In vielen Neubauten sind genau diese Räume wegrationalisiert worden. Man fährt mit dem Aufzug aus der Tiefgarage direkt vor die Wohnungstür, das Treppenhaus ist ein fensterloser Fluchtweg. Das ist effizient, aber es gibt schlicht keinen Anlass mehr, stehen zu bleiben. In Quartieren mit solchen Gebäuden haben wir deutlich höhere Einsamkeitswerte gemessen, und zwar unabhängig vom Einkommen der Bewohner. Alte Mietshäuser mit breiten Treppen und einem gemeinsamen Hof schneiden da übrigens deutlich besser ab als manche teure Wohnanlage aus den letzten zwanzig Jahren."
+   },
+   {
+    "speaker": "A",
+    "text": "Kommen wir zum Digitalen. Sind die sozialen Medien nun Teil des Problems oder Teil der Lösung?"
+   },
+   {
+    "speaker": "B",
+    "text": "Beides, und ich weiß, das ist eine unbefriedigende Antwort. Für bestehende Beziehungen sind sie ein Segen, das habe ich ja gerade gesagt. Wer weggezogen ist, bleibt mit seinen Leuten in Verbindung. Neue Bekanntschaften am Wohnort entstehen darüber aber selten. Und was ich für wichtiger halte als die sozialen Medien: Die Digitalisierung des Alltags schafft Begegnungen ab. Ich bestelle das Essen per App, ich scanne meine Einkäufe selbst, ich buche den Arzttermin online. Jeder einzelne Schritt ist bequem, ich nutze das alles ja selbst. In der Summe verschwinden damit aber genau die kleinen Kontakte, von denen wir eben sprachen."
+   },
+   {
+    "speaker": "A",
+    "text": "Wenn so viele betroffen sind, warum hört man so wenig davon? Über Stress oder Schlafprobleme reden die Leute doch ganz offen."
+   },
+   {
+    "speaker": "B",
+    "text": "Weil Einsamkeit mit Scham besetzt ist. Wer gestresst ist, gilt als gefragt. Wer einsam ist, fürchtet, als jemand dazustehen, mit dem etwas nicht stimmt. Und in der Großstadt verschärft sich das noch. Da heißt es: Hier gibt es doch tausend Angebote, da muss man nur hingehen. Wer trotzdem niemanden findet, sucht die Schuld dann bei sich. In unseren Interviews haben viele gesagt, sie hätten zuvor mit keinem Menschen darüber gesprochen, nicht einmal mit der eigenen Familie."
+   },
+   {
+    "speaker": "A",
+    "text": "Inzwischen reagiert die Politik. Einige Städte haben Einsamkeitsbeauftragte ernannt, es gibt Plakatkampagnen. Was halten Sie davon?"
+   },
+   {
+    "speaker": "B",
+    "text": "Ich will das nicht kleinreden. Dass das Thema überhaupt einen Namen und eine Adresse im Rathaus hat, hilft gegen das Tabu. Aber eine Beauftragte ohne eigenes Budget, die bei der Stadtplanung nicht mitreden darf, bleibt ein Aushängeschild. Einsamkeit bekämpft man nicht mit Plakaten, sondern mit Bebauungsplänen, mit Öffnungszeiten von Bibliotheken, mit Bänken. Solange das getrennt gedacht wird, erwarte ich wenig."
+   },
+   {
+    "speaker": "A",
+    "text": "Gibt es denn Beispiele, wo es funktioniert?"
+   },
+   {
+    "speaker": "B",
+    "text": "Ja, eines hat mich besonders beeindruckt. Eine Wohnungsgenossenschaft mit etwa sechshundert Wohnungen hat eine halbe Stelle geschaffen, sie nennen das Hausnachbarin. Diese Frau organisiert keine großen Feste. Sie ist einfach an vier Nachmittagen in der Woche da, sitzt im Erdgeschoss bei offener Tür, nimmt Pakete an, kocht Kaffee. Nach zwei Jahren war der Anteil der Bewohner, die sich häufig einsam fühlten, um ein Drittel gesunken. Der Clou ist: Niemand muss zugeben, dass er einsam ist. Man holt ja nur sein Paket ab. Angebote, die Einsamkeit im Titel tragen, erreichen dagegen oft genau die Betroffenen nicht."
+   },
+   {
+    "speaker": "A",
+    "text": "Zum Schluss ganz praktisch: Was raten Sie jemandem, der neu in der Stadt ist und sich einsam fühlt?"
+   },
+   {
+    "speaker": "B",
+    "text": "Nicht die große Freundschaft suchen, das setzt einen nur unter Druck. Mein Rat ist unspektakulär: Regelmäßigkeit. Gehen Sie immer in dasselbe Café, immer zur selben Zeit zum selben Sportkurs, kaufen Sie auf demselben Markt ein. Nach ein paar Wochen nickt man sich zu, nach ein paar Monaten kennt man die Namen. Aus diesen Wiederholungen entsteht Vertrautheit, und aus der Vertrautheit manchmal, nicht immer, mehr. Das klingt banal, ich weiß, aber genau so entstehen die schwachen Bindungen, über die wir gesprochen haben. Und wenn Ihr Nachbar im Flur grüßt: Bleiben Sie ruhig mal stehen."
+   },
+   {
+    "speaker": "A",
+    "text": "Annegret Sievers, herzlichen Dank für das Gespräch."
+   },
+   {
+    "speaker": "B",
+    "text": "Sehr gern."
+   }
+  ],
+  "items": [
+   {
+    "question": "Wodurch unterscheidet sich Einsamkeit nach Frau Sievers vom Alleinsein?",
+    "options": [
+     "Sie ist das Empfinden, dass die eigenen Beziehungen hinter den eigenen Wünschen zurückbleiben.",
+     "Sie tritt ein, wenn jemand über mehrere Tage ohne Gesellschaft ist.",
+     "Sie lässt sich an der Zahl der Kontakte ablesen, das Alleinsein hingegen nicht."
+    ],
+    "answer": 0,
+    "explanation": "Einsamkeit ist „ein Gefühl“ und entsteht, wenn die vorhandenen Beziehungen nicht den gewünschten entsprechen. Tagelang allein zu sein, kann sich gut anfühlen, und bloßes Zählen von Kontakten würde das Phänomen „verfehlen“."
+   },
+   {
+    "question": "Was sagt die Soziologin über das Bild von der einsamen Großstadt?",
+    "options": [
+     "Auf dem Land ist Einsamkeit seltener, weil dort jeder jeden kennt.",
+     "Städter sind insgesamt nicht stärker betroffen, die Einsamkeit tritt in der Stadt aber gehäuft an bestimmten Stellen auf.",
+     "In der Stadt sind die Menschen einsamer, finden dafür aber leichter Gleichgesinnte."
+    ],
+    "answer": 1,
+    "explanation": "Städter sind „im Durchschnitt nicht einsamer“; es unterscheidet sich „nicht das Ausmaß, sondern die Verteilung“ – die Einsamkeit „ballt sich“ in Lebensphasen und Vierteln."
+   },
+   {
+    "question": "Welches Ergebnis der eigenen Erhebung hat die Forscherin überrascht?",
+    "options": [
+     "Sehr alte Menschen waren kaum von Einsamkeit betroffen.",
+     "Zwischen den drei untersuchten Städten gab es große Unterschiede.",
+     "Am stärksten betroffen waren junge Erwachsene, vor allem kürzlich Zugezogene."
+    ],
+    "answer": 2,
+    "explanation": "Die höchsten Werte hatten die Achtzehn- bis Neunundzwanzigjährigen, besonders die in den letzten zwei Jahren Zugezogenen. Die Hochbetagten waren ebenfalls „stark betroffen“, Option 1 stimmt also nicht."
+   },
+   {
+    "question": "Was geht Zugezogenen nach Ansicht von Frau Sievers vor allem verloren?",
+    "options": [
+     "die Verbindung zu ihren engen Freunden",
+     "die Bereitschaft, auf fremde Menschen zuzugehen",
+     "flüchtige Alltagskontakte, die ein Gefühl der Zugehörigkeit geben"
+    ],
+    "answer": 2,
+    "explanation": "Es brechen die „schwachen Bindungen“ weg – Bäckerin, Nachbar, Trainingsgruppe –, die das Gefühl geben, „an einem Ort vorzukommen“. Die engen Freunde bleiben erreichbar."
+   },
+   {
+    "question": "Was bemängelt sie an vielen Neubauten?",
+    "options": [
+     "Die Wohnungen sind für Menschen mit geringem Einkommen zu teuer.",
+     "Es fehlen Orte, an denen sich Bewohner ungeplant begegnen.",
+     "Treppenhäuser und Höfe sind zu öffentlich und bieten keine Privatsphäre."
+    ],
+    "answer": 1,
+    "explanation": "Die „Schwellenräume“, in denen man sich begegnet, „ohne sich verabreden zu müssen“, seien „wegrationalisiert“ worden. Das Einkommen spielte bei den Messwerten gerade keine Rolle."
+   },
+   {
+    "question": "Wie beurteilt sie die Digitalisierung?",
+    "options": [
+     "Bedenklicher als soziale Medien findet sie, dass digitale Dienste beiläufige Begegnungen im Alltag ersetzen.",
+     "Soziale Medien hält sie für die Hauptursache der Einsamkeit junger Menschen.",
+     "Über soziale Medien lassen sich am neuen Wohnort leicht Bekanntschaften schließen."
+    ],
+    "answer": 0,
+    "explanation": "„Was ich für wichtiger halte als die sozialen Medien: Die Digitalisierung des Alltags schafft Begegnungen ab“ (App, Selbstscanner, Online-Termin). Neue Bekanntschaften am Wohnort entstehen online „selten“."
+   },
+   {
+    "question": "Warum sprechen Betroffene so selten über ihre Einsamkeit?",
+    "options": [
+     "Weil sie Stress und Schlafprobleme für die dringenderen Themen halten.",
+     "Weil sie fürchten, als persönlich unzulänglich zu gelten.",
+     "Weil ihre Familien von dem Thema nichts hören wollen."
+    ],
+    "answer": 1,
+    "explanation": "Einsamkeit ist „mit Scham besetzt“: Man fürchtet, „als jemand dazustehen, mit dem etwas nicht stimmt“, und sucht die Schuld bei sich. Dass Familien abblocken, sagt sie nicht – die Betroffenen haben es ihnen gar nicht erzählt."
+   },
+   {
+    "question": "Was hält sie von Einsamkeitsbeauftragten in den Städten?",
+    "options": [
+     "Sie erkennt ihren Wert an, hält sie ohne Geld und Mitsprache bei der Planung aber für wenig wirksam.",
+     "Sie lehnt sie ab, weil Plakatkampagnen niemandem helfen.",
+     "Sie verlangt, dass sie künftig die Stadtplanung leiten."
+    ],
+    "answer": 0,
+    "explanation": "Sie will das „nicht kleinreden“, es helfe „gegen das Tabu“; ohne eigenes Budget und Mitsprache bei der Stadtplanung bleibe eine Beauftragte aber „ein Aushängeschild“."
+   },
+   {
+    "question": "Worin sieht sie den Grund für den Erfolg der „Hausnachbarin“?",
+    "options": [
+     "Die Mitarbeiterin veranstaltete regelmäßig große Feste für das ganze Haus.",
+     "Das Angebot richtete sich ausdrücklich an einsame Bewohner.",
+     "Man konnte Kontakt finden, ohne sich als einsam zu erkennen zu geben."
+    ],
+    "answer": 2,
+    "explanation": "„Der Clou ist: Niemand muss zugeben, dass er einsam ist. Man holt ja nur sein Paket ab.“ Große Feste gab es nicht, und Angebote mit „Einsamkeit im Titel“ erreichen die Betroffenen oft nicht."
+   },
+   {
+    "question": "Was empfiehlt sie Menschen, die neu in der Stadt sind?",
+    "options": [
+     "sich gezielt und möglichst bald um enge Freundschaften zu bemühen",
+     "immer wieder dieselben Orte aufzusuchen, damit allmählich Vertrautheit entsteht",
+     "möglichst viele unterschiedliche Angebote auszuprobieren"
+    ],
+    "answer": 1,
+    "explanation": "Ihr Rat lautet „Regelmäßigkeit“: dasselbe Café, derselbe Kurs, derselbe Markt – aus Wiederholung entsteht Vertrautheit. Die „große Freundschaft“ zu suchen, setze nur unter Druck."
+   }
+  ]
+ },
+ "hv3": {
+  "title": "Mikroplastik in Flüssen und Seen",
+  "intro": "Sie hören einen Vortrag aus der Ringvorlesung „Umwelt im Wandel“. Der Gewässerökologe Henning Oberländer spricht über Mikroplastik in Flüssen und Seen.",
+  "speakers": {
+   "A": {
+    "name": "Miriam Stolze (Moderatorin)",
+    "voice": "f"
+   },
+   "B": {
+    "name": "Henning Oberländer (Gewässerökologe)",
+    "voice": "m"
+   }
+  },
+  "transcript": [
+   {
+    "speaker": "A",
+    "text": "Guten Abend und herzlich willkommen zur Ringvorlesung „Umwelt im Wandel“. Unser heutiger Gast ist Henning Oberländer, Professor für Gewässerökologie. Er spricht über ein Thema, das in den Medien sehr präsent, wissenschaftlich aber noch längst nicht ausgeleuchtet ist: Mikroplastik in Flüssen und Seen. Herr Oberländer, Sie haben das Wort."
+   },
+   {
+    "speaker": "B",
+    "text": "Vielen Dank, Frau Stolze, und guten Abend Ihnen allen. Wenn von Plastik im Wasser die Rede ist, denken die meisten an Bilder vom Meer: treibende Tüten, Schildkröten in Netzen. Ich möchte Ihren Blick heute auf etwas lenken, das man nicht sieht, und zwar in den Gewässern vor unserer Haustür. Ich gehe dabei in sechs Schritten vor. Zuerst kläre ich, was Mikroplastik überhaupt ist. Dann schauen wir uns an, woher es stammt und auf welchen Wegen es ins Wasser gelangt. Im vierten Teil geht es um die Folgen für Lebewesen, danach um die Frage, warum das Messen so schwierig ist. Und ganz am Schluss sage ich kurz etwas dazu, was man tun kann."
+   },
+   {
+    "speaker": "B",
+    "text": "Beginnen wir mit der Definition. Als Mikroplastik bezeichnen wir feste, wasserunlösliche Kunststoffteilchen, die kleiner sind als fünf Millimeter. Nach unten ist die Grenze offen, das reicht bis zu Partikeln, die man nur noch unter dem Mikroskop erkennt. Zum Vergleich: Ein menschliches Haar ist etwa siebzig Mikrometer dick, viele dieser Teilchen sind deutlich kleiner. Wichtig ist nun eine Unterscheidung. Primäres Mikroplastik wird absichtlich in dieser Größe hergestellt, zum Beispiel als Granulat für die Industrie oder früher als Schleifkörper in Peelings. Sekundäres Mikroplastik dagegen entsteht erst in der Umwelt, nämlich durch den Zerfall größerer Kunststoffteile. Eine Flasche, die am Ufer liegt, wird durch Sonnenlicht spröde, durch Wellen und Sand zerrieben, und aus einem Gegenstand werden Tausende Bruchstücke. Mengenmäßig, das vorweg, überwiegt das sekundäre Mikroplastik bei Weitem."
+   },
+   {
+    "speaker": "B",
+    "text": "Damit bin ich bei den Quellen. Hier erlebe ich regelmäßig Überraschung im Publikum. Viele von Ihnen denken jetzt vermutlich an Kosmetik. Tatsächlich macht Kosmetik weniger als ein Prozent des Eintrags aus. Die mit Abstand größte Einzelquelle hierzulande ist der Reifenabrieb. Jedes Mal, wenn ein Auto bremst, beschleunigt oder um die Kurve fährt, bleibt ein wenig Gummi auf der Straße. Ein einzelner Reifen verliert im Laufe seines Lebens gut ein Kilogramm an Gewicht, und dieses Kilogramm ist ja nicht weg, es liegt als feiner Staub auf und neben der Fahrbahn. Nach den Schätzungen, die ich für die verlässlichsten halte, geht etwa ein Drittel des gesamten Mikroplastiks auf dieses Konto. Weit oben stehen, je nach Studie, auch synthetische Textilien. Eine Fleecejacke verliert bei jeder Wäsche Fasern, und die gehen mit dem Abwasser davon. Dazu kommt der Abrieb von Schuhsohlen, von Kunstrasenplätzen, von Fahrbahnmarkierungen. Sie sehen: Es sind ganz alltägliche Dinge, keine Unfälle."
+   },
+   {
+    "speaker": "B",
+    "text": "Wie gelangt das alles nun ins Gewässer? Das ist mein dritter Punkt. Nehmen wir zuerst die Fasern aus der Waschmaschine. Die landen in der Kläranlage, und da kommt eine gute Nachricht: Moderne Kläranlagen halten über fünfundneunzig Prozent der Partikel zurück. Das klingt beruhigend, hat aber einen Haken. Die Teilchen sind ja nicht verschwunden, sie stecken jetzt im Klärschlamm. Und Klärschlamm wird in vielen Regionen nach wie vor als Dünger auf Felder ausgebracht. Mit dem nächsten kräftigen Regen wird ein Teil davon in die Bäche gespült. Wir haben das Problem also nicht gelöst, sondern nur verlagert. Beim Reifenabrieb ist der Weg noch kürzer. Der Regen wäscht ihn von der Fahrbahn in den Gully, und außerhalb der Städte fließt dieses Straßenabwasser häufig völlig ungeklärt in den nächsten Fluss."
+   },
+   {
+    "speaker": "B",
+    "text": "Kommen wir zum vierten Teil, den Folgen für Lebewesen. Ich unterscheide zwei Arten von Wirkung. Die erste ist mechanisch. Kleine Krebse, Muscheln, Fischlarven nehmen die Partikel auf, weil sie sie mit Nahrung verwechseln. Der Magen ist gefüllt, aber ohne Nährwert. Fachleute sprechen von Scheinsättigung: Das Tier fühlt sich satt und frisst nicht mehr, es verhungert gewissermaßen mit vollem Magen. Im Labor ist das gut belegt, allerdings, das muss ich einschränken, meist bei Konzentrationen, die deutlich über dem liegen, was wir draußen finden. Die zweite Wirkung ist chemisch, und sie halte ich auf lange Sicht für bedeutsamer. Kunststoffe enthalten Zusatzstoffe, allen voran Weichmacher, die das Material geschmeidig machen. Diese Stoffe sind nicht fest gebunden und können sich im Körper der Tiere lösen. Einige von ihnen wirken ähnlich wie Hormone und stören die Fortpflanzung. Außerdem lagern sich an der Oberfläche der Partikel Schadstoffe an, die ohnehin im Wasser sind, Pestizide zum Beispiel. Wie stark das ins Gewicht fällt, ist unter Kollegen allerdings umstritten. Und der Mensch? Da bin ich vorsichtig. Wir finden Partikel im Trinkwasser und in Lebensmitteln, das stimmt. Ein gesundheitlicher Schaden ist bislang aber nicht nachgewiesen. Nicht nachgewiesen heißt wohlgemerkt nicht ausgeschlossen."
+   },
+   {
+    "speaker": "B",
+    "text": "Dass wir so vieles nicht wissen, hat mit meinem fünften Punkt zu tun, dem Messen. Klassischerweise zieht man ein feines Netz durchs Wasser und zählt, was hängen bleibt. Die üblichen Netze haben eine Maschenweite von dreihundert Mikrometern, das ist knapp ein Drittel eines Millimeters. Alles, was kleiner ist, rutscht durch, und gerade die kleinsten Teilchen sind vermutlich die häufigsten und die biologisch wirksamsten. Wir unterschätzen die Belastung also systematisch. Hinzu kommt die Gefahr der Verunreinigung: Schon der Pullover der Laborantin kann eine Probe verfälschen. Noch gravierender ist etwas anderes: Es fehlt ein einheitliches Messverfahren. Die eine Arbeitsgruppe zählt Partikel pro Liter, die andere wiegt Milligramm pro Kubikmeter, die dritte nimmt Proben vom Grund statt von der Oberfläche. Wenn Sie dann in der Zeitung lesen, der eine Fluss sei zehnmal stärker belastet als der andere, dann kann das stimmen. Es kann aber genauso gut an der Methode liegen. Vergleichen lässt sich im Moment herzlich wenig."
+   },
+   {
+    "speaker": "B",
+    "text": "Damit zum letzten Punkt: Was tun? Ich werde oft gefragt, ob man das Zeug nicht einfach herausfiltern kann. Für Flüsse und Seen ist das unrealistisch. Wer Partikel von wenigen Mikrometern aus dem Wasser holt, holt das Plankton gleich mit. Wir müssen deshalb dort ansetzen, wo das Mikroplastik entsteht. Bei Textilien heißt das zum Beispiel: Filter in Waschmaschinen, die die Fasern auffangen, bevor sie ins Abwasser gelangen. Technisch ist das längst machbar. Beim Reifenabrieb ist es schwieriger. An Gummimischungen, die sich weniger abnutzen, wird gearbeitet, aber ehrlich gesagt wirkt am schnellsten, was niemand gern hört: leichtere Fahrzeuge und niedrigere Geschwindigkeiten. Und schließlich sollte Klärschlamm nicht mehr auf dem Acker landen, sondern verbrannt werden."
+   },
+   {
+    "speaker": "B",
+    "text": "Ich fasse zusammen. Mikroplastik stammt überwiegend aus dem Alltag, vor allem von der Straße. Es gelangt trotz guter Kläranlagen in die Gewässer. Die Folgen für Tiere sind im Labor gezeigt, für den Menschen sind sie offen. Und solange wir nicht einheitlich messen, bleibt vieles Schätzung. Ich danke Ihnen für Ihre Aufmerksamkeit."
+   },
+   {
+    "speaker": "A",
+    "text": "Herzlichen Dank, Herr Oberländer. Wir haben nun noch Zeit für Ihre Fragen."
+   }
+  ],
+  "slides": [
+   {
+    "heading": "1 Was ist Mikroplastik?",
+    "lines": [
+     "feste, wasserunlösliche Kunststoffteilchen, kleiner als 5 mm",
+     "primär: gezielt in dieser Größe hergestellt (z. B. Granulat)",
+     {
+      "label": "sekundär: entsteht in der Umwelt durch",
+      "solution": "Zerfall größerer Kunststoffteile",
+      "accept": [
+       "zerf",
+       "zerbr",
+       "zersetz",
+       "zerleg",
+       "zerrieb",
+       "zerreib",
+       "zerklein",
+       "verwitter",
+       "bruchst"
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "2 Quellen",
+    "lines": [
+     "Kosmetik: unter 1 % des Eintrags",
+     {
+      "label": "größte Einzelquelle:",
+      "solution": "Reifenabrieb",
+      "accept": [
+       "reifen"
+      ]
+     },
+     {
+      "label": "ihr Anteil am gesamten Mikroplastik:",
+      "solution": "etwa ein Drittel",
+      "accept": [
+       "drittel",
+       "33"
+      ]
+     },
+     "außerdem: synthetische Textilien, Schuhsohlen, Kunstrasen"
+    ]
+   },
+   {
+    "heading": "3 Wege ins Gewässer",
+    "lines": [
+     {
+      "label": "Kläranlagen halten zurück:",
+      "solution": "über 95 Prozent",
+      "accept": [
+       "95",
+       "fünfundneunzig"
+      ]
+     },
+     {
+      "label": "aber: Partikel bleiben im",
+      "solution": "Klärschlamm",
+      "accept": [
+       "schlamm"
+      ]
+     },
+     "→ als Dünger auf Felder → Regen spült sie in Bäche",
+     "Straßenabwasser: oft ungeklärt in den Fluss"
+    ]
+   },
+   {
+    "heading": "4 Folgen für Lebewesen",
+    "lines": [
+     {
+      "label": "mechanisch: Partikel statt Nahrung →",
+      "solution": "Scheinsättigung",
+      "accept": [
+       "sättig",
+       "satt",
+       "verhunger",
+       "voller magen",
+       "vollem magen"
+      ]
+     },
+     {
+      "label": "chemisch: Zusatzstoffe, vor allem",
+      "solution": "Weichmacher",
+      "accept": [
+       "weichmach"
+      ]
+     },
+     "Mensch: Schaden bisher nicht nachgewiesen"
+    ]
+   },
+   {
+    "heading": "5 Probleme beim Messen",
+    "lines": [
+     {
+      "label": "Maschenweite der üblichen Netze:",
+      "solution": "300 Mikrometer",
+      "accept": [
+       "300",
+       "dreihundert",
+       "drittel millimeter"
+      ]
+     },
+     "kleinere Teilchen rutschen durch → Belastung unterschätzt",
+     {
+      "label": "es fehlt:",
+      "solution": "ein einheitliches Messverfahren",
+      "accept": [
+       "einheitlich",
+       "standard",
+       "gemeinsame",
+       "vergleichbar",
+       "normier",
+       "genormt"
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "6 Was tun?",
+    "lines": [
+     "Herausfiltern aus Flüssen und Seen: unrealistisch",
+     {
+      "label": "bei Textilien:",
+      "solution": "Filter in Waschmaschinen",
+      "accept": [
+       "filter"
+      ]
+     },
+     "im Straßenverkehr: leichtere Fahrzeuge, niedrigere Geschwindigkeit",
+     "Rückstände aus Kläranlagen: verbrennen statt ausbringen"
+    ]
+   }
+  ]
+ },
+ "sa": {
+  "topics": [
+   {
+    "title": "Spitzenförderung oder Breitenförderung an Hochschulen?",
+    "task": "„Wer international mithalten will, muss sein Geld auf wenige Spitzenuniversitäten konzentrieren, statt es gleichmäßig über alle Hochschulen zu verteilen.“ Diese Forderung wird in der Hochschulpolitik immer wieder erhoben. Schreiben Sie einen Text, in dem Sie das Für und Wider erörtern und Ihre eigene Position begründen.",
+    "points": [
+     "Welche Gründe sprechen dafür, Mittel auf wenige Hochschulen zu konzentrieren?",
+     "Welche Folgen hätte das für die übrigen Hochschulen und ihre Studierenden?",
+     "Welche Rolle sollte die Lehre gegenüber der Forschung spielen?",
+     "Wie beurteilen Sie die Forderung selbst?"
+    ],
+    "outline": [
+     "Einleitung: Streitfrage der Hochschulpolitik, Bedeutung für Studierende und Forschende",
+     "Pro Spitze: teure Forschung, Bündelung schafft sichtbare Zentren, Wettbewerb schärft das Profil",
+     "Contra 1: die Mehrheit studiert an gewöhnlichen Hochschulen mit überfüllten Seminaren",
+     "Contra 2: Spaltung in zwei Klassen, die sich selbst verstärkt; Lehre wird kaum belohnt",
+     "Eigene Position: Spitze wächst aus der Breite; zuerst solide Grundfinanzierung, dann befristete Förderung einzelner Vorhaben",
+     "Schluss: Spitzenförderung ja, aber nicht auf Kosten der Breite"
+    ],
+    "model": "Seit Jahren wird in der Hochschulpolitik darüber gestritten, ob staatliche Mittel vorrangig einigen wenigen herausragenden Universitäten zugutekommen oder möglichst gleichmäßig auf alle Hochschulen verteilt werden sollten. Die Frage ist keineswegs nur von akademischem Interesse, denn sie entscheidet mit darüber, unter welchen Bedingungen Hunderttausende studieren und forschen.\n\nFür eine gezielte Förderung der Spitze spricht zunächst, dass Forschung auf höchstem Niveau außerordentlich teuer ist. Großgeräte, Labore und international umworbene Fachleute lassen sich nicht an jedem Standort finanzieren. Wer die vorhandenen Mittel bündelt, schafft Zentren, die weltweit sichtbar sind und begabte Nachwuchskräfte aus dem In- und Ausland anziehen. Hinzu kommt, dass der Wettbewerb um zusätzliche Gelder die Hochschulen dazu zwingt, ihr Profil zu schärfen und sich auf ihre Stärken zu besinnen. Davon, so das Argument, profitiere auf lange Sicht das gesamte System.\n\nDem steht jedoch eine Reihe gewichtiger Einwände gegenüber. Erstens studiert die große Mehrheit nicht an den wenigen ausgezeichneten Einrichtungen, sondern an ganz gewöhnlichen Hochschulen, an denen überfüllte Seminare und sanierungsbedürftige Gebäude vielerorts zum Alltag gehören. Fließt das Geld überwiegend an die Spitze, verschärft sich dieser Zustand. Zweitens droht eine Spaltung in Hochschulen erster und zweiter Klasse, die sich selbst verstärkt: Wer einmal ausgezeichnet wurde, wirbt leichter weitere Mittel ein, während die übrigen zurückfallen, ohne dass ihre Leistung tatsächlich schlechter geworden wäre. Drittens wird in solchen Wettbewerben meist die Forschung belohnt, wohingegen gute Lehre kaum eine Rolle spielt. Ein Land braucht aber nicht nur Nobelpreisträger, sondern auch gut ausgebildete Lehrerinnen, Ingenieure und Ärztinnen in allen Regionen.\n\nMeiner Ansicht nach ist die Gegenüberstellung von Spitze und Breite irreführend. Herausragende Forschung entsteht nicht im luftleeren Raum, sondern wächst aus einer soliden Grundlage heraus. Eine begabte Studentin aus einer Kleinstadt, die an ihrer Hochschule keine vernünftige Betreuung findet, wird es kaum je in ein Spitzenlabor schaffen. Deshalb halte ich eine verlässliche Grundfinanzierung aller Hochschulen für vorrangig. Erst wenn diese gesichert ist, erscheint es mir sinnvoll, darüber hinaus einzelne Forschungsbereiche besonders zu fördern – und zwar nicht ganze Universitäten auf Dauer, sondern konkrete Vorhaben, die sich in regelmäßigen Abständen neu bewähren müssen. Auf diese Weise bliebe der Ansporn erhalten, ohne dass sich die Unterschiede verfestigen.\n\nZusammenfassend lässt sich festhalten, dass Spitzenförderung durchaus ihre Berechtigung hat, solange sie nicht auf Kosten der Breite geht. Ein Hochschulsystem ist letztlich nur so gut wie die Ausbildung, die es der Mehrheit seiner Studierenden bietet."
+   },
+   {
+    "title": "Autofreie Innenstädte?",
+    "task": "Immer mehr Städte sperren Teile ihrer Zentren für den privaten Autoverkehr. Befürworter sprechen von mehr Lebensqualität, Kritiker von einer Bevormundung, die Handel und Pendlern schadet. Sollten Städte Autos aus den Innenstädten verbannen? Schreiben Sie einen Text, in dem Sie das Für und Wider erörtern und Ihre eigene Position begründen.",
+    "points": [
+     "Welche Vorteile hätte eine Innenstadt ohne privaten Autoverkehr?",
+     "Wer wäre von einem Verbot besonders betroffen?",
+     "Welche Voraussetzungen müssten erfüllt sein?",
+     "Wie ist die Situation in Ihrer Heimatstadt oder an Ihrem Studienort?"
+    ],
+    "outline": [
+     "Einleitung: Lärm, Abgase, zugeparkte Wege – immer mehr Städte erwägen ein Verbot",
+     "Pro: Gesundheit (Luft, Lärm), Flächengewinn für Radwege und Grün, belebtere Zentren",
+     "Contra: Sorgen des Einzelhandels, Pendler aus dem Umland, Menschen mit eingeschränkter Mobilität, Lieferverkehr",
+     "Abwägung: deutlich weniger Autos ja, vollständiges Verbot über Nacht nein",
+     "Bedingungen und Beispiel: erst Alternativen schaffen; schrittweise Sperrung einer Einkaufsstraße",
+     "Schluss: lohnendes Ziel, das sich nicht einfach verordnen lässt"
+    ],
+    "model": "Lärm, Abgase, zugeparkte Gehwege: In vielen Innenstädten ist das Auto zum Ärgernis geworden. Kein Wunder also, dass immer mehr Kommunen erwägen, den privaten Autoverkehr aus ihren Zentren zu verbannen. Ob ein solches Verbot sinnvoll ist, wird allerdings kontrovers diskutiert.\n\nDie Befürworter führen in erster Linie die Gesundheit an. Weniger Autos bedeuten sauberere Luft und weniger Lärm, was insbesondere Kindern und älteren Menschen zugutekommt. Hinzu kommt der Klimaschutz, denn der Verkehr gehört zu den Bereichen, in denen der Ausstoß von Treibhausgasen seit Jahrzehnten kaum zurückgegangen ist. Darüber hinaus beansprucht der Autoverkehr enorm viel Fläche. Ein privates Fahrzeug steht den weitaus größten Teil des Tages ungenutzt herum und belegt dabei Raum, der für Radwege, Bäume oder Spielplätze fehlt. Städte, die ihre Zentren umgestaltet haben, berichten zudem häufig, dass sich dort mehr Menschen aufhalten als zuvor, weil es schlicht angenehmer geworden ist, zu Fuß unterwegs zu sein.\n\nAuf der anderen Seite darf man die Bedenken nicht leichtfertig abtun. Viele Einzelhändler befürchten, Kunden an Einkaufszentren am Stadtrand zu verlieren, die bequem mit dem Wagen erreichbar sind. Auch für Pendler aus dem Umland, wo der Bus mitunter nur stündlich fährt, ist das Auto häufig keine Frage der Bequemlichkeit, sondern der Notwendigkeit. Nicht zuletzt sind Menschen mit eingeschränkter Mobilität, Handwerker und Lieferdienste darauf angewiesen, bis vor die Tür fahren zu können. Ein pauschales Verbot träfe demnach gerade diejenigen, die am wenigsten Alternativen haben.\n\nWägt man beide Seiten gegeneinander ab, so überwiegen aus meiner Sicht die Argumente für eine deutliche Verringerung des Autoverkehrs, nicht aber für ein vollständiges Verbot von heute auf morgen. Entscheidend ist die Reihenfolge: Zunächst müssen Busse und Bahnen häufiger fahren, Parkplätze am Stadtrand mit guter Anbindung entstehen und sichere Radwege gebaut werden. Erst dann lässt sich von den Menschen verlangen, den Wagen stehen zu lassen. In meiner Heimatstadt wurde eine zentrale Einkaufsstraße zunächst nur an den Wochenenden gesperrt. Die anfängliche Empörung legte sich rasch, und inzwischen möchte kaum jemand die alte Regelung zurückhaben. Dieses Beispiel zeigt, dass schrittweise Veränderungen eher angenommen werden als radikale Schnitte. Ausnahmen für Anwohner, Lieferverkehr und Menschen mit Behinderung halte ich im Übrigen für selbstverständlich.\n\nAbschließend lässt sich sagen, dass die autoarme Innenstadt ein lohnendes Ziel ist, das sich jedoch nicht einfach verordnen lässt. Nur wenn überzeugende Alternativen bereitstehen, wird aus einem Verbot ein Gewinn für alle."
+   }
+  ]
+ },
+ "ma": {
+  "praesentation": [
+   {
+    "title": "Stellen Sie eine wissenschaftliche Entdeckung vor, die unser Weltbild verändert hat.",
+    "points": [
+     "Um welche Entdeckung handelt es sich, und wie kam es dazu?",
+     "Was glaubte man vorher, und was hat sich dadurch verändert?",
+     "Auf welche Widerstände stieß die neue Sicht?",
+     "Welche Bedeutung hat die Entdeckung heute, auch für Ihr Fach?"
+    ],
+    "outline": [
+     "Einstieg: Frage an die Zuhörenden oder kurzes Bild (z. B. „Stellen Sie sich vor, die Erde stünde im Mittelpunkt …“)",
+     "Die Entdeckung in zwei, drei Sätzen: wer, wann, was (z. B. Evolutionstheorie, Plattentektonik, Entdeckung der Bakterien als Krankheitserreger)",
+     "Vorher – nachher: welche Vorstellung abgelöst wurde",
+     "Widerstände: warum sich die Erkenntnis nur langsam durchsetzte",
+     "Folgen bis heute: Anwendungen, Bedeutung für das eigene Studienfach",
+     "Schluss: Was lehrt das Beispiel über wissenschaftlichen Fortschritt? Überleitung zu Fragen"
+    ]
+   },
+   {
+    "title": "Stellen Sie die Vor- und Nachteile des Lebens in einer Großstadt dar.",
+    "points": [
+     "Was macht das Leben in der Großstadt attraktiv, gerade für Studierende?",
+     "Welche Belastungen bringt es mit sich?",
+     "Für wen eignet sich die Großstadt, für wen weniger?",
+     "Welche eigenen Erfahrungen haben Sie gemacht?"
+    ],
+    "outline": [
+     "Einstieg: eigene Erfahrung oder Zahl (immer mehr Menschen ziehen in Städte)",
+     "Vorteile: Studien- und Arbeitsangebot, Kultur, Nahverkehr, Vielfalt der Lebensentwürfe",
+     "Nachteile: Mieten, Lärm und Enge, Anonymität, wenig Natur",
+     "Abwägung: abhängig von Lebensphase und Einkommen",
+     "Persönliche Einschätzung mit einem konkreten Beispiel",
+     "Schluss: Fazit in einem Satz und Frage an die Gruppe"
+    ]
+   }
+  ],
+  "fragen": [
+   "Sie haben gesagt, die neue Sicht habe sich nur langsam durchgesetzt. Woran lag das Ihrer Meinung nach vor allem?",
+   "Gibt es in Ihrem eigenen Fach eine Erkenntnis, die heute als sicher gilt und in fünfzig Jahren überholt sein könnte?",
+   "Würden Sie nach dem Studium lieber in einer Großstadt bleiben oder in eine kleinere Stadt ziehen, und warum?",
+   "Wie könnte eine Großstadt aussehen, in der die Nachteile, die Sie genannt haben, weniger ins Gewicht fallen?"
+  ],
+  "diskussion": {
+   "these": "Wer etwas weiß, trägt auch die Verantwortung dafür, was andere mit diesem Wissen anfangen.",
+   "pro": [
+    "Forschende können die Folgen ihrer Arbeit oft am besten abschätzen und sollten deshalb frühzeitig warnen.",
+    "Wissen ist nie neutral: Wer es veröffentlicht, entscheidet mit, wem es nützt.",
+    "Bei riskanten Techniken, etwa in der Gentechnik oder der Waffenforschung, wäre Gleichgültigkeit fahrlässig.",
+    "Die Gesellschaft finanziert die Wissenschaft und darf erwarten, dass diese über mögliche Folgen Rechenschaft ablegt."
+   ],
+   "contra": [
+    "Niemand kann vorhersehen, wozu eine Erkenntnis in Jahrzehnten verwendet wird.",
+    "Verantwortlich ist, wer handelt: Den Missbrauch begeht der Anwender, nicht die Entdeckerin.",
+    "Wer für jede denkbare Folge haften soll, forscht aus Vorsicht gar nicht mehr oder hält Ergebnisse zurück.",
+    "Über den Umgang mit Wissen müssen Politik und Öffentlichkeit entscheiden, nicht einzelne Fachleute."
+   ]
+  }
+ }
+}
