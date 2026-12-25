@@ -17,6 +17,10 @@ Run from the repository root:
     .venv/bin/python scripts/generate_audio.py            # new and changed texts only
     .venv/bin/python scripts/generate_audio.py --force    # record everything again
     .venv/bin/python scripts/generate_audio.py kueche     # one lesson
+    .venv/bin/python scripts/generate_audio.py --pruefung          # the model tests and the exam training
+    .venv/bin/python scripts/generate_audio.py --pruefung mt-01    # one model test (or "training")
+
+Runs with different ids can record at the same time (the list of recordings is updated under a lock).
 
 Both voices are published under CC0, so the recordings may be published with the site.
 """
@@ -32,6 +36,7 @@ import wave
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from validate import audio_texts  # noqa: E402  (the same texts the validator hashes)
+import validate_exam  # noqa: E402
 
 OUT = "assets/audio/lessons"
 MANIFEST = OUT + "/index.json"
@@ -95,7 +100,7 @@ def clips(lesson):
     return out
 
 
-def synthesise(lines, voices, out_path, workdir):
+def synthesise(lines, voices, out_path, workdir, bitrate=None):
     """Speak every line with its voice and join the lines into one MP3."""
     from piper import SynthesisConfig
     inputs, filters = [], []
@@ -112,8 +117,73 @@ def synthesise(lines, voices, out_path, workdir):
     graph = ";".join(filters) + ";" + "".join("[a%d]" % i for i in range(n)) + "concat=n=%d:v=0:a=1,apad=pad_dur=0.3[out]" % n
     os.makedirs(os.path.dirname(out_path), exist_ok=True)
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error"] + inputs +
-                   ["-filter_complex", graph, "-map", "[out]", "-ac", "1", "-b:a", MP3_BITRATE,
+                   ["-filter_complex", graph, "-map", "[out]", "-ac", "1", "-b:a", bitrate or MP3_BITRATE,
                     "-map_metadata", "-1", out_path], check=True)
+
+
+EXAM_OUT = "assets/audio/pruefung"
+EXAM_BITRATE = "32k"   # the exam texts are long: about 0.24 MB per minute
+
+
+def load_listed(folder, key):
+    with open("%s/index.json" % folder, encoding="utf-8") as fh:
+        names = json.load(fh)[key]
+    out = []
+    for name in names:
+        if os.path.exists("%s/%s" % (folder, name)):
+            with open("%s/%s" % (folder, name), encoding="utf-8") as fh:
+                out.append(json.load(fh))
+    return out
+
+
+def update_manifest(path, change):
+    """Read the manifest, apply `change(manifest)` and write it back, under a lock: several runs may record at once."""
+    import fcntl
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+    with open(path, "a+", encoding="utf-8") as fh:
+        fcntl.flock(fh, fcntl.LOCK_EX)
+        fh.seek(0)
+        text = fh.read()
+        manifest = json.loads(text) if text.strip() else {}
+        change(manifest)
+        fh.seek(0)
+        fh.truncate()
+        json.dump(dict(sorted(manifest.items())), fh, ensure_ascii=False, indent=1)
+        fh.write("\n")
+    return manifest
+
+
+def record_exam(args):
+    """The listening texts of the model tests and the training: one MP3 per clip under assets/audio/pruefung/.
+    With ids (mt-01 …, training) only those are recorded, so several runs can work side by side on different ids."""
+    clips = validate_exam.audio_clips(load_listed("data/tests", "tests"), load_listed("data/training", "tracks"))
+    manifest_path = EXAM_OUT + "/index.json"
+    manifest = update_manifest(manifest_path, lambda m: None)
+    from piper import PiperVoice
+    voices = {g: PiperVoice.load(os.path.join(args.voices_dir, spec["model"] + ".onnx")) for g, spec in VOICES.items()}
+    for key, lines in sorted(clips.items()):
+        if args.lessons and key.split("/")[0] not in args.lessons:
+            continue
+        path = "%s/%s.mp3" % (EXAM_OUT, key)
+        digest = validate_exam.clip_hash(lines)
+        if manifest.get(key, {}).get("hash") == digest and os.path.isfile(path) and not args.force:
+            continue
+        spoken_lines = [(voice or "m", VOICES[voice or "m"]["length_scale"] + SPEED_STEPS[variant % len(SPEED_STEPS)], spoken(text))
+                        for voice, text, variant in lines]
+        with tempfile.TemporaryDirectory() as workdir:
+            synthesise(spoken_lines, voices, path, workdir, EXAM_BITRATE)
+        entry = {"file": path, "hash": digest}
+        update_manifest(manifest_path, lambda m: m.__setitem__(key, entry))   # after every clip: a run can be interrupted
+        print("wrote", path, flush=True)
+    if not args.lessons:
+        # Forget recordings whose text no longer exists.
+        def forget(m):
+            for key in [k for k in m if k not in clips]:
+                if os.path.isfile(m[key]["file"]):
+                    os.remove(m[key]["file"])
+                del m[key]
+        update_manifest(manifest_path, forget)
+    return 0
 
 
 def main():
@@ -121,8 +191,12 @@ def main():
     parser.add_argument("lessons", nargs="*", help="lesson ids (default: all lessons)")
     parser.add_argument("--voices-dir", default=".voices", help="folder with the downloaded Piper voices")
     parser.add_argument("--force", action="store_true", help="record again even if the text is unchanged")
+    parser.add_argument("--pruefung", action="store_true",
+                        help="record the model tests and the exam training instead (ids: mt-01 …, training)")
     args = parser.parse_args()
     os.chdir(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
+    if args.pruefung:
+        return record_exam(args)
 
     with open("data/lessons/index.json", encoding="utf-8") as fh:
         files = json.load(fh)["lessons"]

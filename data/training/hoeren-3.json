@@ -1,0 +1,1475 @@
+{
+ "id": "hoeren-3",
+ "title": "Hörverstehen 3: Vortrag und Notizen",
+ "part": "Hörverstehen, Teil 3",
+ "description": "Vom kurzen Vortragsausschnitt zum ganzen Vortrag: Folien vorab lesen, Wegweiser erkennen, knapp notieren und beim Schreiben weiter zuhören.",
+ "color": "sky",
+ "exam": "In der Prüfung hörst du einmal einen Vortrag von etwa zehn Minuten. Auf den Folien dazu fehlen zehn Angaben, die du beim Hören in Stichwörtern ergänzt. Jede vollständig richtige Notiz bringt 2 Punkte, eine teilweise richtige 1 Punkt, zusammen 20 der 48 Punkte im Hörverstehen.",
+ "stages": [
+  {
+   "id": "st1",
+   "title": "Die Aufgabe verstehen",
+   "goal": "Ich kann erklären, was Hörverstehen Teil 3 verlangt und wofür es 2 Punkte, 1 Punkt oder keinen Punkt gibt.",
+   "help": "viel",
+   "steps": [
+    {
+     "id": "h3-1",
+     "type": "info",
+     "title": "Was in Teil 3 verlangt wird",
+     "minutes": 5,
+     "text": "Im dritten Teil des Hörverstehens hörst du einen Vortrag, wie er an einer Hochschule gehalten wird: eine kurze Begrüßung durch die Moderation, dann spricht eine Fachperson etwa zehn Minuten lang über ihr Thema. Du hörst den Vortrag nur einmal.\n\nVor dir liegen die Folien zu diesem Vortrag. Auf den Folien fehlen zehn Angaben. Deine Aufgabe ist es, diese zehn Lücken beim Hören mit Notizen zu füllen. Es gibt keine Antworten zum Ankreuzen: Du schreibst selbst.\n\nJede Lücke bringt 2 Punkte, zusammen 20 von 48 Punkten im Hörverstehen. Ist eine Notiz nur zum Teil richtig oder unvollständig, gibt es 1 Punkt. Bewertet wird der Inhalt, nicht die Schönheit: Stichwörter genügen, ganze Sätze werden nicht erwartet. Kleine Rechtschreibfehler schaden in der Regel nicht, solange das Wort eindeutig zu erkennen ist.\n\nDas Schwierige an diesem Teil ist nicht das Verstehen allein, sondern das Gleichzeitige: Du liest die Folie, hörst zu und schreibst, während der Vortrag weiterläuft. Genau das übst du in dieser Strecke, Schritt für Schritt.",
+     "rules": [
+      {
+       "rule": "Die Lücken folgen der Reihenfolge des Vortrags.",
+       "example": "Was auf Folie 2 fehlt, wird nach dem Inhalt von Folie 1 gesagt und vor dem von Folie 3."
+      },
+      {
+       "rule": "Die Folie zeigt dir, was fehlt.",
+       "example": "„Erhöhtes Risiko nachts ab: …“ → Hier fehlt ein Wert mit Einheit."
+      },
+      {
+       "rule": "Stichwörter, keine Sätze.",
+       "example": "Nicht: „Der Körper schüttet im Schlaf Stresshormone aus.“ Sondern: „Stresshormone“."
+      },
+      {
+       "rule": "Was auf der Folie schon steht, schreibst du nicht noch einmal.",
+       "example": "Folie: „Wichtigste Lärmquelle: …“ → Notiz: „Straßenverkehr“, nicht „Die wichtigste Lärmquelle ist der Straßenverkehr“."
+      },
+      {
+       "rule": "Die Folie verwendet oft andere Wörter als der Vortrag.",
+       "example": "Vortrag: „Woher kommt der Lärm?“ – Folie: „Wichtigste Lärmquelle“."
+      }
+     ]
+    },
+    {
+     "id": "h3-2",
+     "type": "info",
+     "title": "Ein Beispiel Schritt für Schritt",
+     "minutes": 7,
+     "intro": "An einer einzelnen Folie siehst du, wie du vom Lesen über das Hören zur Notiz kommst.",
+     "text": "Die Folie trägt die Überschrift „Wie Erstsemester zur Hochschule kommen“. Darunter stehen zwei Zeilen: „Mit dem Fahrrad: …“ und „Hauptgrund gegen den Bus: …“.\n\nSchritt 1, vor dem Hören: Du liest die Folie und fragst dich bei jeder Lücke, was fehlt. In der ersten Zeile erwartest du eine Menge, vermutlich eine Prozentzahl. In der zweiten Zeile erwartest du einen Grund, also ein Substantiv oder eine kurze Wortgruppe.\n\nSchritt 2, beim Hören. Der Dozent sagt: „Wir haben 900 Erstsemester befragt. Nur 14 Prozent kommen mit dem Auto. Den Spitzenplatz belegt das Fahrrad: 62 Prozent nutzen es regelmäßig. Und der Bus? Man könnte meinen, er sei den Studierenden zu teuer. Das Semesterticket haben aber ohnehin alle. Abgelehnt wird der Bus vor allem deshalb, weil er abends zu selten fährt.“\n\nSchritt 3, die Notizen. In der ersten Lücke steht „62 %“. Achtung: Vorher fallen zwei andere Zahlen, 900 und 14 Prozent. Die Zahl 900 ist die Zahl der Befragten, 14 Prozent gehören zum Auto. Du schreibst erst, wenn das Stichwort der Folie fällt: „Fahrrad“. In der zweiten Lücke steht „fährt abends zu selten“ oder kürzer „abends zu selten“. Der Preis ist nur die Vermutung, die der Dozent zurückweist („Man könnte meinen …“).\n\nSchritt 4, die Bewertung. „62 %“ bringt 2 Punkte. Für „abends zu selten“ gibt es 2 Punkte, ebenso für „zu wenige Fahrten am Abend“. Für „fährt zu selten“ ohne „abends“ gäbe es vermutlich nur 1 Punkt, denn die Angabe ist unvollständig. Für „zu teuer“ gibt es keinen Punkt.",
+     "items": [
+      {
+       "question": "Warum ist „14 %“ in der ersten Lücke falsch?",
+       "options": [
+        "Weil die Zahl im Vortrag gar nicht vorkommt.",
+        "Weil sie sich auf das Auto bezieht, nicht auf das Fahrrad.",
+        "Weil man Prozentzahlen ausschreiben muss."
+       ],
+       "answer": 1,
+       "explanation": "„Nur 14 Prozent kommen mit dem Auto.“ Die erste Zahl, die du hörst, ist oft nicht die gesuchte. Warte auf das Stichwort der Folie."
+      },
+      {
+       "question": "Welche Notiz in der zweiten Lücke ist die beste?",
+       "options": [
+        "Der Bus wird von den Studierenden abgelehnt, weil er abends zu selten fährt.",
+        "abends zu selten",
+        "Bus"
+       ],
+       "answer": 1,
+       "explanation": "Zwei, drei Stichwörter mit dem ganzen Inhalt. Der Satz in a) ist inhaltlich richtig, aber während du ihn schreibst, verpasst du die nächste Lücke. „Bus“ steht schon auf der Folie und nennt keinen Grund."
+      },
+      {
+       "question": "Woran erkennst du, dass „zu teuer“ nicht die Meinung des Dozenten ist?",
+       "options": [
+        "An „Man könnte meinen …“ und dem folgenden „aber“.",
+        "An der Prozentzahl.",
+        "Daran, dass er das Wort „teuer“ leise spricht."
+       ],
+       "answer": 0,
+       "explanation": "„Man könnte meinen“ leitet eine naheliegende, aber falsche Vermutung ein. Danach folgt die Korrektur: „Das Semesterticket haben aber ohnehin alle.“"
+      }
+     ]
+    },
+    {
+     "id": "h3-3",
+     "type": "teil",
+     "kind": "hv3",
+     "title": "Ein erster kurzer Vortrag",
+     "minutes": 8,
+     "intro": "Ein Ausschnitt von etwa 180 Wörtern, eine Folie, drei Lücken. Lies zuerst die Folie und überlege bei jeder Lücke, was fehlt: eine Zahl, ein Begriff, ein Grund? Höre dann zu und schreibe Stichwörter. Die Hinweise helfen dir, wenn du eine Lücke nicht füllen konntest.",
+     "hints": [
+      "Lücke 1: Der Professor nennt zuerst, woran „viele denken“ (Flugzeuge, Baustellen). Die gesuchte Quelle kommt nach „jedoch“.",
+      "Lücke 2: Hier fehlt eine Zahl mit Einheit. Die Einheit für Lautstärke heißt „Dezibel“.",
+      "Lücke 3: Die Antwort steht in dem Satz „… reagiert der Körper …, indem er … ausschüttet“."
+     ],
+     "data": {
+      "title": "Verkehrslärm und Gesundheit",
+      "intro": "Du hörst den Anfang eines Vortrags aus der Reihe „Stadt und Gesundheit“. Ergänze beim Hören die drei fehlenden Angaben auf der Folie.",
+      "speakers": {
+       "A": {
+        "name": "Moderatorin",
+        "voice": "f"
+       },
+       "B": {
+        "name": "Albrecht Sommerfeld",
+        "voice": "m"
+       }
+      },
+      "transcript": [
+       {
+        "speaker": "A",
+        "text": "In unserer Reihe „Stadt und Gesundheit“ spricht heute Professor Albrecht Sommerfeld über Verkehrslärm. Bitte sehr, Herr Sommerfeld."
+       },
+       {
+        "speaker": "B",
+        "text": "Vielen Dank. Ich beginne mit einer einfachen Frage: Woher kommt der Lärm, dem wir in der Stadt ausgesetzt sind? Viele denken zuerst an Flugzeuge oder an Baustellen. Die mit Abstand wichtigste Quelle ist jedoch der Straßenverkehr. Rund drei Viertel der Stadtbewohner, die sich durch Lärm gestört fühlen, nennen ihn an erster Stelle. Entscheidend ist nun, dass Lärm nicht nur lästig ist, sondern krank machen kann. Wer nachts dauerhaft einem Pegel von 55 Dezibel oder mehr ausgesetzt ist, das entspricht etwa einer befahrenen Straße vor dem Schlafzimmerfenster, hat ein deutlich erhöhtes Risiko für Herz-Kreislauf-Erkrankungen. Wie ist das zu erklären? Man könnte meinen, wer schläft, bekomme vom Lärm nichts mit. Das Gegenteil ist der Fall. Das Ohr schläft nie. Auch wenn wir nicht aufwachen, reagiert der Körper auf jedes vorbeifahrende Auto, indem er Stresshormone ausschüttet. Der Blutdruck steigt, das Herz schlägt schneller. Halten wir also fest: Gewöhnen kann sich nur der Kopf an den Lärm, der Körper gewöhnt sich nicht."
+       }
+      ],
+      "slides": [
+       {
+        "heading": "Verkehrslärm und Gesundheit",
+        "lines": [
+         {
+          "label": "Wichtigste Lärmquelle in der Stadt:",
+          "solution": "Straßenverkehr",
+          "accept": [
+           "straße",
+           "strasse",
+           "auto"
+          ]
+         },
+         "Lärm ist nicht nur lästig, sondern macht krank.",
+         {
+          "label": "Erhöhtes Risiko für Herz und Kreislauf bei nächtlichem Dauerpegel ab:",
+          "solution": "55 Dezibel",
+          "accept": [
+           "55",
+           "fünfundfünfzig"
+          ]
+         },
+         {
+          "label": "Reaktion des Körpers im Schlaf: Ausschüttung von",
+          "solution": "Stresshormonen",
+          "accept": [
+           "stress hormon",
+           "streß hormon"
+          ]
+         },
+         "Folge: Blutdruck und Herzschlag steigen."
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "h3-4",
+     "type": "aufgaben",
+     "title": "2 Punkte, 1 Punkt oder keiner?",
+     "minutes": 6,
+     "intro": "Stell dir vor, im Vortrag heißt es: „Dass die Zahl der Bewerbungen in unserer Stadt zurückgeht, hat zwei Gründe: Die Mieten sind stark gestiegen, und zugleich gibt es weniger Plätze in den Wohnheimen.“ Auf der Folie steht: „Gründe für den Rückgang der Bewerbungen: …“.",
+     "lead": "Wie würdest du die Notiz bewerten?",
+     "items": [
+      {
+       "question": "Notiz: „Mieten ↑, weniger Wohnheimplätze“",
+       "options": [
+        "2 Punkte",
+        "1 Punkt",
+        "0 Punkte"
+       ],
+       "answer": 0,
+       "explanation": "Beide Gründe sind genannt, knapp und eindeutig. Der Pfeil für „gestiegen“ ist in einer Notiz völlig in Ordnung."
+      },
+      {
+       "question": "Notiz: „höhere Mieten“",
+       "options": [
+        "2 Punkte",
+        "1 Punkt",
+        "0 Punkte"
+       ],
+       "answer": 1,
+       "explanation": "Die Notiz ist richtig, aber unvollständig: Die Folie fragt nach „Gründen“ im Plural, und der Vortrag kündigt „zwei Gründe“ an. Für eine teilweise richtige Notiz gibt es 1 Punkt."
+      },
+      {
+       "question": "Notiz: „weniger Bewerbungen“",
+       "options": [
+        "2 Punkte",
+        "1 Punkt",
+        "0 Punkte"
+       ],
+       "answer": 2,
+       "explanation": "Das wiederholt nur, was schon auf der Folie steht (den Rückgang), und nennt keinen Grund."
+      },
+      {
+       "question": "Notiz: „gestiegene Miten und zu wenig Wohnheimpletze“",
+       "options": [
+        "2 Punkte",
+        "1 Punkt",
+        "0 Punkte"
+       ],
+       "answer": 0,
+       "explanation": "Der Inhalt ist vollständig, und beide Wörter sind trotz der Rechtschreibfehler eindeutig zu erkennen. Bewertet wird in diesem Teil das Verstehen. Verlassen solltest du dich darauf aber nicht: Schreibe so richtig, wie du kannst."
+      },
+      {
+       "question": "Notiz: „Wohnungen billiger, mehr Wohnheime“",
+       "options": [
+        "2 Punkte",
+        "1 Punkt",
+        "0 Punkte"
+       ],
+       "answer": 2,
+       "explanation": "Beide Angaben sagen das Gegenteil des Vortrags. Eine Notiz mit den richtigen Themen, aber dem falschen Inhalt bringt nichts."
+      },
+      {
+       "question": "Der Vortrag kündigt „zwei Gründe“ an. Was bedeutet das für deine Notiz?",
+       "options": [
+        "Ich notiere den ersten Grund möglichst ausführlich.",
+        "Ich notiere zu jedem Grund ein oder zwei Stichwörter.",
+        "Ich warte, bis beide genannt sind, und schreibe dann einen Satz."
+       ],
+       "answer": 1,
+       "explanation": "Ankündigungen wie „zwei Gründe“, „drei Faktoren“ sagen dir, wie viele Stichwörter in die Lücke gehören. Schreibe jedes sofort und kurz, sonst ist der zweite Grund vorbei, bevor du fertig bist."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "st2",
+   "title": "Bausteine",
+   "goal": "Ich kann aus der Folie vorhersagen, was fehlt, die Gliederungssignale eines Vortrags erkennen und knappe Notizen schreiben.",
+   "help": "viel",
+   "steps": [
+    {
+     "id": "h3-5",
+     "type": "info",
+     "title": "Erst die Folien lesen: Was fehlt hier?",
+     "minutes": 8,
+     "text": "Vor dem Vortrag hast du etwas Zeit, die Folien anzusehen. Nutze sie nicht, um alles genau zu lesen, sondern für zwei Dinge.\n\nErstens: Verschaffe dir einen Überblick. Lies die Überschriften der Folien. Sie verraten dir die Gliederung des Vortrags, meist in dieser Art: Einstieg, Begriff, Ursachen, Folgen, Lösungen. Wenn du die Gliederung kennst, weißt du beim Hören immer, auf welcher Folie du bist.\n\nZweitens: Sage für jede Lücke voraus, welche Art von Information fehlt. Fast immer ist es eine von vier Arten: eine Zahl (Jahr, Menge, Prozent, Wert mit Einheit), ein Fachbegriff, eine Ursache oder Folge, ein Beispiel. Das Wort vor der Lücke und die Zeilen daneben zeigen es dir. Schreibe dir, wenn du magst, ein kleines Zeichen an den Rand: # für eine Zahl, B für einen Begriff, U für eine Ursache, Bsp für ein Beispiel.\n\nWer weiß, dass eine Zahl kommt, hört Zahlen. Wer nicht weiß, worauf er wartet, hört nur einen Strom von Wörtern.",
+     "rules": [
+      {
+       "rule": "Wörter wie „seit“, „ab“, „bis zu“, „rund“, „Anteil“, „pro“ kündigen eine Zahl an.",
+       "example": "„Keine neue Wirkstoffklasse seit: …“ → eine Zeitangabe."
+      },
+      {
+       "rule": "„Bezeichnung“, „Begriff“, „Prinzip der …“, „sogenannte …“, ein Gleichheitszeichen kündigen einen Fachbegriff an.",
+       "example": "„In Produkten verstecktes Wasser = …“ → ein Fachwort."
+      },
+      {
+       "rule": "„Grund“, „Ursache“, „wegen“, „führt zu“, „Folge“ kündigen eine Ursache oder Folge an.",
+       "example": "„Grund für geringe Forschung: …“ → eine Erklärung in zwei, drei Wörtern."
+      },
+      {
+       "rule": "„z. B.“, „etwa“, „Beispiel“ oder eine Aufzählung, in der ein Glied fehlt, kündigen ein Beispiel an.",
+       "example": "„Ursachen: 1. … – 2. fehlende Verdunstung – 3. dichte Bebauung“ → ein Glied derselben Art wie die anderen."
+      },
+      {
+       "rule": "Die Zeilen ohne Lücke sind deine Wegmarken.",
+       "example": "Wenn du hörst, was in der Zeile vor der Lücke steht, kommt die Lücke als Nächstes."
+      }
+     ],
+     "items": [
+      {
+       "question": "Folie „Die Stadtbibliothek in Zahlen“ – Zeile: „Ausleihen pro Jahr: …“. Was fehlt?",
+       "options": [
+        "eine Zahl",
+        "ein Fachbegriff",
+        "eine Ursache"
+       ],
+       "answer": 0,
+       "explanation": "„Pro Jahr“ und die Überschrift „in Zahlen“ zeigen: Hier fehlt eine Menge. Achte beim Hören auf große Zahlen wie „zweihundertvierzigtausend“."
+      },
+      {
+       "question": "Zeile: „Wärmere Innenstadt als Umland = städtische …“. Was fehlt?",
+       "options": [
+        "ein Beispiel",
+        "ein Fachbegriff",
+        "eine Zahl"
+       ],
+       "answer": 1,
+       "explanation": "Das Gleichheitszeichen und das Adjektiv „städtische“ verlangen ein Substantiv, das die Erscheinung benennt. Im Vortrag heißt es dann etwa: „Dieses Phänomen nennt man …“."
+      },
+      {
+       "question": "Zeile: „Rückgang der Anmeldungen wegen: …“. Was fehlt?",
+       "options": [
+        "eine Jahreszahl",
+        "eine Ursache",
+        "ein Fachbegriff"
+       ],
+       "answer": 1,
+       "explanation": "„Wegen“ fragt nach dem Grund. Im Vortrag erkennst du ihn an „weil“, „liegt daran, dass“, „der Grund ist“, „zurückzuführen auf“."
+      },
+      {
+       "question": "Zeilen: „Maßnahmen: 1. Bäume erhalten – 2. … – 3. Frischluftschneisen freihalten“. Was fehlt?",
+       "options": [
+        "eine weitere Maßnahme, kurz benannt",
+        "die Zahl der Bäume",
+        "der Grund für die Hitze"
+       ],
+       "answer": 0,
+       "explanation": "Eine Aufzählung mit einem fehlenden Glied: Gesucht ist etwas von derselben Art wie die Nachbarn. Im Vortrag hilft dir das Signal „zweitens“."
+      },
+      {
+       "question": "Du hast noch zehn Sekunden und drei Folien nicht angesehen. Was liest du?",
+       "options": [
+        "Die erste dieser Folien ganz genau.",
+        "Nur die Überschriften der drei Folien.",
+        "Nichts mehr, ich ruhe mich aus."
+       ],
+       "answer": 1,
+       "explanation": "Die Überschriften geben dir die Gliederung. Die einzelnen Zeilen kannst du lesen, wenn der Vortrag bei der Folie ankommt, meist während des Überleitungssatzes."
+      }
+     ]
+    },
+    {
+     "id": "h3-6",
+     "type": "redemittel",
+     "title": "Wegweiser im Vortrag",
+     "minutes": 8,
+     "intro": "Gute Vortragende sagen, was sie gerade tun. Diese Wendungen sollst du nicht selbst verwenden, sondern beim Hören wiedererkennen: Sie zeigen dir, wann die Folie wechselt, wann eine Lücke kommt und wann du kurz durchatmen kannst.",
+     "groups": [
+      {
+       "title": "Gliederung ankündigen: Überblick über alle Folien",
+       "phrases": [
+        "Mein Vortrag gliedert sich in drei Teile.",
+        "Ich gehe in vier Schritten vor.",
+        "Zunächst …, dann …, und zum Schluss …",
+        "Im Mittelpunkt steht die Frage, …"
+       ]
+      },
+      {
+       "title": "Neuer Abschnitt: nächste Folie",
+       "phrases": [
+        "Ich komme nun zu …",
+        "Damit bin ich beim zweiten Punkt.",
+        "Wenden wir uns … zu.",
+        "Beginnen wir mit …",
+        "Lassen Sie mich nun zu … kommen."
+       ]
+      },
+      {
+       "title": "Wichtiges hervorheben: Hier liegt oft eine Lücke",
+       "phrases": [
+        "Entscheidend ist …",
+        "Bemerkenswert ist, dass …",
+        "Der wichtigste Grund ist …",
+        "Man nennt das …",
+        "Fachleute sprechen von …",
+        "An erster Stelle steht …"
+       ]
+      },
+      {
+       "title": "Beispiel und Zahl",
+       "phrases": [
+        "Lassen Sie mich das an einem Beispiel verdeutlichen.",
+        "Nehmen wir …",
+        "Eine Auswertung hat gezeigt, dass …",
+        "Um eine Größenordnung zu nennen: …"
+       ]
+      },
+      {
+       "title": "Falsche Fährte: Noch nicht schreiben",
+       "phrases": [
+        "Man könnte meinen, …",
+        "Verbreitet ist die Vorstellung, …",
+        "Naheliegend wäre …",
+        "Viele denken zuerst an …"
+       ]
+      },
+      {
+       "title": "Zusammenfassung: Kontrollieren, nicht neu schreiben",
+       "phrases": [
+        "Halten wir fest: …",
+        "Lassen Sie mich zusammenfassen.",
+        "Unter dem Strich …",
+        "Kurz gesagt: …"
+       ]
+      }
+     ],
+     "items": [
+      {
+       "question": "Du hörst: „Damit komme ich zum zweiten Punkt, den Folgen.“ Was tust du?",
+       "options": [
+        "Ich bleibe auf der Folie „Ursachen“ und ergänze die letzte Lücke.",
+        "Ich gehe mit den Augen zur Folie „Folgen“ und lese ihre erste Zeile.",
+        "Ich schreibe „zweiter Punkt“ in die nächste Lücke."
+       ],
+       "answer": 1,
+       "explanation": "„Damit komme ich zu …“ ist ein Folienwechsel. Was auf der alten Folie noch leer ist, wird jetzt nicht mehr gesagt. Der Überleitungssatz gibt dir zwei Sekunden, um die neue Folie zu lesen."
+      },
+      {
+       "question": "Du hörst: „Naheliegend wäre es, einfach mehr Parkplätze zu bauen.“ Auf der Folie steht: „Lösung: …“. Was tust du?",
+       "options": [
+        "Ich schreibe „mehr Parkplätze“.",
+        "Ich warte, denn nach „naheliegend wäre“ folgt meist ein Einwand und erst dann die Lösung.",
+        "Ich lasse die Lücke frei und gehe zur nächsten Folie."
+       ],
+       "answer": 1,
+       "explanation": "Der Konjunktiv „wäre“ zeigt: Diese Lösung verwirft die Sprecherin gleich wieder. Die eigentliche Lösung kommt nach „aber“, „stattdessen“ oder „wirksamer ist“."
+      },
+      {
+       "question": "Du hörst: „Fachleute sprechen vom Prinzip der Schwammstadt.“ Welche Art von Lücke wird hier wahrscheinlich gefüllt?",
+       "options": [
+        "eine Zahl",
+        "ein Fachbegriff",
+        "eine Ursache"
+       ],
+       "answer": 1,
+       "explanation": "„Fachleute sprechen von …“, „man nennt das …“, „bezeichnet man als …“ führen einen Begriff ein. Wenn auf der Folie eine Bezeichnung fehlt, ist das dein Moment."
+      },
+      {
+       "question": "Du hörst: „Halten wir fest: Wasser sparen beginnt beim Einkauf.“ Wozu nutzt du diesen Satz?",
+       "options": [
+        "Um eine offene Lücke dieses Abschnitts zu prüfen oder doch noch zu füllen.",
+        "Um die erste Lücke der nächsten Folie zu füllen.",
+        "Zu nichts, Zusammenfassungen sind überflüssig."
+       ],
+       "answer": 0,
+       "explanation": "Eine Zusammenfassung wiederholt das Wichtigste des Abschnitts in anderen Worten. Manchmal ist sie deine zweite Chance für eine verpasste Lücke."
+      }
+     ]
+    },
+    {
+     "id": "h3-7",
+     "type": "zuordnen",
+     "title": "Signal und Bedeutung",
+     "minutes": 4,
+     "lead": "Was zeigt dir das Signal? Ordne zu.",
+     "pairs": [
+      [
+       "„Ich komme nun zu den Ursachen.“",
+       "Die nächste Folie beginnt."
+      ],
+      [
+       "„Man bezeichnet das als …“",
+       "Jetzt fällt ein Fachbegriff."
+      ],
+      [
+       "„Das hat zwei Gründe.“",
+       "Ich brauche gleich zwei Stichwörter."
+      ],
+      [
+       "„Man könnte meinen, …“",
+       "Vorsicht, das wird gleich korrigiert."
+      ],
+      [
+       "„Um eine Größenordnung zu nennen: …“",
+       "Jetzt kommt eine Zahl."
+      ],
+      [
+       "„Halten wir fest: …“",
+       "Der Abschnitt wird zusammengefasst."
+      ],
+      [
+       "„Nehmen wir die Tierhaltung.“",
+       "Jetzt folgt ein Beispiel."
+      ]
+     ]
+    },
+    {
+     "id": "h3-8",
+     "type": "info",
+     "title": "Notieren wie ein Profi",
+     "minutes": 8,
+     "text": "Eine gute Notiz ist kurz, eindeutig und vollständig. Kurz, weil der Vortrag weiterläuft. Eindeutig, weil eine andere Person sie verstehen muss. Vollständig, weil nur die ganze Information 2 Punkte bringt.\n\nSchreibe Stichwörter, vor allem Substantive. Artikel, Hilfsverben und Füllwörter lässt du weg. Aus „Der Boden ist in der Stadt versiegelt, und deshalb kann das Wasser nicht verdunsten“ wird „Boden versiegelt → keine Verdunstung“.\n\nVerwende Zeichen und Abkürzungen, die jeder versteht: Pfeile für „steigt“, „sinkt“ und „führt zu“, das Prozentzeichen, „Mio.“ und „Mrd.“, „J.“ für Jahre. Eigene Geheimzeichen sind riskant, denn am Ende muss die Notiz lesbar sein.\n\nZahlen schreibst du immer als Ziffern und immer mit Einheit oder Bezug. „55“ allein kann vieles heißen, „55 Dezibel“ ist eine Information. Bei Zahlen aus dem Deutschen lauert außerdem der Zahlendreher: „vierundfünfzig“ ist 54, nicht 45. Schreibe erst die Einerstelle rechts, dann die Zehnerstelle links davor, oder warte, bis die Zahl zu Ende gesprochen ist.\n\nBei Fachbegriffen schreibst du, was du hörst. Viele Fachwörter sind aus bekannten Teilen zusammengesetzt. Wenn du die Teile erkennst, kannst du das Wort schreiben, auch wenn du es noch nie gesehen hast.",
+     "rules": [
+      {
+       "rule": "Stichwörter statt Sätze: höchstens vier, fünf Wörter.",
+       "example": "„alte Bäume erhalten“ statt „Am wichtigsten ist es, dass die alten Bäume erhalten bleiben.“"
+      },
+      {
+       "rule": "Zeichen: ↑ steigt, ↓ sinkt, → führt zu, = ist, ≠ ist nicht, > mehr als, < weniger als, ca. ungefähr.",
+       "example": "„Verbrauch ↓“, „> 1 Mio.“, „Lärm → Stresshormone“"
+      },
+      {
+       "rule": "Zahl immer mit Einheit oder Bezug.",
+       "example": "„20 Grad“, „4000 Liter“, „1/3 der Verordnungen“, „seit Ende der 80er“"
+      },
+      {
+       "rule": "Brüche und Anteile kurz schreiben.",
+       "example": "ein Viertel → 1/4 oder 25 %, jede dritte → 1/3, gut die Hälfte → > 50 %"
+      },
+      {
+       "rule": "Fachbegriff nach Gehör, in seinen Bestandteilen.",
+       "example": "Gen + Transfer → Gentransfer; Wärme + Insel → Wärmeinsel; Bakterio + phagen → Bakteriophagen"
+      },
+      {
+       "rule": "Nichts wiederholen, was auf der Folie steht.",
+       "example": "Folie: „Tropennacht = Nacht mit Temperatur nicht unter …“ → Notiz: „20 Grad“"
+      }
+     ],
+     "items": [
+      {
+       "question": "Du hörst: „Die Zahl der Verordnungen ging in diesen Praxen um ein Viertel zurück.“ Folie: „Verordnungen in Praxen mit Schnelltest: …“. Welche Notiz ist die beste?",
+       "options": [
+        "ein Viertel",
+        "↓ um 1/4",
+        "Die Verordnungen gingen zurück."
+       ],
+       "answer": 1,
+       "explanation": "Pfeil und Bruch sagen in drei Zeichen alles: Richtung und Ausmaß. „Ein Viertel“ allein lässt offen, ob es mehr oder weniger wurden. Der Satz in c) nennt die Menge nicht."
+      },
+      {
+       "question": "Du hörst „achtundsechzig Prozent“. Was schreibst du?",
+       "options": [
+        "86 %",
+        "68 %",
+        "achtundsechzig Prozent"
+       ],
+       "answer": 1,
+       "explanation": "Im Deutschen kommt die Einerstelle zuerst: acht-und-sechzig = 68. Ausschreiben dauert zu lange."
+      },
+      {
+       "question": "Du hörst: „Weil die Böden versiegelt sind, fließt der Regen in die Kanalisation, statt zu verdunsten.“ Folie: „2. Ursache: …“. Welche Notiz ist die beste?",
+       "options": [
+        "Regen",
+        "versiegelte Böden → keine Verdunstung",
+        "Weil die Böden versiegelt sind, fließt der Regen in die Kanalisation."
+       ],
+       "answer": 1,
+       "explanation": "Die Ursache in drei Wörtern und einem Pfeil. „Regen“ ist zu wenig und benennt keine Ursache, der ganze Satz kostet zu viel Zeit."
+      },
+      {
+       "text": "Du hörst „fünfzehntausendvierhundert Liter“. Du notierst: {15 400} Liter.",
+       "choices": [
+        "15 400",
+        "1 540",
+        "50 400"
+       ],
+       "explanation": "Fünfzehn-tausend = 15 000, dazu vierhundert. Achte auf „fünfzehn“ (15) und „fünfzig“ (50): Die Endungen „-zehn“ und „-zig“ klingen ähnlich."
+      },
+      {
+       "question": "Welche Abkürzung ist in einer Prüfungsnotiz riskant?",
+       "options": [
+        "„Mio.“ für Millionen",
+        "„%“ für Prozent",
+        "„Vd.“ für Verdunstung"
+       ],
+       "answer": 2,
+       "explanation": "„Mio.“ und „%“ versteht jeder. „Vd.“ ist eine private Abkürzung: Wer korrigiert, kann nicht wissen, was gemeint ist. Schreibe das entscheidende Wort aus."
+      }
+     ]
+    },
+    {
+     "id": "h3-9",
+     "type": "aufgaben",
+     "title": "Fachbegriffe richtig schreiben",
+     "minutes": 7,
+     "intro": "Fachwörter in Vorträgen stammen oft aus dem Griechischen oder Lateinischen. Ihre Schreibung folgt wenigen Mustern: ph für den Laut f, th für t, y für ü, -tion und -sion am Wortende, -ie und -ieren, c oder k, z oder t vor i.",
+     "lead": "Welche Schreibung ist richtig?",
+     "items": [
+      {
+       "text": "Die Forscherin stellt eine {Hypothese} auf und überprüft sie im Experiment.",
+       "choices": [
+        "Hypothese",
+        "Hipothese",
+        "Hypotese"
+       ],
+       "explanation": "Griechisch: y für den Laut ü und th für t. Ebenso: These, Synthese, Theorie."
+      },
+      {
+       "text": "Das Antibiotikum erzeugt die Resistenz nicht, es wirkt durch {Selektion}.",
+       "choices": [
+        "Selecktion",
+        "Selektion",
+        "Selektzion"
+       ],
+       "explanation": "Die Endung lautet -tion, gesprochen „-zion“: Selektion, Mutation, Infektion, Reduktion."
+      },
+      {
+       "text": "Viren, die Bakterien befallen, heißen {Bakteriophagen}.",
+       "choices": [
+        "Bakteriofagen",
+        "Bakteriophagen",
+        "Backtheriophagen"
+       ],
+       "explanation": "Der Laut f wird in griechischen Fachwörtern meist ph geschrieben: Phase, Atmosphäre, Phänomen. „Bakterien“ schreibt man mit k und einfachem t."
+      },
+      {
+       "text": "Die Messwerte zeigen eine deutliche {Korrelation} zwischen Lärm und Blutdruck.",
+       "choices": [
+        "Korelation",
+        "Korrelazion",
+        "Korrelation"
+       ],
+       "explanation": "Kor-relation: Die Vorsilbe „kon-“ wird vor r zu „kor-“, daher das doppelte r. Ebenso: korrigieren, Korrespondenz."
+      },
+      {
+       "text": "Auf versiegelten Flächen fehlt die kühlende {Verdunstung}.",
+       "choices": [
+        "Verdunstung",
+        "Ferdunstung",
+        "Verdunnstung"
+       ],
+       "explanation": "Die Vorsilbe „ver-“ schreibt man immer mit v. „Dunst“ hat ein kurzes u, aber nur ein n, weil zwei Konsonanten folgen."
+      },
+      {
+       "text": "Zur Auswertung braucht man eine {Statistik} der letzten zehn Jahre.",
+       "choices": [
+        "Stathistik",
+        "Statistick",
+        "Statistik"
+       ],
+       "explanation": "Fremdwörter auf -ik schreibt man mit einfachem k: Statistik, Physik, Technik, Klinik."
+      },
+      {
+       "text": "Die Abwärme der {Klimaanlagen} heizt die Straße zusätzlich auf.",
+       "choices": [
+        "Klimaanlagen",
+        "Klimanlagen",
+        "Klima Anlagen"
+       ],
+       "explanation": "Deutsche Zusammensetzungen schreibt man in einem Wort, und kein Buchstabe fällt weg: Klima + Anlagen = Klimaanlagen."
+      },
+      {
+       "question": "Du hörst ein Fachwort, das du nicht kennst, etwa „Evapotranspiration“. Was tust du?",
+       "options": [
+        "Ich lasse die Lücke leer, weil ich das Wort nicht sicher schreiben kann.",
+        "Ich schreibe es so, wie ich es höre, möglichst in erkennbaren Teilen.",
+        "Ich schreibe ein anderes Wort, das ich sicher kenne."
+       ],
+       "answer": 1,
+       "explanation": "Eine erkennbare Schreibung nach Gehör kann Punkte bringen, eine leere Lücke nie. Oft erklärt die Sprecherin den Begriff gleich danach, dann kannst du zusätzlich die Erklärung notieren."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "st3",
+   "title": "Mit Gerüst",
+   "goal": "Ich kann bei einem kürzeren Vortrag mit drei Folien fünf Lücken füllen und dabei weiter zuhören.",
+   "help": "mittel",
+   "steps": [
+    {
+     "id": "h3-10",
+     "type": "info",
+     "title": "Schreiben und trotzdem weiterhören",
+     "minutes": 6,
+     "text": "Das eigentliche Kunststück in Teil 3 ist, dass der Vortrag nicht wartet, während du schreibst. Wer zwei Sekunden zu lange schreibt, hört den nächsten Satz nicht, und gerade dort kann die nächste Lücke liegen.\n\nDagegen helfen drei Gewohnheiten. Die erste: Schreibe sofort und roh. Ein Stichwort, eine Zahl, ein Pfeil. Ordentlich machen kannst du die Notiz später. Die zweite: Schreibe, ohne den Blick lange auf dem Stift zu lassen. Sobald das Stichwort steht, gehen deine Augen zur nächsten Zeile der Folie. Die dritte: Nutze die ruhigen Stellen. Jeder Vortrag hat Sätze, in denen nichts Neues kommt: Überleitungen, Beispiele zu etwas, das du schon notiert hast, rhetorische Fragen, Zusammenfassungen. In diesen Sekunden ergänzt du, was noch fehlt, und liest die nächste Lücke.\n\nNach dem Vortrag hast du in der Prüfung noch etwas Zeit, deine Notizen zu übertragen. Dann vervollständigst du Abkürzungen, schreibst unleserliche Wörter neu und prüfst, ob jede Zahl eine Einheit hat.",
+     "rules": [
+      {
+       "rule": "Während des Vortrags roh notieren, danach ausbessern.",
+       "example": "Beim Hören: „15000 l“. Danach: „15 000 Liter“."
+      },
+      {
+       "rule": "Immer eine Lücke voraus lesen.",
+       "example": "Sobald Lücke 3 gefüllt ist, liest du die Zeile mit Lücke 4. So erkennst du ihr Stichwort, wenn es fällt."
+      },
+      {
+       "rule": "Eine verpasste Lücke loslassen.",
+       "example": "Wenn der Vortrag schon bei der nächsten Zeile der Folie ist, kommt die verpasste Angabe nicht mehr. Höchstens die Zusammenfassung gibt dir eine zweite Chance."
+      },
+      {
+       "rule": "Lieber eine unsichere Notiz als eine leere Lücke.",
+       "example": "Du hast „Gen…transfer“ gehört, aber nicht das Wort davor: Schreibe „Gentransfer“. Das kann einen Punkt bringen."
+      }
+     ],
+     "items": [
+      {
+       "question": "Du schreibst gerade die Notiz zu Lücke 2. Die Sprecherin sagt: „Lassen Sie mich das an einem Beispiel verdeutlichen.“ Was bedeutet das für dich?",
+       "options": [
+        "Ich muss sofort aufhören zu schreiben.",
+        "Ich habe vermutlich einen Moment Zeit, die Notiz zu beenden und die nächste Lücke zu lesen.",
+        "Die Folie wechselt."
+       ],
+       "answer": 1,
+       "explanation": "Ein Beispiel erläutert etwas, das schon gesagt wurde. Solange in der nächsten Lücke kein Beispiel und keine Zahl gesucht wird, ist das eine ruhige Stelle. Deshalb ist es so wichtig, die nächste Lücke vorher zu lesen."
+      },
+      {
+       "question": "Du hast Lücke 4 verpasst und hörst schon den Inhalt der Zeile danach. Was tust du?",
+       "options": [
+        "Ich überlege, was in Lücke 4 gepasst hätte, bis es mir einfällt.",
+        "Ich setze ein Fragezeichen an den Rand und höre bei Lücke 5 weiter.",
+        "Ich höre auf, weil der Teil nun nicht mehr zu bestehen ist."
+       ],
+       "answer": 1,
+       "explanation": "Eine verpasste Lücke kostet 2 Punkte. Wer darüber nachdenkt, verliert die nächsten auch. Am Ende kannst du Lücke 4 aus dem Zusammenhang erraten."
+      },
+      {
+       "question": "Wann ist der beste Moment, eine Abkürzung auszuschreiben?",
+       "options": [
+        "Sofort, damit ich es nicht vergesse.",
+        "Während der nächsten Überleitung oder nach dem Vortrag.",
+        "Gar nicht, Abkürzungen sind immer erlaubt."
+       ],
+       "answer": 1,
+       "explanation": "Während neue Informationen kommen, schreibst du nur das Nötigste. Ausbessern kannst du in ruhigen Sekunden und in der Übertragungszeit am Ende."
+      }
+     ]
+    },
+    {
+     "id": "h3-11",
+     "type": "teil",
+     "kind": "hv3",
+     "title": "Vortrag mit Hilfen: Verstecktes Wasser",
+     "minutes": 14,
+     "intro": "Ein Vortrag von gut 300 Wörtern, drei Folien, fünf Lücken. Lies zuerst eine Minute lang die Folien: erst die Überschriften, dann die Zeilen mit Lücken. Was fehlt jeweils, eine Zahl, ein Begriff, eine Ursache? Höre den Vortrag einmal. Öffne die Hinweise erst danach.",
+     "hints": [
+      "Lücke 1: Gesucht ist ein Fachbegriff. Achte auf „… bezeichnet man als …“.",
+      "Lücke 2: Zwei Zahlen stehen sich gegenüber: „nicht 125, sondern …“. Die erste steht schon auf der Folie.",
+      "Lücke 3: Es fallen zwei Beispiele mit Zahlen, das T-Shirt und das Rindfleisch. Die Zahl zum T-Shirt steht schon auf der Folie.",
+      "Lücke 4: Die Antwort folgt nach „wobei der größte Teil davon nicht auf … entfällt, sondern auf …“.",
+      "Lücke 5: Signal „Entscheidend ist vielmehr, …“. Eine Notiz von ein bis drei Wörtern genügt."
+     ],
+     "data": {
+      "title": "Verstecktes Wasser",
+      "intro": "Du hörst einen Vortrag aus der Ringvorlesung „Ressourcen der Zukunft“. Ergänze beim Hören die fünf fehlenden Angaben auf den Folien. Schreibe Stichwörter.",
+      "speakers": {
+       "A": {
+        "name": "Moderator",
+        "voice": "m"
+       },
+       "B": {
+        "name": "Karolin Brandes",
+        "voice": "f"
+       }
+      },
+      "transcript": [
+       {
+        "speaker": "A",
+        "text": "Herzlich willkommen zur Ringvorlesung „Ressourcen der Zukunft“. Heute spricht Doktor Karolin Brandes vom Institut für Umweltökonomie über das Wasser, das wir verbrauchen, ohne es zu sehen. Frau Brandes, Sie haben das Wort."
+       },
+       {
+        "speaker": "B",
+        "text": "Vielen Dank. Wenn ich Sie frage, wie viel Wasser Sie am Tag verbrauchen, denken Sie vermutlich ans Duschen, ans Kochen und an die Waschmaschine. Dieser direkte Verbrauch liegt in Deutschland bei etwa 125 Litern pro Person und Tag, und er ist in den letzten dreißig Jahren sogar gesunken. Das ist die gute Nachricht."
+       },
+       {
+        "speaker": "B",
+        "text": "Ich komme nun aber zu dem Teil, der in keiner Wasserrechnung auftaucht. Fast alles, was wir kaufen, wurde mit Wasser hergestellt: Baumwolle muss bewässert werden, Rinder brauchen Futter, Fabriken brauchen Kühlwasser. Dieses in den Produkten versteckte Wasser bezeichnet man als virtuelles Wasser. Rechnet man es hinzu, so verbraucht jeder von uns nicht 125, sondern rund 4000 Liter am Tag."
+       },
+       {
+        "speaker": "B",
+        "text": "Lassen Sie mich das an zwei Beispielen verdeutlichen. In einem einzigen T-Shirt aus Baumwolle stecken etwa 2700 Liter Wasser. Für ein Kilogramm Rindfleisch werden sogar mehr als 15000 Liter benötigt, wobei der größte Teil davon nicht auf das Trinkwasser der Tiere entfällt, sondern auf den Anbau des Futters."
+       },
+       {
+        "speaker": "B",
+        "text": "Nun könnte man einwenden: Wasser geht doch nicht verloren, es regnet ja wieder herab. Das stimmt, und deshalb ist die Menge allein wenig aussagekräftig. Entscheidend ist vielmehr, wo das Wasser entnommen wird. Ein Liter aus einer regenreichen Gegend ist etwas anderes als ein Liter aus einem Trockengebiet. Und hier liegt das eigentliche Problem: Mehr als die Hälfte unseres virtuellen Wassers stammt aus dem Ausland, zum großen Teil aus Regionen, in denen Wasser ohnehin knapp ist. Wir verlagern unseren Verbrauch also dorthin, wo er am meisten schadet."
+       },
+       {
+        "speaker": "B",
+        "text": "Was folgt daraus? Ich halte wenig davon, jedem Einzelnen ein schlechtes Gewissen zu machen. Wirksamer wäre eine Kennzeichnung auf den Produkten, die nicht nur die Wassermenge angibt, sondern auch die Herkunft des Wassers. Halten wir fest: Wasser sparen beginnt nicht am Wasserhahn, sondern beim Einkauf. Vielen Dank."
+       }
+      ],
+      "slides": [
+       {
+        "heading": "Sichtbarer und versteckter Verbrauch",
+        "lines": [
+         "Direkter Verbrauch: ca. 125 Liter pro Person und Tag (sinkt seit 30 Jahren)",
+         {
+          "label": "Fachbegriff für das in Produkten versteckte Wasser:",
+          "solution": "virtuelles Wasser",
+          "accept": [
+           "virtuell",
+           "wirtuell",
+           "virtuel"
+          ]
+         },
+         {
+          "label": "Gesamtverbrauch pro Person und Tag:",
+          "solution": "rund 4000 Liter",
+          "accept": [
+           "4000",
+           "4 000",
+           "viertausend",
+           "4 tausend",
+           "4 tsd"
+          ]
+         }
+        ]
+       },
+       {
+        "heading": "Zwei Beispiele",
+        "lines": [
+         "1 T-Shirt aus Baumwolle: ca. 2700 Liter",
+         {
+          "label": "1 kg Rindfleisch: mehr als",
+          "solution": "15 000 Liter",
+          "accept": [
+           "15000",
+           "15 000",
+           "fünfzehntausend",
+           "15 tausend",
+           "15 tsd"
+          ]
+         },
+         {
+          "label": "Der größte Teil davon entfällt auf:",
+          "solution": "Anbau des Futters",
+          "accept": [
+           "futter"
+          ]
+         }
+        ]
+       },
+       {
+        "heading": "Das eigentliche Problem",
+        "lines": [
+         {
+          "label": "Aussagekräftig ist nicht die Menge, sondern:",
+          "solution": "Ort der Entnahme",
+          "accept": [
+           "ort",
+           "woher",
+           "wo wasser",
+           "herkomm",
+           "stammt",
+           "quelle",
+           "herkunft",
+           "region",
+           "gegend",
+           "gebiet",
+           "entnahme",
+           "entnommen"
+          ]
+         },
+         "Über 50 % des virtuellen Wassers kommen aus dem Ausland, oft aus trockenen Regionen.",
+         "Vorschlag: Kennzeichnung der Produkte mit Wassermenge und Herkunft"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "h3-12",
+     "type": "aufgaben",
+     "title": "Der häufigste Fehler: die falsche Angabe erwischen",
+     "minutes": 8,
+     "intro": "Die meisten Punkte gehen in Teil 3 nicht verloren, weil jemand nichts versteht, sondern weil die falsche von zwei gehörten Angaben in der Lücke landet: die erste Zahl statt der richtigen, die verworfene Vermutung statt der Erklärung, das Thema statt der Aussage. Die Zeile auf der Folie entscheidet, welche Angabe gesucht ist.",
+     "lead": "Lies, was im Vortrag gesagt wird, und wähle die Notiz, die 2 Punkte bringt.",
+     "items": [
+      {
+       "question": "Vortrag: „Von den 1200 Befragten gaben 300 an, regelmäßig in der Mensa zu essen, das ist ein Viertel.“ – Folie: „Regelmäßige Mensagäste (Anteil): …“",
+       "options": [
+        "1200",
+        "1/4",
+        "Mensa"
+       ],
+       "answer": 1,
+       "explanation": "Die Folie fragt nach dem Anteil, also „ein Viertel“ oder „25 %“. 1200 ist die Zahl der Befragten. Auch „300 von 1200“ wäre richtig, aber länger."
+      },
+      {
+       "question": "Vortrag: „Man könnte meinen, die Insekten verschwänden wegen der milden Winter. Die Hauptursache ist jedoch der Verlust an Blühflächen.“ – Folie: „Hauptursache des Insektenrückgangs: …“",
+       "options": [
+        "milde Winter",
+        "Insekten verschwinden",
+        "Verlust an Blühflächen"
+       ],
+       "answer": 2,
+       "explanation": "„Man könnte meinen“ leitet die falsche Fährte ein, „jedoch“ die Korrektur. b) wiederholt nur, was schon auf der Folie steht."
+      },
+      {
+       "question": "Vortrag: „Das Verfahren wurde 1987 entwickelt, in die Praxis kam es aber erst 2003.“ – Folie: „Praktischer Einsatz seit: …“",
+       "options": [
+        "1987",
+        "2003",
+        "1987–2003"
+       ],
+       "answer": 1,
+       "explanation": "Zwei Jahreszahlen, zwei Ereignisse. Die Folie fragt nach dem Einsatz in der Praxis: 2003. Lies die Zeile genau, bevor die Zahlen fallen."
+      },
+      {
+       "question": "Vortrag: „Bemerkenswert ist: Der Unterschied ist nicht am Mittag am größten, wie man vermuten würde, sondern nachts.“ – Folie: „Größter Temperaturunterschied (Tageszeit): …“",
+       "options": [
+        "nachts",
+        "mittags",
+        "Der Unterschied ist bemerkenswert."
+       ],
+       "answer": 0,
+       "explanation": "„Nicht am Mittag …, sondern nachts“. Bei „nicht A, sondern B“ steht die gesuchte Angabe immer hinter „sondern“."
+      },
+      {
+       "question": "Vortrag: „Die Stadt hat daraufhin zwei Dinge getan: Sie hat die Buslinien verdichtet und die Parkgebühren verdoppelt.“ – Folie: „Maßnahmen der Stadt: …“",
+       "options": [
+        "Verkehr verbessert",
+        "Die Stadt hat daraufhin zwei Dinge getan.",
+        "mehr Busse, Parkgebühren × 2"
+       ],
+       "answer": 2,
+       "explanation": "Zwei Maßnahmen sind angekündigt, also zwei Stichwörter. „Verkehr verbessert“ ist zu allgemein, und der Satz in b) nennt keine einzige Maßnahme."
+      },
+      {
+       "question": "Vortrag: „In windstillen Nächten kann die Innenstadt bis zu zehn Grad wärmer sein. Im Jahresmittel sind es dagegen nur ein bis zwei Grad.“ – Folie: „Unterschied im Jahresmittel: …“",
+       "options": [
+        "bis zu 10 Grad",
+        "1–2 Grad",
+        "windstille Nächte"
+       ],
+       "answer": 1,
+       "explanation": "Das Stichwort der Folie ist „Jahresmittel“. Die zehn Grad gelten nur für windstille Nächte. Hier kommt die gesuchte Zahl als zweite: Schreibe nicht die erste Zahl hin, nur weil sie zuerst fällt."
+      }
+     ]
+    },
+    {
+     "id": "h3-13",
+     "type": "ordnen",
+     "title": "Den Aufbau eines Vortrags hören",
+     "minutes": 6,
+     "lead": "Bringe die Sätze in die Reihenfolge, in der sie in einem Vortrag fallen. Achte auf die Wegweiser.",
+     "items": [
+      {
+       "parts": [
+        "Ich möchte heute erklären, warum unsere Innenstädte veröden, und gehe dazu in drei Schritten vor.",
+        "Beginnen wir mit einer Bestandsaufnahme: In den letzten zehn Jahren hat jedes fünfte Geschäft geschlossen.",
+        "Damit komme ich zum zweiten Punkt, den Ursachen. An erster Stelle steht der Onlinehandel.",
+        "Lassen Sie mich nun zu möglichen Auswegen kommen.",
+        "Halten wir fest: Eine Innenstadt, in der man nur einkaufen kann, hat keine Zukunft."
+       ],
+       "explanation": "Ankündigung der Gliederung („in drei Schritten“), erster Punkt („Beginnen wir mit“), zweiter Punkt („Damit komme ich zum zweiten Punkt“), dritter Punkt („Lassen Sie mich nun zu … kommen“), Zusammenfassung („Halten wir fest“)."
+      },
+      {
+       "parts": [
+        "Man könnte meinen, längere Öffnungszeiten brächten mehr Besucher ins Museum.",
+        "Unsere Zählungen zeigen jedoch das Gegenteil: Die Besucherzahl blieb gleich.",
+        "Entscheidend ist vielmehr der Eintrittspreis.",
+        "Lassen Sie mich das an einem Beispiel verdeutlichen: Am kostenlosen Sonntag kommen dreimal so viele Menschen."
+       ],
+       "explanation": "Erst die naheliegende Vermutung („Man könnte meinen“), dann die Korrektur („jedoch“), dann die eigentliche Aussage („Entscheidend ist vielmehr“), zuletzt das Beispiel mit der Zahl."
+      },
+      {
+       "parts": [
+        "Dass die Beteiligung sinkt, hat zwei Gründe.",
+        "Erstens fehlt vielen Berufstätigen am Abend die Zeit.",
+        "Zweitens, und das wiegt schwerer, erfahren die meisten gar nicht von den Terminen.",
+        "Unter dem Strich ist es also weniger eine Frage des Wollens als der Information."
+       ],
+       "explanation": "Die Ankündigung „zwei Gründe“ kommt vor den Gründen, „erstens“ vor „zweitens“, und „unter dem Strich … also“ zieht die Bilanz."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "st4",
+   "title": "Fast allein",
+   "goal": "Ich kann bei einem längeren Vortrag mit vier Folien sieben Lücken ohne Hinweise füllen und meine Notizen selbst bewerten.",
+   "help": "wenig",
+   "steps": [
+    {
+     "id": "h3-14",
+     "type": "teil",
+     "kind": "hv3",
+     "title": "Längerer Vortrag: Die Stadt als Wärmeinsel",
+     "minutes": 15,
+     "intro": "Ein Vortrag von gut 550 Wörtern, vier Folien, sieben Lücken. Lies die Folien anderthalb Minuten lang, dann höre den Vortrag einmal und ohne Pause.",
+     "tip": "Überschriften zuerst, dann für jede Lücke vorhersagen, was fehlt. Beim Hören: Stichwort sofort schreiben, Blick zur nächsten Lücke.",
+     "seconds": 540,
+     "data": {
+      "title": "Die Stadt als Wärmeinsel",
+      "intro": "Du hörst einen Vortrag aus der Reihe „Stadt im Wandel“. Ergänze beim Hören die sieben fehlenden Angaben auf den Folien. Schreibe Stichwörter.",
+      "speakers": {
+       "A": {
+        "name": "Moderatorin",
+        "voice": "f"
+       },
+       "B": {
+        "name": "Emil Rasch",
+        "voice": "m"
+       }
+      },
+      "transcript": [
+       {
+        "speaker": "A",
+        "text": "Guten Abend und willkommen zu unserer Reihe „Stadt im Wandel“. Unser heutiger Gast, Professor Emil Rasch, erforscht das Klima der Städte. Herr Rasch, bitte."
+       },
+       {
+        "speaker": "B",
+        "text": "Guten Abend, meine Damen und Herren. An einem Sommerabend merken Sie es selbst: Fahren Sie mit dem Rad aus der Innenstadt hinaus aufs Land, wird es spürbar kühler. Dieses Phänomen nennt die Klimatologie die städtische Wärmeinsel. Mein Vortrag gliedert sich in drei Teile. Zunächst erkläre ich, wie die Wärmeinsel entsteht, dann gehe ich auf die Folgen ein, und zum Schluss stelle ich Ihnen Gegenmaßnahmen vor."
+       },
+       {
+        "speaker": "B",
+        "text": "Wie groß ist der Unterschied überhaupt? Im Jahresmittel sind es nur ein bis zwei Grad. In windstillen Sommernächten kann die Innenstadt jedoch bis zu zehn Grad wärmer sein als das Umland. Bemerkenswert ist: Der Unterschied ist nicht am Mittag am größten, wie man vermuten würde, sondern nachts."
+       },
+       {
+        "speaker": "B",
+        "text": "Woran liegt das? Ich komme damit zu den Ursachen. Der wichtigste Grund ist die Wärmespeicherung. Asphalt, Beton und Ziegel nehmen tagsüber die Sonnenstrahlung auf und geben sie nach Sonnenuntergang über Stunden wieder ab. Die Stadt heizt sich gewissermaßen selbst. Ein zweiter Grund ist die fehlende Verdunstung. Auf dem Land verdunstet Wasser aus Böden und Pflanzen, und Verdunstung verbraucht Wärme. In der Stadt dagegen ist der Boden versiegelt, der Regen fließt in die Kanalisation, und dieser Kühleffekt entfällt. Hinzu kommt, drittens, dass die dichte Bebauung den Wind bremst. Die Abwärme von Autos und Klimaanlagen spielt übrigens eine geringere Rolle, als oft behauptet wird."
+       },
+       {
+        "speaker": "B",
+        "text": "Damit komme ich zum zweiten Punkt, den Folgen. Dass heiße Tage belasten, weiß jeder. Medizinisch entscheidend sind jedoch die Nächte. Sinkt die Temperatur nachts nicht unter 20 Grad, sprechen wir von einer Tropennacht. Der Körper kann sich dann nicht mehr erholen. Besonders gefährdet sind ältere Menschen, vor allem jene, die allein leben. Eine Auswertung aus unserer Arbeitsgruppe hat gezeigt, dass während einer Hitzewelle die Zahl der Notrufe in dicht bebauten Vierteln um rund ein Drittel höher lag als in durchgrünten Vierteln derselben Stadt. Und hier zeigt sich eine soziale Dimension: Dicht bebaute Viertel mit wenig Grün sind häufig zugleich Viertel mit niedrigen Mieten. Hitze trifft also gerade diejenigen, die sich am wenigsten dagegen schützen können."
+       },
+       {
+        "speaker": "B",
+        "text": "Ich komme nun zu den Gegenmaßnahmen. Die naheliegende Lösung, nämlich die Klimaanlage, verschärft das Problem, denn sie kühlt innen und heizt außen. Was hilft stattdessen? An erster Stelle stehen Bäume. Ein ausgewachsener Straßenbaum spendet nicht nur Schatten, er verdunstet an einem Sommertag mehrere hundert Liter Wasser. Unter einer Baumkrone liegt die gefühlte Temperatur deshalb um bis zu fünfzehn Grad niedriger als auf dem offenen Platz daneben. Allerdings, und das wird gern übersehen, braucht ein neu gepflanzter Baum zwanzig bis dreißig Jahre, bis er diese Wirkung entfaltet. Die wichtigste Maßnahme ist deshalb nicht das Pflanzen, sondern der Erhalt alter Bäume."
+       },
+       {
+        "speaker": "B",
+        "text": "Zweitens: Entsiegelung. Wo Parkplätze durch Flächen ersetzt werden, in denen Regenwasser versickern kann, kehrt die Verdunstung zurück. Fachleute sprechen vom Prinzip der Schwammstadt: Die Stadt soll Regen aufnehmen wie ein Schwamm und ihn bei Hitze wieder abgeben. Drittens schließlich: Frischluftschneisen. Kühle Luft aus dem Umland strömt nachts in die Stadt, sofern man ihr den Weg nicht verbaut. Diese Schneisen freizuhalten, kostet nichts außer dem Verzicht auf Bauland, und genau deshalb ist es politisch am schwersten durchzusetzen."
+       },
+       {
+        "speaker": "B",
+        "text": "Lassen Sie mich zusammenfassen. Die Wärmeinsel ist kein Naturereignis, sondern ein Ergebnis der Art, wie wir bauen. Und was gebaut wurde, lässt sich auch umbauen. Vielen Dank."
+       }
+      ],
+      "slides": [
+       {
+        "heading": "Die städtische Wärmeinsel",
+        "lines": [
+         "Innenstadt im Jahresmittel 1–2 Grad wärmer als das Umland",
+         {
+          "label": "In windstillen Sommernächten wärmer um bis zu:",
+          "solution": "10 Grad",
+          "accept": [
+           "10",
+           "zehn"
+          ]
+         },
+         {
+          "label": "Tageszeit mit dem größten Unterschied:",
+          "solution": "nachts",
+          "accept": [
+           "nacht"
+          ]
+         }
+        ]
+       },
+       {
+        "heading": "Ursachen",
+        "lines": [
+         {
+          "label": "1. Wichtigster Grund:",
+          "solution": "Wärmespeicherung in Asphalt und Beton",
+          "accept": [
+           "speicher",
+           "asphalt",
+           "beton",
+           "baustoff",
+           "baumaterial",
+           "nehmen wärme auf",
+           "geben wärme ab"
+          ]
+         },
+         "2. Fehlende Verdunstung (versiegelter Boden)",
+         "3. Dichte Bebauung bremst den Wind"
+        ]
+       },
+       {
+        "heading": "Folgen",
+        "lines": [
+         {
+          "label": "Tropennacht = Nacht, in der die Temperatur nicht sinkt unter:",
+          "solution": "20 Grad",
+          "accept": [
+           "20",
+           "zwanzig"
+          ]
+         },
+         "Besonders gefährdet: ältere, allein lebende Menschen",
+         {
+          "label": "Notrufe in dicht bebauten Vierteln während einer Hitzewelle:",
+          "solution": "ein Drittel mehr",
+          "accept": [
+           "drittel",
+           "1 3",
+           "33",
+           "30 %",
+           "30 prozent"
+          ]
+         },
+         "Soziale Dimension: wenig Grün, niedrige Mieten"
+        ]
+       },
+       {
+        "heading": "Gegenmaßnahmen",
+        "lines": [
+         "Klimaanlagen verschärfen das Problem",
+         {
+          "label": "Wichtigste Maßnahme bei den Bäumen:",
+          "solution": "alte Bäume erhalten",
+          "accept": [
+           "erhalt",
+           "alte bäume",
+           "alten bäume",
+           "alter bäume",
+           "alte baum",
+           "bestand",
+           "nicht fällen",
+           "bewahr",
+           "schütz"
+          ]
+         },
+         {
+          "label": "Entsiegelung nach dem Prinzip der",
+          "solution": "Schwammstadt",
+          "accept": [
+           "schwamm",
+           "schwam"
+          ]
+         },
+         "Frischluftschneisen freihalten"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "h3-15",
+     "type": "aufgaben",
+     "title": "Notizen bewerten",
+     "minutes": 7,
+     "intro": "Wer Notizen anderer bewertet, sieht schärfer, was an den eigenen fehlt. Alle Notizen hier stammen aus dem Vortrag über die Wärmeinsel.",
+     "lead": "Wie viele Punkte bekommt die Notiz?",
+     "items": [
+      {
+       "question": "Lücke „Wichtigste Maßnahme bei den Bäumen: …“ – Notiz: „neue Bäume pflanzen“",
+       "options": [
+        "2 Punkte",
+        "1 Punkt",
+        "0 Punkte"
+       ],
+       "answer": 2,
+       "explanation": "Genau das verneint der Professor: „Die wichtigste Maßnahme ist deshalb nicht das Pflanzen, sondern der Erhalt alter Bäume.“ Die gesuchte Angabe steht hinter „sondern“."
+      },
+      {
+       "question": "Lücke „Notrufe in dicht bebauten Vierteln während einer Hitzewelle: …“ – Notiz: „+ 1/3“",
+       "options": [
+        "2 Punkte",
+        "1 Punkt",
+        "0 Punkte"
+       ],
+       "answer": 0,
+       "explanation": "Kürzer geht es nicht, und alles ist da: die Richtung (mehr) und das Ausmaß (ein Drittel)."
+      },
+      {
+       "question": "Lücke „Notrufe in dicht bebauten Vierteln während einer Hitzewelle: …“ – Notiz: „mehr“",
+       "options": [
+        "2 Punkte",
+        "1 Punkt",
+        "0 Punkte"
+       ],
+       "answer": 1,
+       "explanation": "Die Richtung stimmt, das Ausmaß fehlt. Die Notiz ist teilweise richtig. Wenn im Vortrag eine Zahl fällt, gehört sie in die Lücke."
+      },
+      {
+       "question": "Lücke „1. Wichtigster Grund: …“ – Notiz: „Abwärme von Autos und Klimaanlagen“",
+       "options": [
+        "2 Punkte",
+        "1 Punkt",
+        "0 Punkte"
+       ],
+       "answer": 2,
+       "explanation": "Die Abwärme spielt nach dem Vortrag „eine geringere Rolle, als oft behauptet wird“. Der wichtigste Grund ist die Wärmespeicherung in Asphalt, Beton und Ziegeln."
+      },
+      {
+       "question": "Lücke „Tropennacht = Nacht, in der die Temperatur nicht sinkt unter: …“ – Notiz: „20“",
+       "options": [
+        "Die Notiz ist vollständig, weil die Folie schon „Temperatur“ nennt, sicherer ist aber „20 Grad“.",
+        "Die Notiz ist falsch, weil das Wort „Tropennacht“ fehlt.",
+        "Die Notiz ist falsch, weil man Zahlen ausschreiben muss."
+       ],
+       "answer": 0,
+       "explanation": "Die Zeile nennt bereits die Temperatur, die Zahl ist also eindeutig. Trotzdem gilt: Die Einheit kostet eine halbe Sekunde und schließt jeden Zweifel aus."
+      },
+      {
+       "question": "Lücke „Entsiegelung nach dem Prinzip der …“ – Notiz: „Schwamstadt“",
+       "options": [
+        "2 Punkte",
+        "1 Punkt",
+        "0 Punkte"
+       ],
+       "answer": 0,
+       "explanation": "Der Begriff ist trotz des fehlenden m eindeutig zu erkennen. Der Professor erklärt ihn sogar: Die Stadt soll Regen aufnehmen „wie ein Schwamm“. Solche Erklärungen helfen dir beim Schreiben."
+      }
+     ]
+    },
+    {
+     "id": "h3-16",
+     "type": "info",
+     "title": "Dein Fehlerprotokoll",
+     "minutes": 4,
+     "text": "Sieh dir dein Ergebnis aus dem Vortrag über die Wärmeinsel an. Fünf vollständig gefüllte Lücken von sieben sind ein gutes Ergebnis. Die Seite prüft deine Notizen nach Schlüsselwörtern und kann sich dabei irren: Wenn deine Notiz dasselbe sagt wie die Lösung, nur mit anderen Worten, darfst du das Urteil ändern. Sei dabei ehrlich zu dir selbst.\n\nOrdne dann jede Lücke, die nicht gelungen ist, einer der folgenden Ursachen zu. So erfährst du, was du vor der letzten Stufe noch einmal üben solltest.",
+     "rules": [
+      {
+       "rule": "Die Stelle verpasst, weil du noch geschrieben hast.",
+       "example": "Gegenmittel: kürzer notieren, Zeichen verwenden. Wiederhole „Notieren wie ein Profi“ in Stufe 2."
+      },
+      {
+       "rule": "Die falsche Angabe notiert (erste Zahl, verworfene Vermutung).",
+       "example": "Gegenmittel: die Zeile der Folie genauer lesen und auf „sondern“, „jedoch“, „stattdessen“ warten. Wiederhole den Schritt über den häufigsten Fehler in Stufe 3."
+      },
+      {
+       "rule": "Nicht gewusst, auf welcher Folie der Vortrag gerade ist.",
+       "example": "Gegenmittel: auf die Wegweiser achten („Ich komme nun zu …“). Wiederhole „Wegweiser im Vortrag“ in Stufe 2."
+      },
+      {
+       "rule": "Den Begriff gehört, aber nicht schreiben können.",
+       "example": "Gegenmittel: nach Gehör in Teilen schreiben. Wiederhole „Fachbegriffe richtig schreiben“ in Stufe 2."
+      },
+      {
+       "rule": "Die Notiz war richtig, aber unvollständig.",
+       "example": "Gegenmittel: auf Ankündigungen wie „zwei Gründe“ achten und Zahlen immer mit Richtung und Einheit notieren."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "st5",
+   "title": "Wie in der Prüfung",
+   "goal": "Ich kann bei einem vollständigen Vortrag zehn Lücken auf sechs Folien unter Prüfungsbedingungen füllen.",
+   "help": "keine",
+   "steps": [
+    {
+     "id": "h3-17",
+     "type": "info",
+     "title": "Die Bedingungen",
+     "minutes": 3,
+     "text": "Jetzt arbeitest du wie in der Prüfung: ein Vortrag in voller Länge, sechs Folien, zehn Lücken, keine Hinweise, kein zweites Hören.\n\nSorge dafür, dass du etwa fünfzehn Minuten ungestört bist. Lies die Folien zwei Minuten lang: zuerst alle Überschriften, dann die Zeilen mit Lücken. Starte den Vortrag und halte ihn nicht an. Schreibe Stichwörter. Wenn der Vortrag zu Ende ist, hast du noch zwei Minuten, um deine Notizen lesbar zu machen und offene Lücken aus dem Zusammenhang zu füllen. Erst dann siehst du dir die Lösungen an.",
+     "rules": [
+      {
+       "rule": "Keine Lücke bleibt leer.",
+       "example": "Auch eine halbe Angabe kann 1 Punkt bringen, eine leere Lücke bringt nie etwas."
+      },
+      {
+       "rule": "Einmal hören, ohne Pause.",
+       "example": "Nur so erfährst du, ob dein Tempo beim Notieren für die Prüfung reicht."
+      }
+     ]
+    },
+    {
+     "id": "h3-18",
+     "type": "teil",
+     "kind": "hv3",
+     "title": "Prüfungsaufgabe: Wenn Antibiotika nicht mehr wirken",
+     "minutes": 15,
+     "seconds": 900,
+     "data": {
+      "title": "Wenn Antibiotika nicht mehr wirken",
+      "intro": "Du hörst einen Vortrag aus der öffentlichen Vorlesungsreihe „Medizin verstehen“. Auf den Folien fehlen zehn Angaben. Ergänze sie beim Hören in Stichwörtern. Du hörst den Vortrag einmal.",
+      "speakers": {
+       "A": {
+        "name": "Jan Petersen",
+        "voice": "m"
+       },
+       "B": {
+        "name": "Helene Marquardt",
+        "voice": "f"
+       }
+      },
+      "transcript": [
+       {
+        "speaker": "A",
+        "text": "Guten Abend und herzlich willkommen zur öffentlichen Vorlesungsreihe „Medizin verstehen“. Unser heutiges Thema betrifft jeden, der schon einmal ein Antibiotikum eingenommen hat. Es spricht Professorin Helene Marquardt, die Leiterin des Instituts für Mikrobiologie. Frau Marquardt, bitte."
+       },
+       {
+        "speaker": "B",
+        "text": "Vielen Dank, Herr Petersen. Meine Damen und Herren, stellen Sie sich vor, eine entzündete Schnittwunde am Finger wäre wieder lebensgefährlich. Das klingt nach einer fernen Vergangenheit, es könnte aber unsere Zukunft beschreiben. Ich möchte Ihnen heute erklären, warum Antibiotika ihre Wirkung verlieren und was sich dagegen tun lässt. Dazu gehe ich in vier Schritten vor: zuerst ein kurzer Blick zurück, dann die Frage, wie Resistenzen entstehen, anschließend die Ursachen und Folgen ihrer Ausbreitung und zuletzt mögliche Auswege."
+       },
+       {
+        "speaker": "B",
+        "text": "Zunächst also der Blick zurück. Das erste Antibiotikum, das Penicillin, wurde 1928 entdeckt, breit eingesetzt wurde es allerdings erst ab den vierziger Jahren. Eine Lungenentzündung, an der zuvor viele Erkrankte gestorben waren, ließ sich plötzlich innerhalb weniger Tage heilen. Die Wirkung war so überwältigend, dass man glaubte, die Infektionskrankheiten seien besiegt. In den folgenden Jahrzehnten kamen immer neue Wirkstoffe auf den Markt. Fachleute sprechen vom goldenen Zeitalter der Antibiotika. Dieses Zeitalter ist vorbei. Seit dem Ende der achtziger Jahre ist keine grundlegend neue Wirkstoffklasse mehr in die Praxis gelangt. Wir leben, zugespitzt gesagt, von den Entdeckungen unserer Großeltern."
+       },
+       {
+        "speaker": "B",
+        "text": "Ich komme nun zur zweiten Frage: Wie entsteht eine Resistenz? Verbreitet ist die Vorstellung, der Mensch werde resistent, sein Körper gewöhne sich an das Medikament. Das ist falsch. Resistent wird nicht der Patient, resistent werden die Bakterien. Der Mechanismus dahinter ist die Selektion. Bakterien vermehren sich rasant, manche Arten teilen sich alle zwanzig Minuten. Dabei treten ständig zufällige Veränderungen im Erbgut auf, also Mutationen. Die allermeisten sind bedeutungslos. Hin und wieder aber macht eine Mutation ein Bakterium unempfindlich gegen einen Wirkstoff. Nimmt der Patient nun ein Antibiotikum, sterben alle empfindlichen Bakterien ab, und übrig bleibt genau dieses eine. Es hat keine Konkurrenz mehr und vermehrt sich ungehindert. Das Antibiotikum erzeugt die Resistenz also nicht, es wählt sie aus."
+       },
+       {
+        "speaker": "B",
+        "text": "Erschwerend kommt etwas hinzu, das Bakterien uns voraushaben: Sie können Erbgut untereinander austauschen, sogar über Artgrenzen hinweg. Man nennt das horizontalen Gentransfer. Eine Resistenz, die in einem harmlosen Darmbakterium entstanden ist, kann auf diese Weise an einen gefährlichen Krankheitserreger weitergegeben werden."
+       },
+       {
+        "speaker": "B",
+        "text": "Damit bin ich beim dritten Punkt, den Ursachen der Ausbreitung. Entscheidend ist ein einfacher Zusammenhang: Je mehr Antibiotika eingesetzt werden, desto schneller breiten sich Resistenzen aus. Und eingesetzt werden sie viel zu häufig. Nehmen wir die Humanmedizin. In einer Auswertung von Hausarztpraxen, die mein Institut vor zwei Jahren durchgeführt hat, war etwa jede dritte Verordnung unnötig. In den meisten dieser Fälle ging es um Erkältungen, die durch Viren verursacht werden. Gegen Viren aber sind Antibiotika wirkungslos. Warum werden sie trotzdem verschrieben? Häufig, weil Ärzte annehmen, die Patienten erwarteten ein Rezept. Befragt man die Patienten, so wünscht sich die Mehrheit allerdings gar kein Medikament, sondern eine Erklärung."
+       },
+       {
+        "speaker": "B",
+        "text": "Die zweite große Quelle ist die Tierhaltung. Weltweit, so die Schätzungen, werden mehr Antibiotika an Tiere verabreicht als an Menschen, und zwar oft nicht an kranke, sondern vorbeugend an gesunde Tiere. In der Europäischen Union ist der Einsatz als Wachstumsförderer seit 2006 verboten, in vielen anderen Regionen nicht. Und Bakterien kennen keine Grenzen: Sie reisen mit Lebensmitteln, mit dem Abwasser und mit Flugpassagieren um die Welt."
+       },
+       {
+        "speaker": "B",
+        "text": "Welche Folgen hat das? Nach einer viel zitierten Hochrechnung sterben weltweit schon heute mehr als eine Million Menschen pro Jahr an Infektionen mit resistenten Erregern. Und das ist keine Sache ferner Länder. Auch in europäischen Krankenhäusern begegnen wir inzwischen Erregern, gegen die kaum noch ein Mittel hilft. Für die Betroffenen bedeutet das längere Aufenthalte in der Klinik, Behandlungen mit stärkeren Nebenwirkungen und im schlimmsten Fall, dass eine eigentlich heilbare Infektion nicht mehr zu heilen ist. Weniger bekannt ist, dass die gesamte moderne Medizin auf wirksame Antibiotika angewiesen ist. Eine Hüftoperation, eine Chemotherapie, die Versorgung von Frühgeborenen: All das ist nur möglich, weil wir Infektionen beherrschen können. Verlieren wir die Antibiotika, verlieren wir weit mehr als ein Medikament."
+       },
+       {
+        "speaker": "B",
+        "text": "Lassen Sie mich nun zu den Auswegen kommen. Naheliegend wäre es, einfach neue Antibiotika zu entwickeln. Genau das geschieht aber kaum, und der Grund ist ein wirtschaftlicher. Die Entwicklung eines Wirkstoffs kostet rund eine Milliarde Euro. Ein neues Antibiotikum soll jedoch möglichst selten verwendet werden, als Reserve für den Notfall, und es wird nur wenige Tage lang eingenommen. Für Unternehmen ist es daher ein Verlustgeschäft: Mit einem Mittel gegen Bluthochdruck, das Patienten jahrzehntelang täglich einnehmen, lässt sich ungleich mehr verdienen. Diskutiert werden deshalb neue Vergütungsmodelle, bei denen der Staat nicht für die verkaufte Menge zahlt, sondern eine feste Summe dafür, dass ein Wirkstoff verfügbar ist, ähnlich wie bei einem Abonnement."
+       },
+       {
+        "speaker": "B",
+        "text": "Neue Wirkstoffe allein werden das Problem freilich nicht lösen, denn auch gegen sie entstehen Resistenzen. Wichtiger ist es, die vorhandenen Mittel sparsamer einzusetzen. Ein wirksames Instrument sind Schnelltests. Sie zeigen innerhalb weniger Minuten, ob eine Infektion von Bakterien oder von Viren verursacht wird. In Praxen, die solche Tests in unserer Studie verwendeten, ging die Zahl der Verordnungen um ein Viertel zurück. Hinzu kommt die Hygiene, vor allem in Krankenhäusern. So unspektakulär es klingt: Die gründliche Händedesinfektion ist nach wie vor die wirksamste Einzelmaßnahme gegen die Übertragung resistenter Keime."
+       },
+       {
+        "speaker": "B",
+        "text": "Und schließlich wird an Alternativen geforscht, etwa an Bakteriophagen. Das sind Viren, die ausschließlich Bakterien befallen und sie zerstören. Die Idee ist hundert Jahre alt und wurde im Westen vergessen, als die Antibiotika kamen. Ob Phagen die Antibiotika einmal ersetzen können, ist offen. Ich halte es für wahrscheinlicher, dass sie sie ergänzen."
+       },
+       {
+        "speaker": "B",
+        "text": "Was können Sie selbst tun? Erstens: Verlangen Sie kein Antibiotikum bei einer Erkältung. Zweitens: Wenn Sie eines verordnet bekommen, nehmen Sie es genau so ein, wie es verordnet wurde, und heben Sie keine Reste für das nächste Mal auf. Drittens: Lassen Sie sich impfen, denn eine Infektion, die gar nicht erst entsteht, muss auch nicht behandelt werden. Halten wir fest: Antibiotika sind keine Selbstverständlichkeit, sondern ein Gut, das sich verbraucht. Jede unnötige Einnahme verkleinert den Vorrat, der uns allen gehört. Ich danke Ihnen für Ihre Aufmerksamkeit."
+       }
+      ],
+      "slides": [
+       {
+        "heading": "Rückblick: das goldene Zeitalter",
+        "lines": [
+         "1928: Entdeckung des Penicillins",
+         "Breiter Einsatz ab den 1940er-Jahren",
+         {
+          "label": "Keine grundlegend neue Wirkstoffklasse mehr seit:",
+          "solution": "Ende der 1980er-Jahre",
+          "accept": [
+           "80",
+           "1980",
+           "1980er",
+           "achtzig"
+          ]
+         }
+        ]
+       },
+       {
+        "heading": "Wie entsteht eine Resistenz?",
+        "lines": [
+         {
+          "label": "Resistent wird nicht der Patient, sondern:",
+          "solution": "die Bakterien",
+          "accept": [
+           "bakteri",
+           "bakterium",
+           "erreger",
+           "keim"
+          ]
+         },
+         {
+          "label": "Mechanismus:",
+          "solution": "Selektion",
+          "accept": [
+           "sele",
+           "auslese",
+           "auswahl",
+           "ausgewählt",
+           "wählt aus"
+          ]
+         },
+         "Grundlage: zufällige Mutationen im Erbgut",
+         {
+          "label": "Austausch von Erbgut zwischen Bakterien (Fachbegriff):",
+          "solution": "horizontaler Gentransfer",
+          "accept": [
+           "gen transfer",
+           "gen tranfer",
+           "horizontal"
+          ]
+         }
+        ]
+       },
+       {
+        "heading": "Ursachen der Ausbreitung",
+        "lines": [
+         "Je mehr Antibiotika eingesetzt werden, desto schneller breiten sich Resistenzen aus.",
+         {
+          "label": "Hausarztpraxen: Anteil unnötiger Verordnungen:",
+          "solution": "jede dritte",
+          "accept": [
+           "dritte",
+           "jede 3",
+           "jeder 3",
+           "drittel",
+           "1 3",
+           "33",
+           "30 %",
+           "30 prozent"
+          ]
+         },
+         "Meist bei Erkältungen (Viren)",
+         {
+          "label": "Zweite große Quelle:",
+          "solution": "Tierhaltung",
+          "accept": [
+           "tier",
+           "landwirtschaft",
+           "viehzucht",
+           "viehhaltung",
+           "mast"
+          ]
+         }
+        ]
+       },
+       {
+        "heading": "Folgen",
+        "lines": [
+         {
+          "label": "Todesfälle weltweit pro Jahr: mehr als",
+          "solution": "1 Million",
+          "accept": [
+           "million",
+           "mio",
+           "1000000",
+           "1 000 000"
+          ]
+         },
+         "Operationen, Chemotherapie, Versorgung von Frühgeborenen: nur mit wirksamen Antibiotika möglich"
+        ]
+       },
+       {
+        "heading": "Ausweg 1: neue Wirkstoffe",
+        "lines": [
+         "Entwicklungskosten: ca. 1 Milliarde Euro",
+         {
+          "label": "Grund, warum kaum neue Antibiotika entwickelt werden:",
+          "solution": "wirtschaftlich: Verlustgeschäft für Unternehmen",
+          "accept": [
+           "wirtschaft",
+           "verlust",
+           "lohnt",
+           "rentab",
+           "rentiert",
+           "gewinn",
+           "verdien",
+           "profit",
+           "finanz",
+           "ökonom",
+           "geld"
+          ]
+         },
+         "Idee: feste Vergütung nach dem Prinzip eines Abonnements"
+        ]
+       },
+       {
+        "heading": "Ausweg 2: sparsamer Einsatz und Alternativen",
+        "lines": [
+         {
+          "label": "Schnelltests in Praxen: Verordnungen sinken um",
+          "solution": "ein Viertel",
+          "accept": [
+           "viertel",
+           "1 4",
+           "25"
+          ]
+         },
+         "Wirksamste Einzelmaßnahme: Händedesinfektion",
+         {
+          "label": "Alternative – Viren, die Bakterien zerstören:",
+          "solution": "Bakteriophagen",
+          "accept": [
+           "phage",
+           "fage",
+           "phagen"
+          ]
+         },
+         "Selbst beitragen: kein Antibiotikum bei Erkältung, Einnahme genau nach Verordnung, Impfungen"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "h3-19",
+     "type": "info",
+     "title": "Auswertung und nächste Schritte",
+     "minutes": 6,
+     "text": "Zähle deine Punkte: 2 für jede vollständig richtige Notiz, 1 für jede, die nur zum Teil stimmt, etwa „Transfer“ statt „Gentransfer“ oder „Verlust“ ohne erkennbaren Bezug auf die Unternehmen. Die Seite prüft nach Schlüsselwörtern. Wenn deine Notiz inhaltlich der Lösung entspricht, darfst du das Urteil ändern. Mit 12 von 20 Punkten hast du die 60 Prozent erreicht, die du im schriftlichen Teil der Prüfung insgesamt brauchst. Ab 16 Punkten bist du in diesem Teil sicher.\n\nLies danach das Transkript und markiere die Stellen, an denen die zehn Angaben fallen. Achte darauf, welches Signal jeweils davor steht: „Seit …“, „Der Mechanismus dahinter ist …“, „Man nennt das …“, „Die zweite große Quelle ist …“, „der Grund ist …“. Genau diese Signale kommen in jedem Vortrag wieder.\n\nWenn du mit dem Ergebnis zufrieden bist, geh zu den Modelltests auf der Seite „Prüfung“. Dort findest du zehn weitere Vorträge in voller Länge. In der Prüfung ist der Vortrag der letzte Hörteil: Du hast dann schon eine halbe Stunde konzentriert zugehört. Übe deshalb auch das ganze Hörverstehen am Stück.",
+     "rules": [
+      {
+       "rule": "Weniger als 12 Punkte und viele leere Lücken:",
+       "example": "Dein Notiertempo reicht noch nicht. Wiederhole in Stufe 2 „Notieren wie ein Profi“ und höre den Vortrag der Stufe 4 noch einmal."
+      },
+      {
+       "rule": "Weniger als 12 Punkte, obwohl überall etwas steht:",
+       "example": "Du erwischst die falsche Angabe. Wiederhole in Stufe 3 den Schritt über den häufigsten Fehler und lies vor dem Hören jede Lücke genauer."
+      },
+      {
+       "rule": "Viele Notizen mit nur 1 Punkt:",
+       "example": "Deine Notizen sind zu knapp. Zahl mit Einheit und Richtung, bei „zwei Gründen“ zwei Stichwörter."
+      },
+      {
+       "rule": "Fehler vor allem auf den letzten Folien:",
+       "example": "Das ist eine Frage der Ausdauer. Übe mit den Modelltests alle drei Hörteile hintereinander."
+      },
+      {
+       "rule": "16 Punkte oder mehr:",
+       "example": "Weiter mit den Modelltests. Beginne mit der Stufe „Prüfung“ und steigere dich zu „schwer“ und „extrem“."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,14 @@
+{
+  "tests": [
+    "mt-01.json",
+    "mt-02.json",
+    "mt-03.json",
+    "mt-04.json",
+    "mt-05.json",
+    "mt-06.json",
+    "mt-07.json",
+    "mt-08.json",
+    "mt-09.json",
+    "mt-10.json"
+  ]
+}

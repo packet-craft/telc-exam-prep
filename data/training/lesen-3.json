@@ -1,0 +1,1084 @@
+{
+ "id": "lesen-3",
+ "title": "Leseverstehen 3: Detailverstehen",
+ "part": "Leseverstehen, Teil 3",
+ "description": "Elf Aussagen als richtig, falsch oder nicht im Text beurteilen und die beste Überschrift wählen: Du trainierst vor allem den Unterschied zwischen „falsch“ und „nicht im Text“ – von kurzen Passagen bis zum Text mit über 1000 Wörtern und Zeitlimit.",
+ "color": "peach",
+ "exam": "Ein Artikel von 1000 bis 1200 Wörtern mit elf Aussagen in der Reihenfolge des Textes: richtig, falsch oder nicht im Text. Dazu kommt eine Frage nach der besten Überschrift für den ganzen Text. 2 Punkte pro Aufgabe, zusammen 24 Punkte – die Hälfte der Punkte im Leseverstehen. Leseverstehen und Sprachbausteine dauern gemeinsam 90 Minuten; für diesen Teil solltest du etwa 35 Minuten einplanen.",
+ "stages": [
+  {
+   "id": "st1",
+   "title": "Die Aufgabe verstehen",
+   "goal": "Ich kann erklären, wann eine Aussage richtig, falsch oder nicht im Text ist, und entscheide das bei kurzen Passagen.",
+   "help": "viel",
+   "steps": [
+    {
+     "id": "s1",
+     "type": "info",
+     "title": "Was in Teil 3 verlangt wird",
+     "minutes": 6,
+     "text": "Leseverstehen, Teil 3 ist der längste und wichtigste Leseteil. Du liest einen Artikel von 1000 bis 1200 Wörtern, meist zu einem wissenschaftlichen oder gesellschaftlichen Thema. Dazu gibt es elf Aussagen, die in der Reihenfolge des Textes stehen. Für jede entscheidest du: richtig, falsch oder nicht im Text. Die zwölfte Aufgabe fragt nach der Überschrift, die am besten zum ganzen Text passt.\n\nJede Aufgabe bringt 2 Punkte, zusammen 24 Punkte – so viel wie Teil 1 und Teil 2 zusammen. Plane etwa 35 Minuten ein.\n\nDie eigentliche Schwierigkeit ist die dritte Antwortmöglichkeit. Zwischen „richtig“ und „falsch“ zu unterscheiden ist selten das Problem; die meisten Punkte gehen verloren, weil „falsch“ und „nicht im Text“ verwechselt werden. Deshalb übst du diesen Unterschied in diesem Kurs immer wieder.",
+     "rules": [
+      {
+       "rule": "Richtig: Der Text sagt dasselbe wie die Aussage, nur mit anderen Worten.",
+       "example": "Text: „Das Gehalt blieb unverändert.“ – Aussage: „Die Beschäftigten verdienen so viel wie vorher.“"
+      },
+      {
+       "rule": "Falsch: Der Text sagt zu diesem Punkt etwas, das der Aussage widerspricht.",
+       "example": "Text: „Die Zahl der Krankheitstage ist gesunken.“ – Aussage: „Die Beschäftigten sind häufiger krank.“"
+      },
+      {
+       "rule": "Nicht im Text: Der Text sagt zu diesem Punkt nichts – weder ja noch nein.",
+       "example": "Aussage: „Die Beschäftigten sind zufrieden.“ Das mag stimmen, aber der Text spricht nicht über Zufriedenheit."
+      },
+      {
+       "rule": "Es zählt nur, was im Text steht – nicht, was du weißt oder für wahrscheinlich hältst.",
+       "example": "Auch eine Aussage, die in der Wirklichkeit stimmt, ist „nicht im Text“, wenn der Artikel sie nicht enthält."
+      },
+      {
+       "rule": "Die Aussagen folgen dem Text.",
+       "example": "Die Stelle zu Aussage 5 steht zwischen den Stellen zu Aussage 4 und Aussage 6."
+      }
+     ],
+     "items": [
+      {
+       "question": "Wie viele Punkte bringt Teil 3?",
+       "options": [
+        "12 Punkte",
+        "24 Punkte",
+        "48 Punkte"
+       ],
+       "answer": 1,
+       "explanation": "Zwölf Aufgaben mit je 2 Punkten: 24 der 48 Punkte im Leseverstehen. Dieser Teil verdient also die meiste Zeit."
+      },
+      {
+       "question": "Der Text sagt zu einem Punkt das Gegenteil der Aussage. Was kreuzt du an?",
+       "options": [
+        "richtig",
+        "falsch",
+        "nicht im Text"
+       ],
+       "answer": 1,
+       "explanation": "Sobald du auf eine Textstelle zeigen kannst, die der Aussage widerspricht, ist die Aussage falsch."
+      },
+      {
+       "question": "Du weißt aus eigener Erfahrung, dass eine Aussage stimmt. Im Text findest du dazu aber keine Stelle. Was kreuzt du an?",
+       "options": [
+        "richtig",
+        "falsch",
+        "nicht im Text"
+       ],
+       "answer": 2,
+       "explanation": "Geprüft wird, was der Text sagt. Dein Wissen über die Welt darf die Antwort nicht beeinflussen."
+      }
+     ]
+    },
+    {
+     "id": "s2",
+     "type": "info",
+     "title": "Ein Beispiel, Schritt für Schritt",
+     "minutes": 7,
+     "text": "Lies diesen kurzen Text:\n\n„Die Universität Greifenau hat 2021 als erste Hochschule des Landes eine Vier-Tage-Woche für ihre Verwaltung eingeführt. Die Beschäftigten arbeiten seither 36 statt 40 Stunden, ihr Gehalt blieb unverändert. Nach einem Jahr war die Zahl der Krankheitstage um ein Fünftel gesunken.“\n\nAussage 1: „Die Verwaltungsangestellten verdienen seit der Umstellung genauso viel wie vorher.“ – Im Text steht: „ihr Gehalt blieb unverändert“. Gleiche Information, andere Worte: richtig.\n\nAussage 2: „Seit der Umstellung fehlen die Beschäftigten häufiger wegen Krankheit.“ – Im Text steht: Die Krankheitstage sind „um ein Fünftel gesunken“. Der Text sagt etwas zu diesem Punkt, und zwar das Gegenteil: falsch.\n\nAussage 3: „Die Beschäftigten sind mit der Vier-Tage-Woche zufrieden.“ – Das klingt wahrscheinlich. Aber wo steht es? Der Text nennt Arbeitszeit, Gehalt und Krankheitstage; über die Meinung der Beschäftigten sagt er nichts: nicht im Text.\n\nDie Kontrollfrage, die du dir bei jeder Aussage stellst: Kann ich mit dem Finger auf eine Textstelle zeigen? Wenn die Stelle dasselbe sagt: richtig. Wenn sie widerspricht: falsch. Wenn es keine Stelle gibt: nicht im Text.",
+     "lead": "Jetzt du – drei weitere Aussagen zum Text über die Universität Greifenau.",
+     "items": [
+      {
+       "question": "Aussage: „Andere Hochschulen des Landes hatten die Vier-Tage-Woche schon vor Greifenau eingeführt.“",
+       "options": [
+        "richtig",
+        "falsch",
+        "nicht im Text"
+       ],
+       "answer": 1,
+       "explanation": "Der Text sagt „als erste Hochschule des Landes“. Das widerspricht der Aussage direkt: falsch."
+      },
+      {
+       "question": "Aussage: „Die wöchentliche Arbeitszeit wurde um vier Stunden verkürzt.“",
+       "options": [
+        "richtig",
+        "falsch",
+        "nicht im Text"
+       ],
+       "answer": 0,
+       "explanation": "„36 statt 40 Stunden“ – das sind vier Stunden weniger. Die Aussage formuliert die Zahl nur anders: richtig."
+      },
+      {
+       "question": "Aussage: „Die Universität will das Modell demnächst auf weitere Bereiche ausdehnen.“",
+       "options": [
+        "richtig",
+        "falsch",
+        "nicht im Text"
+       ],
+       "answer": 2,
+       "explanation": "Über Pläne für die Zukunft steht im Text kein Wort. Es gibt keine Stelle, die das bestätigt oder ihm widerspricht: nicht im Text."
+      }
+     ]
+    },
+    {
+     "id": "s3",
+     "type": "aufgaben",
+     "title": "Richtig, falsch oder nicht im Text? Erste Runde",
+     "minutes": 8,
+     "lead": "Lies jeweils den kurzen Text und entscheide. Stelle dir jedes Mal die Kontrollfrage: Auf welche Stelle kann ich zeigen?",
+     "items": [
+      {
+       "question": "Text: „Das Sprachenzentrum bietet in diesem Semester erstmals einen Kurs in Gebärdensprache an. Die 25 Plätze waren innerhalb einer Stunde vergeben.“ – Aussage: Das Interesse an dem Kurs war groß.",
+       "options": [
+        "richtig",
+        "falsch",
+        "nicht im Text"
+       ],
+       "answer": 0,
+       "explanation": "Alle Plätze „innerhalb einer Stunde vergeben“ – das zeigt großes Interesse. Der Text sagt es mit einer Tatsache, die Aussage fasst sie zusammen."
+      },
+      {
+       "question": "Text: „Die Hochschulbibliothek hat ihre gedruckten Zeitschriften abbestellt und stellt sie nur noch digital bereit. Damit spart sie jährlich rund 80 000 Euro.“ – Aussage: Die Bibliothek verwendet das gesparte Geld für neue Bücher.",
+       "options": [
+        "richtig",
+        "falsch",
+        "nicht im Text"
+       ],
+       "answer": 2,
+       "explanation": "Der Text nennt die Ersparnis, aber nicht, was mit dem Geld geschieht. Die Aussage klingt plausibel, hat aber keine Textstelle."
+      },
+      {
+       "question": "Text: „Anders als ihre Vorgängerin legt die neue Rektorin Wert darauf, einmal im Monat eine offene Sprechstunde für Studierende abzuhalten.“ – Aussage: Auch die frühere Rektorin bot regelmäßig offene Sprechstunden an.",
+       "options": [
+        "richtig",
+        "falsch",
+        "nicht im Text"
+       ],
+       "answer": 1,
+       "explanation": "„Anders als ihre Vorgängerin“ sagt klar: Die frühere Rektorin tat das nicht. Der Text widerspricht der Aussage."
+      },
+      {
+       "question": "Text: „Der Botanische Garten der Universität ist im Winter nur an Wochenenden geöffnet. Für Studierende ist der Eintritt frei.“ – Aussage: Im Winter kann man den Garten auch mittwochs besuchen.",
+       "options": [
+        "richtig",
+        "falsch",
+        "nicht im Text"
+       ],
+       "answer": 1,
+       "explanation": "„Nur an Wochenenden“ schließt den Mittwoch aus. Achte auf das kleine Wort „nur“."
+      },
+      {
+       "question": "Text: „Der Botanische Garten der Universität ist im Winter nur an Wochenenden geöffnet. Für Studierende ist der Eintritt frei.“ – Aussage: Schulklassen zahlen einen ermäßigten Eintritt.",
+       "options": [
+        "richtig",
+        "falsch",
+        "nicht im Text"
+       ],
+       "answer": 2,
+       "explanation": "Der Text spricht nur über den Eintritt für Studierende. Über Schulklassen erfährst du nichts – weder, dass sie zahlen, noch, dass sie nicht zahlen."
+      },
+      {
+       "question": "Text: „Rund 40 Prozent der Befragten gaben an, neben dem Studium zu arbeiten, die meisten von ihnen in der Gastronomie.“ – Aussage: Die Mehrheit der Befragten hat einen Nebenjob.",
+       "options": [
+        "richtig",
+        "falsch",
+        "nicht im Text"
+       ],
+       "answer": 1,
+       "explanation": "40 Prozent sind weniger als die Hälfte, also keine Mehrheit. „Die meisten“ bezieht sich im Text nur auf diejenigen, die arbeiten."
+      },
+      {
+       "question": "Text: „Das Wohnheim wurde 1968 errichtet und zuletzt vor zwölf Jahren renoviert.“ – Aussage: Das Wohnheim muss dringend saniert werden.",
+       "options": [
+        "richtig",
+        "falsch",
+        "nicht im Text"
+       ],
+       "answer": 2,
+       "explanation": "Der Text nennt Baujahr und letzte Renovierung. Ob eine Sanierung nötig ist, sagt er nicht – das wäre deine eigene Schlussfolgerung."
+      }
+     ]
+    },
+    {
+     "id": "s4",
+     "type": "teil",
+     "kind": "lv3",
+     "title": "Erster Versuch: ein kurzer Text, vier Aussagen",
+     "minutes": 9,
+     "intro": "Ein Text von etwa 240 Wörtern mit vier Aussagen. Lies zuerst die Aussagen, dann den Text. Wenn du unsicher bist, öffne die Hilfen.",
+     "hints": [
+      "Aussage 1 gehört zum ersten Absatz: Welche Gründe nannten die Bahngesellschaften („hieß es“)? Sind das Gründe, die mit Geld zu tun haben?",
+      "Aussage 2 gehört zum zweiten Absatz: Achte auf „nicht etwa …, sondern …“ und auf „erst an zweiter Stelle“.",
+      "Aussage 3 gehört zum dritten Absatz: Vergleiche die Zahl der Plätze in Schlafwagen und Sitzwagen.",
+      "Aussage 4: Der Text sagt etwas über die Hersteller – aber sagt er auch etwas über ihre Preise?"
+     ],
+     "data": {
+      "title": "Im Schlaf nach Wien",
+      "text": "Lange galten Nachtzüge als Auslaufmodell. Als Billigflieger in den 2000er-Jahren immer mehr Strecken anboten, stellten die meisten europäischen Bahngesellschaften ihre Schlafwagen ein; die Wagen seien zu teuer im Unterhalt und zu selten ausgebucht, hieß es. Inzwischen hat sich das Bild gewandelt. Mehrere Bahnunternehmen haben neue Verbindungen eingerichtet, und auf beliebten Strecken sind die Abteile oft Wochen im Voraus ausverkauft. Auf der Strecke zwischen Hamburg und Wien etwa gibt es in den Sommermonaten kaum noch freie Betten.\n\nDie Verkehrswissenschaftlerin Dr. Friederike Anselm von der Hochschule Rodenkirchen hat rund 1200 Fahrgäste nach ihren Gründen befragt. Am häufigsten nannten sie nicht etwa den Klimaschutz, sondern die Zeitersparnis: Wer abends einsteigt und morgens im Zentrum der Zielstadt ankommt, verliert keinen Arbeitstag und spart eine Hotelübernachtung. Der Umweltgedanke folgte erst an zweiter Stelle. Viele gaben außerdem an, das Reisen im Liegen schlicht angenehmer zu finden als einen frühen Flug.\n\nEin gutes Geschäft sind die Züge für die Betreiber trotzdem nicht ohne Weiteres. Ein Schlafwagen bietet nur etwa halb so viele Plätze wie ein gewöhnlicher Sitzwagen und kann pro Nacht nur einmal verkauft werden. Hinzu kommen Gebühren für die Nutzung der Schienen, die in jedem Land anders berechnet werden. Anselm hält es deshalb für unwahrscheinlich, dass das Netz ohne öffentliche Zuschüsse weiterwächst. Entscheidend sei außerdem, ob genügend neue Wagen gebaut würden: Die Hersteller seien auf Jahre hinaus ausgelastet. Wer heute einen Schlafwagen bestelle, müsse mit einer Lieferzeit von mehreren Jahren rechnen.",
+      "items": [
+       {
+        "statement": "Die Bahngesellschaften begründeten die Abschaffung der Schlafwagen mit wirtschaftlichen Argumenten.",
+        "answer": "r",
+        "explanation": "Richtig: Die Wagen seien „zu teuer im Unterhalt und zu selten ausgebucht“ – beides sind wirtschaftliche Gründe."
+       },
+       {
+        "statement": "Die meisten Befragten nannten den Umweltschutz als wichtigsten Grund für die Fahrt mit dem Nachtzug.",
+        "answer": "f",
+        "explanation": "Falsch: Am häufigsten nannten sie „nicht etwa den Klimaschutz, sondern die Zeitersparnis“; der Umweltgedanke „folgte erst an zweiter Stelle“."
+       },
+       {
+        "statement": "In einem Schlafwagen finden weniger Reisende Platz als in einem Sitzwagen.",
+        "answer": "r",
+        "explanation": "Richtig: Ein Schlafwagen bietet „nur etwa halb so viele Plätze wie ein gewöhnlicher Sitzwagen“."
+       },
+       {
+        "statement": "Die Hersteller von Schlafwagen haben ihre Preise in den letzten Jahren erhöht.",
+        "answer": "n",
+        "explanation": "Nicht im Text: Über die Hersteller erfährst du nur, dass sie „auf Jahre hinaus ausgelastet“ sind. Von Preisen ist keine Rede."
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "st2",
+   "title": "Bausteine: Genau lesen",
+   "goal": "Ich kann auf Mengenangaben, Modalverben, Ursachen und Sprecher achten und die beste Überschrift für einen Text wählen.",
+   "help": "viel",
+   "steps": [
+    {
+     "id": "s5",
+     "type": "aufgaben",
+     "title": "Alle, manche, immer, kann: der Geltungsbereich",
+     "minutes": 8,
+     "lead": "Viele falsche Aussagen unterscheiden sich vom Text nur durch ein kleines Wort: „alle“ statt „fast alle“, „immer“ statt „in der Regel“, „muss“ statt „kann“, „mindestens“ statt „höchstens“. Vergleiche diese Wörter in Text und Aussage genau.",
+     "tip": "Unterstreiche in jeder Aussage Mengen- und Häufigkeitswörter und Modalverben, bevor du im Text suchst.",
+     "items": [
+      {
+       "question": "Text: „Bis auf wenige Ausnahmen nahmen die Erstsemester der Fakultät an der Einführungswoche teil.“ – Aussage: Alle Erstsemester der Fakultät besuchten die Einführungswoche.",
+       "options": [
+        "richtig",
+        "falsch",
+        "nicht im Text"
+       ],
+       "answer": 1,
+       "explanation": "„Bis auf wenige Ausnahmen“ heißt: fast alle, aber eben nicht alle. Der Text widerspricht dem Wort „alle“."
+      },
+      {
+       "question": "Text: „In der Regel dauert die Korrektur einer Abschlussarbeit sechs Wochen, in Einzelfällen auch länger.“ – Aussage: Die Korrektur einer Abschlussarbeit dauert nie länger als sechs Wochen.",
+       "options": [
+        "richtig",
+        "falsch",
+        "nicht im Text"
+       ],
+       "answer": 1,
+       "explanation": "„In Einzelfällen auch länger“ widerspricht „nie länger“. „In der Regel“ lässt Ausnahmen zu, „nie“ nicht."
+      },
+      {
+       "question": "Text: „Wer ein Praktikum von mindestens drei Monaten absolviert, kann dafür ein Urlaubssemester beantragen; viele verzichten jedoch darauf.“ – Aussage: Wer ein dreimonatiges Praktikum macht, ist verpflichtet, ein Urlaubssemester zu nehmen.",
+       "options": [
+        "richtig",
+        "falsch",
+        "nicht im Text"
+       ],
+       "answer": 1,
+       "explanation": "„Kann … beantragen“ beschreibt eine Möglichkeit, und „viele verzichten darauf“ zeigt, dass es keine Pflicht ist. Die Aussage macht aus „kann“ ein „muss“."
+      },
+      {
+       "question": "Text: „Einige Institute der Universität haben die Anwesenheitspflicht in Seminaren abgeschafft, andere halten daran fest.“ – Aussage: An der Universität gibt es in Seminaren keine Anwesenheitspflicht mehr.",
+       "options": [
+        "richtig",
+        "falsch",
+        "nicht im Text"
+       ],
+       "answer": 1,
+       "explanation": "Die Aussage gilt für die ganze Universität, der Text nur für „einige Institute“; „andere halten daran fest“ widerspricht der Aussage ausdrücklich."
+      },
+      {
+       "question": "Text: „Fast die Hälfte der Absolventinnen und Absolventen fand innerhalb von drei Monaten eine Stelle.“ – Aussage: Knapp 50 Prozent hatten nach einem Vierteljahr eine Arbeit.",
+       "options": [
+        "richtig",
+        "falsch",
+        "nicht im Text"
+       ],
+       "answer": 0,
+       "explanation": "„Fast die Hälfte“ = „knapp 50 Prozent“, „drei Monate“ = „ein Vierteljahr“. Die Aussage ist eine genaue Umschreibung."
+      },
+      {
+       "question": "Text: „Manche Lehrende erlauben in ihren Klausuren einen Taschenrechner.“ – Aussage: Die meisten Lehrenden verbieten Taschenrechner in Klausuren.",
+       "options": [
+        "richtig",
+        "falsch",
+        "nicht im Text"
+       ],
+       "answer": 2,
+       "explanation": "„Manche erlauben“ sagt nichts darüber, was die Mehrheit tut. Vielleicht verbieten die meisten den Taschenrechner, vielleicht nicht – der Text lässt es offen."
+      },
+      {
+       "question": "Text: „Das Stipendium wird höchstens vier Semester lang gezahlt.“ – Aussage: Die Geförderten erhalten das Stipendium mindestens drei Jahre lang.",
+       "options": [
+        "richtig",
+        "falsch",
+        "nicht im Text"
+       ],
+       "answer": 1,
+       "explanation": "Vier Semester sind zwei Jahre, und das ist die Obergrenze („höchstens“). „Mindestens drei Jahre“ ist damit ausgeschlossen."
+      }
+     ]
+    },
+    {
+     "id": "s6",
+     "type": "aufgaben",
+     "title": "Ursache oder nur Zusammenhang?",
+     "minutes": 7,
+     "lead": "Wissenschaftliche Texte unterscheiden genau: Zwei Dinge treten gemeinsam auf (Zusammenhang) – oder das eine bewirkt das andere (Ursache). Aussagen machen aus einem Zusammenhang gern eine Ursache. Prüfe, was der Text wirklich behauptet.",
+     "items": [
+      {
+       "question": "Text: „Studierende, die regelmäßig Sport treiben, haben im Durchschnitt bessere Noten. Ob das eine das andere bewirkt, lässt die Studie ausdrücklich offen.“ – Aussage: Die Studie belegt, dass Sport zu besseren Noten führt.",
+       "options": [
+        "richtig",
+        "falsch",
+        "nicht im Text"
+       ],
+       "answer": 1,
+       "explanation": "Die Studie „lässt ausdrücklich offen“, ob Sport die Noten verbessert. „Belegt“ widerspricht dem direkt."
+      },
+      {
+       "question": "Text: „Seit der Einführung der Lernplattform ist die Durchfallquote gesunken. Die Fakultät führt dies auf die zusätzlichen Übungsaufgaben zurück.“ – Aussage: Die Fakultät sieht in den Übungsaufgaben den Grund für die niedrigere Durchfallquote.",
+       "options": [
+        "richtig",
+        "falsch",
+        "nicht im Text"
+       ],
+       "answer": 0,
+       "explanation": "„Etwas auf etwas zurückführen“ bedeutet: darin die Ursache sehen. Die Aussage gibt die Sicht der Fakultät korrekt wieder."
+      },
+      {
+       "question": "Text: „In Stadtteilen mit vielen Grünflächen leben die Menschen im Durchschnitt länger.“ – Aussage: Forschende haben nachgewiesen, dass Grünflächen das Leben der Anwohner verlängern.",
+       "options": [
+        "richtig",
+        "falsch",
+        "nicht im Text"
+       ],
+       "answer": 2,
+       "explanation": "Der Text stellt nur fest, dass beides zusammen auftritt. Ob die Grünflächen die Ursache sind und ob das jemand nachgewiesen hat, sagt er nicht – er bestreitet es aber auch nicht."
+      },
+      {
+       "question": "Text: „Die Zahl der Fahrraddiebstähle ging zurück, nachdem die Hochschule Kameras installiert hatte. Im selben Zeitraum sank sie allerdings auch an Hochschulen ohne Kameras, und zwar ebenso stark.“ – Aussage: Der Rückgang der Diebstähle ist eindeutig auf die Kameras zurückzuführen.",
+       "options": [
+        "richtig",
+        "falsch",
+        "nicht im Text"
+       ],
+       "answer": 1,
+       "explanation": "„Allerdings … auch an Hochschulen ohne Kameras, und zwar ebenso stark“ zeigt: Die Kameras können den Rückgang nicht eindeutig erklären. Der Text widerspricht dem Wort „eindeutig“."
+      },
+      {
+       "question": "Text: „Weil das Labor nach einem Wasserschaden geschlossen war, verzögerte sich das Projekt um drei Monate.“ – Aussage: Ein Wasserschaden war der Grund für die Verzögerung des Projekts.",
+       "options": [
+        "richtig",
+        "falsch",
+        "nicht im Text"
+       ],
+       "answer": 0,
+       "explanation": "Hier nennt der Text mit „weil“ selbst eine Ursache. Die Aussage wiederholt sie."
+      },
+      {
+       "question": "Text: „Kinder, die früh ein Instrument lernen, erzielen in Mathematiktests bessere Ergebnisse. Die Autoren vermuten, dass dabei das Elternhaus die entscheidende Rolle spielt.“ – Aussage: Die Autoren halten den Musikunterricht für die Ursache der besseren Mathematikleistungen.",
+       "options": [
+        "richtig",
+        "falsch",
+        "nicht im Text"
+       ],
+       "answer": 1,
+       "explanation": "Die Autoren vermuten die „entscheidende Rolle“ beim Elternhaus, nicht beim Musikunterricht. Der Text nennt also eine andere Erklärung als die Aussage."
+      }
+     ]
+    },
+    {
+     "id": "s7",
+     "type": "aufgaben",
+     "title": "Wer sagt das? Wiedergegebene Meinungen",
+     "minutes": 7,
+     "lead": "In Artikeln kommen mehrere Stimmen vor: Fachleute, Kritiker und der Autor selbst. Fremde Meinungen erkennst du am Konjunktiv I („sei“, „habe“, „könne“), an „laut“, „zufolge“, „so die Forscherin“ oder an Verben wie „behaupten“, „einräumen“, „bezweifeln“. Eine Aussage ist nur richtig, wenn sie die Meinung der richtigen Person zuschreibt.",
+     "items": [
+      {
+       "question": "Text: „Der Hochschulverband erklärte, die Reform habe die Lehre verbessert. Die Studierendenvertretung widerspricht: Die Seminare seien voller als je zuvor.“ – Aussage: Die Studierendenvertretung teilt die Einschätzung des Verbands.",
+       "options": [
+        "richtig",
+        "falsch",
+        "nicht im Text"
+       ],
+       "answer": 1,
+       "explanation": "„Widerspricht“ ist das Gegenteil von „teilt die Einschätzung“."
+      },
+      {
+       "question": "Text: „Der Hochschulverband erklärte, die Reform habe die Lehre verbessert. Die Studierendenvertretung widerspricht: Die Seminare seien voller als je zuvor.“ – Aussage: Nach Angaben der Studierendenvertretung sind die Seminare überfüllter als früher.",
+       "options": [
+        "richtig",
+        "falsch",
+        "nicht im Text"
+       ],
+       "answer": 0,
+       "explanation": "„Voller als je zuvor“ steht im Konjunktiv I („seien“) – es ist die Angabe der Studierendenvertretung, und genau so gibt die Aussage sie wieder."
+      },
+      {
+       "question": "Text: „Prof. Lindqvist hält Noten im ersten Semester für überflüssig. Ihr Kollege Dr. Marbach sieht das anders: Ohne Noten fehle vielen der Antrieb.“ – Aussage: Dr. Marbach befürchtet, dass Studierende ohne Noten weniger motiviert sind.",
+       "options": [
+        "richtig",
+        "falsch",
+        "nicht im Text"
+       ],
+       "answer": 0,
+       "explanation": "„Ohne Noten fehle vielen der Antrieb“ ist Marbachs Meinung (Konjunktiv I); „Antrieb“ entspricht „Motivation“."
+      },
+      {
+       "question": "Text: „Prof. Lindqvist hält Noten im ersten Semester für überflüssig. Ihr Kollege Dr. Marbach sieht das anders: Ohne Noten fehle vielen der Antrieb.“ – Aussage: Prof. Lindqvist möchte Noten im gesamten Studium abschaffen.",
+       "options": [
+        "richtig",
+        "falsch",
+        "nicht im Text"
+       ],
+       "answer": 2,
+       "explanation": "Der Text nennt ihre Meinung nur zum ersten Semester. Wie sie über Noten in späteren Semestern denkt, erfährst du nicht."
+      },
+      {
+       "question": "Text: „Die Ministerin sprach von einem historischen Erfolg. Tatsächlich wurden von den versprochenen 5000 Wohnheimplätzen bislang 900 gebaut.“ – Aussage: Der größte Teil der angekündigten Wohnheimplätze ist bereits fertig.",
+       "options": [
+        "richtig",
+        "falsch",
+        "nicht im Text"
+       ],
+       "answer": 1,
+       "explanation": "900 von 5000 ist weniger als ein Fünftel. Mit „Tatsächlich“ stellt der Autor der Meinung der Ministerin die Zahlen gegenüber."
+      },
+      {
+       "question": "„Die Maßnahme sei wirkungslos geblieben, so der Bericht des Rechnungshofs.“ Wessen Auffassung gibt dieser Satz wieder?",
+       "options": [
+        "die des Autors",
+        "die des Rechnungshofs",
+        "eine allgemein anerkannte Tatsache"
+       ],
+       "answer": 1,
+       "explanation": "Der Konjunktiv I („sei“) und „so der Bericht“ zeigen: Der Autor gibt nur wieder, was im Bericht steht. Ob er selbst so denkt, bleibt offen."
+      },
+      {
+       "question": "„Angeblich soll der neue Campus bereits im Herbst eröffnet werden.“ Was drückt „angeblich“ aus?",
+       "options": [
+        "Der Autor ist sich sicher.",
+        "Der Autor gibt eine fremde Behauptung wieder und lässt Zweifel erkennen.",
+        "Der Termin wurde abgesagt."
+       ],
+       "answer": 1,
+       "explanation": "„Angeblich“ heißt: Andere sagen das, bewiesen ist es nicht. Eine Aussage wie „Der Autor ist überzeugt, dass der Campus im Herbst eröffnet wird“ wäre deshalb falsch."
+      }
+     ]
+    },
+    {
+     "id": "s8",
+     "type": "zuordnen",
+     "title": "Kleine Wörter, große Wirkung",
+     "minutes": 4,
+     "lead": "Diese Ausdrücke entscheiden oft über richtig oder falsch. Ordne die Bedeutung zu.",
+     "pairs": [
+      [
+       "kaum jemand",
+       "fast niemand"
+      ],
+      [
+       "nicht zuletzt",
+       "ganz besonders auch"
+      ],
+      [
+       "bei Weitem nicht alle",
+       "deutlich weniger als alle"
+      ],
+      [
+       "in der Regel",
+       "meistens, aber mit Ausnahmen"
+      ],
+      [
+       "so gut wie immer",
+       "fast ohne Ausnahme"
+      ],
+      [
+       "nicht selten",
+       "ziemlich oft"
+      ],
+      [
+       "allenfalls",
+       "höchstens"
+      ],
+      [
+       "nicht unumstritten",
+       "von manchen kritisiert"
+      ]
+     ]
+    },
+    {
+     "id": "s9",
+     "type": "aufgaben",
+     "title": "Die beste Überschrift finden",
+     "minutes": 7,
+     "lead": "Die letzte Aufgabe fragt nach der Überschrift für den ganzen Text. Die richtige Überschrift deckt den gesamten Gedankengang ab. Die falschen sind zu eng (sie passen nur zu einem Absatz), behaupten etwas, das der Text nicht sagt, oder widersprechen ihm sogar.",
+     "items": [
+      {
+       "question": "Text: „Immer mehr Hochschulen richten Schreibzentren ein. Dort beraten geschulte Studierende ihre Kommilitonen bei Hausarbeiten – nicht, indem sie Fehler korrigieren, sondern indem sie Fragen stellen. Erste Auswertungen zeigen, dass Ratsuchende ihre Texte danach klarer gliedern. Lehrende berichten zudem, dass sie in Sprechstunden weniger Zeit für Grundsätzliches aufwenden müssen.“ – Welche Überschrift passt am besten?",
+       "options": [
+        "Lehrende sparen Zeit in der Sprechstunde",
+        "Warum Studierende immer schlechter schreiben",
+        "Fragen statt Rotstift: Wie Schreibzentren beim Schreiben helfen"
+       ],
+       "answer": 2,
+       "explanation": "Die dritte Überschrift erfasst Einrichtung, Methode und Wirkung. Die erste nennt nur ein Detail vom Schluss; dass Studierende schlechter schreiben, behauptet der Text nirgends."
+      },
+      {
+       "question": "Text: „Der Lehrstuhl für Geologie suchte jahrelang vergeblich nach Nachwuchs. Seit er Exkursionen schon im ersten Semester anbietet statt erst am Ende des Studiums, haben sich die Einschreibungen verdoppelt. Die Abbruchquote ist allerdings unverändert hoch, denn viele unterschätzen den Anteil von Physik und Chemie.“ – Welche Überschrift passt am besten?",
+       "options": [
+        "Mehr Anfänger, gleich viele Abbrecher: Was frühe Exkursionen bewirken",
+        "Frühe Exkursionen senken die Abbruchquote",
+        "Geologie: ein Fach ohne Zukunft"
+       ],
+       "answer": 0,
+       "explanation": "Die erste Überschrift nennt beide Seiten des Textes. Die zweite widerspricht ihm („unverändert hoch“), die dritte passt nicht zu den verdoppelten Einschreibungen."
+      },
+      {
+       "question": "Text: „Als die Stadt Velmar den Nahverkehr für Studierende kostenlos machte, erwartete man leere Parkplätze. Tatsächlich stiegen vor allem jene um, die zuvor mit dem Rad gefahren waren; die Zahl der Autos blieb nahezu gleich. Verkehrsplaner sprechen von einem bekannten Muster: Ein Gratisangebot allein bewegt Autofahrer selten zum Umsteigen.“ – Welche Überschrift passt am besten?",
+       "options": [
+        "Kostenloser Nahverkehr leert die Parkplätze",
+        "Gratis-Busse: Umgestiegen sind die Falschen",
+        "Velmar baut neue Radwege"
+       ],
+       "answer": 1,
+       "explanation": "Der Kern des Textes: Nicht die Autofahrer stiegen um, sondern die Radfahrer. Die erste Überschrift behauptet das Gegenteil, von Radwegen steht nichts im Text."
+      },
+      {
+       "question": "Eine Überschrift passt genau zum Inhalt des vierten von neun Absätzen. Ist sie die beste Überschrift für den Text?",
+       "options": [
+        "Ja, denn sie stimmt mit dem Text überein.",
+        "Nein, die beste Überschrift muss den Gedankengang des ganzen Textes abdecken."
+       ],
+       "answer": 1,
+       "explanation": "Eine zu enge Überschrift ist der häufigste Distraktor: Sie ist nicht falsch, aber sie passt nur zu einem Teil."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "st3",
+   "title": "Mit Gerüst",
+   "goal": "Ich kann zu einem mittellangen Text sechs Aussagen beurteilen, die Überschrift wählen und „falsch“ sicher von „nicht im Text“ trennen.",
+   "help": "mittel",
+   "steps": [
+    {
+     "id": "s10",
+     "type": "teil",
+     "kind": "lv3",
+     "title": "Sechs Aussagen und eine Überschrift",
+     "minutes": 15,
+     "intro": "Der Text ist knapp halb so lang wie in der Prüfung. Lies zuerst die Aussagen und unterstreiche in jeder das entscheidende Wort. Die Aussagen folgen der Reihenfolge des Textes. Die Hilfen sagen dir, in welchem Absatz du suchen musst.",
+     "hints": [
+      "Aussage 1 → Absatz 1: Was „zählt in der Statistik“ als was?",
+      "Aussage 2 → Absatz 2: Der Text sagt, der Begriff habe sich „eingebürgert“. Sagt er auch, von wem er stammt?",
+      "Aussage 3 → Absatz 3: Vergleiche „mit geringem Mehraufwand“ und „aufwendig“.",
+      "Aussage 4 → Absatz 4: Woher stammen die Fassadenelemente?",
+      "Aussage 5: Suche im vierten und fünften Absatz nach der Meinung der Bewohner. Findest du eine Stelle?",
+      "Aussage 6 → letzter Absatz: Was erwartet Krall, wenn es „ohne gesetzliche Vorgaben“ bleibt?",
+      "Überschrift: Eine der drei widerspricht dem fünften Absatz, eine andere passt nur zum dritten."
+     ],
+     "data": {
+      "title": "Rohstoffe aus Abbruchhäusern",
+      "text": "Wenn in einer deutschen Großstadt ein Bürogebäude aus den 1970er-Jahren abgerissen wird, fahren Lastwagen tagelang Schutt ab. In Deutschland fallen auf diese Weise jedes Jahr mehr als 200 Millionen Tonnen Bau- und Abbruchabfälle an, mehr als die Hälfte des gesamten Abfallaufkommens. Der größte Teil davon wird zerkleinert und als Füllmaterial im Straßenbau verwendet – eine Verwertung, die in der Statistik als Recycling zählt, bei der aber hochwertige Baustoffe zu minderwertigem Schotter werden. Fachleute sprechen deshalb lieber von „Downcycling“.\n\nDie Bauingenieurin Prof. Annegret Solbach von der Technischen Hochschule Wittenau hält dieses Vorgehen für eine Verschwendung. In den Gebäuden der Bundesrepublik, rechnet sie vor, seien Milliarden Tonnen Beton, Stahl, Kupfer und Holz verbaut. Wer diese Bestände als Rohstofflager begreife, müsse weniger Kies abbauen und weniger Erz einführen. Für diesen Ansatz hat sich der Begriff „Urban Mining“ eingebürgert, also Bergbau in der Stadt.\n\nIn der Praxis scheitert die Idee bislang häufig an fehlendem Wissen. Bei älteren Häusern ist selten dokumentiert, welche Materialien wo verbaut wurden und ob sie mit Schadstoffen belastet sind. Solbachs Arbeitsgruppe entwickelt daher einen „Gebäudepass“: eine Datenbank, in der schon bei der Planung jedes Bauteil mit Herkunft, Zusammensetzung und Befestigungsart erfasst wird. Für Neubauten sei das mit geringem Mehraufwand möglich, sagt die Forscherin; bei Altbauten müsse man dagegen aufwendig Proben nehmen.\n\nEin zweites Hindernis ist die Bauweise selbst. Moderne Gebäude sind verklebt, verschäumt und vergossen; ihre Schichten lassen sich kaum voneinander trennen. Eine Wand aus Beton, Dämmstoff und Putz lässt sich nur noch als Ganzes zertrümmern. Solbach plädiert dafür, Bauteile künftig zu verschrauben oder zu stecken, damit sie sich am Ende unbeschädigt ausbauen lassen. Ein Studierendenwohnheim in Wittenau, das 2022 fertiggestellt wurde, dient als Versuchsobjekt: Seine Fassadenelemente stammen aus einem abgerissenen Kaufhaus, und sämtliche Verbindungen sind lösbar.\n\nBilliger war das Wohnheim dadurch nicht. Die Baukosten lagen nach Angaben der Hochschule rund acht Prozent über denen eines herkömmlichen Neubaus, vor allem weil die gebrauchten Teile einzeln geprüft und zugelassen werden mussten. Solbach erwartet, dass dieser Nachteil schrumpft, sobald sich Prüfverfahren und Handel eingespielt haben. In Ländern, in denen es bereits Börsen für gebrauchte Bauteile gebe, seien die Mehrkosten deutlich geringer.\n\nDer Bauunternehmer Henning Krall, der das Projekt ausgeführt hat, ist skeptischer. Solange frischer Kies kaum etwas koste und die Entsorgung von Schutt billig sei, fehle den meisten Bauherren der Anreiz, anders zu bauen. Ohne gesetzliche Vorgaben, meint er, bleibe das zirkuläre Bauen eine Sache weniger Überzeugter. Solbach widerspricht ihm in diesem Punkt nicht: Auch sie hält Mindestquoten für wiederverwendetes Material für sinnvoll.",
+      "items": [
+       {
+        "statement": "Bauschutt, der im Straßenbau verwendet wird, gilt offiziell als wiederverwertet.",
+        "answer": "r",
+        "explanation": "Richtig: Die Verwendung als Füllmaterial ist „eine Verwertung, die in der Statistik als Recycling zählt“."
+       },
+       {
+        "statement": "Der Begriff „Urban Mining“ wurde von Solbachs Arbeitsgruppe geprägt.",
+        "answer": "n",
+        "explanation": "Nicht im Text: Der Begriff „hat sich eingebürgert“ – von wem er stammt, sagt der Text nicht. Solbachs Gruppe entwickelt den Gebäudepass; über den Ursprung des Begriffs gibt es keine Stelle."
+       },
+       {
+        "statement": "Ein Gebäudepass lässt sich für Altbauten ebenso leicht erstellen wie für Neubauten.",
+        "answer": "f",
+        "explanation": "Falsch: Für Neubauten sei das „mit geringem Mehraufwand möglich“, bei Altbauten müsse man „dagegen aufwendig Proben nehmen“."
+       },
+       {
+        "statement": "Die Fassade des Wohnheims in Wittenau besteht aus wiederverwendeten Bauteilen.",
+        "answer": "r",
+        "explanation": "Richtig: „Seine Fassadenelemente stammen aus einem abgerissenen Kaufhaus.“"
+       },
+       {
+        "statement": "Die Bewohner des Wohnheims bewerten das Gebäude überwiegend positiv.",
+        "answer": "n",
+        "explanation": "Nicht im Text: Der Text beschreibt Bauweise und Kosten des Wohnheims. Die Meinung der Bewohner kommt nirgends vor."
+       },
+       {
+        "statement": "Krall rechnet damit, dass sich das zirkuläre Bauen auch ohne staatliche Regeln durchsetzt.",
+        "answer": "f",
+        "explanation": "Falsch: „Ohne gesetzliche Vorgaben … bleibe das zirkuläre Bauen eine Sache weniger Überzeugter.“ Krall erwartet also das Gegenteil."
+       }
+      ],
+      "gist": {
+       "options": [
+        "Warum gebrauchte Baustoffe das Bauen billiger machen",
+        "Das Haus als Rohstofflager: Chancen und Hürden des zirkulären Bauens",
+        "Ein Gebäudepass für alle Altbauten"
+       ],
+       "answer": 1,
+       "explanation": "Der Text stellt die Idee vor (Gebäude als Rohstofflager) und nennt die Hindernisse: fehlendes Wissen, die Bauweise, Kosten und fehlende Anreize. Die erste Überschrift widerspricht dem Text (das Wohnheim war teurer), die dritte greift nur ein Detail heraus."
+      }
+     }
+    },
+    {
+     "id": "s11",
+     "type": "aufgaben",
+     "title": "Falsch oder nicht im Text? Zweite Runde",
+     "minutes": 9,
+     "lead": "Hier geht es nur um den häufigsten Fehler. Zu jedem kurzen Text gibt es zwei Aussagen: Bei der einen widerspricht der Text, bei der anderen schweigt er. Frage dich: Gibt es eine Stelle, die das Gegenteil sagt?",
+     "tip": "Falsch = Ich kann die Aussage mit einem Satz aus dem Text widerlegen. Nicht im Text = Ich kann sie weder belegen noch widerlegen.",
+     "items": [
+      {
+       "question": "Text: „Die Universität Thalheim vergibt jährlich zwanzig Stipendien an Studierende, deren Eltern nicht studiert haben. Die Geförderten erhalten 300 Euro im Monat und werden von einer Mentorin oder einem Mentor begleitet.“ – Aussage: Die Stipendien werden von einem Unternehmen aus der Region finanziert.",
+       "options": [
+        "richtig",
+        "falsch",
+        "nicht im Text"
+       ],
+       "answer": 2,
+       "explanation": "Woher das Geld stammt, sagt der Text nicht. Es gibt keine Stelle, die der Aussage widerspricht – und keine, die sie bestätigt."
+      },
+      {
+       "question": "Text: „Die Universität Thalheim vergibt jährlich zwanzig Stipendien an Studierende, deren Eltern nicht studiert haben. Die Geförderten erhalten 300 Euro im Monat und werden von einer Mentorin oder einem Mentor begleitet.“ – Aussage: Die Förderung besteht ausschließlich aus Geld.",
+       "options": [
+        "richtig",
+        "falsch",
+        "nicht im Text"
+       ],
+       "answer": 1,
+       "explanation": "Die Geförderten „werden von einer Mentorin oder einem Mentor begleitet“ – das widerspricht „ausschließlich aus Geld“."
+      },
+      {
+       "question": "Text: „Bei dem Versuch schnitten die Teilnehmenden, die ihre Notizen mit der Hand schrieben, im Faktentest nicht besser ab als jene, die tippten. Unterschiede zeigten sich erst bei Fragen, die Verständnis verlangten: Hier lag die Handschrift-Gruppe vorn.“ – Aussage: Bei den Verständnisfragen erzielten beide Gruppen dieselben Ergebnisse.",
+       "options": [
+        "richtig",
+        "falsch",
+        "nicht im Text"
+       ],
+       "answer": 1,
+       "explanation": "Bei den Verständnisfragen „lag die Handschrift-Gruppe vorn“. Keinen Vorsprung gab es nur im Faktentest."
+      },
+      {
+       "question": "Text: „Bei dem Versuch schnitten die Teilnehmenden, die ihre Notizen mit der Hand schrieben, im Faktentest nicht besser ab als jene, die tippten. Unterschiede zeigten sich erst bei Fragen, die Verständnis verlangten: Hier lag die Handschrift-Gruppe vorn.“ – Aussage: Die Handschrift-Gruppe notierte insgesamt weniger als die andere Gruppe.",
+       "options": [
+        "richtig",
+        "falsch",
+        "nicht im Text"
+       ],
+       "answer": 2,
+       "explanation": "Über die Menge der Notizen sagt der Text nichts. Das mag eine Erklärung für das Ergebnis sein, aber sie steht nicht da."
+      },
+      {
+       "question": "Text: „Das Museum der Universität zeigt seine Sammlung seit dem Umbau auf drei statt zwei Etagen. Der Eintritt kostet weiterhin fünf Euro.“ – Aussage: Nach dem Umbau wurde der Eintrittspreis erhöht.",
+       "options": [
+        "richtig",
+        "falsch",
+        "nicht im Text"
+       ],
+       "answer": 1,
+       "explanation": "„Weiterhin fünf Euro“ bedeutet: Der Preis ist gleich geblieben. Das widerspricht „erhöht“."
+      },
+      {
+       "question": "Text: „Das Museum der Universität zeigt seine Sammlung seit dem Umbau auf drei statt zwei Etagen. Der Eintritt kostet weiterhin fünf Euro.“ – Aussage: Seit dem Umbau kommen mehr Besucher ins Museum.",
+       "options": [
+        "richtig",
+        "falsch",
+        "nicht im Text"
+       ],
+       "answer": 2,
+       "explanation": "Mehr Fläche bedeutet nicht automatisch mehr Besucher. Der Text nennt keine Besucherzahlen."
+      },
+      {
+       "question": "Text: „Der Studiengang wurde 2019 eingerichtet; seither haben ihn 140 Personen abgeschlossen, darunter 96 Frauen.“ – Aussage: Unter den Absolventen sind Männer in der Mehrheit.",
+       "options": [
+        "richtig",
+        "falsch",
+        "nicht im Text"
+       ],
+       "answer": 1,
+       "explanation": "96 von 140 sind Frauen, also mehr als zwei Drittel. Die Zahlen im Text widerlegen die Aussage."
+      },
+      {
+       "question": "Text: „Der Studiengang wurde 2019 eingerichtet; seither haben ihn 140 Personen abgeschlossen, darunter 96 Frauen.“ – Aussage: Die meisten Absolventinnen arbeiten heute im öffentlichen Dienst.",
+       "options": [
+        "richtig",
+        "falsch",
+        "nicht im Text"
+       ],
+       "answer": 2,
+       "explanation": "Was die Absolventinnen nach dem Studium tun, erwähnt der Text nicht."
+      }
+     ]
+    },
+    {
+     "id": "s12",
+     "type": "aufgaben",
+     "title": "Richtig heißt: anders gesagt",
+     "minutes": 5,
+     "lead": "Richtige Aussagen wiederholen den Text nie wörtlich. Welche Aussage gibt den Satz aus dem Text korrekt wieder?",
+     "items": [
+      {
+       "question": "Text: „Die Zahl der Bewerbungen hat sich binnen fünf Jahren verdreifacht.“",
+       "options": [
+        "Die Bewerbungen sind in fünf Jahren um ein Drittel gestiegen.",
+        "Heute gehen dreimal so viele Bewerbungen ein wie vor fünf Jahren.",
+        "In fünf Jahren wird mit dreimal so vielen Bewerbungen gerechnet."
+       ],
+       "answer": 1,
+       "explanation": "„Verdreifacht“ = dreimal so viele. „Um ein Drittel“ wäre viel weniger, und „binnen fünf Jahren … hat sich“ beschreibt die Vergangenheit, keine Prognose."
+      },
+      {
+       "question": "Text: „Kaum ein Teilnehmer brach den Kurs ab.“",
+       "options": [
+        "Fast alle blieben bis zum Ende.",
+        "Kein einziger Teilnehmer brach den Kurs ab.",
+        "Viele Teilnehmer brachen den Kurs ab."
+       ],
+       "answer": 0,
+       "explanation": "„Kaum ein“ bedeutet „fast kein“ – einige wenige brachen also ab. „Kein einziger“ geht zu weit."
+      },
+      {
+       "question": "Text: „Das Verfahren ist nicht unumstritten.“",
+       "options": [
+        "Über das Verfahren wird nicht gestritten.",
+        "Das Verfahren ist allgemein anerkannt.",
+        "Es gibt Kritik an dem Verfahren."
+       ],
+       "answer": 2,
+       "explanation": "Doppelte Verneinung: „nicht unumstritten“ = umstritten. Es gibt also Kritiker."
+      },
+      {
+       "question": "Text: „Erst im dritten Anlauf gelang der Nachweis.“",
+       "options": [
+        "Nach drei Versuchen gab die Gruppe auf.",
+        "Der Nachweis gelang auf Anhieb.",
+        "Die ersten beiden Versuche blieben erfolglos."
+       ],
+       "answer": 2,
+       "explanation": "„Erst im dritten Anlauf“ heißt: zweimal ohne Erfolg, beim dritten Mal mit Erfolg."
+      },
+      {
+       "question": "Text: „Die Mittel wurden um die Hälfte gekürzt.“",
+       "options": [
+        "Es steht nur noch halb so viel Geld zur Verfügung.",
+        "Die Mittel wurden vollständig gestrichen.",
+        "Die Mittel wurden auf das Doppelte erhöht."
+       ],
+       "answer": 0,
+       "explanation": "„Um die Hälfte gekürzt“ = die Hälfte bleibt übrig."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "st4",
+   "title": "Fast allein",
+   "goal": "Ich kann zu einem längeren Artikel acht Aussagen ohne Hinweise beurteilen und die Überschrift bestimmen.",
+   "help": "wenig",
+   "steps": [
+    {
+     "id": "s13",
+     "type": "teil",
+     "kind": "lv3",
+     "title": "Acht Aussagen und eine Überschrift",
+     "minutes": 22,
+     "intro": "Der Text hat etwa zwei Drittel der Prüfungslänge. Es gibt keine Hilfen mehr. Nimm dir etwa 20 Minuten.",
+     "tip": "Erst die Aussagen lesen und das entscheidende Wort unterstreichen. Die Aussagen folgen dem Text. Zu jeder Aussage die Stelle suchen: sagt dasselbe → richtig, widerspricht → falsch, keine Stelle → nicht im Text. Die Überschrift zuletzt.",
+     "data": {
+      "title": "Offene Online-Kurse",
+      "text": "Als um das Jahr 2012 die ersten großen Online-Kurse amerikanischer Universitäten starteten, schien eine Revolution bevorzustehen. Vorlesungen berühmter Professoren, kostenlos und für jeden mit Internetzugang erreichbar – manche Kommentatoren sagten voraus, in fünfzig Jahren werde es weltweit nur noch zehn Hochschulen geben. Ein einziger Kurs über künstliche Intelligenz zählte damals 160 000 Anmeldungen aus mehr als 190 Ländern. Zeitungen riefen das „Jahr des Online-Kurses“ aus, und Investoren steckten Hunderte Millionen in neu gegründete Plattformen. Die Abkürzung MOOC, kurz für „Massive Open Online Course“, wurde zum Modewort der Bildungspolitik.\n\nDie Ernüchterung folgte rasch. Auswertungen der Plattformen zeigten, dass im Durchschnitt weniger als zehn Prozent der Angemeldeten einen Kurs auch abschlossen. Die Bildungsforscherin Dr. Ilka Wernström von der Universität Hagenow, die seit 2014 das Nutzungsverhalten in offenen Kursen untersucht, hält diese Zahl allerdings für irreführend. Wer sich für einen kostenlosen Kurs anmelde, gehe keinerlei Verpflichtung ein; viele wollten lediglich ein einzelnes Kapitel ansehen oder sich einen Überblick verschaffen. Betrachte man nur diejenigen, die bei der Anmeldung angaben, ein Zertifikat erwerben zu wollen, liege die Abschlussquote je nach Fach bei 40 bis 60 Prozent.\n\nSchwerer wiegt für Wernström ein anderer Befund. Die Kurse sollten Bildung für jene zugänglich machen, die keinen Zugang zu einer Hochschule haben. Tatsächlich besaßen in ihren Stichproben rund 80 Prozent der Teilnehmenden bereits einen Hochschulabschluss, und die meisten lebten in wohlhabenden Ländern. „Die Kurse erreichen vor allem Menschen, die ohnehin gelernt haben, selbstständig zu lernen“, sagt die Forscherin. Wer diese Fähigkeit nicht mitbringe, scheitere meist schon in den ersten zwei Wochen – nicht am Stoff, sondern daran, sich die Zeit einzuteilen und ohne Rückmeldung weiterzumachen. Rückmeldungen gab es in den frühen Kursen fast nur in Form automatisch ausgewerteter Tests.\n\nAn dieser Stelle setzen neuere Konzepte an. Die Fachhochschule Sennestadt bietet ihren Online-Kurs zur Statistik inzwischen in einer begleiteten Form an: Die Teilnehmenden werden in Gruppen von zwölf Personen eingeteilt, die sich einmal wöchentlich per Video mit einer Tutorin treffen. Zusätzlich gibt es feste Abgabetermine. Wer zweimal hintereinander fehlt, erhält eine persönliche Nachricht. Die Abschlussquote stieg dadurch von 12 auf 68 Prozent. Kostenlos ist das Angebot freilich nicht mehr; die Hochschule verlangt 180 Euro, um die Tutorinnen bezahlen zu können. Kursleiter Prof. Raimund Estorff sieht darin keinen Widerspruch zur ursprünglichen Idee. Offen heiße für ihn, dass niemand ein Abiturzeugnis vorlegen müsse, nicht, dass alles umsonst sei.\n\nAuch die großen Plattformen haben ihr Geschäftsmodell verändert. Die Videos lassen sich meist weiterhin gratis ansehen, doch für Prüfungen und Zertifikate werden Gebühren fällig. Manche Anbieter haben sich mit Universitäten zusammengeschlossen und vermarkten ganze Studiengänge, die mehrere Tausend Euro kosten. Zunehmend richten sich die Angebote zudem an Berufstätige, die sich in einem eng umrissenen Gebiet weiterbilden wollen, etwa in der Datenanalyse oder im Projektmanagement. Unternehmen kaufen Kurspakete für ihre Belegschaft und bilden damit für die Anbieter mittlerweile die wichtigste Einnahmequelle. Mit dem Versprechen, Bildung für alle zu schaffen, hat das nur noch wenig zu tun.\n\nFür die Hochschulen selbst blieb die Bewegung dennoch nicht folgenlos. Viele Lehrende, die für einen offenen Kurs zum ersten Mal Videos aufgenommen hatten, setzen diese nun in ihren regulären Veranstaltungen ein: Die Studierenden sehen sich den Vortrag zu Hause an, und die gemeinsame Zeit im Hörsaal wird für Übungen und Diskussionen genutzt. Fachleute sprechen vom „umgedrehten Unterricht“. Wernström hält dies für die eigentliche Wirkung der Online-Kurse. Sie hätten die Universität nicht ersetzt, wohl aber die Frage aufgeworfen, wozu man sich an einem Ort versammle, wenn der Vortrag überall verfügbar sei. Ob das umgedrehte Modell zu besseren Prüfungsergebnissen führt, ist nach ihren Worten noch nicht hinreichend untersucht; die bisherigen Studien seien zu klein und kämen zu widersprüchlichen Resultaten.\n\nEstorff zieht eine nüchterne Bilanz. Die Technik allein habe noch nie ein Bildungsproblem gelöst, meint er und erinnert daran, dass man sich schon vom Schulfernsehen der 1960er-Jahre eine Umwälzung des Unterrichts versprochen habe. Auch damals seien die Geräte bald in den Schränken verstaubt. Lernen bleibe eine soziale Angelegenheit: Menschen bräuchten jemanden, der Fragen beantworte, Fristen setze und merke, wenn sie nicht mehr erschienen. Gute Online-Kurse, so sein Fazit, seien deshalb nicht billiger als gute Präsenzlehre – nur anders.",
+      "items": [
+       {
+        "statement": "Zu Beginn rechneten manche Beobachter damit, dass die Zahl der Hochschulen drastisch sinken würde.",
+        "answer": "r",
+        "explanation": "Richtig: Manche Kommentatoren sagten voraus, „in fünfzig Jahren werde es weltweit nur noch zehn Hochschulen geben“."
+       },
+       {
+        "statement": "Nach Wernströms Ansicht gibt die durchschnittliche Abschlussquote ein zutreffendes Bild vom Erfolg der Kurse.",
+        "answer": "f",
+        "explanation": "Falsch: Wernström „hält diese Zahl allerdings für irreführend“, weil viele Angemeldete gar keinen Abschluss anstreben."
+       },
+       {
+        "statement": "Die Mehrheit der Teilnehmenden in Wernströms Stichproben hatte bereits ein Studium abgeschlossen.",
+        "answer": "r",
+        "explanation": "Richtig: „rund 80 Prozent der Teilnehmenden“ besaßen „bereits einen Hochschulabschluss“."
+       },
+       {
+        "statement": "Teilnehmende, die das selbstständige Lernen nicht gewohnt sind, geben vor allem deshalb auf, weil die Inhalte zu schwierig sind.",
+        "answer": "f",
+        "explanation": "Falsch: Sie scheitern „nicht am Stoff, sondern daran, sich die Zeit einzuteilen und ohne Rückmeldung weiterzumachen“."
+       },
+       {
+        "statement": "Der begleitete Statistikkurs in Sennestadt wird vom Land finanziell gefördert.",
+        "answer": "n",
+        "explanation": "Nicht im Text: Der Text nennt nur die Gebühr von 180 Euro, mit der die Tutorinnen bezahlt werden. Ob es zusätzlich eine staatliche Förderung gibt, bleibt offen."
+       },
+       {
+        "statement": "Die großen Plattformen verdienen heute vor allem an Firmenkunden.",
+        "answer": "r",
+        "explanation": "Richtig: Unternehmen, die Kurspakete kaufen, bilden „mittlerweile die wichtigste Einnahmequelle“."
+       },
+       {
+        "statement": "Laut Wernström ist erwiesen, dass Studierende im umgedrehten Modell bessere Prüfungsergebnisse erzielen.",
+        "answer": "f",
+        "explanation": "Falsch: Das sei „noch nicht hinreichend untersucht“; die bisherigen Studien kämen „zu widersprüchlichen Resultaten“. Wernström widerspricht also der Behauptung, es sei erwiesen."
+       },
+       {
+        "statement": "Estorff hat in den 1960er-Jahren selbst am Schulfernsehen mitgewirkt.",
+        "answer": "n",
+        "explanation": "Nicht im Text: Estorff „erinnert“ an das Schulfernsehen als Beispiel für überzogene Erwartungen. Ob er daran beteiligt war, steht nirgends."
+       }
+      ],
+      "gist": {
+       "options": [
+        "Wie Online-Kurse die Hochschulen verdrängen",
+        "Warum Online-Kurse billiger sind als Präsenzlehre",
+        "Von der Revolution zur Ergänzung: Was aus den offenen Online-Kursen wurde"
+       ],
+       "answer": 2,
+       "explanation": "Der Text zeichnet den Weg von den großen Erwartungen über die Ernüchterung bis zur heutigen Rolle der Kurse nach. Die erste Überschrift widerspricht ihm („Sie hätten die Universität nicht ersetzt“), die zweite dem Fazit Estorffs („nicht billiger … nur anders“)."
+      }
+     }
+    },
+    {
+     "id": "s14",
+     "type": "aufgaben",
+     "title": "Schnelle Runde: gemischte Aussagen",
+     "minutes": 6,
+     "lead": "Sechs kurze Texte, sechs Entscheidungen. Versuche, jede in weniger als einer Minute zu treffen – und begründe sie dir selbst mit einem Wort aus dem Text.",
+     "items": [
+      {
+       "question": "Text: „Die Untersuchung stützt sich auf Angaben von 300 Lehrkräften aus zwei Bundesländern; die Autoren betonen, dass sich die Ergebnisse nicht ohne Weiteres auf ganz Deutschland übertragen lassen.“ – Aussage: Die Autoren halten ihre Ergebnisse für alle Lehrkräfte in Deutschland für gültig.",
+       "options": [
+        "richtig",
+        "falsch",
+        "nicht im Text"
+       ],
+       "answer": 1,
+       "explanation": "Die Autoren „betonen“, dass sich die Ergebnisse „nicht ohne Weiteres … übertragen lassen“ – das Gegenteil der Aussage."
+      },
+      {
+       "question": "Text: „Zwar ist die Zahl der Studienanfänger im Fach Physik gestiegen, doch schließt nach wie vor nur jeder Zweite das Studium ab.“ – Aussage: Im Fach Physik beenden heute deutlich mehr Studierende ihr Studium erfolgreich als früher, nämlich fast alle.",
+       "options": [
+        "richtig",
+        "falsch",
+        "nicht im Text"
+       ],
+       "answer": 1,
+       "explanation": "„Nur jeder Zweite“ schließt ab – das sind 50 Prozent, nicht „fast alle“. „Nach wie vor“ zeigt außerdem, dass sich der Anteil nicht verändert hat."
+      },
+      {
+       "question": "Text: „Das Institut finanziert sich zu zwei Dritteln aus öffentlichen Mitteln.“ – Aussage: Das restliche Drittel des Budgets stammt aus Spenden.",
+       "options": [
+        "richtig",
+        "falsch",
+        "nicht im Text"
+       ],
+       "answer": 2,
+       "explanation": "Woher das übrige Drittel kommt, sagt der Text nicht. Es könnten Spenden sein, aber auch Aufträge oder Gebühren."
+      },
+      {
+       "question": "Text: „Nicht zuletzt dank der neuen Buslinie hat sich die Zahl der Besucher erhöht.“ – Aussage: Die Buslinie hat zum Anstieg der Besucherzahl beigetragen.",
+       "options": [
+        "richtig",
+        "falsch",
+        "nicht im Text"
+       ],
+       "answer": 0,
+       "explanation": "„Nicht zuletzt dank“ bedeutet: Die Buslinie ist ein wichtiger Grund. Die Aussage sagt dasselbe mit „beigetragen“."
+      },
+      {
+       "question": "Text: „Die Dekanin räumte ein, dass die Umstellung schlecht vorbereitet gewesen sei.“ – Aussage: Die Dekanin verteidigte die Vorbereitung der Umstellung.",
+       "options": [
+        "richtig",
+        "falsch",
+        "nicht im Text"
+       ],
+       "answer": 1,
+       "explanation": "„Einräumen“ heißt zugeben. Wer zugibt, dass etwas schlecht vorbereitet war, verteidigt es nicht."
+      },
+      {
+       "question": "Text: „Der Preis wird alle zwei Jahre verliehen und ist mit 10 000 Euro dotiert.“ – Aussage: Die Preisträger werden von einer internationalen Jury ausgewählt.",
+       "options": [
+        "richtig",
+        "falsch",
+        "nicht im Text"
+       ],
+       "answer": 2,
+       "explanation": "Der Text nennt Rhythmus und Preisgeld. Wer die Preisträger auswählt, kommt nicht vor."
+      }
+     ]
+    },
+    {
+     "id": "s15",
+     "type": "info",
+     "title": "35 Minuten gut nutzen",
+     "minutes": 4,
+     "text": "Teil 3 ist lang, aber du musst den Text nicht zweimal lesen. So kommst du mit etwa 35 Minuten aus:\n\n3 Minuten: alle elf Aussagen lesen und in jeder das entscheidende Wort unterstreichen – Zahlen, Namen, „alle“, „nur“, „muss“, „belegt“.\n\n25 Minuten: den Text abschnittsweise lesen. Nach jedem Absatz prüfst du, ob eine der nächsten Aussagen dazu gehört. Weil die Aussagen dem Text folgen, brauchst du immer nur die nächsten zwei im Blick zu haben. Schreibe die Nummer der Aussage an den Rand der Stelle.\n\n4 Minuten: offene Aussagen klären. Hast du zwischen den Stellen zu Aussage 6 und Aussage 8 keine Stelle für Aussage 7 gefunden, spricht viel für „nicht im Text“.\n\n3 Minuten: die Überschrift wählen und alles auf den Antwortbogen übertragen.",
+     "rules": [
+      {
+       "rule": "Suche nie den ganzen Text nach einer Aussage ab.",
+       "example": "Die Stelle zu Aussage 7 liegt zwischen den Stellen zu Aussage 6 und Aussage 8. Steht dort nichts, ist die Antwort „nicht im Text“."
+      },
+      {
+       "rule": "Entscheide die Überschrift erst am Schluss.",
+       "example": "Erst wenn du den ganzen Text kennst, siehst du, welche Überschrift zu eng ist."
+      },
+      {
+       "rule": "Kreuze immer etwas an.",
+       "example": "Es gibt keinen Punktabzug für falsche Antworten."
+      }
+     ],
+     "items": [
+      {
+       "question": "Du hast die Stelle zu Aussage 4 im dritten Absatz und die Stelle zu Aussage 6 im fünften Absatz gefunden. Wo suchst du nach Aussage 5?",
+       "options": [
+        "im ganzen Text",
+        "zwischen dem dritten und dem fünften Absatz",
+        "im letzten Absatz"
+       ],
+       "answer": 1,
+       "explanation": "Die Aussagen stehen in der Reihenfolge des Textes. Die Stelle zu Aussage 5 kann nur zwischen den beiden anderen liegen."
+      },
+      {
+       "question": "In diesem Bereich findest du nichts zu Aussage 5 – weder eine Bestätigung noch einen Widerspruch. Was kreuzt du an?",
+       "options": [
+        "richtig",
+        "falsch",
+        "nicht im Text"
+       ],
+       "answer": 2,
+       "explanation": "Wenn es an der erwarteten Stelle keine passende Information gibt, ist „nicht im Text“ die begründete Antwort. „Falsch“ darfst du nur ankreuzen, wenn der Text widerspricht."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "st5",
+   "title": "Wie in der Prüfung",
+   "goal": "Ich kann zu einem Artikel von über 1000 Wörtern elf Aussagen in 35 Minuten beurteilen und die beste Überschrift wählen.",
+   "help": "keine",
+   "steps": [
+    {
+     "id": "s16",
+     "type": "info",
+     "title": "Vor dem Start",
+     "minutes": 2,
+     "text": "Jetzt arbeitest du unter Prüfungsbedingungen: ein Artikel von gut 1000 Wörtern, elf Aussagen, eine Frage zur Überschrift, 35 Minuten. Es gibt keine Hilfen und keinen Tipp.\n\nArbeite ohne Wörterbuch und ohne Pause. Unbekannte Wörter überspringst du – für die Aussagen brauchst du sie fast nie. Kreuze bei jeder Aussage etwas an, auch wenn du unsicher bist.\n\nLies nach der Auswertung alle zwölf Erklärungen. Notiere dir bei jedem Fehler, welcher Art er war: „falsch“ und „nicht im Text“ verwechselt, ein kleines Wort überlesen oder eine Meinung der falschen Person zugeschrieben?"
+    },
+    {
+     "id": "s17",
+     "type": "teil",
+     "kind": "lv3",
+     "title": "Detailverstehen in Prüfungslänge",
+     "minutes": 35,
+     "seconds": 2100,
+     "data": {
+      "title": "Wie die Wissenschaft sich selbst prüft",
+      "text": "Bevor ein wissenschaftlicher Aufsatz in einer Fachzeitschrift erscheint, wird er von Fachkolleginnen und Fachkollegen begutachtet. Dieses Verfahren, international als „Peer Review“ bekannt, gilt als das wichtigste Qualitätssiegel der Forschung. Wer sich um eine Professur bewirbt oder Fördergelder beantragt, wird an der Zahl seiner begutachteten Veröffentlichungen gemessen. Umso erstaunlicher ist, wie wenig über die Wirksamkeit des Verfahrens bekannt ist – und wie jung es in seiner heutigen Form ist.\n\nZwar ließen schon gelehrte Gesellschaften des 18. Jahrhunderts eingereichte Abhandlungen von ihren Mitgliedern prüfen. Zur allgemeinen Regel wurde die externe Begutachtung jedoch erst nach dem Zweiten Weltkrieg, als die Zahl der Forschenden und der Manuskripte sprunghaft anstieg und die Herausgeber nicht mehr alles selbst beurteilen konnten. Noch in den 1950er-Jahren entschieden die Redaktionen angesehener Zeitschriften in den meisten Fällen allein. Ein angesehener Physiker soll sich damals sogar empört geweigert haben, seinen Aufsatz einem ungenannten Fachmann vorlegen zu lassen. Die Wissenschaftshistorikerin Prof. Dorothea Imhoff von der Universität Lüdenstein spricht deshalb von einer „erfundenen Tradition“: Ein Verfahren, das kaum siebzig Jahre alt sei, werde behandelt, als gehöre es seit jeher zum Wesen der Wissenschaft.\n\nDer Ablauf ist rasch beschrieben. Die Redaktion prüft zunächst, ob ein Manuskript zum Profil der Zeitschrift passt, und lehnt einen beträchtlichen Teil bereits an dieser Stelle ab. Die übrigen Texte gehen an zwei oder drei Gutachter, die in der Regel anonym bleiben. Sie beurteilen, ob die Methoden angemessen und die Schlüsse durch die Daten gedeckt sind, und empfehlen Annahme, Überarbeitung oder Ablehnung. Häufig durchläuft ein Text zwei oder drei solcher Runden, bis er angenommen wird. Die Entscheidung trifft am Ende die Herausgeberin oder der Herausgeber. Bezahlt werden die Gutachter für ihre Arbeit üblicherweise nicht; sie gilt als selbstverständlicher Dienst an der Gemeinschaft der Forschenden.\n\nGenau hier liegt nach Ansicht vieler Beteiligter das drängendste Problem. Die Zahl der eingereichten Aufsätze wächst seit Jahrzehnten schneller als die Zahl derer, die sie begutachten können. Der Biochemiker Dr. Thore Vanselow, der eine mittelgroße Fachzeitschrift herausgibt, muss nach eigenen Angaben inzwischen durchschnittlich zwölf Personen anfragen, um zwei Zusagen zu erhalten; vor zehn Jahren hätten fünf Anfragen genügt. Verschärft werde die Lage dadurch, dass sich die Anfragen auf wenige bekannte Namen konzentrierten, während viele qualifizierte Forschende, etwa an kleineren Hochschulen oder in Ländern außerhalb Europas und Nordamerikas, nie gefragt würden. Die Folge seien lange Wartezeiten: Zwischen Einreichung und Entscheidung vergingen in seinem Fach nicht selten acht Monate. Für Nachwuchsforschende mit befristeten Verträgen, deren Weiterbeschäftigung von Veröffentlichungen abhängt, könne eine solche Verzögerung über die Laufbahn entscheiden.\n\nHinzu kommen Zweifel an der Zuverlässigkeit der Urteile. In einem viel beachteten Versuch schickte eine medizinische Zeitschrift ein Manuskript, in das absichtlich acht schwerwiegende Fehler eingebaut worden waren, an mehr als 200 ihrer Gutachter. Im Durchschnitt wurden zwei der Fehler entdeckt; kein einziger Gutachter fand alle, und etwa jeder sechste bemerkte gar keinen. Das Ergebnis wurde vielfach als Beleg dafür gelesen, dass die Begutachtung ihren Zweck verfehle. Andere Untersuchungen ergaben, dass zwei Gutachter desselben Textes kaum häufiger übereinstimmen, als es der Zufall erwarten ließe. Imhoff warnt allerdings davor, daraus zu schließen, das Verfahren sei wertlos. Begutachtung könne grobe Mängel aussortieren und Texte verbessern; als Garantie für die Richtigkeit eines Ergebnisses sei sie nie gedacht gewesen. Dieses Missverständnis herrsche vor allem in der Öffentlichkeit, wo „begutachtet“ oft mit „bewiesen“ gleichgesetzt werde.\n\nUmstritten ist ferner die Anonymität. In den meisten Fächern kennen die Gutachter die Namen der Autoren, nicht aber umgekehrt. Kritiker wenden ein, dies begünstige bekannte Namen und renommierte Einrichtungen. Tatsächlich zeigte ein Experiment in der Informatik, dass Beiträge prominenter Forschender deutlich seltener zur Annahme empfohlen wurden, wenn die Gutachter nicht wussten, von wem sie stammten. Einige Zeitschriften verbergen deshalb inzwischen auch die Identität der Autoren. Vanselow hält das in kleinen Fachgebieten für wenig wirksam: Wer seit Jahren an derselben Frage arbeite, sei an Thema, Methode und zitierten Vorarbeiten leicht zu erkennen.\n\nDen entgegengesetzten Weg gehen Zeitschriften, die auf völlige Offenheit setzen. Sie veröffentlichen die Gutachten zusammen mit dem Aufsatz, teils mit den Namen der Verfasser. Die Befürworter erhoffen sich davon sorgfältigere und sachlichere Urteile, denn wer mit seinem Namen einstehe, formuliere überlegter. Erste Auswertungen stützen diese Erwartung nur teilweise. Die Qualität der Gutachten, gemessen an Ausführlichkeit und Begründung, nahm in einer Studie mit rund 500 Fällen leicht zu. Zugleich sank jedoch die Bereitschaft, überhaupt ein Gutachten zu übernehmen, spürbar. Besonders jüngere Forschende scheuten sich, die Arbeit einflussreicher Kollegen offen zu kritisieren, von denen später womöglich ihre eigene Berufung abhänge. Manche Zeitschriften überlassen es deshalb den Gutachtern, ob sie ihren Namen nennen wollen.\n\nEine weitere Entwicklung stellt die Reihenfolge des Verfahrens infrage. In der Physik ist es seit den 1990er-Jahren üblich, Manuskripte schon vor der Begutachtung auf einem frei zugänglichen Server abzulegen; andere Fächer, zuletzt auch die Lebenswissenschaften, sind diesem Beispiel gefolgt. Solche Vorabveröffentlichungen beschleunigen den Austausch erheblich, weil neue Ergebnisse sofort diskutiert werden können. Während einer Epidemie etwa kann es entscheidend sein, dass Daten nicht erst nach Monaten zugänglich werden. Sie bergen aber die Gefahr, dass ungeprüfte Befunde von Medien aufgegriffen und als gesicherte Erkenntnis verbreitet werden. Vanselow sieht die Verantwortung dafür weniger bei den Forschenden als bei den Redaktionen der Zeitungen und Sender, die den Unterschied kenntlich machen müssten.\n\nWie ließe sich die Begutachtung stärken? Imhoff plädiert dafür, die Tätigkeit sichtbar zu machen und bei Berufungen anzurechnen. Denkbar seien etwa öffentliche Verzeichnisse, in denen Forschende ihre Gutachtertätigkeit nachweisen könnten. Solange allein die eigenen Veröffentlichungen zählten, sei jede Stunde, die man fremden Texten widme, aus Sicht der Karriere verlorene Zeit. Vanselow geht einen Schritt weiter und befürwortet ein Honorar, wie es einige wirtschaftswissenschaftliche Zeitschriften bereits zahlen. Imhoff lehnt dies ab. Bezahlung, fürchtet sie, werde vor allem jene anziehen, die viele Gutachten in kurzer Zeit schreiben, und damit die Gründlichkeit eher mindern als fördern.\n\nEinig sind sich beide darin, dass sich das Verfahren nicht ersatzlos streichen lässt. Niemand könne heute die Flut der Veröffentlichungen ohne Vorauswahl überblicken. Die Begutachtung werde sich aber wandeln müssen: weg von einem einmaligen Urteil hinter verschlossenen Türen, hin zu einer fortlaufenden Prüfung, die auch nach dem Erscheinen eines Aufsatzes nicht endet. Dass Fehler in veröffentlichten Arbeiten entdeckt und korrigiert werden, sei kein Versagen des Systems, sagt Imhoff, sondern der Normalfall von Wissenschaft. Bedenklich werde es erst, wenn niemand mehr nachprüfe, was einmal gedruckt worden sei.",
+      "items": [
+       {
+        "statement": "Begutachtete Veröffentlichungen spielen für wissenschaftliche Karrieren eine wichtige Rolle.",
+        "answer": "r",
+        "explanation": "Richtig: Wer sich um eine Professur bewirbt oder Fördergelder beantragt, „wird an der Zahl seiner begutachteten Veröffentlichungen gemessen“."
+       },
+       {
+        "statement": "Die Begutachtung durch externe Fachleute ist bei Fachzeitschriften seit dem 18. Jahrhundert allgemein üblich.",
+        "answer": "f",
+        "explanation": "Falsch: Im 18. Jahrhundert gab es nur Vorläufer. „Zur allgemeinen Regel wurde die externe Begutachtung jedoch erst nach dem Zweiten Weltkrieg.“"
+       },
+       {
+        "statement": "Die Gutachter für ein Manuskript werden von den Autoren selbst vorgeschlagen.",
+        "answer": "n",
+        "explanation": "Nicht im Text: Der Text sagt nur, dass die Texte „an zwei oder drei Gutachter“ gehen. Wer diese auswählt oder vorschlägt, wird nicht erwähnt."
+       },
+       {
+        "statement": "Gutachter arbeiten in der Regel unentgeltlich.",
+        "answer": "r",
+        "explanation": "Richtig: „Bezahlt werden die Gutachter für ihre Arbeit üblicherweise nicht.“"
+       },
+       {
+        "statement": "Vanselows Zeitschrift hat wegen der langen Wartezeiten bereits Autoren an andere Zeitschriften verloren.",
+        "answer": "n",
+        "explanation": "Nicht im Text: Vanselow nennt die langen Wartezeiten und ihre Folgen für Nachwuchsforschende. Dass Autoren zu anderen Zeitschriften abgewandert wären, steht nirgends."
+       },
+       {
+        "statement": "In dem beschriebenen Versuch entdeckten einzelne Gutachter sämtliche eingebauten Fehler.",
+        "answer": "f",
+        "explanation": "Falsch: „Kein einziger Gutachter fand alle“ – im Durchschnitt wurden nur zwei von acht Fehlern entdeckt."
+       },
+       {
+        "statement": "In einem Experiment wurden Arbeiten bekannter Forschender seltener positiv beurteilt, wenn die Gutachter die Namen nicht kannten.",
+        "answer": "r",
+        "explanation": "Richtig: Beiträge prominenter Forschender wurden „deutlich seltener zur Annahme empfohlen …, wenn die Gutachter nicht wussten, von wem sie stammten“."
+       },
+       {
+        "statement": "Die offene Begutachtung führte in der genannten Studie dazu, dass mehr Forschende bereit waren, ein Gutachten zu schreiben.",
+        "answer": "f",
+        "explanation": "Falsch: Die Qualität nahm leicht zu, aber „zugleich sank … die Bereitschaft, überhaupt ein Gutachten zu übernehmen, spürbar“."
+       },
+       {
+        "statement": "Die meisten Vorabveröffentlichungen erscheinen später unverändert in einer Fachzeitschrift.",
+        "answer": "n",
+        "explanation": "Nicht im Text: Der Text nennt Nutzen und Gefahr der Vorabveröffentlichungen. Was später aus ihnen wird, kommt nicht vor."
+       },
+       {
+        "statement": "Imhoff und Vanselow sprechen sich beide dafür aus, Gutachter zu bezahlen.",
+        "answer": "f",
+        "explanation": "Falsch: Vanselow „befürwortet ein Honorar“, aber „Imhoff lehnt dies ab“, weil Bezahlung die Gründlichkeit mindern könne."
+       },
+       {
+        "statement": "Nach Imhoffs Auffassung gehört es zum normalen Gang der Wissenschaft, dass Fehler nachträglich berichtigt werden.",
+        "answer": "r",
+        "explanation": "Richtig: Dass Fehler „entdeckt und korrigiert werden, sei kein Versagen des Systems, … sondern der Normalfall von Wissenschaft“."
+       }
+      ],
+      "gist": {
+       "options": [
+        "Peer Review: ein jahrhundertealtes Verfahren, das sich bewährt hat",
+        "Geprüft, aber nicht bewiesen: Die wissenschaftliche Begutachtung und ihre Grenzen",
+        "Warum Vorabveröffentlichungen die Fachzeitschriften ablösen"
+       ],
+       "answer": 1,
+       "explanation": "Der Text beschreibt das Verfahren, seine Schwächen (Überlastung, unzuverlässige Urteile, Anonymität) und mögliche Reformen; „begutachtet“ sei nicht „bewiesen“. Die erste Überschrift widerspricht dem Text doppelt (das Verfahren ist jung und hat Schwächen), die dritte greift nur einen Absatz heraus und behauptet etwas, das dort nicht steht."
+      }
+     }
+    },
+    {
+     "id": "s18",
+     "type": "info",
+     "title": "Auswertung: Wie geht es weiter?",
+     "minutes": 5,
+     "text": "Zähle deine richtigen Antworten und rechne mit 2 Punkten pro Aufgabe; zu erreichen sind 24 Punkte.\n\n20 bis 24 Punkte (10 bis 12 richtig): Du beherrschst diesen Prüfungsteil. Achte nur noch darauf, die 35 Minuten einzuhalten.\n\n16 oder 18 Punkte (8 oder 9 richtig): Das liegt über der Bestehensgrenze von 60 Prozent. Sieh dir deine Fehler an: Meist sind es zwei oder drei Verwechslungen von „falsch“ und „nicht im Text“.\n\n14 Punkte oder weniger: Wiederhole die Runden „Richtig, falsch oder nicht im Text?“ (Stufe 1) und „Falsch oder nicht im Text?“ (Stufe 3), danach den Text aus Stufe 4. Schreibe diesmal zu jeder Aussage die Zeile der Textstelle auf – oder „keine Stelle“.\n\nZähle auch, wie oft du „nicht im Text“ angekreuzt hast. In der Prüfung trifft diese Antwort meist auf zwei bis vier der elf Aussagen zu. Hast du sie nie gewählt, traust du dem Text zu viel zu; hast du sie sechsmal gewählt, liest du vermutlich nicht genau genug nach Umschreibungen.\n\nDer nächste Schritt sind die Modelltests auf der Seite „Prüfung“. Dort bearbeitest du alle drei Leseteile und die Sprachbausteine am Stück in 90 Minuten.",
+     "rules": [
+      {
+       "rule": "„Falsch“ angekreuzt, richtig wäre „nicht im Text“?",
+       "example": "Du hast aus dem Text etwas gefolgert, das dort nicht steht. Wiederhole „Falsch oder nicht im Text? Zweite Runde“."
+      },
+      {
+       "rule": "„Richtig“ angekreuzt, richtig wäre „falsch“?",
+       "example": "Meist war es ein kleines Wort: alle, nur, mindestens, muss. Wiederhole „Der Geltungsbereich“ und „Kleine Wörter, große Wirkung“."
+      },
+      {
+       "rule": "Eine Meinung der falschen Person zugeschrieben?",
+       "example": "Wiederhole „Wer sagt das? Wiedergegebene Meinungen“ und markiere im Text die Namen farbig."
+      },
+      {
+       "rule": "Überschrift falsch?",
+       "example": "Wiederhole „Die beste Überschrift finden“ und prüfe jede Überschrift gegen den ersten und den letzten Absatz."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

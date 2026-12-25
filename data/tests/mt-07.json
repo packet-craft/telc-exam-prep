@@ -1,0 +1,968 @@
+{
+ "id": "mt-07",
+ "title": "Modelltest 7",
+ "description": "Ein anspruchsvoller Test über Geld und Vertrauen, Erinnerungskultur, Algorithmen und ihre Verzerrungen, Verwaltungssprache, Postwachstum, Sprache und Denken sowie Quantencomputer.",
+ "color": "sky",
+ "difficulty": "extrem",
+ "lv1": {
+  "title": "Ein Versprechen auf Papier",
+  "text": "Wer einen Geldschein gegen das Licht hält, entdeckt Wasserzeichen, Sicherheitsfäden und Hologramme, aber nichts, was seinen Wert erklären würde. Das bedruckte Papier selbst kostet in der Herstellung nur wenige Cent und ließe sich, für sich genommen, zu nichts gebrauchen. {1} Ökonomen beantworten diese Frage seit Langem mit dem Verweis auf drei Funktionen: Geld diene als Tauschmittel, als Recheneinheit und als Wertaufbewahrungsmittel. So einleuchtend diese Aufzählung ist, sie beschreibt lediglich, was Geld leistet, nicht aber, worauf diese Leistung beruht.\n\nDie ältere Lehrmeinung suchte die Antwort im Material. Münzen aus Gold oder Silber, so die Vorstellung, seien deshalb begehrt gewesen, weil das Metall auch ohne Prägung etwas gegolten habe. {2} Schon in den frühen Hochkulturen wurden Schulden auf Tontafeln verzeichnet, lange bevor die erste Münze geprägt war, und niemand wäre auf den Gedanken gekommen, den Ton für kostbar zu halten. Geld, so legen es diese Befunde nahe, ist seinem Ursprung nach weniger ein Ding als eine Beziehung: ein übertragbares Versprechen.\n\nEin Versprechen aber ist nur so viel wert wie die Erwartung, dass es eingelöst wird. Wer heute einen Schein annimmt, tut dies in der Annahme, dass morgen ein anderer ihn ebenso bereitwillig entgegennehmen wird. {3} Solange alle so denken, trägt sich das Gefüge gewissermaßen selbst; die Soziologin Marit Olbrecht spricht von einer „Konvention ohne Urheber“. Gerade darin liegt indes seine Verwundbarkeit.\n\nDenn was sich selbst trägt, kann auch in sich zusammenfallen. Die Geschichte der Geldentwertung ist reich an Belegen dafür. Steigen die Preise über längere Zeit spürbar, beginnen die Menschen, ihr Verhalten darauf einzustellen. {4} Dadurch erhöht sich die Nachfrage, was die Preise weiter in die Höhe treibt und die ursprüngliche Befürchtung nachträglich bestätigt. In extremen Fällen, etwa in den großen Hyperinflationen des zwanzigsten Jahrhunderts, wurden Löhne schließlich täglich ausgezahlt und noch am selben Vormittag ausgegeben, weil sie am Abend bereits einen Teil ihrer Kaufkraft eingebüßt hatten.\n\nVor diesem Hintergrund wird verständlich, weshalb Notenbanken so großen Wert auf ihre öffentlichen Äußerungen legen. Ihre Ankündigungen sollen die Erwartungen der Bevölkerung verankern, noch ehe ein einziger Zinssatz verändert worden ist. {5} Verspielt eine Notenbank dagegen ihre Glaubwürdigkeit, etwa weil sie dem Drängen einer Regierung nachgibt, so lässt sich das Verlorene, wenn überhaupt, nur um den Preis schmerzhafter Eingriffe zurückgewinnen. Vertrauen, so ließe sich zuspitzen, ist das eigentliche Kapital einer Notenbank, auch wenn es in keiner Bilanz erscheint.\n\nMan mag es für beunruhigend halten, dass die Stabilität ganzer Volkswirtschaften an etwas so Flüchtigem hängt wie einer geteilten Überzeugung. {6} Auch Gesetze, Verträge und Ämter bestehen nur, solange hinreichend viele Menschen sich so verhalten, als bestünden sie. Geld ist insofern kein Sonderfall, sondern das vielleicht anschaulichste Beispiel dafür, dass Vertrauen ein Gut ist, das sich weitaus leichter verbrauchen als erneuern lässt.",
+  "options": [
+   "Deshalb schieben sie größere Ausgaben auf und legen ihr Geld lieber für schlechtere Zeiten zurück.",
+   "Dieser wiederum verlässt sich auf einen Dritten, und so setzt sich die Kette ins Unabsehbare fort.",
+   "Doch in dieser Hinsicht unterscheidet sich das Geld kaum von anderen Errungenschaften des Zusammenlebens.",
+   "Weshalb also lässt sich ein Händler darauf ein, dafür Waren von weit höherem Wert herzugeben?",
+   "Diese Garantie des Landesherrn ließ sich freilich nur durch den Materialwert der Münzen glaubhaft absichern.",
+   "Sie ziehen Anschaffungen vor, weil sie fürchten, für denselben Betrag bald weniger zu bekommen.",
+   "Historische Funde lassen an dieser Deutung allerdings erhebliche Zweifel aufkommen.",
+   "Gelingt dies, so bleiben Lohnforderungen und Preisaufschläge maßvoll, und die Teuerung ebbt beinahe von selbst ab."
+  ],
+  "answers": [
+   3,
+   6,
+   1,
+   5,
+   7,
+   2
+  ],
+  "explanations": [
+   "Der Folgesatz spricht von „diese Frage“; also muss in der Lücke eine Frage stehen. „Dafür“ greift das billige Papier auf, „also“ zieht die Folgerung aus dem geringen Herstellungswert.",
+   "„Diese Deutung“ meint die zuvor referierte Lehrmeinung vom Materialwert; „allerdings“ leitet den Einwand ein. Die „historischen Funde“ werden danach mit den Tontafeln belegt und als „diese Befunde“ wieder aufgenommen.",
+   "„Dieser“ kann sich nur auf „ein anderer“ im Satz davor beziehen (maskulin, Singular). Die „Kette“ der Erwartungen erklärt, warum es danach heißt: „Solange alle so denken“.",
+   "„Sie“ sind „die Menschen“, und der Satz nennt die angekündigte Verhaltensänderung. Nur vorgezogene Käufe passen zu „Dadurch erhöht sich die Nachfrage“; „fürchten“ wird als „die ursprüngliche Befürchtung“ wieder aufgegriffen. Der Satz vom Aufschieben und Sparen würde die Nachfrage senken.",
+   "„Dies“ bezieht sich auf das Verankern der Erwartungen. Der folgende Satz setzt mit „dagegen“ den Misserfolg („Verspielt eine Notenbank …“) dem hier beschriebenen Gelingen entgegen.",
+   "„Doch“ relativiert die Beunruhigung des Vorsatzes; die „anderen Errungenschaften des Zusammenlebens“ werden danach mit „Auch Gesetze, Verträge und Ämter“ aufgezählt, und „kein Sonderfall“ zieht das Fazit."
+  ]
+ },
+ "lv2": {
+  "title": "Fünf Wege, über Erinnerung zu forschen",
+  "sections": [
+   "Der wohl einflussreichste Zugang fragt nach den Kristallisationspunkten kollektiver Erinnerung. Gemeint sind damit keineswegs nur Denkmäler und Schlachtfelder, sondern ebenso Lieder, Feiertage, Schulbücher oder Redewendungen – alles, woran eine Gemeinschaft ihr Bild von der eigenen Vergangenheit heftet. Untersucht wird nicht, was an einem solchen Ort tatsächlich geschah, sondern wie sich seine Deutung im Laufe der Zeit gewandelt hat und weshalb manches Ereignis zum Symbol aufstieg, während anderes verblasste. Die Vergangenheit selbst tritt dabei hinter die Geschichte ihrer Aneignung zurück. Die Stärke des Verfahrens liegt in seiner Anschaulichkeit; seine Schwäche offenbart sich in den vielbändigen Sammelwerken, die aus ihm hervorgegangen sind. Wer nämlich hundert solcher Orte zusammenstellt, befindet zwangsläufig darüber, was dazugehört, und liefert damit ungewollt jenen Kanon, dessen Entstehung er eigentlich nur nachzeichnen wollte. Hinzu kommt, dass derartige Inventare lange an den Grenzen der Nation haltmachten, als ließe sich Erinnerung säuberlich nach Staaten sortieren.",
+   "Einen anderen Weg beschreitet die Forschung, die Erinnerung dort aufsucht, wo sie erzählt wird: im lebensgeschichtlichen Interview. Lange galt das Gespräch mit Zeitzeugen als unzuverlässige Notlösung für Fälle, in denen Akten fehlten. Zu subjektiv, zu lückenhaft, zu sehr vom Nachhinein gefärbt, lautete das Urteil. Inzwischen hat sich die Bewertung nahezu umgekehrt. Dass Befragte Daten verwechseln, Erlebtes mit später Gelesenem verschmelzen und ihre Geschichte von Mal zu Mal anders erzählen, gilt nicht länger als Makel, sondern als der eigentliche Erkenntnisgewinn: An den Abweichungen lasse sich ablesen, so die Historikerin Jelka Brandhorst, welche Bedeutung ein Mensch dem Erlebten heute beimesse. Das Interview gibt demnach weniger über das Damals Auskunft als über das Verhältnis der Gegenwart zu ihm. Freilich arbeitet dieser Zugang gegen die Uhr. Für die erste Hälfte des zwanzigsten Jahrhunderts stehen kaum noch Gesprächspartner zur Verfügung, und ob Aufzeichnungen, an die sich keine Nachfrage mehr richten lässt, das lebendige Gegenüber ersetzen können, ist in der Zunft durchaus umstritten.",
+   "Wieder andere Arbeiten richten den Blick auf die Weitergabe von Erinnerung im engsten Kreis. Was am Küchentisch über die Großeltern erzählt wird, folgt, wie Befragungen über mehrere Generationen hinweg nahelegen, eigenen Gesetzen. Maßgeblich ist dort nicht, was belegt ist, sondern was sich mit der Zuneigung zu den Angehörigen verträgt. In einer viel beachteten Untersuchung des Instituts für Gedächtnisforschung in Lindenau konnten Enkel die historischen Tatsachen, die sie in der Schule gelernt hatten, zwar mühelos wiedergeben; sobald jedoch von den eigenen Angehörigen die Rede war, verwandelten sich Mitläufer in stille Helfer und Zuschauer in Opfer der Umstände. Wissen und Gewissheit, so das Fazit, lägen in getrennten Schubladen: Das staatlich geförderte Gedenken vermittle Kenntnisse, ohne die zu Hause gepflegten Bilder zu berühren, ja es könne diese sogar festigen, weil die Nachkommen ihre Verwandten umso entschiedener von dem Gelernten ausnähmen. Kritiker wenden ein, die Ergebnisse stützten sich auf vergleichsweise wenige Familien und ließen sich schwerlich verallgemeinern. Ob das Muster auch bei den Urenkeln fortbesteht, wird derzeit untersucht.",
+   "Nüchterner, mitunter auch misstrauischer, geht ein Zugang vor, der Erinnerung als Feld politischer Auseinandersetzung begreift. Gefragt wird hier, wer über Gedenktage, Straßennamen und Lehrpläne entscheidet, welche Gruppen sich Gehör verschaffen und wessen Geschichte unerzählt bleibt. Vergangenheit erscheint in dieser Perspektive als Ressource, mit der sich Ansprüche begründen, Gegner in Misskredit bringen und Mehrheiten gewinnen lassen. Entsprechend richtet sich das Interesse auf Parlamentsdebatten, Kommissionen und Verbände, weniger auf die Erinnernden selbst. Kaum ein öffentlicher Streit um ein Denkmal, so die Annahme, drehe sich wirklich um das Denkmal. Der Ertrag solcher Analysen ist unbestritten, haben sie doch gezeigt, wie rasch sich die offizielle Lesart der Vergangenheit nach einem Regierungswechsel verschieben kann. Ihre Vertreter gestehen indes selbst zu, dass der Blick auf Interessen leicht zur fixen Idee wird. Wer hinter jeder Kranzniederlegung ein Kalkül vermutet, dem entgeht, dass Menschen auch aus Trauer, Scham oder Verbundenheit erinnern – Beweggründe, die sich einer Kosten-Nutzen-Rechnung entziehen.",
+   "Der jüngste Zugang schließlich löst die Erinnerung aus dem Rahmen des einzelnen Landes. Seine Vertreter verweisen darauf, dass in Einwanderungsgesellschaften Menschen zusammenleben, deren Familiengeschichten auf ganz unterschiedliche Vergangenheiten zurückgehen, und dass Bilder, Filme und Zeugnisse längst über Grenzen und Plattformen hinweg zirkulieren. Erinnerungen, so die zentrale These, stünden einander dabei nicht wie Bewerber um einen begrenzten Platz gegenüber. Vielmehr habe die öffentliche Beschäftigung mit einem historischen Unrecht häufig erst die Sprache und die Formen bereitgestellt, in denen sich anderes, bis dahin beschwiegenes Leid artikulieren konnte. Diese Sichtweise hat der Forschung zahlreiche neue Gegenstände erschlossen, von der Erinnerung an koloniale Gewalt bis zu den Erzählungen eingewanderter Familien. Skeptiker geben allerdings zu bedenken, dass sie handfeste Verteilungskämpfe um Fördermittel, Sendezeit und Unterrichtsstunden allzu harmonisch übergehe und dass eine Erinnerung, die überall zugleich zu Hause sein soll, am Ende nirgends mehr verbindlich sei."
+  ],
+  "items": [
+   {
+    "statement": "… räumen die Anhänger eines Ansatzes selbst ein, dass ihre Sichtweise aufrichtige Motive leicht ausblendet?",
+    "answer": 3,
+    "explanation": "Abschnitt d: „Ihre Vertreter gestehen indes selbst zu“, dass, wer überall Kalkül vermutet, Trauer, Scham oder Verbundenheit übersieht. In a und e kommt die Kritik vom Verfasser bzw. von „Skeptikern“, nicht von den Vertretern selbst."
+   },
+   {
+    "statement": "… wird der Wert einer Quelle gerade aus ihrer mangelnden Faktentreue abgeleitet?",
+    "answer": 1,
+    "explanation": "Abschnitt b: Verwechslungen und wechselnde Erzählungen gelten „nicht länger als Makel, sondern als der eigentliche Erkenntnisgewinn“. In c verzerren die Enkel zwar ebenfalls, doch wird dies als Befund beschrieben, nicht als Vorzug einer Quelle."
+   },
+   {
+    "statement": "… wird die Vorstellung zurückgewiesen, die Aufmerksamkeit für ein Ereignis gehe zwangsläufig zulasten eines anderen?",
+    "answer": 4,
+    "explanation": "Abschnitt e: Erinnerungen stünden einander „nicht wie Bewerber um einen begrenzten Platz gegenüber“; vielmehr ermögliche die eine oft erst die Artikulation der anderen."
+   },
+   {
+    "statement": "… wird bemängelt, dass eine Bestandsaufnahme selbst festschreibt, was sie lediglich beschreiben sollte?",
+    "answer": 0,
+    "explanation": "Abschnitt a: Wer hundert Orte zusammenstellt, „liefert damit ungewollt jenen Kanon, dessen Entstehung er eigentlich nur nachzeichnen wollte“."
+   },
+   {
+    "statement": "… ist von einem Auseinanderklaffen zwischen öffentlich vermitteltem Geschichtsbild und privater Überlieferung die Rede?",
+    "answer": 2,
+    "explanation": "Abschnitt c: Das „staatlich geförderte Gedenken“ vermittle Kenntnisse, ohne „die zu Hause gepflegten Bilder zu berühren“. Abschnitt d behandelt zwar die offizielle Lesart, stellt ihr aber keine familiäre Überlieferung gegenüber."
+   },
+   {
+    "statement": "… wird auf eine Schwierigkeit hingewiesen, die aus dem absehbaren Versiegen der Quellen erwächst?",
+    "answer": 1,
+    "explanation": "Abschnitt b: Der Zugang „arbeitet gegen die Uhr“, weil kaum noch Gesprächspartner leben und Aufzeichnungen keine Nachfragen zulassen. In c geht es um weitere Generationen, nicht um den Verlust von Quellen."
+   }
+  ]
+ },
+ "lv3": {
+  "title": "Unbestechlich, aber nicht unparteiisch",
+  "text": "Kaum eine Hoffnung hat die Einführung automatisierter Entscheidungssysteme so beharrlich begleitet wie die, mit der Maschine ziehe endlich die Unvoreingenommenheit in Amtsstuben, Personalabteilungen und Kreditinstitute ein. Ein Programm, so das Versprechen, kenne weder Sympathie noch schlechte Laune, es lasse sich weder von einem Nachnamen noch von einem festen Händedruck beeindrucken und behandle den letzten Antrag eines langen Tages nicht anders als den ersten. Dass diese Erwartung in dieser Form nicht zu halten ist, darf inzwischen als gesichert gelten; weit weniger klar ist, welche Schlüsse daraus zu ziehen wären.\n\nUm zu verstehen, weshalb Systeme, die niemand zur Benachteiligung entworfen hat, dennoch benachteiligen, muss man sich vergegenwärtigen, wie sie entstehen. Die heute gebräuchlichen Verfahren werden nicht mit Regeln gefüttert, sondern mit Beispielen: mit Tausenden früherer Entscheidungen, aus denen sie selbstständig Muster ableiten. Hat ein Unternehmen über Jahrzehnte bevorzugt Bewerber eines bestimmten Zuschnitts eingestellt, so lernt das System, eben diesen Zuschnitt für ein Merkmal der Eignung zu halten. Es verlängert die Vergangenheit in die Zukunft – und verleiht ihr dabei den Anschein rechnerischer Notwendigkeit. Die Informatikerin Thea Lindqvist von der Technischen Hochschule Arnsfeld spricht von einem „Gedächtnis ohne Urteilskraft“: Das System wisse alles darüber, was geschehen sei, und nichts darüber, ob es so hätte geschehen sollen.\n\nDer naheliegende Ausweg, dem System heikle Angaben wie Geschlecht oder Herkunft schlicht vorzuenthalten, hat sich als trügerisch erwiesen. Denn was aus dem Datensatz gestrichen wird, kehrt über Umwege zurück: Die Postleitzahl verrät etwas über das Einkommen, der Vorname über das Alter, eine Lücke im Lebenslauf über eine Elternzeit. Solche Stellvertretermerkmale sind derart zahlreich und derart ineinander verwoben, dass ihre vollständige Beseitigung den Datensatz weitgehend unbrauchbar machte. Übrig bliebe ein Gerippe von Angaben, aus dem sich kaum noch etwas vorhersagen ließe. Lindqvists Arbeitsgruppe hat in einem Versuch mit anonymisierten Bewerbungsunterlagen gezeigt, dass ein Modell das Geschlecht der Bewerber auch dann noch in mehr als acht von zehn Fällen richtig erschloss, wenn sämtliche ausdrücklichen Hinweise darauf entfernt worden waren.\n\nSchwerer noch wiegt ein Befund, dem mit technischer Sorgfalt nicht beizukommen ist, weil er die Mathematik selbst betrifft. Was nämlich „fair“ heißen soll, lässt sich auf mehrere, jeweils gut begründbare Weisen in Zahlen fassen. Man kann verlangen, dass ein System in allen Bevölkerungsgruppen gleich häufig zugunsten der Antragsteller entscheidet; man kann fordern, dass seine Vorhersagen in allen Gruppen gleich treffsicher sind; oder man besteht darauf, dass sich Fehlurteile – die zu Unrecht verweigerte Bewilligung ebenso wie die zu Unrecht erteilte – gleichmäßig verteilen. Sobald sich die Gruppen in den Ausgangsdaten unterscheiden, sind diese Forderungen, wie sich formal beweisen lässt, nicht zugleich erfüllbar. Jede Entscheidung für einen Maßstab ist mithin eine gegen einen anderen, und sie ist ihrem Wesen nach keine technische, sondern eine politische.\n\nWas das bedeutet, lässt sich an der Kreditvergabe veranschaulichen. Ein Institut, dem vor allem daran liegt, Ausfälle zu vermeiden, wird sein System so einstellen, dass es im Zweifel ablehnt, und nimmt damit in Kauf, dass auch zahlungsfähige Antragsteller leer ausgehen. Ein anderes, das neue Kunden gewinnen will, wird großzügiger verfahren und dafür mehr geplatzte Darlehen hinnehmen. Beide Einstellungen sind betriebswirtschaftlich vertretbar; wer die Kosten des jeweiligen Irrtums trägt, unterscheidet sich jedoch erheblich. Dass eine solche Abwägung überhaupt stattgefunden hat, erfährt der Kunde, dem das Darlehen verweigert wird, in aller Regel nicht – ihm wird ein Ergebnis mitgeteilt, kein Maßstab.\n\nGerade diese Weichenstellung aber werde, so der Vorwurf des Rechtswissenschaftlers Konrad Ebeling, in der Praxis verschleiert. Die Festlegung, welcher Fehler eher hinzunehmen sei, falle häufig beiläufig in einer Entwicklungsabteilung oder werde vom Hersteller als Voreinstellung mitgeliefert, ohne dass die auftraggebende Behörde davon auch nur Kenntnis nehme. Ebeling hält es für bezeichnend, dass in den Ausschreibungsunterlagen, die er für eine Studie ausgewertet hat, zwar regelmäßig Rechenzeiten und Wartungsintervalle geregelt gewesen seien, kaum je jedoch die Frage, nach welchem Maßstab das System Gleichbehandlung zu gewährleisten habe. Die folgenreichste Stellschraube, so sein Befund, bleibe damit dem Zufall oder dem Lieferanten überlassen.\n\nNun wäre es unredlich, aus alledem zu folgern, der Mensch sei der bessere Entscheider. Die Forschung zur richterlichen und ärztlichen Urteilsbildung hat hinlänglich dokumentiert, wie sehr menschliche Entscheidungen von Tagesform, Reihenfolge und äußerem Eindruck abhängen. Der Unterschied liegt anderswo. Menschliche Voreingenommenheit ist verstreut und widersprüchlich: Wer bei der einen Sachbearbeiterin scheitert, mag beim nächsten Kollegen Erfolg haben. Ein System hingegen irrt einheitlich. Derselbe Fehler trifft dieselbe Gruppe an jedem Ort, an jedem Tag, in jeder Filiale – und er bleibt, anders als die Laune eines Einzelnen, zumeist unbemerkt, weil dem Abgelehnten der Vergleich fehlt.\n\nDem steht freilich ein Vorzug gegenüber, der in der öffentlichen Debatte gern übersehen wird. Ein Algorithmus lässt sich befragen, wie es bei einem Menschen niemals möglich wäre. Man kann ihm zehntausend erfundene Fälle vorlegen, die sich nur in einem einzigen Merkmal unterscheiden, und nachmessen, ob dieses Merkmal den Ausschlag gibt; kein Personalchef ließe sich einer solchen Probe unterziehen, und unterzöge er sich ihr, so wüsste er, dass er geprüft wird. Voraussetzung ist allerdings, dass jemand diese Prüfung vornimmt und vornehmen darf. Verbraucherverbände dringen deshalb seit Jahren auf ein Recht unabhängiger Stellen, Systeme von außen zu testen; die Anbieter berufen sich demgegenüber auf den Schutz ihrer Geschäftsgeheimnisse, wenngleich sich eine Prüfung der Ergebnisse durchaus bewerkstelligen ließe, ohne den Programmcode offenzulegen. Was der Öffentlichkeit als Schutz von Betriebsinterna dargestellt wird, läuft insofern auf einen Schutz vor Nachprüfung hinaus.\n\nBleibt die Frage, was mit dem vielbeschworenen „Menschen in der Schleife“ gewonnen ist, jener Fachkraft also, die den Vorschlag der Maschine prüfen und gegebenenfalls verwerfen soll. Die bisherigen Erfahrungen stimmen skeptisch. In einer Feldstudie in den Leistungsabteilungen dreier Kommunen wichen die Beschäftigten in weniger als fünf Prozent der Fälle von der Empfehlung ab, und zwar umso seltener, je höher ihr Arbeitspensum war. Wer unter Zeitdruck steht und sich für eine Abweichung, nicht aber für eine Übernahme rechtfertigen muss, wird die Empfehlung in aller Regel durchwinken. Die menschliche Letztentscheidung verkommt dann zur Unterschrift – und, schlimmer noch, zum Alibi, weil sie eine Verantwortung behauptet, die tatsächlich niemand mehr wahrnimmt.\n\nWas folgt daraus? Sicher nicht der Verzicht auf Verfahren, die bei Massenentscheidungen nachweislich Bearbeitungszeiten verkürzen und, sorgfältig überwacht, auch Willkür eindämmen können. Ebenso wenig die Rückkehr zu einer Aktenführung, deren Unzulänglichkeiten nur deshalb milder beurteilt werden, weil man sich an sie gewöhnt hat. Wohl aber die Einsicht, dass sich die Frage, ob ein System „funktioniert“, nicht von der Frage trennen lässt, für wen und nach wessen Maßstab. Solange diese Maßstäbe nicht dort ausgehandelt werden, wo über gesellschaftliche Wertkonflikte gemeinhin entschieden wird – in Parlamenten, vor Gerichten, in der Öffentlichkeit –, bleibt die Rede von der objektiven Maschine das, was sie von Anfang an war: eine bequeme Art, eine Entscheidung zu treffen, ohne sie getroffen haben zu wollen.",
+  "items": [
+   {
+    "statement": "Die Annahme, automatisierte Systeme entschieden unvoreingenommen, gilt dem Text zufolge in ihrer ursprünglichen Form als widerlegt.",
+    "answer": "r",
+    "explanation": "Im ersten Absatz heißt es, dass diese Erwartung „in dieser Form nicht zu halten ist“, dürfe „als gesichert gelten“. Offen sei nur, welche Schlüsse daraus zu ziehen sind."
+   },
+   {
+    "statement": "Die Benachteiligung geht in der Regel darauf zurück, dass Entwickler ihre eigenen Vorurteile in Regeln fassen.",
+    "answer": "f",
+    "explanation": "Der Text sagt das Gegenteil: Die Systeme benachteiligen, obwohl sie „niemand zur Benachteiligung entworfen hat“; sie werden „nicht mit Regeln gefüttert, sondern mit Beispielen“ und übernehmen Muster aus früheren Entscheidungen."
+   },
+   {
+    "statement": "Auch wenn sensible Angaben aus den Daten entfernt werden, können Systeme sie aus anderen Merkmalen erschließen.",
+    "answer": "r",
+    "explanation": "Was gestrichen wird, „kehrt über Umwege zurück“: Postleitzahl, Vorname oder Lücken im Lebenslauf wirken als Stellvertretermerkmale."
+   },
+   {
+    "statement": "In Lindqvists Versuch erschloss das Modell die Herkunft der Bewerber ähnlich zuverlässig wie deren Geschlecht.",
+    "answer": "n",
+    "explanation": "Berichtet wird nur, dass das Modell das Geschlecht in mehr als acht von zehn Fällen richtig erschloss. Ob auch die Herkunft untersucht wurde und mit welchem Ergebnis, sagt der Text nicht."
+   },
+   {
+    "statement": "Bei hinreichend sorgfältiger Entwicklung lassen sich die verschiedenen Maßstäbe für Fairness gleichzeitig einhalten.",
+    "answer": "f",
+    "explanation": "Dem Befund ist „mit technischer Sorgfalt nicht beizukommen“: Unterscheiden sich die Gruppen in den Ausgangsdaten, sind die Forderungen nachweislich „nicht zugleich erfüllbar“."
+   },
+   {
+    "statement": "Nach Ebelings Darstellung ist Behörden mitunter gar nicht bekannt, welche Gewichtung von Fehlern das von ihnen beschaffte System vornimmt.",
+    "answer": "r",
+    "explanation": "Die Festlegung falle oft in der Entwicklungsabteilung oder werde als Voreinstellung mitgeliefert, „ohne dass die auftraggebende Behörde davon auch nur Kenntnis nehme“."
+   },
+   {
+    "statement": "Ebeling verlangt, die Hersteller gesetzlich zur Offenlegung ihrer Voreinstellungen zu verpflichten.",
+    "answer": "n",
+    "explanation": "Der Text gibt nur Ebelings Kritik und seinen Befund zu den Ausschreibungsunterlagen wieder. Eine Forderung von ihm – gesetzlich oder anders – wird nicht erwähnt; das Prüfrecht fordern später die Verbraucherverbände."
+   },
+   {
+    "statement": "Der Text gelangt zu dem Ergebnis, dass menschliche Entscheider den Systemen aufs Ganze gesehen vorzuziehen sind.",
+    "answer": "f",
+    "explanation": "Der Text nennt es ausdrücklich „unredlich“, aus den Schwächen der Systeme zu folgern, „der Mensch sei der bessere Entscheider“: Menschliche Urteile hängen stark von Tagesform und Eindruck ab. Der Unterschied liegt nur darin, dass menschliche Fehler „verstreut und widersprüchlich“ sind, während ein System „einheitlich“ irrt."
+   },
+   {
+    "statement": "Ob ein einzelnes Merkmal eine Entscheidung bestimmt, lässt sich bei einem Algorithmus auf eine Weise überprüfen, die bei Menschen nicht in Betracht kommt.",
+    "answer": "r",
+    "explanation": "Ein Algorithmus „lässt sich befragen, wie es bei einem Menschen niemals möglich wäre“: mit zehntausend erfundenen Fällen, die sich nur in einem Merkmal unterscheiden."
+   },
+   {
+    "statement": "Eine Prüfung durch unabhängige Stellen setzt voraus, dass die Anbieter Einblick in ihren Programmcode gewähren.",
+    "answer": "f",
+    "explanation": "Laut Text ließe sich eine Prüfung der Ergebnisse „durchaus bewerkstelligen …, ohne den Programmcode offenzulegen“; der Hinweis auf Geschäftsgeheimnisse wird damit entkräftet."
+   },
+   {
+    "statement": "In der Feldstudie erwiesen sich die wenigen Abweichungen von der maschinellen Empfehlung überwiegend als sachlich berechtigt.",
+    "answer": "n",
+    "explanation": "Der Text nennt nur die Häufigkeit der Abweichungen (unter fünf Prozent) und ihren Zusammenhang mit dem Arbeitspensum. Ob die Abweichungen richtig oder falsch waren, wird nicht mitgeteilt."
+   }
+  ],
+  "gist": {
+   "options": [
+    "Warum Maschinen in Ämtern und Banken nichts zu entscheiden haben",
+    "Die verborgenen Wertentscheidungen der Rechenverfahren",
+    "Wie Postleitzahl und Vorname anonyme Bewerber verraten"
+   ],
+   "answer": 1,
+   "explanation": "Der rote Faden des Textes ist, dass hinter scheinbar objektiven Systemen Wertentscheidungen stehen, die offen ausgehandelt werden müssten. Ein Verbot lehnt der Text ausdrücklich ab („Sicher nicht der Verzicht“), und die Stellvertretermerkmale sind nur ein Teilaspekt."
+  }
+ },
+ "sb": {
+  "title": "Wenn das Amt schreibt",
+  "text": "Wer je einen Bescheid vom Amt erhalten hat, kennt das Gefühl, einen Text zwar lesen, aber nicht verstehen zu können. Die Sprache der Verwaltung steht seit jeher {1}, umständlich und abweisend zu sein. Das liegt weniger an bösem Willen {2} an einer Tradition, die Rechtssicherheit über alles stellt: Jede Formulierung soll einer gerichtlichen Überprüfung {3}. {4} entstehen Sätze, in denen sich Substantiv an Substantiv reiht und das Verb, {5} es überhaupt auftaucht, erst am Ende eines langen Gefüges erscheint. Was dem Juristen als Präzision gilt, empfindet der Laie als Zumutung.\n\nDie Folgen sind {6} nur ästhetischer Natur. Einer Erhebung des Instituts für Bürgerkommunikation {7} verzichtet ein beträchtlicher Teil der Anspruchsberechtigten auf Leistungen, {8} Beantragung ihnen zu kompliziert erscheint. Andere legen Widerspruch ein, {9} den Bescheid überhaupt verstanden zu haben, was den Behörden vermeidbare Mehrarbeit beschert. Unverständlichkeit kommt die Allgemeinheit also teuer {10}. Hinzu kommt ein Schaden, der sich nicht beziffern lässt: Wer die Schreiben seiner Behörde nicht versteht, fühlt sich nicht als Bürger behandelt, sondern als Bittsteller abgefertigt.\n\nMehrere Kommunen haben deshalb Sprachberaterinnen eingestellt, die Vordrucke und Musterschreiben einer gründlichen Überarbeitung {11}. Dabei {12}, zwei Missverständnisse auszuräumen. Zum einen bedeutet Verständlichkeit nicht, {13} Genauigkeit zu verzichten; ein klarer Satz kann ebenso rechtsfest sein wie ein verschachtelter, und oft genügt es schon, die handelnde Person zu nennen und überlange Sätze zu teilen. Zum anderen ist eine nur {14} bürgernahe Sprache kein Gewinn: Wer Erwachsene wie Kinder anredet, {15}, sie zu bevormunden.\n\nDie bisherigen Erfahrungen stimmen zuversichtlich. In einer Stadt, {16} sämtliche Gebührenbescheide neu gefasst wurden, ging die Zahl der telefonischen Rückfragen {17} anfänglicher Bedenken des Personalrats spürbar zurück. {18} Erwarten leisteten gerade die Juristen im Haus kaum Widerstand, {19} die neuen Fassungen von ihnen selbst geprüft worden waren. Dennoch {20} sich eine neue Schreibkultur nicht einfach verordnen. Solange Sachbearbeiter befürchten müssen, für eine missverständliche Formulierung zur {21} gezogen zu werden, werden sie {22} zu den altbewährten Textbausteinen greifen, mögen diese auch noch so schwerfällig sein. Wer verständliche Bescheide will, muss folglich nicht nur Texte ändern, sondern auch den Umgang mit Fehlern in den Ämtern.",
+  "gaps": [
+   {
+    "options": [
+     "im Ruf",
+     "im Ansehen",
+     "zur Rede",
+     "in der Meinung"
+    ],
+    "answer": 0,
+    "explanation": "Feste Wendung „im Ruf stehen, etwas zu sein“. „Im Ansehen stehen“ verlangt ein Attribut (in hohem Ansehen) und lässt keinen Infinitivsatz zu; „zur Rede“ verbindet sich mit „stellen“."
+   },
+   {
+    "options": [
+     "wie",
+     "sondern",
+     "als",
+     "statt"
+    ],
+    "answer": 2,
+    "explanation": "Nach dem Komparativ „weniger“ steht „als“: weniger an A als an B. „Sondern“ setzt eine Verneinung voraus (nicht … sondern)."
+   },
+   {
+    "options": [
+     "überstehen",
+     "standhalten",
+     "aushalten",
+     "bestehen"
+    ],
+    "answer": 1,
+    "explanation": "Nur „standhalten“ regiert den Dativ („einer gerichtlichen Überprüfung“). „Überstehen“, „aushalten“ und „bestehen“ verlangen den Akkusativ (eine Überprüfung)."
+   },
+   {
+    "options": [
+     "Infolge",
+     "Aufgrund",
+     "Weswegen",
+     "Infolgedessen"
+    ],
+    "answer": 3,
+    "explanation": "Gebraucht wird ein Konjunktionaladverb im Vorfeld, auf das direkt das Verb folgt. „Infolge“ und „aufgrund“ sind Präpositionen und brauchen ein Nomen im Genitiv; „weswegen“ leitet einen Nebensatz mit Verbendstellung ein."
+   },
+   {
+    "options": [
+     "sodass",
+     "obgleich",
+     "sofern",
+     "indem"
+    ],
+    "answer": 2,
+    "explanation": "Der Einschub nennt eine Bedingung („falls es überhaupt auftaucht“), also „sofern“. Folge (sodass), Einräumung (obgleich) oder Mittel (indem) ergeben mit „überhaupt“ keinen Sinn."
+   },
+   {
+    "options": [
+     "keineswegs",
+     "keinerlei",
+     "nirgends",
+     "unlängst"
+    ],
+    "answer": 0,
+    "explanation": "„Keineswegs nur“ = durchaus nicht nur. „Keinerlei“ ist ein Artikelwort und müsste vor einem Nomen stehen; „nirgends“ (Ort) und „unlängst“ (Zeit) passen inhaltlich nicht."
+   },
+   {
+    "options": [
+     "infolge",
+     "zuliebe",
+     "zugunsten",
+     "zufolge"
+    ],
+    "answer": 3,
+    "explanation": "Die nachgestellte Präposition „zufolge“ (mit Dativ) nennt die Quelle einer Information. „Infolge“ gibt eine Ursache an und steht voran; „zuliebe“ und „zugunsten“ bezeichnen einen Nutznießer."
+   },
+   {
+    "options": [
+     "dessen",
+     "deren",
+     "derer",
+     "denen"
+    ],
+    "answer": 1,
+    "explanation": "Relativpronomen im Genitiv Plural mit Bezug auf „Leistungen“: deren Beantragung. „Dessen“ wäre Singular maskulin/neutral, „derer“ steht nicht als Attribut vor einem Nomen, „denen“ ist Dativ."
+   },
+   {
+    "options": [
+     "um",
+     "ohne",
+     "als",
+     "indem"
+    ],
+    "answer": 1,
+    "explanation": "„Ohne … zu“ + Infinitiv Perfekt drückt aus, dass etwas Erwartetes nicht geschehen ist. „Um … zu“ würde einen Zweck angeben; „als“ und „indem“ können keinen Infinitivsatz einleiten."
+   },
+   {
+    "options": [
+     "zu liegen",
+     "zu tragen",
+     "zu zahlen",
+     "zu stehen"
+    ],
+    "answer": 3,
+    "explanation": "Feste Wendung „jemanden teuer zu stehen kommen“. Die anderen Verben bilden mit „kommen“ und Akkusativ der Person keine solche Verbindung."
+   },
+   {
+    "options": [
+     "unterziehen",
+     "unterstellen",
+     "durchführen",
+     "vornehmen"
+    ],
+    "answer": 0,
+    "explanation": "Funktionsverbgefüge „etwas einer Überarbeitung unterziehen“ (Akkusativ + Dativ). „Durchführen“ und „vornehmen“ hätten „eine Überarbeitung“ als Akkusativobjekt und ließen „Vordrucke und Musterschreiben“ ohne Anschluss."
+   },
+   {
+    "options": [
+     "liegt es",
+     "geht es",
+     "gilt es",
+     "bedarf es"
+    ],
+    "answer": 2,
+    "explanation": "„Es gilt, etwas zu tun“ = es ist nötig. „Es geht“ verlangte „darum“, „es bedarf“ einen Genitiv, „es liegt“ ein „an“ oder „nahe“."
+   },
+   {
+    "options": [
+     "von",
+     "über",
+     "an",
+     "auf"
+    ],
+    "answer": 3,
+    "explanation": "Verbvalenz: „auf etwas (Akkusativ) verzichten“."
+   },
+   {
+    "options": [
+     "anscheinend",
+     "scheinbar",
+     "augenscheinlich",
+     "offenbar"
+    ],
+    "answer": 1,
+    "explanation": "„Scheinbar“ bedeutet: nur dem Schein nach, in Wirklichkeit nicht – genau das meint der Satz (die Sprache wirkt bürgernah, bevormundet aber). „Anscheinend“, „augenscheinlich“ und „offenbar“ drücken eine Vermutung aus, dass etwas tatsächlich so ist, und vertragen sich nicht mit „nur“."
+   },
+   {
+    "options": [
+     "nimmt Gefahr",
+     "geht Gefahr",
+     "läuft Gefahr",
+     "steht Gefahr"
+    ],
+    "answer": 2,
+    "explanation": "Nomen-Verb-Verbindung „Gefahr laufen, etwas zu tun“. Mit den anderen Verben gibt es diese Wendung nicht."
+   },
+   {
+    "options": [
+     "in der",
+     "in die",
+     "deren",
+     "in denen"
+    ],
+    "answer": 0,
+    "explanation": "Relativsatz mit Ortsangabe auf die Frage „wo?“: Dativ Singular feminin („in der Stadt“). „In die“ wäre Akkusativ (Richtung), „in denen“ Plural, „deren“ bräuchte ein folgendes Nomen."
+   },
+   {
+    "options": [
+     "trotzdem",
+     "obwohl",
+     "ungeachtet",
+     "entgegen"
+    ],
+    "answer": 2,
+    "explanation": "„Ungeachtet“ regiert den Genitiv („anfänglicher Bedenken“). „Entgegen“ verlangte den Dativ (anfänglichen Bedenken); „trotzdem“ ist ein Adverb, „obwohl“ eine Konjunktion mit Nebensatz."
+   },
+   {
+    "options": [
+     "Wider",
+     "Wieder",
+     "Widrig",
+     "Zuwider"
+    ],
+    "answer": 0,
+    "explanation": "„Wider Erwarten“ (= gegen die Erwartung) schreibt man mit einfachem i. „Wieder“ bedeutet „noch einmal“; „zuwider“ wird nachgestellt und steht mit Dativ."
+   },
+   {
+    "options": [
+     "wenngleich",
+     "sodass",
+     "weshalb",
+     "zumal"
+    ],
+    "answer": 3,
+    "explanation": "„Zumal“ fügt einen zusätzlichen, besonders gewichtigen Grund an: Sie widersprachen kaum, vor allem weil sie selbst geprüft hatten. „Wenngleich“ wäre einräumend; „sodass“ und „weshalb“ nennen eine Folge, die Prüfung lag aber vor dem Verhalten der Juristen."
+   },
+   {
+    "options": [
+     "kann",
+     "lässt",
+     "ist",
+     "wird"
+    ],
+    "answer": 1,
+    "explanation": "Passiversatz „sich lassen“ + Infinitiv: lässt sich nicht verordnen = kann nicht verordnet werden. „Kann sich verordnen“ wäre reflexiv und sinnlos; „ist“ verlangte „zu verordnen“ ohne „sich“."
+   },
+   {
+    "options": [
+     "Rechenschaft",
+     "Rechnung",
+     "Schuld",
+     "Pflicht"
+    ],
+    "answer": 0,
+    "explanation": "Feste Verbindung „jemanden zur Rechenschaft ziehen“. Mit „Pflicht“ heißt es „in die Pflicht nehmen“, mit „Rechnung“ „in Rechnung stellen“."
+   },
+   {
+    "options": [
+     "vorsichtsweise",
+     "vorsichtsmäßig",
+     "vorsichtlich",
+     "vorsichtshalber"
+    ],
+    "answer": 3,
+    "explanation": "Wortbildung: Nur „vorsichtshalber“ (aus Vorsicht) ist ein gebräuchliches deutsches Wort; die anderen Bildungen gibt es so nicht."
+   }
+  ]
+ },
+ "hv1": {
+  "topic": "Wirtschaft ohne Wachstum – geht das?",
+  "speakers": [
+   {
+    "name": "Jonas Wiedemann",
+    "voice": "m",
+    "text": "Also, in meinen Vorlesungen heißt es immer, wir müssten Wachstum und Umweltbelastung nur voneinander entkoppeln, dann sei alles gut. Klingt elegant. Nur: Schauen Sie sich die Zahlen an. Ja, wir brauchen heute pro erwirtschaftetem Euro weniger Energie als vor dreißig Jahren, das stimmt, das will ich gar nicht kleinreden. Aber unterm Strich, also absolut gerechnet, verbrauchen wir eben nicht weniger, sondern eher mehr, weil alles, was wir einsparen, gleich wieder aufgefressen wird – größere Autos, mehr Flüge, mehr Wohnfläche. Sparsame Geräte nützen wenig, wenn wir dafür doppelt so viele davon haben. Und da jetzt an den Einzelnen zu appellieren, er möge doch bitte bewusster einkaufen, halte ich, ehrlich gesagt, für ein Ablenkungsmanöver. Ob daraus folgt, dass wir schrumpfen müssen? Weiß ich nicht. Aber das Versprechen, es gehe schon irgendwie auf, das glaube ich nicht mehr."
+   },
+   {
+    "name": "Selin Akbulut",
+    "voice": "f",
+    "text": "Ich führe einen Betrieb mit vierzig Leuten, Metallverarbeitung, und ich sage Ihnen, wie das in der Praxis aussieht. Ich persönlich bräuchte nicht jedes Jahr mehr Umsatz, wirklich nicht. Aber meine Maschinen sind über Kredite finanziert, die Löhne steigen, die Energiekosten sowieso, und wenn der Wettbewerber investiert und ich nicht, dann bin ich in fünf Jahren weg vom Markt. So einfach ist das. Dieses Bild, dass da gierige Unternehmer sitzen, die den Hals nicht vollkriegen – das ärgert mich, nein, eigentlich macht es mich eher müde. Wir wachsen nicht, weil wir so gern wachsen. Wir wachsen, weil Stillstand in diesem System Rückschritt bedeutet. Wer das ändern will, muss an die Spielregeln ran, nicht an mein Gewissen. Und wie solche Regeln aussehen sollten, das konnte mir bisher, offen gestanden, noch niemand erklären."
+   },
+   {
+    "name": "Henrike Vogt",
+    "voice": "f",
+    "text": "Was mir in der Debatte zu kurz kommt, ist eine ziemlich unromantische Frage: Wer bezahlt eigentlich die Renten? Unser ganzes Sicherungssystem, also Rente, Pflege, Gesundheit, ist so gebaut, dass die Einnahmen Jahr für Jahr steigen müssen, einfach weil die Ausgaben es auch tun. Wir werden älter, die Medizin wird teurer. Bleibt die Wirtschaft stehen, dann müssen entweder die Beiträge rauf oder die Leistungen runter – beides tut weh. Ich sage nicht, dass man das nicht umbauen könnte, es gibt durchaus Vorschläge, etwa Vermögen stärker heranzuziehen. Aber bevor jemand fröhlich das Ende des Wachstums ausruft, möchte ich von ihm hören, wie die Pflegeversicherung in zwanzig Jahren finanziert wird. Solange diese Antwort fehlt, bleibt mir das Ganze, bei aller Sympathie, zu sehr Seminardiskussion."
+   },
+   {
+    "name": "Mateo Fernández",
+    "voice": "m",
+    "text": "Ich komme aus Ecuador und studiere hier seit drei Jahren, und manchmal sitze ich in diesen Diskussionen und denke: Für wen redet ihr eigentlich? Wenn man ein Auto, eine Waschmaschine und eine Krankenversicherung hat, dann lässt sich über Genügsamkeit sehr entspannt nachdenken. In der Region, aus der meine Familie stammt, haben viele Dörfer bis heute keine verlässliche Stromversorgung. Dort bedeutet Wachstum nicht das dritte Paar Turnschuhe, sondern eine Straße, eine Klinik, eine Schule. Verstehen Sie mich nicht falsch – dass die reichen Länder ihren Verbrauch senken sollten, finde ich völlig richtig, vielleicht sogar überfällig. Aber dann soll man es bitte auch so sagen und nicht so tun, als gäbe es ein Rezept für den ganzen Planeten. Was hier Befreiung vom Überfluss heißt, hieße bei uns schlicht: arm bleiben."
+   },
+   {
+    "name": "Friederike Lohse",
+    "voice": "f",
+    "text": "Ich habe vierzig Jahre unterrichtet, und wenn ich eines gelernt habe, dann dies: Man bekommt, was man misst. Bei uns wird der Erfolg eines Landes an einer einzigen Zahl abgelesen, dem Bruttoinlandsprodukt. Und diese Zahl steigt, wenn es einen Autounfall gibt, weil dann repariert und behandelt wird. Sie steigt aber nicht, wenn ich meine Nachbarin pflege oder im Verein Kindern das Lesen beibringe. Das ist doch, mit Verlaub, absurd. Ich bin gar nicht gegen Wachstum, das wäre mir zu pauschal. Mir geht es darum, dass wir erst einmal klären, was da wachsen soll. Saubere Luft, freie Zeit, Gesundheit, Vertrauen in die Nachbarschaft – das alles taucht in der Statistik nicht auf. Solange das so bleibt, streiten wir über eine Zahl und nicht über das gute Leben."
+   },
+   {
+    "name": "Tobias Krämer",
+    "voice": "m",
+    "text": "Ich arbeite in der Entwicklung von Speichertechnik und höre diese Untergangsstimmung mit einer gewissen Ungeduld. Vor fünfzehn Jahren hat man mir erklärt, Solarstrom werde nie konkurrenzfähig – heute ist er vielerorts die billigste Energiequelle überhaupt. Der Fehler der Wachstumskritiker ist, dass sie den heutigen Stand der Technik einfach in die Zukunft verlängern. Natürlich, bisher ist der Verbrauch insgesamt nicht gesunken, das bestreite ich gar nicht. Aber daraus zu schließen, es könne nie gelingen, ist doch kein Argument, sondern Mutlosigkeit. Kreislaufwirtschaft, neue Werkstoffe, Wasserstoff – da kommt gerade erst richtig Bewegung rein. Ich wäre sogar dafür, dass der Staat strenger vorgibt, wohin die Reise geht. Nur brauchen wir dafür mehr Erfindergeist und nicht weniger Wirtschaft. Verzicht hat, soweit ich sehe, noch kein einziges Problem gelöst."
+   },
+   {
+    "name": "Nele Brandt",
+    "voice": "f",
+    "text": "Mich stört, dass bei dem Thema immer nur von Verlust die Rede ist – weniger Konsum, weniger Reisen, weniger von allem. Dabei gibt es etwas, wovon fast alle, die ich kenne, zu wenig haben, nämlich Zeit. Meine Eltern haben beide voll gearbeitet, gut verdient, und waren ständig erschöpft. Wenn wir die Fortschritte bei der Produktivität nicht in noch mehr Güter stecken würden, sondern in kürzere Arbeitswochen, dann hätten wir vielleicht ein kleineres Auto, aber dafür Nachmittage. Für mich wäre das kein Opfer, sondern ein Tausch, und zwar ein ziemlich guter. Ich weiß, das kann sich nicht jeder leisten, bei niedrigen Löhnen sieht die Rechnung anders aus, da müsste man ausgleichen. Trotzdem: Eine Gesellschaft, die weniger herstellt und dafür mehr Luft zum Leben hat, fände ich nicht ärmer, eher im Gegenteil."
+   },
+   {
+    "name": "Gregor Stelzer",
+    "voice": "m",
+    "text": "Ich sitze seit zwölf Jahren im Stadtrat, und ich kann Ihnen sagen, wie Politik funktioniert, wenn der Haushalt wächst: Die einen bekommen ihr Schwimmbad, die anderen ihren Radweg, und alle gehen halbwegs zufrieden nach Hause. Wächst er nicht, dann bedeutet jeder Euro für das eine einen Euro weniger für das andere. Dann wird es persönlich, dann wird es hässlich. Im Kleinen habe ich das erlebt, als wir sparen mussten. Und jetzt stellen Sie sich das für ein ganzes Land vor, über Jahrzehnte. Ich halte die ökologischen Argumente übrigens für stichhaltig, da mache ich mir nichts vor. Aber eine Demokratie, die nichts mehr zu verteilen hat, außer indem sie jemandem etwas wegnimmt – ob die das aushält, da habe ich meine Zweifel. Darüber spricht mir die Bewegung entschieden zu wenig."
+   }
+  ],
+  "statements": [
+   "Was als Verzicht gilt, ließe sich ebenso als lohnender Tausch von Gütern gegen freie Zeit begreifen.",
+   "Sparsamere Technik hat den Gesamtverbrauch bislang nicht gesenkt, weil Mehrkonsum die Einsparungen aufzehrt.",
+   "Nur eine wachsende Wirtschaft kann sich wirksamen Umweltschutz auf Dauer leisten.",
+   "Die Absicherung im Alter und bei Krankheit ist in ihrer jetzigen Form auf steigende Einnahmen angewiesen.",
+   "Betriebe wachsen weniger aus eigenem Antrieb als unter dem Druck äußerer Zwänge.",
+   "Bewussteres Kaufverhalten der Einzelnen würde mehr bewirken als jede staatliche Vorgabe.",
+   "Was für wohlhabende Staaten angemessen sein mag, taugt nicht als Empfehlung für die ganze Welt.",
+   "Bleiben Zuwächse aus, drohen Verteilungskämpfe, die das politische Miteinander überfordern könnten.",
+   "Vor der Wachstumsfrage wäre zu klären, woran sich Wohlstand überhaupt bemessen soll.",
+   "Künftige Erfindungen werden es erlauben, weiter zu wachsen und die Umwelt dennoch zu schonen."
+  ],
+  "answers": [
+   1,
+   4,
+   3,
+   6,
+   8,
+   9,
+   0,
+   7
+  ],
+  "explanations": [
+   "Jonas Wiedemann räumt Effizienzgewinne ein, betont aber, dass „absolut gerechnet“ nicht weniger verbraucht wird, weil alles Eingesparte „gleich wieder aufgefressen wird“. Appelle an den Einzelnen nennt er ein Ablenkungsmanöver – die Aussage zum Kaufverhalten passt also gerade nicht.",
+   "Selin Akbulut beschreibt Kredite, steigende Kosten und Konkurrenz als Zwang: „Wir wachsen nicht, weil wir so gern wachsen“, sondern weil Stillstand Rückschritt bedeute. Sie verlangt andere „Spielregeln“.",
+   "Henrike Vogt: Rente, Pflege und Gesundheit seien so gebaut, „dass die Einnahmen Jahr für Jahr steigen müssen“. Dass ein Umbau denkbar wäre, erwähnt sie nur am Rande.",
+   "Mateo Fernández hält Verbrauchssenkung in reichen Ländern für richtig, wehrt sich aber gegen „ein Rezept für den ganzen Planeten“: In ärmeren Regionen hieße das, arm zu bleiben.",
+   "Friederike Lohse ist ausdrücklich nicht gegen Wachstum; ihr Punkt ist die Messgröße: „Man bekommt, was man misst“, und zuerst sei zu klären, „was da wachsen soll“.",
+   "Tobias Krämer gibt zu, dass der Verbrauch bisher nicht gesunken ist, setzt aber auf Kreislaufwirtschaft, neue Werkstoffe und „mehr Erfindergeist“ statt „weniger Wirtschaft“. Von der Finanzierbarkeit des Umweltschutzes spricht er nicht.",
+   "Nele Brandt will Produktivitätsfortschritte in kürzere Arbeitswochen stecken: „kein Opfer, sondern ein Tausch, und zwar ein ziemlich guter“.",
+   "Gregor Stelzer: Ohne Wachstum bedeute jeder Euro für das eine einen Euro weniger für das andere; er zweifelt, ob eine Demokratie das „aushält“. Die ökologischen Argumente hält er dabei für stichhaltig."
+  ]
+ },
+ "hv2": {
+  "title": "Denken wir anders, wenn wir anders sprechen?",
+  "intro": "Sie hören ein Radiogespräch aus der Reihe „Wissenswert“. Die Moderatorin Carla Mertens spricht mit dem Psycholinguisten Ruben Altmann über den Einfluss der Sprache auf das Denken.",
+  "speakers": {
+   "A": {
+    "name": "Carla Mertens",
+    "voice": "f"
+   },
+   "B": {
+    "name": "Ruben Altmann",
+    "voice": "m"
+   }
+  },
+  "transcript": [
+   {
+    "speaker": "A",
+    "text": "Herzlich willkommen zu „Wissenswert“, dem Gespräch am Abend. Denken Menschen anders, je nachdem, welche Sprache sie sprechen? Die Frage ist alt, und sie wird bis heute mit erstaunlicher Leidenschaft diskutiert. Mein Gast ist Ruben Altmann, Professor für Psycholinguistik. Herr Altmann, schön, dass Sie da sind."
+   },
+   {
+    "speaker": "B",
+    "text": "Guten Abend, ich freue mich."
+   },
+   {
+    "speaker": "A",
+    "text": "Fangen wir mit dem berühmtesten Beispiel an. Jeder hat schon einmal gehört, dass die Völker der Arktis Dutzende, manche sagen Hunderte Wörter für Schnee hätten. Was ist da dran?"
+   },
+   {
+    "speaker": "B",
+    "text": "Wenig, und das Wenige ist lehrreich. Diese Sprachen bilden Wörter anders als das Deutsche. Sie hängen an einen Wortstamm so viele Bausteine an, dass dort, wo wir einen ganzen Satz brauchen, ein einziges langes Wort steht. Wenn Sie so zählen, haben diese Sprachen nicht hundert Wörter für Schnee, sondern beliebig viele – und ebenso viele für Fisch oder für Schlitten. Das ist also, streng genommen, eine Frage der Zählweise. Und selbst wenn es stimmte: Ein Skilehrer aus Tirol unterscheidet auch Pulver, Firn, Harsch und Sulz. Das zeigt, dass Menschen Wörter für das prägen, was sie brauchen. Über ihr Denken sagt es zunächst gar nichts."
+   },
+   {
+    "speaker": "A",
+    "text": "Trotzdem hält sich die Idee, die dahintersteht: Die Sprache bestimmt, was wir überhaupt denken können."
+   },
+   {
+    "speaker": "B",
+    "text": "Ja, das ist die starke Fassung, und die halte ich, da bin ich mir mit fast allen im Fach einig, für erledigt. Wäre sie richtig, könnten wir nichts wahrnehmen, wofür uns das Wort fehlt. Aber Sie können ohne Weiteres zwei Grüntöne auseinanderhalten, für die Sie keine Namen haben. Und wir könnten auch nie ein neues Wort lernen, denn dazu müssten wir die Sache ja schon vorher begriffen haben. Interessant ist die schwache Fassung: Sprache legt uns nicht fest, aber sie macht manches leichter und manches mühsamer. Darüber, wie groß dieser Einfluss ist, wird gestritten – nicht mehr darüber, ob es ihn gibt."
+   },
+   {
+    "speaker": "A",
+    "text": "Dann nehmen wir doch die Farben. Da gibt es ja Experimente."
+   },
+   {
+    "speaker": "B",
+    "text": "Die gibt es, und sie sind recht sauber gemacht. Manche Sprachen, das Russische zum Beispiel, haben für helles und dunkles Blau zwei eigenständige Grundwörter, so wie wir Rot und Rosa trennen. Zeigt man nun Versuchspersonen drei blaue Flächen und fragt, welche zwei gleich sind, dann sind Sprecher solcher Sprachen ein wenig schneller, wenn die Farbtöne auf verschiedenen Seiten ihrer Wortgrenze liegen. Wohlgemerkt: schneller. Wir reden von Bruchteilen einer Sekunde. Sie sehen nicht anders, sie sehen nicht mehr Farben, und die Sprecher der anderen Sprache lösen die Aufgabe genauso richtig."
+   },
+   {
+    "speaker": "A",
+    "text": "Und woher weiß man, dass dabei wirklich die Sprache im Spiel ist und nicht irgendetwas anderes?"
+   },
+   {
+    "speaker": "B",
+    "text": "Durch einen hübschen Trick. Man lässt die Leute während der Aufgabe leise eine Zahlenreihe vor sich hin sprechen. Damit ist das Sprachsystem beschäftigt – und der Vorsprung verschwindet. Gibt man ihnen stattdessen eine Nebenaufgabe, die das räumliche Vorstellungsvermögen belegt, bleibt er erhalten. Das heißt: Die Sprache hat die Wahrnehmung nicht dauerhaft umgebaut. Sie mischt sich im Augenblick des Urteilens ein, gewissermaßen als Souffleuse. Nimmt man ihr das Wort, ist der Effekt weg."
+   },
+   {
+    "speaker": "A",
+    "text": "Ein zweites Feld, das oft genannt wird, ist die Orientierung im Raum."
+   },
+   {
+    "speaker": "B",
+    "text": "Richtig. Es gibt Sprachen, unter anderem in Australien, die Links und Rechts im alltäglichen Gebrauch nicht kennen. Dort sagt man: Die Tasse steht nördlich vom Teller. Oder: Du hast eine Ameise an deinem südöstlichen Bein. Wer so spricht, muss in jedem Moment wissen, wo die Himmelsrichtungen liegen, und diese Menschen wissen es tatsächlich, auch in fensterlosen Räumen, erstaunlich genau. Nur, und das wird gern unterschlagen: Diese Gemeinschaften leben meist in offenem Gelände und legen weite Strecken zu Fuß zurück. Ob also die Grammatik den Orientierungssinn schult oder ob eine Lebensweise, die Orientierung verlangt, sich eine passende Grammatik geschaffen hat, das lässt sich aus solchen Vergleichen nicht herauslesen. Vermutlich stützt beides einander."
+   },
+   {
+    "speaker": "A",
+    "text": "Viel zitiert werden auch Studien zum grammatischen Geschlecht. Die Brücke ist im Deutschen weiblich, im Spanischen männlich, und angeblich beschreiben Deutsche sie als elegant, Spanier als mächtig."
+   },
+   {
+    "speaker": "B",
+    "text": "Das habe ich meinen Studierenden jahrelang genau so erzählt, es ist ja auch zu schön. Inzwischen bin ich da kleinlauter. Mehrere Arbeitsgruppen haben versucht, diese Ergebnisse zu wiederholen, mit größeren Stichproben, und sind überwiegend gescheitert. Ich sage nicht, dass am grammatischen Geschlecht gar nichts hängt. Bei Tierfiguren in Kinderbüchern etwa, da findet man durchaus etwas. Aber die Brücke und der Schlüssel, die gehören nach heutigem Stand eher ins Anekdotenfach als ins Lehrbuch."
+   },
+   {
+    "speaker": "A",
+    "text": "Woran arbeiten Sie selbst?"
+   },
+   {
+    "speaker": "B",
+    "text": "Wir untersuchen Menschen, die im Alltag zwei Sprachen verwenden. In unserer letzten Studie haben wir zweihundertvierzig Personen vor moralische Zwickmühlen gestellt, die Hälfte in der Muttersprache, die Hälfte in der später gelernten Sprache. In der Zweitsprache fielen die Urteile messbar nüchterner aus, stärker am Ergebnis orientiert, weniger am Bauchgefühl. Jetzt könnte man meinen: Aha, die Sprache formt die Moral. Aber es ist völlig gleich, welche Sprache die zweite ist. Es liegt nicht an ihrer Grammatik, sondern daran, dass eine später gelernte Sprache uns gefühlsmäßig weniger nahegeht. Ein Schimpfwort in der Fremdsprache tut ja auch weniger weh."
+   },
+   {
+    "speaker": "A",
+    "text": "Kommen wir zu einem Thema, bei dem die Wogen hochgehen: geschlechtergerechte Sprache. Die einen sagen, sie verändere das Bewusstsein, die anderen halten das für Wunschdenken. Wer hat recht?"
+   },
+   {
+    "speaker": "B",
+    "text": "Keiner so ganz, fürchte ich. Was gut belegt ist: Wenn Sie Menschen bitten, berühmte Musiker oder Sportler zu nennen, fallen ihnen bei der rein männlichen Form deutlich häufiger Männer ein, als wenn Sie beide Formen nennen. Das ist vielfach gezeigt worden. Aber das ist ein Effekt im Labor, gemessen wenige Sekunden nach der Frage. Ob sich daraus über Jahre etwas an Berufswahlen oder Gehältern ändert, das hat schlicht noch niemand sauber nachweisen können – was übrigens nicht heißt, dass es widerlegt wäre. Mich stört an der Debatte, dass beide Lager aus diesem Stand der Dinge eine Gewissheit machen."
+   },
+   {
+    "speaker": "A",
+    "text": "Ähnlich wird ja über politische Begriffe gestritten, über das sogenannte Framing. Ob man von Steuerlast spricht oder von einem Beitrag zum Gemeinwesen."
+   },
+   {
+    "speaker": "B",
+    "text": "Auch da ist die Lage nüchterner, als es mancher Ratgeber verspricht. Ja, Wörter bringen Deutungen mit, das ist unstrittig. Aber die Wirkung ist dort am größten, wo jemand zu einer Sache noch keine Haltung und wenig Wissen hat. Wer seit zwanzig Jahren eine feste Meinung zur Steuerpolitik hat, den drehen Sie nicht mit einem geschickten Etikett um. Menschen sind keine Marionetten der Wörter. Sie merken übrigens oft sehr genau, wenn man sie mit Sprache lenken will, und reagieren dann erst recht mit Abwehr."
+   },
+   {
+    "speaker": "A",
+    "text": "Wenn Sie zum Schluss ein Bild wählen müssten: Was ist Sprache für das Denken? Ein Gefängnis offenbar nicht."
+   },
+   {
+    "speaker": "B",
+    "text": "Nein, kein Gefängnis, auch keine Brille, die man nicht absetzen kann. Ich würde sagen: eine Gewohnheit der Aufmerksamkeit. Jede Sprache zwingt ihre Sprecher, bestimmte Dinge mitzuteilen. Es gibt Sprachen, in denen Sie an jedem Verb kenntlich machen müssen, ob Sie etwas selbst gesehen oder nur gehört haben. Sie dürfen dort denken, was Sie wollen – aber Sie müssen tausendmal am Tag auf die Quelle Ihres Wissens achten. Entscheidend ist also weniger, was eine Sprache auszudrücken erlaubt, als was sie auszudrücken verlangt. Das ist wie ein Trampelpfad über eine Wiese: Niemand hindert Sie, quer durchs Gras zu gehen. Aber meistens nehmen wir eben den Pfad."
+   },
+   {
+    "speaker": "A",
+    "text": "Ein schönes Schlusswort. Herr Altmann, herzlichen Dank für dieses Gespräch."
+   },
+   {
+    "speaker": "B",
+    "text": "Ich danke Ihnen."
+   }
+  ],
+  "items": [
+   {
+    "question": "Was sagt Altmann über die Behauptung, in arktischen Sprachen gebe es besonders viele Wörter für Schnee?",
+    "options": [
+     "Sie trifft zu, gilt aber ebenso für Fachleute wie Skilehrer in den Alpen.",
+     "Sie ergibt sich aus der Art der Wortbildung und beweist nichts über das Denken.",
+     "Sie ist falsch, weil diese Sprachen für Schnee nur einen einzigen Wortstamm kennen."
+    ],
+    "answer": 1,
+    "explanation": "Altmann nennt es „eine Frage der Zählweise“: Durch angehängte Bausteine entstehen beliebig viele Wörter, auch für Fisch oder Schlitten; über das Denken sage das „gar nichts“. Den Skilehrer führt er nur als Zusatzargument an, und von einem einzigen Stamm spricht er nicht."
+   },
+   {
+    "question": "Weshalb hält Altmann die starke Fassung der These für unhaltbar?",
+    "options": [
+     "Weil Menschen auch Unterschiede erfassen, für die ihre Sprache keine Bezeichnung hat.",
+     "Weil sich das Fach über das Ausmaß des sprachlichen Einflusses nicht einigen kann.",
+     "Weil erst neue Wörter es ermöglichen, eine Sache zu begreifen."
+    ],
+    "answer": 0,
+    "explanation": "Sein Argument: Man kann zwei Grüntöne auseinanderhalten, ohne Namen für sie zu haben. Gestritten wird nur über die schwache Fassung; und dass man eine Sache vor dem Wort begreifen muss, spricht gerade gegen die starke These."
+   },
+   {
+    "question": "Was zeigen die Experimente mit Blautönen?",
+    "options": [
+     "Dass Sprecher mancher Sprachen mehr Blautöne wahrnehmen als andere.",
+     "Dass Versuchspersonen ohne passende Farbwörter die Aufgabe häufiger falsch lösen.",
+     "Einen geringen Zeitvorteil, wenn zwei Töne in der eigenen Sprache verschieden benannt werden."
+    ],
+    "answer": 2,
+    "explanation": "Die Sprecher sind „ein wenig schneller“, es geht um „Bruchteile einer Sekunde“. Altmann betont, dass sie nicht mehr Farben sehen und die anderen die Aufgabe „genauso richtig“ lösen."
+   },
+   {
+    "question": "Was schließt Altmann daraus, dass der Vorsprung beim leisen Mitsprechen von Zahlen verschwindet?",
+    "options": [
+     "Räumliche Nebenaufgaben stören die Farbunterscheidung stärker als sprachliche.",
+     "Der Effekt ist zu unbeständig, als dass man ihn der Sprache zuschreiben dürfte.",
+     "Die Sprache wirkt im Moment des Urteilens mit, verändert das Sehen aber nicht bleibend."
+    ],
+    "answer": 2,
+    "explanation": "Die Sprache habe die Wahrnehmung „nicht dauerhaft umgebaut“, sie mische sich „im Augenblick des Urteilens“ ein. Bei der räumlichen Nebenaufgabe bleibt der Vorsprung gerade erhalten, was den sprachlichen Ursprung belegt."
+   },
+   {
+    "question": "Welchen Vorbehalt äußert Altmann zu den Befunden über die räumliche Orientierung?",
+    "options": [
+     "Es lässt sich nicht entscheiden, ob die Sprache oder die Lebensweise die Fähigkeit hervorbringt.",
+     "Die Fähigkeit zeigt sich nur im offenen Gelände, nicht in geschlossenen Räumen.",
+     "Die Sprecher weichen im Alltag doch häufig auf links und rechts aus."
+    ],
+    "answer": 0,
+    "explanation": "Ob die Grammatik den Orientierungssinn schult oder die Lebensweise die Grammatik geprägt hat, lasse sich „aus solchen Vergleichen nicht herauslesen“. Die Orientierung gelingt ausdrücklich auch in fensterlosen Räumen."
+   },
+   {
+    "question": "Wie beurteilt Altmann heute die bekannten Studien zum grammatischen Geschlecht von Gegenständen?",
+    "options": [
+     "Als bestätigt, seit sie mit größeren Stichproben wiederholt wurden.",
+     "Als unzureichend gesichert, weil Wiederholungen meist nicht dieselben Ergebnisse erbrachten.",
+     "Als Beleg dafür, dass das grammatische Geschlecht keinerlei Einfluss auf Vorstellungen hat."
+    ],
+    "answer": 1,
+    "explanation": "Die Wiederholungsversuche mit größeren Stichproben seien „überwiegend gescheitert“; Brücke und Schlüssel gehörten „eher ins Anekdotenfach“. Einen Einfluss schließt er aber nicht ganz aus (Tierfiguren in Kinderbüchern)."
+   },
+   {
+    "question": "Wie erklärt Altmann, dass Mehrsprachige in ihrer Zweitsprache nüchterner urteilen?",
+    "options": [
+     "Mit grammatischen Eigenschaften der jeweiligen Zweitsprache.",
+     "Damit, dass die Muttersprache moralische Fragen ungenauer ausdrückt.",
+     "Mit der geringeren gefühlsmäßigen Nähe zu einer später gelernten Sprache."
+    ],
+    "answer": 2,
+    "explanation": "Es sei „völlig gleich, welche Sprache die zweite ist“; es liege nicht an der Grammatik, sondern daran, dass sie „gefühlsmäßig weniger nahegeht“."
+   },
+   {
+    "question": "Was hält Altmann in der Debatte um geschlechtergerechte Sprache für gesichert?",
+    "options": [
+     "Dass die gewählte Form beeinflusst, an wen Menschen unmittelbar danach denken.",
+     "Dass sich Berufswahlen durch veränderte Sprachformen auf lange Sicht verschieben.",
+     "Dass ein dauerhafter gesellschaftlicher Einfluss inzwischen widerlegt ist."
+    ],
+    "answer": 0,
+    "explanation": "Gut belegt sei der kurzfristige Laboreffekt (bei der männlichen Form fallen den Befragten häufiger Männer ein). Langfristige Folgen seien weder nachgewiesen noch widerlegt."
+   },
+   {
+    "question": "Unter welcher Bedingung wirken sprachliche Deutungsrahmen laut Altmann am stärksten?",
+    "options": [
+     "Wenn die Angesprochenen die Absicht der Lenkung bemerken.",
+     "Wenn die Angesprochenen mit dem Thema kaum vertraut und noch unentschieden sind.",
+     "Wenn ein Begriff über viele Jahre hinweg wiederholt wird."
+    ],
+    "answer": 1,
+    "explanation": "Die Wirkung sei dort am größten, „wo jemand zu einer Sache noch keine Haltung und wenig Wissen hat“. Wer die Lenkung bemerkt, reagiert dagegen mit Abwehr; die zwanzig Jahre beziehen sich auf eine feste Meinung."
+   },
+   {
+    "question": "Worin sieht Altmann abschließend den eigentlichen Einfluss der Sprache?",
+    "options": [
+     "In dem, was sie ihren Sprechern fortwährend mitzuteilen und zu beachten abverlangt.",
+     "In den Grenzen dessen, was sich in ihr überhaupt ausdrücken lässt.",
+     "Darin, dass sie die Wahrnehmung wie eine Brille dauerhaft einfärbt."
+    ],
+    "answer": 0,
+    "explanation": "„Entscheidend ist also weniger, was eine Sprache auszudrücken erlaubt, als was sie auszudrücken verlangt“ – eine „Gewohnheit der Aufmerksamkeit“. Gefängnis und Brille weist er als Bilder zurück."
+   }
+  ]
+ },
+ "hv3": {
+  "title": "Quantencomputer – was sie können und was nicht",
+  "intro": "Sie hören einen Vortrag aus der Ringvorlesung „Wissenschaft für alle“. Ergänzen Sie beim Hören die Notizen auf den Folien.",
+  "speakers": {
+   "A": {
+    "name": "Daniel Roth",
+    "voice": "m"
+   },
+   "B": {
+    "name": "Prof. Dr. Ilka Sandner",
+    "voice": "f"
+   }
+  },
+  "transcript": [
+   {
+    "speaker": "A",
+    "text": "Guten Abend und herzlich willkommen zur Ringvorlesung „Wissenschaft für alle“ hier im großen Hörsaal. Über Quantencomputer liest man viel, verstanden hat man danach meist wenig. Das möchte unsere heutige Referentin ändern: Ilka Sandner ist Professorin für Theoretische Physik und forscht seit vielen Jahren zur Quanteninformation. Frau Sandner, Sie haben das Wort."
+   },
+   {
+    "speaker": "B",
+    "text": "Vielen Dank, und guten Abend auch von mir. Ich habe mir für heute drei Dinge vorgenommen. Erstens möchte ich erklären, was ein Quantencomputer grundsätzlich anders macht als Ihr Laptop. Zweitens, warum es so entsetzlich schwer ist, einen zu bauen. Und drittens, wofür man ihn eines Tages brauchen könnte – und wofür ganz sicher nicht."
+   },
+   {
+    "speaker": "B",
+    "text": "Beginnen wir mit dem Grundbaustein. Ihr Laptop rechnet mit Bits. Ein Bit ist wie ein Lichtschalter: an oder aus, eins oder null, etwas Drittes gibt es nicht. Der Quantencomputer rechnet mit Quantenbits, kurz Qubits. Und ein Qubit kann sich, solange niemand nachschaut, in einem Zustand befinden, der beides zugleich enthält, null und eins, mit bestimmten Gewichten. Wir nennen das Überlagerung, manche sagen auch Superposition. Gern wird das mit einer Münze verglichen, die sich in der Luft dreht. Der Vergleich hinkt, aber er hilft: Erst wenn die Münze landet, also erst wenn wir messen, liegt Kopf oder Zahl fest."
+   },
+   {
+    "speaker": "B",
+    "text": "Spannend wird das, wenn man mehrere Qubits zusammenschaltet. Zwei Qubits können vier Kombinationen gleichzeitig darstellen, drei schon acht, zehn bereits eintausendvierundzwanzig. Mit jedem weiteren Qubit verdoppelt sich die Zahl. Und das wächst so rasant, dass schon dreihundert Qubits mehr Zustände gleichzeitig umfassen könnten, als es Atome im sichtbaren Universum gibt. Dreihundert! Kein herkömmlicher Rechner, und wäre er so groß wie die Erde, könnte das auch nur abspeichern."
+   },
+   {
+    "speaker": "B",
+    "text": "Jetzt kommt allerdings der Punkt, an dem die meisten Zeitungsartikel falsch abbiegen. Dort heißt es dann, der Quantencomputer probiere eben alle Lösungen gleichzeitig aus. Das stimmt so nicht. Denn sobald ich messe, bekomme ich nur ein einziges Ergebnis, und zwar ein zufälliges. Die ganze Kunst besteht darin, die Rechnung so einzurichten, dass am Ende mit hoher Wahrscheinlichkeit das richtige herauskommt. Dafür brauchen wir zwei weitere Zutaten. Die eine ist die Verschränkung: Qubits lassen sich so miteinander verbinden, dass sie nur noch als gemeinsames Ganzes beschrieben werden können. Die andere, und die ist eigentlich das Herzstück, heißt Interferenz. Sie kennen das von Wasserwellen: Trifft Wellenberg auf Wellenberg, verstärken sie sich, trifft Berg auf Tal, löschen sie sich aus. Genau so lässt ein guter Quantenalgorithmus die falschen Rechenwege einander auslöschen und die richtigen sich verstärken. Ein Quantencomputer ist also weniger ein Rechner, der alles gleichzeitig tut, als ein sehr sorgfältig gestimmtes Instrument."
+   },
+   {
+    "speaker": "B",
+    "text": "Damit bin ich bei meinem zweiten Punkt, den Schwierigkeiten. Dieses Instrument ist nämlich unvorstellbar empfindlich. Die kleinste Störung von außen, ein wenig Wärme, ein verirrtes Magnetfeld, eine Erschütterung, wirkt wie eine ungewollte Messung und zerstört die Überlagerung. Der Fachbegriff dafür lautet Dekohärenz. Sie ist der Hauptgegner aller, die solche Maschinen bauen. Deshalb sehen die Geräte, die mit supraleitenden Schaltkreisen arbeiten, auch aus wie goldene Kronleuchter: Was Sie da sehen, ist im Wesentlichen ein Kühlschrank. Der Chip selbst sitzt ganz unten und wird auf etwa fünfzehn Millikelvin heruntergekühlt, das sind fünfzehn tausendstel Grad über dem absoluten Nullpunkt. Zum Vergleich: Im leeren Weltraum herrschen knapp drei Kelvin. Im Inneren dieser Apparate ist es also rund zweihundertmal kälter als im All. Und trotzdem hält ein Qubit seinen Zustand oft nur für Bruchteile einer Sekunde."
+   },
+   {
+    "speaker": "B",
+    "text": "Weil sich Fehler nicht vermeiden lassen, muss man sie korrigieren. Die Idee dabei: Man verteilt die Information eines einzigen verlässlichen Qubits, wir sprechen von einem logischen Qubit, auf viele fehleranfällige, die sich gegenseitig überwachen. Wie viele man braucht, hängt von der Güte der Bauteile ab; nach gängigen Schätzungen sind es rund tausend physikalische Qubits für ein einziges logisches. Nun rechnen Sie selbst. Die Prozessoren, mit denen heute in den Laboren ernsthaft gerechnet wird, haben meist einige Dutzend bis wenige hundert physikalische Qubits. Das reicht also, streng genommen, noch nicht einmal für ein einziges logisches. Für wirklich nützliche Anwendungen bräuchten wir aber sehr viele logische Qubits, und das heißt: Millionen physikalische. Davon sind wir noch weit entfernt. Oder sagen wir es freundlicher: Wir sind auf dem Weg, aber niemand kann seriös vorhersagen, ob es zehn oder dreißig Jahre dauert."
+   },
+   {
+    "speaker": "B",
+    "text": "Kommen wir zum dritten Punkt: Wozu das Ganze? Die Idee, mit Quanteneffekten zu rechnen, kam Anfang der Achtzigerjahre auf, zunächst als reines Gedankenspiel. Ernst wurde es neunzehnhundertvierundneunzig. In diesem Jahr veröffentlichte der Mathematiker Peter Shor einen Algorithmus, der zeigte, dass ein Quantencomputer große Zahlen sehr schnell in ihre Primfaktoren zerlegen könnte. Das klingt nach einer Spielerei für Zahlenfreunde, ist es aber nicht. Denn auf genau dieser Aufgabe, auf der Primfaktorzerlegung, beruht ein großer Teil der Verschlüsselung, mit der wir heute Bankgeschäfte und Nachrichten schützen. Zwei große Primzahlen miteinander malzunehmen ist leicht; aus dem Ergebnis die beiden Faktoren zurückzugewinnen, dauert mit herkömmlichen Rechnern bei hinreichend großen Zahlen länger, als das Universum alt ist. Ein leistungsfähiger Quantencomputer würde dafür womöglich nur Stunden brauchen."
+   },
+   {
+    "speaker": "B",
+    "text": "Müssen Sie sich deshalb heute Sorgen um Ihr Konto machen? Nein. Aber Daten, die jetzt abgefangen und gespeichert werden, könnten in zwanzig Jahren entschlüsselt werden. Deshalb empfehlen Fachleute, schon jetzt auf neue Verfahren umzusteigen, die auch einem Quantencomputer standhalten. Das Stichwort lautet Post-Quanten-Kryptografie. Das sind, wohlgemerkt, ganz gewöhnliche Programme für ganz gewöhnliche Rechner, nur eben mit anderen mathematischen Aufgaben im Kern."
+   },
+   {
+    "speaker": "B",
+    "text": "Die zweite große Hoffnung liegt in der Chemie. Moleküle gehorchen selbst den Gesetzen der Quantenphysik, und sie mit klassischen Computern exakt zu berechnen, scheitert schon bei mittelgroßen Verbindungen. Ein Quantencomputer könnte sie gewissermaßen nachspielen. Das Lieblingsbeispiel meines Fachs ist die Herstellung von Kunstdünger. Das industrielle Verfahren dafür braucht enorme Temperaturen und hohen Druck und verschlingt schätzungsweise ein bis zwei Prozent der weltweit erzeugten Energie. Bestimmte Bakterien im Boden schaffen dasselbe bei Zimmertemperatur. Könnten wir den Katalysator, den diese Bakterien benutzen, im Rechner simulieren und nachbauen, wäre der Gewinn gewaltig. Ähnliche Erwartungen gibt es für Batteriematerialien und Medikamente."
+   },
+   {
+    "speaker": "B",
+    "text": "Und wofür taugt der Quantencomputer nicht? Für fast alles, was Sie täglich tun. Er wird keine E-Mails schneller verschicken, keine Filme flüssiger abspielen, und er wird Ihren Laptop nicht ersetzen. Er ist ein Spezialwerkzeug für eine überschaubare Zahl von Aufgaben, bei denen sich das Zusammenspiel von Überlagerung, Verschränkung und Interferenz ausnutzen lässt. Wenn Sie also das nächste Mal lesen, der Quantencomputer rechne millionenfach schneller als jeder Supercomputer, dann fragen Sie ruhig zurück: Schneller wobei?"
+   },
+   {
+    "speaker": "B",
+    "text": "Ich fasse zusammen. Qubits können Zustände überlagern, und Interferenz macht daraus ein Rechenverfahren. Dekohärenz macht den Bau zur Geduldsprobe und erzwingt eine aufwendige Fehlerkorrektur. Und der Nutzen liegt nicht im Alltag, sondern in der Verschlüsselung und in der Simulation von Materie. Vielen Dank für Ihre Aufmerksamkeit."
+   },
+   {
+    "speaker": "A",
+    "text": "Herzlichen Dank, Frau Sandner. Wir kommen jetzt zu Ihren Fragen, meine Damen und Herren."
+   }
+  ],
+  "slides": [
+   {
+    "heading": "Vom Bit zum Qubit",
+    "lines": [
+     "Bit: entweder 0 oder 1",
+     {
+      "label": "Zustand des Qubits vor der Messung (Fachbegriff):",
+      "solution": "Überlagerung (Superposition)",
+      "accept": [
+       "überlager",
+       "ueberlager",
+       "superposition"
+      ]
+     },
+     {
+      "label": "Mehr Zustände als Atome im sichtbaren Universum schon ab:",
+      "solution": "300 Qubits",
+      "accept": [
+       "300",
+       "dreihundert"
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "Wie gerechnet wird",
+    "lines": [
+     "Messung liefert nur ein einziges, zufälliges Ergebnis",
+     "Verschränkung: Qubits nur als gemeinsames Ganzes beschreibbar",
+     {
+      "label": "Herzstück – falsche Rechenwege löschen einander aus:",
+      "solution": "Interferenz",
+      "accept": [
+       "interferenz",
+       "interferier"
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "Warum der Bau so schwierig ist",
+    "lines": [
+     {
+      "label": "Zerstörung des Quantenzustands durch Störungen (Fachbegriff):",
+      "solution": "Dekohärenz",
+      "accept": [
+       "dekohärenz",
+       "dekohaerenz",
+       "dekoherenz",
+       "dekohärens"
+      ]
+     },
+     {
+      "label": "Temperatur des supraleitenden Chips:",
+      "solution": "etwa 15 Millikelvin",
+      "accept": [
+       "15 millikelvin",
+       "15 milli",
+       "15 mk",
+       "0 015 k",
+       "15 tausendstel",
+       "fünfzehn milli"
+      ]
+     },
+     "Trotzdem: Zustand hält oft nur Bruchteile einer Sekunde"
+    ]
+   },
+   {
+    "heading": "Fehlerkorrektur",
+    "lines": [
+     "Logisches Qubit: Information auf viele physikalische Qubits verteilt",
+     {
+      "label": "Physikalische Qubits je logischem Qubit (Schätzung):",
+      "solution": "rund 1000",
+      "accept": [
+       "1000",
+       "1 000",
+       "tausend"
+      ]
+     },
+     "Für nützliche Anwendungen nötig: Millionen physikalische Qubits"
+    ]
+   },
+   {
+    "heading": "Anwendung 1: Verschlüsselung",
+    "lines": [
+     {
+      "label": "Algorithmus von Shor, veröffentlicht im Jahr:",
+      "solution": "1994",
+      "accept": [
+       "1994",
+       "94"
+      ]
+     },
+     {
+      "label": "Rechenaufgabe, auf der heutige Verschlüsselung beruht:",
+      "solution": "Primfaktorzerlegung",
+      "accept": [
+       "primfaktor",
+       "faktorisier",
+       "zerleg"
+      ]
+     },
+     {
+      "label": "Empfohlener Umstieg schon heute auf:",
+      "solution": "Post-Quanten-Kryptografie",
+      "accept": [
+       "post quanten",
+       "postquanten",
+       "post quantum",
+       "quantensicher"
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "Anwendung 2: Simulation von Molekülen",
+    "lines": [
+     {
+      "label": "Lieblingsbeispiel – sparsamere Herstellung von:",
+      "solution": "Kunstdünger",
+      "accept": [
+       "dünger",
+       "duenger",
+       "düngemittel"
+      ]
+     },
+     "Kein Ersatz für den Laptop: Spezialwerkzeug für wenige Aufgaben"
+    ]
+   }
+  ]
+ },
+ "sa": {
+  "topics": [
+   {
+    "title": "Wenn Programme mitentscheiden",
+    "task": "Immer häufiger bereiten Computerprogramme Entscheidungen über Kredite, Bewerbungen oder Studienplätze vor. Befürworter halten sie für gerechter als Menschen, Kritiker warnen vor versteckter Benachteiligung. Schreiben Sie einen Text, in dem Sie das Für und Wider erörtern und Ihre eigene Position begründen. Veranschaulichen Sie Ihre Überlegungen an einem Beispiel.",
+    "points": [
+     "Welche Vorteile versprechen automatisierte Entscheidungen?",
+     "Welche Gefahren sind damit verbunden, und wer trägt sie?",
+     "Unter welchen Bedingungen wäre der Einsatz für Sie vertretbar?",
+     "Beispiel aus Ihrer Erfahrung oder Ihrem Heimatland"
+    ],
+    "outline": [
+     "Einleitung: Programme sichten Anträge – Alltag, nicht Zukunft; Leitfrage",
+     "Pro: gleichförmig, nicht müde oder launisch; schnelle Bearbeitung bei Massenverfahren",
+     "Contra 1: lernt aus alten Daten und schreibt frühere Benachteiligung fort",
+     "Contra 2: Ablehnung nicht nachvollziehbar, kaum anfechtbar; Verantwortung verschwimmt",
+     "Eigene Position: ja, aber unter Bedingungen (Offenlegung, unabhängige Prüfung, Recht auf menschliche Überprüfung)",
+     "Beispiel: Punktesystem bei der Vergabe von Wohnheimplätzen",
+     "Schluss: Technik ist weder gerecht noch ungerecht – entscheidend ist die Kontrolle"
+    ],
+    "model": "Wer sich heute um einen Kredit oder einen Studienplatz bewirbt, muss damit rechnen, dass seine Unterlagen zuerst von einem Programm gesichtet werden. Was vor wenigen Jahren noch nach Zukunftsmusik klang, ist vielerorts Alltag geworden. Umso dringlicher stellt sich die Frage, ob wir Entscheidungen, die über Lebenswege bestimmen, Rechenverfahren anvertrauen sollten.\n\nFür den Einsatz solcher Systeme spricht zunächst ihre Gleichförmigkeit. Ein Algorithmus ist weder müde noch schlecht gelaunt, und er behandelt den tausendsten Antrag mit derselben Aufmerksamkeit wie den ersten. Menschliche Entscheider hingegen lassen sich nachweislich von Äußerlichkeiten, Sympathie oder Zeitdruck beeinflussen. Hinzu kommt ein praktischer Gesichtspunkt: Wo Zehntausende Bewerbungen eingehen, verkürzt die automatische Vorauswahl die Wartezeit erheblich, was nicht zuletzt den Bewerbern selbst zugutekommt.\n\nDem steht allerdings entgegen, dass ein Programm nur so unvoreingenommen sein kann wie die Daten, aus denen es gelernt hat. Hat eine Bank in der Vergangenheit Menschen aus bestimmten Stadtvierteln seltener Kredite gewährt, so wird das System dieses Muster übernehmen und fortschreiben – und zwar unter dem Anschein mathematischer Objektivität. Besonders problematisch erscheint mir, dass die Betroffenen eine Ablehnung kaum anfechten können, solange niemand ihnen erklärt, wie sie zustande gekommen ist. Einem Sachbearbeiter kann man widersprechen; einer Punktzahl, deren Berechnung geheim bleibt, steht man machtlos gegenüber. Ein weiteres Bedenken betrifft die Verantwortung: Wenn sich Beschäftigte hinter der Empfehlung der Maschine verstecken, fühlt sich am Ende niemand mehr zuständig.\n\nWägt man beide Seiten gegeneinander ab, so halte ich weder ein Verbot noch blindes Vertrauen für angemessen. Meiner Auffassung nach dürfen Algorithmen an solchen Entscheidungen mitwirken, sofern drei Bedingungen erfüllt sind. Erstens muss offengelegt werden, nach welchen Kriterien ein System urteilt. Zweitens sollten unabhängige Stellen regelmäßig prüfen, ob bestimmte Gruppen systematisch schlechter abschneiden. Drittens muss jeder Abgelehnte das Recht haben, eine Überprüfung durch einen Menschen zu verlangen, der tatsächlich Zeit und Befugnis hat, anders zu entscheiden. An meiner früheren Hochschule wurde die Vergabe von Wohnheimplätzen auf ein Punktesystem umgestellt; akzeptiert wurde es erst, als die Kriterien veröffentlicht und Härtefälle weiterhin persönlich geprüft wurden.\n\nZusammenfassend lässt sich festhalten, dass die Technik selbst weder gerecht noch ungerecht ist. Entscheidend ist vielmehr, ob wir bereit sind, ihre Maßstäbe öffentlich auszuhandeln und ihre Ergebnisse zu kontrollieren. Algorithmen sollten daher mitentscheiden dürfen – das letzte Wort jedoch muss bei Menschen bleiben, die für ihre Entscheidung auch einstehen."
+   },
+   {
+    "title": "Gemeinsam erinnern?",
+    "task": "„Eine Gesellschaft, die sich nicht gemeinsam erinnert, zerfällt in Gruppen, die einander nichts mehr zu sagen haben.“ Andere halten öffentliches Gedenken für ein überholtes Ritual, das viele Menschen gar nicht erreicht. Schreiben Sie einen Text, in dem Sie das Für und Wider erörtern und Ihre eigene Position begründen.",
+    "points": [
+     "Welche Aufgaben erfüllt gemeinsame Erinnerung für eine Gesellschaft?",
+     "Welche Einwände gibt es gegen öffentlich gepflegtes Gedenken?",
+     "Wie kann Erinnerung in einer vielfältigen Gesellschaft aussehen?",
+     "Beispiel aus Ihrem Heimatland oder Ihrer Erfahrung"
+    ],
+    "outline": [
+     "Einleitung: Gedenktage und Denkmäler überall – nötig oder bloße Gewohnheit?",
+     "Pro: Zusammengehörigkeit durch geteilte Vergangenheit; Warnfunktion; Verpflichtung gegenüber Opfern",
+     "Contra 1: Einwanderungsgesellschaft – nicht alle teilen dieselbe Vergangenheit",
+     "Contra 2: Erstarrung zum Ritual; politische Vereinnahmung",
+     "Eigene Position: Einwände treffen die Form, nicht die Sache; gemeinsam heißt nicht einstimmig",
+     "Beispiel: Streit um die Umbenennung einer Straße",
+     "Schluss: keine verordnete Einheitserzählung, sondern Orte des offenen Streits"
+    ],
+    "model": "Gedenktage, Denkmäler und Schweigeminuten gehören in den meisten Ländern zum festen Bestand des öffentlichen Lebens. Ob eine Gesellschaft solche gemeinsamen Formen der Erinnerung tatsächlich braucht oder ob sie lediglich aus Gewohnheit daran festhält, ist jedoch umstritten. Im Folgenden möchte ich beide Sichtweisen darstellen und anschließend Stellung nehmen.\n\nDie Befürworter einer gemeinsamen Erinnerung führen an, dass ein Gemeinwesen mehr sei als eine Ansammlung von Einzelnen, die zufällig dieselben Straßen benutzen. Erst das Wissen um eine geteilte Vergangenheit, um errungene Rechte ebenso wie um begangenes Unrecht, stifte ein Gefühl der Zusammengehörigkeit. Darüber hinaus erfüllt Erinnerung eine warnende Funktion: Wer weiß, wohin Ausgrenzung und Gewalt schon einmal geführt haben, wird ihre Anfänge eher erkennen. Schließlich schulden wir es den Opfern früheren Unrechts, dass ihr Schicksal nicht dem Vergessen anheimfällt.\n\nKritiker halten dem entgegen, dass von einer gemeinsamen Vergangenheit immer weniger die Rede sein könne. In einer Einwanderungsgesellschaft bringen Familien ganz unterschiedliche Geschichten mit, und wer erst seit Kurzem im Land lebt, fühlt sich von manchem Gedenktag womöglich nicht angesprochen. Zudem besteht die Gefahr, dass Erinnerung zum bloßen Ritual erstarrt. Reden, die jedes Jahr gleich klingen, erreichen vor allem Jüngere kaum noch. Nicht zu unterschätzen ist ferner, dass Regierungen das Gedenken für ihre Zwecke nutzen können, indem sie hervorheben, was ihnen dient, und verschweigen, was stört.\n\nMeines Erachtens sprechen diese Einwände jedoch nicht gegen gemeinsame Erinnerung, sondern gegen eine bestimmte, erstarrte Form. Ich bin überzeugt, dass eine Gesellschaft Anlässe braucht, bei denen sie sich über ihre Herkunft verständigt – nur darf diese Verständigung nicht mit Einstimmigkeit verwechselt werden. Gemeinsam erinnern heißt nicht, dass alle dasselbe empfinden müssen, sondern dass alle an demselben Gespräch teilnehmen können. In meiner Heimatstadt wurde vor einigen Jahren lange über die Umbenennung einer Straße gestritten. So anstrengend dieser Streit war, er hat mehr Menschen dazu gebracht, sich mit der Geschichte ihres Viertels zu beschäftigen, als es jede Gedenkfeier vermocht hätte. Eben deshalb sollten auch die Erfahrungen von Zugewanderten ihren Platz finden, statt als Konkurrenz betrachtet zu werden.\n\nAbschließend bleibt festzuhalten, dass eine Gesellschaft ohne gemeinsame Erinnerung zwar fortbestehen könnte, aber ärmer und anfälliger wäre. Sie benötigt allerdings keine verordnete Einheitserzählung, sondern Orte und Gelegenheiten, an denen über die Vergangenheit offen gestritten werden darf. Lebendig bleibt Erinnerung nur dort, wo sie Widerspruch aushält."
+   }
+  ]
+ },
+ "ma": {
+  "praesentation": [
+   {
+    "title": "Stellen Sie einen Begriff aus Ihrem Fachgebiet vor, der außerhalb des Fachs häufig missverstanden wird.",
+    "points": [
+     "Was bedeutet der Begriff im Fach, und wie wird er im Alltag verstanden?",
+     "Wie ist das Missverständnis entstanden?",
+     "Welche Folgen hat es, etwa in öffentlichen Debatten?",
+     "Wie ließe sich der Begriff verständlich erklären?"
+    ],
+    "outline": [
+     "Einstieg: eine typische Alltagsäußerung, in der der Begriff falsch gebraucht wird (z. B. „Das ist ja nur eine Theorie“)",
+     "Fachliche Bedeutung in ein bis zwei Sätzen, mit einem anschaulichen Beispiel",
+     "Alltagsbedeutung dagegenstellen: Worin genau liegt der Unterschied?",
+     "Ursachen: Mehrdeutigkeit des Wortes, verkürzte Darstellung in den Medien",
+     "Folgen: Misstrauen gegenüber Forschung, schiefe Diskussionen",
+     "Schluss: eigener Vorschlag für eine bessere Erklärung; Überleitung zu Fragen"
+    ]
+   },
+   {
+    "title": "Erläutern Sie an Beispielen, wie Sprache unsere Wahrnehmung beeinflussen kann.",
+    "points": [
+     "Ein oder zwei Beispiele aus Ihrer Muttersprache und dem Deutschen",
+     "Was bedeutet der Unterschied für das Denken oder Verhalten – und was nicht?",
+     "Eigene Erfahrungen beim Wechsel zwischen Sprachen",
+     "Bedeutung für Studium oder Beruf"
+    ],
+    "outline": [
+     "Einstieg: ein Wort der Muttersprache, das sich nicht ins Deutsche übersetzen lässt",
+     "Beispiel 1: unterschiedliche Einteilungen (Farben, Verwandtschaft, Anrede mit Du und Sie)",
+     "Beispiel 2: Wortwahl in öffentlichen Debatten (ein Sachverhalt, zwei Bezeichnungen)",
+     "Einordnung: Sprache lenkt die Aufmerksamkeit, legt das Denken aber nicht fest",
+     "Persönliche Erfahrung: Fühle ich mich in der Fremdsprache anders?",
+     "Schluss: Was folgt daraus für das wissenschaftliche Schreiben und Sprechen?"
+    ]
+   }
+  ],
+  "fragen": [
+   "Sie haben ein Beispiel aus Ihrem Fach genannt. Können Sie einen zweiten Fall nennen, in dem ein Missverständnis ähnliche Folgen hatte?",
+   "Inwiefern sind Ihrer Meinung nach die Fachleute selbst dafür verantwortlich, wenn ihre Begriffe falsch verstanden werden?",
+   "Sie sagten, Sprache lenke die Aufmerksamkeit. Woran haben Sie das persönlich gemerkt, seit Sie Deutsch sprechen?",
+   "Was halten Sie von dem Einwand, dass man jeden Gedanken in jeder Sprache ausdrücken kann, wenn man nur genug Worte verwendet?"
+  ],
+  "diskussion": {
+   "these": "Eine Gesellschaft, die ihren Wohlstand nur am Wachstum misst, verwechselt Schnelligkeit mit Richtung.",
+   "pro": [
+    "Die übliche Messgröße erfasst unbezahlte Arbeit, Gesundheit und intakte Umwelt nicht",
+    "Mehr Einkommen steigert die Zufriedenheit ab einem gewissen Niveau kaum noch",
+    "Wachstum auf Kosten natürlicher Ressourcen verschiebt Lasten auf kommende Generationen",
+    "Auch Schäden und ihre Beseitigung erhöhen die Wirtschaftsleistung"
+   ],
+   "contra": [
+    "Sozialsysteme, Arbeitsplätze und öffentliche Haushalte sind auf Zuwächse angewiesen",
+    "Für ärmere Länder bedeutet Wachstum Zugang zu Bildung, Medizin und Infrastruktur",
+    "Ohne Wachstum fehlen die Mittel für den ökologischen Umbau und für Forschung",
+    "Andere Messgrößen sind schwer zu erheben und politisch leichter zu beeinflussen"
+   ]
+  }
+ }
+}

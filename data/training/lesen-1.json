@@ -1,0 +1,847 @@
+{
+ "id": "lesen-1",
+ "title": "Leseverstehen 1: Textrekonstruktion",
+ "part": "Leseverstehen, Teil 1",
+ "description": "Sechs fehlende Sätze in einen Text einsetzen: Du lernst, an Pronomen, Verweiswörtern, Konnektoren und Artikeln zu erkennen, welcher Satz wohin gehört – von zwei Lücken mit Hinweisen bis zur vollen Aufgabe mit Zeitlimit.",
+ "color": "sky",
+ "exam": "Ein Sachtext von 400 bis 500 Wörtern, aus dem sechs Sätze entfernt wurden. Zur Auswahl stehen acht Sätze, zwei passen nirgends. 2 Punkte pro Lücke, zusammen 12 Punkte. Leseverstehen und Sprachbausteine dauern gemeinsam 90 Minuten; für diesen Teil solltest du etwa 15 Minuten einplanen.",
+ "stages": [
+  {
+   "id": "st1",
+   "title": "Die Aufgabe verstehen",
+   "goal": "Ich kann erklären, was in der Textrekonstruktion verlangt wird, und löse eine Lücke Schritt für Schritt.",
+   "help": "viel",
+   "steps": [
+    {
+     "id": "s1",
+     "type": "info",
+     "title": "Was in Teil 1 verlangt wird",
+     "minutes": 5,
+     "text": "In Leseverstehen, Teil 1 bekommst du einen Sachtext von 400 bis 500 Wörtern, zum Beispiel einen Artikel aus einem Hochschulmagazin. Sechs Sätze fehlen. Unter dem Text stehen acht Sätze: Sechs gehören in die Lücken, zwei passen nirgends.\n\nFür jede richtige Lösung gibt es 2 Punkte, zusammen also 12 der 48 Punkte im Leseverstehen. Für Leseverstehen und Sprachbausteine hast du insgesamt 90 Minuten, die du dir selbst einteilst. Für Teil 1 solltest du etwa 15 Minuten einplanen.\n\nGeprüft wird nicht, ob du jedes Wort kennst, sondern ob du erkennst, wie ein Text zusammenhängt: Worauf bezieht sich ein Pronomen? Welcher Satz liefert das Beispiel zu einer Behauptung? Wo beginnt ein Gegensatz? Genau das trainierst du in diesem Kurs – zuerst mit viel Hilfe, am Ende allein und mit Zeitlimit.",
+     "rules": [
+      {
+       "rule": "Lies zuerst den ganzen Text, ohne auf die acht Sätze zu schauen.",
+       "example": "So weißt du, worum es in jedem Absatz geht, bevor du etwas einsetzt."
+      },
+      {
+       "rule": "Prüfe immer beide Seiten der Lücke.",
+       "example": "Der Satz muss an den Satz davor anschließen – und der Satz danach an ihn."
+      },
+      {
+       "rule": "Jeder Satz wird nur einmal verwendet.",
+       "example": "Streiche eingesetzte Sätze durch; dadurch werden die letzten Lücken leichter."
+      },
+      {
+       "rule": "Zwei Sätze bleiben übrig.",
+       "example": "Sie passen zum Thema des Textes, aber an keiner Stelle zur Umgebung."
+      }
+     ],
+     "items": [
+      {
+       "question": "Wie viele der acht angebotenen Sätze bleiben am Ende übrig?",
+       "options": [
+        "keiner",
+        "einer",
+        "zwei"
+       ],
+       "answer": 2,
+       "explanation": "Acht Sätze, sechs Lücken: Zwei Sätze sind Distraktoren und passen nirgends."
+      },
+      {
+       "question": "Wie viele Punkte bringt Teil 1 insgesamt?",
+       "options": [
+        "6 Punkte",
+        "12 Punkte",
+        "24 Punkte"
+       ],
+       "answer": 1,
+       "explanation": "Sechs Lücken mit je 2 Punkten ergeben 12 Punkte, ein Viertel des Leseverstehens."
+      },
+      {
+       "question": "Du bist bei einer Lücke unsicher. Was ist sinnvoll?",
+       "options": [
+        "So lange überlegen, bis du ganz sicher bist.",
+        "Die Lücke vorläufig offen lassen, die sicheren Lücken füllen und am Ende mit den übrigen Sätzen entscheiden.",
+        "Irgendeinen Satz eintragen und die Lücke nicht mehr ansehen."
+       ],
+       "answer": 1,
+       "explanation": "Jede sichere Lösung verkleinert die Auswahl. Am Ende bleiben für die schwierige Lücke nur noch wenige Sätze, und die Entscheidung fällt leichter."
+      }
+     ]
+    },
+    {
+     "id": "s2",
+     "type": "info",
+     "title": "Ein Beispiel, Schritt für Schritt",
+     "minutes": 7,
+     "text": "Sieh dir an, wie man eine Lücke löst. Der Textausschnitt lautet:\n\n„Viele Hochschulen verleihen inzwischen Lastenräder an ihre Beschäftigten. (…) Deshalb plant die Verwaltung, die Zahl der Räder im nächsten Jahr zu verdoppeln.“\n\nZur Wahl stehen drei Sätze. A: „Sie werden allerdings kaum genutzt.“ B: „An der Hochschule Lindberg waren sie im ersten Jahr an fast jedem Tag ausgebucht.“ C: „Ein solches Rad kostet in der Anschaffung rund 4000 Euro.“\n\nSchritt 1 – der Blick zurück: Alle drei Sätze schließen an den ersten Satz an, denn „sie“ und „ein solches Rad“ nehmen „Lastenräder“ wieder auf. Der Satz vor der Lücke allein entscheidet hier also nichts.\n\nSchritt 2 – der Blick nach vorn: Der Satz nach der Lücke beginnt mit „Deshalb“ und nennt eine Folge: Es sollen mehr Räder angeschafft werden. In der Lücke muss folglich der Grund dafür stehen. Geringe Nutzung (A) oder ein hoher Preis (C) wären Gründe, weniger Räder zu kaufen. Nur B, die große Nachfrage, begründet die Verdopplung.\n\nSchritt 3 – die Probe: Lies die drei Sätze hintereinander. Ergibt sich ein Gedankengang ohne Sprung, ist die Lösung sicher.\n\nMerke: A und C sind typische Distraktoren. Sie passen zum Thema und sogar zum Satz davor, scheitern aber am Satz danach.",
+     "lead": "Jetzt du: Welcher Satz passt in die Lücke (…)? Achte auf den Satz nach der Lücke.",
+     "items": [
+      {
+       "question": "„Die Bibliothek hat ihre Öffnungszeiten bis Mitternacht verlängert. (…) Die Leitung will das Angebot dennoch beibehalten.“",
+       "options": [
+        "Seitdem sind die Lesesäle auch am späten Abend voll besetzt.",
+        "Nach 22 Uhr kommen bisher allerdings nur wenige Studierende.",
+        "Das Gebäude wurde vor zehn Jahren errichtet."
+       ],
+       "answer": 1,
+       "explanation": "„Dennoch“ verlangt davor etwas, das gegen das Angebot spricht: die geringe Nutzung. Volle Lesesäle wären ein Grund für das Angebot, dann wäre „dennoch“ unlogisch."
+      },
+      {
+       "question": "„Im Seminar arbeiten die Studierenden mit historischen Briefen. (…) Erst danach dürfen sie die Originale im Archiv einsehen.“",
+       "options": [
+        "Zunächst üben sie an digitalen Kopien, die alte Schrift zu entziffern.",
+        "Diese stammen überwiegend aus dem 18. Jahrhundert.",
+        "Viele Briefe sind in schlechtem Zustand."
+       ],
+       "answer": 0,
+       "explanation": "„Erst danach“ setzt einen früheren Schritt voraus. Nur der Satz mit „Zunächst … üben“ nennt eine Handlung, auf die „danach“ folgen kann; die beiden anderen Sätze beschreiben bloß die Briefe."
+      }
+     ]
+    },
+    {
+     "id": "s3",
+     "type": "teil",
+     "kind": "lv1",
+     "title": "Erster Versuch: zwei Lücken",
+     "minutes": 6,
+     "intro": "Ein kurzer Text mit zwei Lücken und vier Sätzen zur Auswahl. Zwei Sätze passen nicht. Wenn du nicht weiterkommst, öffne die Hinweise.",
+     "hints": [
+      "Lücke 1: Der Satz danach beginnt mit „Mehr als die Hälfte davon“. Wovon? In der Lücke muss eine Menge genannt werden.",
+      "Lücke 2: Nach der Lücke folgt ein Beispiel („zum Beispiel“). Welche allgemeine Behauptung wird damit belegt?",
+      "Prüfe bei den übrigen Sätzen das erste Wort: Haben „Deshalb“ und „Dort“ im Text einen Anschluss?"
+     ],
+     "data": {
+      "title": "Reparieren statt wegwerfen",
+      "text": "Jeden ersten Mittwoch im Monat verwandelt sich die Cafeteria der Technischen Hochschule Wernau in eine Werkstatt. Studierende und Anwohner bringen defekte Toaster, Lampen und Laptops mit, und Freiwillige helfen ihnen bei der Reparatur. {1} Mehr als die Hälfte davon funktionierte danach wieder.\n\nDen Organisatorinnen geht es jedoch nicht nur um die Geräte. Wer einmal selbst ein Gehäuse geöffnet hat, verliert die Scheu vor der Technik und fragt beim nächsten Kauf eher, ob sich ein Produkt überhaupt reparieren lässt. {2} Ein Kopfhörer zum Beispiel, dessen Akku fest verklebt ist, landet nach zwei Jahren zwangsläufig im Müll.\n\nDie Hochschule unterstützt das Projekt inzwischen mit einem eigenen Raum und einem kleinen Budget für Werkzeug.",
+      "options": [
+       "Viele Hersteller machen genau das nämlich absichtlich schwer.",
+       "Deshalb bleibt die Cafeteria an diesem Tag für alle anderen Gäste geschlossen.",
+       "Im vergangenen Jahr wurden auf diese Weise rund 400 Gegenstände untersucht.",
+       "Dort kostet eine neue Lampe weniger als ihre Reparatur."
+      ],
+      "answers": [
+       2,
+       0
+      ],
+      "explanations": [
+       "„Mehr als die Hälfte davon“ braucht eine Menge, auf die sich „davon“ bezieht: die „rund 400 Gegenstände“. „Auf diese Weise“ nimmt außerdem die Reparatur mit Freiwilligen aus dem Satz davor auf.",
+       "„Genau das“ verweist auf „reparieren“ im Satz davor. Die Behauptung, Hersteller machten das Reparieren schwer, wird danach durch das Beispiel des verklebten Akkus belegt."
+      ]
+     }
+    },
+    {
+     "id": "s4",
+     "type": "aufgaben",
+     "title": "Typische Fallen",
+     "minutes": 6,
+     "lead": "Die überzähligen Sätze sind so gebaut, dass sie auf den ersten Blick passen. Hier lernst du die häufigsten Fallen kennen.",
+     "items": [
+      {
+       "question": "Ein Satz enthält dasselbe Schlüsselwort wie der Absatz um die Lücke, zum Beispiel „Stipendium“. Was folgt daraus?",
+       "options": [
+        "Der Satz gehört sicher in diese Lücke.",
+        "Noch nichts: Auch die beiden überzähligen Sätze passen zum Thema.",
+        "Der Satz ist sicher ein Distraktor."
+       ],
+       "answer": 1,
+       "explanation": "Alle acht Sätze handeln vom Thema des Textes. Entscheidend sind die Verbindungen zum Satz davor und danach, nicht ein gemeinsames Wort."
+      },
+      {
+       "question": "„Die Studie befragte 2000 Erstsemester. (…)“ Welcher Satz kann NICHT direkt folgen?",
+       "options": [
+        "Die meisten von ihnen wohnten noch bei den Eltern.",
+        "Dieser hatte bereits ein Jahr zuvor begonnen.",
+        "Die Befragung fand ausschließlich online statt."
+       ],
+       "answer": 1,
+       "explanation": "„Dieser“ ist maskulin Singular und braucht ein passendes Bezugswort. Im Satz davor gibt es nur „die Studie“ (feminin) und „Erstsemester“ (Plural)."
+      },
+      {
+       "question": "„(…) Diese Entwicklung beunruhigt die Fachleute.“ Was muss in der Lücke stehen?",
+       "options": [
+        "eine Veränderung über einen Zeitraum, etwa ein Anstieg oder ein Rückgang",
+        "die Definition eines Fachbegriffs",
+        "der Name einer Expertin"
+       ],
+       "answer": 0,
+       "explanation": "„Diese Entwicklung“ fasst den Satz davor zusammen. Dort muss also etwas stehen, das man eine Entwicklung nennen kann: Etwas nimmt zu, nimmt ab oder verändert sich."
+      },
+      {
+       "question": "Ein Satz beginnt mit „Ein weiterer Grund ist …“. Was muss vorher im Text stehen?",
+       "options": [
+        "eine Folge",
+        "ein Gegenargument",
+        "mindestens ein anderer Grund für dieselbe Sache"
+       ],
+       "answer": 2,
+       "explanation": "„Ein weiterer“ setzt voraus, dass schon ein Grund genannt wurde. Steht davor kein Grund, passt der Satz nicht."
+      },
+      {
+       "question": "Du hast fünf Lücken gefüllt, für die sechste bleiben drei Sätze. Wie gehst du vor?",
+       "options": [
+        "Den kürzesten Satz nehmen.",
+        "Den Satz nehmen, der die meisten Wörter aus dem Absatz wiederholt.",
+        "Jeden der drei Sätze einsetzen und jeweils den Satz davor und den Satz danach mitlesen."
+       ],
+       "answer": 2,
+       "explanation": "Nur die Probe mit beiden Nachbarsätzen zeigt, ob Bezug und Logik stimmen. Länge und Wortwiederholungen sagen darüber nichts."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "st2",
+   "title": "Bausteine: Wie Sätze zusammenhängen",
+   "goal": "Ich kann an Pronomen, Verweiswörtern, Konnektoren und Artikeln erkennen, welcher Satz an welchen anschließt.",
+   "help": "viel",
+   "steps": [
+    {
+     "id": "s5",
+     "type": "info",
+     "title": "Pronomen und ihre Bezugswörter",
+     "minutes": 8,
+     "text": "Pronomen sind die sichersten Wegweiser in Teil 1. Ein Pronomen im Satz nach der Lücke oder am Anfang eines angebotenen Satzes braucht ein Bezugswort – und dieses muss in Genus und Numerus passen.\n\nFrage dich bei jedem „sie“, „dieser“, „das“ oder „Letztere“: Wer oder was ist gemeint? Findest du im Satz davor kein passendes Wort, gehört der Satz nicht an diese Stelle.",
+     "rules": [
+      {
+       "rule": "Pronomen stimmen in Genus und Numerus mit dem Bezugswort überein.",
+       "example": "die Studie → sie / diese · der Bericht → er / dieser · die Ergebnisse → sie / diese (Plural)"
+      },
+      {
+       "rule": "„Dieser / diese / dieses“ + Nomen fasst oft einen ganzen Satz zusammen.",
+       "example": "Die Mieten steigen seit Jahren. Diese Entwicklung trifft vor allem Studierende."
+      },
+      {
+       "rule": "„Ersterer“ und „Letzterer“ unterscheiden zwei zuvor genannte Dinge.",
+       "example": "Es gibt Vorlesungen und Übungen. Letztere finden in kleinen Gruppen statt."
+      },
+      {
+       "rule": "„Das“ und „dies“ können sich auf einen ganzen Gedanken beziehen.",
+       "example": "Viele lesen nur die Zusammenfassung. Das genügt für die Prüfung nicht."
+      },
+      {
+       "rule": "„Dessen“ und „deren“ beziehen sich auf das zuletzt genannte Nomen, nicht auf das Subjekt.",
+       "example": "Die Professorin sprach mit dem Doktoranden über dessen Entwurf. (= den Entwurf des Doktoranden)"
+      }
+     ],
+     "lead": "Wähle das passende Wort oder bestimme das Bezugswort.",
+     "items": [
+      {
+       "text": "Die Forscherin stellte ihren Bericht dem Senat vor. {Dieser} lehnte ihn zunächst ab.",
+       "choices": [
+        "Dieser",
+        "Diese",
+        "Dieses"
+       ],
+       "explanation": "Gemeint ist „der Senat“ (maskulin), also „Dieser“. „ihn“ ist der Bericht."
+      },
+      {
+       "text": "Das Institut hat zwei Labore und eine Werkstatt. {Letztere} wird auch von Studierenden genutzt.",
+       "choices": [
+        "Letzterer",
+        "Letztere",
+        "Letzteres"
+       ],
+       "explanation": "„Letztere“ meint das zuletzt Genannte: „die Werkstatt“ (feminin). Das Verb „wird“ im Singular bestätigt, dass nicht die Labore gemeint sind."
+      },
+      {
+       "question": "„Die Hochschule bot den Erstsemestern einen Vorkurs in Mathematik an. Sie nahmen ihn kaum wahr.“ Worauf bezieht sich „Sie“?",
+       "options": [
+        "auf die Hochschule",
+        "auf die Erstsemester",
+        "auf den Vorkurs"
+       ],
+       "answer": 1,
+       "explanation": "Das Verb „nahmen“ steht im Plural. Das einzige Bezugswort im Plural ist „die Erstsemester“; „ihn“ ist der Vorkurs."
+      },
+      {
+       "question": "„Seit 2015 hat sich die Zahl der internationalen Studierenden verdoppelt. Dieser Zuwachs stellt die Wohnheime vor Probleme.“ Was nimmt „Dieser Zuwachs“ wieder auf?",
+       "options": [
+        "die Wohnheime",
+        "das Jahr 2015",
+        "die Verdopplung der Zahl, also den ganzen Satz davor"
+       ],
+       "answer": 2,
+       "explanation": "„Zuwachs“ ist ein zusammenfassendes Nomen: Es benennt, was der Satz davor beschreibt („hat sich verdoppelt“)."
+      },
+      {
+       "text": "Viele Studierende beginnen erst kurz vor dem Abgabetermin zu schreiben. {Das} führt häufig zu vermeidbaren Fehlern.",
+       "choices": [
+        "Sie",
+        "Diese",
+        "Das"
+       ],
+       "explanation": "Gemeint ist der ganze Sachverhalt (spät anfangen), deshalb „Das“. Für „Sie“ oder „Diese“ mit dem Singular „führt“ gibt es kein feminines Bezugswort im Singular."
+      },
+      {
+       "question": "„Der Dekan sprach mit dem Studenten über dessen Prüfung.“ Wessen Prüfung ist gemeint?",
+       "options": [
+        "die Prüfung des Dekans",
+        "die Prüfung des Studenten",
+        "Das bleibt offen."
+       ],
+       "answer": 1,
+       "explanation": "„Dessen“ bezieht sich auf das zuletzt genannte Nomen, hier „dem Studenten“. Mit „seine Prüfung“ wäre der Satz dagegen mehrdeutig."
+      }
+     ]
+    },
+    {
+     "id": "s6",
+     "type": "aufgaben",
+     "title": "Verweiswörter: dafür, daran, dadurch",
+     "minutes": 6,
+     "lead": "Pronominaladverbien (da + Präposition) verweisen auf das, was davor steht – meist auf einen ganzen Satz. Welche Präposition nötig ist, bestimmt das Verb oder Adjektiv. Wähle das passende Wort.",
+     "tip": "Steht ein solches Wort am Anfang eines angebotenen Satzes, frage: Worauf, wofür, wodurch? Die Antwort muss im Satz vor der Lücke stehen.",
+     "items": [
+      {
+       "text": "Die Universität hat die Preise in der Mensa erhöht. {Dagegen} protestierten gestern rund 300 Studierende.",
+       "choices": [
+        "Dadurch",
+        "Dagegen",
+        "Darauf"
+       ],
+       "explanation": "Man protestiert gegen etwas: „Dagegen“ verweist auf die Preiserhöhung."
+      },
+      {
+       "text": "Das Labor erhielt ein neues Mikroskop. {Damit} lassen sich erstmals lebende Zellen beobachten.",
+       "choices": [
+        "Damit",
+        "Darüber",
+        "Dafür"
+       ],
+       "explanation": "Man beobachtet etwas mit einem Gerät: „Damit“ verweist auf das Mikroskop als Werkzeug."
+      },
+      {
+       "text": "Die Dozentin bat die Gruppe, pünktlich zu erscheinen. {Daran} hielten sich jedoch nicht alle.",
+       "choices": [
+        "Dazu",
+        "Darauf",
+        "Daran"
+       ],
+       "explanation": "Die feste Verbindung lautet „sich an etwas halten“; „Daran“ verweist auf die Bitte."
+      },
+      {
+       "text": "Im Wohnheim fiel drei Tage lang die Heizung aus. {Dadurch} wurden mehrere Bewohner krank.",
+       "choices": [
+        "Dafür",
+        "Dadurch",
+        "Dagegen"
+       ],
+       "explanation": "„Dadurch“ nennt die Ursache: Durch den Ausfall der Heizung wurden die Bewohner krank."
+      },
+      {
+       "text": "Das Team hatte ein Jahr an dem Antrag gearbeitet, doch er wurde abgelehnt. {Damit} hatte niemand gerechnet.",
+       "choices": [
+        "Damit",
+        "Daran",
+        "Darauf"
+       ],
+       "explanation": "Die feste Verbindung lautet „mit etwas rechnen“; „Damit“ verweist auf die Ablehnung."
+      },
+      {
+       "question": "Ein angebotener Satz lautet: „Dazu gehört auch, Quellen korrekt anzugeben.“ Was muss im Satz davor stehen?",
+       "options": [
+        "ein Oberbegriff, zu dem das Zitieren gehört, etwa „die Regeln des wissenschaftlichen Arbeitens“",
+        "ein Beispiel für eine falsch zitierte Quelle",
+        "eine Zeitangabe"
+       ],
+       "answer": 0,
+       "explanation": "„Dazu gehört auch“ nennt einen Teil eines Ganzen. Das Ganze, zum Beispiel „gute wissenschaftliche Praxis“, muss vorher erwähnt sein."
+      }
+     ]
+    },
+    {
+     "id": "s7",
+     "type": "zuordnen",
+     "title": "Signalwörter und was sie verlangen",
+     "minutes": 4,
+     "lead": "Ein Konnektor am Satzanfang verrät, was im Satz davor stehen muss. Ordne zu.",
+     "pairs": [
+      [
+       "Dennoch …",
+       "Davor steht etwas, das eigentlich das Gegenteil erwarten lässt."
+      ],
+      [
+       "Deshalb …",
+       "Davor steht ein Grund."
+      ],
+      [
+       "So zum Beispiel …",
+       "Davor steht eine allgemeine Behauptung."
+      ],
+      [
+       "Außerdem …",
+       "Davor steht bereits ein Punkt derselben Art."
+      ],
+      [
+       "Denn …",
+       "Davor steht eine Aussage, die nun begründet wird."
+      ],
+      [
+       "Erst danach …",
+       "Davor steht ein früherer Schritt eines Ablaufs."
+      ],
+      [
+       "Ähnlich verhält es sich mit …",
+       "Davor steht ein vergleichbarer Fall."
+      ],
+      [
+       "Kurz gesagt: …",
+       "Davor steht eine längere Erklärung, die nun zusammengefasst wird."
+      ]
+     ]
+    },
+    {
+     "id": "s8",
+     "type": "ordnen",
+     "title": "Sätze zu einem Absatz ordnen",
+     "minutes": 8,
+     "intro": "Bringe die Sätze in die richtige Reihenfolge. Suche zuerst den Satz, der ohne Vorwissen verständlich ist: Er enthält kein Pronomen ohne Bezug und keinen Konnektor, der etwas voraussetzt.",
+     "items": [
+      {
+       "parts": [
+        "An vielen Fakultäten betreuen ältere Studierende die Erstsemester in sogenannten Tutorien.",
+        "Diese kleinen Gruppen treffen sich einmal pro Woche und besprechen den Stoff der Vorlesung.",
+        "Dabei dürfen auch Fragen gestellt werden, die sich im Hörsaal kaum jemand zu stellen traut.",
+        "Gerade deshalb halten viele Teilnehmende das Tutorium für die wichtigste Veranstaltung des ersten Semesters."
+       ],
+       "explanation": "Satz 1 führt „Tutorien“ ein. „Diese kleinen Gruppen“ nimmt sie auf, „Dabei“ verweist auf das Besprechen des Stoffs, und „Gerade deshalb“ zieht die Folgerung aus der Möglichkeit, offen zu fragen."
+      },
+      {
+       "parts": [
+        "Wer im Ausland studieren möchte, muss mit der Planung früh beginnen.",
+        "So enden die Bewerbungsfristen für viele Austauschprogramme bereits ein Jahr vor der Abreise.",
+        "Hinzu kommen Sprachnachweise, die ebenfalls rechtzeitig vorliegen müssen.",
+        "Trotz dieses Aufwands bereut kaum jemand die Entscheidung.",
+        "Im Gegenteil: Die meisten Rückkehrer würden den Aufenthalt jederzeit wiederholen."
+       ],
+       "explanation": "Behauptung (früh planen) → Beleg mit „So“ → zweiter Beleg mit „Hinzu kommen“ → „dieses Aufwands“ fasst beide Belege zusammen → „Im Gegenteil“ verstärkt „bereut kaum jemand“."
+      },
+      {
+       "parts": [
+        "Im Keller des Instituts wurde vor Kurzem eine Kiste mit alten Glasplatten entdeckt.",
+        "Die Platten zeigen Aufnahmen des Sternenhimmels aus den 1920er-Jahren.",
+        "Solche Aufnahmen sind für die heutige Astronomie überraschend wertvoll.",
+        "Mit ihrer Hilfe lässt sich nämlich prüfen, wie sich die Helligkeit einzelner Sterne in hundert Jahren verändert hat."
+       ],
+       "explanation": "Neues wird mit unbestimmtem Artikel eingeführt („eine Kiste mit … Glasplatten“), danach mit bestimmtem Artikel aufgenommen („Die Platten“). „Solche Aufnahmen“ greift „Aufnahmen“ auf, und „nämlich“ begründet, warum sie wertvoll sind."
+      }
+     ]
+    },
+    {
+     "id": "s9",
+     "type": "aufgaben",
+     "title": "Bekannt oder neu? Artikel und Themenkette",
+     "minutes": 6,
+     "lead": "Was neu ist, steht meist mit unbestimmtem Artikel (ein Projekt). Was schon bekannt ist, steht mit bestimmtem Artikel, als Pronomen oder als Oberbegriff (das Projekt, es, das Vorhaben). So entsteht eine Themenkette, an der du dich entlanghangeln kannst.",
+     "items": [
+      {
+       "text": "Auf dem Campus wurde gestern ein neues Wohnheim eröffnet. {Das} Gebäude bietet Platz für 200 Studierende.",
+       "choices": [
+        "Ein",
+        "Das"
+       ],
+       "explanation": "Das Wohnheim ist aus dem ersten Satz bekannt, deshalb der bestimmte Artikel. „Gebäude“ ist ein Oberbegriff für „Wohnheim“."
+      },
+      {
+       "question": "Welcher Satz kann einen Text eröffnen?",
+       "options": [
+        "Die Methode wurde danach an drei weiteren Hochschulen erprobt.",
+        "Auch diese Prüfungen dauern neunzig Minuten.",
+        "An der Universität Halden erproben Lehrende seit einem Jahr eine neue Prüfungsform."
+       ],
+       "answer": 2,
+       "explanation": "Nur dieser Satz führt alles neu ein („eine neue Prüfungsform“). „Die Methode … danach“ und „Auch diese Prüfungen“ setzen voraus, dass davon schon die Rede war."
+      },
+      {
+       "question": "„Die Stadt plant eine Seilbahn zum Campus.“ Welcher Folgesatz führt die Themenkette fort?",
+       "options": [
+        "Das Verkehrsmittel soll täglich 8000 Fahrgäste befördern.",
+        "Ein Verkehrsmittel soll täglich 8000 Fahrgäste befördern.",
+        "Die Brücke soll täglich 8000 Fahrgäste befördern."
+       ],
+       "answer": 0,
+       "explanation": "„Das Verkehrsmittel“ nimmt „eine Seilbahn“ mit bestimmtem Artikel und einem Oberbegriff wieder auf. „Ein Verkehrsmittel“ wäre etwas Neues, und von einer Brücke war nicht die Rede."
+      },
+      {
+       "question": "In einem angebotenen Satz steht „die genannten Einwände“. Was weißt du über den Text davor?",
+       "options": [
+        "Dort wurden bereits mehrere Einwände aufgeführt.",
+        "Dort wurde genau ein Einwand genannt.",
+        "Die Einwände folgen erst nach dem Satz."
+       ],
+       "answer": 0,
+       "explanation": "„Die genannten“ verweist zurück, und der Plural verlangt mindestens zwei Einwände. Der Satz kann also erst nach den Einwänden stehen."
+      },
+      {
+       "question": "„Zwei Faktoren erklären den Erfolg des Programms. (…) Der zweite ist die enge Betreuung.“ Was steht in der Lücke?",
+       "options": [
+        "Das Programm läuft seit 2019.",
+        "Der erste ist die sorgfältige Auswahl der Teilnehmenden.",
+        "Ein dritter ist das großzügige Budget."
+       ],
+       "answer": 1,
+       "explanation": "Angekündigt sind zwei Faktoren, und nach der Lücke folgt „Der zweite“. Dazwischen muss der erste genannt werden."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "st3",
+   "title": "Mit Gerüst",
+   "goal": "Ich kann in einem kürzeren Text vier Lücken füllen und begründen, warum die übrigen Sätze nicht passen.",
+   "help": "mittel",
+   "steps": [
+    {
+     "id": "s10",
+     "type": "teil",
+     "kind": "lv1",
+     "title": "Vier Lücken, sechs Sätze",
+     "minutes": 10,
+     "intro": "Der Text ist halb so lang wie in der Prüfung. Lies ihn zuerst ganz, dann die sechs Sätze. Zwei davon passen nirgends. Die Hinweise helfen dir, wenn du bei einer Lücke hängst.",
+     "hints": [
+      "Lücke 1: Der Satz danach beginnt mit „Sie fotografieren“. Wer ist „sie“? Im ersten Satz kommt nur ein einzelner Biologe vor.",
+      "Lücke 2: Davor geht es um das 19. Jahrhundert, danach um eine App. Welcher Satz schlägt die Brücke von damals zu heute?",
+      "Lücke 3: Danach steht „deshalb“ – die Forscherin lässt jede Messung wiederholen. Welcher Satz nennt den Grund dafür?",
+      "Lücke 4: Davor wird ein „eigentlicher Gewinn“ angekündigt, danach folgt ein Zitat als Beleg. Welcher Satz sagt, worin der Gewinn besteht?"
+     ],
+     "data": {
+      "title": "Forschen ohne Doktortitel",
+      "text": "Wer wissen will, wie viele Igel in einer Stadt leben, kann nicht in jedem Garten einen Biologen aufstellen. {1} Sie fotografieren die Tiere, notieren Ort und Uhrzeit und laden ihre Beobachtungen in eine Datenbank hoch. Bürgerwissenschaft, englisch „Citizen Science“, nennt man diese Form der Zusammenarbeit.\n\nNeu ist die Idee keineswegs. Schon im 19. Jahrhundert zählten Vogelfreunde jedes Jahr zu Weihnachten die Arten in ihrer Umgebung. {2} Eine App erkennt eine Pflanze anhand eines Fotos, und der Standort wird automatisch gespeichert.\n\nKritiker bezweifeln allerdings, dass Laien zuverlässige Daten liefern. {3} Die Geografin Henrike Tolsdorf, die an der Universität Marbach ein Projekt zur Luftqualität leitet, lässt deshalb jede Messung von mindestens drei Personen wiederholen. Weichen die Werte stark voneinander ab, werden sie nicht verwendet.\n\nFür Tolsdorf liegt der eigentliche Gewinn ohnehin woanders. {4} „Wer selbst gemessen hat, wie schmutzig die Luft vor der eigenen Haustür ist, diskutiert anders über Verkehrspolitik“, sagt sie.",
+      "options": [
+       "Tatsächlich unterlaufen ungeübten Beobachtern häufiger Fehler als Fachleuten.",
+       "Forschungsprojekte dieser Art sind daher auf Freiwillige angewiesen.",
+       "Dafür erhalten sie von der Stadt eine kleine Aufwandsentschädigung.",
+       "Verändert hat sich seither vor allem die Technik.",
+       "Die Beteiligten lernen, wie Forschung funktioniert, und urteilen danach besser informiert.",
+       "Aus diesem Grund wurde das Projekt nach zwei Jahren eingestellt."
+      ],
+      "answers": [
+       1,
+       3,
+       0,
+       4
+      ],
+      "explanations": [
+       "„Daher“ zieht die Folgerung aus dem ersten Satz (man kann nicht überall Biologen aufstellen), und „Sie fotografieren“ im nächsten Satz braucht ein Bezugswort im Plural: die „Freiwilligen“.",
+       "„Seither“ knüpft an das 19. Jahrhundert an, und „die Technik“ wird im Folgesatz durch die App und die automatische Speicherung veranschaulicht.",
+       "„Tatsächlich“ bestätigt den Zweifel der Kritiker. Die Fehler der Ungeübten sind der Grund, weshalb Tolsdorf „deshalb“ jede Messung wiederholen lässt.",
+       "Der Satz sagt, worin der „eigentliche Gewinn“ liegt: Die Beteiligten lernen etwas und urteilen besser informiert. Das Zitat über die Verkehrspolitik belegt genau das."
+      ]
+     }
+    },
+    {
+     "id": "s11",
+     "type": "aufgaben",
+     "title": "Warum passt dieser Satz nicht?",
+     "minutes": 7,
+     "lead": "Distraktoren schließt du sicher aus, wenn du sagen kannst, woran sie scheitern: am Bezugswort, am Konnektor, an der Logik oder an der Zeitform.",
+     "items": [
+      {
+       "question": "„Die Vorlesung wird seit diesem Semester aufgezeichnet. (…) Die Zahl der Anwesenden ist trotzdem kaum gesunken.“ – Warum passt der Satz „Die Aufzeichnung wird nach zwei Wochen gelöscht.“ nicht in die Lücke?",
+       "options": [
+        "Weil „Die Aufzeichnung“ kein Bezugswort hat.",
+        "Weil „trotzdem“ davor einen Grund verlangt, weshalb weniger Leute kommen könnten, und der Satz keinen solchen Grund nennt.",
+        "Weil der Satz im Passiv steht."
+       ],
+       "answer": 1,
+       "explanation": "Der Anschluss nach hinten stimmt („aufgezeichnet“ → „Die Aufzeichnung“). Aber „trotzdem“ braucht davor etwas wie „Man kann sie bequem zu Hause ansehen“. Dass die Aufzeichnung gelöscht wird, wäre eher ein Grund, zu kommen."
+      },
+      {
+       "question": "„Das Institut sucht Testpersonen für eine Schlafstudie. (…)“ Welcher Satz scheidet als Fortsetzung aus?",
+       "options": [
+        "Sie sollen drei Nächte im Labor verbringen.",
+        "Gesucht werden vor allem Menschen, die im Schichtdienst arbeiten.",
+        "Beide hatten sich bereits im Frühjahr gemeldet."
+       ],
+       "answer": 2,
+       "explanation": "„Beide“ verlangt genau zwei zuvor genannte Personen. Im Satz davor ist nur allgemein von „Testpersonen“ die Rede."
+      },
+      {
+       "question": "„(…) Im Gegensatz dazu legen die Fachhochschulen Wert auf Praxisnähe.“ Was muss der Satz in der Lücke leisten?",
+       "options": [
+        "Er muss ein Beispiel für Praxisnähe geben.",
+        "Er muss ebenfalls von Fachhochschulen handeln.",
+        "Er muss eine andere Art von Hochschule mit einer anderen Ausrichtung nennen, etwa Universitäten und Theorie."
+       ],
+       "answer": 2,
+       "explanation": "„Im Gegensatz dazu“ stellt zwei Dinge gegenüber. Davor muss also die andere Seite des Vergleichs stehen."
+      },
+      {
+       "question": "Ein angebotener Satz steht im Präteritum („Damals verfügte kaum ein Haushalt über einen Anschluss.“). Der Absatz um die Lücke beschreibt die Gegenwart. Was schließt du daraus?",
+       "options": [
+        "Der Satz passt dort vermutlich nicht; er gehört in einen Absatz über die Vergangenheit oder ist ein Distraktor.",
+        "Der Satz passt, denn die Zeitform spielt keine Rolle.",
+        "Der Satz muss am Anfang des Textes stehen."
+       ],
+       "answer": 0,
+       "explanation": "„Damals“ und das Präteritum brauchen einen Zusammenhang in der Vergangenheit. Zeitform und Zeitangaben sind ein schnelles Ausschlusskriterium."
+      },
+      {
+       "question": "„Die Stadtbibliothek verleiht nun auch Werkzeug. (…) Besonders gefragt sind Bohrmaschinen.“ Zur Wahl stehen A: „Das Angebot wird gut angenommen.“ und B: „Das Angebot wurde inzwischen wieder abgeschafft.“ Welcher Satz passt?",
+       "options": [
+        "A – der Folgesatz steht im Präsens und beschreibt eine laufende Nachfrage.",
+        "B – „Besonders gefragt“ erklärt, warum das Angebot endete.",
+        "Beide passen gleich gut."
+       ],
+       "answer": 0,
+       "explanation": "„Besonders gefragt sind …“ führt aus, was „gut angenommen“ bedeutet. Nach B wäre das Präsens „sind gefragt“ unlogisch, denn das Angebot gäbe es nicht mehr."
+      }
+     ]
+    },
+    {
+     "id": "s12",
+     "type": "ordnen",
+     "title": "Längere Absätze ordnen",
+     "minutes": 7,
+     "intro": "Diesmal sind es fünf und sechs Sätze. Achte auf die Themenkette: Jeder Satz nimmt etwas aus dem vorigen auf.",
+     "items": [
+      {
+       "parts": [
+        "In den meisten europäischen Großstädten ist die Milchstraße mit bloßem Auge nicht mehr zu sehen.",
+        "Schuld daran ist das künstliche Licht von Straßenlaternen, Schaufenstern und Werbetafeln.",
+        "Es stört jedoch nicht nur Hobbyastronomen.",
+        "Auch Zugvögel verlieren durch die hellen Nächte die Orientierung.",
+        "Einige Gemeinden schalten ihre Beleuchtung deshalb nach Mitternacht ab.",
+        "Ob diese Maßnahme den Tieren tatsächlich hilft, wird derzeit untersucht."
+       ],
+       "explanation": "„Schuld daran“ verweist auf die unsichtbare Milchstraße; „Es“ ist das künstliche Licht; „nicht nur Hobbyastronomen“ verlangt die Fortsetzung „Auch Zugvögel“; „deshalb“ nennt die Reaktion der Gemeinden, und „diese Maßnahme“ nimmt das Abschalten auf."
+      },
+      {
+       "parts": [
+        "Bevor ein Fachartikel erscheint, durchläuft er ein mehrstufiges Prüfverfahren.",
+        "Zunächst entscheidet die Redaktion, ob das Thema überhaupt zur Zeitschrift passt.",
+        "Ist das der Fall, wird der Text an zwei bis drei unabhängige Gutachter geschickt.",
+        "Diese prüfen Methoden und Schlussfolgerungen und empfehlen fast immer Änderungen.",
+        "Erst wenn die Autoren darauf eingegangen sind, wird der Beitrag gedruckt."
+       ],
+       "explanation": "Der erste Satz kündigt ein Verfahren mit mehreren Stufen an. „Zunächst“ nennt die erste Stufe, „Ist das der Fall“ knüpft an die Entscheidung an, „Diese“ meint die Gutachter, und „darauf“ verweist auf die empfohlenen Änderungen."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "st4",
+   "title": "Fast allein",
+   "goal": "Ich kann einen längeren Text mit fünf Lücken ohne Hinweise bearbeiten und meine Zeit einteilen.",
+   "help": "wenig",
+   "steps": [
+    {
+     "id": "s13",
+     "type": "teil",
+     "kind": "lv1",
+     "title": "Fünf Lücken, sieben Sätze",
+     "minutes": 14,
+     "intro": "Fast wie in der Prüfung: fünf Lücken, sieben Sätze, keine Hinweise mehr. Nimm dir etwa zwölf Minuten.",
+     "tip": "Erst den ganzen Text lesen, dann die Sätze. Bei jeder Lücke den Satz davor und den Satz danach prüfen. Sichere Lücken zuerst, eingesetzte Sätze streichen.",
+     "data": {
+      "title": "Lernen, wo früher verkauft wurde",
+      "text": "Als das Kaufhaus am Marktplatz von Reutberg vor drei Jahren schloss, rechneten viele mit jahrelangem Leerstand. {1} Seit dem vergangenen Frühjahr dient es als öffentlicher Lernort, der an sieben Tagen in der Woche geöffnet ist. Im Erdgeschoss, wo früher Parfüm und Handtaschen verkauft wurden, stehen nun lange Arbeitstische, und in der ehemaligen Herrenabteilung hat die Hochschule Gruppenräume eingerichtet.\n\nDie Idee entstand aus der Not. Die Bibliothek der Hochschule war seit Langem überfüllt, ein Neubau hätte jedoch mindestens acht Jahre gedauert. {2} Sie überließ der Hochschule zwei Etagen zu einem symbolischen Preis – unter der Bedingung, dass die Räume auch der Öffentlichkeit offenstehen.\n\nGenau diese Bedingung erweist sich inzwischen als Glücksfall. Neben Studierenden sitzen vormittags Rentner mit der Zeitung an den Tischen, nachmittags kommen Schülerinnen und Schüler, um ihre Hausaufgaben zu machen. {3} Die Bäckerei gegenüber hat ihren Umsatz nach eigenen Angaben um ein Drittel gesteigert, und ein Schreibwarenladen, der bereits schließen wollte, bleibt nun doch. Der Soziologe Bertram Aulich, der das Projekt begleitet, spricht von einem „dritten Ort“ zwischen Wohnung und Arbeitsplatz, wie er in vielen Innenstädten verloren gegangen sei.\n\nGanz ohne Konflikte verläuft das Zusammenleben nicht. Manche Studierende beklagen sich über den Lärmpegel am Nachmittag, und umgekehrt fühlen sich ältere Besucher gelegentlich von Gruppen gestört, die ihre Referate proben. {4} Seither ist das zweite Obergeschoss als Ruhezone ausgewiesen, in der weder telefoniert noch gesprochen werden darf.\n\nOb das Modell von Dauer ist, bleibt offen. Der Vertrag mit der Eigentümerin läuft in vier Jahren aus, und für das Grundstück in bester Lage interessieren sich bereits mehrere Investoren. {5} Bürgermeisterin Carola Wiesinger will sich deshalb dafür einsetzen, dass die Stadt das Gebäude selbst erwirbt.",
+      "options": [
+       "Von dem regen Betrieb profitieren auch die umliegenden Geschäfte.",
+       "Dort hatte man mit einem ähnlichen Versuch schlechte Erfahrungen gemacht.",
+       "Stattdessen ist das Gebäude heute belebter als in seinen letzten Jahren als Warenhaus.",
+       "Sollten sie den Zuschlag erhalten, müsste der Lernort vermutlich Wohnungen weichen.",
+       "Dennoch stieg die Zahl der Kunden im Weihnachtsgeschäft noch einmal an.",
+       "Da bot die Eigentümerin des Kaufhauses, eine örtliche Stiftung, der Hochschule eine schnelle Lösung an.",
+       "Die Hochschule reagierte darauf im vergangenen Herbst mit einer klaren Regelung."
+      ],
+      "answers": [
+       2,
+       5,
+       0,
+       6,
+       3
+      ],
+      "explanations": [
+       "„Stattdessen“ stellt der Erwartung (jahrelanger Leerstand) die Wirklichkeit gegenüber, und „das Gebäude“ wird im Folgesatz mit „es“ aufgenommen.",
+       "Auf das Problem (überfüllte Bibliothek, Neubau dauert zu lange) folgt die „schnelle Lösung“. „Sie überließ“ im nächsten Satz braucht ein feminines Bezugswort: „die Eigentümerin“.",
+       "„Dem regen Betrieb“ fasst die Besuchergruppen aus dem Satz davor zusammen; die „umliegenden Geschäfte“ werden danach mit Bäckerei und Schreibwarenladen konkret.",
+       "„Darauf“ verweist auf die Beschwerden beider Seiten. Die „klare Regelung“ wird im Folgesatz erklärt (Ruhezone), und „Seither“ knüpft an „im vergangenen Herbst“ an.",
+       "„Sie“ sind die Investoren aus dem Satz davor. Die Gefahr, dass der Lernort weichen muss, ist der Grund, weshalb die Bürgermeisterin „deshalb“ den Kauf durch die Stadt anstrebt."
+      ]
+     }
+    },
+    {
+     "id": "s14",
+     "type": "info",
+     "title": "Die Zeit einteilen",
+     "minutes": 4,
+     "text": "Für Leseverstehen und Sprachbausteine hast du 90 Minuten. Eine bewährte Aufteilung: Teil 1 etwa 15 Minuten, Teil 2 etwa 20 Minuten, Teil 3 etwa 35 Minuten, Sprachbausteine etwa 15 Minuten; die restlichen Minuten brauchst du zum Übertragen der Lösungen auf den Antwortbogen.\n\nInnerhalb von Teil 1 kannst du so vorgehen: 3 Minuten für das erste Lesen des Textes, 2 Minuten für die acht Sätze, 8 Minuten für das Einsetzen, 2 Minuten für die Probe am Schluss.\n\nWichtig: Teil 1 bringt 12 Punkte, Teil 3 doppelt so viele. Wer in Teil 1 zwanzig Minuten an einer einzigen Lücke hängt, dem fehlt die Zeit dort, wo es mehr Punkte gibt.",
+     "rules": [
+      {
+       "rule": "Beginne mit den Lücken, bei denen ein Pronomen oder Konnektor eindeutig ist.",
+       "example": "Nach der Lücke steht „Beide Verfahren …“ – du suchst also einen Satz, der genau zwei Verfahren nennt."
+      },
+      {
+       "rule": "Bleib höchstens eine Minute an einer Lücke hängen, dann geh weiter.",
+       "example": "Notiere zwei Kandidaten am Rand und entscheide am Schluss."
+      },
+      {
+       "rule": "Lass nie eine Lücke leer.",
+       "example": "Für eine falsche Antwort gibt es keinen Abzug – eine geratene Lösung kann richtig sein, eine leere Lücke nicht."
+      }
+     ],
+     "items": [
+      {
+       "question": "Nach 15 Minuten fehlt dir in Teil 1 noch eine Lücke, und du schwankst zwischen zwei Sätzen. Was tust du?",
+       "options": [
+        "Einen der beiden eintragen und zu Teil 2 weitergehen.",
+        "Weitersuchen, bis du sicher bist.",
+        "Die Lücke leer lassen."
+       ],
+       "answer": 0,
+       "explanation": "Eine von zwei Möglichkeiten zu raten bringt im Schnitt einen Punkt; weitere fünf Minuten kosten dich dagegen Zeit für Teil 3, der doppelt zählt."
+      },
+      {
+       "question": "Womit beginnst du das Einsetzen?",
+       "options": [
+        "immer mit Lücke 1",
+        "mit der Lücke, bei der die Signale am deutlichsten sind",
+        "mit dem längsten der acht Sätze"
+       ],
+       "answer": 1,
+       "explanation": "Die Reihenfolge ist frei. Jede sichere Lösung verkleinert die Auswahl für die schwierigen Lücken."
+      }
+     ]
+    },
+    {
+     "id": "s15",
+     "type": "aufgaben",
+     "title": "Was verlangt der Folgesatz?",
+     "minutes": 6,
+     "lead": "Der Satz nach der Lücke wird am häufigsten übersehen. Hier siehst du nur ihn: Welcher Satz muss davor stehen?",
+     "items": [
+      {
+       "question": "(…) „Beide Gruppen schnitten in der Abschlussprüfung gleich gut ab.“",
+       "options": [
+        "Die Teilnehmenden lernten ein Semester lang online.",
+        "Die Prüfung fand im Februar statt.",
+        "Die eine Hälfte der Teilnehmenden lernte online, die andere im Seminarraum."
+       ],
+       "answer": 2,
+       "explanation": "„Beide Gruppen“ setzt voraus, dass zuvor genau zwei Gruppen eingeführt wurden."
+      },
+      {
+       "question": "(…) „Ein solcher Schritt wäre in Deutschland bislang einmalig.“",
+       "options": [
+        "Die Universität erwägt, alle Noten im ersten Studienjahr abzuschaffen.",
+        "Die Universität hat rund 30 000 Studierende.",
+        "Noten gibt es an deutschen Hochschulen seit Jahrhunderten."
+       ],
+       "answer": 0,
+       "explanation": "„Ein solcher Schritt“ nimmt eine geplante Handlung auf. Nur das Abschaffen der Noten ist ein „Schritt“; der Konjunktiv „wäre“ passt zu „erwägt“."
+      },
+      {
+       "question": "(…) „Hinzu kommt der Zeitdruck.“",
+       "options": [
+        "Der Zeitdruck ist für die meisten das größte Problem.",
+        "Viele Studierende leiden unter finanziellen Sorgen.",
+        "Viele Studierende sind mit ihrem Studium zufrieden."
+       ],
+       "answer": 1,
+       "explanation": "„Hinzu kommt“ fügt einer ersten Belastung eine zweite hinzu. Davor muss also eine andere Belastung stehen – nicht der Zeitdruck selbst und nichts Positives."
+      },
+      {
+       "question": "(…) „Doch der Schein trügt.“",
+       "options": [
+        "Der Campus hat seit Jahren große Probleme mit dem Müll.",
+        "Der Campus liegt am Rand der Stadt.",
+        "Auf den ersten Blick wirkt der Campus wie ein Vorbild in Sachen Nachhaltigkeit."
+       ],
+       "answer": 2,
+       "explanation": "„Der Schein trügt“ widerspricht einem positiven ersten Eindruck. Dieser Eindruck („Auf den ersten Blick wirkt …“) muss davor beschrieben sein."
+      },
+      {
+       "question": "(…) „Die übrigen 40 Prozent brachen das Programm vorzeitig ab.“",
+       "options": [
+        "Sechs von zehn Teilnehmenden hielten bis zum Ende durch.",
+        "Fast alle Teilnehmenden hielten bis zum Ende durch.",
+        "Das Programm dauerte zwölf Wochen."
+       ],
+       "answer": 0,
+       "explanation": "„Die übrigen 40 Prozent“ verlangt davor die anderen 60 Prozent: „Sechs von zehn“."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "st5",
+   "title": "Wie in der Prüfung",
+   "goal": "Ich kann eine vollständige Textrekonstruktion mit sechs Lücken in 15 Minuten lösen.",
+   "help": "keine",
+   "steps": [
+    {
+     "id": "s16",
+     "type": "info",
+     "title": "Vor dem Start",
+     "minutes": 2,
+     "text": "Jetzt arbeitest du unter Prüfungsbedingungen: ein Text in Prüfungslänge, sechs Lücken, acht Sätze, 15 Minuten. Es gibt keine Hinweise und keinen Tipp.\n\nLeg das Handy weg, benutze kein Wörterbuch und unterbrich nicht. Wenn die Zeit abläuft, entscheide dich bei offenen Lücken für den wahrscheinlichsten Satz – so würdest du es in der Prüfung auch tun.\n\nErst nach der Auswertung liest du die Erklärungen, und zwar zu allen Lücken, auch zu den richtig gelösten: Hast du aus dem richtigen Grund richtig gelegen?"
+    },
+    {
+     "id": "s17",
+     "type": "teil",
+     "kind": "lv1",
+     "title": "Textrekonstruktion in Prüfungslänge",
+     "minutes": 15,
+     "seconds": 900,
+     "data": {
+      "title": "Das Netz vergisst schneller, als wir denken",
+      "text": "„Das Internet vergisst nichts“, lautet eine verbreitete Warnung. Gemeint ist, dass ein peinliches Foto oder ein unbedachter Kommentar noch nach Jahren auffindbar sein kann. {1} Ein großer Teil dessen, was im Netz veröffentlicht wird, verschwindet nämlich nach kurzer Zeit wieder – und zwar meist unbemerkt.\n\nWie groß der Verlust ist, hat eine Arbeitsgruppe um die Informationswissenschaftlerin Dr. Mareike Sandvoss an der Universität Kellinghausen untersucht. Das Team überprüfte rund 60 000 Internetadressen, die zwischen 2005 und 2020 in den Fußnoten von Doktorarbeiten angegeben worden waren. {2} Bei Arbeiten, die älter als zehn Jahre waren, lag der Anteil sogar bei fast der Hälfte. Besonders häufig betroffen waren Verweise auf Seiten von Ministerien und auf Zeitungsartikel, seltener solche auf Fachzeitschriften. Letztere vergeben für ihre Beiträge meist dauerhafte Kennungen, die auch nach einem Umzug der Seite gültig bleiben.\n\nDie Ursachen sind meist banal. Behörden gestalten ihre Internetauftritte neu, Zeitschriften wechseln den Verlag, Forschungsprojekte laufen aus, und mit ihnen wird die Projektseite abgeschaltet. Niemand löscht diese Inhalte in böser Absicht; sie gehen bei Umzügen und Umbauten schlicht verloren. {3} Wer eine Behauptung nachprüfen will, findet die Quelle nicht mehr, auf die sie sich stützt. Im schlimmsten Fall steht unter der alten Adresse inzwischen Werbung – oder ein Text, der das Gegenteil dessen aussagt, was einst zitiert wurde.\n\nDabei gibt es durchaus Einrichtungen, die Internetseiten systematisch sichern. Nationalbibliotheken speichern in regelmäßigen Abständen Kopien ausgewählter Angebote, und gemeinnützige Webarchive tun dasselbe in weit größerem Umfang. {4} Datenbanken, interaktive Karten oder Seiten, die erst nach einer Anmeldung sichtbar werden, lassen sich auf diese Weise kaum erfassen. Außerdem entscheidet letztlich der Zufall, ob eine Seite gerade an dem Tag gesichert wurde, an dem sie den zitierten Inhalt zeigte. Was an den übrigen Tagen dort zu lesen war, bleibt unbekannt.\n\nSandvoss plädiert deshalb dafür, die Verantwortung nicht allein den Archiven zu überlassen. Wer wissenschaftlich schreibt, solle jede zitierte Seite selbst in einem Webarchiv ablegen und die dauerhafte Adresse der Kopie mit angeben. {5} An ihrer eigenen Fakultät gehört eine entsprechende Übung inzwischen zur Einführung in das wissenschaftliche Arbeiten, die alle Erstsemester besuchen müssen. Die Studierenden prüfen dabei die Fußnoten einer älteren Abschlussarbeit und stellen meist verblüfft fest, wie viele Verweise nicht mehr funktionieren.\n\nNicht alle teilen diese Sicht. Der Historiker Prof. Jost Brüning hält es für unvermeidlich, dass Quellen verloren gehen. {6} Entscheidend sei daher nicht, alles zu bewahren, sondern bewusst auszuwählen, was künftige Generationen über unsere Zeit wissen sollen. Darüber, wer diese Auswahl treffen darf und nach welchen Maßstäben, wird in den Bibliotheken bereits lebhaft gestritten. Einig sind sich Brüning und Sandvoss immerhin in einem Punkt: Dem Zufall sollte man die Überlieferung nicht überlassen.",
+      "options": [
+       "Allerdings stoßen auch sie an technische Grenzen.",
+       "Aus diesem Grund hat die Universität ihr eigenes Archiv im vergangenen Jahr geschlossen.",
+       "Etwa jede vierte davon führte ins Leere oder zu einem völlig anderen Inhalt.",
+       "Auch aus früheren Jahrhunderten sei schließlich nur ein Bruchteil der Briefe, Rechnungen und Flugblätter erhalten.",
+       "Für die Wissenschaft stellt sich das Problem jedoch genau umgekehrt dar.",
+       "Die meisten dieser Fotos stammen von privaten Nutzern sozialer Netzwerke.",
+       "Der Aufwand dafür betrage pro Quelle kaum mehr als eine Minute.",
+       "Was nach einer technischen Kleinigkeit klingt, berührt einen Grundsatz wissenschaftlichen Arbeitens: die Überprüfbarkeit."
+      ],
+      "answers": [
+       4,
+       2,
+       7,
+       0,
+       6,
+       3
+      ],
+      "explanations": [
+       "„Jedoch genau umgekehrt“ stellt der Warnung (nichts wird vergessen) das Gegenteil gegenüber. Der Folgesatz begründet das mit „nämlich“: Vieles verschwindet.",
+       "„Davon“ bezieht sich auf die 60 000 Internetadressen. „Etwa jede vierte“ ist der Anteil, den der Folgesatz steigert: „lag der Anteil sogar bei fast der Hälfte“.",
+       "„Technische Kleinigkeit“ fasst die „banalen“ Ursachen zusammen. Die „Überprüfbarkeit“ wird im Folgesatz ausgeführt: „Wer eine Behauptung nachprüfen will …“.",
+       "„Auch sie“ meint die Nationalbibliotheken und Webarchive. „Allerdings“ leitet die Einschränkung ein, und die „technischen Grenzen“ werden danach mit Datenbanken und geschützten Seiten belegt.",
+       "„Dafür“ verweist auf das Ablegen im Webarchiv. Der Konjunktiv „betrage“ setzt die indirekte Rede von Sandvoss fort („solle … ablegen“).",
+       "Der Konjunktiv „sei“ gibt Brünings Begründung wieder, warum Verluste unvermeidlich sind. „Daher“ im Folgesatz zieht daraus die Folgerung: auswählen statt alles bewahren."
+      ]
+     }
+    },
+    {
+     "id": "s18",
+     "type": "info",
+     "title": "Auswertung: Wie geht es weiter?",
+     "minutes": 4,
+     "text": "Zähle deine richtigen Lösungen und rechne mit 2 Punkten pro Lücke.\n\n10 bis 12 Punkte (5 oder 6 richtig): Du beherrschst diesen Prüfungsteil. Achte nur noch darauf, die 15 Minuten nicht zu überschreiten.\n\n8 Punkte (4 richtig): Das liegt über der Bestehensgrenze von 60 Prozent, ist aber knapp. Lies die Erklärungen zu den falschen Lücken und stelle fest, welches Signal du übersehen hast: ein Pronomen, einen Konnektor oder den Satz nach der Lücke?\n\n6 Punkte oder weniger: Wiederhole Stufe 2 (Bausteine) und die Schritte „Warum passt dieser Satz nicht?“ und „Was verlangt der Folgesatz?“. Bearbeite danach den Text aus Stufe 4 noch einmal.\n\nWar die Zeit dein Problem, dann übe das Vorgehen: erst den Text, dann die Sätze, sichere Lücken zuerst, am Ende die Probe.\n\nDer nächste Schritt sind die Modelltests auf der Seite „Prüfung“. Dort bearbeitest du Teil 1 im Zusammenhang mit den anderen Leseteilen – und merkst, wie viel Zeit dir wirklich bleibt.",
+     "rules": [
+      {
+       "rule": "Falsche Lücke wegen eines Pronomens?",
+       "example": "Wiederhole „Pronomen und ihre Bezugswörter“ und „Verweiswörter“ in Stufe 2."
+      },
+      {
+       "rule": "Falsche Lücke wegen der Logik (Grund, Folge, Gegensatz)?",
+       "example": "Wiederhole „Signalwörter und was sie verlangen“ und „Was verlangt der Folgesatz?“."
+      },
+      {
+       "rule": "Auf einen Distraktor hereingefallen?",
+       "example": "Wiederhole „Typische Fallen“ und „Warum passt dieser Satz nicht?“."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

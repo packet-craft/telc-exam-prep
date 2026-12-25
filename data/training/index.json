@@ -1,0 +1,14 @@
+{
+  "tracks": [
+    "lesen-1.json",
+    "lesen-2.json",
+    "lesen-3.json",
+    "sprachbausteine.json",
+    "hoeren-1.json",
+    "hoeren-2.json",
+    "hoeren-3.json",
+    "schreiben.json",
+    "praesentation.json",
+    "diskussion.json"
+  ]
+}

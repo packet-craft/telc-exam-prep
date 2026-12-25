@@ -1,0 +1,940 @@
+{
+ "id": "mt-10",
+ "title": "Modelltest 10",
+ "description": "Ein Modelltest auf höchstem Niveau über Vertrauen in Expertenwissen, Gemeingüter, Kernfusion, zweckfreie Bildung, Meritokratie, Desinformation und das Sterben von Sprachen.",
+ "color": "lavender",
+ "difficulty": "extrem",
+ "lv1": {
+  "title": "Geliehenes Wissen",
+  "text": "Kaum jemand, der ein Flugzeug besteigt, hat je die Berechnungen geprüft, denen er sein Leben anvertraut. Wir schlucken Medikamente, deren Wirkmechanismus wir nicht verstehen, und halten die Erde für viereinhalb Milliarden Jahre alt, ohne je ein Gestein datiert zu haben. {1} Die Erkenntnistheorie hat diesen Umstand lange als Makel behandelt, als bedauerliche Abweichung vom Ideal des selbst denkenden, selbst prüfenden Subjekts.\n\nDieses Ideal hat eine ehrwürdige Geschichte. Die Aufklärung erhob den Mut, sich des eigenen Verstandes zu bedienen, zur Losung einer ganzen Epoche, und wer sich auf bloße Autorität berief, galt fortan als unmündig. {2} Schon die Überprüfung einer einzigen klimatologischen Messreihe setzte Kenntnisse, Geräte und Jahre voraus, über die außerhalb des Fachs niemand verfügt – und innerhalb des Fachs, streng genommen, auch nur wenige.\n\nDie Philosophin Henrike Solbach zieht daraus einen Schluss, der zunächst wie eine Kapitulation klingt: Vertrauen in Fachleute sei kein Notbehelf der Vernunft, sondern eine ihrer Formen. {3} Vernünftig sei folglich nicht, wer niemandem glaube, sondern wer mit guten Gründen auswähle, wem er glaubt.\n\nDoch woran soll der Laie diese Gründe festmachen, wenn ihm gerade das fehlt, was ein Urteil in der Sache erlaubte? Solbach verweist auf Merkmale zweiter Ordnung, die sich auch von außen beobachten lassen: Wie geht ein Fach mit seinen Irrtümern um, werden Ergebnisse von Dritten überprüft, bestehen Interessenkonflikte? {4} Ein Gutachter, der vom Auftraggeber bezahlt wird, mag durchaus recht haben; sein Wort wiegt gleichwohl leichter als das eines Unbeteiligten.\n\nDamit verschiebt sich freilich die Beweislast. Wenn Vertrauen an Bedingungen geknüpft ist, dann schulden diejenigen, die es beanspruchen, den Nachweis, dass sie diese Bedingungen erfüllen. {5} Wo Institutionen dagegen Fehler vertuschen oder Kritik als Majestätsbeleidigung behandeln, zehren sie von einem Kapital, das sich nicht beliebig erneuert.\n\nBleibt der Einwand, das alles laufe auf Expertengläubigkeit in neuem Gewand hinaus. Er verkennt, dass begründetes Vertrauen widerruflich ist. {6} Der Leichtgläubige hingegen kennt keine solche Schwelle – und der notorische Zweifler, der sich für besonders kritisch hält, ebenso wenig: Er hat lediglich die Autorität gewechselt und glaubt nun jenen, die ihm versichern, man dürfe niemandem glauben. Mündigkeit hieße demnach heute nicht mehr, alles selbst zu wissen, sondern zu wissen, wessen Wissen man sich borgen darf – und wann man es zurückgeben sollte.",
+  "options": [
+   "Ein solches Urteil traut Solbach allerdings nur jenen zu, die selbst eine wissenschaftliche Ausbildung durchlaufen haben.",
+   "Solche Indizien sagen nichts über die Wahrheit einer einzelnen Aussage, wohl aber etwas über die Verlässlichkeit ihrer Quelle.",
+   "Der weitaus größte Teil dessen, was wir zu wissen meinen, ist demnach aus zweiter Hand.",
+   "Wer aus Gründen vertraut, weiß auch anzugeben, unter welchen Umständen er sein Vertrauen entzöge.",
+   "Diese Skepsis gegenüber der Wissenschaft hat in den vergangenen Jahren vor allem unter Jüngeren zugenommen.",
+   "So befreiend diese Forderung einst war, so wenig lässt sie sich unter den Bedingungen hochgradiger Arbeitsteilung einlösen.",
+   "Eine Wissenschaft, die ihre Daten offenlegt und ihre Irrtümer öffentlich korrigiert, kommt dieser Pflicht nach.",
+   "Wer alles selbst prüfen wolle, wisse am Ende nicht mehr, sondern erheblich weniger als jemand, der sich auf andere verlasse."
+  ],
+  "answers": [
+   2,
+   5,
+   7,
+   1,
+   6,
+   3
+  ],
+  "explanations": [
+   "„Demnach“ zieht das Fazit aus den drei Beispielen (Flugzeug, Medikamente, Erdalter); der Folgesatz greift es mit „diesen Umstand“ wieder auf.",
+   "„Diese Forderung“ meint den Mut, sich des eigenen Verstandes zu bedienen; das „so wenig … einlösen“ wird im Folgesatz mit „Schon die Überprüfung einer einzigen … Messreihe“ belegt.",
+   "Der Konjunktiv I („wolle“, „wisse“, „verlasse“) setzt Solbachs referierte Position fort und liefert die Begründung, aus der „folglich“ im nächsten Satz die Konsequenz zieht.",
+   "„Solche Indizien“ nimmt die „Merkmale zweiter Ordnung“ auf; der Gegensatz Wahrheit der Aussage – Verlässlichkeit der Quelle wird am Gutachter vorgeführt („mag durchaus recht haben; … wiegt gleichwohl leichter“). Der Satz über „ein solches Urteil“ scheitert hier, weil der Absatz gerade beschreibt, was der Laie leisten kann.",
+   "„Dieser Pflicht“ bezieht sich auf den geschuldeten Nachweis; „dagegen“ im Folgesatz verlangt unmittelbar davor ein positives Gegenbild zu Institutionen, die Fehler vertuschen.",
+   "„Keine solche Schwelle“ im Folgesatz braucht einen Bezug: die Umstände, unter denen man das Vertrauen entzöge. Zugleich erläutert der Satz, was „widerruflich“ heißt."
+  ]
+ },
+ "lv2": {
+  "title": "Wem gehört, was allen gehört? Fünf Formen, Gemeingüter zu bewirtschaften",
+  "sections": [
+   "Wo viele auf eine begrenzte Ressource zugreifen, liegt der Ruf nach dem Staat nahe: Eine Behörde legt Fangquoten, Entnahmemengen oder Schonzeiten fest und ahndet Verstöße. Der Reiz dieses Modells besteht in seiner Reichweite, denn nur eine übergeordnete Instanz vermag auch jene zu binden, die sich an keiner Absprache beteiligen würden – auswärtige Fangflotten etwa oder Betriebe, die allein auf kurzfristigen Gewinn aus sind. Seine Schwäche ist die Entfernung. Wer in der Hauptstadt Höchstmengen für ein Gewässer festsetzt, das er nie gesehen hat, ist auf Meldungen angewiesen, die ausgerechnet von denen stammen, deren Nutzung beschränkt werden soll. Hinzu kommt, dass Kontrollen teuer sind und ihre Dichte mit der Haushaltslage schwankt. In einer Auswertung von 62 Küstenfischereien kam die Umweltökonomin Malin Terhoeven zu dem Befund, dass behördliche Quoten dort am ehesten eingehalten wurden, wo die Betroffenen sie als sachlich begründet ansahen – ein Hinweis darauf, dass auch hoheitliche Regeln von einer Zustimmung leben, die sich nicht verordnen lässt.",
+   "Die entgegengesetzte Antwort lautet, die Allmende aufzulösen: Was allen gehört, so das Argument, pflegt niemand; also teile man das Gut in Anteile und überlasse es dem Eigeninteresse der Inhaber, dessen Wert zu erhalten. In der abgemilderten Variante bleibt die Ressource öffentlich, während lediglich Nutzungsrechte – etwa Emissionszertifikate oder Fanganteile – vergeben und gehandelt werden. Befürworter heben hervor, dass auf diese Weise derjenige zum Zuge kommt, der aus einer Einheit den größten Ertrag zieht. Dass damit über die Gerechtigkeit der Erstverteilung nichts gesagt ist, räumen sie meist erst auf Nachfrage ein. Tatsächlich zeigt sich vielerorts, dass die Rechte binnen weniger Jahre in den Händen kapitalstarker Akteure zusammenlaufen, während kleine Betriebe ihre Anteile veräußern und aus dem Gewerbe ausscheiden. Zudem setzt der Handel voraus, dass sich die Ressource überhaupt messen und zuteilen lässt – was bei wandernden Fischschwärmen oder Grundwasserleitern leichter behauptet als geleistet ist. Auch der Markt kommt mithin nicht ohne eine Stelle aus, die Gesamtmengen festlegt und Übertretungen bestraft.",
+   "Lange galt als ausgemacht, dass gemeinschaftlich genutzte Güter zwangsläufig übernutzt werden. Feldstudien an alpinen Weidegenossenschaften und an Bewässerungssystemen haben dieses Bild korrigiert: Manche dieser Einrichtungen bestehen seit Jahrhunderten, ohne dass je ein Amt oder ein Eigentumstitel im Spiel gewesen wäre. Ihr Erfolg beruht auf unspektakulären Vorkehrungen – klar gezogenen Grenzen, wer dazugehört; Regeln, die von den Nutzern selbst beschlossen und geändert werden; gegenseitiger Beobachtung, die kaum etwas kostet, weil man einander ohnehin bei der Arbeit begegnet; abgestuften Strafen, die den Erstsünder ermahnen und erst den Wiederholungstäter ausschließen. Bemerkenswert ist, dass diese Regeln nirgends gleich ausfallen: Was auf der einen Alm gilt, wäre im Nachbartal unbrauchbar, weil Boden, Wetter und Viehbestand andere sind. Zur Verklärung besteht dennoch kein Anlass. Solche Gemeinschaften funktionieren, solange sie überschaubar bleiben und ihre Mitglieder aufeinander angewiesen sind; mit der Abwanderung der Jüngeren oder dem Zuzug Ortsfremder gerät das Gefüge rasch ins Wanken. Und ihre Geschlossenheit hat eine Kehrseite: Wer nicht dazugehört, bleibt von der Nutzung ausgesperrt, mag sein Bedarf noch so dringlich sein.",
+   "Zwischen staatlicher Lenkung und reiner Selbstorganisation hat sich eine Mischform etabliert, in der Behörden den Rahmen setzen – etwa eine Obergrenze der Gesamtentnahme –, die Ausgestaltung im Einzelnen aber örtlichen Zusammenschlüssen überlassen. Die Idee dahinter: Ortskenntnis und Durchsetzungsmacht, die in den reinen Modellen auseinanderfallen, sollen zusammengeführt werden. In der Praxis erweist sich die Arbeitsteilung als heikel. Der Forstwissenschaftler Ruben Achterkamp, der vierzehn gemeinsam verwaltete Waldgebiete über ein Jahrzehnt begleitet hat, berichtet, die Verfahren seien dort ins Stocken geraten, wo die Verwaltung zwar Aufgaben, nicht aber Entscheidungsbefugnisse abgegeben habe; die Beteiligten hätten sich dann als bloße Erfüllungsgehilfen empfunden und ihr Engagement eingestellt. Wo die Übertragung dagegen ernst gemeint war, sank der illegale Holzeinschlag deutlich. Achterkamp warnt indes davor, aus seinen Fällen ein Rezept abzuleiten: Die Abstimmung zwischen den Ebenen verschlinge Zeit, und ob sich der Aufwand lohne, hänge von Umständen ab, die sich nicht von einem Gebiet auf das andere übertragen ließen.",
+   "Ein Sonderfall sind Güter, die sich durch Gebrauch nicht verbrauchen: frei lizenzierte Software, offene Enzyklopädien, gemeinsam gepflegte Datenbanken. Da hier niemand dem anderen etwas wegnimmt, verkehrt sich das klassische Problem in sein Gegenteil – nicht das Zuviel der Entnahme bedroht den Bestand, sondern das Zuwenig des Beitrags. Viele nutzen, wenige pflegen, und die Wartung zentraler Bausteine ruht nicht selten auf den Schultern einer Handvoll Freiwilliger, deren Namen außerhalb der Szene niemand kennt. Die Regeln solcher Projekte ähneln gleichwohl verblüffend denen traditioneller Nutzergemeinschaften: Es gibt Verfahren der Aufnahme, der Konfliktschlichtung und des Entzugs von Schreibrechten. Anders als dort ist der Kreis der Nutznießer jedoch prinzipiell unbegrenzt, was die Frage aufwirft, wer für den Erhalt aufkommt. Unternehmen, die auf offenen Programmen Geschäftsmodelle errichten, beteiligen sich nur zögerlich an den Kosten. Ob Stiftungen, öffentliche Förderung oder Lizenzmodelle mit Rückgabepflicht die Lücke schließen können, ist eine Frage, auf die bislang niemand eine belastbare Antwort hat."
+  ],
+  "items": [
+   {
+    "statement": "… wird beschrieben, dass die Überwachung der Regeln gleichsam nebenbei und ohne nennenswerten Aufwand geschieht?",
+    "answer": 2,
+    "explanation": "Abschnitt c nennt die „gegenseitige Beobachtung, die kaum etwas kostet, weil man einander ohnehin bei der Arbeit begegnet“. In a sind Kontrollen dagegen ausdrücklich „teuer“, in b wird nur allgemein eine strafende Stelle vorausgesetzt."
+   },
+   {
+    "statement": "… wird deutlich, dass ein Modell letztlich auf eben jene Art von Instanz zurückgreifen muss, als deren Gegenentwurf es gedacht war?",
+    "answer": 1,
+    "explanation": "Abschnitt b führt die Privatisierung als „entgegengesetzte Antwort“ zur staatlichen Lenkung ein und schließt: „Auch der Markt kommt mithin nicht ohne eine Stelle aus, die Gesamtmengen festlegt und Übertretungen bestraft.“ In d ist die Beteiligung der Behörde von vornherein Teil des Modells."
+   },
+   {
+    "statement": "… wird eine Verlagerung von Zuständigkeiten bemängelt, die nur dem Anschein nach erfolgt ist?",
+    "answer": 3,
+    "explanation": "In d heißt es, die Verwaltung habe „zwar Aufgaben, nicht aber Entscheidungsbefugnisse abgegeben“, sodass sich die Beteiligten als „bloße Erfüllungsgehilfen“ empfanden – eine Übertragung, die nicht „ernst gemeint“ war."
+   },
+   {
+    "statement": "… wird ein Interessenkonflikt bei der Beschaffung der für die Regelung nötigen Angaben angesprochen?",
+    "answer": 0,
+    "explanation": "Laut a ist die Behörde „auf Meldungen angewiesen, die ausgerechnet von denen stammen, deren Nutzung beschränkt werden soll“. Abschnitt b spricht zwar von Messproblemen, aber nicht von einem Interesse der Auskunftgebenden."
+   },
+   {
+    "statement": "… wird festgestellt, dass die Nutzung durch den einen die Nutzung durch den anderen nicht schmälert?",
+    "answer": 4,
+    "explanation": "Abschnitt e handelt von Gütern, „die sich durch Gebrauch nicht verbrauchen“: „Da hier niemand dem anderen etwas wegnimmt“. In allen anderen Abschnitten geht es um begrenzte, erschöpfbare Ressourcen."
+   },
+   {
+    "statement": "… wird als Folge erwähnt, dass ein Teil derer, die das Gut bislang genutzt haben, verdrängt wird?",
+    "answer": 1,
+    "explanation": "In b laufen die Rechte bei kapitalstarken Akteuren zusammen, „während kleine Betriebe ihre Anteile veräußern und aus dem Gewerbe ausscheiden“. Abschnitt c erwähnt zwar Ausgesperrte, doch das sind Außenstehende, die nie zu den Nutzern gehörten."
+   }
+  ]
+ },
+ "lv3": {
+  "title": "Die Sonne im Käfig",
+  "text": "Es gibt einen Witz, den Fusionsforscher nicht mehr hören können: Die Kernfusion sei die Energiequelle der Zukunft – und werde es immer bleiben. Dass der Spott seit Jahrzehnten trägt, hat weniger mit mangelndem Fleiß zu tun als mit der Natur der Aufgabe. Zwei leichte Atomkerne zu einem schwereren zu verschmelzen, wie es im Inneren der Sterne unablässig geschieht, verlangt auf der Erde Bedingungen, die jene im Sonnenkern in einer Hinsicht sogar übertreffen müssen: Weil irdischen Anlagen der ungeheure Druck fehlt, den die Schwerkraft eines Sterns erzeugt, müssen sie den Mangel durch Temperatur ausgleichen. Gut hundert Millionen Grad sind erforderlich, damit die Kerne der beiden Wasserstoffvarianten Deuterium und Tritium ihre gegenseitige Abstoßung überwinden – ein Mehrfaches dessen, was im Zentrum der Sonne herrscht.\n\nKein Werkstoff hält einem derart heißen Gas, einem Plasma, stand. Die Forschung hat deshalb zwei grundverschiedene Wege eingeschlagen, es gar nicht erst mit einer Wand in Berührung kommen zu lassen. Beim magnetischen Einschluss halten starke Felder die elektrisch geladenen Teilchen in einer ringförmigen Kammer in der Schwebe. Die verbreitetste Bauform, der Tokamak, erzeugt einen Teil des Feldes durch einen Strom, der im Plasma selbst fließt – eine elegante, aber störanfällige Lösung, denn gerät dieser Strom aus dem Tritt, kann das Plasma binnen Millisekunden zusammenbrechen und seine Energie an die Gefäßwand abgeben. Der Stellarator verzichtet auf den Plasmastrom und überlässt die gesamte Formung des Feldes äußeren Spulen; erkauft wird dieser Vorzug mit einer Geometrie von solcher Verschlungenheit, dass sie sich erst mit Hilfe moderner Großrechner entwerfen ließ. Welcher der beiden Bautypen sich für ein Kraftwerk besser eignet, gilt unter Fachleuten als unentschieden, wenngleich der Tokamak den weitaus größeren Erfahrungsvorsprung besitzt.\n\nDer zweite Weg, die Trägheitsfusion, setzt nicht auf Dauer, sondern auf Wucht. Ein kaum pfefferkorngroßes Brennstoffkügelchen wird von allen Seiten mit Laserpulsen beschossen, sodass seine Hülle schlagartig verdampft und der Rückstoß das Innere auf ein Vielfaches der Dichte von Blei zusammenpresst. Für Bruchteile einer milliardstel Sekunde zündet die Fusion, ehe die Materie auseinanderfliegen kann – ihre eigene Trägheit hält sie zusammen. Als eine solche Anlage vor einigen Jahren erstmals mehr Fusionsenergie freisetzte, als die Laser auf das Kügelchen übertragen hatten, war allenthalben von einem Durchbruch die Rede. Die Plasmaphysikerin Ilka Wendroth hält die Bezeichnung für berechtigt und zugleich für irreführend. Berechtigt, weil damit der Nachweis erbracht sei, dass ein Plasma sich im Labor selbst aufheizen könne; irreführend, weil die Bilanz an der Brennstoffkapsel ende. Rechne man den Strom ein, den die Laser aus dem Netz gezogen hätten, so habe die Anlage nur etwa ein Hundertstel der aufgewendeten Energie zurückgegeben. Hinzu komme, dass ein Kraftwerk dieser Bauart mehrere Kügelchen pro Sekunde zünden müsste, während die Versuchsanlage es auf wenige Schüsse am Tag bringe.\n\nDamit ist die Unterscheidung benannt, an der sich Ankündigung und Wirklichkeit regelmäßig scheiden. Der wissenschaftliche Gewinn setzt die Fusionsleistung ins Verhältnis zur Heizleistung, die dem Plasma zugeführt wird; der technische Gewinn fragt, was am Ende ins Netz fließt, nachdem Magnete gekühlt, Laser gespeist und Wärme mit den unvermeidlichen Verlusten in Strom verwandelt worden sind. Ein Kraftwerk, das sich rechnen soll, müsste nach gängigen Schätzungen einen wissenschaftlichen Gewinnfaktor von dreißig oder mehr erreichen. Die besten magnetischen Anlagen sind bislang unterhalb von eins geblieben, wobei hinzuzufügen ist, dass die meisten von ihnen aus Sicherheits- und Kostengründen gar nicht mit dem eigentlichen Brennstoffgemisch, sondern mit reinem Deuterium betrieben werden und ihre Kennzahlen insofern Hochrechnungen sind. Hinter der unscheinbaren Zahl verbirgt sich gleichwohl ein beträchtlicher Fortschritt: Das Produkt aus Dichte, Temperatur und Einschlusszeit, an dem Physiker die Güte eines Plasmas bemessen, ist über die Jahrzehnte um mehrere Größenordnungen gestiegen.\n\nSelbst wenn die Physik des Einschlusses gemeistert wäre, bliebe ein Problem, das in öffentlichen Darstellungen auffallend selten vorkommt: der Brennstoff. Deuterium lässt sich in praktisch unbegrenzter Menge aus Meerwasser gewinnen. Tritium hingegen zerfällt mit einer Halbwertszeit von gut zwölf Jahren und kommt in der Natur so gut wie nicht vor; der weltweite Vorrat, ein Nebenprodukt bestimmter Kernreaktoren, bemisst sich nach Kilogramm, während ein einziges Fusionskraftwerk davon Jahr für Jahr ein Vielfaches verbrauchen würde. Der Ausweg, auf den sämtliche Kraftwerksentwürfe bauen, besteht darin, dass die Anlage ihren Brennstoff selbst erbrütet: Die bei der Fusion freigesetzten Neutronen sollen in einem Mantel aus lithiumhaltigem Material neues Tritium erzeugen, und zwar etwas mehr, als verbrannt wird. Dass dies gelingen kann, legen Rechnungen nahe; im Maßstab eines Reaktors erprobt hat es noch niemand.\n\nDieselben Neutronen, die das Tritium erbrüten sollen, sind zugleich die größte Zumutung für das Material. Da sie keine Ladung tragen, entziehen sie sich dem Magnetfeld, schlagen ungebremst in die Wand ein und versetzen dort Atome aus ihren Gitterplätzen; der Stahl versprödet, schwillt an und wird obendrein radioaktiv – wenn auch, anders als die Abfälle der Kernspaltung, nur für Jahrzehnte bis wenige Jahrhunderte. Der Werkstoffforscher Tomasz Brenneke gibt zu bedenken, dass es bis heute keine Quelle gebe, die Neutronen in der für ein Kraftwerk typischen Energie und Menge liefere. Man prüfe die infrage kommenden Legierungen daher ersatzweise in Spaltungsreaktoren oder an Teilchenbeschleunigern und schließe von dort auf das Verhalten im Ernstfall. Hoffnungen richteten sich auf eigens entwickelte Stähle, deren Zusammensetzung so gewählt sei, dass die unvermeidliche Radioaktivität rasch abklinge; ob sie zugleich der mechanischen Belastung standhielten, sei damit freilich nicht gesagt. Ob eine Wand fünf Jahre durchhalte oder nur eines, sei für die Wirtschaftlichkeit jedoch keine Nebensache, zumal ihr Austausch nur ferngesteuert erfolgen könne und die Anlage für Monate stilllege.\n\nUngeachtet all dessen fließt seit einigen Jahren privates Kapital in Milliardenhöhe in junge Unternehmen, die Strom aus Fusion schon für das kommende Jahrzehnt in Aussicht stellen. Ihr Optimismus stützt sich vor allem auf neuartige Hochtemperatur-Supraleiter, die stärkere Magnetfelder und damit kompaktere, billigere Anlagen erlauben sollen. Hinzu kommt der Verweis auf die schlankeren Entscheidungswege privater Firmen, die ihre Prototypen in Jahren statt in Jahrzehnten errichten wollen. Wendroth begegnet solchen Zeitplänen mit einer Skepsis, die sie ausdrücklich nicht als Geringschätzung verstanden wissen will: Die neuen Magnete seien ein echter Fortschritt, nur lösten sie eben das Einschlussproblem und weder die Brennstoff- noch die Materialfrage. Wer Geldgebern Termine nenne, die er nicht halten könne, gefährde im Übrigen nicht bloß die eigene Firma, sondern den Kredit eines ganzen Forschungsfeldes.\n\nWas folgt aus alledem? Gewiss nicht, dass die Fusion ein Irrweg wäre. Eine Energiequelle, die weder Kohlendioxid freisetzt noch langlebigen Atommüll hinterlässt und deren Rohstoffe nahezu überall verfügbar sind, bleibt ein Ziel, das erhebliche Anstrengungen rechtfertigt. Wohl aber folgt, dass sie für die Klimapolitik der nächsten Jahrzehnte nicht eingeplant werden kann: Die Emissionen müssen sinken, lange bevor das erste Fusionskraftwerk – nach nüchterner Schätzung kaum vor der zweiten Jahrhunderthälfte – Strom liefert. Die Fusion ist, wenn überhaupt, eine Antwort auf die Frage, wie eine bereits klimaneutrale Welt ihren wachsenden Energiehunger stillt, nicht auf die Frage, wie sie klimaneutral wird. Wer beides verwechselt, erweist weder dem Klima noch der Forschung einen Dienst.",
+  "items": [
+   {
+    "statement": "Der Verfasser führt den jahrzehntelangen Verzug der Fusionsforschung in erster Linie auf unzureichende Anstrengungen der Beteiligten zurück.",
+    "answer": "f",
+    "explanation": "Im Gegenteil: Dass der Spott trägt, habe „weniger mit mangelndem Fleiß zu tun als mit der Natur der Aufgabe“."
+   },
+   {
+    "statement": "Plötzliche Zusammenbrüche des Plasmas haben in Tokamaks bereits mehrfach die Gefäßwand irreparabel beschädigt.",
+    "answer": "n",
+    "explanation": "Der Text sagt nur, das Plasma „kann“ zusammenbrechen und seine Energie an die Wand abgeben. Ob und wie oft dabei tatsächlich bleibende Schäden entstanden sind, erfährt man nicht."
+   },
+   {
+    "statement": "Der Stellarator gilt unter Fachleuten inzwischen als die für Kraftwerke aussichtsreichere Bauform, obgleich er weniger erprobt ist.",
+    "answer": "f",
+    "explanation": "Die Frage gilt „als unentschieden“; richtig ist nur der zweite Teil (der Tokamak hat den größeren „Erfahrungsvorsprung“)."
+   },
+   {
+    "statement": "Wendroth zufolge hängt die Bewertung des gemeldeten Erfolgs davon ab, wo man die Grenze der Energiebilanz zieht.",
+    "answer": "r",
+    "explanation": "Sie nennt die Bezeichnung „irreführend, weil die Bilanz an der Brennstoffkapsel ende“; rechne man den Netzstrom der Laser ein, bleibe nur etwa ein Hundertstel."
+   },
+   {
+    "statement": "Ein wirtschaftlich arbeitendes Kraftwerk wäre erreicht, sobald die Fusionsleistung die dem Plasma zugeführte Heizleistung übersteigt.",
+    "answer": "f",
+    "explanation": "Das entspräche einem wissenschaftlichen Gewinnfaktor knapp über eins; ein Kraftwerk, „das sich rechnen soll“, braucht nach dem Text „dreißig oder mehr“."
+   },
+   {
+    "statement": "Die für magnetische Anlagen genannten Gewinnfaktoren beruhen überwiegend nicht auf Messungen mit dem späteren Kraftwerksbrennstoff.",
+    "answer": "r",
+    "explanation": "Die meisten Anlagen werden „gar nicht mit dem eigentlichen Brennstoffgemisch, sondern mit reinem Deuterium betrieben“, ihre Kennzahlen sind „insofern Hochrechnungen“."
+   },
+   {
+    "statement": "Der Bedarf an Lithium für die Brutmäntel würde die weltweiten Vorräte dieses Metalls spürbar belasten.",
+    "answer": "n",
+    "explanation": "Der Text erwähnt lediglich einen „Mantel aus lithiumhaltigem Material“; über Lithiumvorräte oder -bedarf sagt er nichts. Knapp ist dem Text zufolge das Tritium."
+   },
+   {
+    "statement": "Dass ein Fusionsreaktor mehr Tritium erzeugen kann, als er verbraucht, ist durch Versuche im Reaktormaßstab belegt.",
+    "answer": "f",
+    "explanation": "Rechnungen „legen“ es lediglich „nahe“; „im Maßstab eines Reaktors erprobt hat es noch niemand“."
+   },
+   {
+    "statement": "Brenneke zufolge stützen sich Aussagen über die Haltbarkeit der Wandmaterialien bislang auf Rückschlüsse aus andersartigen Versuchsbedingungen.",
+    "answer": "r",
+    "explanation": "Mangels passender Neutronenquelle prüfe man „ersatzweise in Spaltungsreaktoren oder an Teilchenbeschleunigern“ und „schließe von dort auf das Verhalten im Ernstfall“."
+   },
+   {
+    "statement": "Infolge des privaten Engagements haben staatliche Geldgeber ihre Mittel für die Fusionsforschung gekürzt.",
+    "answer": "n",
+    "explanation": "Berichtet wird nur, dass privates Kapital in Milliardenhöhe fließt; wie sich die öffentliche Förderung entwickelt hat, bleibt offen."
+   },
+   {
+    "statement": "Nach Ansicht des Verfassers taugt die Fusion nicht als Mittel, Klimaneutralität zu erreichen, könnte aber danach von Nutzen sein.",
+    "answer": "r",
+    "explanation": "Sie sei „wenn überhaupt“ eine Antwort darauf, wie eine „bereits klimaneutrale Welt“ ihren Energiehunger stillt, „nicht auf die Frage, wie sie klimaneutral wird“."
+   }
+  ],
+  "gist": {
+   "options": [
+    "Ein teurer Irrweg: Warum die Kernfusion ihre Versprechen niemals einlösen wird",
+    "Fortschritt unter Vorbehalt: Was die Kernfusion erreicht hat, was offen ist – und wofür sie zu spät kommt",
+    "Der knappe Brennstoff: Warum Tritium über die Zukunft der Kernfusion entscheidet"
+   ],
+   "answer": 1,
+   "explanation": "Der Text würdigt Fortschritte, benennt die offenen Fragen (Energiebilanz, Brennstoff, Material) und schließt, dass die Fusion für die Klimapolitik der nächsten Jahrzehnte zu spät kommt. Einen „Irrweg“ weist er ausdrücklich zurück; das Tritium ist nur eines von mehreren Problemen."
+  }
+ },
+ "sb": {
+  "title": "Vom Wert der Muße",
+  "text": "Wer heute ein Studium aufnimmt, sieht sich früh der Frage {1}, wozu das Gelernte eigentlich diene. Die Frage ist verständlich, {2} ein Studium Zeit und Geld kostet; sie verstellt jedoch den Blick auf eine ältere Vorstellung, {3} Bildung ihren Wert in sich selbst trägt. Die Griechen nannten die freie, keinem äußeren Zweck {4} Zeit „scholé“ – ein Wort, {5} bezeichnenderweise unsere „Schule“ zurückgeht. Muße war demnach nicht das Gegenteil von Anstrengung, sondern {6} vornehmste Form.\n\nDieses Ideal ist seither immer wieder {7} geraten. Man hielt ihm vor, es sei das Privileg {8}, die von der Arbeit anderer lebten, und {9} jeder gesellschaftlichen Rechtfertigung. Der Vorwurf ist nicht {10} zu weisen. Gleichwohl wäre es {11}, daraus zu schließen, zweckfreie Bildung habe sich überlebt. {12} Erwarten zeigt sich nämlich, dass gerade jene Kenntnisse, die niemand bestellt hat, auf lange Sicht oft den größten Ertrag abwerfen. Wer nur lernt, was sich unmittelbar verwerten lässt, {13}, beim nächsten technischen Umbruch ohne Rüstzeug dazustehen.\n\nHinzu kommt ein Zweites. Ein Denken, das sich {14} rechtfertigen muss, verlernt das Fragen. Erkenntnis {15} nicht erzwingen; sie bedarf {16}, in dem Umwege erlaubt sind und Irrtümer folgenlos bleiben. Die Hochschulreformen der vergangenen Jahrzehnte haben diesem Umstand {17} aller Bekenntnisse zur Persönlichkeitsbildung kaum {18} getragen. {19} den Studierenden Zeit zum Verweilen zu lassen, hat man die Studiengänge so eng getaktet, dass für {20} kaum Raum bleibt. Wer sich dennoch in ein Seminar verirrt, das in keinem Modulplan steht, muss sich fragen lassen, ob er seine Zeit nicht sinnvoller verwenden könne.\n\nEs wäre {21} naiv, die Muße gegen die Berufsvorbereitung auszuspielen. Die wenigsten können es sich leisten, auf einen Abschluss zu verzichten, der ihnen ein Auskommen sichert, und niemandem ist geholfen, wenn Bildung wieder zum Vorrecht weniger wird. Beides schließt einander aber nicht aus, {22} man einräumt, dass der kürzeste Weg nicht immer der ergiebigste ist. Eine Universität, die ihren Studierenden das zweckfreie Nachdenken abgewöhnt, mag tüchtige Fachkräfte hervorbringen. Ob sie damit auch jene Urteilskraft fördert, auf die eine Gesellschaft im Umbruch angewiesen ist, steht auf einem anderen Blatt.",
+  "gaps": [
+   {
+    "options": [
+     "bedrängt",
+     "gestellt",
+     "ausgesetzt",
+     "begegnet"
+    ],
+    "answer": 2,
+    "explanation": "„Sich einer Sache (Dativ) ausgesetzt sehen“. „Bedrängt“ verlangte „von der Frage“, „gestellt“ die Wendung „vor die Frage“; „begegnet“ lässt sich mit „sich sehen“ nicht verbinden."
+   },
+   {
+    "options": [
+     "zumal",
+     "wenngleich",
+     "obschon",
+     "indem"
+    ],
+    "answer": 0,
+    "explanation": "„Zumal“ fügt einen zusätzlichen, verstärkenden Grund an. „Wenngleich“ und „obschon“ wären konzessiv und ergäben hier einen Widerspruch, „indem“ ist modal."
+   },
+   {
+    "options": [
+     "deren zufolge",
+     "dem zufolge",
+     "die zufolge",
+     "der zufolge"
+    ],
+    "answer": 3,
+    "explanation": "Nachgestelltes „zufolge“ regiert den Dativ; Bezugswort ist „Vorstellung“ (feminin), also „der zufolge“."
+   },
+   {
+    "options": [
+     "unterwerfende",
+     "unterworfene",
+     "unterworfen",
+     "unterwerfenden"
+    ],
+    "answer": 1,
+    "explanation": "Partizip II als Attribut mit passivischer Bedeutung, dekliniert wie „freie“ (Akkusativ Singular feminin nach bestimmtem Artikel): „die … unterworfene Zeit“."
+   },
+   {
+    "options": [
+     "auf dem",
+     "an das",
+     "auf das",
+     "zu dem"
+    ],
+    "answer": 2,
+    "explanation": "„Zurückgehen auf“ + Akkusativ; das Relativpronomen bezieht sich auf „ein Wort“ (Neutrum): „auf das“."
+   },
+   {
+    "options": [
+     "dessen",
+     "deren",
+     "derer",
+     "denen"
+    ],
+    "answer": 1,
+    "explanation": "Possessives Genitivpronomen mit Bezug auf „Anstrengung“ (feminin): „deren vornehmste Form“. „Derer“ steht nur vorausweisend vor einem Relativsatz. „Dessen“ könnte sich nur auf „Gegenteil“ beziehen und ergäbe keinen Sinn."
+   },
+   {
+    "options": [
+     "in Abrede",
+     "zur Last",
+     "in Verzicht",
+     "in Verruf"
+    ],
+    "answer": 3,
+    "explanation": "Feste Verbindung „in Verruf geraten“ (seinen guten Ruf verlieren). „In Abrede“ verbindet sich nur mit „stellen“, „zur Last“ mit „fallen“ oder „legen“."
+   },
+   {
+    "options": [
+     "derer",
+     "deren",
+     "denen",
+     "derjenige"
+    ],
+    "answer": 0,
+    "explanation": "Vorausweisendes Demonstrativpronomen im Genitiv Plural vor einem Relativsatz: „das Privileg derer, die …“."
+   },
+   {
+    "options": [
+     "fehle",
+     "mangele",
+     "entbehre",
+     "verzichte"
+    ],
+    "answer": 2,
+    "explanation": "Nur „entbehren“ regiert den Genitiv („jeder Rechtfertigung entbehren“). „Mangeln“ und „fehlen“ verlangten „es mangele/fehle ihm an …“, „verzichten“ die Präposition „auf“."
+   },
+   {
+    "options": [
+     "aus der Hand",
+     "von der Hand",
+     "zur Hand",
+     "an die Hand"
+    ],
+    "answer": 1,
+    "explanation": "Redewendung „etwas ist nicht von der Hand zu weisen“ (lässt sich nicht bestreiten)."
+   },
+   {
+    "options": [
+     "vorzeitig",
+     "vorläufig",
+     "vorsorglich",
+     "voreilig"
+    ],
+    "answer": 3,
+    "explanation": "„Voreilig“ heißt übereilt, unbedacht – das passt zum Schließen. „Vorzeitig“ bedeutet nur früher als vorgesehen, „vorläufig“ einstweilig, „vorsorglich“ zur Vorsicht."
+   },
+   {
+    "options": [
+     "Wider",
+     "Wieder",
+     "Widrig",
+     "Zuwider"
+    ],
+    "answer": 0,
+    "explanation": "„Wider Erwarten“ mit der Präposition „wider“ (gegen), nicht mit dem Adverb „wieder“ (erneut). „Zuwider“ wird nachgestellt und verlangt den Dativ."
+   },
+   {
+    "options": [
+     "steht Gefahr",
+     "gerät Gefahr",
+     "läuft Gefahr",
+     "nimmt Gefahr"
+    ],
+    "answer": 2,
+    "explanation": "Funktionsverbgefüge „Gefahr laufen, etwas zu tun“. „Geraten“ hieße „in Gefahr geraten“ und könnte keinen Infinitivsatz anschließen."
+   },
+   {
+    "options": [
+     "unerlässlich",
+     "unablässig",
+     "unabdingbar",
+     "unentbehrlich"
+    ],
+    "answer": 1,
+    "explanation": "„Unablässig“ bedeutet ohne Unterbrechung. Die drei anderen Wörter bedeuten „unbedingt notwendig“ und passen nicht als Angabe zu „sich rechtfertigen muss“."
+   },
+   {
+    "options": [
+     "lässt sich",
+     "ist sich",
+     "wird sich",
+     "kann sich"
+    ],
+    "answer": 0,
+    "explanation": "Passiversatz „sich lassen“ + Infinitiv (= kann nicht erzwungen werden). Mit „kann sich“ wäre die Erkenntnis selbst die Handelnde."
+   },
+   {
+    "options": [
+     "einen Freiraum",
+     "einem Freiraum",
+     "ein Freiraum",
+     "eines Freiraums"
+    ],
+    "answer": 3,
+    "explanation": "„Bedürfen“ regiert den Genitiv: „bedarf eines Freiraums“."
+   },
+   {
+    "options": [
+     "trotzdem",
+     "ungeachtet",
+     "obgleich",
+     "entgegen"
+    ],
+    "answer": 1,
+    "explanation": "„Ungeachtet“ ist eine Präposition mit Genitiv („aller Bekenntnisse“). „Entgegen“ verlangte den Dativ („allen Bekenntnissen“), „trotzdem“ und „obgleich“ sind keine Präpositionen."
+   },
+   {
+    "options": [
+     "Sorge",
+     "Rücksicht",
+     "Beitrag",
+     "Rechnung"
+    ],
+    "answer": 3,
+    "explanation": "Nomen-Verb-Verbindung „einer Sache Rechnung tragen“ (sie berücksichtigen). „Rücksicht“ verbindet sich mit „nehmen auf“, „Sorge tragen“ mit „für“."
+   },
+   {
+    "options": [
+     "Anstelle",
+     "Außer",
+     "Anstatt",
+     "Um"
+    ],
+    "answer": 2,
+    "explanation": "„Anstatt … zu“ leitet den Infinitivsatz ein, der die unterlassene Alternative nennt. „Anstelle“ steht nur vor einem Nomen im Genitiv; „um … zu“ ergäbe einen Zweck, der dem Hauptsatz widerspricht."
+   },
+   {
+    "options": [
+     "Abschweifungen",
+     "Ausschweifungen",
+     "Umschweife",
+     "Schweifungen"
+    ],
+    "answer": 0,
+    "explanation": "„Abschweifungen“ sind gedankliche Umwege vom Thema. „Ausschweifungen“ bezeichnen einen zügellosen Lebenswandel, „Umschweife“ kommt fast nur in „ohne Umschweife“ vor."
+   },
+   {
+    "options": [
+     "folglich",
+     "allerdings",
+     "sonst",
+     "demzufolge"
+    ],
+    "answer": 1,
+    "explanation": "Nach der Kritik an den Reformen folgt eine Einschränkung: „allerdings“. „Folglich“ und „demzufolge“ würden eine Schlussfolgerung aus dem Vorhergehenden behaupten, die es nicht gibt."
+   },
+   {
+    "options": [
+     "sodass",
+     "obwohl",
+     "indem",
+     "sofern"
+    ],
+    "answer": 3,
+    "explanation": "„Sofern“ nennt die Bedingung, unter der beides vereinbar ist. „Sodass“ (Folge), „obwohl“ (Einräumung) und „indem“ (Mittel) ergeben hier keinen Sinn."
+   }
+  ]
+ },
+ "hv1": {
+  "topic": "Meritokratie: Zählt wirklich nur Leistung?",
+  "speakers": [
+   {
+    "name": "Jonas Petzold",
+    "voice": "m",
+    "text": "Also, ich studiere Betriebswirtschaft, und bei uns hört man den Satz ständig: Leistung muss sich lohnen. Klingt gut, klar. Nur, was heißt denn Leistung? Bei den Auswahlgesprächen fürs Praktikum zählt, wie souverän jemand auftritt, ob er die richtigen Auslandsstationen hat, ob er, na ja, so redet wie die, die ihm gegenübersitzen. Und wer sitzt da? Leute, die es geschafft haben und die natürlich überzeugt sind, dass genau das, was sie selbst können, das Entscheidende ist. Ich will gar nicht sagen, dass die böswillig sind. Aber der Maßstab fällt eben nicht vom Himmel. Den setzen die, die schon oben stehen, und dann wundert man sich, dass immer dieselbe Sorte Mensch nachrückt. Ob das Verfahren selbst sauber abläuft, ist da fast schon zweitrangig."
+   },
+   {
+    "name": "Margit Okonkwo-Lehner",
+    "voice": "f",
+    "text": "Ich leite seit fast zwanzig Jahren die Personalabteilung eines mittelgroßen Unternehmens, und ich mache mir da nichts vor: Unsere Verfahren sind fehleranfällig. Wir überschätzen Zeugnisse, wir lassen uns von einem guten Auftritt blenden, das stimmt alles. Bloß, was wäre denn die Alternative? Früher hat man den Sohn vom Chef genommen oder den Neffen vom Geschäftsfreund. Das war bequemer, aber gerechter war es ganz bestimmt nicht. Wenn ich die Wahl habe zwischen einem Kriterium, das hinkt, und einem, das mit der Person überhaupt nichts zu tun hat, dann nehme ich das hinkende. Man kann an der Messung feilen, und das sollte man auch, ohne sich davon Wunder zu versprechen. Aber den Grundsatz deswegen über Bord zu werfen, das hielte ich für, ja, für fahrlässig."
+   },
+   {
+    "name": "Emre Yıldırım",
+    "voice": "m",
+    "text": "Ich bin der Erste in meiner Familie, der studiert, Maschinenbau im fünften Semester. Und ich hab lange gedacht, das System ist fair: gleiche Klausur für alle, gleiche Punkte, fertig. Bis mir aufgefallen ist, dass ich die Klausur nach einer Nachtschicht im Lager schreibe und mein Sitznachbar nach zwei Wochen Lernurlaub bei den Eltern. Wir kriegen dieselben Aufgaben, sicher. Aber dieselbe Prüfung ist das nicht. Ich beschwer mich nicht, ich komm ja durch. Ich find nur, man sollte ehrlich sein: Wenn man zwei Leute an derselben Latte misst, obwohl der eine mit Gewichten an den Füßen springt, dann misst man nicht Leistung, sondern Lebensumstände. Übrigens, mehr Geld allein würde das auch nicht lösen, es geht genauso um Zeit und um Ruhe."
+   },
+   {
+    "name": "Clara von Steinfurth",
+    "voice": "f",
+    "text": "Ich promoviere in Soziologie, und mich beschäftigt weniger, ob die Auswahl korrekt funktioniert. Nehmen wir ruhig mal an, sie täte es. Selbst dann hätten wir ein Problem, über das kaum jemand spricht. Wer oben ankommt, glaubt, er habe sich das alles selbst zu verdanken, und schaut entsprechend auf die anderen herab. Und wer unten bleibt, bekommt gesagt: Du hattest deine Chance. Das ist ja das Perfide. In einer Ständegesellschaft konnte der Knecht wenigstens sagen, die Ordnung sei ungerecht. Heute soll er es als sein persönliches Versagen begreifen. Je überzeugender das Versprechen der Leistungsgerechtigkeit, desto tiefer die Kränkung derer, die leer ausgehen, und desto größer, nebenbei gesagt, der Hochmut der anderen. Das vergiftet auf Dauer das Zusammenleben."
+   },
+   {
+    "name": "Holger Brandstätter",
+    "voice": "m",
+    "text": "Ich bin Tischlermeister, hab acht Angestellte. Und wenn ich Leistungsgesellschaft höre, dann frag ich mich immer: wessen Leistung? Mein Geselle steht um fünf auf und baut Ihnen eine Treppe, die hält hundert Jahre. Die Pflegerin, die meine Mutter versorgt, arbeitet im Schichtdienst, auch an Weihnachten. Sind das keine Leistungsträger? In den Zeitungen ist damit jedenfalls immer der Herr mit dem Diplom gemeint. Mir geht es dabei gar nicht mal ums Geld, wir verdienen ordentlich. Es geht darum, was als etwas gilt. Wenn ein junger Mensch mit guten Noten sagt, er will ein Handwerk lernen, dann gucken die Lehrer, als wollte er sich wegwerfen. Solange das so ist, soll mir keiner erzählen, hier zähle die Leistung. Es zählt eine ganz bestimmte, und zwar die am Schreibtisch."
+   },
+   {
+    "name": "Nele Abromeit",
+    "voice": "f",
+    "text": "Ich studiere Medizin, und ich hab meinen Platz bekommen, weil mein Abiturschnitt um ein Zehntel besser war als der von einer Freundin. Ein Zehntel! Das war eine einzige mündliche Prüfung, bei der ich einen guten Tag hatte und sie halt nicht. Wäre sie die schlechtere Ärztin geworden? Das glaubt doch niemand. Ab einem gewissen Niveau sagen diese Unterschiede einfach nichts mehr aus, da tut man nur so, als könne man messen. Mir wäre es lieber, man gäbe das offen zu. Man legt eine Schwelle fest, wer drüber ist, ist geeignet, Punkt, und unter denen wird dann gezogen. Ja, gelost. Das klingt erst mal verrückt, ich weiß. Aber es wäre ehrlicher als eine Rangliste, die eine Genauigkeit vortäuscht, die es nicht gibt. Und keiner müsste sich einbilden, er sei was Besseres."
+   },
+   {
+    "name": "Viktor Hallgrimsson",
+    "voice": "m",
+    "text": "Ich habe vierzig Jahre Volkswirtschaft gelehrt, und ich gestehe, ich bin ein altmodischer Anhänger des Leistungsgedankens. Gerade deshalb ärgert mich die Debatte. Man streitet über Noten und Auswahlverfahren, also über Kleinigkeiten, und übersieht den Elefanten im Raum. Der größte Teil der großen Vermögen ist nicht erarbeitet, sondern geerbt. Wer mit dreißig ein Mietshaus überschrieben bekommt, hat dafür exakt nichts geleistet und liegt uneinholbar vor jemandem, der sein Leben lang fleißig ist. Dass einer als Chirurg das Zehnfache einer Pflegekraft verdient, darüber mag man streiten, damit kann ich leben. Aber ein Startkapital, das einem in den Schoß fällt? Das ist das genaue Gegenteil von Leistung. Wer das Prinzip ernst nimmt, müsste beim Erbrecht anfangen und nicht bei den Schulnoten."
+   },
+   {
+    "name": "Svenja Kowalczyk",
+    "voice": "f",
+    "text": "Ich unterrichte Mathematik und Physik am Gymnasium. Und jedes Jahr habe ich dieselbe Situation: Da sitzt ein Mädchen, das begreift alles beim ersten Hören, tut keinen Handschlag und schreibt eine Eins. Und daneben einer, der sich wochenlang abmüht und mit Ach und Krach eine Drei schafft. Wer von beiden hat jetzt mehr geleistet? Wir belohnen das Ergebnis, und das Ergebnis hängt zu einem guten Teil an einer Begabung, für die niemand etwas kann. Über das Elternhaus wird ja inzwischen viel geredet, zu Recht. Aber das Talent ist genauso eine Lotterie, nur redet da keiner drüber, weil es so schön nach eigenem Verdienst aussieht. Ich hab dafür keine Lösung, ehrlich gesagt. Noten nach Anstrengung zu vergeben, das funktioniert nicht, das hab ich probiert. Aber es sollte uns bescheidener machen."
+   }
+  ],
+  "statements": [
+   "Der Glaube an verdienten Erfolg demütigt die Unterlegenen und fördert die Selbstgerechtigkeit der Erfolgreichen.",
+   "Die Einkommen in den verschiedenen Berufen sollten deutlich näher beieinanderliegen als bisher.",
+   "Welche Fähigkeiten als Leistung gelten, bestimmen diejenigen, die selbst bereits aufgestiegen sind.",
+   "Unter allen hinreichend Geeigneten auszulosen, wäre aufrichtiger als eine scheingenaue Reihung.",
+   "Trotz aller Mängel ist Leistung als Auswahlmaßstab jeder denkbaren Alternative vorzuziehen.",
+   "Natürliche Begabung ist ebenso unverdient wie eine vorteilhafte familiäre Herkunft.",
+   "Mit präziseren Messverfahren ließen sich die Ungerechtigkeiten der Auswahl weitgehend beseitigen.",
+   "Formal gleiche Anforderungen sind ungerecht, solange sich die Lebensumstände der Geprüften stark unterscheiden.",
+   "Ererbtes Vermögen verletzt das Leistungsprinzip weit stärker als ungleiche Bezahlung.",
+   "Nichtakademischer Arbeit wird die Anerkennung vorenthalten, die ihr eigentlich zustünde."
+  ],
+  "answers": [
+   2,
+   4,
+   7,
+   0,
+   9,
+   3,
+   8,
+   5
+  ],
+  "explanations": [
+   "Petzolds Kernsatz: Der Maßstab „fällt nicht vom Himmel. Den setzen die, die schon oben stehen“ – wer es geschafft hat, hält die eigenen Fähigkeiten für das Entscheidende.",
+   "Sie räumt Fehler der Verfahren ein, nimmt aber lieber „das hinkende“ Kriterium als eines, das mit der Person nichts zu tun hat. Genauere Messung erwähnt sie nur am Rande und ausdrücklich, „ohne sich davon Wunder zu versprechen“.",
+   "Dieselben Aufgaben seien nicht „dieselbe Prüfung“: Wer mit „Gewichten an den Füßen springt“, bei dem misst man „nicht Leistung, sondern Lebensumstände“.",
+   "Selbst bei korrekter Auswahl sieht sie das Problem, dass Unterlegene ihr Scheitern als „persönliches Versagen“ begreifen sollen („Kränkung“) und die Erfolgreichen hochmütig werden.",
+   "Mit Leistung sei „immer der Herr mit dem Diplom gemeint“; es gehe ihm um das, „was als etwas gilt“, also um Ansehen – ausdrücklich „gar nicht mal ums Geld“, weshalb die Aussage über Einkommen nicht passt.",
+   "Sie schlägt vor, eine Schwelle festzulegen und unter den Geeigneten zu losen; das sei „ehrlicher als eine Rangliste, die eine Genauigkeit vortäuscht“. Genauere Messung hält sie gerade nicht für möglich.",
+   "Für ihn ist geerbtes Startkapital „das genaue Gegenteil von Leistung“; mit großen Einkommensunterschieden „kann ich leben“. Man müsse „beim Erbrecht anfangen“.",
+   "Das Talent sei „genauso eine Lotterie“ wie das Elternhaus, es sehe nur „nach eigenem Verdienst“ aus. Das Wort „Lotterie“ meint hier kein Losverfahren."
+  ]
+ },
+ "hv2": {
+  "title": "Desinformation und Aufmerksamkeitsökonomie",
+  "intro": "Sie hören ein Radiointerview mit der Medienwissenschaftlerin Friederike Antonsen über die Verbreitung irreführender Inhalte im Netz.",
+  "speakers": {
+   "A": {
+    "name": "Lukas Marwede",
+    "voice": "m"
+   },
+   "B": {
+    "name": "Friederike Antonsen",
+    "voice": "f"
+   }
+  },
+  "transcript": [
+   {
+    "speaker": "A",
+    "text": "Herzlich willkommen zu „Wissenschaft im Gespräch“. Über Falschmeldungen im Netz wird viel geklagt, aber erstaunlich wenig gewusst. Mein Gast heute ist die Medienwissenschaftlerin Friederike Antonsen, die seit Jahren erforscht, wie sich irreführende Inhalte verbreiten. Frau Antonsen, Sie haben einmal gesagt, den Ausdruck „Fake News“ würden Sie am liebsten aus dem Wortschatz streichen. Warum eigentlich?"
+   },
+   {
+    "speaker": "B",
+    "text": "Na ja, streichen kann man Wörter leider nicht. Aber der Ausdruck führt in die Irre. Dass er inzwischen als Kampfbegriff dient, mit dem Politiker unliebsame Berichte abtun, das ist ärgerlich, aber das ist für mich gar nicht der Hauptpunkt. Der Hauptpunkt ist: Das Wort lenkt den Blick auf die einzelne, frei erfundene Meldung. Und die macht, wenn man sich das Material ansieht, den kleinsten Teil aus. Das meiste, was Menschen in die Irre führt, ist im Detail nicht einmal falsch. Da wird eine echte Zahl ohne Vergleichsgröße genannt, ein echtes Foto in einen fremden Zusammenhang gestellt, ein echtes Zitat um den entscheidenden Halbsatz gekürzt. Mit der Frage „wahr oder falsch?“ kommt man dem nicht bei."
+   },
+   {
+    "speaker": "A",
+    "text": "Sie sprechen in Ihren Arbeiten viel von der Aufmerksamkeitsökonomie. Was hat die damit zu tun?"
+   },
+   {
+    "speaker": "B",
+    "text": "Alles, würde ich sagen. Information ist heute im Überfluss vorhanden, knapp ist die Aufmerksamkeit. Und die Plattformen leben davon, diese Aufmerksamkeit an Werbekunden weiterzuverkaufen. Also wird nach oben gespült, was uns bei der Stange hält. Jetzt muss man aber genau sein, weil das oft verkürzt dargestellt wird: Die Systeme bevorzugen nicht etwa das Falsche. Sie sind der Wahrheit gegenüber, wie soll ich sagen, nicht feindlich, sondern gleichgültig. Ausgewählt wird nach Bindungskraft, und ob etwas stimmt, kommt in dieser Rechnung schlicht nicht vor. Das ist, wenn Sie so wollen, die eigentliche Pointe."
+   },
+   {
+    "speaker": "A",
+    "text": "Aber Falsches verbreitet sich doch schneller als Wahres, das liest man überall."
+   },
+   {
+    "speaker": "B",
+    "text": "Das liest man, ja. Wir haben das in meiner Arbeitsgruppe nachgeprüft, an knapp vierzigtausend Beiträgen aus zwei Jahren. Und auf den ersten Blick stimmt es: Die irreführenden Beiträge wurden häufiger geteilt. Nur, als wir dann nach dem Gefühlsgehalt sortiert haben, ist der Unterschied praktisch verschwunden. Beiträge, die Empörung auslösen, wurden etwa dreimal so oft weitergereicht wie nüchterne, und zwar gleichgültig, ob sie zutrafen oder nicht. Eine wahre Meldung, die wütend macht, läuft genauso gut wie eine falsche. Das Falsche hat nur einen Vorteil: Es muss auf die Wirklichkeit keine Rücksicht nehmen und lässt sich deshalb leichter empörend zuschneiden."
+   },
+   {
+    "speaker": "A",
+    "text": "Heißt das nicht im Umkehrschluss, die Leute sind einfach leichtgläubig?"
+   },
+   {
+    "speaker": "B",
+    "text": "Nein, und das ist mir wichtig. Wenn man Menschen in Ruhe fragt, ob eine Schlagzeile stimmen kann, liegen die meisten erstaunlich oft richtig, quer durch alle Bildungsschichten. Das Urteilsvermögen ist da. Es wird nur im entscheidenden Moment nicht benutzt. Man wischt, man ärgert sich, man teilt, und gelesen hat man oft nur die Überschrift. Sicher, es gibt auch Leute, die etwas weiterleiten, obwohl sie ahnen, dass es nicht stimmt, einfach um der eigenen Gruppe zu zeigen, auf welcher Seite sie stehen. Aber das ist eine Minderheit. Es gibt dazu ein hübsches Experiment: Man hat Nutzer, bevor sie überhaupt etwas teilen konnten, gebeten, eine einzige, völlig beliebige Schlagzeile auf ihre Richtigkeit einzuschätzen. Allein das hat genügt, damit sie danach merklich weniger Falsches verbreitet haben. Man hat sie gewissermaßen nur daran erinnert, dass Richtigkeit eine Kategorie ist."
+   },
+   {
+    "speaker": "A",
+    "text": "Dann müssten Faktenchecks ja eigentlich Wunder wirken. Dabei heißt es oft, Richtigstellungen würden die Leute in ihrem Irrtum nur bestärken."
+   },
+   {
+    "speaker": "B",
+    "text": "Dieser sogenannte Bumerang-Effekt ist berühmt geworden, er hat sich aber in Wiederholungsstudien kaum bestätigen lassen. Wer eine Richtigstellung liest, korrigiert seine Einschätzung in aller Regel tatsächlich, auch wenn sie ihm politisch nicht passt. Die Faktenprüfer sind also besser als ihr Ruf. Das Problem liegt woanders. Die Korrektur erreicht nur einen Bruchteil derer, die die ursprüngliche Behauptung gesehen haben, in unseren Daten war es nicht einmal jeder Zehnte. Und, das kommt hinzu, die Wirkung verblasst nach einigen Wochen, während die Behauptung selbst hängen bleibt."
+   },
+   {
+    "speaker": "A",
+    "text": "Deshalb setzen manche auf Vorbeugung, auf eine Art Impfung."
+   },
+   {
+    "speaker": "B",
+    "text": "Genau, man erklärt den Leuten vorab die gängigen Tricks, also etwa die falsche Zwangsalternative oder den erfundenen Experten. Das wirkt, und es wirkt nicht bloß im Labor, sondern auch auf den Plattformen selbst, wenn auch schwächer. Ich habe trotzdem einen Vorbehalt. In mehreren Studien haben die so Geschulten hinterher nicht nur das Unseriöse skeptischer beurteilt, sondern auch völlig solide Nachrichten. Man bringt den Leuten dann nicht Unterscheidungsvermögen bei, sondern pauschales Misstrauen. Und das halte ich, offen gesagt, für die größere Gefahr."
+   },
+   {
+    "speaker": "A",
+    "text": "Größer als die Falschmeldungen selbst?"
+   },
+   {
+    "speaker": "B",
+    "text": "Ja. Schauen Sie, die Sorge ist ja meist, dass Menschen künstlich erzeugte Bilder für echt halten. Das kommt vor, und die Erkennungstechnik hinkt den Fälschungen hinterher, das ist ein Wettrüsten. Aber folgenreicher ist der umgekehrte Fall: dass man echte Aufnahmen für gefälscht erklären kann. Wer bei etwas ertappt wird, sagt einfach, das Video sei manipuliert, und findet Gehör. In der Forschung nennt man das die Lügnerdividende. Eine Gesellschaft, die manches Falsche glaubt, kann man aufklären. Mit einer Gesellschaft, die gar nichts mehr glaubt, wird es schwierig."
+   },
+   {
+    "speaker": "A",
+    "text": "Was soll die Politik tun? Mehr löschen lassen?"
+   },
+   {
+    "speaker": "B",
+    "text": "Davon verspreche ich mir wenig. Erstens trifft man mit dem Löschen nur das eindeutig Falsche, und das ist, wie gesagt, der kleinste Teil. Zweitens möchte ich keine Behörde, die festlegt, was wahr ist. Wo der Gesetzgeber ansetzen sollte, ist die Auswahl: Die Unternehmen müssen offenlegen, nach welchen Regeln ihre Systeme Inhalte empfehlen, und sie müssen unabhängiger Forschung Zugang zu ihren Daten geben. Im Moment diskutieren wir über eine Maschine, deren Bauplan wir nicht kennen. Alles Weitere, etwa das Weiterleiten mit einem zusätzlichen Klick ein wenig zu bremsen, kann man erst sinnvoll beurteilen, wenn diese Einsicht da ist."
+   },
+   {
+    "speaker": "A",
+    "text": "Und wir, die klassischen Medien? Sind wir Teil der Lösung?"
+   },
+   {
+    "speaker": "B",
+    "text": "Nicht immer, fürchte ich. Viele Falschbehauptungen dümpeln in irgendeiner Nische vor sich hin, mit ein paar tausend Aufrufen. Ein Massenpublikum bekommen sie erst, wenn eine Redaktion darüber berichtet, wohlgemerkt in bester Absicht, kritisch, mit Einordnung. Hängen bleibt trotzdem die Behauptung. Ich werfe den Kollegen nicht vor, dass sie Unsinn ungeprüft übernehmen, das tun die wenigsten. Ich werfe ihnen vor, dass sie ihm eine Bühne bauen."
+   },
+   {
+    "speaker": "A",
+    "text": "Zum Schluss: Was raten Sie jemandem, der sich nicht täuschen lassen will?"
+   },
+   {
+    "speaker": "B",
+    "text": "Jedenfalls nicht, alles gegenzuprüfen. Der Rat, immer eine zweite Quelle zu suchen, ist gut gemeint, aber im Alltag hält das niemand durch. Ich würde bescheidener ansetzen, nämlich bei sich selbst. Wenn mich eine Meldung in Rage bringt oder wenn sie haargenau bestätigt, was ich immer schon gedacht habe, dann ist das der Augenblick, in dem ich den Daumen stillhalten sollte. Die eigene Erregung ist kein Beleg, sie ist ein Warnsignal. Mehr als ein paar Sekunden braucht es dafür nicht."
+   },
+   {
+    "speaker": "A",
+    "text": "Friederike Antonsen, herzlichen Dank für das Gespräch."
+   }
+  ],
+  "items": [
+   {
+    "question": "Weshalb hält Frau Antonsen den Ausdruck „Fake News“ vor allem für ungeeignet?",
+    "options": [
+     "Weil er von Politikern benutzt wird, um missliebige Berichterstattung abzuwerten.",
+     "Weil er verdeckt, dass Irreführung meist mit zutreffenden, aber verzerrt dargebotenen Einzelheiten arbeitet.",
+     "Weil irreführende Inhalte im Netz insgesamt viel seltener sind, als der Ausdruck nahelegt."
+    ],
+    "answer": 1,
+    "explanation": "Den Kampfbegriff nennt sie „gar nicht der Hauptpunkt“. Entscheidend sei, dass das Wort auf die erfundene Einzelmeldung lenke, während das meiste Irreführende „im Detail nicht einmal falsch“ sei. Selten ist nur das frei Erfundene, nicht das Irreführende insgesamt."
+   },
+   {
+    "question": "Wie beschreibt sie das Verhältnis der Plattformen zur Wahrheit?",
+    "options": [
+     "Der Wahrheitsgehalt spielt bei der Auswahl der Inhalte überhaupt keine Rolle.",
+     "Falsche Inhalte werden gezielt bevorzugt, weil sie höhere Werbeeinnahmen bringen.",
+     "Zutreffende Inhalte werden zurückgestuft, weil sie die Nutzer weniger binden."
+    ],
+    "answer": 0,
+    "explanation": "Die Systeme seien „nicht feindlich, sondern gleichgültig“; ob etwas stimmt, komme „in dieser Rechnung schlicht nicht vor“. Dass sie das Falsche bevorzugten, bezeichnet sie ausdrücklich als Verkürzung."
+   },
+   {
+    "question": "Was ergab die Untersuchung ihrer Arbeitsgruppe?",
+    "options": [
+     "Irreführende Beiträge wurden etwa dreimal so oft geteilt wie zutreffende.",
+     "Der Vorsprung falscher Beiträge blieb auch bei gleichem Gefühlsgehalt bestehen.",
+     "Für die Verbreitung war die emotionale Wirkung maßgeblich, nicht der Wahrheitsgehalt."
+    ],
+    "answer": 2,
+    "explanation": "Nach dem Sortieren nach Gefühlsgehalt war der Unterschied „praktisch verschwunden“; das Dreifache bezieht sich auf empörende gegenüber nüchternen Beiträgen, „gleichgültig, ob sie zutrafen oder nicht“."
+   },
+   {
+    "question": "Wie erklärt sie, dass die meisten Menschen Falsches weiterverbreiten?",
+    "options": [
+     "Sie wollen ihrer Gruppe zeigen, wo sie stehen, auch wenn sie am Inhalt zweifeln.",
+     "Sie setzen ihre durchaus vorhandene Urteilsfähigkeit beim Teilen gar nicht ein.",
+     "Ihnen fehlt, je nach Bildungsstand, die Fähigkeit, Schlagzeilen zu beurteilen."
+    ],
+    "answer": 1,
+    "explanation": "„Das Urteilsvermögen ist da. Es wird nur im entscheidenden Moment nicht benutzt.“ Das Teilen aus Gruppenzugehörigkeit nennt sie „eine Minderheit“, und richtig lägen die Leute „quer durch alle Bildungsschichten“."
+   },
+   {
+    "question": "Wie beurteilt sie die Wirkung von Faktenchecks?",
+    "options": [
+     "Sie verfestigen bei politisch Festgelegten häufig die falsche Überzeugung.",
+     "Sie wirken dauerhaft, werden aber von den meisten Lesern nicht ernst genommen.",
+     "Sie überzeugen ihre Leser, erreichen aber nur wenige von denen, die das Falsche gesehen haben."
+    ],
+    "answer": 2,
+    "explanation": "Der Bumerang-Effekt habe sich „kaum bestätigen lassen“; wer die Korrektur liest, berichtigt sich. Aber sie erreiche „nicht einmal jeden Zehnten“, und ihre Wirkung „verblasst nach einigen Wochen“ – dauerhaft ist sie also gerade nicht."
+   },
+   {
+    "question": "Welchen Vorbehalt hat sie gegenüber vorbeugender Aufklärung?",
+    "options": [
+     "Sie kann dazu führen, dass auch verlässliche Berichte weniger Glauben finden.",
+     "Ihre Wirkung lässt sich außerhalb des Labors bisher nicht nachweisen.",
+     "Sie erreicht vor allem Menschen, die ohnehin schon skeptisch sind."
+    ],
+    "answer": 0,
+    "explanation": "Die Geschulten beurteilten „auch völlig solide Nachrichten“ skeptischer – „pauschales Misstrauen“ statt Unterscheidungsvermögen. Die Wirkung außerhalb des Labors bestätigt sie („wenn auch schwächer“)."
+   },
+   {
+    "question": "Was hält sie für folgenreicher als den Glauben an gefälschte Bilder?",
+    "options": [
+     "Dass die Erkennungstechnik mit den Fälschungen nicht Schritt hält.",
+     "Dass immer mehr künstlich erzeugte Aufnahmen in Umlauf kommen.",
+     "Dass sich authentisches Material als Fälschung abtun lässt."
+    ],
+    "answer": 2,
+    "explanation": "„Folgenreicher ist der umgekehrte Fall: dass man echte Aufnahmen für gefälscht erklären kann“ – die sogenannte Lügnerdividende. Das Wettrüsten der Erkennungstechnik erwähnt sie nur als Nebenbemerkung."
+   },
+   {
+    "question": "Was sollte der Gesetzgeber nach ihrer Ansicht in erster Linie verlangen?",
+    "options": [
+     "Dass eindeutig falsche Inhalte schneller und konsequenter gelöscht werden.",
+     "Dass die Plattformen ihre Empfehlungsregeln und ihre Daten zugänglich machen.",
+     "Dass das Weiterleiten von Beiträgen technisch erschwert wird."
+    ],
+    "answer": 1,
+    "explanation": "Vom Löschen verspricht sie sich „wenig“. Ansetzen solle man bei der Auswahl: Offenlegung der Empfehlungsregeln und Datenzugang für die Forschung. Das Bremsen des Weiterleitens könne man erst danach „sinnvoll beurteilen“."
+   },
+   {
+    "question": "Was wirft sie den etablierten Medien vor?",
+    "options": [
+     "Dass sie Randerscheinungen durch ihre Berichterstattung erst zu großer Reichweite verhelfen.",
+     "Dass sie Behauptungen aus dem Netz übernehmen, ohne sie zu prüfen.",
+     "Dass sie Falschbehauptungen zu selten kritisch einordnen."
+    ],
+    "answer": 0,
+    "explanation": "Ein Massenpublikum bekämen Nischenbehauptungen erst durch Berichte darüber – die Medien „bauen ihm eine Bühne“. Ungeprüftes Übernehmen wirft sie ihnen ausdrücklich nicht vor, und die Einordnung finde ja statt."
+   },
+   {
+    "question": "Was empfiehlt sie am Ende des Gesprächs?",
+    "options": [
+     "Jede Meldung vor dem Teilen anhand einer zweiten Quelle zu überprüfen.",
+     "Meldungen zu misstrauen, die den eigenen Überzeugungen widersprechen.",
+     "Bei starker eigener Gefühlsreaktion oder allzu passender Bestätigung innezuhalten."
+    ],
+    "answer": 2,
+    "explanation": "Die zweite Quelle hält sie für alltagsfern. Ihr Rat: Wenn eine Meldung „in Rage bringt“ oder „haargenau bestätigt“, was man dachte, den Daumen stillhalten – die eigene Erregung sei „ein Warnsignal“."
+   }
+  ]
+ },
+ "hv3": {
+  "title": "Warum Sprachen sterben und was dabei verloren geht",
+  "intro": "Sie hören einen Vortrag aus der Ringvorlesung „Vielfalt in Gefahr“. Der Sprachwissenschaftler Konrad Wiesinger spricht über bedrohte Sprachen.",
+  "speakers": {
+   "A": {
+    "name": "Annelie Rautenberg",
+    "voice": "f"
+   },
+   "B": {
+    "name": "Konrad Wiesinger",
+    "voice": "m"
+   }
+  },
+  "transcript": [
+   {
+    "speaker": "A",
+    "text": "Guten Abend und herzlich willkommen zur Ringvorlesung „Vielfalt in Gefahr“. Nachdem wir in den letzten Wochen über Arten und Ökosysteme gesprochen haben, geht es heute um eine Vielfalt, die leiser verschwindet: die der Sprachen. Ich freue mich sehr, dass wir dafür Professor Konrad Wiesinger gewinnen konnten, der seit drei Jahrzehnten bedrohte Sprachen im Pazifikraum dokumentiert. Herr Wiesinger, Sie haben das Wort."
+   },
+   {
+    "speaker": "B",
+    "text": "Vielen Dank, Frau Rautenberg, und guten Abend Ihnen allen. Ich möchte heute in vier Schritten vorgehen. Zuerst ein paar Zahlen zur Lage. Dann die Frage, wie eine Sprache eigentlich stirbt, denn das stellt man sich meist falsch vor. Drittens die Ursachen. Und schließlich, das ist mir das Wichtigste, was dabei verloren geht, mit einem kurzen Ausblick, ob sich der Vorgang umkehren lässt."
+   },
+   {
+    "speaker": "B",
+    "text": "Zur Lage also. Auf der Erde werden heute rund siebentausend Sprachen gesprochen. Sie kennen vielleicht die Behauptung, neunzig Prozent davon seien am Ende dieses Jahrhunderts verschwunden. Diese Zahl geistert seit den neunziger Jahren durch die Literatur, ich halte sie für überzogen. Was sich seriös sagen lässt, ist dies: Etwa vierzig Prozent aller Sprachen gelten gegenwärtig als gefährdet. Das ist schlimm genug. Die Verteilung ist dabei extrem ungleich: Etwa die Hälfte der Menschheit spricht eine von nur rund zwei Dutzend großen Sprachen, während die Hälfte aller Sprachen jeweils weniger als zehntausend Sprecher hat. Nun, woran macht man das fest? Man denkt zuerst an die Sprecherzahl, aber die führt in die Irre. Es gibt Sprachen mit ein paar hundert Sprechern, die seit Jahrhunderten stabil sind, und es gibt Sprachen mit Hunderttausenden, die binnen kurzem verschwinden werden. Das entscheidende Kriterium ist ein anderes, nämlich die Weitergabe an die Kinder. Eine Sprache, die zu Hause nicht mehr mit den Kindern gesprochen wird, ist bedroht, ganz gleich, wie viele Erwachsene sie noch beherrschen."
+   },
+   {
+    "speaker": "B",
+    "text": "Damit bin ich beim zweiten Punkt: Wie stirbt eine Sprache? Der Ausdruck Sprachtod legt nahe, dass die Sprecher sterben. Das kommt vor, bei Seuchen, bei Naturkatastrophen, bei Völkermord, aber es ist die seltene Ausnahme. Der Regelfall ist unspektakulär. Die Sprecher leben weiter, sie sprechen nur etwas anderes. Wir nennen das Sprachwechsel. Und dieser Sprachwechsel folgt einem erstaunlich gleichförmigen Muster. Die Großeltern sind einsprachig in der alten Sprache. Die Eltern wachsen zweisprachig auf. Und die Kinder verstehen die Großmutter noch, antworten ihr aber in der neuen Sprache. In aller Regel dauert der Vorgang also drei Generationen; unter starkem Druck, das habe ich selbst erlebt, können es auch nur zwei sein. Am Ende dieser Kette steht eine Gruppe, die uns Linguisten besonders beschäftigt: Menschen, die die Sprache als Kinder gehört, aber nie vollständig erworben haben. Sie verstehen fast alles, sprechen aber stockend, mit vereinfachter Grammatik und geschrumpftem Wortschatz. In der Fachliteratur heißen sie Halbsprecher. Für die Dokumentation sind sie, nebenbei bemerkt, ein Problem, weil man nie sicher weiß, ob man die Sprache beschreibt oder ihren Zerfall."
+   },
+   {
+    "speaker": "B",
+    "text": "Drittens: Warum geben Menschen ihre Sprache auf? Die naheliegende Antwort lautet: aus wirtschaftlichen Gründen. Wer Arbeit sucht, zieht in die Stadt, und in der Stadt braucht er die Mehrheitssprache. Das stimmt, erklärt aber nicht alles, denn Menschen können ja mühelos zwei Sprachen nebeneinander verwenden; sehr viele Menschen auf der Welt tun das. Dass die alte Sprache nicht nur ergänzt, sondern ersetzt wird, hat mit Ansehen zu tun. Und hier war der wirksamste einzelne Faktor fast überall derselbe: die Schule. Genauer gesagt, ein Unterricht, der ausschließlich in der Mehrheitssprache stattfand, häufig in Internaten, fern der Familie, und in dem die Kinder bestraft wurden, wenn sie ihre Muttersprache benutzten. Ich habe mit alten Leuten gesprochen, denen man als Kind ein Holzschild um den Hals gehängt hat, sobald sie dabei erwischt wurden. Wer das durchgemacht hat, zieht daraus einen Schluss, den man ihm schwerlich vorwerfen kann: Meinen eigenen Kindern erspare ich das. Sprachen sterben also selten, weil Eltern gleichgültig wären. Sie sterben, weil Eltern fürsorglich sind."
+   },
+   {
+    "speaker": "B",
+    "text": "Lassen Sie mich das an einem Beispiel anschaulich machen, bevor ich zum vierten Punkt komme. Ich arbeite seit neunzehnhundertsechsundneunzig auf einer kleinen Inselgruppe im Südpazifik an einer Sprache namens Tavuni. Bei meinem ersten Aufenthalt gab es dort noch ungefähr zwölfhundert Sprecher. Heute sind es dreihundertvierzig, und der jüngste von ihnen ist achtundfünfzig Jahre alt. Sie können sich ausrechnen, was das bedeutet. Was macht diese Sprache nun bemerkenswert? Unter anderem, dass sie keine Wörter für links und rechts kennt. Wenn Sie auf Tavuni sagen wollen, wo die Tasse steht, dann steht sie nicht links vom Teller, sondern bergwärts oder meerwärts vom Teller. Das gilt auch im geschlossenen Raum und auch nachts. Die Sprecher wissen deshalb jederzeit, wo sie sich im Verhältnis zur Küste befinden, eine Orientierungsleistung, bei der wir alle hier im Saal kläglich versagen würden."
+   },
+   {
+    "speaker": "B",
+    "text": "Und damit bin ich mitten im vierten Punkt: Was geht verloren? Ich sehe drei Dinge. Erstens Wissen. In jeder Sprache ist Erfahrung mit einer bestimmten Umwelt abgelagert, in Pflanzennamen, in Bezeichnungen für Winde und Strömungen. Mit der Sprache verschwindet in aller Regel auch dieses Wissen, weil es nirgends sonst aufgeschrieben ist. Im Tavuni habe ich allein für Meeresströmungen elf verschiedene Bezeichnungen aufgenommen, und jede sagt dem Fischer, ob sich die Ausfahrt lohnt. Zweitens verliert die Wissenschaft ihr Anschauungsmaterial. Was eine menschliche Sprache sein kann, wissen wir nur aus den Sprachen, die es gibt. Nehmen Sie eine Erscheinung, die in den großen europäischen Sprachen fehlt: In vielen kleinen Sprachen muss der Sprecher am Verb kennzeichnen, woher er weiß, was er sagt, ob er es selbst gesehen, nur gehört oder bloß erschlossen hat. Wir nennen das Evidentialität. Hätte man nur Englisch, Spanisch und Chinesisch untersucht, man hielte so etwas für unmöglich. Und drittens, das ist am schwersten zu messen, verlieren die Sprecher selbst etwas: Lieder, Gebete, Witze, die sich nicht übersetzen lassen, und damit ein Stück dessen, was sie von anderen unterscheidet."
+   },
+   {
+    "speaker": "B",
+    "text": "Lässt sich das aufhalten? Manchmal ja. Das Hebräische wird gern als Beispiel genannt, es ist aber ein Sonderfall, auf den man nicht bauen sollte. Lehrreicher ist ein Modell, das Anfang der achtziger Jahre in Neuseeland entstanden ist, das sogenannte Sprachnest. Die Idee ist bestechend einfach: Kleinkinder werden tagsüber von Angehörigen der Großelterngeneration betreut, die mit ihnen ausschließlich die alte Sprache sprechen. Man überspringt gewissermaßen die Elterngeneration, die die Sprache verloren hat. Das funktioniert, allerdings nur dort, wo die Gemeinschaft es selbst will; von außen verordnen lässt es sich nicht. Wo es dafür zu spät ist, wie vermutlich beim Tavuni, bleibt uns Linguisten nur die Dokumentation: Aufnahmen, Wörterbuch, Grammatik. Ich mache mir nichts vor, ein Archiv ersetzt keine Sprecher. Aber es lässt den Enkeln wenigstens die Möglichkeit, eines Tages nachzufragen. Ich danke Ihnen."
+   },
+   {
+    "speaker": "A",
+    "text": "Herzlichen Dank, Herr Wiesinger, für diesen eindringlichen Vortrag. Wir haben jetzt noch Zeit für Ihre Fragen."
+   }
+  ],
+  "slides": [
+   {
+    "heading": "1 Zur Lage",
+    "lines": [
+     "weltweit rund 7000 Sprachen",
+     {
+      "label": "davon gelten als gefährdet:",
+      "solution": "etwa 40 Prozent",
+      "accept": [
+       "40",
+       "vierzig"
+      ]
+     },
+     "Sprecherzahl allein sagt wenig",
+     {
+      "label": "entscheidendes Kriterium:",
+      "solution": "Weitergabe an die Kinder",
+      "accept": [
+       "weitergabe",
+       "weitergegeben",
+       "weitergeben",
+       "weiter geben",
+       "kinder",
+       "generation",
+       "nachwuchs"
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "2 Wie eine Sprache stirbt",
+    "lines": [
+     "Tod aller Sprecher: seltene Ausnahme",
+     {
+      "label": "Regelfall (Fachbegriff):",
+      "solution": "Sprachwechsel",
+      "accept": [
+       "sprachwechsel",
+       "sprach wechsel",
+       "wechsel der sprache",
+       "sprache wechseln"
+      ]
+     },
+     {
+      "label": "übliche Dauer:",
+      "solution": "drei Generationen",
+      "accept": [
+       "drei generation",
+       "3 generation"
+      ]
+     },
+     {
+      "label": "Menschen mit unvollständigem Spracherwerb:",
+      "solution": "Halbsprecher",
+      "accept": [
+       "halbsprecher",
+       "halb sprecher"
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "3 Ursachen",
+    "lines": [
+     "Arbeitssuche, Umzug in die Stadt",
+     {
+      "label": "wirksamster einzelner Faktor:",
+      "solution": "Schule nur in der Mehrheitssprache",
+      "accept": [
+       "schul",
+       "internat",
+       "unterricht"
+      ]
+     },
+     "Eltern handeln aus Fürsorge"
+    ]
+   },
+   {
+    "heading": "4 Beispiel: Tavuni (Südpazifik)",
+    "lines": [
+     "Feldforschung seit 1996",
+     {
+      "label": "Sprecher heute:",
+      "solution": "340",
+      "accept": [
+       "340",
+       "dreihundertvierzig",
+       "dreihundert vierzig"
+      ]
+     },
+     {
+      "label": "statt „links“ und „rechts“:",
+      "solution": "bergwärts und meerwärts",
+      "accept": [
+       "berg",
+       "meer"
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "5 Was verloren geht",
+    "lines": [
+     "Wissen über die Umwelt",
+     {
+      "label": "Kennzeichnung der Wissensquelle am Verb:",
+      "solution": "Evidentialität",
+      "accept": [
+       "evidential",
+       "evidenzial",
+       "evidenzialität"
+      ]
+     },
+     "Lieder, Gebete, Witze"
+    ]
+   },
+   {
+    "heading": "6 Gegenmaßnahmen",
+    "lines": [
+     "Hebräisch: Sonderfall",
+     {
+      "label": "Modell aus Neuseeland:",
+      "solution": "Sprachnest",
+      "accept": [
+       "sprachnest",
+       "sprach nest",
+       "sprachnester"
+      ]
+     },
+     "sonst nur Dokumentation: Aufnahmen, Wörterbuch, Grammatik"
+    ]
+   }
+  ]
+ },
+ "sa": {
+  "topics": [
+   {
+    "title": "Sollten Expertinnen und Experten politische Entscheidungen treffen?",
+    "task": "„Wer von Klimaphysik, Seuchenmedizin oder Finanzmärkten nichts versteht, sollte darüber auch nicht entscheiden.“ Immer wieder wird gefordert, schwierige politische Fragen Fachleuten statt gewählten Abgeordneten zu überlassen. Schreiben Sie einen Text, in dem Sie das Für und Wider dieser Forderung erörtern und Ihre eigene Position begründen.",
+    "points": [
+     "Was spräche dafür, Entscheidungen Fachleuten zu übertragen?",
+     "Welche Gefahren ergäben sich daraus für die Demokratie?",
+     "Wie sollten Wissenschaft und Politik Ihrer Meinung nach zusammenarbeiten?",
+     "Welche Erfahrungen gibt es dazu in Ihrem Heimatland?"
+    ],
+    "outline": [
+     "Einleitung: komplexe Krisen, Ruf nach den Fachleuten – These: Missverständnis über das Wesen politischer Entscheidungen",
+     "Pro: Sachkenntnis, Unabhängigkeit von Wahlterminen, Beispiel Klimaschutz und Zentralbanken",
+     "Contra 1: Wissenschaft beschreibt Folgen, entscheidet aber nicht über Werte und Abwägungen",
+     "Contra 2: Fachleute irren und sind uneins; ohne Abwahl keine friedliche Fehlerkorrektur; Akzeptanz durch Beteiligung",
+     "Eigene Position: Arbeitsteilung – öffentliche Beratung durch Fachleute, Entscheidung durch Gewählte; Beispiel aus dem Heimatland",
+     "Schluss: Politik soll auf die Wissenschaft hören, ohne sich hinter ihr zu verstecken"
+    ],
+    "model": "Ob Pandemie, Klimawandel oder Bankenkrise: Je verwickelter die Probleme werden, desto lauter wird der Ruf, die Entscheidung denen zu überlassen, die etwas von der Sache verstehen. Auf den ersten Blick wirkt das einleuchtend. Bei näherem Hinsehen zeigt sich jedoch, dass die Forderung auf einem Missverständnis darüber beruht, was politische Entscheidungen eigentlich sind.\n\nZunächst spricht einiges für eine stärkere Rolle der Fachleute. Abgeordnete sind in den seltensten Fällen vom Fach, und sie stehen unter dem Druck, alle paar Jahre wiedergewählt zu werden. Das verleitet dazu, unangenehme, aber notwendige Maßnahmen aufzuschieben – man denke nur an den Klimaschutz, dessen Kosten heute anfallen, während sich der Nutzen erst in Jahrzehnten zeigt. Fachleute hingegen könnten sich am Stand der Forschung orientieren, ohne auf Umfragen schielen zu müssen, und wären für den Druck gut organisierter Interessengruppen weniger empfänglich. Dass unabhängige Zentralbanken die Geldpolitik im Allgemeinen besonnener führen als Regierungen im Wahlkampf, wird häufig als Beleg angeführt.\n\nDem steht allerdings ein grundsätzlicher Einwand entgegen. Die Wissenschaft kann sagen, was der Fall ist und welche Folgen eine Maßnahme voraussichtlich hat; sie kann nicht sagen, was wir wollen sollen. Ob man etwa Schulen schließt, um Ansteckungen zu vermeiden, hängt nicht allein von der Virologie ab, sondern davon, wie man Gesundheit, Bildung und Freiheit gegeneinander abwägt. Eine solche Abwägung ist keine Fachfrage, und niemand ist dafür kraft seines Doktortitels zuständiger als andere. Hinzu kommt, dass sich auch Fachleute irren und nicht selten uneins sind. Die Geschichte kennt genügend Beispiele dafür, dass sich die herrschende Lehrmeinung eines Fachs später als falsch erwiesen hat. Wer sie mit Entscheidungsmacht ausstattet, ohne dass man sie abwählen kann, schafft die Möglichkeit ab, Fehler friedlich zu korrigieren. Und schließlich befolgen Menschen Regeln eher, wenn sie an deren Zustandekommen beteiligt waren, sei es auch nur mittelbar über Wahlen.\n\nMeiner Ansicht nach liegt die Lösung daher nicht in einem Entweder-oder, sondern in einer klaren Arbeitsteilung. Fachleute sollten beraten, und zwar öffentlich, sodass jeder nachvollziehen kann, auf welcher Grundlage entschieden wird und wo die Politik von einer Empfehlung abweicht. Entscheiden aber müssen diejenigen, die sich vor den Wählern zu verantworten haben. In meinem Heimatland wurden wissenschaftliche Gutachten lange hinter verschlossenen Türen verhandelt; seit sie veröffentlicht werden, wird über sie gestritten – und gerade das hat nach meinem Eindruck ihr Gewicht erhöht.\n\nZusammenfassend lässt sich sagen, dass eine Demokratie ohne Sachverstand blind wäre, eine Herrschaft der Fachleute hingegen niemandem mehr Rechenschaft schuldete. Politik sollte auf die Wissenschaft hören, ohne sich hinter ihr zu verstecken."
+   },
+   {
+    "title": "Ist Bildung ein Wert an sich oder Mittel zum Zweck?",
+    "task": "An vielen Hochschulen werden Studiengänge zunehmend danach beurteilt, wie gut sie auf den Arbeitsmarkt vorbereiten; Fächer ohne erkennbaren Nutzen geraten unter Druck. Kritiker wenden ein, Bildung sei mehr als Ausbildung und trage ihren Wert in sich. Schreiben Sie einen Text, in dem Sie beide Auffassungen erörtern und Ihre eigene Position begründen.",
+    "points": [
+     "Warum wird von einem Studium beruflicher Nutzen erwartet?",
+     "Was geht verloren, wenn Bildung nur nach ihrer Verwertbarkeit beurteilt wird?",
+     "Welche Erfahrungen haben Sie selbst mit „nützlichem“ und „nutzlosem“ Lernen gemacht?",
+     "Welche Aufgabe sollten Hochschulen Ihrer Ansicht nach erfüllen?"
+    ],
+    "outline": [
+     "Einleitung: die Frage „Was macht man später damit?“ als Ausdruck einer Grundsatzentscheidung",
+     "Bildung als Mittel: Kosten für Einzelne und Allgemeinheit, Existenzsicherung, besonders wichtig für weniger Wohlhabende",
+     "Bildung als Selbstzweck: Arbeitsmarkt nicht vorhersehbar, allgemeine Fähigkeiten veralten nicht",
+     "Weitere Argumente: Urteilskraft für die Demokratie, persönliche Bereicherung",
+     "Eigene Position mit Beispiel: der Gegensatz ist weniger scharf – das scheinbar Nutzlose nützt auf Umwegen",
+     "Schluss: Hochschulen sollten Qualifikation und Freiräume verbinden"
+    ],
+    "model": "Wer heute einen Studiengang wählt, wird früher oder später gefragt, was man damit „später machen“ könne. Hinter dieser harmlos klingenden Frage verbirgt sich eine Grundsatzentscheidung: Soll ein Studium in erster Linie für einen Beruf qualifizieren, oder hat Bildung einen Wert, der von ihrer Verwertbarkeit unabhängig ist?\n\nFür die erste Auffassung lassen sich gewichtige Gründe anführen. Ein Studium kostet Zeit und Geld, und zwar nicht nur die Studierenden, sondern in vielen Ländern auch die Allgemeinheit, die es über Steuern finanziert. Es ist daher nur recht und billig zu erwarten, dass Absolventen anschließend ihren Lebensunterhalt bestreiten können. Hinzu kommt, dass viele Gesellschaften dringend Fachkräfte benötigen, etwa in der Medizin oder in technischen Berufen. Für junge Menschen aus weniger wohlhabenden Familien ist dies keine Nebensache, sondern oft der eigentliche Grund, überhaupt zu studieren. Wer ihnen erklärt, auf den Nutzen komme es nicht an, argumentiert aus einer Sicherheit heraus, die sie nicht haben.\n\nAndererseits greift ein Bildungsbegriff, der allein auf den Arbeitsmarkt blickt, zu kurz. Erstens weiß niemand, welche Fähigkeiten in zwanzig Jahren gefragt sein werden; was heute als praxisnah gilt, kann morgen veraltet sein. Wer hingegen gelernt hat, schwierige Texte zu durchdringen, Argumente zu prüfen und sich in Fremdes einzuarbeiten, verfügt über Fähigkeiten, die keinen technischen Wandel fürchten müssen. Zweitens ist der Mensch nicht nur Arbeitskraft. Eine Demokratie ist auf Bürgerinnen und Bürger angewiesen, die urteilen können, und Urteilskraft entsteht nicht selten gerade dort, wo man sich ohne Blick auf den Ertrag mit Geschichte, Literatur oder Philosophie befasst. Drittens schließlich bereichert Bildung das eigene Leben auf eine Weise, die sich in keinem Gehaltszettel niederschlägt.\n\nIch halte den Gegensatz deshalb für weniger scharf, als er meist dargestellt wird. Aus eigener Erfahrung kann ich sagen, dass mir ausgerechnet ein Seminar zur Wissenschaftsgeschichte, das ich aus reiner Neugier belegt hatte, später im Praktikum am meisten geholfen hat – nicht wegen der Inhalte, sondern weil ich dort gelernt hatte, Annahmen zu hinterfragen. Umgekehrt habe ich manches angeblich praxisnahe Wissen nie wieder gebraucht. Das scheinbar Nutzlose erweist sich oft als das Nützlichste, nur eben auf Umwegen. Hochschulen sollten daher beides ermöglichen: eine solide fachliche Qualifikation und Freiräume, in denen man etwas lernen darf, ohne sofort zu wissen, wozu.\n\nAbschließend lässt sich festhalten, dass Bildung weder bloßes Mittel noch reiner Selbstzweck ist. Wer sie auf ihre Verwertbarkeit verkürzt, verschenkt ihr eigentliches Potenzial; wer den Nutzen für belanglos erklärt, übersieht die Lebenswirklichkeit der meisten Studierenden."
+   }
+  ]
+ },
+ "ma": {
+  "praesentation": [
+   {
+    "title": "Stellen Sie eine offene Forschungsfrage vor, die Sie fasziniert.",
+    "points": [
+     "Worum geht es bei dieser Frage, und warum ist sie bis heute ungelöst?",
+     "Welche Erklärungsansätze oder Lösungswege werden diskutiert?",
+     "Was würde eine Antwort für Wissenschaft oder Gesellschaft bedeuten?",
+     "Warum beschäftigt gerade diese Frage Sie persönlich?"
+    ],
+    "outline": [
+     "Einstieg: die Frage in einem Satz, möglichst mit einem anschaulichen Bild oder einer überraschenden Zahl",
+     "Hintergrund: Was weiß man bereits, wo genau beginnt das Nichtwissen?",
+     "Zwei konkurrierende Ansätze kurz gegenüberstellen, jeweils mit ihrer größten Schwäche",
+     "Bedeutung: mögliche Folgen einer Antwort für Forschung, Technik oder Alltag",
+     "Persönlicher Bezug: wie ich auf die Frage gestoßen bin und was mich daran reizt",
+     "Schluss: vorsichtige eigene Einschätzung, Überleitung zu Fragen der Zuhörenden"
+    ]
+   },
+   {
+    "title": "Erläutern Sie, wie man verlässliche von unzuverlässigen Informationen unterscheidet.",
+    "points": [
+     "Warum ist diese Unterscheidung im Studium besonders wichtig?",
+     "An welchen Merkmalen lässt sich die Verlässlichkeit einer Quelle erkennen?",
+     "Wo stoßen solche Kriterien an ihre Grenzen?",
+     "Wie gehen Sie selbst bei der Recherche vor?"
+    ],
+    "outline": [
+     "Einstieg: ein Beispiel für eine verbreitete, aber falsche oder verzerrte Information",
+     "Bedeutung im Studium: wissenschaftliches Arbeiten steht und fällt mit der Qualität der Quellen",
+     "Kriterien: Urheber und Interessen, Belege und Überprüfbarkeit, Begutachtung, Umgang mit Fehlern",
+     "Grenzen: auch seriöse Quellen irren; übertriebenes Misstrauen ist ebenfalls ein Fehler",
+     "Eigenes Vorgehen: Originalquelle suchen, quer lesen, Datum und Zusammenhang prüfen",
+     "Schluss: Faustregel in einem Satz, Einladung zur Diskussion"
+    ]
+   }
+  ],
+  "fragen": [
+   "Sie haben zwei Erklärungsansätze genannt. Welchen halten Sie für überzeugender, und woran machen Sie das fest?",
+   "Könnten Sie an einem Beispiel zeigen, wie Sie bei einer Quelle vorgehen, über deren Urheber Sie nichts wissen?",
+   "Woran würden Sie merken, dass Sie Ihre Einschätzung ändern müssten?",
+   "Welche Rolle sollte dieses Thema Ihrer Meinung nach schon in der Schule spielen?"
+  ],
+  "diskussion": {
+   "these": "Wer dem Gemeinwohl dienen will, sollte nicht auf die Einsicht der Menschen setzen, sondern Regeln schaffen, unter denen sich gemeinnütziges Verhalten auch für den Einzelnen auszahlt.",
+   "pro": [
+    "Appelle an die Einsicht wirken erfahrungsgemäß nur kurz und nur bei wenigen, etwa beim Energiesparen",
+    "Kluge Regeln entlasten den Einzelnen davon, ständig gegen den eigenen Vorteil handeln zu müssen",
+    "Wer sich freiwillig einschränkt, während andere es nicht tun, fühlt sich bald ausgenutzt und gibt auf",
+    "Anreize wie Pfand oder Abgaben haben nachweislich das Verhalten ganzer Gesellschaften verändert"
+   ],
+   "contra": [
+    "Anreize können innere Motivation verdrängen: Wer bezahlt wird, hilft nicht mehr aus Überzeugung",
+    "Nicht alles lässt sich regeln und kontrollieren; ohne Gemeinsinn werden Schlupflöcher sofort genutzt",
+    "Viele Menschen engagieren sich ohne jeden Vorteil, etwa im Ehrenamt oder bei der Blutspende",
+    "Regeln, die allein auf den Eigennutz zielen, erziehen zu genau dem Verhalten, das sie voraussetzen"
+   ]
+  }
+ }
+}

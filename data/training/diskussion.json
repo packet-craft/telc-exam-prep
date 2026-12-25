@@ -1,0 +1,989 @@
+{
+ "id": "diskussion",
+ "title": "Mündlich 2: Diskussion",
+ "part": "Mündlicher Ausdruck, Teil 2",
+ "description": "Von der einzelnen Wendung bis zur Diskussion über sechs Minuten: Du lernst, eine Aussage zu deuten, Stellung zu nehmen, höflich zu widersprechen und auf die andere Person einzugehen.",
+ "color": "lavender",
+ "exam": "Teil 2 der mündlichen Paarprüfung: Du diskutierst mit der anderen Person etwa sechs Minuten über ein Zitat. Vier Leitpunkte: die Aussage erklären, zustimmen oder widersprechen, mit Argumenten und Beispielen begründen, auf die Argumente der anderen Person eingehen. Vorbereitet wird in den gemeinsamen 20 Minuten vor der Prüfung. Bewertet werden Aufgabengerechtheit, Flüssigkeit, Repertoire, grammatische Richtigkeit sowie Aussprache und Intonation. Die mündliche Prüfung bringt insgesamt 48 Punkte; bestanden ist sie mit 60 Prozent.",
+ "stages": [
+  {
+   "id": "st1",
+   "title": "Die Aufgabe verstehen",
+   "goal": "Ich kann erklären, was in der Diskussion verlangt wird, und in einem Gespräch erkennen, was jeder Beitrag leistet.",
+   "help": "viel",
+   "steps": [
+    {
+     "id": "d1-aufgabe",
+     "type": "info",
+     "title": "Sechs Minuten, eine Aussage, vier Leitpunkte",
+     "minutes": 6,
+     "text": "Nach den beiden Präsentationen folgt Teil 2, die Diskussion. Ihr bekommt beide dasselbe Aufgabenblatt mit einer kurzen, zugespitzten Aussage – in der Prüfung ist das ein Zitat, in diesem Training eine These. Darüber sprecht ihr etwa sechs Minuten miteinander. Die Prüfenden hören zu und greifen normalerweise nicht ein.\n\nAuf dem Blatt stehen vier Leitpunkte: Erklären Sie, wie Sie die Aussage verstehen. Sagen Sie, ob Sie der Aussage zustimmen oder nicht. Begründen Sie Ihre Meinung mit Argumenten und Beispielen. Gehen Sie auf die Argumente Ihrer Partnerin oder Ihres Partners ein.\n\nDie Aussage kennst du schon aus der Vorbereitungszeit, denn die 20 Minuten gelten für die Präsentation und die Diskussion zusammen. Plane etwa acht Minuten für die Diskussion ein und notiere: deine Deutung in einem Satz, zwei Argumente für die Aussage, zwei dagegen und zu jeder Seite ein Beispiel. Was die andere Person sagen wird, weißt du nicht – deshalb brauchst du Argumente für beide Seiten.",
+     "rules": [
+      {
+       "rule": "Erst deuten, dann bewerten.",
+       "example": "„Ich verstehe die Aussage so, dass …“ kommt vor „Dem stimme ich zu“. Wer sofort seine Meinung sagt, überspringt den ersten Leitpunkt."
+      },
+      {
+       "rule": "Du musst niemanden überzeugen.",
+       "example": "Bewertet werden deine Sprache und dein Gesprächsverhalten, nicht, wer gewinnt. Ihr dürft am Ende unterschiedlicher Meinung bleiben."
+      },
+      {
+       "rule": "Sechs Minuten für zwei Personen.",
+       "example": "Jede Person spricht ungefähr die Hälfte. Ein einzelner Beitrag dauert 20 bis 40 Sekunden, nicht zwei Minuten."
+      },
+      {
+       "rule": "Beispiele dürfen persönlich sein.",
+       "example": "„In meinem ersten Semester …“, „In meinem Heimatland …“, „Eine Freundin von mir …“ – niemand prüft, ob das Beispiel stimmt."
+      }
+     ],
+     "items": [
+      {
+       "question": "Womit beginnt eine gute Diskussion?",
+       "options": [
+        "Mit der eigenen Meinung: „Ich finde die Aussage falsch.“",
+        "Mit der Deutung: Was will die Aussage sagen?",
+        "Mit einer Zusammenfassung der beiden Präsentationen."
+       ],
+       "answer": 1,
+       "explanation": "Der erste Leitpunkt lautet: Erklären Sie, wie Sie die Aussage verstehen. Erst danach kommt die Stellungnahme."
+      },
+      {
+       "question": "Am Ende der Diskussion müsst ihr euch auf eine gemeinsame Meinung geeinigt haben.",
+       "options": [
+        "Richtig",
+        "Falsch"
+       ],
+       "answer": 1,
+       "explanation": "Ihr dürft unterschiedlicher Meinung bleiben. Gut ist es aber, am Ende festzuhalten, worin ihr übereinstimmt und worin nicht."
+      },
+      {
+       "question": "Warum notierst du in der Vorbereitung Argumente für beide Seiten?",
+       "options": [
+        "Weil man in der Prüfung nacheinander beide Seiten vortragen muss.",
+        "Weil die Prüfenden jeder Person eine Seite zuteilen.",
+        "Weil du nicht weißt, welche Position die andere Person einnimmt, und auf ihre Argumente reagieren musst."
+       ],
+       "answer": 2,
+       "explanation": "Niemand teilt Rollen zu. Wenn deine Partnerin dieselbe Meinung hat wie du, brauchst du Gegenargumente, um das Gespräch lebendig zu halten („Man könnte allerdings einwenden, dass …“)."
+      },
+      {
+       "question": "Wie lang ist ein guter einzelner Beitrag?",
+       "options": [
+        "Ein einziger kurzer Satz.",
+        "Etwa 20 bis 40 Sekunden.",
+        "Etwa zwei Minuten, damit man alle Argumente unterbringt."
+       ],
+       "answer": 1,
+       "explanation": "In 20 bis 40 Sekunden passt: auf die andere Person eingehen, ein Argument mit Beispiel, eine Frage zurück. Zwei Minuten sind ein Vortrag, kein Gesprächsbeitrag."
+      }
+     ]
+    },
+    {
+     "id": "d1-interaktion",
+     "type": "info",
+     "title": "Was die Prüfenden hören wollen: ein Gespräch, keine zwei Monologe",
+     "minutes": 7,
+     "text": "Die fünf Kriterien sind dieselben wie in Teil 1: Aufgabengerechtheit, Flüssigkeit, Repertoire, grammatische Richtigkeit, Aussprache und Intonation. Aufgabengerecht ist deine Leistung in Teil 2 aber nur, wenn du wirklich diskutierst. Der vierte Leitpunkt – auf die Partnerin oder den Partner eingehen – ist derjenige, bei dem die meisten Punkte verloren gehen.\n\nDer typische Fehler sieht so aus: Person A hält einen Monolog von zwei Minuten, Person B sagt „Ja, interessant“ und hält dann ihren eigenen Monolog. Das sind zwei kleine Vorträge, aber kein Gespräch.\n\nEin guter Beitrag hat drei Teile. Er nimmt auf, was die andere Person gesagt hat. Er fügt etwas Eigenes hinzu: ein Argument, ein Beispiel, eine Einschränkung. Und er gibt das Wort zurück, oft mit einer Frage.",
+     "rules": [
+      {
+       "rule": "Aufnehmen",
+       "example": "„Du hast gerade gesagt, dass Noten Druck erzeugen. Das sehe ich ähnlich.“"
+      },
+      {
+       "rule": "Hinzufügen",
+       "example": "„Allerdings sollte man auch bedenken, dass manche diesen Druck brauchen, um überhaupt anzufangen.“"
+      },
+      {
+       "rule": "Zurückgeben",
+       "example": "„Wie siehst du das?“ – „Hast du da andere Erfahrungen gemacht?“"
+      },
+      {
+       "rule": "Wenn die andere Person zu lange redet: höflich einhaken",
+       "example": "„Darf ich da kurz einhaken? Du hast gerade etwas Wichtiges gesagt.“"
+      },
+      {
+       "rule": "Wenn die andere Person zu wenig sagt: einbeziehen",
+       "example": "„Mich würde interessieren, wie du das in deinem Studium erlebt hast.“"
+      }
+     ],
+     "items": [
+      {
+       "question": "Dein Partner sagt: „Ich finde, Noten sagen wenig darüber aus, was jemand wirklich kann.“ Welche Reaktion zeigt am besten, dass du auf ihn eingehst?",
+       "options": [
+        "„Ich möchte jetzt über mein Heimatland sprechen. Dort gibt es Noten von eins bis zehn.“",
+        "„Ja, genau.“",
+        "„Da stimme ich dir teilweise zu. Über Kreativität sagen Noten wenig, aber ob jemand die Grundlagen beherrscht, zeigen sie schon. Hast du da andere Erfahrungen gemacht?“"
+       ],
+       "answer": 2,
+       "explanation": "Die dritte Reaktion nimmt das Argument auf („Da stimme ich dir teilweise zu“), fügt eine Einschränkung hinzu und gibt das Wort mit einer Frage zurück. Die erste wechselt das Thema, die zweite fügt nichts hinzu."
+      },
+      {
+       "question": "Unterbrechen ist immer unhöflich; man wartet, bis die andere Person von selbst aufhört.",
+       "options": [
+        "Richtig",
+        "Falsch"
+       ],
+       "answer": 1,
+       "explanation": "Wenn die andere Person sehr lange spricht, darfst und sollst du höflich einhaken („Darf ich da kurz einhaken?“). Sonst bleibt dir zu wenig Redezeit, und es entsteht kein Gespräch."
+      },
+      {
+       "question": "Deine Partnerin sagt fast nichts. Was tust du?",
+       "options": [
+        "Ich nutze die Zeit und rede allein weiter.",
+        "Ich stelle ihr offene Fragen und frage nach ihren Erfahrungen.",
+        "Ich warte schweigend, bis sie etwas sagt."
+       ],
+       "answer": 1,
+       "explanation": "Die andere Person einzubeziehen gehört zur Aufgabe und zeigt Gesprächskompetenz. Ein Monolog erfüllt den vierten Leitpunkt nicht."
+      },
+      {
+       "text": "Darf ich da kurz {einhaken}?",
+       "choices": [
+        "einhaken",
+        "einhängen",
+        "einbrechen"
+       ],
+       "explanation": "„Einhaken“ = sich an einer Stelle höflich ins Gespräch einschalten."
+      }
+     ]
+    },
+    {
+     "id": "d1-modell",
+     "type": "info",
+     "title": "Eine Modelldiskussion lesen",
+     "minutes": 10,
+     "intro": "Lies das Gespräch zwischen Lian und Karim aufmerksam. Es ist gekürzt; in der Prüfung wäre es etwa dreimal so lang. Die Beiträge sind nummeriert. Entscheide danach, was die einzelnen Beiträge leisten.",
+     "text": "These: „Wer nur für Noten lernt, hat am Ende nichts gelernt.“\n\n(1) Lian: Fangen wir vielleicht mit der Aussage selbst an. Ich verstehe sie so, dass Lernen nur dann etwas bringt, wenn man sich wirklich für den Stoff interessiert. Wer nur die Note im Kopf hat, vergisst angeblich alles wieder. Verstehst du das auch so?\n\n(2) Karim: Im Großen und Ganzen ja. Ich würde nur ergänzen, dass in dem Wort „nichts“ eine starke Übertreibung steckt. Gemeint ist wohl: nichts, was bleibt.\n\n(3) Lian: Stimmt, das ist ein guter Punkt. Ich muss sagen, ich stimme der Aussage weitgehend zu. Vor meiner Chemieprüfung habe ich drei Wochen lang Formeln auswendig gelernt und eine gute Note bekommen – und einen Monat später wusste ich fast nichts mehr.\n\n(4) Karim: Das kenne ich, aber ich sehe das trotzdem etwas anders. Noten können ja auch ein Anstoß sein. Ohne die Klausur hättest du dich vielleicht gar nicht mit Chemie beschäftigt, oder?\n\n(5) Lian: Meinst du damit, dass der Druck am Anfang sogar nötig ist?\n\n(6) Karim: Genau. Bei mir war es in Statistik so: Ich habe nur wegen der Note angefangen, und irgendwann fand ich das Fach tatsächlich spannend. Problematisch wird es meiner Meinung nach erst, wenn die Note das einzige Ziel bleibt.\n\n(7) Lian: Das überzeugt mich. Um auf dein Beispiel zurückzukommen: Entscheidend ist dann wohl nicht, warum man anfängt, sondern wie man lernt – ob man versteht oder nur auswendig lernt.\n\n(8) Karim: Ja, darauf können wir uns einigen. Halten wir also fest: Die Aussage ist zu radikal formuliert, aber sie warnt zu Recht davor, nur für die Prüfung zu lernen.",
+     "items": [
+      {
+       "question": "Was leistet Beitrag (1)?",
+       "options": [
+        "Lian deutet die Aussage in eigenen Worten und gibt das Wort mit einer Frage weiter.",
+        "Lian sagt, ob sie der Aussage zustimmt.",
+        "Lian fasst das Gespräch zusammen."
+       ],
+       "answer": 0,
+       "explanation": "„Ich verstehe sie so, dass …“ ist eine Deutung; eine Meinung äußert Lian noch nicht. Mit „Verstehst du das auch so?“ bezieht sie Karim ein."
+      },
+      {
+       "question": "Was leistet Beitrag (2)?",
+       "options": [
+        "Karim widerspricht Lians Deutung.",
+        "Karim stimmt der Deutung zu und präzisiert sie an einem einzelnen Wort.",
+        "Karim bringt ein Beispiel aus seinem Studium."
+       ],
+       "answer": 1,
+       "explanation": "„Im Großen und Ganzen ja. Ich würde nur ergänzen …“: Zustimmung mit Ergänzung. Karim klärt, wie das Wort „nichts“ zu verstehen ist."
+      },
+      {
+       "question": "Was leistet Beitrag (4)?",
+       "options": [
+        "Karim fragt nach, weil er etwas nicht verstanden hat.",
+        "Karim stimmt vollständig zu.",
+        "Karim widerspricht höflich und nennt ein Gegenargument."
+       ],
+       "answer": 2,
+       "explanation": "„Das kenne ich, aber ich sehe das trotzdem etwas anders“ ist höflicher Widerspruch; das Gegenargument lautet: Noten können ein Anstoß sein."
+      },
+      {
+       "question": "Was leistet Beitrag (5)?",
+       "options": [
+        "Lian sichert das Verständnis, indem sie Karims Gedanken in eigenen Worten zurückfragt.",
+        "Lian wechselt das Thema.",
+        "Lian widerspricht."
+       ],
+       "answer": 0,
+       "explanation": "„Meinst du damit, dass …?“ prüft, ob sie Karim richtig verstanden hat. Solche Rückfragen zeigen, dass man zuhört."
+      },
+      {
+       "question": "Was leistet Beitrag (7)?",
+       "options": [
+        "Lian bleibt bei ihrer ursprünglichen Meinung und wiederholt sie.",
+        "Lian geht auf Karims Beispiel ein und entwickelt daraus einen neuen Gedanken.",
+        "Lian beendet das Gespräch."
+       ],
+       "answer": 1,
+       "explanation": "„Um auf dein Beispiel zurückzukommen“ nimmt Karims Beitrag ausdrücklich auf; neu ist die Unterscheidung zwischen dem Grund des Lernens und der Art des Lernens."
+      },
+      {
+       "question": "Was leistet Beitrag (8)?",
+       "options": [
+        "Karim bringt ein neues Argument.",
+        "Karim fragt nach.",
+        "Karim fasst zusammen und formuliert ein gemeinsames Ergebnis."
+       ],
+       "answer": 2,
+       "explanation": "„Halten wir also fest“ leitet das Ergebnis ein: Die Aussage ist übertrieben, aber im Kern berechtigt."
+      }
+     ]
+    },
+    {
+     "id": "d1-zuordnen",
+     "type": "zuordnen",
+     "title": "Was tut dieser Satz?",
+     "minutes": 4,
+     "intro": "Ordne jedem Gesprächsschritt den passenden Satz zu. Diese sechs Schritte brauchst du in jeder Diskussion.",
+     "pairs": [
+      [
+       "die Aussage erklären",
+       "„Ich verstehe die Aussage so, dass man aus Niederlagen mehr lernt als aus Erfolgen.“"
+      ],
+      [
+       "zustimmen",
+       "„Das sehe ich genauso wie du.“"
+      ],
+      [
+       "einschränken",
+       "„Grundsätzlich ja, allerdings gilt das nicht für alle Fächer.“"
+      ],
+      [
+       "begründen",
+       "„Das liegt meiner Meinung nach daran, dass man unter Zeitdruck oberflächlicher liest.“"
+      ],
+      [
+       "ein Beispiel geben",
+       "„In meinem ersten Semester ist mir genau das passiert.“"
+      ],
+      [
+       "auf die andere Person eingehen",
+       "„Um auf deinen Punkt mit den Kosten zurückzukommen: …“"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "st2",
+   "title": "Bausteine: Redemittel für die Diskussion",
+   "goal": "Ich kann eine Aussage deuten, zustimmen, einschränken, höflich widersprechen, nachfragen und ein Gespräch zu einem Ergebnis führen.",
+   "help": "viel",
+   "steps": [
+    {
+     "id": "d2-deuten",
+     "type": "redemittel",
+     "title": "Eine Aussage deuten und zustimmen",
+     "minutes": 8,
+     "intro": "Deuten heißt: die Aussage in eigenen Worten erklären, nicht wiederholen. Oft hilft es, ein einzelnes Wort herauszugreifen („Das Wort … verstehe ich hier im Sinne von …“). Lies die Wendungen laut, dann löse die Aufgaben.",
+     "groups": [
+      {
+       "title": "Eine Aussage deuten",
+       "phrases": [
+        "Ich verstehe die Aussage so, dass …",
+        "Meiner Meinung nach will die Aussage zum Ausdruck bringen, dass …",
+        "Mit anderen Worten: …",
+        "Gemeint ist wohl, dass …",
+        "Das Wort … verstehe ich hier im Sinne von …"
+       ]
+      },
+      {
+       "title": "Zustimmen",
+       "phrases": [
+        "Da stimme ich dir völlig zu.",
+        "Das sehe ich genauso.",
+        "Da hast du recht.",
+        "Dem kann ich mich nur anschließen.",
+        "Das ist ein wichtiger Punkt."
+       ]
+      }
+     ],
+     "items": [
+      {
+       "text": "Ich verstehe die Aussage {so}, dass Erfolg ohne Anstrengung wenig wert ist.",
+       "choices": [
+        "so",
+        "das",
+        "wie"
+       ],
+       "explanation": "„Etwas so verstehen, dass …“: „so“ kündigt den dass-Satz an."
+      },
+      {
+       "text": "Meiner Meinung nach will die Aussage zum {Ausdruck} bringen, dass Wissen Verantwortung bedeutet.",
+       "choices": [
+        "Ausdruck",
+        "Eindruck",
+        "Abdruck"
+       ],
+       "explanation": "Feste Wendung: „etwas zum Ausdruck bringen“ = ausdrücken."
+      },
+      {
+       "text": "Da stimme ich {dir} völlig zu.",
+       "choices": [
+        "dir",
+        "dich",
+        "mit dir"
+       ],
+       "explanation": "„Jemandem zustimmen“ steht mit dem Dativ und ohne Präposition."
+      },
+      {
+       "text": "Dem kann ich {mich} nur anschließen.",
+       "choices": [
+        "mich",
+        "mir",
+        "dich"
+       ],
+       "explanation": "„Sich (Akkusativ) einer Sache (Dativ) anschließen“: Ich schließe mich dem an."
+      },
+      {
+       "text": "Da {hast} du recht.",
+       "choices": [
+        "hast",
+        "bist",
+        "machst"
+       ],
+       "explanation": "Im Deutschen „hat“ man recht: Du hast recht."
+      },
+      {
+       "question": "These: „Wer aufhört zu fragen, hört auf zu lernen.“ Welcher Satz ist eine echte Deutung?",
+       "options": [
+        "„Die Aussage sagt, dass man aufhört zu lernen, wenn man aufhört zu fragen.“",
+        "„Ich verstehe die Aussage so, dass Neugier die Voraussetzung für jedes Lernen ist: Wer alles für selbstverständlich hält, entwickelt sich nicht weiter.“",
+        "„Ich finde die Aussage sehr gut.“"
+       ],
+       "answer": 1,
+       "explanation": "Der erste Satz wiederholt die These nur mit denselben Wörtern, der dritte bewertet sie. Der zweite erklärt sie mit eigenen Begriffen („Neugier“, „für selbstverständlich halten“)."
+      }
+     ]
+    },
+    {
+     "id": "d2-widersprechen",
+     "type": "redemittel",
+     "title": "Einschränken und höflich widersprechen",
+     "minutes": 8,
+     "intro": "In einer guten Diskussion sagt man selten nur „ja“ oder „nein“. Am überzeugendsten ist die teilweise Zustimmung: Du erkennst an, was am Argument der anderen Person richtig ist, und zeigst dann seine Grenze. Wenn du widersprichst, dann sachlich: Du widersprichst dem Argument, nicht der Person.",
+     "groups": [
+      {
+       "title": "Teilweise zustimmen und einschränken",
+       "phrases": [
+        "Da stimme ich dir teilweise zu, aber …",
+        "Grundsätzlich hast du recht, allerdings …",
+        "Das mag in vielen Fällen stimmen, aber …",
+        "Einerseits ja, andererseits sollte man bedenken, dass …",
+        "Das gilt meiner Meinung nach nur, wenn …"
+       ]
+      },
+      {
+       "title": "Höflich widersprechen",
+       "phrases": [
+        "Das sehe ich etwas anders.",
+        "Da bin ich anderer Meinung.",
+        "Ich bin mir nicht sicher, ob das wirklich so ist.",
+        "Ich verstehe, was du meinst, aber …",
+        "Dagegen spricht meiner Ansicht nach, dass …"
+       ]
+      }
+     ],
+     "items": [
+      {
+       "text": "Da bin ich {anderer} Meinung.",
+       "choices": [
+        "anderer",
+        "andere",
+        "anderen"
+       ],
+       "explanation": "Feste Wendung mit Genitiv: „anderer Meinung sein“ (wie „guter Laune sein“)."
+      },
+      {
+       "text": "Das {mag} in vielen Fällen stimmen, aber nicht in allen.",
+       "choices": [
+        "mag",
+        "darf",
+        "will"
+       ],
+       "explanation": "„Das mag stimmen, aber …“ räumt etwas ein, bevor der Einwand folgt."
+      },
+      {
+       "text": "Einerseits ja, {andererseits} sollte man bedenken, dass kleine Hochschulen weniger Geld haben.",
+       "choices": [
+        "andererseits",
+        "außerdem",
+        "anderenfalls"
+       ],
+       "explanation": "„Einerseits … andererseits …“ stellt zwei Seiten gegenüber. „Außerdem“ fügt nur hinzu, „anderenfalls“ bedeutet „sonst“."
+      },
+      {
+       "text": "Dagegen {spricht} meiner Ansicht nach, dass viele sich das nicht leisten können.",
+       "choices": [
+        "spricht",
+        "sagt",
+        "steht"
+       ],
+       "explanation": "„Dafür spricht, dass …“ und „Dagegen spricht, dass …“ leiten Argumente ein."
+      },
+      {
+       "text": "Das gilt meiner Meinung nach nur, {wenn} die Gruppe klein ist.",
+       "choices": [
+        "wenn",
+        "ob",
+        "dass"
+       ],
+       "explanation": "Eine Bedingung wird mit „wenn“ eingeleitet: Das gilt nur, wenn …"
+      },
+      {
+       "question": "Dein Partner sagt: „Studiengebühren sind gerecht, weil Akademiker später mehr verdienen.“ Welche Antwort widerspricht höflich und sachlich?",
+       "options": [
+        "„Das ist doch Unsinn!“",
+        "„Ich verstehe, was du meinst, aber ich sehe das etwas anders: Gebühren schrecken gerade diejenigen ab, deren Eltern wenig verdienen.“",
+        "„Ich erlaube mir, Ihrer geschätzten Auffassung in aller Entschiedenheit zu widersprechen.“"
+       ],
+       "answer": 1,
+       "explanation": "Die zweite Antwort erkennt den Gedanken an und nennt dann ein Gegenargument. Die erste greift die Person an und begründet nichts, die dritte klingt in einem Gespräch unter Studierenden steif und fast ironisch."
+      }
+     ]
+    },
+    {
+     "id": "d2-nachfragen",
+     "type": "redemittel",
+     "title": "Nachfragen, das Wort ergreifen, einbeziehen",
+     "minutes": 8,
+     "intro": "Mit diesen Wendungen steuerst du das Gespräch: Du klärst, was die andere Person meint, du kommst zu Wort, wenn sie lange redet, und du holst sie ins Gespräch, wenn sie wenig sagt. Genau das meinen die Prüfenden mit Interaktion.",
+     "groups": [
+      {
+       "title": "Nachfragen und Verständnis sichern",
+       "phrases": [
+        "Wie meinst du das genau?",
+        "Könntest du das an einem Beispiel erläutern?",
+        "Meinst du damit, dass …?",
+        "Wenn ich dich richtig verstehe, geht es dir vor allem um …",
+        "Habe ich das richtig verstanden: …?"
+       ]
+      },
+      {
+       "title": "Das Wort ergreifen und behalten",
+       "phrases": [
+        "Darf ich da kurz einhaken?",
+        "Entschuldige, wenn ich dich unterbreche, aber …",
+        "Dazu würde ich gern etwas sagen.",
+        "Lass mich das bitte kurz zu Ende führen."
+       ]
+      },
+      {
+       "title": "Die andere Person einbeziehen",
+       "phrases": [
+        "Wie siehst du das?",
+        "Was meinst du dazu?",
+        "Hast du ähnliche Erfahrungen gemacht?",
+        "Wie ist das in deinem Heimatland?"
+       ]
+      }
+     ],
+     "items": [
+      {
+       "text": "Wenn ich dich richtig {verstehe}, geht es dir vor allem um die Kosten.",
+       "choices": [
+        "verstehe",
+        "verstanden",
+        "versteht"
+       ],
+       "explanation": "Im wenn-Satz steht das konjugierte Verb am Ende, hier in der ersten Person: ich verstehe."
+      },
+      {
+       "text": "Entschuldige, wenn ich dich {unterbreche}, aber dazu fällt mir ein Beispiel ein.",
+       "choices": [
+        "unterbreche",
+        "abbreche",
+        "zerbreche"
+       ],
+       "explanation": "„Jemanden unterbrechen“ = jemandem ins Wort fallen. „Abbrechen“ heißt beenden, „zerbrechen“ kaputt machen."
+      },
+      {
+       "text": "Lass mich das bitte kurz zu Ende {führen}.",
+       "choices": [
+        "führen",
+        "fahren",
+        "gehen"
+       ],
+       "explanation": "Feste Wendung: „etwas zu Ende führen“ = etwas abschließen."
+      },
+      {
+       "text": "Hast du ähnliche Erfahrungen {gemacht}?",
+       "choices": [
+        "gemacht",
+        "getan",
+        "genommen"
+       ],
+       "explanation": "Erfahrungen „macht“ man (oder „sammelt“ man)."
+      },
+      {
+       "text": "Könntest du das {an} einem Beispiel erläutern?",
+       "choices": [
+        "an",
+        "auf",
+        "zu"
+       ],
+       "explanation": "„Etwas an einem Beispiel erläutern, zeigen, verdeutlichen“."
+      },
+      {
+       "question": "Deine Partnerin spricht seit über einer Minute ohne Pause. Was sagst du?",
+       "options": [
+        "„Stopp, jetzt bin ich dran!“",
+        "„Darf ich da kurz einhaken? Du hast gerade etwas Wichtiges gesagt, dazu würde ich gern etwas ergänzen.“",
+        "Nichts – ich warte, bis sie fertig ist, auch wenn es drei Minuten dauert."
+       ],
+       "answer": 1,
+       "explanation": "Höflich einhaken und an das Gesagte anknüpfen: So kommst du zu Wort, ohne die andere Person zu verletzen. Wer nur wartet, hat am Ende zu wenig gesprochen."
+      }
+     ]
+    },
+    {
+     "id": "d2-eingehen",
+     "type": "redemittel",
+     "title": "Auf Argumente eingehen und zu einem Ergebnis kommen",
+     "minutes": 8,
+     "intro": "Wer ausdrücklich an frühere Beiträge anknüpft („Du hast vorhin gesagt …“), zeigt, dass er zuhört und den Überblick behält. Und wenn ihr in der letzten Minute festhaltet, worin ihr euch einig seid und worin nicht, hat das Gespräch einen runden Schluss.",
+     "groups": [
+      {
+       "title": "Auf ein Argument eingehen",
+       "phrases": [
+        "Um auf deinen Punkt zurückzukommen: …",
+        "Du hast vorhin gesagt, dass … Dazu fällt mir ein, dass …",
+        "Dein Beispiel zeigt meiner Meinung nach, dass …",
+        "Das ist ein gutes Argument, aber es lässt außer Acht, dass …",
+        "Wenn man deinen Gedanken weiterdenkt, …"
+       ]
+      },
+      {
+       "title": "Zusammenfassen und zu einem Ergebnis kommen",
+       "phrases": [
+        "Halten wir also fest: …",
+        "Wir sind uns einig, dass …",
+        "In einem Punkt sind wir unterschiedlicher Meinung: …",
+        "Vielleicht können wir uns darauf einigen, dass …",
+        "Zusammenfassend könnte man sagen, dass …"
+       ]
+      }
+     ],
+     "items": [
+      {
+       "text": "Um auf deinen Punkt {zurückzukommen}: Ich glaube, die Kosten sind nicht das Hauptproblem.",
+       "choices": [
+        "zurückzukommen",
+        "zu zurückkommen",
+        "zurückkommen"
+       ],
+       "explanation": "„Um … zu“ mit trennbarem Verb: „zu“ steht zwischen Vorsilbe und Verb – zurück-zu-kommen."
+      },
+      {
+       "text": "Das ist ein gutes Argument, aber es lässt außer {Acht}, dass nicht alle einen schnellen Internetzugang haben.",
+       "choices": [
+        "Acht",
+        "Sicht",
+        "Blick"
+       ],
+       "explanation": "Feste Wendung: „etwas außer Acht lassen“ = etwas nicht berücksichtigen."
+      },
+      {
+       "text": "Vielleicht können wir {uns} darauf einigen, dass beides wichtig ist.",
+       "choices": [
+        "uns",
+        "wir",
+        "sich"
+       ],
+       "explanation": "„Sich auf etwas einigen“ ist reflexiv: wir einigen uns."
+      },
+      {
+       "text": "Wir sind uns {einig}, dass sich etwas ändern muss.",
+       "choices": [
+        "einig",
+        "einzig",
+        "einigen"
+       ],
+       "explanation": "„Sich einig sein“ = derselben Meinung sein. „Einzig“ bedeutet „nur einer“."
+      },
+      {
+       "text": "In einem Punkt sind wir {unterschiedlicher} Meinung.",
+       "choices": [
+        "unterschiedlicher",
+        "unterschiedliche",
+        "unterschiedlich"
+       ],
+       "explanation": "Wie bei „anderer Meinung sein“ steht der Genitiv: unterschiedlicher Meinung sein."
+      },
+      {
+       "question": "Deine Partnerin sagt: „Online-Kurse sind viel billiger als ein Studium auf dem Campus.“ Welche Antwort geht wirklich auf ihr Argument ein?",
+       "options": [
+        "„Ich finde Online-Kurse langweilig.“",
+        "„Ein anderes Thema ist übrigens die Bibliothek.“",
+        "„Das mit den Kosten stimmt sicher. Dein Argument lässt aber außer Acht, dass viele einen Online-Kurs nie abschließen – und dann war er am Ende teuer.“"
+       ],
+       "answer": 2,
+       "explanation": "Nur die dritte Antwort bleibt beim Argument „Kosten“, erkennt es an und zeigt seine Grenze. Die erste setzt bloß eine Meinung dagegen, die zweite wechselt das Thema."
+      }
+     ]
+    },
+    {
+     "id": "d2-ton",
+     "type": "aufgaben",
+     "title": "Der richtige Ton: höflich, aber nicht steif",
+     "minutes": 5,
+     "lead": "In der Diskussion sprichst du mit einer anderen Kandidatin oder einem anderen Kandidaten – wie in einem Seminargespräch unter Studierenden. Der Ton ist höflich und sachlich, aber nicht so förmlich wie in einem Brief an eine Behörde. Wähle jeweils die Formulierung, die in die Prüfung passt.",
+     "items": [
+      {
+       "question": "Du bist anderer Meinung.",
+       "options": [
+        "„Quatsch, das stimmt doch gar nicht.“",
+        "„Da bin ich nicht ganz deiner Meinung.“",
+        "„Dem muss ich in aller Form widersprechen.“"
+       ],
+       "answer": 1,
+       "explanation": "„Nicht ganz deiner Meinung“ ist klar und trotzdem freundlich. „Quatsch“ ist unhöflich, „in aller Form“ gehört in eine offizielle Erklärung."
+      },
+      {
+       "question": "Du möchtest etwas sagen.",
+       "options": [
+        "„Jetzt lass mich auch mal!“",
+        "„Gestatten Sie mir an dieser Stelle eine Anmerkung.“",
+        "„Dazu würde ich gern etwas sagen.“"
+       ],
+       "answer": 2,
+       "explanation": "Der Konjunktiv („würde ich gern“) macht die Bitte höflich, ohne steif zu wirken."
+      },
+      {
+       "question": "Du hast etwas nicht verstanden.",
+       "options": [
+        "„Hä?“",
+        "„Wie meinst du das genau?“",
+        "„Ich ersuche um eine Präzisierung Ihrer Ausführungen.“"
+       ],
+       "answer": 1,
+       "explanation": "Eine einfache, vollständige Frage genügt. „Hä?“ ist Umgangssprache, „ersuchen“ ist Amtsdeutsch."
+      },
+      {
+       "question": "Du stimmst zu.",
+       "options": [
+        "„Dem kann ich mich nur anschließen.“",
+        "„Jo, passt.“",
+        "„Ihrer Darlegung ist vollumfänglich beizupflichten.“"
+       ],
+       "answer": 0,
+       "explanation": "„Dem kann ich mich nur anschließen“ ist gehobenes, aber natürliches gesprochenes Deutsch – genau das Register, das auf C1 erwartet wird."
+      },
+      {
+       "question": "Ob ihr euch duzt oder siezt, ist nicht entscheidend; wichtig ist, dass ihr bei einer Form bleibt.",
+       "options": [
+        "Richtig",
+        "Falsch"
+       ],
+       "answer": 0,
+       "explanation": "Unter Studierenden ist das Du üblich, das Sie ist aber kein Fehler. Störend wirkt nur der Wechsel mitten im Gespräch. Am einfachsten klärt ihr das vor der Prüfung kurz miteinander."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "st3",
+   "title": "Mit Gerüst: einzelne Gesprächszüge sprechen",
+   "goal": "Ich kann eine These in eigenen Worten deuten und auf eine Äußerung mit Einschränkung, Widerspruch oder Rückfrage reagieren.",
+   "help": "mittel",
+   "steps": [
+    {
+     "id": "d3-deuten",
+     "type": "sprechen",
+     "title": "Eine These deuten",
+     "minutes": 6,
+     "intro": "Ab jetzt sprichst du laut, am besten mit Aufnahme. Du übst einzelne Gesprächszüge, jeweils mit Redemitteln und Stichworten als Gerüst. Höre dir danach das Muster an und vergleiche.",
+     "task": "These: „Wer nie scheitert, hat nie etwas Neues versucht.“\n\nDeute die These in eigenen Worten: Was ist gemeint? Erkläre dabei, wie du das Wort „scheitern“ verstehst, und gib das Wort am Ende mit einer Frage weiter. Sag noch nicht, ob du zustimmst.",
+     "prep": 60,
+     "seconds": 40,
+     "phrases": [
+      "Ich verstehe die Aussage so, dass …",
+      "Das Wort … verstehe ich hier im Sinne von …",
+      "Mit anderen Worten: …",
+      "Verstehst du die Aussage auch so?"
+     ],
+     "outline": [
+      "Kern: Scheitern = normale Folge, wenn man etwas wagt",
+      "„scheitern“: Misserfolge, aus denen man lernt (Prüfung, Experiment)",
+      "Umkehrung: wer nur Sicheres tut → keine Fehler, keine Entwicklung",
+      "Frage an die Partnerin"
+     ],
+     "checklist": [
+      "Ich habe die These erklärt und nicht nur wiederholt.",
+      "Ich habe ein Schlüsselwort der These gedeutet.",
+      "Ich habe meine eigene Meinung noch zurückgehalten.",
+      "Ich habe das Wort mit einer Frage weitergegeben."
+     ],
+     "model": "Ich verstehe die Aussage so, dass Scheitern kein Zeichen von Schwäche ist, sondern eine normale Folge davon, dass man etwas wagt. Das Wort scheitern verstehe ich hier im Sinne von Misserfolgen, aus denen man lernen kann, zum Beispiel eine nicht bestandene Prüfung oder ein Experiment, das nicht funktioniert. Mit anderen Worten: Wer immer nur das tut, was er schon sicher kann, macht zwar keine Fehler, entwickelt sich aber auch nicht weiter. Verstehst du die Aussage auch so?"
+    },
+    {
+     "id": "d3-einschraenken",
+     "type": "sprechen",
+     "title": "Teilweise zustimmen und ein Gegenbeispiel bringen",
+     "minutes": 7,
+     "intro": "Der wichtigste Gesprächszug der Diskussion: anerkennen – einschränken – Beispiel – Frage zurück.",
+     "task": "Deine Partnerin Noor sagt:\n\n„Ich finde, Anwesenheitspflicht in Seminaren ist richtig. Wer nicht kommt, lernt nichts, und die Diskussion lebt davon, dass alle da sind.“\n\nReagiere darauf: Stimme teilweise zu, schränke ein, bring ein Gegenbeispiel und gib das Wort mit einer Frage zurück.",
+     "prep": 45,
+     "seconds": 45,
+     "phrases": [
+      "Da stimme ich dir teilweise zu.",
+      "Grundsätzlich hast du recht, dass …",
+      "Allerdings sollte man bedenken, dass …",
+      "Wie siehst du das?"
+     ],
+     "outline": [
+      "anerkennen: Seminar lebt von Diskussion",
+      "einschränken: Anwesenheit ≠ Lernen",
+      "Gegenbeispiel: im Raum sitzen und aufs Handy schauen; Freundin fehlt wegen Arbeit, schreibt beste Hausarbeit",
+      "Frage: lieber Mitarbeit bewerten?"
+     ],
+     "checklist": [
+      "Ich habe zuerst gesagt, was an Noors Argument richtig ist.",
+      "Meine Einschränkung war deutlich („allerdings“, „aber“).",
+      "Ich habe ein konkretes Gegenbeispiel genannt.",
+      "Ich habe am Ende eine Frage gestellt."
+     ],
+     "model": "Da stimme ich dir teilweise zu. Grundsätzlich hast du recht, dass ein Seminar von der Diskussion lebt, und die funktioniert natürlich nur, wenn genug Leute da sind. Allerdings sollte man bedenken, dass Anwesenheit allein noch nichts über das Lernen sagt. In einem meiner Seminare saßen manche jede Woche im Raum und haben die ganze Zeit auf ihr Handy geschaut. Eine Freundin von mir musste dagegen arbeiten, hat oft gefehlt und trotzdem die beste Hausarbeit geschrieben. Wie siehst du das: Sollte man nicht eher die Mitarbeit bewerten als die bloße Anwesenheit?"
+    },
+    {
+     "id": "d3-widersprechen",
+     "type": "sprechen",
+     "title": "Höflich widersprechen – zwei Äußerungen",
+     "minutes": 8,
+     "task": "Reagiere nacheinander auf zwei Äußerungen, jeweils etwa 40 Sekunden lang. Widersprich höflich, nenne ein Argument und ein Beispiel und stelle am Ende eine Frage.\n\nJonas sagt: „Gruppenarbeit ist an der Uni reine Zeitverschwendung. Am Ende macht sowieso eine Person die ganze Arbeit.“\n\nDilara sagt: „Wer länger als die Regelstudienzeit braucht, ist einfach schlecht organisiert.“",
+     "prep": 90,
+     "seconds": 90,
+     "phrases": [
+      "Ich verstehe, was du meinst, aber das sehe ich etwas anders.",
+      "Dagegen spricht meiner Ansicht nach, dass …",
+      "Da bin ich anderer Meinung.",
+      "Ich bin mir nicht sicher, ob …",
+      "Meinst du nicht, dass …?"
+     ],
+     "outline": [
+      "Jonas: kommt vor, aber: Aufgaben verteilen, mit Kritik umgehen lernt man nur in der Gruppe; Beispiel: Projekt mit klarem Plan",
+      "Dilara: nicht nur Organisation: Nebenjob, Auslandssemester, Praktikum; Beispiel: Kommilitone pflegt kranke Mutter"
+     ],
+     "checklist": [
+      "Ich habe beide Male mit einer höflichen Wendung begonnen.",
+      "Ich habe dem Argument widersprochen, nicht der Person.",
+      "Ich habe jeweils ein Beispiel genannt.",
+      "Ich habe jeweils mit einer Frage geendet."
+     ],
+     "model": "Ich verstehe, was du meinst, Jonas, aber das sehe ich etwas anders. Dass manchmal eine Person mehr arbeitet als die anderen, kommt sicher vor. Dagegen spricht meiner Ansicht nach aber, dass man in einer Gruppe Dinge lernt, die man allein nicht lernt, zum Beispiel Aufgaben zu verteilen und mit Kritik umzugehen. In meinem letzten Projekt haben wir am Anfang genau festgelegt, wer was bis wann erledigt, und das hat gut funktioniert. Hast du es schon einmal mit so einer klaren Aufteilung versucht?\n\nDa bin ich anderer Meinung, Dilara. Ich bin mir nicht sicher, ob das wirklich nur eine Frage der Organisation ist. Viele Studierende müssen nebenbei arbeiten, um ihre Miete zu bezahlen, und andere machen ein Auslandssemester oder ein Praktikum. Ein Kommilitone von mir hat zwei Semester länger gebraucht, weil er seine kranke Mutter gepflegt hat. Schlecht organisiert war er ganz sicher nicht. Meinst du nicht, dass man da stärker unterscheiden müsste?"
+    },
+    {
+     "id": "d3-nachfragen",
+     "type": "sprechen",
+     "title": "Nachfragen und einbeziehen",
+     "minutes": 6,
+     "intro": "Nicht jede Partnerin und nicht jeder Partner diskutiert gern. Wenn eine Äußerung unklar ist oder kaum etwas kommt, liegt es an dir, das Gespräch in Gang zu halten.",
+     "task": "Reagiere nacheinander auf zwei Äußerungen, jeweils etwa 20 bis 30 Sekunden lang.\n\nMateo sagt: „Na ja, künstliche Intelligenz im Studium … das ist halt irgendwie schwierig, finde ich.“ – Seine Äußerung ist unklar. Frag nach, biete zwei mögliche Deutungen an und bitte um ein Beispiel.\n\nHanna antwortet auf dein letztes Argument nur: „Hm. Ja, kann sein.“ – Beziehe sie ein: Frag nach ihren Erfahrungen und nach der Situation an ihrer Hochschule.",
+     "prep": 45,
+     "seconds": 60,
+     "phrases": [
+      "Wie meinst du das genau?",
+      "Meinst du damit, dass …?",
+      "Oder geht es dir eher darum, dass …?",
+      "Könntest du das an einem Beispiel erläutern?",
+      "Mich würde interessieren, wie du das selbst erlebt hast.",
+      "Hast du ähnliche Erfahrungen gemacht?"
+     ],
+     "checklist": [
+      "Ich habe bei Mateo nachgefragt, statt einfach selbst weiterzureden.",
+      "Ich habe ihm mindestens eine mögliche Deutung angeboten.",
+      "Ich habe Hanna offene Fragen gestellt, auf die man nicht nur mit „ja“ antworten kann.",
+      "Meine Fragen klingen freundlich und interessiert."
+     ],
+     "model": "Wie meinst du das genau, Mateo? Meinst du damit, dass es schwierig ist zu erkennen, wer eine Hausarbeit wirklich selbst geschrieben hat? Oder geht es dir eher darum, dass man weniger lernt, wenn ein Programm die Arbeit übernimmt? Könntest du das vielleicht an einem Beispiel erläutern?\n\nMich würde interessieren, wie du das selbst erlebt hast, Hanna. Hast du in deinem Studium ähnliche Erfahrungen gemacht? Oder ist das an deiner Hochschule ganz anders geregelt? Was würdest du an der jetzigen Regelung ändern?"
+    },
+    {
+     "id": "d3-fehler",
+     "type": "aufgaben",
+     "title": "Die häufigsten Fehler in der Diskussion",
+     "minutes": 6,
+     "lead": "Gerade bei den kurzen Wendungen für Zustimmung und Widerspruch schleichen sich Fehler ein, die jeder sofort hört. Und viele Beiträge enden so, dass das Gespräch stehen bleibt. Wähle die richtige Form oder die bessere Fortsetzung.",
+     "items": [
+      {
+       "text": "Ich {stimme dir zu}.",
+       "choices": [
+        "stimme dir zu",
+        "stimme mit dir",
+        "bin dir zustimmen"
+       ],
+       "explanation": "„Zustimmen“ ist trennbar und steht mit dem Dativ: Ich stimme dir zu. Möglich ist auch: „Ich bin deiner Meinung.“"
+      },
+      {
+       "text": "Ich bin {damit} einverstanden, dass wir zuerst die Aussage klären.",
+       "choices": [
+        "damit",
+        "dafür",
+        "darüber"
+       ],
+       "explanation": "„Mit etwas einverstanden sein“ → „damit einverstanden, dass …“. Mit „einverstanden sein“ stimmt man einem Vorschlag zu; bei Meinungen sagt man eher „Ich stimme dir zu“."
+      },
+      {
+       "text": "Meiner Meinung nach {ist das} zu kurz gedacht.",
+       "choices": [
+        "ist das",
+        "das ist"
+       ],
+       "explanation": "„Meiner Meinung nach“ besetzt die erste Stelle, das Verb folgt an zweiter Stelle. Anders bei „Ich finde, das ist …“: Dort beginnt nach dem Komma ein neuer Hauptsatz."
+      },
+      {
+       "text": "Ich bin mir nicht sicher, ob {das wirklich so ist}.",
+       "choices": [
+        "das wirklich so ist",
+        "ist das wirklich so"
+       ],
+       "explanation": "Der ob-Satz ist ein Nebensatz: Das Verb steht am Ende."
+      },
+      {
+       "text": "Ich sehe das {anders} als du.",
+       "choices": [
+        "anders",
+        "andere",
+        "anderes"
+       ],
+       "explanation": "„Etwas anders sehen“: „anders“ ist hier ein Adverb und wird nicht dekliniert."
+      },
+      {
+       "question": "Welches Ende eines Beitrags hält das Gespräch in Gang?",
+       "options": [
+        "„… Das ist meine Meinung.“",
+        "„… Siehst du das auch so, oder hast du andere Erfahrungen gemacht?“",
+        "„… Mehr habe ich dazu nicht zu sagen.“"
+       ],
+       "answer": 1,
+       "explanation": "Eine Frage gibt das Wort zurück und zeigt Interesse an der anderen Person. Die beiden anderen Sätze schließen das Gespräch ab – danach entsteht eine Pause."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "st4",
+   "title": "Fast allein: simulierte Diskussionen",
+   "goal": "Ich kann in einer Diskussion auf mehrere Beiträge nacheinander reagieren, auch wenn die andere Person sehr viel oder sehr wenig sagt, und das Gespräch abschließen.",
+   "help": "wenig",
+   "steps": [
+    {
+     "id": "d4-simulation-1",
+     "type": "sprechen",
+     "title": "Simulierte Diskussion: Forschung und Verständlichkeit",
+     "minutes": 15,
+     "intro": "Deine Partnerin Sofia äußert sich viermal. Lies jeweils nur eine Äußerung – am besten deckst du die folgenden ab – und antworte sofort laut, etwa 40 bis 60 Sekunden lang. Dann liest du die nächste. Du hast drei Minuten, um dir vorher Stichworte zur These zu machen. Nimm dich auf.",
+     "task": "These: „Forschung, die niemand außerhalb der Universität versteht, ist ihr Geld nicht wert.“\n\nSofia (1): „Fangen wir an? Ich verstehe die Aussage so, dass Wissenschaft sich verständlich ausdrücken muss, weil sie ja von der Allgemeinheit bezahlt wird. Wie verstehst du sie?“\n\nSofia (2): „Ich stimme der Aussage eigentlich zu. Wenn ich Steuern zahle, möchte ich auch verstehen, wofür das Geld ausgegeben wird. Viele Fachartikel sind doch absichtlich kompliziert geschrieben.“\n\nSofia (3): „Aber nimm die Medizin: Wenn Forscherinnen und Forscher verständlicher erklärt hätten, wie Impfstoffe wirken, gäbe es heute viel weniger Misstrauen. Zeigt das nicht, dass Verständlichkeit entscheidend ist?“\n\nSofia (4): „Hm, das ist ein Punkt. Wir haben nicht mehr viel Zeit. Wie könnten wir unser Gespräch zusammenfassen?“",
+     "tip": "Jede Antwort hat drei Teile: aufnehmen, was Sofia gesagt hat – etwas Eigenes hinzufügen – das Wort zurückgeben.",
+     "prep": 180,
+     "seconds": 240,
+     "checklist": [
+      "Ich habe die These zuerst in eigenen Worten gedeutet.",
+      "Ich habe in jeder Antwort ausdrücklich an Sofias Äußerung angeknüpft.",
+      "Ich habe meine Position mit mindestens einem Beispiel begründet.",
+      "Ich habe mindestens einmal eingeschränkt oder höflich widersprochen.",
+      "Ich habe am Ende festgehalten, worin wir uns einig sind und worin nicht."
+     ],
+     "model": "Erste Antwort. Ich verstehe die Aussage ähnlich wie du, würde aber noch einen Schritt weitergehen. Meiner Meinung nach will die Aussage zum Ausdruck bringen, dass der Wert von Forschung davon abhängt, ob Laien sie verstehen. Das Wort verstehen ist hier allerdings nicht eindeutig: Gemeint sein kann der Fachartikel selbst oder nur das Ergebnis in einfachen Worten. Wie siehst du das?\n\nZweite Antwort. Da stimme ich dir teilweise zu. Grundsätzlich hast du recht, dass die Öffentlichkeit erfahren sollte, wofür ihr Geld verwendet wird. Allerdings sollte man bedenken, dass Fachsprache nicht aus Bosheit kompliziert ist, sondern weil sie genau sein muss. Ein Artikel über Quantenphysik lässt sich nicht so schreiben, dass ihn jeder versteht, und trotzdem beruht jedes Handy auf dieser Forschung. Meinst du wirklich, dass solche Forschung ihr Geld nicht wert ist?\n\nDritte Antwort. Das ist ein gutes Argument, und dein Beispiel zeigt meiner Meinung nach, wie wichtig gute Erklärungen sind. Es lässt aber außer Acht, dass Forschen und Erklären zwei verschiedene Aufgaben sind. Die Impfstoffe waren ja wirksam, auch wenn viele die Fachartikel nicht verstanden haben. Was gefehlt hat, war die Vermittlung. Deshalb würde ich sagen: Nicht jede Forscherin muss verständlich schreiben, aber die Wissenschaft insgesamt braucht Menschen, die übersetzen.\n\nVierte Antwort. Gern. Halten wir also fest: Wir sind uns einig, dass die Wissenschaft ihre Ergebnisse der Öffentlichkeit erklären muss, weil sie von ihr bezahlt wird. In einem Punkt sind wir unterschiedlicher Meinung: Du findest, dass schon die Forschung selbst verständlich sein muss, während ich meine, dass es genügt, wenn die Ergebnisse gut vermittelt werden. Vielleicht können wir uns darauf einigen, dass die Aussage zu streng formuliert ist, aber auf ein echtes Problem hinweist."
+    },
+    {
+     "id": "d4-simulation-2",
+     "type": "sprechen",
+     "title": "Simulierte Diskussion mit einem schwierigen Partner",
+     "minutes": 15,
+     "intro": "Dein Partner Viktor studiert Maschinenbau. Zuerst redet er ohne Pause, später sagt er fast nichts mehr. Beides kommt in der Prüfung vor. Lies wieder jeweils nur eine Äußerung und antworte sofort laut, etwa 40 bis 60 Sekunden lang.",
+     "task": "These: „Ein Studium soll Menschen bilden, nicht für einen Beruf ausbilden.“\n\nViktor (1): „Also, ich fange einfach mal an. Die Aussage bedeutet, dass die Universität kein Ausbildungsbetrieb ist. Man soll dort denken lernen, nicht einen Beruf. Das finde ich völlig richtig, und zwar aus drei Gründen. Erstens …“ – Viktor redet seit einer Minute, und du bist noch nicht zu Wort gekommen.\n\nViktor (2): „Aber die Berufe ändern sich doch ständig! Was man heute für einen Beruf lernt, ist in zehn Jahren veraltet. Denken zu können veraltet nie.“\n\nViktor (3): „Hm. Ja, vielleicht.“\n\nViktor (4): „In meinem Heimatland ist das Studium sehr praktisch. Das hat irgendwie Vor- und Nachteile.“ – Es bleibt noch eine halbe Minute.",
+     "tip": "Viel redender Partner: höflich einhaken. Schweigsamer Partner: offene Fragen stellen. Unklare Äußerung: nachfragen. Am Ende: Ergebnis festhalten.",
+     "prep": 180,
+     "seconds": 240,
+     "checklist": [
+      "Ich habe Viktor höflich unterbrochen und meine eigene Deutung genannt.",
+      "Ich habe auf sein zweites Argument mit einer Einschränkung und einem Gegenbeispiel reagiert.",
+      "Ich habe ihn mit offenen Fragen wieder ins Gespräch geholt.",
+      "Ich habe bei seiner unklaren Äußerung nachgefragt.",
+      "Ich habe das Gespräch mit einem Ergebnis abgeschlossen."
+     ],
+     "model": "Erste Antwort. Entschuldige, wenn ich dich unterbreche, aber darf ich da kurz einhaken? Bevor wir zu den Gründen kommen, würde ich gern etwas zur Deutung sagen. Ich verstehe die Aussage ähnlich wie du: Ein Studium soll in erster Linie das selbstständige Denken fördern. Das Wort bilden verstehe ich hier im Sinne von Persönlichkeit und Urteilskraft. Ich bin mir allerdings nicht sicher, ob Bildung und Ausbildung wirklich ein Gegensatz sind.\n\nZweite Antwort. Da stimme ich dir teilweise zu. Das mag für viele Berufe stimmen, aber nicht für alle. Eine Ärztin oder ein Bauingenieur braucht ganz konkretes Wissen, und ich möchte nicht über eine Brücke fahren, deren Planer nur denken gelernt hat. Außerdem studieren viele Menschen, weil sie später von ihrem Beruf leben wollen. Das gilt besonders für diejenigen, deren Eltern sie nicht unterstützen können.\n\nDritte Antwort. Mich würde interessieren, wie du das selbst erlebt hast. Du studierst ja Maschinenbau. Hast du das Gefühl, dass du dort eher ausgebildet oder eher gebildet wirst? Und wie ist das eigentlich in deinem Heimatland?\n\nVierte Antwort. Wie meinst du das genau? Meinst du damit, dass man schneller eine Stelle findet, aber weniger Zeit für eigene Interessen hat? Wenn ich dich richtig verstehe, geht es uns beiden eigentlich um das richtige Verhältnis. Vielleicht können wir uns darauf einigen, dass ein gutes Studium beides leistet: Es bereitet auf einen Beruf vor und lehrt gleichzeitig, über diesen Beruf hinauszudenken."
+    },
+    {
+     "id": "d4-abschluss",
+     "type": "sprechen",
+     "title": "Ein Gespräch abschließen",
+     "minutes": 6,
+     "task": "These: „Wer im Ausland studiert, lernt vor allem sich selbst kennen.“\n\nDu hast mit deiner Partnerin Elif fünf Minuten darüber diskutiert. Der Stand: Ihr findet beide, dass man im Ausland selbstständiger wird, weil man vieles zum ersten Mal allein regeln muss. Elif meint aber, das Fachliche könne man überall lernen. Du findest, dass man auch fachlich profitiert, weil man andere Methoden kennenlernt.\n\nSchließe das Gespräch ab: Fasse zusammen, worin ihr euch einig seid und worin nicht, schlage ein gemeinsames Ergebnis vor und frage Elif, ob sie einverstanden ist.",
+     "tip": "Der Abschluss bringt kein neues Argument. Er ordnet nur, was gesagt wurde: einig – nicht einig – gemeinsames Ergebnis.",
+     "prep": 45,
+     "seconds": 45,
+     "checklist": [
+      "Ich habe die Gemeinsamkeit genannt.",
+      "Ich habe den Unterschied fair dargestellt, also auch Elifs Sicht.",
+      "Ich habe ein gemeinsames Ergebnis vorgeschlagen.",
+      "Ich habe kein neues Argument begonnen."
+     ],
+     "model": "Wir haben nicht mehr viel Zeit, deshalb versuche ich einmal zusammenzufassen. Wir sind uns einig, dass man im Ausland selbstständiger wird, weil man vieles zum ersten Mal allein regeln muss. In einem Punkt sind wir unterschiedlicher Meinung: Du meinst, das Fachliche könne man überall lernen, während ich finde, dass man auch fachlich profitiert, weil man andere Methoden kennenlernt. Vielleicht können wir uns darauf einigen, dass die Aussage stimmt, aber nur die halbe Wahrheit beschreibt. Siehst du das auch so?"
+    }
+   ]
+  },
+  {
+   "id": "st5",
+   "title": "Wie in der Prüfung",
+   "goal": "Ich kann sechs Minuten lang über eine Aussage diskutieren: sie deuten, Stellung nehmen, begründen und auf die andere Person eingehen.",
+   "help": "keine",
+   "steps": [
+    {
+     "id": "d5-pruefung",
+     "type": "sprechen",
+     "title": "Prüfungssimulation Teil 2: Diskussion",
+     "minutes": 20,
+     "intro": "Jetzt gilt alles wie in der Prüfung: eine Aussage, vier Leitpunkte, sechs Minuten, keine Redemittelliste. Für die Vorbereitung hast du acht Minuten – das ist der Anteil der 20 Minuten, der nach der Planung der Präsentation übrig bleibt. Am besten übst du mit einer Partnerin oder einem Partner. Wenn du allein bist, nimm beide Rollen auf: Sprich als Person A, wechsle den Platz und antworte als Person B mit der Gegenposition. Das klingt ungewohnt, zwingt dich aber, auf Argumente wirklich einzugehen.",
+     "task": "Mündlicher Ausdruck, Teil 2: Diskussion\n\nDiskutieren Sie mit Ihrer Partnerin oder Ihrem Partner über die folgende Aussage:\n\n„Technik löst keine Probleme – sie tauscht nur alte Probleme gegen neue.“\n\nErklären Sie, wie Sie die Aussage verstehen.\n\nSagen Sie, ob Sie der Aussage zustimmen oder nicht.\n\nBegründen Sie Ihre Meinung mit Argumenten und Beispielen.\n\nGehen Sie auf die Argumente Ihrer Partnerin oder Ihres Partners ein.",
+     "prep": 480,
+     "seconds": 360,
+     "checklist": [
+      "Aufgabengerechtheit: Wir haben die Aussage zuerst gedeutet und erst dann bewertet.",
+      "Aufgabengerechtheit: Ich habe meine Meinung mit Argumenten und mindestens zwei Beispielen begründet.",
+      "Aufgabengerechtheit: Ich bin auf die Argumente der anderen Person eingegangen, habe nachgefragt und das Wort zurückgegeben; niemand hat länger als eine Minute am Stück gesprochen.",
+      "Flüssigkeit: Das Gespräch lief ohne lange Pausen; ich konnte spontan reagieren.",
+      "Repertoire: Ich habe verschiedene Wendungen für Zustimmung, Einschränkung und Widerspruch benutzt.",
+      "Grammatische Richtigkeit: In Nebensätzen stand das Verb am Ende; die festen Wendungen waren korrekt.",
+      "Aussprache und Intonation: In der Aufnahme verstehe ich alles; Fragen klingen wie Fragen."
+     ],
+     "model": "Zur Deutung. Ich verstehe die Aussage so, dass technische Lösungen immer Nebenwirkungen haben. Mit anderen Worten: Jede Erfindung beseitigt ein Problem und schafft gleichzeitig ein neues, an das vorher niemand gedacht hat. Das Wort tauschen ist dabei entscheidend, denn es behauptet, dass wir am Ende nichts gewinnen. Verstehst du das auch so?\n\nZur eigenen Meinung. Ich stimme der Aussage nur teilweise zu. Grundsätzlich ist es richtig, dass neue Technik neue Schwierigkeiten mit sich bringt. Das Auto hat uns beweglich gemacht und gleichzeitig Staus, Lärm und Abgase gebracht. Allerdings halte ich es für übertrieben, von einem bloßen Tausch zu sprechen. Die neuen Probleme sind oft kleiner als die alten. Seit es Kühlschränke gibt, verderben viel weniger Lebensmittel, und dafür nehmen wir den Stromverbrauch in Kauf.\n\nZum Argument der anderen Person. Du hast vorhin gesagt, dass das Handy uns Zeit sparen sollte und uns stattdessen Zeit raubt. Das ist ein gutes Beispiel, aber es lässt meiner Meinung nach außer Acht, dass hier nicht die Technik das Problem ist, sondern unser Umgang damit. Wenn man deinen Gedanken weiterdenkt, müsste man eher sagen: Technik löst Probleme, aber sie verlangt von uns, neue Regeln zu lernen. Wie siehst du das?\n\nZum Schluss. Halten wir also fest: Wir sind uns einig, dass keine technische Lösung ohne Folgen bleibt. In einem Punkt sind wir unterschiedlicher Meinung, nämlich in der Frage, ob die neuen Probleme genauso schwer wiegen wie die alten. Vielleicht können wir uns darauf einigen, dass die Aussage als Warnung berechtigt ist, als Bilanz aber zu pessimistisch."
+    },
+    {
+     "id": "d5-gegenposition",
+     "type": "sprechen",
+     "title": "Zweiter Durchgang: die Gegenposition vertreten",
+     "minutes": 15,
+     "intro": "In der Prüfung weißt du nicht, welche Meinung die andere Person vertritt. Wenn sie deiner Meinung ist, wird das Gespräch schnell langweilig – dann musst du selbst Einwände einbringen. Übe das: Vertritt in diesem Durchgang bewusst die Position, die du eigentlich nicht teilst. Bedingungen wie zuvor: acht Minuten Vorbereitung, sechs Minuten Gespräch, mit Partnerin oder Partner oder mit beiden Rollen in der Aufnahme.",
+     "task": "Mündlicher Ausdruck, Teil 2: Diskussion\n\nDiskutieren Sie mit Ihrer Partnerin oder Ihrem Partner über die folgende Aussage:\n\n„Wer viel weiß, zweifelt mehr: Wissen macht nicht sicherer, sondern unsicherer.“\n\nErklären Sie, wie Sie die Aussage verstehen.\n\nSagen Sie, ob Sie der Aussage zustimmen oder nicht.\n\nBegründen Sie Ihre Meinung mit Argumenten und Beispielen.\n\nGehen Sie auf die Argumente Ihrer Partnerin oder Ihres Partners ein.",
+     "prep": 480,
+     "seconds": 360,
+     "checklist": [
+      "Aufgabengerechtheit: Ich habe die Aussage gedeutet, Stellung genommen, begründet und bin auf die andere Position eingegangen.",
+      "Aufgabengerechtheit: Ich habe die Gegenposition mit Argumenten und Beispielen vertreten, ohne unhöflich zu werden.",
+      "Flüssigkeit: Ich konnte auch auf unerwartete Argumente ohne lange Pause reagieren.",
+      "Repertoire: Ich habe andere Wendungen benutzt als im ersten Durchgang.",
+      "Grammatische Richtigkeit: Die Wendungen für Zustimmung und Widerspruch waren korrekt.",
+      "Aussprache und Intonation: Ich spreche auch im Widerspruch ruhig und deutlich."
+     ],
+     "model": "Zur Deutung. Meiner Meinung nach will die Aussage zum Ausdruck bringen, dass Wissen nicht zu festen Antworten führt, sondern zu neuen Fragen. Gemeint ist wohl: Je mehr man über ein Thema weiß, desto deutlicher sieht man, wie viel noch ungeklärt ist. Wie verstehst du das?\n\nZur eigenen Meinung. Das sehe ich etwas anders als die Aussage. Ich verstehe den Gedanken, aber dagegen spricht meiner Ansicht nach, dass Wissen im Alltag sehr wohl Sicherheit gibt. Eine erfahrene Ärztin zweifelt vielleicht an einer Theorie, aber sie weiß genau, was sie bei einem Notfall tun muss. Unsicher ist doch eher derjenige, der wenig weiß und es nicht merkt.\n\nZum Argument der anderen Person. Du hast gesagt, dass du seit deinem Studium bei vielen Themen vorsichtiger urteilst. Das ist ein wichtiger Punkt. Ich bin mir aber nicht sicher, ob das wirklich Unsicherheit ist. Wenn man deinen Gedanken weiterdenkt, könnte man auch sagen: Du bist nicht unsicherer geworden, sondern genauer. Meinst du nicht, dass das ein Unterschied ist?\n\nZum Schluss. Zusammenfassend könnte man sagen, dass Wissen zwei Wirkungen hat. Wir sind uns einig, dass es bescheidener macht, weil man die Grenzen des eigenen Wissens erkennt. Vielleicht können wir uns darauf einigen, dass genau dieser Zweifel eine Form von Sicherheit ist, nämlich die Sicherheit, sich nicht so leicht täuschen zu lassen."
+    },
+    {
+     "id": "d5-abschluss",
+     "type": "info",
+     "title": "Auswerten und weiterüben",
+     "minutes": 8,
+     "text": "Höre dir die Aufnahme deiner Diskussion an und zähle zuerst nur: Wie oft hast du gesprochen, und wie lang war dein längster Beitrag? Sechs bis zehn Beiträge von jeweils 20 bis 40 Sekunden sind ein gutes Zeichen. Ein einzelner Beitrag von mehr als einer Minute ist ein Monolog.\n\nBeim zweiten Hören gehst du die vier Leitpunkte durch: Wurde die Aussage gedeutet? Hast du Stellung genommen? Gab es Begründungen und Beispiele? Und vor allem: An wie vielen Stellen hast du ausdrücklich an das angeknüpft, was die andere Person gesagt hat? Markiere diese Stellen. Sind es weniger als drei, dann ist das dein nächstes Übungsziel.\n\nAllein üben: Nimm beide Rollen auf, wie in der Simulation. Oder nimm zu einer These nur die Beiträge der Gegenseite auf, lass zwischen den Beiträgen jeweils 40 Sekunden Pause und antworte beim Abspielen spontan in die Pausen hinein. Thesen findest du überall: Nimm eine Überschrift aus der Zeitung und spitze sie zu.\n\nÜben zu zweit: Stellt eine Uhr auf sechs Minuten. Danach sagt jede Person der anderen, an welcher Stelle sie sich besonders gut verstanden gefühlt hat – und an welcher sie gern etwas gesagt hätte, aber nicht zu Wort gekommen ist. Wechselt beim nächsten Mal die Positionen.\n\nWenn du auch das Training „Mündlich 1“ abgeschlossen hast, spiele die ganze mündliche Prüfung am Stück durch: 20 Minuten Vorbereitung für Präsentation und Diskussion, dann etwa 16 Minuten Prüfung. Das Material dazu findest du in den Modelltests auf der Seite „Prüfung“: Jeder Test enthält zwei Präsentationsthemen und eine These mit Argumenten für beide Seiten.",
+     "rules": [
+      {
+       "rule": "Du hast die Deutung übersprungen?",
+       "example": "Wiederhole in der Stufe „Mit Gerüst“ den Schritt „Eine These deuten“ mit drei neuen Thesen."
+      },
+      {
+       "rule": "Deine Beiträge waren Monologe?",
+       "example": "Beende ab jetzt jeden Beitrag mit einer Frage: „Wie siehst du das?“ – „Hast du ähnliche Erfahrungen gemacht?“"
+      },
+      {
+       "rule": "Dir fehlten die Wendungen für Einschränkung und Widerspruch?",
+       "example": "Wiederhole die Stufe „Bausteine“ und lerne je zwei Wendungen auswendig, zum Beispiel „Grundsätzlich hast du recht, allerdings …“ und „Das sehe ich etwas anders.“"
+      },
+      {
+       "rule": "Dir sind keine Beispiele eingefallen?",
+       "example": "Notiere in der Vorbereitung zu jeder Seite ein Beispiel aus drei Bereichen: eigenes Studium, Heimatland, eine Person, die du kennst."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

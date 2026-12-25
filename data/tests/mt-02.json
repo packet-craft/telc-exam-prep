@@ -1,0 +1,958 @@
+{
+ "id": "mt-02",
+ "title": "Modelltest 2",
+ "description": "Von Gemeinschaftsgärten über Wege ins Ausland und Mehrsprachigkeit bis zu Mensaessen, Online-Lehre und dem Fahrrad in der Stadt.",
+ "color": "mint",
+ "difficulty": "pruefung",
+ "lv1": {
+  "title": "Beete zwischen Beton",
+  "text": "Auf dem Dach eines ehemaligen Parkhauses wachsen Tomaten, Bohnen und Kapuzinerkresse. Noch vor zehn Jahren standen hier Autos, heute treffen sich an jedem Samstag rund vierzig Menschen aus der Nachbarschaft zum Gießen, Jäten und Ernten. {1} In fast jeder größeren Stadt entstehen Gemeinschaftsgärten auf Brachflächen, auf Dächern und in Hinterhöfen.\n\nNeu ist die Idee allerdings nicht. Schon im 19. Jahrhundert legten Arbeiterfamilien am Stadtrand kleine Parzellen an, um sich mit Kartoffeln und Gemüse zu versorgen. {2} Wer heute in der Stadt gärtnert, tut dies nur selten aus Not. Im Vordergrund stehen vielmehr der Wunsch nach Gemeinschaft, die Freude an der Arbeit mit den Händen und das Bedürfnis zu wissen, woher das eigene Essen kommt.\n\nDass sich eine Stadt auf diese Weise selbst ernähren könnte, glaubt in der Forschung kaum jemand. Die Agrarwissenschaftlerin Miriam Tolksdorf hat berechnet, dass selbst bei Nutzung aller geeigneten Dächer und Brachen nur ein kleiner Teil des Gemüsebedarfs einer Großstadt gedeckt würde. {3} Pflanzen kühlen ihre Umgebung, weil sie Wasser verdunsten, und begrünte Flächen nehmen bei starkem Regen Wasser auf, das sonst die Kanalisation überlasten würde. In dicht bebauten Vierteln, die sich im Sommer besonders stark aufheizen, zählt deshalb jeder Quadratmeter Grün.\n\nHinzu kommt eine Wirkung, die in der Stadtplanung lange unterschätzt wurde. In Gemeinschaftsgärten begegnen sich Menschen, die sonst kaum miteinander ins Gespräch kämen: Studierende, Rentnerinnen, Familien mit kleinen Kindern, gerade erst Zugezogene. {4} Eine Befragung in zwölf Gärten ergab, dass mehr als zwei Drittel der Beteiligten dort neue Bekanntschaften im eigenen Viertel geschlossen hatten.\n\nOhne Konflikte geht es freilich nicht. Die meisten Gärten liegen auf Grundstücken, die den Initiativen nur vorübergehend überlassen wurden. {5} Manche Gruppen pflanzen deshalb von vornherein in Kisten und Säcke, um im Ernstfall mit dem ganzen Garten umziehen zu können. Auch die Qualität des Bodens bereitet Sorgen, denn auf ehemaligen Gewerbeflächen ist die Erde nicht selten mit Schwermetallen belastet. {6} Wo das zu teuer ist, wird ausschließlich in Hochbeeten mit zugekaufter Erde gepflanzt.\n\nEinige Städte haben inzwischen reagiert. Sie weisen Flächen dauerhaft als Gartenland aus, stellen Wasseranschlüsse bereit und beraten Initiativen bei der Gründung. Ob aus der Bewegung mehr wird als eine Mode, hängt nach Ansicht vieler Beobachter davon ab, ob solche Zusagen auch dann noch gelten, wenn der Platz in den Städten knapper wird. Auf dem Dach des alten Parkhauses jedenfalls wird schon die nächste Saison geplant.",
+  "options": [
+   "Dass dabei tatsächlich dauerhafte Kontakte entstehen, lässt sich inzwischen auch mit Zahlen belegen.",
+   "Aus diesem Grund verzichten inzwischen fast alle Gruppen ganz auf den Anbau von Gemüse.",
+   "Solche Orte sind längst keine Ausnahme mehr, sondern Teil einer Bewegung, die als Urban Gardening bekannt geworden ist.",
+   "Fachleute raten daher, vor der ersten Aussaat Proben in einem Labor untersuchen zu lassen.",
+   "Von diesen Vorläufern unterscheiden sich die heutigen Gärten jedoch vor allem durch die Beweggründe der Beteiligten.",
+   "Sie empfiehlt den Städten deshalb, künftig sämtliche Dächer verpflichtend mit Gemüse zu bepflanzen.",
+   "Sobald die Eigentümer dort bauen wollen, müssen die Beete in der Regel weichen.",
+   "Den eigentlichen Nutzen der Gärten sieht sie deshalb nicht in der Ernte, sondern im Stadtklima."
+  ],
+  "answers": [
+   2,
+   4,
+   7,
+   0,
+   6,
+   3
+  ],
+  "explanations": [
+   "„Solche Orte“ greift den Dachgarten aus den ersten Sätzen auf; „keine Ausnahme mehr“ wird im Folgesatz ausgeführt („In fast jeder größeren Stadt …“).",
+   "„Diesen Vorläufern“ bezieht sich auf die Parzellen der Arbeiterfamilien; die „Beweggründe“ werden danach erläutert („nur selten aus Not“, „vielmehr der Wunsch nach Gemeinschaft“).",
+   "„Sie“ ist Miriam Tolksdorf; „deshalb nicht in der Ernte“ folgt aus dem kleinen Beitrag zum Gemüsebedarf, und „Stadtklima“ wird im nächsten Satz erklärt (Kühlung, Regenwasser). Der Satz mit der Pflicht für alle Dächer widerspräche ihrer Berechnung.",
+   "„Dabei“ meint die Begegnungen im Garten; die angekündigten „Zahlen“ liefert der Folgesatz mit der Befragung in zwölf Gärten.",
+   "„Dort“ bezieht sich auf die nur vorübergehend überlassenen Grundstücke; dass die Beete weichen müssen, erklärt, warum manche „deshalb“ in Kisten pflanzen, um umziehen zu können.",
+   "„Daher“ schließt an die Belastung mit Schwermetallen an; „Wo das zu teuer ist“ im Folgesatz meint die Untersuchung im Labor. Ein völliger Verzicht auf Gemüse passt nicht, weil danach vom Pflanzen in Hochbeeten die Rede ist."
+  ]
+ },
+ "lv2": {
+  "title": "Fünf Wege ins Ausland",
+  "sections": [
+   "Das Austauschsemester. Der klassische Weg führt über die Partnerhochschulen der eigenen Universität. Wer sich rechtzeitig bewirbt, meist ein Jahr vor der Abreise, zahlt an der Gasthochschule keine Studiengebühren und erhält häufig einen monatlichen Zuschuss aus einem europäischen Förderprogramm. Organisatorisch ist vieles vorbereitet: Es gibt feste Ansprechpersonen, Plätze im Wohnheim und Einführungswochen. Auch deshalb entscheidet sich die große Mehrheit derer, die ins Ausland gehen, für diese Variante. Der Haken liegt an anderer Stelle. Nicht jede Lehrveranstaltung, die man im Ausland besucht, wird zu Hause anerkannt, selbst wenn vorab eine Lernvereinbarung geschlossen wurde. Wer Pech hat, muss Module nachholen und macht seinen Abschluss ein halbes Jahr später als geplant. Die Studienberaterin Hanna Ilić empfiehlt deshalb, schon vor der Abreise mit dem Prüfungsamt zu klären, welche Kurse angerechnet werden, und sich die Zusagen schriftlich geben zu lassen.",
+   "Das Auslandspraktikum. Wer lieber arbeitet, als im Hörsaal zu sitzen, kann einige Monate in einem Unternehmen, einer Forschungseinrichtung oder einer gemeinnützigen Organisation im Ausland verbringen. Anders als beim Austauschsemester gibt es keine Liste mit freien Plätzen und kein Büro, das vermittelt: Recherchieren, Bewerbungen schreiben und nachhaken muss jede und jeder selbst, und das kostet Zeit und Nerven. Ratsam ist es, mindestens ein halbes Jahr im Voraus mit der Suche zu beginnen. Dafür lernt man den Berufsalltag eines anderen Landes kennen und merkt schnell, ob das im Studium Gelernte in der Praxis trägt. Bezahlt werden Praktika sehr unterschiedlich, manche gar nicht; Stipendien können die Lücke zumindest teilweise schließen. In der Sprache macht man meist rasche Fortschritte, weil man sie den ganzen Tag im Umgang mit Kolleginnen und Kunden braucht. Und wer sich bewährt, hat bei späteren Bewerbungen etwas vorzuweisen, das über Noten hinausgeht.",
+   "Die Sommerschule. Nicht alle können oder wollen ein halbes Jahr fortgehen. Wer neben dem Studium arbeitet, Angehörige betreut oder einen eng getakteten Studienplan hat, findet in Sommerschulen eine Alternative. Diese Kurse dauern zwei bis sechs Wochen, liegen in der vorlesungsfreien Zeit und behandeln ein klar umrissenes Thema, von Klimapolitik bis Robotik. Die Anmeldung ist unkompliziert, die Gruppen sind international gemischt, und oft gibt es am Ende sogar Leistungspunkte. Allerdings sollte man die Erwartungen nicht zu hoch schrauben. Unterrichtet wird fast immer auf Englisch, und in so kurzer Zeit kommt man in der Landessprache kaum über ein paar Alltagsfloskeln hinaus. Hinzu kommen Teilnahmegebühren, die je nach Anbieter mehrere hundert Euro betragen können. Um herauszufinden, ob ein längerer Aufenthalt infrage kommt, eignet sich das Format dennoch gut.",
+   "Die Abschlussarbeit im Ausland. Eine weniger bekannte Möglichkeit besteht darin, die Bachelor- oder Masterarbeit ganz oder teilweise an einer ausländischen Hochschule oder in einem Labor zu schreiben. Die Verbindung stellt meist die Betreuerin oder der Betreuer an der Heimathochschule her, denn viele Lehrende arbeiten ohnehin mit Kolleginnen und Kollegen in anderen Ländern zusammen. Die Studierenden sind drei bis sechs Monate lang in eine Arbeitsgruppe eingebunden, nutzen Geräte, Archive oder Daten, die es zu Hause nicht gibt, und erleben, wie anderswo geforscht wird. Die Kosten für Reise und Unterkunft lassen sich oft über kurzfristige Forschungsstipendien decken. Wer später promovieren möchte, knüpft dabei Beziehungen, die bei der Bewerbung um eine Doktorandenstelle sehr nützlich sein können. Mit der Anrechnung gibt es kaum Schwierigkeiten, weil die Arbeit an der eigenen Hochschule eingereicht und bewertet wird. Voraussetzung ist allerdings, dass man fachlich bereits sicher ist; für die ersten Semester kommt dieser Weg nicht infrage.",
+   "Der Doppelabschluss. Am weitesten geht, wer sich für einen Studiengang mit Doppelabschluss einschreibt. Hier ist der Auslandsaufenthalt kein Zusatz, sondern fester Bestandteil: Ein Teil des Studiums, meist zwei bis vier Semester, findet an einer Partnerhochschule statt, und am Ende stehen zwei Abschlüsse, einer von jeder Einrichtung. Da die Studienpläne beider Seiten aufeinander abgestimmt sind, geht dabei kein Semester verloren. Nachträglich lässt sich dieser Weg jedoch nicht einschlagen. Die Weichen werden bereits mit der Bewerbung um den Studienplatz gestellt, und die Auswahl ist streng: Verlangt werden gute Noten und Kenntnisse in beiden Unterrichtssprachen. Wer aufgenommen wird, lebt lange genug im anderen Land, um dort wirklich anzukommen, Freundschaften zu schließen und sich auch in anspruchsvollen Seminardiskussionen sicher auszudrücken. Finanziell werden die Teilnehmenden häufig durch eigene Stipendien der beteiligten Hochschulen unterstützt. Die Absolventin Carla Wenzel sagt rückblickend, sie habe zwei Hochschulkulturen von innen kennengelernt."
+  ],
+  "items": [
+   {
+    "statement": "… wird ein Weg vorgestellt, auf den man sich schon vor Beginn des Studiums festlegen muss?",
+    "answer": 4,
+    "explanation": "Abschnitt e: „Nachträglich lässt sich dieser Weg jedoch nicht einschlagen. Die Weichen werden bereits mit der Bewerbung um den Studienplatz gestellt.“ Bei a bewirbt man sich zwar ein Jahr vorher, aber während des Studiums."
+   },
+   {
+    "statement": "… wird eingeräumt, dass man die Sprache des Gastlandes dabei kaum lernt?",
+    "answer": 2,
+    "explanation": "Abschnitt c: Man kommt „in der Landessprache kaum über ein paar Alltagsfloskeln hinaus“. In b und e wird dagegen gerade der sprachliche Gewinn betont."
+   },
+   {
+    "statement": "… wird davor gewarnt, dass sich der Studienabschluss verzögern kann?",
+    "answer": 0,
+    "explanation": "Abschnitt a: Wer Module nachholen muss, „macht seinen Abschluss ein halbes Jahr später als geplant“. In d und e heißt es ausdrücklich, dass es mit der Anrechnung kaum Schwierigkeiten gibt bzw. kein Semester verloren geht."
+   },
+   {
+    "statement": "… wird ein Nutzen für eine spätere Laufbahn in der Wissenschaft genannt?",
+    "answer": 3,
+    "explanation": "Abschnitt d: Wer promovieren möchte, knüpft Beziehungen, die bei der Bewerbung um eine Doktorandenstelle nützlich sind. In b ist die Forschungseinrichtung nur ein möglicher Praktikumsort."
+   },
+   {
+    "statement": "… wird ein Angebot für Studierende beschrieben, die nur wenig Zeit erübrigen können?",
+    "answer": 2,
+    "explanation": "Abschnitt c: Die Sommerschule ist eine Alternative für alle, die arbeiten, Angehörige betreuen oder einen engen Studienplan haben; sie dauert nur zwei bis sechs Wochen."
+   },
+   {
+    "statement": "… wird betont, dass man sich um den Platz ohne Unterstützung der Hochschule bemühen muss?",
+    "answer": 1,
+    "explanation": "Abschnitt b: Es gibt „kein Büro, das vermittelt“; recherchieren und sich bewerben „muss jede und jeder selbst“. In d stellt dagegen meist die Betreuerin oder der Betreuer die Verbindung her."
+   }
+  ]
+ },
+ "lv3": {
+  "title": "Zwei Sprachen, ein Kopf",
+  "text": "Am Frühstückstisch der Familie Okafor-Brandt geht es lebhaft zu. Die siebenjährige Ada bittet ihre Mutter auf Deutsch um die Marmelade, dreht sich zu ihrem Vater und erzählt ihm auf Englisch von der Schule, um im nächsten Augenblick wieder ins Deutsche zu wechseln. Was heute viele bewundern, hätte vor hundert Jahren Kopfschütteln ausgelöst. Bis weit ins 20. Jahrhundert hinein rieten Ärzte und Lehrer Eltern nachdrücklich davon ab, Kinder mit zwei Sprachen großzuziehen. Man fürchtete, das kindliche Gehirn werde überfordert, die Kinder würden am Ende keine der beiden Sprachen richtig beherrschen und auch in anderen Fächern zurückbleiben.\n\nVon dieser Sorge ist wenig geblieben. Die Forschung der vergangenen Jahrzehnte hat gezeigt, dass Kinder mühelos zwischen zwei Sprachsystemen unterscheiden, und zwar schon lange, bevor sie ihr erstes Wort sprechen. Säuglinge, die mit zwei Sprachen aufwachsen, erkennen schon mit wenigen Monaten am Klang und am Rhythmus, welche der beiden gerade gesprochen wird. Dass sie später gelegentlich Wörter aus beiden Sprachen in einem Satz mischen, gilt nicht mehr als Zeichen von Verwirrung, sondern als geschickter Umgang mit dem, was ihnen zur Verfügung steht. Überraschender war eine andere Entdeckung: Im Kopf eines mehrsprachigen Menschen wird die Sprache, die er gerade nicht verwendet, keineswegs abgeschaltet. Messungen der Hirnaktivität belegen, dass stets beide Sprachen gleichzeitig aktiv sind. Wer auf Deutsch nach dem Wort „Tisch“ sucht, dem bietet das Gehirn auch das englische „table“ an. Damit es nicht zu ständigen Verwechslungen kommt, muss die jeweils unpassende Sprache unterdrückt werden – ein Vorgang, der unbemerkt abläuft, aber geistige Arbeit bedeutet.\n\nAn genau diesem Punkt setzte eine Hypothese an, die die Fachwelt lange elektrisiert hat. Wenn Mehrsprachige ihr Leben lang üben, Störendes auszublenden, so die Überlegung, dann müssten sie darin auch außerhalb der Sprache besser sein. Die Psycholinguistin Elena Marquardt prüfte diese Annahme vor rund fünfzehn Jahren an 240 Grundschulkindern. Die Kinder sollten am Bildschirm so schnell wie möglich auf Pfeile reagieren, während widersprüchliche Signale sie ablenkten. Tatsächlich waren die zweisprachigen Kinder im Durchschnitt etwas schneller und machten weniger Fehler. Die Studie wurde vielfach zitiert, und in Zeitungen und Elternratgebern war bald vom „Gehirntraining Zweisprachigkeit“ die Rede. Manche Eltern meldeten ihre Kinder daraufhin gezielt in zweisprachigen Kindergärten an.\n\nInzwischen ist die Begeisterung einer nüchterneren Sicht gewichen. Als andere Forschungsgruppen versuchten, die Ergebnisse mit größeren Stichproben zu wiederholen, fielen die Unterschiede deutlich kleiner aus oder blieben ganz aus. In einigen Fällen schnitten die einsprachigen Kinder sogar geringfügig besser ab. Der Kognitionspsychologe Jonas Feddersen wertete mehr als 150 einschlägige Untersuchungen aus und stieß dabei auf zwei Probleme. Zum einen waren Studien, die keinen Unterschied zwischen ein- und mehrsprachigen Gruppen fanden, deutlich seltener in Fachzeitschriften erschienen als solche mit einem positiven Befund; das Gesamtbild war also verzerrt. Zum anderen hatten viele frühe Arbeiten nicht ausreichend beachtet, aus welchen Familien die Kinder stammten. Berücksichtige man Einkommen und Bildung der Eltern, so Feddersen, schrumpfe der vermeintliche Vorsprung der Mehrsprachigen auf ein kaum noch messbares Maß. Marquardt selbst räumt heute ein, die damaligen Ergebnisse seien zu weitreichend gedeutet worden – auch von ihr.\n\nEtwas stabiler scheinen die Befunde am anderen Ende des Lebens zu sein. Mehrere klinische Untersuchungen deuten darauf hin, dass sich die ersten Anzeichen einer Demenz bei Menschen, die ihr Leben lang zwei Sprachen gesprochen haben, später zeigen als bei Einsprachigen; eine Auswertung von Patientenakten einer Gedächtnisambulanz kam auf einen Abstand von durchschnittlich vier Jahren. Fachleute erklären das mit der sogenannten kognitiven Reserve: Ein Gehirn, das dauerhaft gefordert wurde, kann Schäden offenbar länger ausgleichen. Die Krankheit selbst wird dadurch allerdings weder verhindert noch verlangsamt; verschoben wird lediglich der Zeitpunkt, an dem sie sich im Alltag bemerkbar macht. Außerdem gilt der Effekt offenbar nur für Menschen, die beide Sprachen tatsächlich regelmäßig verwenden. Wer in der Schule einige Jahre Französisch gelernt und es seither nie wieder gesprochen hat, darf sich davon nichts erhoffen. Ungeklärt ist bislang, ob es dabei eine Rolle spielt, in welchem Alter die zweite Sprache erworben wurde.\n\nZum vollständigen Bild gehört auch, dass Mehrsprachigkeit ihren Preis hat. Zweisprachig aufwachsende Kinder verfügen in jeder einzelnen ihrer Sprachen im Schnitt über einen etwas kleineren Wortschatz als Gleichaltrige, die nur eine Sprache sprechen. Das ist wenig erstaunlich, denn ihre Sprachzeit verteilt sich auf zwei Systeme: Über Küche und Familie wird vielleicht auf Türkisch gesprochen, über Schule und Sport auf Deutsch. Ein Kind kennt dann womöglich das Wort für „Sieb“ nur in der einen und das Wort für „Turnbeutel“ nur in der anderen Sprache. Zählt man die Wörter beider Sprachen zusammen, liegen die Kinder gleichauf oder sogar vorn. Auch Erwachsene, die mit zwei Sprachen leben, berichten häufiger von dem Gefühl, ein Wort liege ihnen „auf der Zunge“, ohne dass es ihnen einfällt. Für den Alltag sind solche Verzögerungen, die sich im Bereich von Sekundenbruchteilen bewegen, ohne Bedeutung; sie zeigen aber, dass das Nebeneinander zweier Sprachen Aufwand verursacht.\n\nBleibt die Frage, ob all dies nur für Menschen gilt, die von klein auf mit zwei Sprachen leben. Lange nahm man an, nach der Pubertät schließe sich ein „Zeitfenster“ und eine neue Sprache lasse sich dann nur noch mühsam erwerben. Diese Vorstellung gilt heute als zu einfach. Zwar lernen Kinder Sprachen scheinbar nebenbei, doch sie brauchen dafür Tausende von Stunden, die Erwachsenen selten zur Verfügung stehen. Richtig ist, dass es Erwachsenen selten gelingt, eine Fremdsprache völlig akzentfrei zu sprechen. In Grammatik und Wortschatz können sie dagegen durchaus ein sehr hohes Niveau erreichen, zumal sie gegenüber Kindern einen Vorteil haben: Sie können Regeln bewusst verstehen und gezielt üben. Erste Hinweise gibt es sogar darauf, dass das Lernen selbst dem Gehirn guttut. In einer kleinen Untersuchung schnitten Seniorinnen und Senioren nach einem viermonatigen Spanischkurs in Aufmerksamkeitstests besser ab als zuvor. Die Autorinnen betonen allerdings, dass ihre Gruppe mit 46 Personen zu klein sei, um daraus allgemeine Schlüsse zu ziehen.\n\nWas folgt aus alledem? Mehrsprachigkeit schadet nicht, wie man früher glaubte, sie macht aber auch nicht automatisch klüger, wie manche Schlagzeile versprach. Ihr eigentlicher Wert liegt ohnehin anderswo. Wer zwei Sprachen spricht, kann mit mehr Menschen reden, Bücher im Original lesen, in mehr als einem Land arbeiten und sich in mehr als einer Kultur zu Hause fühlen. „Wer eine Sprache nur lernt, um sein Gehirn zu trainieren, hat den schlechtesten aller Gründe gewählt“, sagt Elena Marquardt. Ada Okafor-Brandt ist das alles gleichgültig. Sie hat inzwischen ihr Brot aufgegessen und fragt – diesmal auf Englisch –, ob sie vor der Schule noch draußen spielen darf.",
+  "items": [
+   {
+    "statement": "Früher wurde Eltern häufig empfohlen, ihre Kinder nur mit einer Sprache aufwachsen zu lassen.",
+    "answer": "r",
+    "explanation": "Im ersten Absatz heißt es, Ärzte und Lehrer hätten „bis weit ins 20. Jahrhundert hinein“ nachdrücklich davon abgeraten, Kinder mit zwei Sprachen großzuziehen."
+   },
+   {
+    "statement": "Bei mehrsprachigen Menschen ist im Gehirn jeweils nur die Sprache aktiv, die sie gerade benutzen.",
+    "answer": "f",
+    "explanation": "Der Text sagt das Gegenteil: Die nicht verwendete Sprache wird „keineswegs abgeschaltet“, es sind „stets beide Sprachen gleichzeitig aktiv“."
+   },
+   {
+    "statement": "In Marquardts Versuch reagierten die zweisprachigen Kinder schneller als die einsprachigen.",
+    "answer": "r",
+    "explanation": "Die zweisprachigen Kinder waren „im Durchschnitt etwas schneller und machten weniger Fehler“."
+   },
+   {
+    "statement": "Marquardts Untersuchung wurde von einem Bildungsministerium finanziert.",
+    "answer": "n",
+    "explanation": "Der Text nennt die Zahl der Kinder, die Aufgabe und das Echo auf die Studie, sagt aber nichts darüber, wer sie bezahlt hat."
+   },
+   {
+    "statement": "Studien ohne Gruppenunterschied wurden ebenso häufig veröffentlicht wie Studien mit positivem Ergebnis.",
+    "answer": "f",
+    "explanation": "Laut Feddersen waren Studien ohne Unterschied „deutlich seltener in Fachzeitschriften erschienen“; deshalb war das Gesamtbild verzerrt."
+   },
+   {
+    "statement": "Feddersen zufolge bleibt vom Vorteil der Mehrsprachigen wenig übrig, wenn man die soziale Herkunft der Kinder einbezieht.",
+    "answer": "r",
+    "explanation": "Berücksichtige man Einkommen und Bildung der Eltern, schrumpfe der Vorsprung „auf ein kaum noch messbares Maß“."
+   },
+   {
+    "statement": "Wer lebenslang zwei Sprachen spricht, erkrankt den genannten Untersuchungen zufolge nicht an Demenz.",
+    "answer": "f",
+    "explanation": "Die Krankheit wird „weder verhindert noch verlangsamt“; lediglich die ersten Anzeichen zeigen sich später."
+   },
+   {
+    "statement": "Frauen profitieren im Alter stärker von ihrer Mehrsprachigkeit als Männer.",
+    "answer": "n",
+    "explanation": "Der Text unterscheidet nur danach, ob beide Sprachen regelmäßig verwendet werden; über Unterschiede zwischen Frauen und Männern sagt er nichts."
+   },
+   {
+    "statement": "Zweisprachige Kinder kennen in jeder ihrer Sprachen durchschnittlich etwas weniger Wörter als einsprachige Gleichaltrige.",
+    "answer": "r",
+    "explanation": "Sie verfügen „in jeder einzelnen ihrer Sprachen im Schnitt über einen etwas kleineren Wortschatz“; erst zusammengezählt liegen sie gleichauf oder vorn."
+   },
+   {
+    "statement": "Nach heutiger Auffassung können Erwachsene eine neue Sprache in keinem Bereich mehr sehr gut lernen.",
+    "answer": "f",
+    "explanation": "Nur die akzentfreie Aussprache gelingt selten; „in Grammatik und Wortschatz können sie dagegen durchaus ein sehr hohes Niveau erreichen“."
+   },
+   {
+    "statement": "Die Untersuchung mit den Seniorinnen und Senioren soll mit einer größeren Gruppe wiederholt werden.",
+    "answer": "n",
+    "explanation": "Die Autorinnen betonen nur, dass 46 Personen für allgemeine Schlüsse zu wenig sind; ob eine Wiederholung geplant ist, erfährt man nicht."
+   }
+  ],
+  "gist": {
+   "options": [
+    "Früh übt sich: Warum zweisprachige Kinder anderen geistig voraus sind",
+    "Weder Risiko noch Wundermittel: Was die Forschung über Mehrsprachigkeit weiß",
+    "Sprachen lernen im Alter: Der beste Schutz vor Demenz"
+   ],
+   "answer": 1,
+   "explanation": "Der Text räumt mit der alten Angst ebenso auf wie mit überzogenen Hoffnungen („schadet nicht …, macht aber auch nicht automatisch klüger“). Die erste Überschrift behauptet einen Vorsprung, den der Text gerade relativiert; die dritte greift nur einen Teilaspekt heraus und übertreibt ihn."
+  }
+ },
+ "sb": {
+  "title": "Gemeinsam lernt es sich leichter",
+  "text": "Wer sich allein auf eine Klausur vorbereitet, kennt das Problem: Man liest ein Kapitel, glaubt, alles verstanden zu haben, und merkt erst in der Prüfung, {1} lückenhaft das eigene Wissen ist. Lerngruppen können hier Abhilfe {2}. Denn wer einen in der Vorlesung {3} Sachverhalt anderen erklären muss, ist gezwungen, sich gründlich mit ihm {4}.\n\nDie Psychologin Ruth Albers, {5} Arbeitsgruppe seit Jahren das Lernverhalten von Studierenden untersucht, hält diesen Effekt für gut belegt. Ihren Befunden {6} erzielen Studierende, die regelmäßig in festen Gruppen arbeiten, in Prüfungen deutlich bessere Ergebnisse. Allerdings {7} das nur {8} bestimmten Voraussetzungen zu. Eine Gruppe, {9} vor allem über das vergangene Wochenende geplaudert wird, kostet mehr Zeit, als sie nützt. Entscheidend ist, dass sich alle {10} die vereinbarten Regeln halten. Als ideal gelten drei bis fünf Personen; in größeren Runden {11} man Gefahr, dass sich Einzelne zurücklehnen und die anderen arbeiten lassen. Zu zweit wiederum fehlt oft die Vielfalt der Sichtweisen, von der eine Gruppe lebt.\n\nBewährt hat es sich außerdem, die Aufgaben zu verteilen: Eine Person leitet das Treffen, eine zweite achtet auf die Zeit, eine dritte hält die Ergebnisse {12} fest. Auch ein fester Termin, etwa jeden Dienstag nach der Vorlesung, erleichtert die Planung. {13} besser die Treffen vorbereitet sind, desto mehr profitieren alle Beteiligten. Jedes Mitglied sollte den Stoff deshalb bereits zu Hause durchgearbeitet haben, {14} sich erst in der Gruppe einen Überblick zu verschaffen. Fragen, die beim Lesen {15} sind, kommen dann gezielt zur {16}. „Ohne meine Gruppe {17} ich die Statistikklausur im zweiten Semester wohl nicht bestanden“, berichtet der Student Malik Odenthal.\n\n{18} aller Vorteile ersetzt die Gruppe das eigene Lernen nicht. Albers weist darauf hin, dass gemeinsames Arbeiten vor allem dann sinnvoll ist, {19} es um Verstehen und Anwenden geht; Vokabeln und Formeln prägt man sich allein meist schneller ein. Auch Konflikte bleiben nicht aus, etwa wenn jemand wiederholt unvorbereitet erscheint oder Termine kurzfristig absagt. Solche Schwierigkeiten sollten früh {20}, {21} aus dem Ärger ein Streit wird. Am Ende zählt nicht, wie viele Stunden man zusammengesessen hat, sondern ob jede und jeder mit {22} Gewissen in die Prüfung gehen kann.",
+  "gaps": [
+   {
+    "options": [
+     "was",
+     "so",
+     "wie",
+     "dass"
+    ],
+    "answer": 2,
+    "explanation": "Indirekter Fragesatz mit Adjektiv: „wie lückenhaft … ist“. Nach „dass“ müsste das Adjektiv hinter dem Subjekt stehen („dass das Wissen lückenhaft ist“)."
+   },
+   {
+    "options": [
+     "schaffen",
+     "stellen",
+     "treffen",
+     "nehmen"
+    ],
+    "answer": 0,
+    "explanation": "Feste Verbindung: „Abhilfe schaffen“ (= ein Problem beseitigen)."
+   },
+   {
+    "options": [
+     "behandelnden",
+     "behandelte",
+     "zu behandeln",
+     "behandelten"
+    ],
+    "answer": 3,
+    "explanation": "Partizip II als Attribut mit passivischer Bedeutung, Akkusativ Maskulinum nach „einen“: „einen in der Vorlesung behandelten Sachverhalt“. Das Partizip I („behandelnden“) wäre aktivisch."
+   },
+   {
+    "options": [
+     "auseinandersetzen",
+     "auseinanderzusetzen",
+     "auseinander setzt",
+     "auseinandergesetzt"
+    ],
+    "answer": 1,
+    "explanation": "Nach „ist gezwungen“ steht der Infinitiv mit „zu“; bei trennbaren Verben tritt „zu“ zwischen Vorsilbe und Stamm, alles in einem Wort."
+   },
+   {
+    "options": [
+     "deren",
+     "dessen",
+     "der",
+     "denen"
+    ],
+    "answer": 0,
+    "explanation": "Relativpronomen im Genitiv, bezogen auf ein feminines Nomen („die Psychologin“): „deren Arbeitsgruppe“."
+   },
+   {
+    "options": [
+     "zuliebe",
+     "halber",
+     "zufolge",
+     "entlang"
+    ],
+    "answer": 2,
+    "explanation": "Nachgestelltes „zufolge“ mit Dativ nennt die Quelle einer Aussage. „Zuliebe“ bedeutet „um jemandem einen Gefallen zu tun“, „halber“ verlangt den Genitiv."
+   },
+   {
+    "options": [
+     "stimmt",
+     "trifft",
+     "gilt",
+     "passt"
+    ],
+    "answer": 1,
+    "explanation": "Trennbares Verb „zutreffen“: „Das trifft … zu.“ „Gilt“ und „stimmt“ wären nur ohne das „zu“ am Satzende möglich."
+   },
+   {
+    "options": [
+     "auf",
+     "an",
+     "zu",
+     "unter"
+    ],
+    "answer": 3,
+    "explanation": "Feste Präposition: „unter bestimmten Voraussetzungen“ bzw. „unter der Voraussetzung, dass …“."
+   },
+   {
+    "options": [
+     "in der",
+     "in die",
+     "an der",
+     "bei dem"
+    ],
+    "answer": 0,
+    "explanation": "Relativsatz mit Präposition; Ort (wo?) verlangt den Dativ, „Gruppe“ ist feminin: „eine Gruppe, in der … geplaudert wird“."
+   },
+   {
+    "options": [
+     "auf",
+     "zu",
+     "an",
+     "nach"
+    ],
+    "answer": 2,
+    "explanation": "Valenz: „sich an etwas (Akkusativ) halten“ = eine Regel befolgen. „Nach“ steht bei „sich richten“."
+   },
+   {
+    "options": [
+     "geht",
+     "läuft",
+     "fällt",
+     "steht"
+    ],
+    "answer": 1,
+    "explanation": "Nomen-Verb-Verbindung: „Gefahr laufen, dass …“."
+   },
+   {
+    "options": [
+     "schriftig",
+     "geschrieben",
+     "schreibend",
+     "schriftlich"
+    ],
+    "answer": 3,
+    "explanation": "Wortbildung: Das Adjektiv zu „Schrift“ lautet „schriftlich“; „etwas schriftlich festhalten“ = notieren."
+   },
+   {
+    "options": [
+     "Je",
+     "Umso",
+     "Wie",
+     "So"
+    ],
+    "answer": 0,
+    "explanation": "Zweiteiliger Konnektor „je … desto“: Der Nebensatz beginnt mit „je“ und Komparativ."
+   },
+   {
+    "options": [
+     "damit",
+     "anstatt",
+     "sodass",
+     "indem"
+    ],
+    "answer": 1,
+    "explanation": "Nur „anstatt“ kann einen Infinitivsatz mit „zu“ einleiten; „damit“, „sodass“ und „indem“ verlangen einen Nebensatz mit konjugiertem Verb."
+   },
+   {
+    "options": [
+     "aufgestiegen",
+     "aufgegangen",
+     "aufgetaucht",
+     "aufgehoben"
+    ],
+    "answer": 2,
+    "explanation": "Wortschatz: Fragen „tauchen auf“ (= entstehen unerwartet). „Aufheben“ würde außerdem „haben“ statt „sein“ verlangen."
+   },
+   {
+    "options": [
+     "Rede",
+     "Aussprache",
+     "Stimme",
+     "Sprache"
+    ],
+    "answer": 3,
+    "explanation": "Nomen-Verb-Verbindung: „zur Sprache kommen“ = besprochen werden. Mit „Rede“ heißt es „zur Rede stellen“ oder „die Rede ist von“."
+   },
+   {
+    "options": [
+     "hätte",
+     "habe",
+     "hatte",
+     "würde"
+    ],
+    "answer": 0,
+    "explanation": "Irreale Bedingung in der Vergangenheit („Ohne meine Gruppe …“): Konjunktiv II Vergangenheit „hätte … bestanden“. „Würde“ lässt sich nicht mit dem Partizip II verbinden."
+   },
+   {
+    "options": [
+     "Obgleich",
+     "Ungeachtet",
+     "Trotzdem",
+     "Entgegen"
+    ],
+    "answer": 1,
+    "explanation": "Präposition mit Genitiv („aller Vorteile“). „Obgleich“ ist eine Konjunktion, „trotzdem“ ein Adverb, „entgegen“ verlangt den Dativ („allen Vorteilen“)."
+   },
+   {
+    "options": [
+     "als",
+     "ob",
+     "wenn",
+     "während"
+    ],
+    "answer": 2,
+    "explanation": "Korrelat „dann“ im Hauptsatz verlangt die Bedingung mit „wenn“: „dann sinnvoll, wenn …“."
+   },
+   {
+    "options": [
+     "angesprochen worden",
+     "anzusprechen",
+     "ansprechen lassen",
+     "angesprochen werden"
+    ],
+    "answer": 3,
+    "explanation": "Passiv mit Modalverb: „sollten“ + Partizip II + „werden“. „Worden“ steht nur im Perfekt Passiv, nach einem Modalverb folgt kein „zu“."
+   },
+   {
+    "options": [
+     "bevor",
+     "vorher",
+     "davor",
+     "zuvor"
+    ],
+    "answer": 0,
+    "explanation": "Das Verb steht am Satzende („wird“), es muss also eine Subjunktion sein: „bevor“. „Vorher“, „davor“ und „zuvor“ sind Adverbien."
+   },
+   {
+    "options": [
+     "guten",
+     "gutem",
+     "gutes",
+     "guter"
+    ],
+    "answer": 1,
+    "explanation": "Adjektivdeklination ohne Artikel im Dativ Neutrum nach „mit“: „mit gutem Gewissen“."
+   }
+  ]
+ },
+ "hv1": {
+  "topic": "Online-Vorlesung oder Hörsaal – wie soll an der Hochschule gelehrt werden?",
+  "speakers": [
+   {
+    "name": "Jana Reuter",
+    "voice": "f",
+    "text": "Also, ich studiere Maschinenbau, und bei uns sind manche Vorlesungen wirklich heftig, vor allem Thermodynamik. Im Hörsaal schreibt der Professor eine Herleitung an die Tafel, und wenn ich einen Schritt nicht verstehe, ist er schon drei Zeilen weiter. Und ich will ja nicht jedes Mal den ganzen Saal aufhalten. Bei einer aufgezeichneten Vorlesung halte ich einfach an, spule zurück und höre mir die Stelle noch einmal an, notfalls viermal. Vor der Klausur schaue ich mir dann gezielt die Teile an, bei denen ich unsicher bin. Klar, es ist schön, die anderen zu sehen, das fehlt mir manchmal schon. Aber wenn ich ehrlich bin: Richtig verstanden habe ich den Stoff erst, seit ich selbst bestimmen kann, wie schnell es vorangeht."
+   },
+   {
+    "name": "Tobias Lindqvist",
+    "voice": "m",
+    "text": "Ich hab das zwei Semester lang ausprobiert, und ich sag es ganz offen: Für mich war das nichts. Zu Hause am Schreibtisch läuft die Vorlesung, und nebenbei guck ich aufs Handy, mach mir einen Kaffee, räum die Spülmaschine aus. Und die Aufzeichnungen, die man sich ja angeblich jederzeit anschauen kann? Die hab ich vor mir hergeschoben, bis kurz vor der Prüfung zwölf Stück auf einmal dalagen. Im Hörsaal dagegen sitze ich neunzig Minuten da, das Handy bleibt in der Tasche, und danach hab ich den Stoff wenigstens einmal gehört. Manche können sich zu Hause gut organisieren, das will ich gar nicht bestreiten. Ich gehöre nicht dazu, und ich glaube, ich bin da keine Ausnahme."
+   },
+   {
+    "name": "Ines Kaltenbach",
+    "voice": "f",
+    "text": "Was in der ganzen Diskussion oft vergessen wird: Eine Vorlesung besteht nicht nur aus den neunzig Minuten, in denen vorne jemand spricht. Das Wichtige passiert davor und danach. Man steht noch zusammen auf dem Flur, einer fragt, ob man das mit der Formel verstanden hat, und plötzlich hat man eine Lerngruppe. Oder man geht zusammen in die Mensa und lernt Leute aus höheren Semestern kennen, die einem Tipps geben. So habe ich meine engsten Freundinnen gefunden. In einer Videokonferenz klappt das nicht, da klickt jeder am Ende auf Verlassen, und weg ist er. Natürlich kann man online Wissen vermitteln, das bestreite ich nicht. Aber Studieren heißt eben auch, Menschen zu begegnen, und dafür braucht man einen gemeinsamen Ort."
+   },
+   {
+    "name": "Derya Aksoy",
+    "voice": "f",
+    "text": "Ich bin vierunddreißig, habe eine kleine Tochter und arbeite zwanzig Stunden in der Woche in einer Apotheke. Wenn eine Pflichtvorlesung um sechzehn Uhr liegt, dann kann ich schlicht nicht hingehen, weil ich um diese Zeit mein Kind aus der Kita abhole. Für Leute wie mich ist es also keine Geschmacksfrage, ob es Aufzeichnungen gibt oder nicht. Es entscheidet darüber, ob wir überhaupt studieren können. Ich höre oft, im Hörsaal sei die Atmosphäre besser, und das mag ja stimmen. Aber dieses Argument kommt meistens von Leuten, die um zehn Uhr morgens nichts anderes zu tun haben. Eine Hochschule, die es mit gleichen Chancen ernst meint, muss ihre Lehre auch denen zugänglich machen, die nicht jeden Tag auf dem Campus sein können."
+   },
+   {
+    "name": "Henrik Vossen",
+    "voice": "m",
+    "text": "Ich unterrichte seit fünfzehn Jahren Wirtschaftsinformatik, und ich habe beides gemacht, Hörsaal und Bildschirm. Meine Erfahrung ist: Die Debatte wird falsch geführt. Eine langweilige Vorlesung bleibt langweilig, egal ob ich sie vor dreihundert Leuten halte oder in eine Kamera spreche. Und umgekehrt habe ich Online-Veranstaltungen erlebt, in denen mehr diskutiert wurde als in manchem Seminarraum, weil die Kollegin kurze Aufgaben eingebaut und die Studierenden ständig einbezogen hat. Es kommt darauf an, ob sich jemand Gedanken darüber macht, wie Menschen lernen. Wer nur seine Folien vorliest, sollte sich nicht wundern, wenn niemand zuhört. Statt über Räume zu streiten, sollten wir Lehrenden lieber Zeit und Fortbildung bekommen, um unsere Veranstaltungen besser zu planen. Daran hängt es am Ende."
+   },
+   {
+    "name": "Paul Reimann",
+    "voice": "m",
+    "text": "Ich verstehe gar nicht, warum man sich entscheiden soll. In meinem Lehramtsstudium machen wir das seit einem Jahr so: Den reinen Stoff, also Definitionen und Theorien, bekommen wir als Video und schauen ihn zu Hause an, wann es passt. Die Zeit im Hörsaal nutzen wir dann für das, was allein nicht geht, also Fragen, Übungsaufgaben und Diskussionen in kleinen Gruppen. Am Anfang war ich skeptisch, weil es nach mehr Arbeit klang. Inzwischen finde ich, dass ich von beiden Seiten das Beste bekomme: die Freiheit beim Lernen und trotzdem den Kontakt zu den anderen und zur Dozentin. Nur online wäre mir zu einsam, nur Hörsaal zu starr. Für mich ist die Kombination einfach die vernünftigste Lösung."
+   },
+   {
+    "name": "Rüdiger Paschke",
+    "voice": "m",
+    "text": "Ich arbeite im Rechenzentrum einer mittelgroßen Hochschule und sehe die Sache von der technischen Seite. Alle reden über Didaktik, aber kaum jemand fragt, ob die Voraussetzungen überhaupt da sind. Bei uns gibt es Hörsäle, in denen das Mikrofon älter ist als die Studierenden. Das Funknetz bricht zusammen, sobald zweihundert Leute gleichzeitig online sind, und für die Videoplattform fehlen uns Speicherplatz und Personal. Dann sitzen die Leute zu Hause vor einem ruckelnden Bild mit rauschendem Ton und sagen: Online-Lehre taugt nichts. Dabei liegt es nicht am Format, sondern an der Ausstattung. Gute digitale Lehre kostet Geld, und zwar dauerhaft. Solange die Hochschulen das nicht einplanen, bleibt vieles ein Notbehelf."
+   },
+   {
+    "name": "Sophie Brandner",
+    "voice": "f",
+    "text": "Ich bin eher ein zurückhaltender Mensch. In einem Hörsaal mit vierhundert Leuten die Hand zu heben und eine Frage zu stellen, das habe ich in drei Jahren kein einziges Mal geschafft. Ich hatte immer Angst, dass die Frage dumm ist und sich alle umdrehen. In den Online-Vorlesungen war das anders. Da konnte ich meine Frage in den Chat schreiben, manchmal sogar ohne meinen Namen, und der Dozent hat sie am Ende beantwortet. Plötzlich habe ich gemerkt, dass viele andere genau dasselbe wissen wollten. Ich sage nicht, dass alles digital sein muss, ich gehe gern an die Uni. Aber diese Möglichkeit, sich schriftlich und ohne Publikum zu melden, die sollte es unbedingt weiter geben, auch im Hörsaal."
+   }
+  ],
+  "statements": [
+   "Über digitale Kanäle fällt es zurückhaltenden Studierenden leichter, Fragen zu stellen.",
+   "Beim Lernen zu Hause lässt man sich leicht ablenken und schiebt vieles auf.",
+   "Auf Dauer sollte die Online-Lehre die Vorlesung im Hörsaal vollständig ablösen.",
+   "Eine Verbindung beider Formen vereint die Stärken von Online-Lehre und Hörsaal.",
+   "Mit Aufzeichnungen kann man schwierige Stellen im eigenen Tempo wiederholen.",
+   "Wer Kinder hat oder arbeitet, ist auf digitale Angebote angewiesen, um studieren zu können.",
+   "Vielen Hochschulen fehlt die technische Ausstattung für gute digitale Lehre.",
+   "Mit digitaler Lehre könnten die Hochschulen erhebliche Kosten für Räume einsparen.",
+   "Die Begegnungen rund um die Vorlesung lassen sich online nicht ersetzen.",
+   "Wichtiger als der Ort ist, wie durchdacht die Lehrenden ihre Veranstaltung gestalten."
+  ],
+  "answers": [
+   4,
+   1,
+   8,
+   5,
+   9,
+   3,
+   6,
+   0
+  ],
+  "explanations": [
+   "Jana Reuter hält die Aufzeichnung an, spult zurück und hört schwierige Stellen mehrmals; sie versteht den Stoff, seit sie selbst bestimmt, „wie schnell es vorangeht“. Dass ihr die anderen fehlen, erwähnt sie nur nebenbei.",
+   "Tobias Lindqvist beschreibt, wie er zu Hause nebenbei aufs Handy schaut und die Aufzeichnungen vor sich hergeschoben hat – also Ablenkung und Aufschieben.",
+   "Ines Kaltenbach sagt: „Das Wichtige passiert davor und danach“ – Gespräche auf dem Flur, Lerngruppen, Freundschaften. In einer Videokonferenz „klappt das nicht“.",
+   "Derya Aksoy studiert mit Kind und Beruf; Aufzeichnungen entscheiden für sie darüber, „ob wir überhaupt studieren können“, und sie spricht ausdrücklich von gleichen Chancen. Eine Abschaffung des Hörsaals fordert sie nicht.",
+   "Henrik Vossen findet, die Debatte werde falsch geführt: Eine langweilige Vorlesung bleibe überall langweilig; es komme darauf an, wie die Lehrenden ihre Veranstaltung planen.",
+   "Paul Reimann will sich nicht entscheiden: Stoff als Video, Präsenzzeit für Fragen und Übungen – so bekomme er „von beiden Seiten das Beste“. Die Kombination nennt er die vernünftigste Lösung.",
+   "Rüdiger Paschke schildert alte Mikrofone, ein überlastetes Funknetz und fehlenden Speicherplatz: Es liege „nicht am Format, sondern an der Ausstattung“. Er sagt, digitale Lehre koste Geld – vom Sparen spricht er nicht.",
+   "Sophie Brandner hat sich im Hörsaal nie getraut zu fragen; im Chat konnte sie es, sogar ohne Namen. Diese Möglichkeit, sich „schriftlich und ohne Publikum zu melden“, soll bleiben."
+  ]
+ },
+ "hv2": {
+  "title": "Was auf dem Tablett landet",
+  "intro": "Sie hören ein Radiointerview mit der Ernährungswissenschaftlerin Annika Thormählen über das Essen in der Mensa.",
+  "speakers": {
+   "A": {
+    "name": "Jan Feldkamp (Moderator)",
+    "voice": "m"
+   },
+   "B": {
+    "name": "Dr. Annika Thormählen",
+    "voice": "f"
+   }
+  },
+  "transcript": [
+   {
+    "speaker": "A",
+    "text": "Herzlich willkommen bei „Wissen am Mittag“. Hunderttausende Studierende essen jeden Tag in einer Mensa. Über kaum einen Ort an der Hochschule wird so viel geschimpft, und kaum einer wird so wenig erforscht. Meine Gesprächspartnerin hat das geändert. Annika Thormählen ist Ernährungswissenschaftlerin und hat drei Jahre lang untersucht, was und wie Studierende mittags essen. Frau Thormählen, schön, dass Sie da sind."
+   },
+   {
+    "speaker": "B",
+    "text": "Guten Tag, Herr Feldkamp, ich freue mich."
+   },
+   {
+    "speaker": "A",
+    "text": "Warum ausgerechnet die Mensa? Es gibt doch sicher aufregendere Forschungsfelder."
+   },
+   {
+    "speaker": "B",
+    "text": "Das habe ich am Anfang oft gehört, ja. Aber schauen Sie: Mit achtzehn, neunzehn ziehen viele zum ersten Mal von zu Hause aus. Bis dahin haben die Eltern eingekauft und gekocht. Jetzt entscheiden diese jungen Leute zum ersten Mal ganz allein, was auf den Teller kommt. Und wir wissen aus der Forschung: Was man sich in diesen Jahren angewöhnt, das behält man oft jahrzehntelang bei. Die Studienzeit ist also eine Phase, in der sich Essgewohnheiten verfestigen. Und die Mensa ist der Ort, an dem viele vier- oder fünfmal pro Woche essen. Das fand ich als Forscherin hochinteressant. Es war übrigens kein Auftrag der Studierendenwerke, auch wenn die uns später sehr unterstützt haben."
+   },
+   {
+    "speaker": "A",
+    "text": "Sie haben rund eintausendachthundert Studierende an sechs Hochschulen befragt und beobachtet. Wonach entscheiden die denn, was sie nehmen?"
+   },
+   {
+    "speaker": "B",
+    "text": "Wenn Sie die Leute fragen, sagen fast alle: Mir ist gesunde Ernährung wichtig. Wenn Sie dann aber an der Kasse stehen und schauen, was wirklich auf dem Tablett liegt, sieht es anders aus. Den Ausschlag geben zwei ganz praktische Dinge. Erstens der Preis. Schon dreißig Cent Unterschied verschieben die Nachfrage deutlich. Und zweitens die Zeit: Viele haben zwischen zwei Veranstaltungen gerade mal eine halbe Stunde und stellen sich dort an, wo die Schlange am kürzesten ist. Gesundheit kommt erst danach, und der Geschmack, das hat uns überrascht, wurde gar nicht so oft genannt."
+   },
+   {
+    "speaker": "A",
+    "text": "Die Mensa hat ja keinen besonders guten Ruf. Fettig, verkocht, eintönig – zu Recht?"
+   },
+   {
+    "speaker": "B",
+    "text": "Nein, das ist ein Bild von vor dreißig Jahren. Wir haben die Speisepläne über ein ganzes Semester ausgewertet, und in jeder der sechs Mensen gab es an jedem Tag mindestens ein Gericht, das man aus fachlicher Sicht als ausgewogen bezeichnen kann. Das Angebot ist also deutlich besser, als viele glauben. Das Problem liegt eher darin, was die Gäste daraus machen. Wer jeden Tag Schnitzel mit Pommes nimmt und das Gemüse stehen lässt, der ernährt sich einseitig, auch wenn nebenan ein Linsencurry steht. Verkocht ist das Gemüse übrigens manchmal tatsächlich, das will ich nicht schönreden, das liegt am langen Warmhalten."
+   },
+   {
+    "speaker": "A",
+    "text": "Sie haben dann nicht nur beobachtet, sondern auch eingegriffen. Was genau haben Sie gemacht?"
+   },
+   {
+    "speaker": "B",
+    "text": "Wir haben etwas sehr Einfaches ausprobiert. In zwei Mensen haben wir vier Wochen lang die Anordnung an der Essensausgabe verändert. Das Gemüsegericht stand ganz vorn, als Erstes in der Reihe und gut sichtbar auf Augenhöhe. Das Fleischgericht gab es weiterhin, aber eben ein paar Schritte weiter hinten. An den Preisen und an den Rezepten haben wir nichts geändert, und es gab auch keine Plakate oder Hinweise. Das Ergebnis: Das Gemüsegericht wurde um etwa ein Drittel häufiger gewählt. Die meisten nehmen nämlich das, was sie zuerst sehen. Das klingt banal, aber es wirkt."
+   },
+   {
+    "speaker": "A",
+    "text": "Manche Hochschulen gehen ja weiter und streichen Fleisch ganz vom Speiseplan. Was halten Sie davon?"
+   },
+   {
+    "speaker": "B",
+    "text": "Da bin ich, ehrlich gesagt, zurückhaltend. Ich verstehe das Anliegen, und für das Klima wäre weniger Fleisch zweifellos gut, daran gibt es nichts zu rütteln. Aber wir haben an einer Hochschule gesehen, was passiert, wenn man von heute auf morgen verbietet: Ein Teil der Gäste reagiert mit Trotz. Die gehen dann eben zum Imbiss gegenüber und holen sich dort eine Currywurst, und für die Mensa sind sie verloren. Am Ende wird nicht weniger Fleisch gegessen, nur woanders. Ich halte mehr davon, das pflanzliche Angebot so attraktiv zu machen, dass die Leute es freiwillig nehmen. Und das geht, pflanzliche Gerichte sind nämlich gar nicht unbeliebt, wenn sie gut gekocht sind."
+   },
+   {
+    "speaker": "A",
+    "text": "Kommen wir zu einem Phänomen, das alle kennen: Nach dem Mittagessen sitzt man in der Vorlesung und kämpft mit dem Schlaf. Kann man dagegen etwas tun?"
+   },
+   {
+    "speaker": "B",
+    "text": "Ein bisschen müde wird man nach dem Essen immer, das ist ganz normal. Aber man kann es schlimmer machen oder besser. Schlimmer macht man es mit einer großen, sehr fettreichen Portion, dann ist der Körper lange mit der Verdauung beschäftigt. Manche lassen deshalb das Mittagessen ganz ausfallen, aber das rächt sich am Nachmittag mit Heißhunger und Konzentrationsproblemen. Mein Rat: lieber eine etwas kleinere Portion mit Hülsenfrüchten oder Vollkorn, die hält lange vor. Und danach nicht sofort hinsetzen, sondern zehn Minuten um den Block gehen. Kaffee allein hilft übrigens wenig."
+   },
+   {
+    "speaker": "A",
+    "text": "Viele essen ja gar nicht mehr am Tisch, sondern nehmen sich etwas mit und essen vor dem Laptop. Ist das ein Problem?"
+   },
+   {
+    "speaker": "B",
+    "text": "Aus meiner Sicht ja, und zwar aus zwei Gründen. Wer nebenbei isst und dabei auf einen Bildschirm schaut, merkt schlechter, wann er satt ist, und isst hastiger. In Gesellschaft dagegen legt man das Besteck öfter hin, man redet, die Mahlzeit dauert länger. Und der zweite Punkt: Die Mittagspause ist eine Pause. Wer mit anderen am Tisch sitzt und über etwas anderes spricht als über die nächste Prüfung, kommt erholter zurück an den Schreibtisch. Das zeigen auch unsere Befragungen. Die Zeit, die man am Laptop scheinbar spart, zahlt man am Nachmittag drauf."
+   },
+   {
+    "speaker": "A",
+    "text": "Nun haben viele Studierende wenig Geld. Ist gesundes Essen nicht schlicht eine Frage des Geldbeutels?"
+   },
+   {
+    "speaker": "B",
+    "text": "Das ist ein wunder Punkt. In vier der sechs Mensen war das billigste Gericht ausgerechnet das, das wir am schlechtesten bewertet haben, meistens Nudeln mit einer einfachen Soße. Wer rechnen muss, landet also fast automatisch dort. Ich fordere deshalb, die vorhandenen Zuschüsse anders zu verteilen: Das ausgewogenste Gericht des Tages sollte immer auch das günstigste sein. Das kostet die Studierendenwerke unterm Strich nicht mehr, wenn man andere Gerichte um ein paar Cent teurer macht. Es geht mir also nicht um mehr Geld und auch nicht darum, alles billiger zu machen, sondern um die richtige Reihenfolge auf der Preistafel."
+   },
+   {
+    "speaker": "A",
+    "text": "Welche Rolle spielen eigentlich die Menschen, die in der Küche stehen?"
+   },
+   {
+    "speaker": "B",
+    "text": "Eine riesige, und die wird unterschätzt. In vielen Großküchen werden die Rezepte zentral vorgegeben, die Köchinnen und Köche führen nur aus. In einer Mensa haben wir erlebt, was passiert, wenn man das ändert: Dort durfte das Küchenteam einmal pro Woche ein eigenes Gericht entwickeln, und es gab Schulungen zur pflanzlichen Küche. Diese Gerichte waren regelmäßig als Erste ausverkauft. Die Leute in der Küche brauchen also mehr Spielraum und mehr Fortbildung. An mehr Personal allein liegt es nicht."
+   },
+   {
+    "speaker": "A",
+    "text": "Zum Schluss: Was raten Sie jemandem, der sich in der Mensa besser ernähren möchte, ohne ständig darüber nachzudenken?"
+   },
+   {
+    "speaker": "B",
+    "text": "Bloß keine strengen Pläne, und bitte keine Kalorien zählen, das hält niemand durch. Suchen Sie sich eine einzige kleine Regel, die zur Gewohnheit wird. Zum Beispiel: Ich nehme zu jedem Essen die Gemüsebeilage oder einen Salat, egal was sonst auf dem Teller liegt. Mehr nicht. So eine feste Gewohnheit bringt auf Dauer mehr als jeder gute Vorsatz im Januar. Und wenn es am Freitag doch die Pommes sind, dann genießen Sie die bitte ohne schlechtes Gewissen."
+   },
+   {
+    "speaker": "A",
+    "text": "Das nehmen wir gern mit. Annika Thormählen, vielen Dank für das Gespräch."
+   },
+   {
+    "speaker": "B",
+    "text": "Sehr gern, Herr Feldkamp."
+   }
+  ],
+  "items": [
+   {
+    "question": "Warum hat Frau Thormählen die Mensa als Forschungsgegenstand gewählt?",
+    "options": [
+     "Die Studierendenwerke hatten sie mit der Untersuchung beauftragt.",
+     "In der Studienzeit entstehen Essgewohnheiten, die lange bestehen bleiben.",
+     "Über das Essen in der Mensa wird besonders viel geschimpft."
+    ],
+    "answer": 1,
+    "explanation": "Sie sagt, die Studienzeit sei „eine Phase, in der sich Essgewohnheiten verfestigen“. Einen Auftrag der Studierendenwerke verneint sie ausdrücklich; vom Schimpfen spricht nur der Moderator."
+   },
+   {
+    "question": "Was bestimmt der Studie zufolge am stärksten, welches Gericht Studierende wählen?",
+    "options": [
+     "die Kosten und die Wartezeit",
+     "der Wunsch, sich gesund zu ernähren",
+     "der Geschmack der Gerichte"
+    ],
+    "answer": 0,
+    "explanation": "„Den Ausschlag geben“ Preis und Zeit (die kürzeste Schlange). Gesundheit wird zwar behauptet, kommt aber „erst danach“; Geschmack wurde selten genannt."
+   },
+   {
+    "question": "Wie beurteilt sie das Angebot der Mensen?",
+    "options": [
+     "Es hat sich seit dreißig Jahren kaum verändert.",
+     "Es besteht überwiegend aus fettigen und verkochten Speisen.",
+     "Es ist ausgewogener, als sein Ruf vermuten lässt."
+    ],
+    "answer": 2,
+    "explanation": "Es gab täglich mindestens ein ausgewogenes Gericht; das Angebot sei „deutlich besser, als viele glauben“. Das schlechte Bild stamme „von vor dreißig Jahren“."
+   },
+   {
+    "question": "Was wurde in dem vierwöchigen Versuch verändert?",
+    "options": [
+     "der Preis des Gemüsegerichts",
+     "der Platz, an dem die Gerichte an der Ausgabe standen",
+     "die Information der Gäste durch Plakate"
+    ],
+    "answer": 1,
+    "explanation": "Verändert wurde nur „die Anordnung an der Essensausgabe“: Das Gemüsegericht stand vorn auf Augenhöhe. Preise, Rezepte und Hinweise blieben unverändert."
+   },
+   {
+    "question": "Weshalb steht sie einem Fleischverbot in der Mensa skeptisch gegenüber?",
+    "options": [
+     "Ein Teil der Gäste isst dann einfach woanders Fleisch.",
+     "Der Nutzen für das Klima ist nicht eindeutig belegt.",
+     "Pflanzliche Gerichte kommen bei Studierenden grundsätzlich schlecht an."
+    ],
+    "answer": 0,
+    "explanation": "Manche reagieren mit Trotz und gehen zum Imbiss: „Am Ende wird nicht weniger Fleisch gegessen, nur woanders.“ Den Nutzen für das Klima bezweifelt sie nicht, und pflanzliche Gerichte seien „gar nicht unbeliebt“."
+   },
+   {
+    "question": "Was empfiehlt sie gegen die Müdigkeit nach dem Mittagessen?",
+    "options": [
+     "das Mittagessen an langen Tagen auszulassen",
+     "nach dem Essen einen Kaffee zu trinken",
+     "leichter zu essen und sich danach kurz zu bewegen"
+    ],
+    "answer": 2,
+    "explanation": "Ihr Rat: eine kleinere Portion mit Hülsenfrüchten oder Vollkorn und danach zehn Minuten gehen. Das Auslassen „rächt sich“, Kaffee allein „hilft wenig“."
+   },
+   {
+    "question": "Welchen Vorteil hat es ihrer Ansicht nach, gemeinsam am Tisch zu essen?",
+    "options": [
+     "Man isst langsamer und kommt erholter aus der Pause.",
+     "Man kann sich dabei über die nächste Prüfung austauschen.",
+     "Man spart gegenüber dem Essen am Laptop Zeit."
+    ],
+    "answer": 0,
+    "explanation": "In Gesellschaft dauert die Mahlzeit länger, und wer über anderes als die Prüfung spricht, „kommt erholter zurück“. Zeit spart man am Laptop nur „scheinbar“."
+   },
+   {
+    "question": "Was fordert sie mit Blick auf die Preise?",
+    "options": [
+     "Alle Gerichte sollen für Studierende billiger werden.",
+     "Das Gericht mit der besten Zusammensetzung soll am wenigsten kosten.",
+     "Die Studierendenwerke sollen höhere Zuschüsse bekommen."
+    ],
+    "answer": 1,
+    "explanation": "„Das ausgewogenste Gericht des Tages sollte immer auch das günstigste sein.“ Sie betont, es gehe nicht um mehr Geld und nicht darum, alles billiger zu machen."
+   },
+   {
+    "question": "Was brauchen die Küchenteams ihrer Meinung nach vor allem?",
+    "options": [
+     "genauere zentrale Vorgaben für die Rezepte",
+     "zusätzliches Personal",
+     "mehr Freiheit bei den Rezepten und Weiterbildung"
+    ],
+    "answer": 2,
+    "explanation": "Sie verlangt „mehr Spielraum und mehr Fortbildung“. Zentrale Vorgaben sieht sie gerade als Problem, und „an mehr Personal allein liegt es nicht“."
+   },
+   {
+    "question": "Welchen Rat gibt sie Studierenden zum Schluss?",
+    "options": [
+     "auf Pommes möglichst ganz zu verzichten",
+     "sich eine einzige einfache Regel zur Gewohnheit zu machen",
+     "die Kalorien der Mahlzeiten im Blick zu behalten"
+    ],
+    "answer": 1,
+    "explanation": "Sie rät zu „einer einzigen kleinen Regel, die zur Gewohnheit wird“. Kalorien zählen lehnt sie ab, und Pommes darf man „ohne schlechtes Gewissen“ genießen."
+   }
+  ]
+ },
+ "hv3": {
+  "title": "Das Fahrrad und die Zukunft der Mobilität in Städten",
+  "intro": "Sie hören einen Vortrag aus der Ringvorlesung „Stadt im Wandel“. Ergänzen Sie beim Hören die Notizen auf den Folien.",
+  "speakers": {
+   "A": {
+    "name": "Dr. Katrin Seidel (Moderatorin)",
+    "voice": "f"
+   },
+   "B": {
+    "name": "Prof. Dr. Matthias Grewe",
+    "voice": "m"
+   }
+  },
+  "transcript": [
+   {
+    "speaker": "A",
+    "text": "Guten Abend und herzlich willkommen zur Ringvorlesung „Stadt im Wandel“. Heute geht es um ein Verkehrsmittel, das über zweihundert Jahre alt ist und trotzdem als Hoffnungsträger gilt. Ich freue mich sehr, dass Professor Matthias Grewe, Verkehrsplaner an unserer Hochschule, uns erklärt, welche Rolle das Fahrrad in der Stadt von morgen spielen kann. Herr Grewe, Sie haben das Wort."
+   },
+   {
+    "speaker": "B",
+    "text": "Vielen Dank, Frau Seidel, und guten Abend Ihnen allen. Ich gebe zu, ich bin heute mit dem Rad gekommen, alles andere wäre ja auch peinlich gewesen. Lassen Sie mich kurz sagen, was Sie erwartet. Ich beginne mit einem knappen Blick zurück. Dann frage ich, was eigentlich für das Fahrrad spricht, und drittens, was so viele Menschen trotzdem vom Radfahren abhält. Im vierten Teil zeige ich Ihnen, welche Maßnahmen nachweislich wirken, danach geht es um neue Fahrzeugtypen, und am Ende spreche ich über Konflikte, denn die gibt es natürlich auch."
+   },
+   {
+    "speaker": "B",
+    "text": "Zunächst also der Rückblick. Die Geschichte beginnt im Jahr achtzehnhundertsiebzehn mit der sogenannten Laufmaschine, einem Zweirad aus Holz, noch ohne Pedale, auf dem man sich mit den Füßen vom Boden abstieß. Um das Jahr neunzehnhundert war das Fahrrad dann schon ein Massenverkehrsmittel. Arbeiter fuhren damit in die Fabrik, und in vielen Städten prägten Fahrräder das Straßenbild. Das änderte sich nach dem Zweiten Weltkrieg gründlich. Ab den Fünfzigerjahren orientierte sich die Planung an einem neuen Leitbild, nämlich der autogerechten Stadt. Autogerecht, das hieß: Straßen wurden verbreitert, Kreuzungen für hohe Geschwindigkeiten gebaut, und das Fahrrad galt nur noch als Fahrzeug für Kinder und für Leute, die sich kein Auto leisten konnten. Mit den Folgen dieser Entscheidung leben wir bis heute."
+   },
+   {
+    "speaker": "B",
+    "text": "Damit komme ich zum zweiten Punkt: Was spricht für das Fahrrad? Ich nenne Ihnen drei Argumente. Das erste betrifft die Entfernungen. Wir stellen uns Autofahrten gern als lange Strecken vor. Tatsächlich ist in unseren Städten rund die Hälfte aller Autofahrten kürzer als fünf Kilometer. Rund die Hälfte! Und auf genau diesen Strecken ist das Fahrrad, wenn man von Tür zu Tür rechnet, also mit Parkplatzsuche, meistens das schnellste Verkehrsmittel. Das zweite Argument ist der Platz. Ein Auto steht im Durchschnitt dreiundzwanzig Stunden am Tag herum, und es braucht dafür etwa zwölf Quadratmeter. Auf der Fläche eines einzigen Autostellplatzes können Sie zehn Fahrräder abstellen. Zehn Fahrräder auf einem Stellplatz, in dicht bebauten Vierteln ist das ein gewaltiger Unterschied. Das dritte Argument, die Gesundheit, erwähne ich nur kurz, dazu hören Sie in zwei Wochen einen eigenen Vortrag."
+   },
+   {
+    "speaker": "B",
+    "text": "Wenn das alles so überzeugend ist, warum fahren dann nicht viel mehr Menschen Rad? Das ist mein dritter Punkt. Die meisten vermuten: wegen des Wetters oder weil die Wege zu weit sind. Beides spielt eine Rolle, aber eine kleinere, als man denkt. Das wichtigste Hindernis ist ein anderes, und das zeigen Befragungen immer wieder: Es ist das fehlende Sicherheitsgefühl. Die Menschen haben schlicht Angst, zwischen Autos und Lastwagen zu fahren. Frauen und ältere Menschen nennen diese Sorge übrigens besonders häufig. In der Verkehrsforschung teilen wir die Bevölkerung gern in vier Gruppen ein. Da gibt es eine winzige Gruppe der Furchtlosen, die fahren immer und überall, das ist nicht einmal ein Prozent. Dann die Geübten, etwa sieben Prozent. Rund ein Drittel will gar nicht Rad fahren, unter keinen Umständen. Und dazwischen liegt die größte Gruppe, die für uns in der Planung die interessanteste ist: die Interessierten, aber Besorgten. Das sind etwa sechzig Prozent. Sechzig Prozent der Menschen würden also gern Rad fahren, tun es aber nicht, weil sie sich unsicher fühlen. Für diese Gruppe müssen wir bauen, nicht für die Furchtlosen."
+   },
+   {
+    "speaker": "B",
+    "text": "Was also wirkt? Damit bin ich beim vierten Teil. Eine weiße Linie auf der Fahrbahn reicht nicht, das wissen wir inzwischen. Wer die Besorgten aufs Rad bringen will, braucht Radwege, die vom Autoverkehr baulich getrennt sind, also durch einen Bordstein, durch Poller oder durch einen Grünstreifen. Ebenso wichtig sind übersichtliche Kreuzungen, denn dort passieren die meisten schweren Unfälle. Bewährt haben sich zum Beispiel Ampeln, die dem Radverkehr einige Sekunden Vorsprung geben, damit abbiegende Lastwagen die Radfahrenden vor sich sehen und nicht neben sich. Und, ganz entscheidend: Die Wege müssen ein zusammenhängendes Netz bilden. Ein hervorragender Radweg, der nach achthundert Metern einfach aufhört, nützt wenig. Meine Arbeitsgruppe hat drei Jahre lang eine mittelgroße Stadt begleitet, die genau das umgesetzt hat. Vor dem Umbau wurden dort elf Prozent aller Wege mit dem Rad zurückgelegt. Nach drei Jahren lag der Anteil bei neunzehn Prozent. Von elf auf neunzehn Prozent in so kurzer Zeit, das hat selbst uns überrascht. Dazu kamen übrigens sichere Abstellanlagen am Bahnhof, denn wer Angst um sein Rad hat, lässt es zu Hause."
+   },
+   {
+    "speaker": "B",
+    "text": "Fünftens: neue Fahrzeuge. Zwei Entwicklungen verändern gerade, was mit dem Fahrrad möglich ist. Die erste ist das Pedelec, also das Fahrrad mit elektrischer Unterstützung. Mit einem normalen Rad fahren die meisten im Alltag Strecken bis zu fünf Kilometern. Mit dem Pedelec sind es etwa fünfzehn Kilometer, und Hügel oder Gegenwind spielen kaum noch eine Rolle. Damit wird das Rad plötzlich auch für Menschen interessant, die aus dem Umland in die Stadt pendeln. Der Preis ist allerdings noch ein Hindernis, ein gutes Pedelec kostet schnell so viel wie ein gebrauchter Kleinwagen. Die zweite Entwicklung ist das Lastenrad. Familien transportieren damit Kinder und Einkäufe, das kennen Sie aus dem Straßenbild. Wirtschaftlich bedeutender ist aber der Lieferverkehr. Paketdienste setzen Lastenräder zunehmend auf der sogenannten letzten Meile ein, also auf dem letzten Abschnitt vom Verteilzentrum im Stadtteil bis zur Haustür. Dort, in engen Straßen, ist ein Lieferwagen ohnehin im Nachteil."
+   },
+   {
+    "speaker": "B",
+    "text": "Ich komme zum letzten Punkt, den Konflikten. Der Straßenraum ist begrenzt. Wer dem Fahrrad mehr Platz gibt, muss ihn jemandem wegnehmen, und das sind in aller Regel Fahrspuren oder Parkplätze. Den heftigsten Widerstand erleben wir regelmäßig vom Einzelhandel. Die Sorge lautet: Ohne Parkplätze vor der Tür bleiben die Kunden weg. Wir haben das in einer Einkaufsstraße überprüft. Die Händlerinnen und Händler schätzten, dass mehr als die Hälfte ihrer Kundschaft mit dem Auto kommt. Tatsächlich war es knapp ein Viertel. Die große Mehrheit kam zu Fuß, mit dem Rad oder mit dem Bus. Als die Stadt dort später einen Teil der Parkplätze in Fahrradstellplätze und Sitzbänke umwandelte, gingen die Umsätze übrigens nicht zurück. Solche Zahlen nehmen einer Debatte viel Schärfe. Trotzdem will ich nichts schönreden: Für Handwerksbetriebe, Pflegedienste und Menschen, die schlecht zu Fuß sind, braucht es weiterhin Lösungen mit dem Auto."
+   },
+   {
+    "speaker": "B",
+    "text": "Mein Fazit ist deshalb bescheiden. Das Fahrrad wird die Verkehrsprobleme der Städte nicht allein lösen. Aber zusammen mit Bus und Bahn kann es einen großen Teil der kurzen Autofahrten ersetzen, wenn wir die Wege dafür bauen. Vielen Dank für Ihre Aufmerksamkeit."
+   },
+   {
+    "speaker": "A",
+    "text": "Herzlichen Dank, Herr Grewe, für diesen anschaulichen Vortrag. Wir haben jetzt noch Zeit für Ihre Fragen."
+   }
+  ],
+  "slides": [
+   {
+    "heading": "1. Rückblick",
+    "lines": [
+     "1817: Laufmaschine aus Holz, ohne Pedale",
+     "um 1900: Massenverkehrsmittel",
+     {
+      "label": "Leitbild der Planung ab den 1950er-Jahren:",
+      "solution": "die autogerechte Stadt",
+      "accept": [
+       "autogerecht"
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "2. Was spricht für das Fahrrad?",
+    "lines": [
+     {
+      "label": "Anteil der Autofahrten unter fünf Kilometern:",
+      "solution": "rund die Hälfte",
+      "accept": [
+       "hälfte",
+       "50",
+       "fünfzig",
+       "1 2"
+      ]
+     },
+     "auf diesen Strecken meist das schnellste Verkehrsmittel (von Tür zu Tür)",
+     "Ein Auto steht 23 Stunden am Tag.",
+     {
+      "label": "Auf einen Autostellplatz passen:",
+      "solution": "zehn Fahrräder",
+      "accept": [
+       "zehn",
+       "10"
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "3. Was hält vom Radfahren ab?",
+    "lines": [
+     "Wetter und Entfernung: geringere Rolle als vermutet",
+     {
+      "label": "Wichtigstes Hindernis:",
+      "solution": "fehlendes Sicherheitsgefühl",
+      "accept": [
+       "sicher",
+       "angst",
+       "gefähr",
+       "gefahr"
+      ]
+     },
+     "Vier Gruppen: Furchtlose – Geübte – Ablehnende – Interessierte, aber Besorgte",
+     {
+      "label": "Anteil der Interessierten, aber Besorgten:",
+      "solution": "etwa 60 Prozent",
+      "accept": [
+       "60",
+       "sechzig"
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "4. Was wirkt?",
+    "lines": [
+     {
+      "label": "Radwege müssen vom Autoverkehr …",
+      "solution": "baulich getrennt sein",
+      "accept": [
+       "trenn",
+       "abgegrenzt",
+       "bordstein",
+       "poller"
+      ]
+     },
+     "übersichtliche Kreuzungen, zusammenhängendes Netz",
+     "Beispielstadt: Radanteil vor dem Umbau 11 Prozent",
+     {
+      "label": "Radanteil nach drei Jahren:",
+      "solution": "19 Prozent",
+      "accept": [
+       "19",
+       "neunzehn"
+      ]
+     },
+     "sichere Abstellanlagen am Bahnhof"
+    ]
+   },
+   {
+    "heading": "5. Neue Fahrzeuge",
+    "lines": [
+     "normales Fahrrad: im Alltag bis fünf Kilometer",
+     {
+      "label": "Alltagsstrecken mit dem Pedelec:",
+      "solution": "etwa 15 Kilometer",
+      "accept": [
+       "15",
+       "fünfzehn"
+      ]
+     },
+     "Lastenrad: Kinder, Einkäufe, Lieferverkehr",
+     {
+      "label": "Einsatz bei Paketdiensten:",
+      "solution": "auf der letzten Meile",
+      "accept": [
+       "letzte meile",
+       "letzter meile",
+       "haustür"
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "6. Konflikte und Fazit",
+    "lines": [
+     "mehr Platz für Räder = weniger Fahrspuren oder Parkplätze",
+     "Schätzung des Einzelhandels: über die Hälfte der Kundschaft kommt mit dem Auto",
+     {
+      "label": "Tatsächlicher Anteil:",
+      "solution": "knapp ein Viertel",
+      "accept": [
+       "viertel",
+       "25",
+       "1 4"
+      ]
+     },
+     "Fazit: Das Fahrrad wirkt zusammen mit Bus und Bahn."
+    ]
+   }
+  ]
+ },
+ "sa": {
+  "topics": [
+   {
+    "title": "Auslandssemester als Pflicht?",
+    "task": "An einigen Hochschulen wird diskutiert, ob künftig alle Studierenden mindestens ein Semester im Ausland verbringen müssen. Die einen sehen darin eine unverzichtbare Erfahrung, die anderen eine unzumutbare Belastung. Schreiben Sie einen Text, in dem Sie das Für und Wider erörtern und Ihre eigene Position begründen.",
+    "points": [
+     "Welchen Gewinn bringt ein Auslandssemester – persönlich, fachlich, beruflich?",
+     "Für wen wäre eine Pflicht schwer oder gar nicht zu erfüllen?",
+     "Welche Alternativen zu einer Pflicht gibt es?",
+     "Wie ist die Situation in Ihrem Herkunftsland oder in Ihrem Fach?"
+    ],
+    "outline": [
+     "Einleitung: Auslandsaufenthalt als Höhepunkt des Studiums – soll er Pflicht werden?",
+     "Pro 1: Selbstständigkeit, Sprache, Umgang mit Unsicherheit",
+     "Pro 2: Erwartungen des Arbeitsmarkts; mehr Gerechtigkeit, wenn alle gehen können",
+     "Contra 1: Finanzierung, Verlust des Nebenjobs",
+     "Contra 2: Lebenslagen (Kinder, Pflege, Gesundheit); erzwungener Aufenthalt bringt wenig",
+     "Eigene Position: keine allgemeine Pflicht, aber Hürden abbauen (Stipendien, Anerkennung, kurze Formate)",
+     "Schluss: erreichbar für viele statt verbindlich für alle"
+    ],
+    "model": "Ein Semester in Lissabon, Krakau oder Seoul – für viele Studierende gehört der Auslandsaufenthalt zu den Höhepunkten des Studiums. An einigen Hochschulen wird inzwischen diskutiert, ob aus dieser Möglichkeit eine Pflicht für alle werden sollte. Im Folgenden möchte ich die wichtigsten Argumente beider Seiten abwägen und anschließend meine eigene Position darlegen.\n\nFür eine Pflicht spricht zunächst, dass ein Auslandssemester Fähigkeiten vermittelt, die sich im Hörsaal kaum erwerben lassen. Wer sich in einem fremden Land eine Wohnung suchen, Behördengänge erledigen und in einer anderen Sprache Referate halten muss, wird selbstständiger und lernt, mit Unsicherheit umzugehen. Hinzu kommt, dass Arbeitgeber in einer international vernetzten Wirtschaft Sprachkenntnisse und interkulturelle Erfahrung erwarten. Befürworter weisen außerdem darauf hin, dass bislang vor allem Studierende aus wohlhabenden Familien ins Ausland gehen. Eine Pflicht, so das Argument, würde die Hochschulen zwingen, allen den Aufenthalt zu ermöglichen, und damit für mehr Gerechtigkeit sorgen.\n\nDem stehen allerdings gewichtige Einwände gegenüber. Der wichtigste betrifft die Finanzierung: Selbst mit einem Stipendium reichen die Mittel in teuren Städten häufig nicht aus, und wer neben dem Studium arbeitet, verliert im Ausland seine Einnahmequelle. Darüber hinaus befinden sich nicht alle Studierenden in derselben Lebenslage. Eine Kommilitonin von mir zieht allein ein Kind groß; für sie wäre ein halbes Jahr in einem anderen Land schlicht nicht zu organisieren. Ähnliches gilt für Menschen, die Angehörige pflegen oder gesundheitlich eingeschränkt sind. Schließlich darf man bezweifeln, dass ein erzwungener Aufenthalt denselben Wert hat wie ein freiwilliger. Wer nur widerwillig fährt, bleibt womöglich unter Landsleuten und kehrt ohne nennenswerte Erfahrungen zurück.\n\nMeiner Ansicht nach überwiegen die Argumente gegen eine allgemeine Pflicht. Zwar bin ich überzeugt, dass ein Auslandssemester für die meisten ein großer Gewinn ist; ich selbst habe in meinem Jahr in Deutschland mehr gelernt als in jedem Seminar. Gerade deshalb halte ich Zwang jedoch für den falschen Weg. Sinnvoller wäre es, die Hürden abzubauen: durch höhere Stipendien, durch eine verlässliche Anerkennung der im Ausland erbrachten Leistungen und durch kürzere Formate wie Sommerschulen für diejenigen, die nicht lange fortbleiben können. In einzelnen Fächern, etwa in den Fremdsprachen, mag eine Pflicht dennoch berechtigt sein, sofern die Hochschule die Kosten trägt.\n\nZusammenfassend lässt sich sagen, dass Auslandserfahrung für möglichst viele erreichbar sein sollte, ohne für alle verbindlich zu werden. Eine Hochschule, die gute Bedingungen schafft, braucht keine Pflicht – ihre Studierenden gehen von selbst."
+   },
+   {
+    "title": "Nur noch vegetarisch in der Mensa?",
+    "task": "Das Studierendenparlament Ihrer Hochschule fordert, dass die Mensa aus Gründen des Klimaschutzes künftig ausschließlich vegetarische Gerichte anbietet. Viele Studierende und Lehrende begrüßen den Vorschlag, andere fühlen sich dadurch bevormundet. Schreiben Sie einen Text, in dem Sie das Für und Wider erörtern und Ihre eigene Position begründen.",
+    "points": [
+     "Welche Gründe sprechen für eine rein vegetarische Mensa?",
+     "Welche Einwände haben die Gegner?",
+     "Ist ein Verbot das richtige Mittel, um Gewohnheiten zu ändern?",
+     "Welche anderen Lösungen wären denkbar?"
+    ],
+    "outline": [
+     "Einleitung: Forderung des Studierendenparlaments, hitzige Debatte",
+     "Pro 1: Klimaschutz – große Wirkung durch viele Mahlzeiten",
+     "Pro 2: Vorbildfunktion der Hochschule, einfacherer und günstigerer Betrieb",
+     "Contra 1: Bevormundung erwachsener Menschen",
+     "Contra 2: Ausweichen auf den Imbiss, fehlende Einnahmen, weniger Auswahl für Studierende mit wenig Geld",
+     "Eigene Position: Ziel richtig, Verbot falsch – Mittelweg (Angebot ausbauen, Preise, Platzierung, Fleisch nur an einzelnen Tagen)",
+     "Schluss: überzeugen statt vorschreiben"
+    ],
+    "model": "Kaum ein Thema wird an Hochschulen so leidenschaftlich diskutiert wie das Essen. Die Forderung des Studierendenparlaments, in der Mensa künftig nur noch vegetarische Gerichte anzubieten, hat diese Debatte neu entfacht. Ob ein solcher Schritt sinnvoll wäre, soll im Folgenden erörtert werden.\n\nDie Befürworter können sich auf gute Gründe stützen. An erster Stelle steht der Klimaschutz: Die Erzeugung von Fleisch verursacht erheblich mehr Treibhausgase und verbraucht mehr Fläche und Wasser als der Anbau pflanzlicher Lebensmittel. Eine Mensa, die täglich mehrere tausend Mahlzeiten ausgibt, könnte also mit einer einzigen Entscheidung viel bewirken. Ein weiteres Argument lautet, dass eine Hochschule als Ort der Wissenschaft mit gutem Beispiel vorangehen sollte, statt die Erkenntnisse ihrer eigenen Forschung zu ignorieren. Nicht zuletzt wäre der Betrieb einfacher und möglicherweise günstiger, da Fleisch zu den teuersten Zutaten gehört.\n\nAuf der anderen Seite gibt es ernst zu nehmende Bedenken. Viele Studierende empfinden ein Verbot als Bevormundung. Erwachsene Menschen, so der Einwand, sollten selbst entscheiden dürfen, was sie essen. Außerdem ist fraglich, ob die Maßnahme ihr Ziel überhaupt erreicht. Wer auf sein Schnitzel nicht verzichten will, geht eben zum Imbiss an der nächsten Ecke; dem Klima ist damit nicht geholfen, der Mensa aber fehlen die Einnahmen. Hinzu kommt, dass die Mensa für Studierende mit wenig Geld oft die einzige warme Mahlzeit des Tages bietet. Je kleiner die Auswahl, desto eher bleiben diejenigen fern, denen das Angebot nicht zusagt.\n\nIch persönlich halte das Ziel für richtig, den Weg jedoch für falsch. Dass wir weniger Fleisch essen sollten, steht für mich außer Frage. Ich bezweifle aber, dass sich Gewohnheiten durch Verbote ändern lassen; meist erzeugen sie vor allem Widerstand. Erfolgversprechender erscheint mir ein Mittelweg. Die Mensa könnte das vegetarische Angebot deutlich ausbauen, es an der Ausgabe an die erste Stelle rücken und günstiger machen als die Fleischgerichte. Fleisch gäbe es dann nur noch an zwei oder drei Tagen in der Woche, in besserer Qualität und zu einem höheren Preis. An der Universität meiner Heimatstadt wurde genau dies ausprobiert, und nach einem Jahr wählte die Mehrheit der Gäste freiwillig das pflanzliche Gericht.\n\nAbschließend lässt sich festhalten, dass die Forderung auf ein reales Problem hinweist, aber über das Ziel hinausschießt. Eine Mensa, die überzeugt, statt vorzuschreiben, erreicht für das Klima am Ende vermutlich mehr – und behält ihre Gäste."
+   }
+  ]
+ },
+ "ma": {
+  "praesentation": [
+   {
+    "title": "Stellen Sie einen Beruf vor, der sich durch die Technik stark verändert hat.",
+    "points": [
+     "Wie sah die Arbeit in diesem Beruf früher aus?",
+     "Welche technische Entwicklung hat ihn verändert, und wie?",
+     "Was haben die Beschäftigten dadurch gewonnen, was verloren?",
+     "Wie könnte der Beruf in zwanzig Jahren aussehen?"
+    ],
+    "outline": [
+     "Einstieg: ein konkretes Bild, z. B. eine Landwirtin, die den Melkroboter vom Handy aus überwacht",
+     "Früher: körperlich schwere Arbeit, feste Zeiten, Erfahrungswissen",
+     "Der Wandel: Maschinen, Sensoren und Software übernehmen Routinearbeiten",
+     "Folgen: weniger körperliche Belastung, aber neue Anforderungen (Daten auswerten, hohe Investitionen)",
+     "Ausblick: Welche Aufgaben bleiben beim Menschen?",
+     "Schluss: eigene Einschätzung und Überleitung zu den Fragen"
+    ]
+   },
+   {
+    "title": "Stellen Sie eine Tradition aus Ihrem Herkunftsland vor und erläutern Sie, welche Bedeutung sie heute hat.",
+    "points": [
+     "Worin besteht die Tradition, und wann wird sie gepflegt?",
+     "Woher stammt sie?",
+     "Wie hat sie sich im Lauf der Zeit verändert?",
+     "Was bedeutet sie jungen Menschen heute – und Ihnen persönlich?"
+    ],
+    "outline": [
+     "Einstieg: eine persönliche Erinnerung an das Fest oder den Brauch",
+     "Beschreibung: Wer macht was, wann und wo?",
+     "Ursprung: religiöser, landwirtschaftlicher oder historischer Hintergrund",
+     "Wandel: Stadt und Land, Kommerz, soziale Medien, Leben im Ausland",
+     "Bedeutung heute: Gemeinschaft und Identität oder nur noch Folklore?",
+     "Schluss: Warum ich die Tradition (nicht) weitergeben möchte"
+    ]
+   }
+  ],
+  "fragen": [
+   "Sie haben gesagt, dass sich die Anforderungen verändert haben. Könnten Sie dafür noch ein Beispiel nennen?",
+   "Was hat Sie persönlich an diesem Thema am meisten überrascht?",
+   "Gibt es in Deutschland etwas Vergleichbares, und worin liegt der Unterschied?",
+   "Wie sehen ältere Menschen in Ihrem Umfeld diese Entwicklung?"
+  ],
+  "diskussion": {
+   "these": "Wer nie gereist ist, kann die Welt nur aus zweiter Hand kennen – und wer ständig reist, lernt sie oft auch nicht besser kennen.",
+   "pro": [
+    "Eigene Erfahrung ist durch Bücher und Filme nicht zu ersetzen: Gerüche, Gespräche, Missverständnisse.",
+    "Wer fremd ist, sieht die eigene Kultur mit anderen Augen und stellt Selbstverständliches infrage.",
+    "Kurzreisen von Sehenswürdigkeit zu Sehenswürdigkeit bestätigen häufig nur die Bilder, die man schon im Kopf hatte.",
+    "Bildend ist nicht die Zahl der Länder, sondern die Zeit und die Aufmerksamkeit, die man sich nimmt."
+   ],
+   "contra": [
+    "Reisen ist eine Frage des Geldes: Bildung darf nicht davon abhängen, was man sich leisten kann.",
+    "Auch durch Lesen, Sprachenlernen und Begegnungen vor Ort kann man andere Lebenswelten gründlich kennenlernen.",
+    "Selbst eine kurze Reise kann einen Anstoß geben, der lange nachwirkt.",
+    "Viele große Gelehrte haben ihre Heimatstadt kaum verlassen und trotzdem weit gedacht."
+   ]
+  }
+ }
+}

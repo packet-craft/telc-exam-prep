@@ -1,0 +1,522 @@
+{
+ "mt-01/hv1/0": {
+  "file": "assets/audio/pruefung/mt-01/hv1/0.mp3",
+  "hash": "abd7a3c94180"
+ },
+ "mt-01/hv1/1": {
+  "file": "assets/audio/pruefung/mt-01/hv1/1.mp3",
+  "hash": "705b548d5ac3"
+ },
+ "mt-01/hv1/2": {
+  "file": "assets/audio/pruefung/mt-01/hv1/2.mp3",
+  "hash": "4bb191a2a900"
+ },
+ "mt-01/hv1/3": {
+  "file": "assets/audio/pruefung/mt-01/hv1/3.mp3",
+  "hash": "4b2032cb4d33"
+ },
+ "mt-01/hv1/4": {
+  "file": "assets/audio/pruefung/mt-01/hv1/4.mp3",
+  "hash": "476abd7e93c5"
+ },
+ "mt-01/hv1/5": {
+  "file": "assets/audio/pruefung/mt-01/hv1/5.mp3",
+  "hash": "e59a29ef137e"
+ },
+ "mt-01/hv1/6": {
+  "file": "assets/audio/pruefung/mt-01/hv1/6.mp3",
+  "hash": "5f8420093bf5"
+ },
+ "mt-01/hv1/7": {
+  "file": "assets/audio/pruefung/mt-01/hv1/7.mp3",
+  "hash": "85a184666f1a"
+ },
+ "mt-01/hv2": {
+  "file": "assets/audio/pruefung/mt-01/hv2.mp3",
+  "hash": "b8feb4ad007b"
+ },
+ "mt-01/hv3": {
+  "file": "assets/audio/pruefung/mt-01/hv3.mp3",
+  "hash": "11ba55befa4b"
+ },
+ "mt-02/hv1/0": {
+  "file": "assets/audio/pruefung/mt-02/hv1/0.mp3",
+  "hash": "266b34676b37"
+ },
+ "mt-02/hv1/1": {
+  "file": "assets/audio/pruefung/mt-02/hv1/1.mp3",
+  "hash": "1d381dde2cb8"
+ },
+ "mt-02/hv1/2": {
+  "file": "assets/audio/pruefung/mt-02/hv1/2.mp3",
+  "hash": "7afa015cc86f"
+ },
+ "mt-02/hv1/3": {
+  "file": "assets/audio/pruefung/mt-02/hv1/3.mp3",
+  "hash": "00f532e3abe0"
+ },
+ "mt-02/hv1/4": {
+  "file": "assets/audio/pruefung/mt-02/hv1/4.mp3",
+  "hash": "c60d3c148304"
+ },
+ "mt-02/hv1/5": {
+  "file": "assets/audio/pruefung/mt-02/hv1/5.mp3",
+  "hash": "cf9061aad754"
+ },
+ "mt-02/hv1/6": {
+  "file": "assets/audio/pruefung/mt-02/hv1/6.mp3",
+  "hash": "eec549aa3781"
+ },
+ "mt-02/hv1/7": {
+  "file": "assets/audio/pruefung/mt-02/hv1/7.mp3",
+  "hash": "fa230c6be597"
+ },
+ "mt-02/hv2": {
+  "file": "assets/audio/pruefung/mt-02/hv2.mp3",
+  "hash": "572674905d0a"
+ },
+ "mt-02/hv3": {
+  "file": "assets/audio/pruefung/mt-02/hv3.mp3",
+  "hash": "1681321a881e"
+ },
+ "mt-03/hv1/0": {
+  "file": "assets/audio/pruefung/mt-03/hv1/0.mp3",
+  "hash": "e53ab3f89600"
+ },
+ "mt-03/hv1/1": {
+  "file": "assets/audio/pruefung/mt-03/hv1/1.mp3",
+  "hash": "98356be4aef1"
+ },
+ "mt-03/hv1/2": {
+  "file": "assets/audio/pruefung/mt-03/hv1/2.mp3",
+  "hash": "1fc3a13a0d90"
+ },
+ "mt-03/hv1/3": {
+  "file": "assets/audio/pruefung/mt-03/hv1/3.mp3",
+  "hash": "8e9b5c214290"
+ },
+ "mt-03/hv1/4": {
+  "file": "assets/audio/pruefung/mt-03/hv1/4.mp3",
+  "hash": "e454ca2d2397"
+ },
+ "mt-03/hv1/5": {
+  "file": "assets/audio/pruefung/mt-03/hv1/5.mp3",
+  "hash": "91c1d3554d11"
+ },
+ "mt-03/hv1/6": {
+  "file": "assets/audio/pruefung/mt-03/hv1/6.mp3",
+  "hash": "1553e483ce3e"
+ },
+ "mt-03/hv1/7": {
+  "file": "assets/audio/pruefung/mt-03/hv1/7.mp3",
+  "hash": "b276e310c22f"
+ },
+ "mt-03/hv2": {
+  "file": "assets/audio/pruefung/mt-03/hv2.mp3",
+  "hash": "ff1e934b3737"
+ },
+ "mt-03/hv3": {
+  "file": "assets/audio/pruefung/mt-03/hv3.mp3",
+  "hash": "98769f0ac3f1"
+ },
+ "mt-04/hv1/0": {
+  "file": "assets/audio/pruefung/mt-04/hv1/0.mp3",
+  "hash": "bdf686bfdba3"
+ },
+ "mt-04/hv1/1": {
+  "file": "assets/audio/pruefung/mt-04/hv1/1.mp3",
+  "hash": "2c031250dd87"
+ },
+ "mt-04/hv1/2": {
+  "file": "assets/audio/pruefung/mt-04/hv1/2.mp3",
+  "hash": "51def3f40510"
+ },
+ "mt-04/hv1/3": {
+  "file": "assets/audio/pruefung/mt-04/hv1/3.mp3",
+  "hash": "e1b477bdf7b1"
+ },
+ "mt-04/hv1/4": {
+  "file": "assets/audio/pruefung/mt-04/hv1/4.mp3",
+  "hash": "e6a636c161ea"
+ },
+ "mt-04/hv1/5": {
+  "file": "assets/audio/pruefung/mt-04/hv1/5.mp3",
+  "hash": "4a3211bb3710"
+ },
+ "mt-04/hv1/6": {
+  "file": "assets/audio/pruefung/mt-04/hv1/6.mp3",
+  "hash": "47f853b61a63"
+ },
+ "mt-04/hv1/7": {
+  "file": "assets/audio/pruefung/mt-04/hv1/7.mp3",
+  "hash": "e0d95d926a02"
+ },
+ "mt-04/hv2": {
+  "file": "assets/audio/pruefung/mt-04/hv2.mp3",
+  "hash": "99c7f8657d7e"
+ },
+ "mt-04/hv3": {
+  "file": "assets/audio/pruefung/mt-04/hv3.mp3",
+  "hash": "697f81dd5763"
+ },
+ "mt-05/hv1/0": {
+  "file": "assets/audio/pruefung/mt-05/hv1/0.mp3",
+  "hash": "344d375b08ab"
+ },
+ "mt-05/hv1/1": {
+  "file": "assets/audio/pruefung/mt-05/hv1/1.mp3",
+  "hash": "9083088e305f"
+ },
+ "mt-05/hv1/2": {
+  "file": "assets/audio/pruefung/mt-05/hv1/2.mp3",
+  "hash": "f08c1da49983"
+ },
+ "mt-05/hv1/3": {
+  "file": "assets/audio/pruefung/mt-05/hv1/3.mp3",
+  "hash": "17ae4da068b9"
+ },
+ "mt-05/hv1/4": {
+  "file": "assets/audio/pruefung/mt-05/hv1/4.mp3",
+  "hash": "c3ffa1ab8c92"
+ },
+ "mt-05/hv1/5": {
+  "file": "assets/audio/pruefung/mt-05/hv1/5.mp3",
+  "hash": "8d48307818c7"
+ },
+ "mt-05/hv1/6": {
+  "file": "assets/audio/pruefung/mt-05/hv1/6.mp3",
+  "hash": "eb5b8f232514"
+ },
+ "mt-05/hv1/7": {
+  "file": "assets/audio/pruefung/mt-05/hv1/7.mp3",
+  "hash": "6024d165e15d"
+ },
+ "mt-05/hv2": {
+  "file": "assets/audio/pruefung/mt-05/hv2.mp3",
+  "hash": "4b5cb45a85ff"
+ },
+ "mt-05/hv3": {
+  "file": "assets/audio/pruefung/mt-05/hv3.mp3",
+  "hash": "0a7de025207a"
+ },
+ "mt-06/hv1/0": {
+  "file": "assets/audio/pruefung/mt-06/hv1/0.mp3",
+  "hash": "0d1442ccd4d6"
+ },
+ "mt-06/hv1/1": {
+  "file": "assets/audio/pruefung/mt-06/hv1/1.mp3",
+  "hash": "319e70c6b3e3"
+ },
+ "mt-06/hv1/2": {
+  "file": "assets/audio/pruefung/mt-06/hv1/2.mp3",
+  "hash": "63ae1a480b58"
+ },
+ "mt-06/hv1/3": {
+  "file": "assets/audio/pruefung/mt-06/hv1/3.mp3",
+  "hash": "86ed499a8c56"
+ },
+ "mt-06/hv1/4": {
+  "file": "assets/audio/pruefung/mt-06/hv1/4.mp3",
+  "hash": "91cb9a5e8116"
+ },
+ "mt-06/hv1/5": {
+  "file": "assets/audio/pruefung/mt-06/hv1/5.mp3",
+  "hash": "cd6b67735312"
+ },
+ "mt-06/hv1/6": {
+  "file": "assets/audio/pruefung/mt-06/hv1/6.mp3",
+  "hash": "c57c2cf0df2b"
+ },
+ "mt-06/hv1/7": {
+  "file": "assets/audio/pruefung/mt-06/hv1/7.mp3",
+  "hash": "17260f337c29"
+ },
+ "mt-06/hv2": {
+  "file": "assets/audio/pruefung/mt-06/hv2.mp3",
+  "hash": "ebbe957d1b42"
+ },
+ "mt-06/hv3": {
+  "file": "assets/audio/pruefung/mt-06/hv3.mp3",
+  "hash": "aa5de483cff5"
+ },
+ "mt-07/hv1/0": {
+  "file": "assets/audio/pruefung/mt-07/hv1/0.mp3",
+  "hash": "41d82cca436b"
+ },
+ "mt-07/hv1/1": {
+  "file": "assets/audio/pruefung/mt-07/hv1/1.mp3",
+  "hash": "0c6bae3e56f2"
+ },
+ "mt-07/hv1/2": {
+  "file": "assets/audio/pruefung/mt-07/hv1/2.mp3",
+  "hash": "da9c4728e861"
+ },
+ "mt-07/hv1/3": {
+  "file": "assets/audio/pruefung/mt-07/hv1/3.mp3",
+  "hash": "ad49785b2041"
+ },
+ "mt-07/hv1/4": {
+  "file": "assets/audio/pruefung/mt-07/hv1/4.mp3",
+  "hash": "5b2d5a459d30"
+ },
+ "mt-07/hv1/5": {
+  "file": "assets/audio/pruefung/mt-07/hv1/5.mp3",
+  "hash": "b369482d3b27"
+ },
+ "mt-07/hv1/6": {
+  "file": "assets/audio/pruefung/mt-07/hv1/6.mp3",
+  "hash": "af8991e46ae8"
+ },
+ "mt-07/hv1/7": {
+  "file": "assets/audio/pruefung/mt-07/hv1/7.mp3",
+  "hash": "df63662b7251"
+ },
+ "mt-07/hv2": {
+  "file": "assets/audio/pruefung/mt-07/hv2.mp3",
+  "hash": "64e5a6ff2dcf"
+ },
+ "mt-07/hv3": {
+  "file": "assets/audio/pruefung/mt-07/hv3.mp3",
+  "hash": "c16b2a5d43b8"
+ },
+ "mt-08/hv1/0": {
+  "file": "assets/audio/pruefung/mt-08/hv1/0.mp3",
+  "hash": "d01cf00ab7c4"
+ },
+ "mt-08/hv1/1": {
+  "file": "assets/audio/pruefung/mt-08/hv1/1.mp3",
+  "hash": "f89c6fa9a8e5"
+ },
+ "mt-08/hv1/2": {
+  "file": "assets/audio/pruefung/mt-08/hv1/2.mp3",
+  "hash": "f00ea9650bf0"
+ },
+ "mt-08/hv1/3": {
+  "file": "assets/audio/pruefung/mt-08/hv1/3.mp3",
+  "hash": "bc32dd43c361"
+ },
+ "mt-08/hv1/4": {
+  "file": "assets/audio/pruefung/mt-08/hv1/4.mp3",
+  "hash": "7f4ed826cdd5"
+ },
+ "mt-08/hv1/5": {
+  "file": "assets/audio/pruefung/mt-08/hv1/5.mp3",
+  "hash": "bcdc44940ff8"
+ },
+ "mt-08/hv1/6": {
+  "file": "assets/audio/pruefung/mt-08/hv1/6.mp3",
+  "hash": "febe88119def"
+ },
+ "mt-08/hv1/7": {
+  "file": "assets/audio/pruefung/mt-08/hv1/7.mp3",
+  "hash": "e5ccdc06acb0"
+ },
+ "mt-08/hv2": {
+  "file": "assets/audio/pruefung/mt-08/hv2.mp3",
+  "hash": "e9c93b779734"
+ },
+ "mt-08/hv3": {
+  "file": "assets/audio/pruefung/mt-08/hv3.mp3",
+  "hash": "b68511017b8e"
+ },
+ "mt-09/hv1/0": {
+  "file": "assets/audio/pruefung/mt-09/hv1/0.mp3",
+  "hash": "c761445f19b6"
+ },
+ "mt-09/hv1/1": {
+  "file": "assets/audio/pruefung/mt-09/hv1/1.mp3",
+  "hash": "5c5b2cc85a0b"
+ },
+ "mt-09/hv1/2": {
+  "file": "assets/audio/pruefung/mt-09/hv1/2.mp3",
+  "hash": "33fff0aa629a"
+ },
+ "mt-09/hv1/3": {
+  "file": "assets/audio/pruefung/mt-09/hv1/3.mp3",
+  "hash": "a03e764cf541"
+ },
+ "mt-09/hv1/4": {
+  "file": "assets/audio/pruefung/mt-09/hv1/4.mp3",
+  "hash": "933b0dbe59ff"
+ },
+ "mt-09/hv1/5": {
+  "file": "assets/audio/pruefung/mt-09/hv1/5.mp3",
+  "hash": "d6806448a751"
+ },
+ "mt-09/hv1/6": {
+  "file": "assets/audio/pruefung/mt-09/hv1/6.mp3",
+  "hash": "4359fe47d25d"
+ },
+ "mt-09/hv1/7": {
+  "file": "assets/audio/pruefung/mt-09/hv1/7.mp3",
+  "hash": "2a0e95bea1b4"
+ },
+ "mt-09/hv2": {
+  "file": "assets/audio/pruefung/mt-09/hv2.mp3",
+  "hash": "515546005024"
+ },
+ "mt-09/hv3": {
+  "file": "assets/audio/pruefung/mt-09/hv3.mp3",
+  "hash": "1469e4b18eb0"
+ },
+ "mt-10/hv1/0": {
+  "file": "assets/audio/pruefung/mt-10/hv1/0.mp3",
+  "hash": "7b5ab922e056"
+ },
+ "mt-10/hv1/1": {
+  "file": "assets/audio/pruefung/mt-10/hv1/1.mp3",
+  "hash": "3c5e8a62473a"
+ },
+ "mt-10/hv1/2": {
+  "file": "assets/audio/pruefung/mt-10/hv1/2.mp3",
+  "hash": "df73d4d34385"
+ },
+ "mt-10/hv1/3": {
+  "file": "assets/audio/pruefung/mt-10/hv1/3.mp3",
+  "hash": "bf0ee77bbb0d"
+ },
+ "mt-10/hv1/4": {
+  "file": "assets/audio/pruefung/mt-10/hv1/4.mp3",
+  "hash": "3bf6971d071f"
+ },
+ "mt-10/hv1/5": {
+  "file": "assets/audio/pruefung/mt-10/hv1/5.mp3",
+  "hash": "8488e1b9ca01"
+ },
+ "mt-10/hv1/6": {
+  "file": "assets/audio/pruefung/mt-10/hv1/6.mp3",
+  "hash": "14adc81c8f43"
+ },
+ "mt-10/hv1/7": {
+  "file": "assets/audio/pruefung/mt-10/hv1/7.mp3",
+  "hash": "3d3ea7ab530f"
+ },
+ "mt-10/hv2": {
+  "file": "assets/audio/pruefung/mt-10/hv2.mp3",
+  "hash": "d8376054a7ba"
+ },
+ "mt-10/hv3": {
+  "file": "assets/audio/pruefung/mt-10/hv3.mp3",
+  "hash": "b8dbad4a1aee"
+ },
+ "training/hoeren-1/h1-1-4/0": {
+  "file": "assets/audio/pruefung/training/hoeren-1/h1-1-4/0.mp3",
+  "hash": "cdff437df54a"
+ },
+ "training/hoeren-1/h1-1-4/1": {
+  "file": "assets/audio/pruefung/training/hoeren-1/h1-1-4/1.mp3",
+  "hash": "2fb79f33fa8f"
+ },
+ "training/hoeren-1/h1-1-4/2": {
+  "file": "assets/audio/pruefung/training/hoeren-1/h1-1-4/2.mp3",
+  "hash": "f763dd14305a"
+ },
+ "training/hoeren-1/h1-3-1/0": {
+  "file": "assets/audio/pruefung/training/hoeren-1/h1-3-1/0.mp3",
+  "hash": "de5c20bf51fd"
+ },
+ "training/hoeren-1/h1-3-1/1": {
+  "file": "assets/audio/pruefung/training/hoeren-1/h1-3-1/1.mp3",
+  "hash": "ce3969c4f013"
+ },
+ "training/hoeren-1/h1-3-1/2": {
+  "file": "assets/audio/pruefung/training/hoeren-1/h1-3-1/2.mp3",
+  "hash": "c5746c596a52"
+ },
+ "training/hoeren-1/h1-3-1/3": {
+  "file": "assets/audio/pruefung/training/hoeren-1/h1-3-1/3.mp3",
+  "hash": "1a9d2f4f0850"
+ },
+ "training/hoeren-1/h1-3-1/4": {
+  "file": "assets/audio/pruefung/training/hoeren-1/h1-3-1/4.mp3",
+  "hash": "c12b35e5180e"
+ },
+ "training/hoeren-1/h1-4-2/0": {
+  "file": "assets/audio/pruefung/training/hoeren-1/h1-4-2/0.mp3",
+  "hash": "1b822e85fab2"
+ },
+ "training/hoeren-1/h1-4-2/1": {
+  "file": "assets/audio/pruefung/training/hoeren-1/h1-4-2/1.mp3",
+  "hash": "2d62a6a3003c"
+ },
+ "training/hoeren-1/h1-4-2/2": {
+  "file": "assets/audio/pruefung/training/hoeren-1/h1-4-2/2.mp3",
+  "hash": "ccb85850a610"
+ },
+ "training/hoeren-1/h1-4-2/3": {
+  "file": "assets/audio/pruefung/training/hoeren-1/h1-4-2/3.mp3",
+  "hash": "94f81fc6ea81"
+ },
+ "training/hoeren-1/h1-4-2/4": {
+  "file": "assets/audio/pruefung/training/hoeren-1/h1-4-2/4.mp3",
+  "hash": "ada7a847c9d3"
+ },
+ "training/hoeren-1/h1-4-2/5": {
+  "file": "assets/audio/pruefung/training/hoeren-1/h1-4-2/5.mp3",
+  "hash": "ee36f54df42a"
+ },
+ "training/hoeren-1/h1-5-2/0": {
+  "file": "assets/audio/pruefung/training/hoeren-1/h1-5-2/0.mp3",
+  "hash": "9dceb682c05f"
+ },
+ "training/hoeren-1/h1-5-2/1": {
+  "file": "assets/audio/pruefung/training/hoeren-1/h1-5-2/1.mp3",
+  "hash": "096b91250097"
+ },
+ "training/hoeren-1/h1-5-2/2": {
+  "file": "assets/audio/pruefung/training/hoeren-1/h1-5-2/2.mp3",
+  "hash": "16519c979a89"
+ },
+ "training/hoeren-1/h1-5-2/3": {
+  "file": "assets/audio/pruefung/training/hoeren-1/h1-5-2/3.mp3",
+  "hash": "313066f43841"
+ },
+ "training/hoeren-1/h1-5-2/4": {
+  "file": "assets/audio/pruefung/training/hoeren-1/h1-5-2/4.mp3",
+  "hash": "ad268f4b6aaa"
+ },
+ "training/hoeren-1/h1-5-2/5": {
+  "file": "assets/audio/pruefung/training/hoeren-1/h1-5-2/5.mp3",
+  "hash": "9449f9b27fd4"
+ },
+ "training/hoeren-1/h1-5-2/6": {
+  "file": "assets/audio/pruefung/training/hoeren-1/h1-5-2/6.mp3",
+  "hash": "226bdb2596c2"
+ },
+ "training/hoeren-1/h1-5-2/7": {
+  "file": "assets/audio/pruefung/training/hoeren-1/h1-5-2/7.mp3",
+  "hash": "d9bd76e7ef01"
+ },
+ "training/hoeren-2/h2-11": {
+  "file": "assets/audio/pruefung/training/hoeren-2/h2-11.mp3",
+  "hash": "03f6fd818df4"
+ },
+ "training/hoeren-2/h2-14": {
+  "file": "assets/audio/pruefung/training/hoeren-2/h2-14.mp3",
+  "hash": "3ea0f0b22a93"
+ },
+ "training/hoeren-2/h2-18": {
+  "file": "assets/audio/pruefung/training/hoeren-2/h2-18.mp3",
+  "hash": "ca7d3d325012"
+ },
+ "training/hoeren-2/h2-3": {
+  "file": "assets/audio/pruefung/training/hoeren-2/h2-3.mp3",
+  "hash": "3170dc7be30c"
+ },
+ "training/hoeren-3/h3-11": {
+  "file": "assets/audio/pruefung/training/hoeren-3/h3-11.mp3",
+  "hash": "bfd5d9d86f85"
+ },
+ "training/hoeren-3/h3-14": {
+  "file": "assets/audio/pruefung/training/hoeren-3/h3-14.mp3",
+  "hash": "a7d6bb21a0d5"
+ },
+ "training/hoeren-3/h3-18": {
+  "file": "assets/audio/pruefung/training/hoeren-3/h3-18.mp3",
+  "hash": "7f9220304eec"
+ },
+ "training/hoeren-3/h3-3": {
+  "file": "assets/audio/pruefung/training/hoeren-3/h3-3.mp3",
+  "hash": "aa7a9c70be03"
+ }
+}

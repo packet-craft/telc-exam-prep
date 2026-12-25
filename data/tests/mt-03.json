@@ -1,0 +1,938 @@
+{
+ "id": "mt-03",
+ "title": "Modelltest 3",
+ "description": "Ein Modelltest auf Prüfungsniveau rund um Prokrastination, Studienfinanzierung, Insektensterben, Plagiate, Ehrenamt, Stadtplanung und Stress.",
+ "color": "peach",
+ "difficulty": "pruefung",
+ "lv1": {
+  "title": "Morgen, ganz bestimmt",
+  "text": "Die Hausarbeit ist in drei Wochen fällig, das Thema steht seit Langem fest, und doch wird an diesem Nachmittag zuerst die Küche geputzt, dann das Bücherregal neu sortiert und schließlich ein Dokumentarfilm über Tiefseefische angesehen. Fast alle Studierenden kennen solche Tage. {1} Fachleute sprechen dann von Prokrastination, einem Verhalten, das mit Bequemlichkeit weit weniger zu tun hat, als man lange annahm.\n\nWer aufschiebt, ist nämlich selten untätig. Die Psychologin Carla Wendhoff, die an einer norddeutschen Universität eine Beratungsstelle für Betroffene leitet, beobachtet eher das Gegenteil: Ihre Klientinnen und Klienten seien oft den ganzen Tag beschäftigt, nur eben nicht mit dem, was eigentlich ansteht. {2} Das Aufschieben dient demnach vor allem dazu, unangenehme Gefühle zu vermeiden. Die Erleichterung stellt sich sofort ein, der Preis wird erst später fällig.\n\nWarum fällt gerade das Studium so vielen Menschen in dieser Hinsicht schwer? Ein Grund liegt in der Art der Aufgaben. Eine Abschlussarbeit ist groß, ihr Ende liegt in weiter Ferne, und niemand kontrolliert, ob man am Dienstag tatsächlich drei Seiten geschrieben hat. {3} Dort gibt es feste Arbeitszeiten, Kolleginnen und Kollegen, die auf Ergebnisse warten, und Vorgesetzte, die nachfragen. An der Hochschule müssen Studierende diese äußere Struktur selbst herstellen, und das hat ihnen in der Schule niemand beigebracht.\n\nHinzu kommt ein Denkfehler, den die Forschung gut belegt hat: Menschen unterschätzen regelmäßig, wie lange sie für eine Aufgabe brauchen werden. {4} Wer so rechnet, beginnt zu spät und gerät am Ende unter enormen Druck. Manche behaupten, gerade unter diesem Druck entstünden ihre besten Texte. Untersuchungen stützen diese Selbsteinschätzung allerdings nicht: Arbeiten, die in letzter Minute entstanden sind, werden im Durchschnitt schlechter bewertet als solche, für die genug Zeit zum Überarbeiten blieb.\n\nWas also hilft? Gute Vorsätze allein bewirken wenig, darin sind sich die Fachleute einig. Bewährt haben sich dagegen kleine, genau festgelegte Schritte. {5} Ein solcher Plan nimmt der Aufgabe ihren Schrecken, weil er nur einen überschaubaren Anfang verlangt. Wendhoff rät ihren Klienten außerdem, die Arbeitszeit bewusst zu begrenzen. Wer sich nur zwei Stunden am Tag erlaubt, empfindet das Schreiben nicht mehr als endlose Pflicht, sondern beinahe als knappes Gut.\n\nEbenso wichtig ist der Umgang mit Rückschlägen. Viele Betroffene reagieren auf einen verlorenen Tag mit heftigen Selbstvorwürfen. {6} Wer sich dagegen einen Fehltag verzeiht, findet nachweislich schneller an den Schreibtisch zurück. Aufschieben ist also keine Charakterschwäche, sondern eine erlernte Gewohnheit – und Gewohnheiten lassen sich, mit etwas Geduld, auch wieder verlernen.",
+  "options": [
+   "Doch gerade diese Härte gegen sich selbst macht den nächsten Versuch nur noch schwerer.",
+   "Deshalb empfehlen viele Ratgeber, sich für jede erledigte Aufgabe sofort mit etwas Schönem zu belohnen.",
+   "Im Berufsleben sieht das für die meisten Menschen ganz anders aus.",
+   "Problematisch wird das Aufschieben erst, wenn es zur Gewohnheit wird und die Betroffenen darunter leiden.",
+   "Statt „Ich arbeite morgen an der Hausarbeit“ heißt es dann: „Ich lese um neun Uhr zwanzig Seiten.“",
+   "Diese Menschen haben schlicht nie gelernt, sich für ihr Fach wirklich zu begeistern.",
+   "Sie weichen auf Tätigkeiten aus, die sich nützlich anfühlen und keine Angst vor dem Scheitern auslösen.",
+   "Für eine Hausarbeit planen sie zwei Wochen ein, obwohl sie beim letzten Mal fünf benötigt haben."
+  ],
+  "answers": [
+   3,
+   6,
+   2,
+   7,
+   4,
+   0
+  ],
+  "explanations": [
+   "Nach „Fast alle … kennen solche Tage“ folgt die Einschränkung „Problematisch wird das Aufschieben erst, wenn …“; auf diese Bedingung bezieht sich das folgende „Fachleute sprechen dann von Prokrastination“.",
+   "„Sie“ nimmt „Ihre Klientinnen und Klienten“ auf und erklärt, womit sie stattdessen beschäftigt sind; daraus zieht der nächste Satz mit „demnach“ den Schluss, dass es um das Vermeiden unangenehmer Gefühle geht.",
+   "Der Satz stellt dem Studium ohne Kontrolle das Berufsleben gegenüber; nur so hat das folgende „Dort gibt es feste Arbeitszeiten …“ einen Bezugsort.",
+   "Auf die allgemeine Behauptung, Menschen unterschätzten die benötigte Zeit, folgt das Beispiel mit zwei statt fünf Wochen; „Wer so rechnet“ greift diese Rechnung auf.",
+   "Der Satz gibt ein Beispiel für „kleine, genau festgelegte Schritte“ (neun Uhr, zwanzig Seiten); „Ein solcher Plan“ im nächsten Satz verweist darauf zurück. Der Satz mit der Belohnung nennt keinen Plan und passt deshalb nicht.",
+   "„Diese Härte gegen sich selbst“ nimmt die „heftigen Selbstvorwürfe“ auf; der Folgesatz stellt mit „dagegen“ diejenigen gegenüber, die sich einen Fehltag verzeihen."
+  ]
+ },
+ "lv2": {
+  "title": "Fünf Wege, ein Studium zu bezahlen",
+  "sections": [
+   "Die staatliche Ausbildungsförderung ist für viele der erste Gedanke – und für erstaunlich viele auch der letzte. Ob und in welcher Höhe jemand Geld bekommt, hängt vor allem vom Einkommen der Eltern ab; wer knapp über der Grenze liegt, geht leer aus, auch wenn die Familie ihn kaum unterstützen kann. Wer gefördert wird, erhält in der Regel die Hälfte des Betrags als Zuschuss und die andere Hälfte als zinsloses Darlehen. Die Rückzahlung beginnt erst einige Jahre nach dem Abschluss und ist nach oben begrenzt. Trotzdem stellen nach Schätzungen von Beratungsstellen viele Berechtigte gar keinen Antrag: Die einen scheuen die umfangreichen Formulare, die anderen fürchten, mit Schulden ins Berufsleben zu starten. Studienberater halten diese Sorge für übertrieben. Kaum eine andere Geldquelle sei so günstig, und niemand müsse am Ende mehr zurückzahlen, als er als Darlehen erhalten hat. Wichtig sei allerdings, den Antrag früh zu stellen, denn rückwirkend wird nicht gezahlt.",
+   "Die Mehrheit der Studierenden arbeitet neben dem Studium, im Café, im Lager oder als Hilfskraft am Lehrstuhl. Der Vorteil liegt auf der Hand: Das Geld ist sofort da, niemand muss etwas zurückzahlen, und ein Antrag ist nicht nötig. Wer eine Stelle findet, die zum Fach passt, sammelt außerdem Erfahrungen, die bei späteren Bewerbungen zählen. Die Soziologin Mareike Tönnies, die Studienverläufe untersucht, warnt jedoch vor zu viel Ehrgeiz. Bis zu etwa zehn Wochenstunden lasse sich kein Nachteil für die Noten feststellen; wer deutlich mehr arbeite, brauche im Schnitt zwei Semester länger bis zum Abschluss. Der Job, der das Studium ermöglichen soll, verlängert es dann – und verursacht so neue Ausgaben. Hinzu kommt, dass viele Betriebe gerade dann die meisten Schichten verlangen, wenn Prüfungen anstehen, etwa im Weihnachtsgeschäft. Tönnies empfiehlt deshalb, schon im Vorstellungsgespräch zu klären, ob sich die Arbeitszeiten in der Prüfungsphase verringern lassen.",
+   "Ein Stipendium gilt als die angenehmste Art, ein Studium zu bezahlen: Das Geld muss nicht zurückgezahlt werden, und oft gehören Seminare, Sprachkurse und ein Netz von Kontakten dazu. Dennoch bewerben sich viele gar nicht erst, weil sie glauben, nur Einserkandidaten hätten eine Chance. Das ist ein Irrtum. Neben den großen Förderwerken gibt es Hunderte kleiner Stiftungen, die nach ganz anderen Maßstäben auswählen: nach der Herkunftsregion, dem Studienfach, dem Beruf der Eltern oder dem Einsatz in einem Verein. Manche dieser Stiftungen erhalten so wenige Bewerbungen, dass sie ihre Mittel nicht vollständig vergeben können. Der Aufwand ist allerdings nicht zu unterschätzen. Motivationsschreiben, Gutachten und Auswahlgespräche kosten Zeit, und eine Garantie gibt es nicht. Wer aufgenommen wird, muss zudem meist regelmäßig Berichte schreiben und Leistungsnachweise vorlegen. Die Förderung ist also ein Geschenk, das man sich jedes Semester neu verdienen muss.",
+   "Wer weder gefördert wird noch nebenher arbeiten kann, dem bleibt der Gang zur Bank. Studienkredite werden monatlich ausgezahlt, unabhängig vom Einkommen der Eltern und meist ohne Sicherheiten. Gerade in der Abschlussphase kann das sinnvoll sein: Wer sich ein halbes Jahr lang ganz auf die Masterarbeit konzentriert, statt abends zu kellnern, wird oft schneller fertig und verdient früher ein volles Gehalt. Die Verbraucherberaterin Jelena Brandt rät trotzdem zur Vorsicht. Anders als bei der staatlichen Förderung fallen Zinsen an, und zwar vom ersten Tag an; bei manchen Angeboten sind sie zudem nicht festgeschrieben, können also während der Laufzeit steigen. Aus einer Summe, die zunächst überschaubar wirkt, wird so über die Jahre ein Betrag, der den Berufseinstieg spürbar belastet. Brandt empfiehlt, nur so viel aufzunehmen, wie tatsächlich fehlt, und den Kredit als letzte Möglichkeit zu betrachten – nicht als bequemen Ersatz für alle anderen Wege.",
+   "Im dualen Studium wechseln sich Phasen an der Hochschule und im Unternehmen ab. Der Betrieb zahlt vom ersten Monat an ein Gehalt und übernimmt häufig auch die Studiengebühren. Geldsorgen kennen dual Studierende daher kaum, und nach dem Abschluss werden die meisten direkt übernommen. Der Preis dafür ist ein dichter Zeitplan. Semesterferien gibt es nicht, sondern lediglich den üblichen Jahresurlaub; Klausuren folgen unmittelbar auf Praxisphasen. Ein Auslandssemester oder ein Fachwechsel lassen sich nur schwer unterbringen. Zu bedenken ist auch die Bindung an den Arbeitgeber: Viele Verträge enthalten eine Klausel, nach der die Absolventen noch zwei oder drei Jahre im Unternehmen bleiben oder einen Teil der Ausbildungskosten erstatten müssen. Wer mit neunzehn schon genau weiß, wohin er beruflich will, findet hier einen sicheren und schnellen Weg. Wer sich im Studium erst orientieren möchte, sollte sich die Unterschrift gut überlegen."
+  ],
+  "items": [
+   {
+    "statement": "… wird eine verbreitete falsche Vorstellung darüber richtiggestellt, wer für eine Förderung ausgewählt wird?",
+    "answer": 2,
+    "explanation": "Abschnitt c: Viele glauben, „nur Einserkandidaten hätten eine Chance. Das ist ein Irrtum“ – kleine Stiftungen wählen nach ganz anderen Maßstäben aus. In Abschnitt a wird zwar eine Sorge als übertrieben bezeichnet, sie betrifft aber die Schulden, nicht die Auswahl."
+   },
+   {
+    "statement": "… wird ein Umfang genannt, bis zu dem eine zusätzliche Belastung den Studienleistungen nicht schadet?",
+    "answer": 1,
+    "explanation": "Abschnitt b: „Bis zu etwa zehn Wochenstunden lasse sich kein Nachteil für die Noten feststellen.“ Abschnitt e beschreibt ebenfalls eine hohe zeitliche Belastung, nennt aber keine solche Grenze."
+   },
+   {
+    "statement": "… geht es um eine Verpflichtung, die einen Stellenwechsel kurz nach dem Abschluss erschwert?",
+    "answer": 4,
+    "explanation": "Abschnitt e: Laut Vertragsklausel müssen Absolventen „noch zwei oder drei Jahre im Unternehmen bleiben“ oder Kosten erstatten. In a und d ist nur von Rückzahlungen die Rede, nicht von einer Bindung an einen Arbeitgeber."
+   },
+   {
+    "statement": "… ist von Menschen die Rede, die auf Geld verzichten, auf das sie einen Anspruch hätten?",
+    "answer": 0,
+    "explanation": "Abschnitt a: „viele Berechtigte“ stellen gar keinen Antrag. In Abschnitt c bewerben sich zwar auch viele nicht, auf ein Stipendium besteht aber kein Anspruch, sondern nur eine Chance."
+   },
+   {
+    "statement": "… wird auf die Gefahr hingewiesen, dass sich die Bedingungen einer Finanzierung nachträglich verschlechtern?",
+    "answer": 3,
+    "explanation": "Abschnitt d: Die Zinsen sind bei manchen Angeboten „nicht festgeschrieben, können also während der Laufzeit steigen“. In den anderen Abschnitten stehen die Bedingungen von Anfang an fest."
+   },
+   {
+    "statement": "… wird empfohlen, eine bestimmte Frage schon vor Beginn einer Tätigkeit anzusprechen?",
+    "answer": 1,
+    "explanation": "Abschnitt b: Tönnies rät, „schon im Vorstellungsgespräch zu klären“, ob sich die Arbeitszeit in der Prüfungsphase verringern lässt. Abschnitt e rät nur allgemein, sich die Unterschrift gut zu überlegen."
+   }
+  ]
+ },
+ "lv3": {
+  "title": "Das leise Verschwinden",
+  "text": "Wer in den Achtzigerjahren an einem Sommerabend über Land fuhr, musste an der nächsten Tankstelle die Windschutzscheibe reinigen: Sie war übersät mit toten Mücken, Faltern und Käfern. Heute bleibt die Scheibe auch nach Hunderten Kilometern weitgehend sauber. Was Autofahrer als angenehm empfinden, beunruhigt Biologen seit Jahren. Denn die saubere Scheibe ist kein Zeichen besserer Technik, sondern ein Hinweis darauf, dass es in Mitteleuropa schlicht weniger Insekten gibt als früher. Fachleute sprechen halb im Scherz vom Windschutzscheiben-Effekt.\n\nLange stützte sich diese Vermutung nur auf Erinnerungen und Einzelbeobachtungen. Belastbare Zahlen fehlten, weil kaum jemand Insekten über Jahrzehnte hinweg mit derselben Methode gezählt hatte. Das änderte sich, als ehrenamtliche Insektenkundler eines kleinen Vereins in Mittelhessen ihre Aufzeichnungen auswerten ließen. Seit Anfang der Neunzigerjahre hatten sie in Schutzgebieten zeltartige Fallen aufgestellt und den Fang nicht nach Arten sortiert, sondern lediglich gewogen. Das Ergebnis, das der Ökologe Henrik Albers und sein Team daraus errechneten, erregte weit über die Fachwelt hinaus Aufsehen: Innerhalb von knapp drei Jahrzehnten war die Masse der gefangenen Fluginsekten um rund 70 Prozent zurückgegangen – und das ausgerechnet in Gebieten, die eigens zum Schutz der Natur eingerichtet worden waren.\n\nKritiker wandten zunächst ein, die Fallen hätten nicht jedes Jahr an denselben Stellen gestanden, die Zahlen seien daher nur eingeschränkt vergleichbar. Dieser Einwand ist berechtigt, hat die Kernaussage aber nicht erschüttert. Inzwischen liegen Untersuchungen aus Wäldern, von Wiesen und aus anderen europäischen Ländern vor, die mit strengeren Methoden zu ähnlichen Befunden gelangen. Auffällig ist dabei, dass der Schwund nicht nur seltene Spezialisten trifft, die auf eine einzige Futterpflanze angewiesen sind. Auch Allerweltsarten, die früher massenhaft vorkamen, werden seltener. Gerade das halten Fachleute für alarmierend, denn es sind die häufigen Arten, die in der Natur den größten Teil der Arbeit leisten.\n\nÜber die Ursachen wird weniger gestritten, als man meinen könnte. Kaum ein Forscher nennt einen einzelnen Schuldigen; es wirken mehrere Entwicklungen zusammen. An erster Stelle steht der Verlust von Lebensräumen. Wo früher Hecken, Brachen und blütenreiche Wegränder die Felder gliederten, erstrecken sich heute oft große, einheitlich bewirtschaftete Flächen. Wiesen werden so häufig gemäht und so stark gedüngt, dass nur wenige Grasarten übrig bleiben – für Wildbienen und Schmetterlinge sind sie grüne Wüsten. Auch der Stickstoff aus Dünger und Abgasen, der mit dem Regen selbst in entlegene Schutzgebiete gelangt, verändert die Pflanzenwelt: Magere, artenreiche Standorte wachsen zu, und mit den Blüten verschwinden ihre Besucher. Hinzu kommen Pflanzenschutzmittel, die nicht allein Schädlinge treffen. Manche Wirkstoffe bringen Bienen zwar nicht um, beeinträchtigen aber ihren Orientierungssinn, sodass die Tiere nicht mehr in ihren Stock zurückfinden.\n\nEin weiterer Faktor wird oft übersehen: das künstliche Licht. Straßenlaternen und beleuchtete Fassaden ziehen nachtaktive Insekten an, die die Lampen umkreisen, bis sie vor Erschöpfung sterben oder gefressen werden. Die Biologin Thea Marquardt, die an einem Institut für Gewässerökologie zur Lichtverschmutzung forscht, schätzt, dass an einer einzigen Laterne in einer warmen Sommernacht mehr als hundert Tiere verenden. Besonders verhängnisvoll seien Lampen in der Nähe von Flüssen und Seen, weil dort viele Arten schlüpfen. Hinzu kommt, dass das Licht den Lebensrhythmus der Tiere stört: Nachtfalter, die stundenlang um eine Lampe kreisen, suchen in dieser Zeit weder Nahrung noch Partner. Welche Rolle der Klimawandel spielt, ist dagegen weniger eindeutig. Einige wärmeliebende Arten breiten sich nach Norden aus und profitieren von milden Wintern; andere leiden unter Trockenperioden, in denen ihre Futterpflanzen verdorren.\n\nWarum sollte das alles jemanden kümmern, der Mücken ohnehin lästig findet? Die Antwort liegt in den Aufgaben, die Insekten übernehmen. Etwa drei Viertel der wichtigsten Nutzpflanzen sind zumindest teilweise darauf angewiesen, dass Tiere ihre Blüten bestäuben: Äpfel, Kirschen, Raps, Kürbisse, Kaffee. Getreide wie Weizen oder Reis kommt zwar ohne Bestäuber aus; satt würde die Menschheit also auch ohne Bienen. Ihre Ernährung wäre jedoch ärmer an Vitaminen und erheblich teurer. In manchen Regionen der Welt, in denen Bestäuber fehlen, lassen Obstbauern die Blüten bereits von Hand bestäuben – ein Aufwand, der sich nur bei teuren Früchten rechnet. Dabei leisten Honigbienen, an die die meisten zuerst denken, nur einen Teil dieser Arbeit. Wildbienen, Hummeln und Schwebfliegen fliegen auch bei kühlem Wetter und besuchen Blüten, die Honigbienen meiden. Imker können die wilden Verwandten deshalb nicht ersetzen, so viele Völker sie auch aufstellen.\n\nInsekten sind zudem selbst Nahrung. Die meisten Singvögel füttern ihre Jungen mit Raupen und Fliegen, auch wenn die erwachsenen Tiere Körner fressen. Fledermäuse, Frösche, Eidechsen und viele Fische leben fast ausschließlich von Insekten. Tatsächlich gehen in den Agrarlandschaften gerade jene Vogelarten zurück, die auf Insekten angewiesen sind, während sich Körnerfresser besser halten. Der Verlust endet also nicht bei den Insekten, sondern setzt sich durch das Nahrungsnetz fort. Weniger sichtbar, aber ebenso bedeutsam ist die Arbeit der Zersetzer: Käfer und Fliegenlarven bauen Dung, Aas und totes Holz ab und führen die Nährstoffe in den Boden zurück. Ohne sie blieben Kuhfladen monatelang auf der Weide liegen, und das Gras darunter würde ersticken.\n\nWas lässt sich tun? Die gute Nachricht lautet, dass Insekten sich rasch vermehren und Bestände sich erholen können, sobald die Bedingungen stimmen. In einem mehrjährigen Feldversuch in Norddeutschland legten Landwirte auf fünf Prozent ihrer Ackerfläche Blühstreifen an; nach drei Jahren hatte sich die Zahl der Wildbienenarten dort fast verdoppelt, ohne dass die Erträge der Betriebe insgesamt gesunken wären. Offenbar glichen die besser bestäubten Kulturen und die Nützlinge, die Schädlinge in Schach hielten, den Verlust an Fläche aus. Wichtig ist allerdings, dass solche Streifen über den Winter stehen bleiben, denn viele Arten überdauern die kalte Jahreszeit in hohlen Pflanzenstängeln. Gemeinden können Straßenränder seltener mähen und Laternen nach Mitternacht dimmen. Und wer einen Garten oder Balkon besitzt, hilft mit heimischen Wildpflanzen mehr als mit gefüllten Zierblumen, die zwar prächtig aussehen, aber weder Pollen noch Nektar bieten.\n\nSolche Einzelmaßnahmen werden allerdings nicht genügen, darin sind sich Albers und Marquardt einig. Solange die Agrarförderung vor allem nach Fläche zahlt und nicht danach, was ein Betrieb für die Artenvielfalt leistet, bleibt der Blühstreifen die Ausnahme. Auch Handel und Verbraucher seien gefragt: Wer makelloses Obst zum niedrigsten Preis verlange, dürfe sich über ausgeräumte Landschaften nicht wundern. Nötig sei außerdem eine dauerhafte, überall nach denselben Regeln durchgeführte Zählung, denn bislang weiß niemand genau, wie es um die meisten der vielen Tausend heimischen Insektenarten steht. Das Verschwinden vollzieht sich leise, und gerade darin liegt die Gefahr: Was nicht gezählt wird, wird auch nicht vermisst.",
+  "items": [
+   {
+    "statement": "Dass heute weniger Insekten an Windschutzscheiben kleben, liegt vor allem an der veränderten Bauweise moderner Autos.",
+    "answer": "f",
+    "explanation": "Der Text sagt ausdrücklich, die saubere Scheibe sei „kein Zeichen besserer Technik“, sondern ein Hinweis darauf, dass es weniger Insekten gibt."
+   },
+   {
+    "statement": "Die Daten, mit denen der Rückgang erstmals belegt wurde, haben Freiwillige gesammelt.",
+    "answer": "r",
+    "explanation": "Die Aufzeichnungen stammen von ehrenamtlichen Insektenkundlern „eines kleinen Vereins“; Albers und sein Team haben sie nur ausgewertet."
+   },
+   {
+    "statement": "Für die Langzeituntersuchung wurde bei jedem Fang genau festgehalten, welche Arten in die Falle gegangen waren.",
+    "answer": "f",
+    "explanation": "Der Fang wurde „nicht nach Arten sortiert, sondern lediglich gewogen“."
+   },
+   {
+    "statement": "Spätere Studien haben das Ergebnis im Kern bestätigt, obwohl die erste Untersuchung methodische Schwächen hatte.",
+    "answer": "r",
+    "explanation": "Der Einwand zu den Fallenstandorten sei „berechtigt“, habe die Kernaussage aber „nicht erschüttert“; Untersuchungen mit strengeren Methoden kommen zu ähnlichen Befunden."
+   },
+   {
+    "statement": "Henrik Albers hat auf die Kritik an seiner Auswertung mit einer zweiten, überarbeiteten Veröffentlichung reagiert.",
+    "answer": "n",
+    "explanation": "Der Text nennt die Kritik und spätere Untersuchungen anderer, sagt aber nichts darüber, wie Albers selbst auf die Einwände reagiert hat."
+   },
+   {
+    "statement": "Die Forschung ist sich weitgehend einig, dass Pflanzenschutzmittel der wichtigste Grund für den Rückgang sind.",
+    "answer": "f",
+    "explanation": "Kaum ein Forscher nennt „einen einzelnen Schuldigen“, und „an erster Stelle“ steht der Verlust von Lebensräumen; Pflanzenschutzmittel kommen nur „hinzu“."
+   },
+   {
+    "statement": "Nach Marquardts Erkenntnissen sind moderne LED-Leuchten für Insekten weniger gefährlich als ältere Straßenlaternen.",
+    "answer": "n",
+    "explanation": "Marquardt schätzt, wie viele Tiere an einer Laterne sterben, und nennt Gewässernähe als besonders ungünstig; über verschiedene Lampentypen sagt der Text nichts."
+   },
+   {
+    "statement": "Auch wenn es keine bestäubenden Insekten mehr gäbe, könnten Grundnahrungsmittel wie Weizen weiter angebaut werden.",
+    "answer": "r",
+    "explanation": "Getreide wie Weizen oder Reis „kommt zwar ohne Bestäuber aus; satt würde die Menschheit also auch ohne Bienen“ – nur ärmer an Vitaminen und teurer wäre die Ernährung."
+   },
+   {
+    "statement": "Bei den Fledermäusen ist bereits ein Rückgang nachgewiesen, der auf den Mangel an Insekten zurückgeht.",
+    "answer": "n",
+    "explanation": "Der Text sagt nur, dass Fledermäuse fast ausschließlich von Insekten leben; einen Rückgang beschreibt er allein für insektenfressende Vogelarten."
+   },
+   {
+    "statement": "In dem Feldversuch mussten die Landwirte für die größere Artenvielfalt geringere Ernten hinnehmen.",
+    "answer": "f",
+    "explanation": "Die Zahl der Wildbienenarten verdoppelte sich fast, „ohne dass die Erträge der Betriebe insgesamt gesunken wären“."
+   },
+   {
+    "statement": "Albers und Marquardt halten es für notwendig, die finanzielle Förderung der Landwirtschaft anders auszurichten.",
+    "answer": "r",
+    "explanation": "Beide sind sich einig: Solange die Agrarförderung „vor allem nach Fläche zahlt“ und nicht nach der Leistung für die Artenvielfalt, bleibt der Blühstreifen die Ausnahme."
+   }
+  ],
+  "gist": {
+   "options": [
+    "Bienen in Not: Warum Imker den Verlust der Honigbiene nicht aufhalten können",
+    "Weniger Insekten, weitreichende Folgen: Befunde, Ursachen und mögliche Auswege",
+    "Das große Artensterben: Wie die Landwirtschaft die Natur unwiderruflich zerstört"
+   ],
+   "answer": 1,
+   "explanation": "Der Text behandelt den Rückgang aller Insekten, seine Ursachen, die Folgen und Gegenmaßnahmen. Die erste Überschrift greift nur einen Nebenaspekt heraus (und verdreht ihn), die dritte ist zu weit gefasst und widerspricht der Aussage, dass sich Bestände erholen können."
+  }
+ },
+ "sb": {
+  "title": "Fremde Gedanken, eigene Worte",
+  "text": "Wer zum ersten Mal eine Hausarbeit schreibt, steht {1} einer ungewohnten Aufgabe: Es genügt nicht, kluge Gedanken zu Papier zu {2}; man muss auch offenlegen, {3} sie stammen. Wissenschaft lebt davon, dass sich jede Aussage überprüfen lässt. {4} werden fremde Ideen, Daten und Formulierungen durch Quellenangaben gekennzeichnet. Wer darauf verzichtet, {5} ein Plagiat – unabhängig davon, {6} dies absichtlich oder aus Nachlässigkeit geschieht.\n\nViele Studierende glauben, ein Plagiat liege nur dann vor, {7} ganze Absätze wörtlich abgeschrieben werden. Das ist ein Irrtum. Auch wer einen Gedanken mit eigenen Worten wiedergibt, {8} die Quelle zu nennen, verstößt {9} die Regeln guter wissenschaftlicher Praxis. Dasselbe gilt für Übersetzungen aus {10} Texten sowie für Abbildungen und Tabellen, {11} Herkunft verschwiegen wird.\n\nDie Hochschulen nehmen solche Verstöße sehr ernst. Viele Arbeiten werden heute mithilfe einer Software geprüft, die den eingereichten Text mit Millionen bereits {12} Dokumente vergleicht. Verdächtige Stellen werden farbig markiert und anschließend von den Lehrenden begutachtet. {13} eines begründeten Verdachts entscheidet der Prüfungsausschuss, wie es weitergeht. Die Folgen {14} von einer nicht bestandenen Prüfung bis zur Exmatrikulation; ein bereits verliehener Titel kann sogar nachträglich {15}.\n\n{16} sind die meisten Fälle nach Einschätzung von Fachleuten nicht auf Betrug, sondern auf Unsicherheit und Zeitdruck {17}. Wer seine Notizen ungeordnet sammelt, weiß am Ende oft selbst nicht mehr, was er nur gelesen und was er selbst {18} hat. Schreibberaterinnen empfehlen deshalb, {19} Beginn der Lektüre an sorgfältig zwischen Zitat, Zusammenfassung und eigenem Kommentar zu unterscheiden. Hilfreich ist es außerdem, ein Programm zur Literaturverwaltung zu verwenden, {20} sich Quellen mit wenigen Klicks in den Text einfügen lassen. Und wer unsicher ist, ob eine Angabe nötig ist, sollte lieber einmal zu viel als einmal zu wenig zitieren.\n\nRichtig zu zitieren ist {21} keine lästige Formalität, die man möglichst schnell hinter sich bringt. Es zeigt vielmehr, dass man den Stand der Forschung kennt, sich gründlich mit ihm {22} und den eigenen Beitrag klar von dem anderer abgrenzen kann.",
+  "gaps": [
+   {
+    "options": [
+     "an",
+     "bei",
+     "vor",
+     "unter"
+    ],
+    "answer": 2,
+    "explanation": "Die feste Verbindung lautet „vor einer Aufgabe stehen“ (mit Dativ)."
+   },
+   {
+    "options": [
+     "bringen",
+     "setzen",
+     "legen",
+     "stellen"
+    ],
+    "answer": 0,
+    "explanation": "Nomen-Verb-Verbindung: „etwas zu Papier bringen“ = etwas aufschreiben."
+   },
+   {
+    "options": [
+     "wohin",
+     "wodurch",
+     "worauf",
+     "woher"
+    ],
+    "answer": 3,
+    "explanation": "„stammen“ fragt nach der Herkunft: Woher stammen die Gedanken?"
+   },
+   {
+    "options": [
+     "Trotzdem",
+     "Deshalb",
+     "Stattdessen",
+     "Weil"
+    ],
+    "answer": 1,
+    "explanation": "Die Quellenangaben sind die Folge der Forderung nach Überprüfbarkeit, also „Deshalb“. „Weil“ würde einen Nebensatz mit Verb am Ende einleiten."
+   },
+   {
+    "options": [
+     "unternimmt",
+     "erledigt",
+     "vollzieht",
+     "begeht"
+    ],
+    "answer": 3,
+    "explanation": "Kollokation: einen Fehler, eine Straftat, ein Plagiat „begehen“."
+   },
+   {
+    "options": [
+     "dass",
+     "ob",
+     "wenn",
+     "als"
+    ],
+    "answer": 1,
+    "explanation": "Nach „unabhängig davon“ steht bei einer Alternative (absichtlich oder aus Nachlässigkeit) der indirekte Fragesatz mit „ob“."
+   },
+   {
+    "options": [
+     "wenn",
+     "als",
+     "ob",
+     "während"
+    ],
+    "answer": 0,
+    "explanation": "„nur dann …, wenn“ nennt die Bedingung; „als“ steht für einmalige Ereignisse in der Vergangenheit."
+   },
+   {
+    "options": [
+     "um",
+     "damit",
+     "ohne",
+     "außer"
+    ],
+    "answer": 2,
+    "explanation": "„ohne … zu“ + Infinitiv: Die Quelle wird nicht genannt. „um … zu“ würde eine Absicht ausdrücken."
+   },
+   {
+    "options": [
+     "an",
+     "gegen",
+     "über",
+     "mit"
+    ],
+    "answer": 1,
+    "explanation": "Das Verb verlangt die Präposition „gegen“: gegen eine Regel verstoßen."
+   },
+   {
+    "options": [
+     "fremdsprachige",
+     "fremdsprachiger",
+     "fremdsprachiges",
+     "fremdsprachigen"
+    ],
+    "answer": 3,
+    "explanation": "„aus“ verlangt den Dativ; im Dativ Plural ohne Artikel endet das Adjektiv auf „-en“: aus fremdsprachigen Texten."
+   },
+   {
+    "options": [
+     "deren",
+     "dessen",
+     "denen",
+     "die"
+    ],
+    "answer": 0,
+    "explanation": "Relativpronomen im Genitiv Plural: die Herkunft der Abbildungen und Tabellen → „deren Herkunft“."
+   },
+   {
+    "options": [
+     "veröffentlichte",
+     "veröffentlichten",
+     "veröffentlichter",
+     "veröffentlichtes"
+    ],
+    "answer": 2,
+    "explanation": "Nach „Millionen“ steht hier der Genitiv Plural ohne Artikel: Millionen veröffentlichter Dokumente. Für den Dativ müsste es „Dokumenten“ heißen."
+   },
+   {
+    "options": [
+     "Bei",
+     "Im Falle",
+     "Falls",
+     "Im Fall von"
+    ],
+    "answer": 1,
+    "explanation": "„eines begründeten Verdachts“ ist ein Genitiv, den nur „Im Falle“ verlangt; „bei“ und „von“ stehen mit Dativ, „falls“ leitet einen Nebensatz ein."
+   },
+   {
+    "options": [
+     "greifen",
+     "ziehen",
+     "reichen",
+     "langen"
+    ],
+    "answer": 2,
+    "explanation": "„von … bis … reichen“ beschreibt eine Spannweite."
+   },
+   {
+    "options": [
+     "aberkennen",
+     "aberkannt worden",
+     "abzuerkennen",
+     "aberkannt werden"
+    ],
+    "answer": 3,
+    "explanation": "Passiv mit Modalverb: kann + Partizip II + „werden“ (der Titel kann aberkannt werden)."
+   },
+   {
+    "options": [
+     "Allerdings",
+     "Folglich",
+     "Sondern",
+     "Zumal"
+    ],
+    "answer": 0,
+    "explanation": "Der Satz schränkt das Vorige ein (strenge Folgen – aber meist kein Betrug), also „Allerdings“. „Sondern“ und „zumal“ können nicht so am Satzanfang vor dem Verb stehen."
+   },
+   {
+    "options": [
+     "zurückzukommen",
+     "zurückzuführen",
+     "zurückzugeben",
+     "zurückzuhalten"
+    ],
+    "answer": 1,
+    "explanation": "„auf etwas zurückzuführen sein“ = seine Ursache in etwas haben."
+   },
+   {
+    "options": [
+     "gestellt",
+     "gebildet",
+     "ausgesprochen",
+     "formuliert"
+    ],
+    "answer": 3,
+    "explanation": "Einen Gedanken oder Satz „formuliert“ man selbst; gemeint ist der Gegensatz zum bloß Gelesenen in den schriftlichen Notizen."
+   },
+   {
+    "options": [
+     "ab",
+     "seit",
+     "von",
+     "zu"
+    ],
+    "answer": 2,
+    "explanation": "Zweiteilige Präposition: „von Beginn an“."
+   },
+   {
+    "options": [
+     "mit der",
+     "mit dem",
+     "mit denen",
+     "mit dessen"
+    ],
+    "answer": 1,
+    "explanation": "Das Relativpronomen bezieht sich auf „ein Programm“ (Neutrum Singular), nach „mit“ steht der Dativ: mit dem."
+   },
+   {
+    "options": [
+     "zwar",
+     "weder",
+     "also",
+     "sowohl"
+    ],
+    "answer": 2,
+    "explanation": "„also“ leitet die Schlussfolgerung des Textes ein. „zwar“, „weder“ und „sowohl“ bräuchten einen zweiten Teil (aber, noch, als auch)."
+   },
+   {
+    "options": [
+     "auseinander gesetzt hat",
+     "auseinandergesetzt hat",
+     "auseinandersetzt hat",
+     "auseinandergesetzt ist"
+    ],
+    "answer": 1,
+    "explanation": "„sich auseinandersetzen“ wird zusammengeschrieben und bildet das Perfekt mit „haben“: sich auseinandergesetzt hat."
+   }
+  ]
+ },
+ "hv1": {
+  "topic": "Ehrenamt neben dem Studium",
+  "speakers": [
+   {
+    "name": "Lena Hartwig",
+    "voice": "f",
+    "text": "Also, ich studiere Philosophie, und da sitzt man wirklich den ganzen Tag über Texten und diskutiert Begriffe. Das mag ich ja auch. Aber irgendwann hat mir etwas gefehlt. Seit zwei Jahren helfe ich jeden Donnerstag bei der Lebensmittelausgabe in meinem Stadtteil. Da sortiere ich Gemüse, schleppe Kisten und rede mit den Leuten, die kommen. Und wissen Sie was? Danach geht es mir einfach gut. Ich sehe sofort, was ich getan habe, das ist im Studium ja selten so. Ob sich das später im Lebenslauf gut macht, ist mir ehrlich gesagt ziemlich egal. Für mich ist dieser Nachmittag das Gegenstück zur Bibliothek, und ohne ihn würde ich das viele Lesen wahrscheinlich gar nicht so gut aushalten."
+   },
+   {
+    "name": "Jonas Feldkamp",
+    "voice": "m",
+    "text": "Ich finde es ja toll, wenn sich Leute engagieren, wirklich. Aber manchmal ärgert mich, wie darüber geredet wird, so als wäre es nur eine Frage des guten Willens. Ich arbeite zwanzig Stunden in der Woche im Supermarkt, weil meine Eltern mich nicht unterstützen können. Dazu kommen die Vorlesungen und das Lernen. Wann soll ich da bitte noch unbezahlt im Verein stehen? Die Kommilitonen, die sich in drei Initiativen einbringen, bekommen meistens Geld von zu Hause. Das werfe ich ihnen gar nicht vor. Nur sollte man ehrlich sagen, dass ein Ehrenamt eben auch ein Luxus ist. Wer jeden Euro selbst verdienen muss, der hat diese Freiheit schlicht nicht, auch wenn er noch so gern helfen würde."
+   },
+   {
+    "name": "Ingrid Sommerfeld",
+    "voice": "f",
+    "text": "Ich lehre seit über zwanzig Jahren an der Hochschule, und in letzter Zeit höre ich immer wieder den Vorschlag, für gesellschaftliches Engagement Leistungspunkte zu vergeben. Das klingt zunächst großzügig. Ich halte es trotzdem für einen Fehler. Sobald es Punkte gibt, müssen wir Stunden zählen, Nachweise verlangen und am Ende vielleicht sogar benoten. Dann melden sich Studierende beim Sportverein an, weil ihnen noch zwei Punkte fehlen, und nicht, weil ihnen die Sache am Herzen liegt. Damit verliert das Ehrenamt genau das, was es ausmacht, nämlich dass man es aus freien Stücken tut. Anerkennung ja, gern auch eine Urkunde oder ein freundliches Wort vom Dekan. Aber bitte keine Verrechnung mit dem Studium."
+   },
+   {
+    "name": "Murat Aydin",
+    "voice": "m",
+    "text": "Ich leite die Personalabteilung eines mittelgroßen Unternehmens und lese im Jahr Hunderte von Bewerbungen. Natürlich fällt mir auf, wenn jemand neben dem Studium ehrenamtlich tätig war. Aber ich sage Ihnen ganz offen: Die bloße Zeile im Lebenslauf beeindruckt mich nicht mehr, die steht inzwischen bei jedem Zweiten. Interessant wird es erst im Gespräch. Kann mir die Bewerberin erzählen, wie sie einen Streit im Team gelöst hat? Hat der Bewerber gelernt, mit wenig Geld eine Veranstaltung zu organisieren? Wenn da nur allgemeine Sätze kommen, dann war es wohl eher Dekoration. Wer dagegen konkret beschreiben kann, was er aus dieser Zeit mitgenommen hat, der hat bei mir tatsächlich einen Vorteil gegenüber anderen."
+   },
+   {
+    "name": "Sophie Brandner",
+    "voice": "f",
+    "text": "Im zweiten Semester habe ich überall Ja gesagt. Fachschaft, Hochschulzeitung, dazu noch die Nachhilfe für Schulkinder. Das hat mir alles Freude gemacht, keine Frage, und ich habe wunderbare Leute kennengelernt. Nur habe ich irgendwann gemerkt, dass ich abends um elf noch Protokolle geschrieben habe, statt für die Statistikklausur zu lernen. Die habe ich dann auch prompt nicht bestanden. Das war ein ziemlicher Schock. Seitdem mache ich nur noch eine Sache, die Zeitung, und die dafür richtig. Mein Rat an alle Erstsemester wäre deshalb: Sucht euch etwas aus, aber lernt früh, auch einmal Nein zu sagen. Niemandem ist geholfen, wenn man fünf Ämter hat und keines davon ordentlich ausfüllen kann."
+   },
+   {
+    "name": "Karl-Heinz Wessel",
+    "voice": "m",
+    "text": "Ich bin Vorsitzender eines Rudervereins hier in der Stadt, und wir freuen uns über jeden jungen Menschen, der mit anpackt. Die Studierenden sind motiviert, die bringen frische Ideen mit, das will ich gar nicht kleinreden. Unser Problem ist ein anderes. Kaum hat jemand gelernt, wie man eine Jugendgruppe trainiert, da geht er ins Auslandssemester oder zieht für den Master in eine andere Stadt. Dann fangen wir wieder von vorn an. Ein Verein braucht aber Leute, auf die er sich über Jahre verlassen kann, sonst bleibt die Arbeit an den immer gleichen Älteren hängen. Ich mache da niemandem einen Vorwurf, so ist das Studentenleben eben. Schwierig ist es für uns trotzdem."
+   },
+   {
+    "name": "Daniela Okafor",
+    "voice": "f",
+    "text": "Ich habe mit Betriebswirtschaft angefangen, weil meine Eltern meinten, damit könne man nichts falsch machen. Richtig glücklich war ich damit nicht. Dann hat mich eine Freundin gefragt, ob ich einmal in der Woche Kindern aus geflüchteten Familien bei den Hausaufgaben helfen möchte. Zuerst dachte ich, na gut, zwei Stunden, das schaffe ich. Aber nach ein paar Monaten war mir klar, dass mir genau diese Arbeit liegt. Ich habe gemerkt, wie gern ich erkläre und wie viel Geduld ich dabei habe. Inzwischen studiere ich Lehramt für die Grundschule. Ohne dieses Ehrenamt wüsste ich wahrscheinlich bis heute nicht, was ich beruflich eigentlich will. Die Punkte fürs Studium oder der Lebenslauf haben dabei nie eine Rolle gespielt."
+   },
+   {
+    "name": "Tim Reuter",
+    "voice": "m",
+    "text": "Ich will niemandem das Engagement madig machen, ich war selbst lange im Sanitätsdienst aktiv. Aber mich stört etwas Grundsätzliches. Schauen Sie sich doch an, wo Freiwillige heute einspringen: bei der Hausaufgabenhilfe, bei der Essensausgabe für Bedürftige, in der Betreuung alter Menschen. Das sind doch eigentlich Aufgaben, für die wir Steuern zahlen und für die es ausgebildete, bezahlte Fachkräfte geben müsste. Je besser die Ehrenamtlichen das auffangen, desto bequemer wird es für die Politik, dort zu sparen. Und wir Studierenden sind dafür besonders praktisch, weil wir nichts kosten und nach ein paar Semestern wieder weg sind. Ich finde, darüber sollte man wenigstens nachdenken, bevor man das Ehrenamt nur lobt."
+   }
+  ],
+  "statements": [
+   "Vereine haben Schwierigkeiten damit, dass Studierende meist nur vorübergehend mitarbeiten.",
+   "Durch eine freiwillige Tätigkeit kann man herausfinden, welcher Beruf zu einem passt.",
+   "Hochschulen sollten engagierten Studierenden mehr Zeit für ihre Prüfungen einräumen.",
+   "Freiwillige erledigen häufig Arbeit, für die eigentlich die öffentliche Hand sorgen müsste.",
+   "Das Engagement bildet einen wohltuenden Ausgleich zum theoretischen Studienalltag.",
+   "Wer für sein Engagement Studienleistungen angerechnet bekommt, handelt nicht mehr wirklich freiwillig.",
+   "Unbezahlte Arbeit für andere kann sich nicht jeder finanziell leisten.",
+   "Engagement im Internet lässt sich mit dem Studium besser vereinbaren als die Arbeit vor Ort.",
+   "Man sollte sich auf wenige Aufgaben beschränken, statt sich zu viel vorzunehmen.",
+   "Bei der Stellensuche zählt weniger das Ehrenamt selbst als das, was man dabei gelernt hat."
+  ],
+  "answers": [
+   4,
+   6,
+   5,
+   9,
+   8,
+   0,
+   1,
+   3
+  ],
+  "explanations": [
+   "Lena Hartwig nennt den Nachmittag bei der Lebensmittelausgabe „das Gegenstück zur Bibliothek“, ohne das sie das viele Lesen kaum aushalten würde. Den Lebenslauf erwähnt sie nur, um zu sagen, dass er ihr egal ist.",
+   "Jonas Feldkamp muss zwanzig Stunden arbeiten und nennt das Ehrenamt „auch ein Luxus“: Wer jeden Euro selbst verdienen muss, habe diese Freiheit nicht.",
+   "Ingrid Sommerfeld lehnt Leistungspunkte ab, weil das Ehrenamt dann verliere, „dass man es aus freien Stücken tut“. Mehr Zeit für Prüfungen fordert sie nicht.",
+   "Murat Aydin beeindruckt „die bloße Zeile im Lebenslauf“ nicht; einen Vorteil hat, wer konkret beschreiben kann, was er aus der Zeit mitgenommen hat.",
+   "Sophie Brandner hat sich zu viel aufgeladen, eine Klausur nicht bestanden und rät, früh „auch einmal Nein zu sagen“ und eine Sache richtig zu machen.",
+   "Karl-Heinz Wessel beklagt, dass Studierende nach kurzer Zeit wegziehen; ein Verein brauche Leute, auf die er sich „über Jahre verlassen kann“.",
+   "Daniela Okafor hat durch die Hausaufgabenhilfe gemerkt, was ihr liegt, und das Fach gewechselt: Ohne das Ehrenamt wüsste sie nicht, was sie „beruflich eigentlich will“.",
+   "Tim Reuter kritisiert, dass Freiwillige Aufgaben übernehmen, „für die wir Steuern zahlen“ und für die es bezahlte Fachkräfte geben müsste; das mache es der Politik bequem zu sparen."
+  ]
+ },
+ "hv2": {
+  "title": "Die Stadt der kurzen Wege",
+  "intro": "Sie hören ein Interview aus der Radiosendung „Campus und Stadt“. Der Moderator Florian Keßler spricht mit der Stadtplanerin Miriam Castell über die Stadt der kurzen Wege.",
+  "speakers": {
+   "A": {
+    "name": "Florian Keßler",
+    "voice": "m"
+   },
+   "B": {
+    "name": "Miriam Castell",
+    "voice": "f"
+   }
+  },
+  "transcript": [
+   {
+    "speaker": "A",
+    "text": "Herzlich willkommen zu „Campus und Stadt“. Mein Gast ist heute Doktor Miriam Castell. Sie ist Stadtplanerin, lehrt an einer Hochschule für Architektur und hat mehrere neue Stadtviertel mitentworfen. Frau Castell, alle reden von der Stadt der kurzen Wege. Was genau ist damit eigentlich gemeint?"
+   },
+   {
+    "speaker": "B",
+    "text": "Guten Tag, Herr Keßler. Im Grunde ist die Idee ganz einfach. Alles, was ich im Alltag regelmäßig brauche, soll in meiner Nähe liegen: der Supermarkt, die Schule, die Hausärztin, ein Park, im besten Fall auch mein Arbeitsplatz. Und zwar so nah, dass ich in etwa einer Viertelstunde zu Fuß oder mit dem Rad dort bin. Deshalb spricht man manchmal auch von der Fünfzehn-Minuten-Stadt. Das Auto ist in so einem Viertel nicht verboten, aber ich bin eben nicht mehr darauf angewiesen."
+   },
+   {
+    "speaker": "A",
+    "text": "Das klingt so selbstverständlich, dass man sich fragt: Warum sind unsere Städte nicht längst so gebaut?"
+   },
+   {
+    "speaker": "B",
+    "text": "Früher waren sie das ja. Schauen Sie sich eine Altstadt an: unten die Werkstatt oder der Laden, oben die Wohnung. Im zwanzigsten Jahrhundert hat sich dann aber ein anderes Leitbild durchgesetzt. Man wollte die Funktionen trennen, also hier ein Gebiet nur zum Wohnen, dort ein Gewerbegebiet, und am Stadtrand das Einkaufszentrum. Das war keine Panne, das war Absicht. Die Planer wollten die Menschen vor Lärm und Rauch der Fabriken schützen, und das war damals durchaus verständlich. Möglich wurde das Ganze durch das Auto, mit dem man die Entfernungen überbrücken konnte."
+   },
+   {
+    "speaker": "A",
+    "text": "Und die Folgen davon spüren wir heute, im Stau zum Beispiel."
+   },
+   {
+    "speaker": "B",
+    "text": "Der Stau ist das, was alle sehen, ja. Die Pendler ärgern sich darüber, verständlicherweise. Aber sie haben immerhin ein Auto. Wirklich benachteiligt sind die Menschen, die keines fahren können oder wollen. Denken Sie an Kinder, die zu jedem Sportverein gebracht werden müssen. An ältere Leute, die ihren Führerschein abgegeben haben und nun für jedes Brötchen auf den Bus warten. Oder an Familien, die sich einfach kein zweites Auto leisten können. Für diese Gruppen bedeutet die autogerechte Stadt, dass sie ständig von anderen abhängig sind."
+   },
+   {
+    "speaker": "A",
+    "text": "Kritiker sagen allerdings, das sei Dorfromantik. Sie wollten den Leuten das Autofahren abgewöhnen und alle in ihr Viertel einsperren."
+   },
+   {
+    "speaker": "B",
+    "text": "Den Vorwurf kenne ich gut, und er beruht auf einem Missverständnis. Niemand soll in seinem Viertel bleiben müssen. Wer am Wochenende ans Meer fahren will oder in einer anderen Stadt arbeitet, kann das selbstverständlich weiterhin tun. Es geht mir nicht um Verbote, sondern um Wahlfreiheit. Heute haben viele Menschen diese Wahl gar nicht, sie müssen das Auto nehmen, weil es anders nicht geht. Ich möchte, dass man das Auto benutzen kann, aber nicht benutzen muss. Das ist ein großer Unterschied."
+   },
+   {
+    "speaker": "A",
+    "text": "Sie haben das in der Praxis ausprobiert. Erzählen Sie uns von dem Viertel am alten Güterbahnhof."
+   },
+   {
+    "speaker": "B",
+    "text": "Gern. Das war eine Fläche von ungefähr zwanzig Hektar, mitten in der Stadt, auf der jahrzehntelang nur Schienen und Lagerhallen standen. Dort wohnen heute rund dreitausend Menschen. Das Besondere ist eine Regel, die wir von Anfang an in den Bebauungsplan geschrieben haben: In den Häusern an den Hauptstraßen darf im Erdgeschoss nicht gewohnt werden. Dort müssen Läden, Arztpraxen, Werkstätten oder Büros einziehen. Die Bauherren waren davon zuerst gar nicht begeistert, weil sich Wohnungen leichter vermieten lassen. Inzwischen gibt es dort eine Bäckerei, eine Fahrradwerkstatt, eine Kinderarztpraxis und sogar eine kleine Schreinerei."
+   },
+   {
+    "speaker": "A",
+    "text": "Was war dabei die größte Hürde? Ich vermute, die Nachbarn, die keine Baustelle wollten."
+   },
+   {
+    "speaker": "B",
+    "text": "Das hatte ich auch erwartet, aber die Anwohner der umliegenden Straßen waren erstaunlich aufgeschlossen. Sie haben sich ja selbst über die neuen Geschäfte gefreut. Viel schwieriger war das Baurecht. Unsere Vorschriften zum Lärmschutz stammen noch aus der Zeit, in der man Wohnen und Arbeiten strikt trennen wollte. Eine Schreinerei neben Schlafzimmern, das ist rechtlich äußerst kompliziert, obwohl moderne Maschinen kaum lauter sind als eine Spülmaschine. Wir haben fast zwei Jahre mit den Behörden verhandelt, bis das genehmigt war. Am Geld ist es übrigens nicht gescheitert, auch wenn viele das glauben."
+   },
+   {
+    "speaker": "A",
+    "text": "Nun entsteht nicht überall ein neues Viertel. Die meisten Menschen wohnen in Gegenden, die es längst gibt, zum Beispiel in Siedlungen mit Einfamilienhäusern am Stadtrand. Ist dort alles verloren?"
+   },
+   {
+    "speaker": "B",
+    "text": "Nein, aber dort braucht man Geduld. Abreißen und neu bauen kommt natürlich nicht in Frage, das wäre weder bezahlbar noch ökologisch sinnvoll. Ich rate den Gemeinden, klein anzufangen. Ein Wochenmarkt auf dem Parkplatz vor der Schule. Die Erlaubnis, in einem Wohnhaus ein Café zu eröffnen, was vielerorts bisher gar nicht zulässig ist. Ein sicherer Radweg zum nächsten Bahnhof. Oder ein Garagenhof, der zu einem Treffpunkt mit Paketstation und kleinem Laden umgebaut wird. Jeder dieser Schritte ist für sich genommen unspektakulär. Zusammen verändern sie aber über zehn, fünfzehn Jahre ein ganzes Quartier."
+   },
+   {
+    "speaker": "A",
+    "text": "Wenn ein Viertel attraktiver wird, steigen die Mieten. Schaffen Sie am Ende schöne Quartiere nur für Wohlhabende?"
+   },
+   {
+    "speaker": "B",
+    "text": "Das ist die Frage, die mich am meisten beschäftigt, und die Gefahr ist real. Ein Viertel mit Cafés, Bäumen und kurzen Wegen ist begehrt, und was begehrt ist, wird teuer. Dagegen hilft nur, dass die Stadt von vornherein festlegt, wie viele Wohnungen dauerhaft günstig bleiben müssen. Am Güterbahnhof sind vierzig Prozent der Wohnungen öffentlich gefördert, und ein weiterer Teil gehört Genossenschaften, die keinen Gewinn machen wollen. Ohne solche festen Anteile würde ich so ein Projekt heute nicht mehr planen."
+   },
+   {
+    "speaker": "A",
+    "text": "Unsere Sendung heißt „Campus und Stadt“. Welche Rolle spielen denn die Hochschulen in Ihrem Konzept?"
+   },
+   {
+    "speaker": "B",
+    "text": "Eine größere, als man denkt. In den Sechziger- und Siebzigerjahren hat man viele Universitäten auf die grüne Wiese gesetzt, weit draußen vor der Stadt. Das halte ich aus heutiger Sicht für einen Fehler. Tagsüber sind dort Tausende junge Leute, und um achtzehn Uhr ist der Campus wie ausgestorben. Die Studierenden pendeln, und die Stadt hat nichts von ihnen, keine Buchhandlung, keine Kneipe, keine Diskussionsabende. Dabei geht es mir gar nicht um Wohnheime, davon gibt es an manchen dieser Standorte sogar genug. Es fehlt die Verbindung zum städtischen Leben. Wo man neu baut, sollte man Institute deshalb in die Viertel hineinholen."
+   },
+   {
+    "speaker": "A",
+    "text": "Zum Schluss, Frau Castell: Woran würden Sie merken, dass eine Stadt wirklich gelungen ist?"
+   },
+   {
+    "speaker": "B",
+    "text": "Da habe ich einen ganz einfachen Test. Ich zähle nicht die Kilometer Radweg, und ich schaue auch nicht zuerst auf den Mietspiegel, so wichtig das beides ist. Ich frage mich: Kann ein achtjähriges Kind hier allein zum Bäcker gehen, zur Schule oder zu einer Freundin? Wenn Eltern das ohne Angst erlauben, dann stimmen die Entfernungen, dann ist der Verkehr langsam genug, und dann sind genug Menschen auf der Straße, die im Notfall helfen. Eine Stadt, die für Kinder funktioniert, funktioniert für alle."
+   },
+   {
+    "speaker": "A",
+    "text": "Ein schönes Schlusswort. Frau Castell, ich danke Ihnen herzlich für das Gespräch."
+   },
+   {
+    "speaker": "B",
+    "text": "Ich danke Ihnen, Herr Keßler."
+   }
+  ],
+  "items": [
+   {
+    "question": "Was versteht Frau Castell unter der Stadt der kurzen Wege?",
+    "options": [
+     "Ein Viertel, in dem Autos höchstens eine Viertelstunde lang parken dürfen.",
+     "Eine Stadt, in der die Wohnviertel möglichst dicht am Zentrum liegen.",
+     "Eine Stadt, in der man die Ziele des Alltags schnell und ohne Auto erreicht."
+    ],
+    "answer": 2,
+    "explanation": "Alles, was man regelmäßig braucht, soll in etwa einer Viertelstunde „zu Fuß oder mit dem Rad“ erreichbar sein. Die Viertelstunde bezieht sich nicht aufs Parken, und vom Stadtzentrum ist nicht die Rede."
+   },
+   {
+    "question": "Warum wurden die Städte im zwanzigsten Jahrhundert anders gebaut?",
+    "options": [
+     "Weil man Wohnen, Arbeiten und Einkaufen bewusst voneinander trennen wollte.",
+     "Weil die Altstädte für Werkstätten und Läden zu eng geworden waren.",
+     "Weil die Fabriken wegen des Lärms an den Stadtrand ziehen mussten."
+    ],
+    "answer": 0,
+    "explanation": "Castell nennt das Leitbild der getrennten Funktionen: „Das war keine Panne, das war Absicht.“ Lärm und Rauch waren das Motiv der Planer, aber von einem erzwungenen Umzug der Fabriken spricht sie nicht."
+   },
+   {
+    "question": "Wer leidet nach Ansicht von Frau Castell am meisten unter der autogerechten Stadt?",
+    "options": [
+     "Berufstätige, die jeden Tag im Stau stehen.",
+     "Menschen, die kein Auto nutzen können oder wollen.",
+     "Eltern, die für ihre Familie ein zweites Auto kaufen müssen."
+    ],
+    "answer": 1,
+    "explanation": "Die Pendler hätten „immerhin ein Auto“; wirklich benachteiligt seien Kinder, Ältere und Familien ohne (zweites) Auto, die ständig von anderen abhängig sind."
+   },
+   {
+    "question": "Wie reagiert Frau Castell auf den Vorwurf der „Dorfromantik“?",
+    "options": [
+     "Sie räumt ein, dass manche Fahrten künftig verboten werden müssen.",
+     "Sie erklärt, dass die meisten Menschen ihr Viertel ohnehin selten verlassen.",
+     "Sie betont, dass niemand mehr zum Autofahren gezwungen sein soll."
+    ],
+    "answer": 2,
+    "explanation": "Es gehe ihr „nicht um Verbote, sondern um Wahlfreiheit“: Man soll das Auto benutzen können, aber nicht müssen."
+   },
+   {
+    "question": "Was ist das Besondere an dem Viertel am alten Güterbahnhof?",
+    "options": [
+     "Die Bauherren haben sich freiwillig verpflichtet, Geschäfte zu eröffnen.",
+     "An den Hauptstraßen sind die Erdgeschosse für Gewerbe und Praxen reserviert.",
+     "Die alten Lagerhallen wurden zu Wohnungen für dreitausend Menschen umgebaut."
+    ],
+    "answer": 1,
+    "explanation": "Laut Bebauungsplan darf an den Hauptstraßen im Erdgeschoss nicht gewohnt werden; dort müssen Läden, Praxen, Werkstätten oder Büros einziehen. Die Bauherren waren davon zunächst nicht begeistert."
+   },
+   {
+    "question": "Was hat die Planung des Viertels am meisten erschwert?",
+    "options": [
+     "Rechtliche Vorgaben zum Schutz vor Lärm.",
+     "Der Widerstand der Anwohner in den Nachbarstraßen.",
+     "Die hohen Kosten für moderne, leise Maschinen."
+    ],
+    "answer": 0,
+    "explanation": "Die Anwohner waren „erstaunlich aufgeschlossen“, am Geld scheiterte es nicht; „viel schwieriger war das Baurecht“ mit seinen Lärmschutzvorschriften."
+   },
+   {
+    "question": "Was empfiehlt Frau Castell für bestehende Siedlungen am Stadtrand?",
+    "options": [
+     "Einzelne Häuser abzureißen und durch Läden zu ersetzen.",
+     "Zehn bis fünfzehn Jahre zu warten, bis sich die Quartiere von selbst verändern.",
+     "Mit mehreren kleinen Maßnahmen nach und nach etwas zu verändern."
+    ],
+    "answer": 2,
+    "explanation": "Sie rät, „klein anzufangen“ (Wochenmarkt, Café, Radweg, umgebauter Garagenhof); zusammen verändern die Schritte über die Jahre das Quartier. Abreißen lehnt sie ab."
+   },
+   {
+    "question": "Wie lässt sich laut Frau Castell verhindern, dass solche Viertel nur für Wohlhabende bezahlbar sind?",
+    "options": [
+     "Indem die Stadt die Zahl der Cafés und Geschäfte begrenzt.",
+     "Indem ein fester Anteil der Wohnungen dauerhaft preiswert bleibt.",
+     "Indem Genossenschaften sämtliche Wohnungen im Viertel übernehmen."
+    ],
+    "answer": 1,
+    "explanation": "Die Stadt müsse von vornherein festlegen, „wie viele Wohnungen dauerhaft günstig bleiben“; am Güterbahnhof sind es vierzig Prozent geförderte Wohnungen, Genossenschaften gehört nur ein weiterer Teil."
+   },
+   {
+    "question": "Was kritisiert Frau Castell an vielen Hochschulstandorten?",
+    "options": [
+     "Sie liegen abseits und sind nicht mit dem Leben der Stadt verbunden.",
+     "Sie bieten zu wenige Wohnheimplätze für die Studierenden.",
+     "Sie nehmen in den Stadtvierteln zu viel Platz ein."
+    ],
+    "answer": 0,
+    "explanation": "Die Universitäten „auf der grünen Wiese“ seien abends wie ausgestorben; es fehle „die Verbindung zum städtischen Leben“. Wohnheime gebe es dort teils sogar genug."
+   },
+   {
+    "question": "Woran erkennt Frau Castell eine gelungene Stadt?",
+    "options": [
+     "An der Länge des Radwegenetzes.",
+     "An einem niedrigen Mietspiegel.",
+     "Daran, dass Kinder sich dort allein bewegen können."
+    ],
+    "answer": 2,
+    "explanation": "Ihr Test: Kann ein achtjähriges Kind allein zum Bäcker oder zur Schule gehen? Radwege und Mieten nennt sie ausdrücklich als nicht entscheidend für diesen Test."
+   }
+  ]
+ },
+ "hv3": {
+  "title": "Was Stress mit Körper und Leistung macht",
+  "intro": "Sie hören einen Vortrag aus der Ringvorlesung „Gesund studieren“. Die Psychologin Helena Roth spricht darüber, was Stress mit Körper und Leistung macht.",
+  "speakers": {
+   "A": {
+    "name": "Jan Petersen",
+    "voice": "m"
+   },
+   "B": {
+    "name": "Helena Roth",
+    "voice": "f"
+   }
+  },
+  "transcript": [
+   {
+    "speaker": "A",
+    "text": "Liebe Studierende, herzlich willkommen zu unserer Ringvorlesung „Gesund studieren“. Kurz vor der Prüfungszeit passt das heutige Thema besonders gut. Ich freue mich sehr, dass Professorin Helena Roth vom Institut für Psychologie bei uns ist. Frau Roth, Sie haben das Wort."
+   },
+   {
+    "speaker": "B",
+    "text": "Vielen Dank, Herr Petersen, und guten Abend Ihnen allen. Ich nehme an, die meisten von Ihnen sind nicht ganz freiwillig hier, sondern weil Sie das Thema gerade am eigenen Leib erleben. Umso besser. Ich möchte heute in fünf Schritten vorgehen. Zuerst kläre ich, was Stress überhaupt ist. Dann schauen wir uns an, was im Körper bei akutem Stress passiert. Drittens geht es um die Frage, die Sie vermutlich am meisten interessiert, nämlich wie Stress und Leistung zusammenhängen. Viertens spreche ich über Stress, der nicht mehr aufhört, und zum Schluss bekommen Sie ein paar Empfehlungen, die wissenschaftlich gut belegt sind."
+   },
+   {
+    "speaker": "B",
+    "text": "Beginnen wir mit dem Begriff. Wir benutzen das Wort Stress ständig, aber kaum jemand weiß, woher es kommt. Es stammt ursprünglich gar nicht aus der Medizin, sondern aus der Materialforschung. Dort bezeichnet es die Belastung, die auf einen Stoff einwirkt, etwa auf einen Stahlträger, bevor er sich verbiegt. Erst später hat man den Begriff auf den Menschen übertragen. Heute verstehen wir darunter die Reaktion des Körpers auf eine Anforderung, die wir als schwierig oder bedrohlich erleben. Und hier steckt schon der wichtigste Gedanke des ganzen Abends. Entscheidend ist nämlich nicht die Situation selbst, sondern unsere Bewertung. Dieselbe mündliche Prüfung ist für die eine Person eine Katastrophe und für die andere eine spannende Herausforderung. Der Körper reagiert nicht auf die Prüfung, er reagiert darauf, wie wir sie einschätzen."
+   },
+   {
+    "speaker": "B",
+    "text": "Damit komme ich zum zweiten Punkt, dem akuten Stress. Stellen Sie sich vor, Sie überqueren die Straße, und plötzlich hupt direkt neben Ihnen ein Lastwagen. In Bruchteilen einer Sekunde schüttet Ihr Körper Adrenalin aus. Das Herz schlägt schneller, die Atmung wird flacher und rascher, die Muskeln spannen sich an. Gleichzeitig wird alles heruntergefahren, was im Moment nicht gebraucht wird, zum Beispiel die Verdauung. Deshalb haben viele von Ihnen vor einer Prüfung keinen Appetit oder ein flaues Gefühl im Magen. Das ist völlig normal. Etwas langsamer folgt dann ein zweites Hormon, das Cortisol. Es sorgt dafür, dass dem Körper über längere Zeit Energie zur Verfügung steht. Der Cortisolspiegel erreicht seinen höchsten Wert erst nach etwa zwanzig Minuten. Das erklärt übrigens, warum Sie nach einem Schreck noch lange aufgewühlt sind, obwohl die Gefahr längst vorbei ist. Diese Alarmreaktion ist uralt und sehr sinnvoll. Sie hat unseren Vorfahren geholfen, zu kämpfen oder zu fliehen. Das Problem ist nur, dass man vor einer Klausur weder kämpfen noch fliehen kann."
+   },
+   {
+    "speaker": "B",
+    "text": "Nun zum dritten Punkt, zu Stress und Leistung. Viele glauben, Stress sei grundsätzlich schlecht für die Leistung. Das stimmt so nicht. Wenn Sie überhaupt nicht angespannt sind, wenn Ihnen die Aufgabe also gleichgültig ist, dann leisten Sie wenig. Mit zunehmender Anspannung steigt die Leistung zunächst an. Sie sind wach, konzentriert, schnell. Irgendwann ist aber ein Höhepunkt erreicht, und wenn die Anspannung weiter zunimmt, fällt die Leistung wieder ab. Zeichnet man das auf, erhält man eine Kurve, die aussieht wie ein umgekehrtes U. Am besten sind wir also bei mittlerer Anspannung, und ein wenig Lampenfieber vor dem Referat ist durchaus nützlich. Wo genau dieser Höhepunkt liegt, ist allerdings von Mensch zu Mensch verschieden, und es hängt auch von der Aufgabe ab. Bei einer einfachen Tätigkeit, sagen wir beim Sortieren von Karteikarten, vertragen wir viel Druck. Bei einer schwierigen Aufgabe, etwa einer Übersetzung oder einem mathematischen Beweis, kippt die Leistung deutlich früher."
+   },
+   {
+    "speaker": "B",
+    "text": "Was passiert nun auf der rechten Seite der Kurve, also bei zu viel Stress? Als Erstes leidet das Arbeitsgedächtnis. Das ist der Teil unseres Gedächtnisses, in dem wir Informationen für kurze Zeit festhalten und mit ihnen arbeiten, etwa wenn Sie im Kopf rechnen oder einem langen Satz folgen. Unter starkem Stress wird dieser Speicher gewissermaßen kleiner. Sie kennen das als Blackout. Das Wissen ist nicht verschwunden, Sie kommen nur im Augenblick nicht heran. Einfache, gut geübte Tätigkeiten funktionieren dagegen auch unter großem Druck noch erstaunlich gut. Daraus folgt etwas Praktisches: Was Sie oft wiederholt haben, das ist vor dem Blackout besser geschützt."
+   },
+   {
+    "speaker": "B",
+    "text": "Ich komme zum vierten Punkt, dem chronischen Stress. Die Alarmreaktion, die ich beschrieben habe, ist für kurze Zeit gedacht. Danach braucht der Körper Erholung. Schwierig wird es, wenn diese Erholung ausbleibt, wenn also auf die Klausurphase sofort die Hausarbeit folgt und dazu noch der Nebenjob und die Sorge ums Geld kommen. In einer Befragung, die mein Team im vergangenen Jahr an unserer Hochschule durchgeführt hat, gaben achtundzwanzig Prozent der Studierenden an, sich dauerhaft gestresst zu fühlen, also nicht nur vor Prüfungen, sondern das ganze Semester über. Das ist mehr als jede vierte Person in diesem Saal. Bleibt der Cortisolspiegel über Wochen erhöht, dann wird das Immunsystem geschwächt, man wird häufiger krank, und auch das Lernen fällt schwerer. Das erste Warnzeichen sind meistens Schlafstörungen. Man liegt wach, obwohl man erschöpft ist, oder wacht um vier Uhr morgens auf und beginnt zu grübeln. Wenn Sie das über mehrere Wochen bei sich beobachten, nehmen Sie es bitte ernst."
+   },
+   {
+    "speaker": "B",
+    "text": "Damit bin ich beim letzten Punkt: Was hilft? Ich beschränke mich auf das, was wirklich gut untersucht ist. An erster Stelle steht Bewegung. Ausdauersport baut die Stresshormone ab, und zwar buchstäblich. Es muss kein Marathon sein. Die Studien zeigen, dass schon dreimal pro Woche eine halbe Stunde zügiges Gehen, Radfahren oder Schwimmen einen deutlichen Effekt hat. Wichtig ist dabei die Regelmäßigkeit, nicht die Höchstleistung. Wer sich einmal im Monat völlig verausgabt, hat davon wenig. Zweitens die Pausen. Unser Gehirn kann sich nicht beliebig lange konzentrieren. Spätestens nach neunzig Minuten Lernen sollten Sie eine richtige Pause machen, und richtig heißt: aufstehen, ans Fenster gehen, etwas trinken, aber nicht aufs Handy schauen. Drittens, und damit schließt sich der Kreis zum Anfang, können Sie an Ihrer Bewertung arbeiten. Wer eine Prüfung als Gelegenheit sieht, zu zeigen, was er kann, dessen Körper reagiert messbar ruhiger als bei jemandem, der nur ans Durchfallen denkt. Das lässt sich üben, und unsere psychologische Beratungsstelle hilft Ihnen gern dabei."
+   },
+   {
+    "speaker": "B",
+    "text": "Ich fasse zusammen. Stress ist zunächst einmal eine sinnvolle Reaktion des Körpers. In mittlerem Maß macht er uns sogar leistungsfähiger. Gefährlich wird er, wenn er zu stark ist oder kein Ende nimmt. Dagegen können Sie selbst etwas tun, mit Bewegung, mit Pausen und mit einem anderen Blick auf die Anforderung. Ich danke Ihnen für Ihre Aufmerksamkeit und wünsche Ihnen eine möglichst gelassene Prüfungszeit."
+   },
+   {
+    "speaker": "A",
+    "text": "Herzlichen Dank, Frau Roth, für diesen klaren und ermutigenden Vortrag."
+   }
+  ],
+  "slides": [
+   {
+    "heading": "1. Was ist Stress?",
+    "lines": [
+     {
+      "label": "Der Begriff stammt ursprünglich aus der",
+      "solution": "Materialforschung",
+      "accept": [
+       "material",
+       "werkstoff"
+      ]
+     },
+     "heute: Reaktion des Körpers auf eine Anforderung",
+     {
+      "label": "Entscheidend ist nicht die Situation, sondern",
+      "solution": "unsere Bewertung",
+      "accept": [
+       "bewert",
+       "einschätz",
+       "einschaetz",
+       "wie wir sie sehen",
+       "beurteil"
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "2. Akuter Stress: die Alarmreaktion",
+    "lines": [
+     "sofort: Adrenalin – Herz schlägt schneller, Muskeln spannen sich an",
+     {
+      "label": "heruntergefahren wird zum Beispiel",
+      "solution": "die Verdauung",
+      "accept": [
+       "verdau"
+      ]
+     },
+     "danach: Cortisol stellt Energie bereit",
+     {
+      "label": "Cortisol: höchster Wert nach etwa",
+      "solution": "zwanzig Minuten",
+      "accept": [
+       "20",
+       "zwanzig"
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "3. Stress und Leistung",
+    "lines": [
+     "ohne jede Anspannung: geringe Leistung",
+     {
+      "label": "Form der Kurve:",
+      "solution": "umgekehrtes U",
+      "accept": [
+       "umgekehrt",
+       "umgedreht",
+       "auf dem kopf"
+      ]
+     },
+     {
+      "label": "Bei zu viel Stress leidet zuerst",
+      "solution": "das Arbeitsgedächtnis",
+      "accept": [
+       "arbeitsgedächtnis",
+       "arbeitsgedaechtnis",
+       "arbeits gedächtnis"
+      ]
+     },
+     "gut Geübtes funktioniert auch unter Druck"
+    ]
+   },
+   {
+    "heading": "4. Chronischer Stress",
+    "lines": [
+     "Erholung nach der Alarmreaktion bleibt aus",
+     {
+      "label": "Befragung an der Hochschule: dauerhaft gestresst fühlen sich",
+      "solution": "28 Prozent",
+      "accept": [
+       "28",
+       "achtundzwanzig",
+       "jede vierte",
+       "jede 4"
+      ]
+     },
+     "Folgen: geschwächtes Immunsystem, Lernen fällt schwerer",
+     {
+      "label": "Erstes Warnzeichen:",
+      "solution": "Schlafstörungen",
+      "accept": [
+       "schlaf",
+       "wach liegen",
+       "wachliegen"
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "5. Was hilft?",
+    "lines": [
+     {
+      "label": "Ausdauersport: eine halbe Stunde, und zwar wie oft pro Woche?",
+      "solution": "dreimal",
+      "accept": [
+       "drei",
+       "3"
+      ]
+     },
+     {
+      "label": "Richtige Pause spätestens nach",
+      "solution": "90 Minuten Lernen",
+      "accept": [
+       "90",
+       "neunzig",
+       "anderthalb stunden",
+       "eineinhalb stunden"
+      ]
+     },
+     "den eigenen Blick auf die Prüfung verändern"
+    ]
+   }
+  ]
+ },
+ "sa": {
+  "topics": [
+   {
+    "title": "Künstliche Intelligenz in der Hausarbeit",
+    "task": "An vielen Hochschulen wird darüber gestritten, ob Studierende beim Schreiben von Hausarbeiten Programme mit künstlicher Intelligenz verwenden dürfen. Die einen sehen darin ein nützliches Werkzeug, die anderen eine Form der Täuschung. Schreiben Sie einen Text, in dem Sie das Für und Wider erörtern und Ihre eigene Position begründen.",
+    "points": [
+     "Welche Vorteile kann der Einsatz solcher Programme im Studium haben?",
+     "Welche Gefahren sehen Sie für das Lernen und für die Fairness von Prüfungen?",
+     "Wie sollten Hochschulen Ihrer Meinung nach mit diesen Werkzeugen umgehen?"
+    ],
+    "outline": [
+     "Einleitung: neue Programme schreiben Texte in Sekunden – Hochschulen müssen reagieren",
+     "Pro: gehören zum Berufsalltag; helfen bei Gliederung, Begriffen, Sprache; Verbot kaum kontrollierbar",
+     "Contra: Hausarbeit soll eigenes Denken zeigen; Texte oft unzuverlässig, erfundene Quellen; ungerechte Noten",
+     "Eigene Position: weder Verbot noch völlige Freigabe – nach Art der Nutzung unterscheiden",
+     "Vorschlag: klare Regeln, Offenlegung, kurzes Gespräch über die Arbeit",
+     "Schluss: Werkzeug kann unterstützen, nicht ersetzen; entscheidend ist Ehrlichkeit"
+    ],
+    "model": "Seit Programme, die auf künstlicher Intelligenz beruhen, in Sekunden flüssige Texte erzeugen können, stehen die Hochschulen vor einer neuen Frage: Sollen Studierende solche Werkzeuge beim Schreiben von Hausarbeiten benutzen dürfen? Die Meinungen darüber gehen weit auseinander. Im Folgenden möchte ich die wichtigsten Argumente beider Seiten abwägen und anschließend meine eigene Position darlegen.\n\nFür eine Erlaubnis spricht zunächst, dass diese Programme längst zum Alltag gehören. In vielen Berufen werden sie bereits eingesetzt, und wer im Studium nie gelernt hat, sinnvoll mit ihnen umzugehen, ist später im Nachteil. Hinzu kommt, dass sie bei bestimmten Aufgaben tatsächlich helfen können. Sie schlagen eine Gliederung vor, erklären einen schwierigen Fachbegriff oder weisen auf sprachliche Fehler hin. Gerade für Studierende, die nicht in ihrer Muttersprache schreiben, kann das eine große Erleichterung sein. Schließlich lässt sich ein Verbot kaum durchsetzen, denn bisher kann niemand zuverlässig nachweisen, ob ein Text von einem Menschen oder von einer Maschine stammt.\n\nAuf der anderen Seite gibt es ernst zu nehmende Einwände. Eine Hausarbeit soll zeigen, dass jemand selbstständig denken, Quellen prüfen und eine Argumentation aufbauen kann. Wer diese Arbeit einem Programm überlässt, erwirbt genau diese Fähigkeiten nicht und täuscht darüber hinaus seine Prüfer. Außerdem sind die erzeugten Texte keineswegs immer zuverlässig. Es kommt vor, dass sie Behauptungen enthalten, die überzeugend klingen, aber falsch sind, oder dass sie Quellen nennen, die gar nicht existieren. Nicht zuletzt stellt sich die Frage der Gerechtigkeit: Wenn einige ehrlich arbeiten, während andere sich ihre Texte schreiben lassen, sagen Noten nichts mehr aus.\n\nMeiner Ansicht nach führt weder ein völliges Verbot noch eine unbegrenzte Freigabe zum Ziel. Ich halte es für sinnvoll, zwischen verschiedenen Arten der Nutzung zu unterscheiden. Sich eine Formulierung verbessern oder ein Thema erklären zu lassen, ist etwas grundsätzlich anderes, als ganze Kapitel zu übernehmen. Deshalb sollten die Hochschulen klare Regeln aufstellen: Erlaubt ist die Unterstützung, solange die Gedanken und die Argumentation von den Studierenden selbst stammen und offengelegt wird, wofür das Programm verwendet wurde. Zusätzlich könnten Lehrende häufiger ein kurzes Gespräch über die Arbeit führen. Wer seinen Text selbst geschrieben hat, kann ihn auch erklären.\n\nZusammenfassend lässt sich sagen, dass künstliche Intelligenz das wissenschaftliche Schreiben nicht ersetzen, wohl aber unterstützen kann. Entscheidend ist nicht das Werkzeug, sondern die Ehrlichkeit, mit der man es einsetzt. Eine Hochschule, die das vermittelt, bereitet ihre Studierenden besser auf die Zukunft vor als eine, die nur verbietet."
+   },
+   {
+    "title": "Tempolimit auf Autobahnen",
+    "task": "In Deutschland gibt es auf vielen Autobahnabschnitten keine allgemeine Höchstgeschwindigkeit. Immer wieder wird gefordert, ein Tempolimit von 130 Kilometern pro Stunde einzuführen; Gegner halten das für eine unnötige Einschränkung. Schreiben Sie einen Text, in dem Sie die Argumente beider Seiten erörtern und Ihre eigene Position begründen.",
+    "points": [
+     "Welche Gründe sprechen für eine allgemeine Höchstgeschwindigkeit?",
+     "Welche Einwände bringen die Gegner vor?",
+     "Wie ist die Situation in Ihrem Heimatland?",
+     "Welche Lösung halten Sie für richtig und warum?"
+    ],
+    "outline": [
+     "Einleitung: Deutschland als Ausnahme – alter Streit zwischen Sicherheit, Klima und Freiheit",
+     "Pro: kürzerer Bremsweg, geringere Tempounterschiede; weniger Verbrauch und Kohlendioxid; gleichmäßiger Verkehr",
+     "Contra: Autobahnen schon sicher; Nutzen fürs Klima gering; Eigenverantwortung; Fahrfreude, Industrie",
+     "Eigene Position: für ein Limit – einfache Maßnahme, Freiheit endet bei der Gefährdung anderer",
+     "Erfahrung aus dem Heimatland: Limit wird nicht als Verlust empfunden",
+     "Schluss: kein Allheilmittel, aber vernünftiger Kompromiss"
+    ],
+    "model": "Deutschland gehört zu den wenigen Ländern der Welt, in denen auf vielen Autobahnabschnitten so schnell gefahren werden darf, wie man möchte. Ob das so bleiben soll, ist seit Jahrzehnten umstritten. Befürworter eines Tempolimits verweisen auf Sicherheit und Klimaschutz, Gegner auf die persönliche Freiheit. Im Folgenden werde ich beide Positionen darstellen und anschließend begründen, welche ich für überzeugender halte.\n\nDas wichtigste Argument für eine Höchstgeschwindigkeit ist die Sicherheit. Je schneller ein Fahrzeug fährt, desto länger wird der Bremsweg und desto schwerer sind die Folgen eines Unfalls. Besonders gefährlich sind die großen Unterschiede zwischen den Geschwindigkeiten: Wenn sich ein Auto mit 200 Kilometern pro Stunde einem Lastwagen nähert, der gerade zum Überholen ausschert, bleibt kaum Zeit zu reagieren. Ein zweites Argument betrifft die Umwelt. Bei hohem Tempo verbraucht ein Motor deutlich mehr Kraftstoff, und entsprechend steigt der Ausstoß von Kohlendioxid. Ein Tempolimit wäre daher eine Maßnahme, die sofort wirkt und fast nichts kostet. Darüber hinaus würde der Verkehr gleichmäßiger fließen, was nach Ansicht vieler Fachleute Staus verringert und das Fahren entspannter macht.\n\nDie Gegner halten diese Vorteile für überschätzt. Sie weisen darauf hin, dass Autobahnen schon heute zu den sichersten Straßen gehören und dass die meisten schweren Unfälle auf Landstraßen geschehen. Auch der Nutzen für das Klima sei, gemessen am gesamten Ausstoß des Landes, gering. Vor allem aber sehen sie in einer allgemeinen Regel einen unnötigen Eingriff: Erwachsene Menschen könnten selbst beurteilen, welche Geschwindigkeit bei freier Strecke und guter Sicht angemessen sei. Für manche ist das schnelle Fahren außerdem ein Stück Lebensfreude, und nicht zuletzt wirbt die Autoindustrie im Ausland gern damit, dass ihre Fahrzeuge auf deutschen Autobahnen erprobt sind.\n\nIch persönlich bin der Meinung, dass die Argumente für ein Tempolimit schwerer wiegen. Zwar ist der einzelne Beitrag zum Klimaschutz begrenzt, doch gerade weil er so einfach zu erreichen ist, sollte man nicht auf ihn verzichten. Das Argument der Freiheit überzeugt mich nur zum Teil, denn die Freiheit des einen endet dort, wo sie andere gefährdet. Wer mit sehr hoher Geschwindigkeit fährt, zwingt alle übrigen Verkehrsteilnehmer zu ständiger Anspannung. In meinem Heimatland gilt seit Langem eine Höchstgeschwindigkeit, und kaum jemand empfindet sie dort als Verlust.\n\nAbschließend möchte ich festhalten, dass ein Tempolimit kein Allheilmittel ist, wohl aber ein vernünftiger Kompromiss zwischen Mobilität, Sicherheit und Umweltschutz. Der Zeitverlust wäre für die meisten gering, der Gewinn an Gelassenheit vermutlich beträchtlich."
+   }
+  ]
+ },
+ "ma": {
+  "praesentation": [
+   {
+    "title": "Stellen Sie ein Buch oder einen Film vor, der Ihre Sicht auf ein Thema verändert hat.",
+    "points": [
+     "Worum geht es in dem Buch oder Film, und wie sind Sie darauf gestoßen?",
+     "Wie haben Sie vorher über das Thema gedacht?",
+     "Was genau hat Ihre Sicht verändert, und woran merken Sie das heute?",
+     "Wem würden Sie das Werk empfehlen und warum?"
+    ],
+    "outline": [
+     "Einstieg: Titel, Art des Werks, Anlass (Empfehlung, Seminar, Zufall)",
+     "Inhalt in drei bis vier Sätzen – ohne das Ende zu verraten",
+     "Meine frühere Haltung zum Thema, ein konkretes Beispiel",
+     "Die Stelle oder Szene, die mich zum Umdenken gebracht hat",
+     "Folgen für mein Denken oder Handeln heute",
+     "Schluss: Empfehlung an das Publikum, Überleitung zu Fragen"
+    ]
+   },
+   {
+    "title": "Stellen Sie ein Umweltproblem in Ihrer Heimatregion vor.",
+    "points": [
+     "Um welches Problem handelt es sich, und wo zeigt es sich?",
+     "Welche Ursachen hat es, und wer ist besonders betroffen?",
+     "Was wird bisher dagegen unternommen?",
+     "Welche Lösung halten Sie für aussichtsreich?"
+    ],
+    "outline": [
+     "Einstieg: die Region kurz vorstellen (Lage, Landschaft, Wirtschaft)",
+     "Das Problem beschreiben: ein anschauliches Beispiel oder eine Zahl",
+     "Ursachen: natürliche Bedingungen und menschliches Handeln",
+     "Folgen für Menschen, Tiere und Wirtschaft",
+     "Bisherige Maßnahmen und ihre Grenzen",
+     "Eigene Einschätzung und Ausblick; Dank und Einladung zu Fragen"
+    ]
+   }
+  ],
+  "fragen": [
+   "Sie haben gesagt, dass sich Ihre Sicht verändert hat. Gab es auch etwas, das Sie nicht überzeugt hat?",
+   "Könnten Sie noch genauer erklären, was Sie mit dem zweiten Punkt gemeint haben?",
+   "Wie reagieren die Menschen in Ihrer Umgebung auf dieses Thema?",
+   "Was müsste Ihrer Meinung nach als Nächstes geschehen, und wer wäre dafür verantwortlich?"
+  ],
+  "diskussion": {
+   "these": "Wer nie Fehler machen darf, lernt nichts wirklich Neues – deshalb sollten Fehler im Studium nicht bestraft, sondern belohnt werden.",
+   "pro": [
+    "Aus Fehlern lernt man nachhaltiger als aus Erfolgen, weil man die Ursache verstehen muss.",
+    "Angst vor schlechten Noten führt dazu, dass Studierende nur sichere Themen und bekannte Wege wählen.",
+    "In der Forschung sind gescheiterte Versuche normal und oft der Ausgangspunkt neuer Erkenntnisse.",
+    "Eine offene Fehlerkultur fördert Ehrlichkeit: Man gibt Probleme zu, statt sie zu verstecken."
+   ],
+   "contra": [
+    "Noten sollen zeigen, was jemand kann; wer Fehler belohnt, macht Leistungen unvergleichbar.",
+    "In manchen Fächern, etwa in der Medizin oder im Ingenieurwesen, können Fehler später Menschen gefährden.",
+    "Nicht jeder Fehler ist lehrreich: Manche entstehen schlicht aus mangelnder Vorbereitung.",
+    "Es genügt, Fehler in Übungsphasen zuzulassen; Prüfungen brauchen klare Maßstäbe."
+   ]
+  }
+ }
+}

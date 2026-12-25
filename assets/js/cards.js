@@ -108,6 +108,8 @@
         if (data.reading && typeof data.reading === "object") App.save("reading", data.reading);
         if (data.lessons && typeof data.lessons === "object") App.save("lessons", data.lessons);
         if (data.exercises) Object.keys(data.exercises).forEach(function (k) { App.save("ex:" + k, data.exercises[k]); });
+        if (data.training && typeof data.training === "object") App.save("training", data.training);
+        if (data.tests && typeof data.tests === "object") Object.keys(data.tests).forEach(function (k) { App.save("test:" + k, data.tests[k]); });
         location.reload();
       }).catch(function () { status.textContent = "Diese Datei ist keine Sicherung von dieser Seite."; });
     } });
@@ -124,10 +126,15 @@
         el("button", { class: "btn", type: "button", onclick: function () {
           var exercises = {};
           ["adjektivdeklination", "praepositionen", "umformung"].forEach(function (k) { exercises[k] = App.load("ex:" + k, {}); });
+          var tests = {}; // model tests: one saved state per test, under "c1:test:<id>"
+          try {
+            Object.keys(localStorage).forEach(function (k) { if (k.indexOf("c1:test:") === 0) tests[k.slice(8)] = App.load(k.slice(3), {}); });
+          } catch (e) { /* storage not available */ }
           App.download("deutsch-c1-backup.json", JSON.stringify({
             app: "deutsch-c1-trainer", exported: new Date().toISOString().slice(0, 10),
             settings: Decks.settings(), progress: Decks.progress(), exercises: exercises,
-            mycards: Decks.myCards(), texts: App.load("texts", []), reading: App.load("reading", {}), lessons: Lessons.state()
+            mycards: Decks.myCards(), texts: App.load("texts", []), reading: App.load("reading", {}), lessons: Lessons.state(),
+            training: App.load("training", {}), tests: tests
           }, null, 1), "application/json");
         } }, "Sicherung herunterladen"),
         el("button", { class: "btn", type: "button", onclick: function () { fileInput.click(); } }, "Sicherung einspielen"),

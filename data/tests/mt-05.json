@@ -1,0 +1,978 @@
+{
+ "id": "mt-05",
+ "title": "Modelltest 5",
+ "description": "Ein Modelltest über Sprachwandel und Anglizismen, Methoden der Sozialforschung, Antibiotikaresistenzen, den demografischen Wandel, digitale Prüfungen, den Preis von Kohlendioxid und falsche Erinnerungen.",
+ "color": "butter",
+ "difficulty": "schwer",
+ "lv1": {
+  "title": "Kein Grund zur Sorge? Anglizismen und der Wandel des Deutschen",
+  "text": "Wer heute eine Besprechung „Meeting“ nennt, Arbeitsergebnisse „updatet“ und sich abends zum „Workout“ verabredet, erntet nicht selten Kopfschütteln. In Leserbriefen und Internetforen wird mit großer Regelmäßigkeit der Niedergang der deutschen Sprache beklagt, die von englischen Ausdrücken geradezu überschwemmt werde. {1} Bereits im siebzehnten Jahrhundert schlossen sich Gelehrte zu Sprachgesellschaften zusammen, um das Deutsche von französischen und lateinischen Einflüssen zu „reinigen“.\n\nEinige ihrer Vorschläge haben sich tatsächlich durchgesetzt: Wörter wie „Anschrift“ neben „Adresse“ oder „Leidenschaft“ neben „Passion“ gehören bis heute zum festen Bestand des Wortschatzes. {2} Der „Tageleuchter“ für das Fenster blieb ebenso erfolglos wie der „Jungfernzwinger“, der das Kloster ersetzen sollte.\n\nDie Sprachwissenschaft betrachtet Entlehnungen aus anderen Sprachen ohnehin mit Gelassenheit. Sprachgemeinschaften, die miteinander in Berührung kommen, tauschen seit jeher Wörter aus, und zwar bevorzugt dort, wo die eine der anderen technisch, wirtschaftlich oder kulturell voraus ist. {3} Kaum jemand empfindet „Mauer“, „Keller“ oder „Wein“ heute als fremd, obwohl sie allesamt auf das Lateinische zurückgehen.\n\nHinzu kommt, dass das Ausmaß der englischen Einflüsse in der öffentlichen Wahrnehmung häufig überschätzt wird. Die Linguistin Carla Wenninger hat für eine umfangreiche Untersuchung Zeitungstexte aus drei Jahrzehnten ausgewertet. {4} Selbst in den Wirtschafts- und Technikressorts, in denen englische Fachbegriffe besonders verbreitet sind, lag der Wert nur geringfügig höher. Von einer Überflutung, wie sie die Kritiker an die Wand malen, kann demnach schwerlich die Rede sein.\n\nAufschlussreich ist darüber hinaus, wie das Deutsche mit den Neuankömmlingen verfährt. Sie werden keineswegs unverändert übernommen, sondern den Regeln der aufnehmenden Sprache unterworfen. {5} Wer „gedownloadet“ oder „gegoogelt“ sagt, wendet auf fremdes Material heimische Grammatik an – für die Forschung ein Beleg dafür, dass das Sprachsystem intakt ist und keineswegs zerfällt.\n\nBedeutet dies, dass jede Kritik am Sprachgebrauch unberechtigt wäre? Durchaus nicht. {6} Wenn Behörden, Verkehrsbetriebe oder Krankenkassen ihre Angebote mit englischen Bezeichnungen versehen, schließen sie womöglich gerade jene aus, die auf eine verständliche Auskunft am dringendsten angewiesen sind. Dabei geht es allerdings weniger um den Zustand der Sprache als um die Rücksichtnahme derer, die sie verwenden. Das Deutsche selbst, darin ist sich die Fachwelt weitgehend einig, wird auch diese Welle überstehen: verändert, aber nicht ärmer.",
+  "options": [
+   "So erhalten englische Verben ganz selbstverständlich deutsche Vorsilben und Endungen.",
+   "Dennoch hat sich ihr Anteil am Wortschatz innerhalb weniger Jahre mehr als verdoppelt.",
+   "Neu ist diese Klage allerdings keineswegs, wie ein Blick in die Sprachgeschichte lehrt.",
+   "Problematisch wird der Gebrauch englischer Wörter erst dort, wo er Menschen den Zugang zu Informationen versperrt.",
+   "Ihr zufolge machen englische Entlehnungen dort kaum mehr als zwei Prozent aller Wörter aus.",
+   "Aus diesem Grund lehnen die meisten Fachleute englische Bezeichnungen in wissenschaftlichen Texten grundsätzlich ab.",
+   "Andere Neuschöpfungen hingegen muten aus heutiger Sicht eher unfreiwillig komisch an.",
+   "Viele dieser Übernahmen sind inzwischen so fest eingebürgert, dass man ihnen ihre Herkunft nicht mehr ansieht."
+  ],
+  "answers": [
+   2,
+   6,
+   7,
+   4,
+   0,
+   3
+  ],
+  "explanations": [
+   "„Diese Klage“ greift „beklagt“ aus dem Satz davor auf, und „keineswegs neu“ wird durch „Bereits im siebzehnten Jahrhundert“ belegt.",
+   "„Andere Neuschöpfungen hingegen“ bildet den Gegensatz zu „Einige ihrer Vorschläge haben sich durchgesetzt“; „Tageleuchter“ und „Jungfernzwinger“ sind die Beispiele für das Komische, und „ebenso erfolglos“ setzt diesen Gegensatz voraus.",
+   "„Diese Übernahmen“ bezieht sich auf die ausgetauschten Wörter; dass man ihnen die Herkunft nicht ansieht, wird danach mit „Mauer“, „Keller“ und „Wein“ veranschaulicht.",
+   "„Ihr zufolge“ meint die Linguistin Carla Wenninger, „dort“ die Zeitungstexte; „der Wert“ im Folgesatz setzt voraus, dass zuvor eine Zahl genannt wurde. Der Satz mit „Dennoch … verdoppelt“ widerspräche der Aussage, der Einfluss werde überschätzt.",
+   "„So“ leitet das Beispiel für die Anpassung an „die Regeln der aufnehmenden Sprache“ ein; „gedownloadet“ und „gegoogelt“ zeigen genau diese deutschen Vorsilben und Endungen.",
+   "Nach „Durchaus nicht“ muss eine berechtigte Kritik folgen; der Folgesatz über Behörden und Krankenkassen führt den versperrten Zugang zu Informationen aus. Der Satz mit „Aus diesem Grund“ passt nicht: Zuvor wird kein Grund genannt, von wissenschaftlichen Texten ist danach keine Rede, und eine grundsätzliche Ablehnung widerspräche der „Gelassenheit“ der Fachleute."
+  ]
+ },
+ "lv2": {
+  "title": "Fünf Wege zur Erkenntnis: Methoden der empirischen Sozialforschung",
+  "sections": [
+   "Die standardisierte Befragung. Kaum ein Instrument prägt das öffentliche Bild der Sozialforschung so sehr wie der Fragebogen. Allen Befragten werden dieselben Fragen in derselben Reihenfolge und mit denselben Antwortvorgaben vorgelegt, sodass sich die Angaben mühelos auszählen und statistisch vergleichen lassen. Ob die Befragung am Telefon, im Netz oder an der Haustür stattfindet, ändert an diesem Grundprinzip nichts. Sofern die Stichprobe nach dem Zufallsprinzip gezogen wurde und groß genug ist, dürfen die Befunde auf sämtliche Einwohnerinnen und Einwohner eines Landes hochgerechnet werden – ein Vorzug, den keines der übrigen Verfahren in dieser Form bietet. Erkauft wird er freilich mit geringer Tiefe: Weshalb jemand einer Aussage zustimmt, bleibt offen. Zudem neigen Menschen dazu, sich in ein günstiges Licht zu rücken, und geben etwa ihren Fernsehkonsum niedriger an, als er tatsächlich ist. Und selbst wenn die Daten zeigen, dass zwei Merkmale auffällig oft gemeinsam auftreten, ist damit noch nicht gesagt, welches von beiden das andere hervorruft.",
+   "Das qualitative Interview. Wer verstehen will, wie Menschen ihre Lebenswelt deuten, kommt mit Ankreuzfeldern nicht weit. Im offenen oder leitfadengestützten Gespräch erhalten die Befragten Raum, in eigenen Worten zu erzählen, abzuschweifen und Schwerpunkte selbst zu setzen. Auf diese Weise treten Beweggründe und Widersprüche zutage, nach denen zu fragen den Forschenden vorab gar nicht eingefallen wäre. Voraussetzung ist ein Vertrauensverhältnis, das behutsam aufgebaut sein will. Die Zahl der Gespräche bleibt notgedrungen klein, weshalb niemand ernsthaft behaupten würde, zwanzig Interviews bildeten eine ganze Gesellschaft ab. Wer zum ersten Mal so arbeitet, kalkuliert überdies meist zu knapp: Eine einzige Stunde Tonaufnahme zu verschriftlichen und anschließend Zeile für Zeile zu deuten, nimmt leicht mehrere Arbeitstage in Anspruch. Der Ertrag besteht in dichten Beschreibungen, aus denen sich neue Hypothesen gewinnen lassen. Für deren Überprüfung an großen Fallzahlen sind dann allerdings andere Verfahren zuständig.",
+   "Die teilnehmende Beobachtung. Bei diesem aus der Ethnologie stammenden Verfahren begeben sich die Forschenden selbst ins Feld: Sie arbeiten wochen- oder monatelang in einer Fabrik mit, begleiten eine Jugendgruppe oder ziehen in ein Wohnheim. Ihre Rolle legen sie dabei in der Regel offen, denn verdeckte Untersuchungen gelten als ethisch heikel. Was Menschen tatsächlich tun, weicht oft erheblich von dem ab, was sie über ihr Tun berichten, und eben diese Kluft lässt sich nur vor Ort erfassen. Allerdings wirkt schon das Wissen, unter fremden Augen zu stehen, auf den Alltag zurück; erst nach geraumer Zeit kehren die meisten Gruppen zu ihren Gewohnheiten zurück. Eine zweite Gefahr liegt bei den Forschenden selbst: Wer lange genug dazugehört, macht sich leicht die Sichtweisen der Gruppe zu eigen und büßt den nüchternen Blick von außen ein. Regelmäßige Feldnotizen und der Austausch mit unbeteiligten Kolleginnen und Kollegen sollen dem entgegenwirken.",
+   "Das Experiment. Das Experiment gilt vielen als Königsweg, weil es als einziges Verfahren erlaubt, eine Bedingung gezielt zu verändern und alle übrigen konstant zu halten. Werden die Teilnehmenden per Los auf Versuchs- und Kontrollgruppe verteilt, lässt sich ein Unterschied im Ergebnis mit hoher Sicherheit auf den einen veränderten Faktor zurückführen – statt bloß festzustellen, dass beides zusammen vorkommt. Der Preis dafür ist die Künstlichkeit der Situation. Ob eine Entscheidung, die jemand am Bildschirm um einen Spielbetrag von wenigen Euro trifft, etwas über sein Handeln im Berufsleben verrät, ist umstritten. Wer weiß, dass es um nichts geht, entscheidet womöglich leichtfertiger als im Ernstfall. Hinzu kommt, dass sich an Hochschulen vor allem Studierende als Versuchspersonen melden, also eine junge und überdurchschnittlich gebildete Gruppe. Feldexperimente außerhalb des Labors mildern diese Schwächen, sind jedoch kostspielig und schwer zu kontrollieren.",
+   "Die Inhaltsanalyse. Nicht immer muss die Forschung Menschen befragen oder ihnen zusehen. Zeitungsartikel, Parlamentsreden, Schulbücher oder Beiträge in sozialen Netzwerken liegen bereits vor und warten gewissermaßen nur darauf, systematisch ausgewertet zu werden. Anhand eines Kategoriensystems wird festgehalten, wie häufig und in welchem Zusammenhang bestimmte Themen oder Wertungen vorkommen. Da das Material von der Untersuchung nichts weiß, kann es durch sie auch nicht verfälscht werden; zudem lassen sich Entwicklungen über Jahrzehnte hinweg zurückverfolgen. Mit geeigneter Software sind inzwischen Millionen von Texten in kurzer Zeit zu bewältigen. Die Kosten bleiben überschaubar, da weder Befragte gewonnen noch Reisen finanziert werden müssen. Schwierig bleibt die Deutung: Ironie oder Anspielungen entgehen einem starren Raster leicht, und über die Wirkung der Texte auf ihr Publikum sagt die Analyse ohnehin nichts aus. Auch hängt vieles davon ab, welche Dokumente überliefert und zugänglich sind."
+  ],
+  "items": [
+   {
+    "statement": "… wird als Stärke genannt, dass die Befunde für die gesamte Bevölkerung gelten können?",
+    "answer": 0,
+    "explanation": "In Abschnitt a dürfen die Befunde bei einer großen Zufallsstichprobe „auf sämtliche Einwohnerinnen und Einwohner eines Landes hochgerechnet werden“. Die Abschnitte b (zwanzig Interviews bilden keine Gesellschaft ab) und d (vor allem Studierende) sprechen dasselbe Thema an, aber als Schwäche."
+   },
+   {
+    "statement": "… wird das Problem angesprochen, dass Menschen sich anders verhalten, wenn sie sich beobachtet wissen?",
+    "answer": 2,
+    "explanation": "Abschnitt c: „schon das Wissen, unter fremden Augen zu stehen“, wirke „auf den Alltag zurück“. In Abschnitt a geht es um geschönte Angaben, nicht um Verhalten; Abschnitt e betont gerade, dass das Material nicht verfälscht wird."
+   },
+   {
+    "statement": "… wird ein Verfahren vorgestellt, das auf bereits vorhandenes Material zurückgreift?",
+    "answer": 4,
+    "explanation": "Abschnitt e: Zeitungsartikel, Reden und Schulbücher „liegen bereits vor“ und müssen nur noch ausgewertet werden. Alle anderen Verfahren erheben ihre Daten selbst."
+   },
+   {
+    "statement": "… wird hervorgehoben, dass sich eine Wirkung verlässlich einer bestimmten Ursache zuordnen lässt?",
+    "answer": 3,
+    "explanation": "Abschnitt d: Ein Unterschied lasse sich „mit hoher Sicherheit auf den einen veränderten Faktor zurückführen“. Abschnitt a stellt dagegen fest, dass ein gemeinsames Auftreten noch nichts über die Ursache sagt."
+   },
+   {
+    "statement": "… wird davor gewarnt, dass Forschende ihre kritische Distanz verlieren könnten?",
+    "answer": 2,
+    "explanation": "Abschnitt c: Wer lange dazugehört, übernimmt die Sichtweisen der Gruppe und „büßt den nüchternen Blick von außen ein“. Das Vertrauensverhältnis in Abschnitt b wird als Voraussetzung, nicht als Gefahr dargestellt."
+   },
+   {
+    "statement": "… ist davon die Rede, dass der Arbeitsaufwand nach der Datenerhebung oft zu niedrig veranschlagt wird?",
+    "answer": 1,
+    "explanation": "Abschnitt b: Wer zum ersten Mal so arbeitet, „kalkuliert … meist zu knapp“, weil das Verschriftlichen und Deuten einer Stunde Aufnahme mehrere Arbeitstage kostet. Die Monate in Abschnitt c betreffen die Erhebung selbst, und in Abschnitt e geht die Auswertung gerade schnell."
+   }
+  ]
+ },
+ "lv3": {
+  "title": "Wenn die Wunderwaffe stumpf wird",
+  "text": "Eine entzündete Schürfwunde, eine Lungenentzündung, eine Blasenentzündung: Was Ärztinnen und Ärzte heute meist binnen weniger Tage in den Griff bekommen, kam noch vor hundert Jahren nicht selten einem Todesurteil gleich. Erst mit der Entdeckung des Penicillins im Jahr 1928 und seiner massenhaften Herstellung in den 1940er-Jahren verloren bakterielle Infektionen ihren Schrecken. Antibiotika gelten seither als eine der größten Errungenschaften der Medizin – und als so selbstverständlich, dass kaum jemand darüber nachdenkt, was es bedeutete, wenn sie nicht mehr wirkten. Betroffen wären keineswegs nur die klassischen Infektionskrankheiten: Auch Hüftoperationen, Kaiserschnitte, Organtransplantationen und Chemotherapien sind nur deshalb vertretbar, weil sich Wundinfektionen im Notfall zuverlässig behandeln lassen. Genau dieses Szenario rückt jedoch näher. Schätzungen zufolge sterben weltweit bereits heute jedes Jahr mehr als eine Million Menschen an Infektionen mit Erregern, gegen die gängige Mittel nichts mehr ausrichten.\n\nDass Bakterien unempfindlich werden, ist zunächst kein Versagen der Medizin, sondern ein natürlicher Vorgang. Bakterien vermehren sich rasend schnell, manche Arten teilen sich alle zwanzig Minuten, und bei jeder Teilung können zufällige Veränderungen im Erbgut auftreten. Verleiht eine solche Mutation einem Keim die Fähigkeit, ein Antibiotikum abzubauen oder gar nicht erst in die Zelle eindringen zu lassen, so überlebt er die Behandlung, während seine empfindlichen Artgenossen absterben. „Jede Gabe eines Antibiotikums ist deshalb immer auch ein Ausleseverfahren“, sagt die Mikrobiologin Henrike Solbach, die an einem norddeutschen Institut für Infektionsforschung arbeitet. Hinzu komme, dass Bakterien Resistenzgene nicht nur an ihre Nachkommen vererben, sondern auch untereinander austauschen können, sogar über Artgrenzen hinweg. Resistenzen habe es im Übrigen schon gegeben, lange bevor der Mensch das erste Antibiotikum einsetzte: In jahrtausendealten Bodenproben aus dem Dauerfrost seien entsprechende Gene nachgewiesen worden. Neu sei allein das Tempo, mit dem sie sich heute ausbreiten.\n\nFür diese Beschleunigung ist der Mensch verantwortlich. Antibiotika werden zu oft, zu kurz oder gegen die falschen Erreger verordnet. Gegen Viren, die die allermeisten Erkältungen und die Grippe auslösen, sind sie wirkungslos; dennoch verlässt in vielen Ländern ein erheblicher Teil der Patientinnen und Patienten mit Husten und Schnupfen die Praxis mit einem Rezept. Solbach sieht die Ursache weniger in Unwissenheit als im Zeitdruck: Es dauere wenige Sekunden, ein Rezept auszustellen, aber mehrere Minuten, zu erklären, warum es nicht nötig sei. Hinzu komme die Erwartung mancher Kranker, die Praxis nicht mit leeren Händen zu verlassen. Schnelltests, die innerhalb einer Viertelstunde anzeigen, ob überhaupt eine bakterielle Infektion vorliegt, könnten Abhilfe schaffen, würden bislang jedoch nur in einem Teil der Praxen eingesetzt. In manchen Staaten kommt erschwerend hinzu, dass Antibiotika ohne ärztliche Verordnung in Apotheken oder auf Märkten erhältlich sind.\n\nDer zweite große Schauplatz ist der Stall. Weltweit wird Schätzungen zufolge mehr als die Hälfte aller Antibiotika nicht Menschen, sondern Nutztieren verabreicht – lange Zeit nicht nur, um kranke Tiere zu heilen, sondern auch, um gesunde schneller wachsen zu lassen. In der Europäischen Union ist der Einsatz als Wachstumsförderer seit 2006 untersagt, und die abgegebenen Mengen sind seither deutlich gesunken. In anderen Teilen der Welt ist die Praxis hingegen nach wie vor verbreitet. Besonders umstritten ist, dass in der Tierhaltung mancherorts auch Wirkstoffe verwendet werden, die in der Humanmedizin als letzte Reserve gelten. Resistente Keime gelangen über Fleisch, Gülle und Abwasser in die Umwelt und machen an Landesgrenzen nicht halt. Fachleute sprechen deshalb von einer Aufgabe, die sich nur im Zusammenspiel von Humanmedizin, Tiermedizin und Umweltschutz bewältigen lasse.\n\nSolange laufend neue Wirkstoffe auf den Markt kamen, ließ sich das Problem verdrängen: Versagte ein Mittel, griff man eben zum nächsten. Doch diese Quelle ist beinahe versiegt. Die meisten heute gebräuchlichen Wirkstoffklassen wurden zwischen den 1940er- und den 1960er-Jahren entdeckt; was seither zugelassen wurde, sind überwiegend Abwandlungen bekannter Substanzen. Der Grund dafür ist weniger wissenschaftlicher als wirtschaftlicher Natur. Die Entwicklung eines neuen Medikaments kostet nach Angaben des Gesundheitsökonomen Tobias Ellgaard häufig mehr als eine Milliarde Euro und dauert zehn bis fünfzehn Jahre. Ein neues Antibiotikum aber soll, wenn es nach den Fachleuten geht, möglichst selten eingesetzt und als Reserve für Notfälle zurückgehalten werden – und wird, anders als ein Mittel gegen Bluthochdruck, ohnehin nur wenige Tage lang eingenommen. „Wir verlangen von den Unternehmen, ein Produkt zu entwickeln, das sie anschließend nicht verkaufen sollen“, fasst Ellgaard das Dilemma zusammen. Mehrere große Pharmakonzerne haben ihre Antibiotikaforschung in den vergangenen Jahren folgerichtig eingestellt.\n\nEllgaard plädiert deshalb dafür, die Vergütung vom Absatz zu entkoppeln. In einem Modell, das einige Länder bereits erproben, zahlt der Staat den Herstellern eine feste jährliche Summe dafür, dass sie einen neuen Wirkstoff bereithalten – unabhängig davon, wie viele Packungen tatsächlich verbraucht werden. Kritiker wenden ein, auf diese Weise würden unternehmerische Risiken auf die Allgemeinheit abgewälzt. Ellgaard hält dagegen, die Gesellschaft bezahle schließlich auch die Feuerwehr nicht nach der Zahl der gelöschten Brände. Ob die bislang ausgelobten Beträge ausreichen, um die Unternehmen tatsächlich in die Forschung zurückzulocken, hält allerdings auch er für offen.\n\nParallel dazu sucht die Forschung nach Auswegen jenseits der klassischen Antibiotika. Große Aufmerksamkeit gilt den Bakteriophagen, Viren also, die ausschließlich Bakterien befallen und zerstören. In einigen Ländern Osteuropas werden sie seit Jahrzehnten eingesetzt, anderswo gerieten sie mit dem Siegeszug der Antibiotika weitgehend in Vergessenheit. Sie wirken äußerst gezielt: Ein Phage greift in der Regel nur eine einzige Bakterienart an und verschont die nützlichen Bewohner des Darms. Eben diese Genauigkeit erschwert jedoch die Anwendung, denn vor der Behandlung muss der Erreger exakt bestimmt und der passende Phage gefunden werden. Solbach warnt vor überzogenen Erwartungen. Phagen seien eine vielversprechende Ergänzung, in absehbarer Zeit aber kein Ersatz. Ähnliches gelte für Programme, die mit Hilfe künstlicher Intelligenz Millionen chemischer Verbindungen auf eine mögliche antibakterielle Wirkung prüfen: Sie verkürzten die Suche, nicht aber die langwierigen klinischen Studien, die jeder Kandidat anschließend durchlaufen müsse.\n\nBis solche Ansätze greifen, bleibt als wirksamstes Mittel der sparsame Umgang mit den vorhandenen Präparaten. Dazu gehört, Infektionen gar nicht erst entstehen zu lassen: durch Impfungen, durch sauberes Trinkwasser und durch konsequente Händehygiene in Krankenhäusern, wo sich resistente Keime besonders leicht verbreiten. Jede Infektion, die verhindert wird, ist eine Behandlung, die keine Resistenz fördern kann. Dazu gehört ebenso, dass Patientinnen und Patienten kein Antibiotikum einfordern, wenn die Ärztin davon abrät, und angebrochene Packungen weder aufbewahren noch an andere weitergeben. Antibiotikaresistenzen seien keine Katastrophe, die plötzlich hereinbreche, sagt Solbach, sondern eine, die sich leise und stetig aufbaue. Gerade deshalb werde sie so leicht unterschätzt – und gerade deshalb lasse sie sich noch aufhalten.",
+  "items": [
+   {
+    "statement": "Vor der Einführung der Antibiotika verliefen bakterielle Infektionen häufig tödlich.",
+    "answer": "r",
+    "explanation": "Der Text sagt, solche Infektionen seien vor hundert Jahren „nicht selten einem Todesurteil“ gleichgekommen."
+   },
+   {
+    "statement": "Penicillin stand schon unmittelbar nach seiner Entdeckung in großen Mengen zur Verfügung.",
+    "answer": "f",
+    "explanation": "Entdeckt wurde es 1928, die „massenhafte Herstellung“ begann erst in den 1940er-Jahren."
+   },
+   {
+    "statement": "Resistenzen sind erst durch den medizinischen Einsatz von Antibiotika entstanden.",
+    "answer": "f",
+    "explanation": "Resistenzen habe es „schon gegeben, lange bevor der Mensch das erste Antibiotikum einsetzte“; neu sei nur das Tempo der Ausbreitung."
+   },
+   {
+    "statement": "Henrike Solbach führt unnötige Verordnungen in erster Linie auf mangelndes Fachwissen der Ärzteschaft zurück.",
+    "answer": "f",
+    "explanation": "Sie sieht die Ursache „weniger in Unwissenheit als im Zeitdruck“: Erklären dauert länger, als ein Rezept auszustellen."
+   },
+   {
+    "statement": "Die Kosten für Schnelltests in Arztpraxen werden von den Krankenkassen bislang nicht übernommen.",
+    "answer": "n",
+    "explanation": "Der Text sagt nur, dass die Tests bisher in einem Teil der Praxen eingesetzt werden; warum das so ist und wer sie bezahlt, erfährt man nicht."
+   },
+   {
+    "statement": "In der Europäischen Union dürfen Nutztiere seit 2006 nicht mehr mit Antibiotika behandelt werden.",
+    "answer": "f",
+    "explanation": "Untersagt ist seit 2006 nur „der Einsatz als Wachstumsförderer“; die Behandlung kranker Tiere ist davon nicht betroffen, die Mengen sind lediglich gesunken."
+   },
+   {
+    "statement": "Dass kaum neue Antibiotika entwickelt werden, liegt vor allem daran, dass sie sich für die Hersteller wirtschaftlich nicht lohnen.",
+    "answer": "r",
+    "explanation": "Der Grund sei „weniger wissenschaftlicher als wirtschaftlicher Natur“: hohe Entwicklungskosten, aber ein Mittel, das selten und nur kurz eingesetzt werden soll."
+   },
+   {
+    "statement": "Kleinere Biotechnologiefirmen haben die Lücke, die der Rückzug der Konzerne hinterlassen hat, inzwischen teilweise geschlossen.",
+    "answer": "n",
+    "explanation": "Der Text berichtet nur, dass mehrere große Konzerne ihre Antibiotikaforschung eingestellt haben; über kleinere Firmen sagt er nichts."
+   },
+   {
+    "statement": "In dem von Ellgaard befürworteten Modell hängen die Einnahmen der Hersteller nicht von der verkauften Menge ab.",
+    "answer": "r",
+    "explanation": "Der Staat zahlt eine feste jährliche Summe, „unabhängig davon, wie viele Packungen tatsächlich verbraucht werden“ – die Vergütung wird „vom Absatz entkoppelt“."
+   },
+   {
+    "statement": "Dass Bakteriophagen sehr gezielt wirken, ist zugleich ein Vorzug und ein Hindernis für ihren Einsatz.",
+    "answer": "r",
+    "explanation": "Phagen verschonen nützliche Bakterien, doch „eben diese Genauigkeit erschwert … die Anwendung“, weil erst der passende Phage gefunden werden muss."
+   },
+   {
+    "statement": "In Krankenhäusern mit strengen Hygieneregeln ist die Zahl der Infektionen mit resistenten Keimen nachweislich zurückgegangen.",
+    "answer": "n",
+    "explanation": "Der Text nennt Händehygiene in Krankenhäusern als Maßnahme und sagt, dass sich Keime dort leicht verbreiten; Ergebnisse aus einzelnen Kliniken werden nicht berichtet."
+   }
+  ],
+  "gist": {
+   "options": [
+    "Phagen und künstliche Intelligenz: Die Medizin nach dem Ende der Antibiotika",
+    "Schleichende Gefahr: Warum Antibiotika ihre Wirkung verlieren und was sich dagegen tun lässt",
+    "Profit vor Gesundheit: Wie die Pharmaindustrie die Antibiotikakrise verursacht hat"
+   ],
+   "answer": 1,
+   "explanation": "Der Text behandelt Ursachen (natürliche Auslese, Fehlgebrauch, Tiermast, fehlende neue Wirkstoffe) und Gegenmittel und endet damit, dass sich die Entwicklung noch aufhalten lasse. Die erste Überschrift greift nur einen Abschnitt heraus und unterstellt ein „Ende“ der Antibiotika; die dritte macht allein die Industrie verantwortlich, während der Text deren Rückzug als „folgerichtig“ erklärt."
+  }
+ },
+ "sb": {
+  "title": "Eine Gesellschaft wird älter",
+  "text": "Die Bevölkerung Deutschlands altert, und zwar schneller, {1} es viele Prognosen noch vor wenigen Jahrzehnten vorhergesagt hatten. Zwei Entwicklungen greifen dabei ineinander: Einerseits steigt die Lebenserwartung seit Generationen, andererseits werden weniger Kinder geboren, als nötig wären, um die Elterngeneration zu ersetzen. Die geburtenstarken Jahrgänge der Nachkriegszeit, {2} Angehörige nun nach und nach in den Ruhestand {3}, hinterlassen auf dem Arbeitsmarkt eine Lücke, die sich durch Zuwanderung nur teilweise schließen lässt.\n\nBesonders deutlich {4} sich die Folgen in der Rentenversicherung. Da die Beiträge der Erwerbstätigen unmittelbar an die heutigen Rentnerinnen und Rentner ausgezahlt werden, {5} das System darauf angewiesen, dass genügend Menschen einzahlen. Kamen früher sechs Beitragszahler auf einen Rentner, so {6} es in absehbarer Zeit kaum noch zwei sein. Die Politik steht somit vor der unbequemen Wahl, die Beiträge zu erhöhen, die Renten zu kürzen oder das Eintrittsalter anzuheben – Maßnahmen, die allesamt auf heftigen Widerstand {7}.\n\nAuch außerhalb der Sozialkassen macht sich der Wandel {8}. In ländlichen Regionen, aus {9} junge Menschen abwandern, schließen Schulen, Arztpraxen und Geschäfte, {10} in den Großstädten bezahlbarer Wohnraum knapp wird. Unternehmen klagen {11} einen Mangel an Fachkräften, der sich in den kommenden Jahren noch {12} dürfte. Pflegeeinrichtungen suchen bereits heute vielerorts vergeblich nach Personal.\n\nDennoch wäre es verfehlt, die Entwicklung ausschließlich als Bedrohung {13}. Ältere Menschen sind heute im Durchschnitt gesünder und leistungsfähiger als frühere Generationen; viele von ihnen {14} gern länger arbeiten, sofern die Bedingungen stimmten. Hinzu kommt, dass ihr über Jahrzehnte erworbenes Erfahrungswissen in vielen Betrieben kaum zu ersetzen ist. Fachleute fordern daher, starre Altersgrenzen {15} flexiblerer Übergänge aufzugeben und lebenslanges Lernen stärker zu fördern. {16} müsse die Erwerbsbeteiligung von Frauen erleichtert werden, etwa durch den Ausbau der Kinderbetreuung.\n\n{17} dieser Vorschläge bleibt eine Einsicht unausweichlich: Eine Gesellschaft, in der immer weniger Junge für immer mehr Alte {18}, muss ihre Lasten neu verteilen. Ob dies gelingt, hängt nicht zuletzt {19} ab, ob die Generationen bereit sind, aufeinander {20}. Wer den Wandel lediglich verwaltet, {21} ihn zu gestalten, verspielt Zeit, die später fehlen wird. Eine offene Debatte darüber ist längst {22}.",
+  "gaps": [
+   {
+    "options": [
+     "wie",
+     "als",
+     "denn",
+     "so"
+    ],
+    "answer": 1,
+    "explanation": "Nach dem Komparativ „schneller“ steht „als“, auch vor einem Nebensatz. „Wie“ gehört zum Vergleich der Gleichheit („so schnell wie“)."
+   },
+   {
+    "options": [
+     "deren",
+     "dessen",
+     "denen",
+     "die"
+    ],
+    "answer": 0,
+    "explanation": "Das Relativpronomen im Genitiv bezieht sich auf den Plural „Jahrgänge“: „deren Angehörige“. „Dessen“ stünde bei einem maskulinen oder neutralen Bezugswort im Singular."
+   },
+   {
+    "options": [
+     "steigen",
+     "fallen",
+     "treten",
+     "setzen"
+    ],
+    "answer": 2,
+    "explanation": "Die feste Verbindung lautet „in den Ruhestand treten“ (oder „gehen“)."
+   },
+   {
+    "options": [
+     "stellen",
+     "geben",
+     "weisen",
+     "zeigen"
+    ],
+    "answer": 3,
+    "explanation": "„Sich zeigen“ bedeutet „sichtbar werden“. „Sich stellen“ und „sich geben“ passen nicht zum Subjekt „die Folgen“, „weisen“ ist nicht reflexiv."
+   },
+   {
+    "options": [
+     "hat",
+     "ist",
+     "kann",
+     "steht"
+    ],
+    "answer": 1,
+    "explanation": "Der Ausdruck heißt „auf etwas angewiesen sein“."
+   },
+   {
+    "options": [
+     "wurden",
+     "worden",
+     "werden",
+     "geworden"
+    ],
+    "answer": 2,
+    "explanation": "Futur I für die Vorhersage: „werden … sein“. „Wurden“ ist Präteritum und verlangt keinen Infinitiv, die Partizipien können nicht als finites Verb stehen."
+   },
+   {
+    "options": [
+     "stoßen",
+     "schlagen",
+     "fallen",
+     "geraten"
+    ],
+    "answer": 0,
+    "explanation": "Die Nomen-Verb-Verbindung lautet „auf Widerstand stoßen“."
+   },
+   {
+    "options": [
+     "merkwürdig",
+     "bemerkenswert",
+     "merklich",
+     "bemerkbar"
+    ],
+    "answer": 3,
+    "explanation": "„Sich bemerkbar machen“ ist eine feste Wendung für „spürbar werden“. „Bemerkenswert“ heißt „beachtlich“, „merkwürdig“ heißt „seltsam“."
+   },
+   {
+    "options": [
+     "deren",
+     "denen",
+     "die",
+     "welche"
+    ],
+    "answer": 1,
+    "explanation": "„Aus“ verlangt den Dativ; das Relativpronomen im Dativ Plural (Bezug: „Regionen“) lautet „denen“."
+   },
+   {
+    "options": [
+     "indem",
+     "damit",
+     "während",
+     "sofern"
+    ],
+    "answer": 2,
+    "explanation": "„Während“ stellt hier zwei Entwicklungen einander gegenüber (Land und Großstadt). „Indem“ nennt ein Mittel, „damit“ einen Zweck, „sofern“ eine Bedingung."
+   },
+   {
+    "options": [
+     "über",
+     "um",
+     "an",
+     "für"
+    ],
+    "answer": 0,
+    "explanation": "„Klagen über“ mit Akkusativ: sich über etwas beschweren."
+   },
+   {
+    "options": [
+     "verschärft",
+     "zu verschärfen",
+     "verschärfte",
+     "verschärfen"
+    ],
+    "answer": 3,
+    "explanation": "Das Modalverb „dürfte“ (Vermutung) steht mit dem Infinitiv ohne „zu“: „sich verschärfen dürfte“."
+   },
+   {
+    "options": [
+     "betrachten",
+     "zu betrachten",
+     "betrachtet",
+     "zu betrachtend"
+    ],
+    "answer": 1,
+    "explanation": "Nach „es wäre verfehlt“ folgt ein Infinitiv mit „zu“: „als Bedrohung zu betrachten“."
+   },
+   {
+    "options": [
+     "wären",
+     "hätten",
+     "würden",
+     "wurden"
+    ],
+    "answer": 2,
+    "explanation": "Konjunktiv II mit „würde“ und Infinitiv: „würden gern länger arbeiten“; die Bedingung („sofern die Bedingungen stimmten“) steht ebenfalls im Konjunktiv II."
+   },
+   {
+    "options": [
+     "zugunsten",
+     "zufolge",
+     "aufgrund",
+     "innerhalb"
+    ],
+    "answer": 0,
+    "explanation": "„Zugunsten“ mit Genitiv: etwas aufgeben, damit etwas anderes an seine Stelle treten kann. „Zufolge“ steht mit Dativ nach dem Nomen, „aufgrund“ und „innerhalb“ ergeben hier keinen Sinn."
+   },
+   {
+    "options": [
+     "Demgegenüber",
+     "Stattdessen",
+     "Andernfalls",
+     "Darüber hinaus"
+    ],
+    "answer": 3,
+    "explanation": "Es wird eine weitere Forderung hinzugefügt, deshalb „Darüber hinaus“. Die anderen Adverbien drücken einen Gegensatz, einen Ersatz oder eine Bedingung aus."
+   },
+   {
+    "options": [
+     "Mittels",
+     "Ungeachtet",
+     "Infolge",
+     "Anlässlich"
+    ],
+    "answer": 1,
+    "explanation": "„Ungeachtet“ mit Genitiv bedeutet „trotz“: Die Vorschläge ändern nichts an der Einsicht. „Infolge“ würde die Einsicht zur Folge der Vorschläge machen."
+   },
+   {
+    "options": [
+     "auskommen",
+     "ankommen",
+     "aufkommen",
+     "einkommen"
+    ],
+    "answer": 2,
+    "explanation": "„Für jemanden aufkommen“ heißt „die Kosten für jemanden tragen“. „Auskommen“ steht mit „mit“, „ankommen“ mit „auf“."
+   },
+   {
+    "options": [
+     "davon",
+     "daran",
+     "darauf",
+     "dafür"
+    ],
+    "answer": 0,
+    "explanation": "„Abhängen von“: Das Pronominaladverb „davon“ kündigt den folgenden ob-Satz an."
+   },
+   {
+    "options": [
+     "zugehen",
+     "zu zugehen",
+     "zugegangen",
+     "zuzugehen"
+    ],
+    "answer": 3,
+    "explanation": "Bei trennbaren Verben steht „zu“ zwischen Vorsilbe und Stamm, und alles wird zusammengeschrieben: „zuzugehen“."
+   },
+   {
+    "options": [
+     "damit",
+     "statt",
+     "als",
+     "ohne dass"
+    ],
+    "answer": 1,
+    "explanation": "„Statt … zu“ mit Infinitiv nennt die Alternative, die nicht gewählt wird. „Damit“ und „ohne dass“ leiten Nebensätze mit finitem Verb ein."
+   },
+   {
+    "options": [
+     "überflüssig",
+     "überzählig",
+     "überfällig",
+     "überfallen"
+    ],
+    "answer": 2,
+    "explanation": "„Überfällig“ bedeutet, dass etwas schon längst hätte geschehen müssen. „Überflüssig“ (unnötig) widerspräche dem Satz davor, nach dem verlorene Zeit später fehlen wird."
+   }
+  ]
+ },
+ "hv1": {
+  "topic": "Digitale Prüfungen an Hochschulen",
+  "speakers": [
+   {
+    "name": "Jonas Pfeiffer",
+    "voice": "m",
+    "text": "Also, ich hab letztes Semester zwei Klausuren am Rechner geschrieben, im Rechenzentrum, und ehrlich gesagt war das nervlich das Schlimmste, was ich im Studium bisher erlebt habe. Bei der ersten ist nach vierzig Minuten das Netzwerk ausgefallen, und keiner wusste, ob unsere Antworten gespeichert waren. Wir saßen eine Viertelstunde da und haben auf einen schwarzen Bildschirm gestarrt. Am Ende war zwar alles noch da, aber die Konzentration war natürlich weg. Mag ja sein, dass die Lehrenden so schneller mit dem Korrigieren fertig sind, mir als Prüfling hilft das wenig. Eine Prüfung ist sowieso schon aufregend genug. Wenn ich dann auch noch ständig Angst haben muss, dass die Technik streikt, kann ich nicht zeigen, was ich kann. Auf Papier ist mir so etwas noch nie passiert."
+   },
+   {
+    "name": "Miriam Aksoy",
+    "voice": "f",
+    "text": "Ich unterrichte Statistik für Erstsemester, das sind bei uns gut vierhundert Leute pro Jahrgang. Früher haben wir nach jeder Klausur zu dritt drei Wochen lang Papierstapel durchgearbeitet und Handschriften entziffert, die zum Teil wirklich kaum lesbar waren. Seit wir digital prüfen, wertet das System die Rechenaufgaben automatisch aus, und die offenen Fragen bekomme ich sauber getippt und nach Aufgaben sortiert auf den Bildschirm. Jetzt sind wir nach vier, fünf Tagen durch. Die gewonnene Zeit stecke ich in die Sprechstunden, davon haben die Studierenden deutlich mehr. Natürlich höre ich oft den Einwand, da werde mehr geschummelt. Aber, na ja, abgeschrieben wurde im Hörsaal auch schon immer. Das ist für mich kein Grund, zum Papier zurückzukehren."
+   },
+   {
+    "name": "Lea Brandstetter",
+    "voice": "f",
+    "text": "In Jura schreiben wir fünfstündige Klausuren, das sind schnell mal zwanzig Seiten mit der Hand. Nach drei Stunden tut einem das Handgelenk weh, und wenn man merkt, dass ein Abschnitt eigentlich weiter nach vorne gehört, kann man nur noch mit Pfeilen und Sternchen arbeiten. Seit wir am Rechner schreiben dürfen, ist das ganz anders. Ich kann einen Absatz verschieben, einen Satz umformulieren, etwas ergänzen, was mir erst später einfällt. Meine Argumentation wird dadurch einfach klarer, weil ich sie beim Schreiben noch umbauen kann. Ob ich deswegen bessere Noten bekomme, weiß ich gar nicht, das habe ich nie verglichen. Aber ich gebe jetzt Texte ab, hinter denen ich stehe. Dass die Korrektoren meine Schrift nicht mehr entziffern müssen, ist dabei nur ein netter Nebeneffekt."
+   },
+   {
+    "name": "Henning Lohse",
+    "voice": "m",
+    "text": "Was mich an der klassischen Klausur immer gestört hat: Wir lassen angehende Informatikerinnen und Informatiker Programme mit dem Kugelschreiber auf Papier schreiben. Das ist ungefähr so, als würde man eine Fahrprüfung am Küchentisch ablegen. Am Rechner kann ich endlich Aufgaben stellen, die dem entsprechen, was die Leute später tatsächlich tun. Sie bekommen ein fehlerhaftes Programm, müssen den Fehler finden, das Ganze laufen lassen und testen. In anderen Fächern geht das genauso: Man kann mit echten Datensätzen arbeiten, mit Gesetzesdatenbanken, mit Konstruktionssoftware. Dass die Korrektur nebenbei schneller geht, nehme ich gern mit, aber das ist für mich nicht der Punkt. Entscheidend ist, dass wir endlich das prüfen, was wir eigentlich prüfen wollen, nämlich Können und nicht Auswendiglernen."
+   },
+   {
+    "name": "Samira Haddad",
+    "voice": "f",
+    "text": "Bei uns in der Studierendenvertretung melden sich immer wieder Leute, die ihre Prüfung zu Hause schreiben mussten und dabei von einer Software kontrolliert wurden. Da läuft die Kamera die ganze Zeit, man muss vorher sein Zimmer filmen, manchmal sogar unter den Schreibtisch leuchten. Ein Programm zeichnet auf, wohin man schaut und welche Fenster offen sind. Ich verstehe ja, dass die Hochschulen Täuschungen verhindern wollen. Aber das eigene Schlafzimmer ist kein Prüfungsraum, und niemand weiß genau, wo diese Aufnahmen gespeichert werden und wer sie später ansieht. Das geht mir entschieden zu weit. Gegen digitale Klausuren im Hörsaal, unter Aufsicht, habe ich überhaupt nichts. Nur darf das Ganze nicht dazu führen, dass Studierende sich in ihren eigenen vier Wänden durchleuchten lassen müssen."
+   },
+   {
+    "name": "Tobias Reinke",
+    "voice": "m",
+    "text": "An meiner Hochschule heißt das Konzept: Jeder bringt sein eigenes Gerät mit. Klingt modern, ist aber ziemlich ungerecht, finde ich. Ein Kommilitone von mir hat einen acht Jahre alten Laptop, bei dem der Akku nach einer Stunde leer ist und das Prüfungsprogramm ewig lädt. Neben ihm sitzt jemand mit einem nagelneuen Gerät und großem Bildschirm. Die beiden schreiben dieselbe Klausur, aber doch nicht unter denselben Bedingungen. Ein Stift kostet einen Euro, den hat jeder. Ein vernünftiger Rechner kostet schnell achthundert. Und Leihgeräte gibt es bei uns genau zwölf Stück, für das ganze Institut. Solange die Hochschule nicht allen die gleiche Technik hinstellt, entscheidet am Ende auch der Geldbeutel der Eltern mit. Mit Chancengleichheit hat das wenig zu tun."
+   },
+   {
+    "name": "Karin Oswald",
+    "voice": "f",
+    "text": "Ich berate seit vielen Jahren Studierende mit Behinderung oder chronischer Erkrankung, und aus dieser Sicht muss ich sagen: Die digitale Klausur ist für viele ein echter Fortschritt. Eine sehbehinderte Studentin kann sich die Schrift so groß stellen, wie sie sie braucht, oder sich die Aufgaben vorlesen lassen. Jemand, der wegen einer Erkrankung der Hände nicht lange schreiben kann, diktiert seine Antworten. Früher mussten wir für all das Sonderregelungen beantragen, eigene Räume organisieren, Schreibassistenzen suchen. Heute ist vieles davon schlicht eine Einstellung im Programm. Natürlich klappt das nur, wenn die Prüfungssoftware von Anfang an entsprechend gebaut ist, und da gibt es noch Lücken. Aber grundsätzlich öffnet das Format Türen, die auf Papier verschlossen waren."
+   },
+   {
+    "name": "Felix Naumann",
+    "voice": "m",
+    "text": "Ich leite seit sechs Jahren ein Prüfungsamt und bin, was dieses Thema angeht, inzwischen ziemlich ernüchtert. Sobald ein Gerät im Spiel ist, haben wir praktisch keine Kontrolle mehr darüber, woher eine Antwort stammt. Im Netz kursieren Lösungen, Textprogramme mit künstlicher Intelligenz formulieren in Sekunden ganze Aufsätze, und über Nachrichtendienste lässt sich während der Klausur problemlos absprechen, wer welche Aufgabe löst. Eine Kamera hilft da wenig, die sieht das zweite Handy unter dem Tisch nämlich nicht. Mündliche Prüfungen wären wasserdicht, sicher, aber bei mehreren hundert Kandidaten pro Fach ist das völlig unrealistisch. Wir stellen also Zeugnisse aus und können nicht mehr mit gutem Gewissen garantieren, dass die Leistung wirklich von der Person stammt, deren Name draufsteht. Das beunruhigt mich."
+   }
+  ],
+  "statements": [
+   "Unterschiedlich gute eigene Geräte führen zu ungleichen Bedingungen in der Prüfung.",
+   "Die Auswertung digitaler Klausuren entlastet die Lehrenden zeitlich erheblich.",
+   "Studierende erzielen in digitalen Prüfungen im Durchschnitt bessere Noten als auf Papier.",
+   "Die Kontrolle von Prüfungen in der eigenen Wohnung verletzt die Privatsphäre.",
+   "Die Sorge vor technischen Störungen belastet die Prüflinge zusätzlich.",
+   "Digitale Formate bauen Hürden für Studierende mit gesundheitlichen Einschränkungen ab.",
+   "Am Computer lassen sich Aufgaben stellen, die der späteren Berufspraxis näherkommen.",
+   "Hochschulen sollten schriftliche Klausuren durch mündliche Prüfungen ersetzen.",
+   "Beim Tippen lässt sich der eigene Text leichter überarbeiten und klarer aufbauen.",
+   "Bei digitalen Prüfungen ist kaum noch sicherzustellen, dass niemand täuscht."
+  ],
+  "answers": [
+   4,
+   1,
+   8,
+   6,
+   3,
+   0,
+   5,
+   9
+  ],
+  "explanations": [
+   "Jonas Pfeiffer schildert einen Netzwerkausfall und sagt, die ständige Angst, „dass die Technik streikt“, hindere ihn daran zu zeigen, was er kann. Die schnellere Korrektur erwähnt er nur, um sie als für ihn unwichtig abzutun.",
+   "Miriam Aksoy vergleicht drei Wochen Korrektur auf Papier mit „vier, fünf Tagen“ heute. Das Schummeln nennt sie nur als Einwand anderer, den sie nicht gelten lässt.",
+   "Lea Brandstetter kann Absätze verschieben und umformulieren, wodurch ihre Argumentation „einfach klarer“ wird. Ob ihre Noten besser sind, weiß sie ausdrücklich nicht.",
+   "Henning Lohse will Aufgaben stellen, „die dem entsprechen, was die Leute später tatsächlich tun“. Die schnellere Korrektur ist für ihn „nicht der Punkt“.",
+   "Samira Haddad kritisiert Kamera und Aufzeichnung im eigenen Zimmer: „Das eigene Schlafzimmer ist kein Prüfungsraum.“ Dass Hochschulen Täuschung verhindern wollen, versteht sie, es ist aber nicht ihr Anliegen.",
+   "Tobias Reinke vergleicht einen alten Laptop mit einem neuen Gerät: dieselbe Klausur, „aber doch nicht unter denselben Bedingungen“. Es geht ihm um Gerechtigkeit, nicht um Pannen.",
+   "Karin Oswald nennt vergrößerte Schrift, Vorlesefunktion und Diktieren: Das Format „öffnet Türen, die auf Papier verschlossen waren“.",
+   "Felix Naumann hat „praktisch keine Kontrolle mehr darüber, woher eine Antwort stammt“. Mündliche Prüfungen erwähnt er zwar, hält sie aber für „völlig unrealistisch“ und fordert sie nicht."
+  ]
+ },
+ "hv2": {
+  "title": "Was darf die Tonne kosten? Ein Klimaökonom über den Preis von Kohlendioxid",
+  "intro": "Sie hören ein Radiointerview aus der Sendung „Wissenschaft im Gespräch“. Die Moderatorin Sabine Ulrich spricht mit dem Klimaökonomen Professor Arne Thielsen über den Preis von Kohlendioxid.",
+  "speakers": {
+   "A": {
+    "name": "Sabine Ulrich",
+    "voice": "f"
+   },
+   "B": {
+    "name": "Arne Thielsen",
+    "voice": "m"
+   }
+  },
+  "transcript": [
+   {
+    "speaker": "A",
+    "text": "Herzlich willkommen zu „Wissenschaft im Gespräch“. Kaum ein Instrument der Klimapolitik wird so heftig diskutiert wie der Preis auf Kohlendioxid. Die einen halten ihn für das wirksamste Mittel überhaupt, die anderen für eine unsoziale Belastung. Darüber spreche ich heute mit Professor Arne Thielsen, er forscht als Klimaökonom seit vielen Jahren zu genau dieser Frage. Herr Thielsen, schön, dass Sie da sind."
+   },
+   {
+    "speaker": "B",
+    "text": "Guten Tag, Frau Ulrich, ich freue mich."
+   },
+   {
+    "speaker": "A",
+    "text": "Fangen wir ganz grundsätzlich an. Warum braucht Kohlendioxid überhaupt einen Preis?"
+   },
+   {
+    "speaker": "B",
+    "text": "Weil es im Moment, vereinfacht gesagt, einen Fehler in der Rechnung gibt. Wenn ich Kohle, Öl oder Gas verbrenne, entstehen Schäden: Hitzewellen, Überschwemmungen, Ernteausfälle. Diese Schäden bezahlt aber nicht derjenige, der sie verursacht, sondern wir alle, und vor allem die kommenden Generationen. Für den Einzelnen ist die Atmosphäre eine kostenlose Müllkippe. Ein Preis korrigiert das. Er sorgt dafür, dass die wahren Kosten dort ankommen, wo die Entscheidung fällt. Es geht also nicht darum, dem Staat neue Einnahmen zu verschaffen, auch wenn das oft unterstellt wird. Und es geht auch nicht darum, fossile Energie künstlich teuer zu machen. Sie ist bisher, wenn man ehrlich rechnet, schlicht zu billig."
+   },
+   {
+    "speaker": "A",
+    "text": "Nun gibt es ja zwei Wege, zu so einem Preis zu kommen: eine Steuer oder den Handel mit Zertifikaten. Worin liegt der Unterschied?"
+   },
+   {
+    "speaker": "B",
+    "text": "Bei einer Steuer legt der Staat den Preis fest, sagen wir fünfzig Euro pro Tonne, und wartet ab, wie stark die Emissionen daraufhin sinken. Das ist für Unternehmen gut planbar, aber man weiß vorher nicht, ob das Klimaziel erreicht wird. Beim Emissionshandel ist es genau umgekehrt. Da bestimmt die Politik eine Obergrenze, also wie viele Tonnen insgesamt noch ausgestoßen werden dürfen, und gibt entsprechend viele Zertifikate aus. Wer Kohlendioxid ausstößt, braucht für jede Tonne ein solches Zertifikat. Der Preis bildet sich dann am Markt und kann schwanken, das ist der Nachteil. Dafür steht die Menge fest, und auf die kommt es für das Klima letztlich an. Deshalb ziehe ich persönlich den Handel vor."
+   },
+   {
+    "speaker": "A",
+    "text": "Der europäische Emissionshandel galt allerdings lange als wirkungslos."
+   },
+   {
+    "speaker": "B",
+    "text": "Zu Recht, muss man sagen. In den ersten Jahren waren schlicht viel zu viele Zertifikate auf dem Markt, zum Teil wurden sie sogar verschenkt. Entsprechend lag der Preis jahrelang bei wenigen Euro, und dafür baut niemand sein Kraftwerk um. Das lag aber nicht am Instrument selbst, sondern daran, wie großzügig man es ausgestattet hatte. Die Unternehmen haben sich übrigens völlig regelkonform verhalten, denen kann man da keinen Vorwurf machen. Seit die Menge spürbar verknappt wurde, ist der Preis deutlich gestiegen, und seitdem sehen wir auch eine Wirkung, vor allem bei der Stromerzeugung."
+   },
+   {
+    "speaker": "A",
+    "text": "Wie hoch müsste der Preis denn sein, damit er wirkt?"
+   },
+   {
+    "speaker": "B",
+    "text": "Das ist die Frage, die mir am häufigsten gestellt wird, und ich enttäusche Sie da ein bisschen. Die Schätzungen der Schäden pro Tonne gehen weit auseinander, je nachdem, wie stark man das Wohl künftiger Generationen gewichtet. Da können Sie seriös bei achtzig Euro landen oder bei mehreren hundert. Wichtiger als eine bestimmte Zahl ist mir etwas anderes: dass der Preis verlässlich steigt und dass alle diesen Pfad Jahre im Voraus kennen. Ein hoher Einstiegspreis, der beim nächsten Regierungswechsel wieder kassiert wird, nützt gar nichts."
+   },
+   {
+    "speaker": "A",
+    "text": "Verändert so ein Preis denn tatsächlich, wie Menschen sich verhalten? Wer auf dem Land wohnt, fährt doch trotzdem mit dem Auto zur Arbeit."
+   },
+   {
+    "speaker": "B",
+    "text": "Kurzfristig ja, da haben Sie völlig recht. An der Tankstelle ändert sich von heute auf morgen wenig, das zeigen im Grunde alle Untersuchungen. Die eigentliche Wirkung entfaltet der Preis woanders, nämlich bei den Entscheidungen, die für zwanzig oder dreißig Jahre getroffen werden. Welche Heizung baue ich ein? Welches Auto kaufe ich als nächstes? Und in der Industrie: Welchen Hochofen ersetze ich wodurch? Wer weiß, dass fossile Energie Jahr für Jahr teurer wird, rechnet bei solchen Anschaffungen anders. Das ist kein Effekt, den man nach drei Monaten in der Statistik sieht, aber er ist der entscheidende."
+   },
+   {
+    "speaker": "A",
+    "text": "Kommen wir zu dem Vorwurf, der Preis sei unsozial. Ist da etwas dran?"
+   },
+   {
+    "speaker": "B",
+    "text": "Da ist etwas dran, ja, und man sollte das nicht kleinreden. Zwar verursachen wohlhabende Haushalte in absoluten Zahlen deutlich mehr Emissionen: größere Wohnungen, mehr Flüge, größere Autos. Aber Haushalte mit kleinem Einkommen geben einen viel größeren Teil ihres Geldes für Heizen und Mobilität aus. Zwanzig Euro mehr im Monat tun dort weh, während sie weiter oben gar nicht bemerkt werden. Relativ gesehen trifft der Preis also die Schwächeren härter, und zwar unabhängig davon, ob sie in der Stadt oder auf dem Land wohnen."
+   },
+   {
+    "speaker": "A",
+    "text": "Und was lässt sich dagegen tun?"
+   },
+   {
+    "speaker": "B",
+    "text": "Die eleganteste Lösung ist, die Einnahmen an die Bevölkerung zurückzugeben, und zwar als gleichen Betrag pro Kopf. Jeder bekommt dieselbe Summe, egal wie viel er verbraucht. Wer wenig ausstößt, und das sind eben oft Menschen mit kleinem Einkommen, bekommt dann mehr zurück, als er über den Preis gezahlt hat. Er macht unterm Strich sogar ein Plus. Der Anreiz zum Sparen bleibt trotzdem voll erhalten, denn jede eingesparte Tonne lohnt sich weiterhin. Das wird oft missverstanden: Die Leute denken, man gebe ihnen einfach ihr eigenes Geld zurück, und dann sei das Ganze sinnlos. Das stimmt eben nicht, weil die Rückzahlung nicht vom eigenen Verbrauch abhängt."
+   },
+   {
+    "speaker": "A",
+    "text": "Ein anderer Einwand kommt aus der Wirtschaft: Unternehmen würden einfach dorthin abwandern, wo Kohlendioxid nichts kostet."
+   },
+   {
+    "speaker": "B",
+    "text": "Das Risiko gibt es, ich will es nicht leugnen. Aber es wird in der öffentlichen Debatte stark überzeichnet. Für die allermeisten Betriebe machen Energiekosten nur einen kleinen Teil der Gesamtkosten aus; die verlagern deshalb keine Fabrik. Wirklich betroffen sind einige wenige Branchen mit sehr hohem Energiebedarf, also Stahl, Zement, Grundstoffchemie. Für die braucht man einen Schutz, zum Beispiel einen Ausgleich an der Grenze, bei dem Importe so belastet werden, als wären sie hier hergestellt worden. Das ist bürokratisch aufwendig, keine Frage, aber machbar."
+   },
+   {
+    "speaker": "A",
+    "text": "Reicht der Preis allein aus, um die Klimaziele zu erreichen?"
+   },
+   {
+    "speaker": "B",
+    "text": "Nein, und das sage ich als Ökonom, der diesen Preis wirklich schätzt. Ein Preis kann nur lenken, wenn es etwas gibt, wohin man ausweichen kann. Wenn kein Bus fährt, wenn es keine Ladesäule gibt und das Stromnetz die Wärmepumpe nicht verkraftet, dann zahlen die Leute einfach mehr und ändern nichts. Das erzeugt Wut und keinen Klimaschutz. Der Staat muss also parallel in Schienen, Netze und Ladepunkte investieren. Verbote halte ich dagegen in den meisten Fällen für den schlechteren Weg, auch wenn sie auf den ersten Blick schneller wirken."
+   },
+   {
+    "speaker": "A",
+    "text": "Zum Schluss: Was bereitet Ihnen mit Blick auf die kommenden Jahre die größte Sorge?"
+   },
+   {
+    "speaker": "B",
+    "text": "Nicht die Technik, die haben wir weitgehend. Und auch nicht, dass andere Weltregionen nicht mitziehen, da bewegt sich mehr, als viele glauben. Meine größte Sorge ist die politische Standfestigkeit. In dem Moment, in dem der Preis wirklich spürbar wird, ist die Versuchung riesig, ihn auszusetzen oder zu deckeln. Wenn das einmal geschieht, glaubt kein Unternehmen und kein Hausbesitzer mehr an den angekündigten Pfad, und dann wird nicht investiert. Verlässlichkeit ist bei diesem Instrument alles."
+   },
+   {
+    "speaker": "A",
+    "text": "Herr Thielsen, vielen Dank für das Gespräch."
+   },
+   {
+    "speaker": "B",
+    "text": "Sehr gern, Frau Ulrich."
+   }
+  ],
+  "items": [
+   {
+    "question": "Warum braucht Kohlendioxid nach Ansicht von Arne Thielsen einen Preis?",
+    "options": [
+     "Weil die Folgekosten bisher nicht von den Verursachern getragen werden.",
+     "Weil der Staat für den Klimaschutz zusätzliche Einnahmen benötigt.",
+     "Weil fossile Energie künstlich verteuert werden muss."
+    ],
+    "answer": 0,
+    "explanation": "Thielsen sagt, die Schäden bezahle „nicht derjenige, der sie verursacht, sondern wir alle“. Einnahmen für den Staat und eine künstliche Verteuerung nennt er ausdrücklich als das, worum es nicht geht."
+   },
+   {
+    "question": "Weshalb zieht Thielsen den Emissionshandel einer Steuer vor?",
+    "options": [
+     "Der Preis lässt sich für Unternehmen besser vorhersehen.",
+     "Der Preis bleibt am Markt weitgehend stabil.",
+     "Die insgesamt zulässige Ausstoßmenge ist von vornherein begrenzt."
+    ],
+    "answer": 2,
+    "explanation": "Beim Handel „steht die Menge fest, und auf die kommt es für das Klima letztlich an“. Planbar ist der Preis bei der Steuer, und im Handel kann er gerade schwanken."
+   },
+   {
+    "question": "Woran lag es, dass der europäische Emissionshandel anfangs kaum wirkte?",
+    "options": [
+     "Die Unternehmen hielten sich nicht an die Regeln.",
+     "Es waren zu viele Zertifikate im Umlauf.",
+     "Der Preis schwankte zu stark."
+    ],
+    "answer": 1,
+    "explanation": "Es seien „viel zu viele Zertifikate auf dem Markt“ gewesen, daher der niedrige Preis. Die Unternehmen hätten sich „völlig regelkonform“ verhalten; von Schwankungen ist hier keine Rede."
+   },
+   {
+    "question": "Was hält Thielsen bei der Höhe des Preises für entscheidend?",
+    "options": [
+     "Dass der Preis genau den geschätzten Schäden pro Tonne entspricht.",
+     "Dass der Preis von Anfang an möglichst hoch angesetzt wird.",
+     "Dass der Anstieg des Preises langfristig absehbar ist."
+    ],
+    "answer": 2,
+    "explanation": "Wichtiger als eine bestimmte Zahl sei, „dass der Preis verlässlich steigt und dass alle diesen Pfad Jahre im Voraus kennen“. Die Schadensschätzungen gingen weit auseinander, und ein hoher Einstiegspreis allein nütze nichts."
+   },
+   {
+    "question": "Wo entfaltet der Preis laut Thielsen seine wichtigste Wirkung?",
+    "options": [
+     "Bei Anschaffungen, die auf Jahrzehnte angelegt sind.",
+     "Beim täglichen Verhalten, etwa beim Tanken.",
+     "Ausschließlich bei Entscheidungen in der Industrie."
+    ],
+    "answer": 0,
+    "explanation": "Die eigentliche Wirkung liege bei Entscheidungen, „die für zwanzig oder dreißig Jahre getroffen werden“ – Heizung, Auto, Hochofen. An der Tankstelle ändere sich kurzfristig wenig; die Industrie ist nur eines von mehreren Beispielen."
+   },
+   {
+    "question": "Warum trifft der Preis Haushalte mit geringem Einkommen besonders hart?",
+    "options": [
+     "Weil sie insgesamt mehr Emissionen verursachen als wohlhabende Haushalte.",
+     "Weil sie einen größeren Anteil ihres Einkommens für Energie aufwenden.",
+     "Weil sie häufiger auf dem Land wohnen und auf das Auto angewiesen sind."
+    ],
+    "answer": 1,
+    "explanation": "Sie geben „einen viel größeren Teil ihres Geldes für Heizen und Mobilität aus“. Mehr Emissionen verursachen die Wohlhabenden, und der Wohnort spielt nach Thielsen dabei keine Rolle."
+   },
+   {
+    "question": "Welche Folge hätte eine Rückzahlung der Einnahmen als gleicher Betrag pro Kopf?",
+    "options": [
+     "Alle erhielten genau das zurück, was sie über den Preis bezahlt haben.",
+     "Der Anreiz, Energie zu sparen, ginge weitgehend verloren.",
+     "Wer wenig ausstößt, hätte am Ende mehr Geld als vorher."
+    ],
+    "answer": 2,
+    "explanation": "Wer wenig ausstößt, „bekommt dann mehr zurück, als er … gezahlt hat“ und macht „unterm Strich sogar ein Plus“. Dass man nur das eigene Geld zurückbekomme und der Anreiz entfalle, bezeichnet Thielsen als Missverständnis."
+   },
+   {
+    "question": "Wie beurteilt Thielsen die Gefahr, dass Unternehmen ins Ausland abwandern?",
+    "options": [
+     "Sie ist real, betrifft aber nur wenige energieintensive Branchen.",
+     "Sie ist eine Erfindung und besteht in Wirklichkeit nicht.",
+     "Sie bedroht den größten Teil der Betriebe."
+    ],
+    "answer": 0,
+    "explanation": "Er will das Risiko „nicht leugnen“, hält es aber für „stark überzeichnet“: Wirklich betroffen seien „einige wenige Branchen“ wie Stahl, Zement und Grundstoffchemie."
+   },
+   {
+    "question": "Warum reicht der Preis allein nach Thielsens Auffassung nicht aus?",
+    "options": [
+     "Weil Verbote schneller wirken und deshalb vorzuziehen sind.",
+     "Weil die Menschen klimafreundliche Alternativen brauchen, auf die sie umsteigen können.",
+     "Weil höhere Preise in der Bevölkerung nur Wut erzeugen."
+    ],
+    "answer": 1,
+    "explanation": "Ein Preis könne „nur lenken, wenn es etwas gibt, wohin man ausweichen kann“ – Busse, Ladesäulen, Netze. Verbote hält er meist für den schlechteren Weg, und Wut entsteht nach seiner Aussage nur dann, wenn Alternativen fehlen."
+   },
+   {
+    "question": "Was sieht Thielsen als größte Gefahr für die kommenden Jahre?",
+    "options": [
+     "Dass die notwendigen Technologien noch nicht ausgereift sind.",
+     "Dass andere Weltregionen keinen vergleichbaren Preis einführen.",
+     "Dass die Politik den Preis zurücknimmt, sobald er wehtut."
+    ],
+    "answer": 2,
+    "explanation": "Seine „größte Sorge ist die politische Standfestigkeit“: die Versuchung, den Preis „auszusetzen oder zu deckeln“, wenn er spürbar wird. Technik und andere Weltregionen nennt er ausdrücklich nicht als Sorge."
+   }
+  ]
+ },
+ "hv3": {
+  "title": "Wie zuverlässig ist unser Gedächtnis? Über falsche Erinnerungen",
+  "intro": "Sie hören einen Vortrag aus der Ringvorlesung „Psychologie im Alltag“. Die Gedächtnisforscherin Professorin Judith Marholt spricht über falsche Erinnerungen. Ergänzen Sie beim Hören die Notizen auf den Folien.",
+  "speakers": {
+   "A": {
+    "name": "Daniel Voss",
+    "voice": "m"
+   },
+   "B": {
+    "name": "Judith Marholt",
+    "voice": "f"
+   }
+  },
+  "transcript": [
+   {
+    "speaker": "A",
+    "text": "Liebe Studierende, herzlich willkommen zur Ringvorlesung „Psychologie im Alltag“. Heute geht es um eine Frage, die uns alle betrifft: Wie sehr können wir unseren eigenen Erinnerungen trauen? Dazu begrüße ich Professorin Judith Marholt, die seit vielen Jahren zum menschlichen Gedächtnis forscht. Frau Marholt, Sie haben das Wort."
+   },
+   {
+    "speaker": "B",
+    "text": "Vielen Dank, Herr Voss, und guten Abend Ihnen allen. Ich möchte mit einer kleinen Zumutung beginnen. Denken Sie bitte kurz an Ihren ersten Schultag. Die meisten von Ihnen sehen jetzt ein Bild vor sich, vielleicht die Schultüte, den Schulhof, die Lehrerin. Und ich behaupte: Ein Teil dieses Bildes stimmt nicht. Nicht, weil Sie lügen, sondern weil Ihr Gedächtnis so arbeitet, wie es eben arbeitet."
+   },
+   {
+    "speaker": "B",
+    "text": "Ich gehe heute in vier Schritten vor. Zuerst erkläre ich kurz, wie Erinnern grundsätzlich funktioniert. Dann zeige ich Ihnen an zwei Versuchen aus meiner eigenen Arbeitsgruppe, wie falsche Erinnerungen entstehen. Im dritten Teil geht es um die Frage, ob wir wenigstens merken, wenn wir uns irren. Und am Ende frage ich, was daraus folgt, vor Gericht, aber auch für Sie im Studium."
+   },
+   {
+    "speaker": "B",
+    "text": "Zum ersten Punkt. Im Alltag stellen wir uns das Gedächtnis gern wie eine Kamera vor, wie einen Videorekorder: Etwas wird aufgenommen, abgelegt und später unverändert wieder abgespielt. Dieses Bild ist falsch. Die Forschung unterscheidet zwar drei Phasen, das Einspeichern, das Aufbewahren und das Abrufen. Aber in keiner dieser Phasen wird etwas eins zu eins kopiert. Erinnern ist vielmehr eine Rekonstruktion. Das heißt, wir setzen ein Erlebnis bei jedem Abruf aus Bruchstücken neu zusammen. Und wo Bruchstücke fehlen, da füllt das Gehirn die Lücken, und zwar mit unserem Vorwissen und mit unseren Erwartungen. Wir wissen, wie ein erster Schultag normalerweise abläuft, also ergänzen wir, was typisch wäre. Das geschieht völlig unbemerkt. Übrigens verändert auch jedes Erzählen die Erinnerung ein wenig: Was wir oft berichtet haben, erinnern wir irgendwann so, wie wir es erzählt haben."
+   },
+   {
+    "speaker": "B",
+    "text": "Damit komme ich zum zweiten Punkt, zur Entstehung falscher Erinnerungen. Den wichtigsten Mechanismus nennen wir den Falschinformationseffekt. Gemeint ist: Informationen, die wir erst nach einem Ereignis erhalten, vermischen sich mit der ursprünglichen Erinnerung. Ich schildere Ihnen dazu einen Versuch, den wir mit hundertzwanzig Studierenden durchgeführt haben. Alle sahen denselben kurzen Film von einem Verkehrsunfall, zwei Autos stoßen an einer Kreuzung zusammen. Danach haben wir gefragt, wie schnell die Fahrzeuge waren. Und jetzt kommt der entscheidende Punkt: Wir haben in der Frage ein einziges Verb ausgetauscht, sonst nichts. Die eine Hälfte wurde gefragt: Wie schnell fuhren die Autos, als sie einander berührten? Die andere Hälfte: Wie schnell fuhren die Autos, als sie zusammenkrachten?"
+   },
+   {
+    "speaker": "B",
+    "text": "Das Ergebnis: Wer das Wort „berührten“ gehört hatte, schätzte im Durchschnitt einundfünfzig Kilometer pro Stunde. In der Gruppe mit „zusammenkrachten“ waren es sechsundsechzig Kilometer pro Stunde. Derselbe Film, fünfzehn Kilometer pro Stunde Unterschied, nur wegen eines Wortes."
+   },
+   {
+    "speaker": "B",
+    "text": "Nun könnte man einwenden, das sei bloß eine Schätzung, keine Erinnerung. Deshalb haben wir alle eine Woche später noch einmal eingeladen und gefragt: Haben Sie im Film zerbrochenes Glas gesehen? Im Film gab es kein zerbrochenes Glas. Trotzdem antwortete in der Gruppe mit dem heftigeren Verb knapp ein Drittel mit Ja. Diese Personen hatten also ein Detail in ihrer Erinnerung, das zu einem schweren Unfall passt, das es aber nie gegeben hat."
+   },
+   {
+    "speaker": "B",
+    "text": "Man kann sogar noch weiter gehen und ganze Erlebnisse einpflanzen. In einem zweiten Versuch haben wir sechzig Erwachsene dreimal befragt, jeweils im Abstand von einer Woche. Mit Hilfe der Eltern hatten wir für jede Person drei echte Kindheitserlebnisse gesammelt, und wir haben ein viertes dazuerfunden: Angeblich war die Person mit etwa fünf Jahren bei einem Zoobesuch in einen Teich gefallen. Im ersten Gespräch erinnerte sich daran niemand, was ja auch richtig ist. Wir haben dann gebeten, sich die Szene bis zum nächsten Termin möglichst lebhaft vorzustellen. Nach dem dritten Gespräch berichteten sechsundzwanzig Prozent der Teilnehmenden von dem Sturz, als hätten sie ihn erlebt, zum Teil mit erstaunlichen Einzelheiten, der nassen Jacke, dem Schrecken der Mutter. Wohlgemerkt: sechsundzwanzig Prozent, nicht alle. Die Mehrheit ließ sich nicht beirren. Aber das ist viel, wenn man bedenkt, dass es um ein frei erfundenes Ereignis geht."
+   },
+   {
+    "speaker": "B",
+    "text": "Warum funktioniert das? Hier kommt ein zweiter Mechanismus ins Spiel, die sogenannte Quellenverwechslung. Wir behalten oft den Inhalt einer Information, vergessen aber, woher sie stammt. Habe ich das selbst erlebt? Hat es mir jemand erzählt? Habe ich es nur gelesen oder mir vorgestellt? Diese Herkunft verblasst schneller als der Inhalt selbst. Und so wird aus einer Szene, die ich mir zweimal ausgemalt habe, irgendwann etwas, das sich wie ein eigenes Erlebnis anfühlt."
+   },
+   {
+    "speaker": "B",
+    "text": "Dritter Punkt: Merken wir wenigstens, wenn wir falsch liegen? Leider kaum. Sicherheit ist kein Beweis für Genauigkeit. Besonders deutlich wird das bei den sogenannten Blitzlichterinnerungen. So nennt man die sehr lebhaften Erinnerungen an einschneidende Ereignisse, etwa daran, wo man war, als man von einem Unglück oder einer großen Nachricht erfuhr. Menschen sind sich bei solchen Erinnerungen außerordentlich sicher. Wenn man sie aber unmittelbar nach dem Ereignis aufschreiben lässt und nach drei Jahren erneut befragt, weichen die beiden Berichte in vielen Punkten voneinander ab. Die Gewissheit bleibt, die Genauigkeit nicht. Das Gefühl, ich sehe es noch genau vor mir, sagt also wenig darüber aus, ob es wirklich so war."
+   },
+   {
+    "speaker": "B",
+    "text": "Damit bin ich beim letzten Teil: Was folgt daraus? Zunächst für die Justiz. Aussagen von Zeuginnen und Zeugen sind oft das wichtigste Beweismittel, und sie sind anfällig. Daraus ergeben sich zwei einfache Regeln. Erstens sollte man möglichst früh befragen, bevor Gespräche mit anderen oder Medienberichte die Erinnerung überlagern. Zweitens sollte man offene Fragen stellen, also: Was haben Sie gesehen? Und nicht: Hatte der Mann eine rote Jacke an? Denn die zweite Frage liefert bereits ein Detail mit, das sich festsetzen kann."
+   },
+   {
+    "speaker": "B",
+    "text": "Für Sie im Studium heißt das übrigens ganz praktisch: Verlassen Sie sich nach einer Vorlesung nicht darauf, dass Sie in drei Wochen noch wissen, was gesagt wurde. Schreiben Sie es auf, und zwar gleich. Und wenn Sie für eine Prüfung lernen, dann schlagen Sie lieber noch einmal nach, statt sich auf das Gefühl zu verlassen, etwas sicher zu wissen. Sie haben ja gerade gehört, was dieses Gefühl wert ist."
+   },
+   {
+    "speaker": "B",
+    "text": "Und zum Schluss möchte ich Sie ein wenig mit Ihrem Gedächtnis versöhnen. All das klingt nach einem Konstruktionsfehler. Das ist es nicht. Dieselbe Fähigkeit, Bruchstücke immer wieder neu zu kombinieren, erlaubt es uns nämlich, uns die Zukunft vorzustellen. Wer plant, wer sich ausmalt, wie ein Gespräch morgen verlaufen könnte, benutzt dafür dieselben Bausteine. Ein Gedächtnis, das nur starr speichert, könnte das nicht. Wir bezahlen unsere Vorstellungskraft gewissermaßen mit gelegentlichen Fehlern, und ich finde, das ist kein schlechter Tausch. Vielen Dank."
+   },
+   {
+    "speaker": "A",
+    "text": "Herzlichen Dank, Frau Marholt, für diesen anregenden Vortrag. Wir haben jetzt noch Zeit für Ihre Fragen."
+   }
+  ],
+  "slides": [
+   {
+    "heading": "1. Wie Erinnern funktioniert",
+    "lines": [
+     "Gedächtnis ist kein Videorekorder",
+     "Drei Phasen: Einspeichern, Aufbewahren, Abrufen",
+     {
+      "label": "Erinnern ist stattdessen eine:",
+      "solution": "Rekonstruktion",
+      "accept": [
+       "rekonstru",
+       "neu zusammen",
+       "zusammensetz",
+       "zusammengesetzt",
+       "neu aufbau",
+       "nachbau"
+      ]
+     },
+     {
+      "label": "Lücken füllt das Gehirn mit:",
+      "solution": "Vorwissen und Erwartungen",
+      "accept": [
+       "wissen",
+       "erwartung"
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "2. Der Falschinformationseffekt",
+    "lines": [
+     "Versuch: Film eines Verkehrsunfalls, 120 Studierende",
+     {
+      "label": "Zwischen den Gruppen verändert:",
+      "solution": "ein Verb in der Frage",
+      "accept": [
+       "verb",
+       "wort",
+       "formulierung"
+      ]
+     },
+     {
+      "label": "Geschätztes Tempo bei „zusammenkrachten“:",
+      "solution": "66 Kilometer pro Stunde",
+      "accept": [
+       "66",
+       "sechsundsechzig"
+      ]
+     },
+     {
+      "label": "Eine Woche später fälschlich „gesehen“:",
+      "solution": "zerbrochenes Glas",
+      "accept": [
+       "glas",
+       "scherben",
+       "splitter"
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "3. Ganze Erlebnisse einpflanzen",
+    "lines": [
+     "60 Erwachsene, drei Gespräche",
+     "Erfundenes Erlebnis: Sturz in einen Teich im Zoo",
+     {
+      "label": "Anteil mit falscher Erinnerung am Ende:",
+      "solution": "26 Prozent",
+      "accept": [
+       "26",
+       "sechsundzwanzig"
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "4. Ein zweiter Mechanismus",
+    "lines": [
+     {
+      "label": "Fachbegriff:",
+      "solution": "Quellenverwechslung",
+      "accept": [
+       "quellenverwechs",
+       "quelle verwechs",
+       "quellen verwechs"
+      ]
+     },
+     "Der Inhalt bleibt, die Herkunft verblasst",
+     "Vorgestelltes fühlt sich wie Erlebtes an"
+    ]
+   },
+   {
+    "heading": "5. Sicherheit ist nicht Genauigkeit",
+    "lines": [
+     {
+      "label": "Lebhafte Erinnerungen an einschneidende Ereignisse heißen:",
+      "solution": "Blitzlichterinnerungen",
+      "accept": [
+       "blitzlicht",
+       "blitz erinnerung",
+       "blitzerinnerung"
+      ]
+     },
+     "Vergleich nach drei Jahren: viele Abweichungen trotz großer Gewissheit"
+    ]
+   },
+   {
+    "heading": "6. Was folgt daraus?",
+    "lines": [
+     "Zeuginnen und Zeugen möglichst früh befragen",
+     {
+      "label": "Regel für die Art der Fragen:",
+      "solution": "offene Fragen stellen",
+      "accept": [
+       "offen",
+       "keine suggestiv",
+       "nicht suggestiv",
+       "ohne suggestiv",
+       "kein detail",
+       "keine detail",
+       "ohne detail"
+      ]
+     },
+     "Im Studium: sofort mitschreiben",
+     {
+      "label": "Nutzen eines flexiblen Gedächtnisses:",
+      "solution": "sich die Zukunft vorstellen",
+      "accept": [
+       "zukunft",
+       "planen",
+       "planung",
+       "vorstellungskraft"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "sa": {
+  "topics": [
+   {
+    "title": "Muss Wissenschaft für alle verständlich sein?",
+    "task": "„Forschung, die mit öffentlichen Mitteln bezahlt wird, muss so erklärt werden, dass alle sie verstehen können“, fordert eine Bürgerinitiative. Kritiker befürchten, dass Vereinfachung zwangsläufig zu Verfälschung führt. Schreiben Sie einen Text, in dem Sie das Für und Wider dieser Forderung erörtern und Ihre eigene Position begründen.",
+    "points": [
+     "Welches Interesse hat die Öffentlichkeit an verständlicher Forschung?",
+     "Wo stößt Vereinfachung an Grenzen?",
+     "Wer sollte für die Vermittlung zuständig sein?",
+     "Welche Erfahrungen haben Sie selbst mit verständlichen oder unverständlichen Fachtexten gemacht?"
+    ],
+    "outline": [
+     "Einleitung: Wissenschaft bestimmt Politik und Alltag; Forderung nach Verständlichkeit",
+     "Pro 1: öffentliche Finanzierung, also Anspruch auf Auskunft",
+     "Pro 2: demokratische Mitsprache und Schutz vor Falschmeldungen",
+     "Contra 1: nicht alles lässt sich vereinfachen; verkürzte Schlagzeilen wecken falsche Erwartungen",
+     "Contra 2: Erklären kostet Zeit und ist eine eigene Fähigkeit",
+     "Eigene Position: keine Pflicht für jede Person, aber Verantwortung der Hochschulen; Beispiel aus dem Studium",
+     "Schluss: Vertrauen setzt Verstehen voraus"
+    ],
+    "model": "Ob Klimawandel, Impfstoffe oder künstliche Intelligenz: Wissenschaftliche Erkenntnisse bestimmen zunehmend politische Entscheidungen und unseren Alltag. Vor diesem Hintergrund wird immer häufiger gefordert, Forschende müssten ihre Ergebnisse grundsätzlich so darstellen, dass auch Laien sie nachvollziehen können. Im Folgenden möchte ich erörtern, was für und was gegen eine solche Pflicht spricht.\n\nFür die Forderung lässt sich zunächst anführen, dass ein großer Teil der Forschung aus Steuergeldern finanziert wird. Wer bezahlt, hat ein berechtigtes Interesse daran zu erfahren, was mit seinem Geld geschieht. Hinzu kommt ein demokratisches Argument: Bürgerinnen und Bürger können über Fragen wie die Energiewende nur dann sinnvoll mitentscheiden, wenn sie die wissenschaftlichen Grundlagen zumindest in groben Zügen verstehen. Nicht zuletzt zeigt die Erfahrung, wie schnell sich Gerüchte und Falschmeldungen verbreiten, sobald die Fachwelt schweigt oder sich unverständlich ausdrückt. Verständliche Kommunikation ist insofern auch ein Schutz vor Desinformation.\n\nDem steht allerdings entgegen, dass sich nicht jede Erkenntnis beliebig vereinfachen lässt. Ein mathematischer Beweis oder die Ergebnisse der Teilchenphysik verlieren an Genauigkeit, wenn man auf Fachbegriffe und Formeln verzichtet. Wer zu stark verkürzt, weckt womöglich falsche Erwartungen, etwa wenn aus einem vorläufigen Laborbefund in der Schlagzeile ein „Durchbruch gegen Krebs“ wird. Außerdem ist gutes Erklären eine eigene Fähigkeit, die Zeit kostet und die nicht jede hervorragende Forscherin besitzt. Würde man alle dazu verpflichten, ginge dies zwangsläufig zulasten der eigentlichen Forschungsarbeit. Zu bedenken ist schließlich, dass der Zwang zur Allgemeinverständlichkeit jene Fächer benachteiligen könnte, deren Nutzen sich nicht in zwei Sätzen zusammenfassen lässt.\n\nMeiner Ansicht nach liegt die Lösung nicht in einer Pflicht für jede einzelne Person, sondern in einer Verantwortung der Wissenschaft als Ganzes. Fachaufsätze dürfen und müssen weiterhin in der Sprache des Fachs geschrieben sein, denn sie richten sich an Kolleginnen und Kollegen. Daneben sollten Hochschulen jedoch dafür sorgen, dass zentrale Ergebnisse zusätzlich in verständlicher Form zugänglich sind, sei es durch eigene Kommunikationsabteilungen, öffentliche Vorträge oder kurze Zusammenfassungen in einfacher Sprache. Aus meinem eigenen Studium weiß ich, wie hilfreich es ist, wenn eine Dozentin einen schwierigen Sachverhalt zunächst an einem Alltagsbeispiel erläutert, bevor sie ins Detail geht. Wer so vorgeht, verfälscht nichts, sondern öffnet eine Tür.\n\nZusammenfassend lässt sich sagen, dass Wissenschaft nicht immer und überall allgemeinverständlich sein kann, dass sie sich aber auch nicht hinter ihrer Fachsprache verstecken darf. Eine Gesellschaft, die der Forschung vertrauen soll, muss verstehen können, was diese tut. Dafür Zeit und Mittel bereitzustellen, halte ich für eine lohnende Investition."
+   },
+   {
+    "title": "Vier-Tage-Woche für alle?",
+    "task": "In mehreren Ländern erproben Unternehmen die Vier-Tage-Woche bei vollem Lohn. Befürworter versprechen gesündere und produktivere Beschäftigte, Gegner warnen vor Personalmangel und steigenden Kosten. Sollte dieses Modell für alle eingeführt werden? Schreiben Sie einen Text, in dem Sie das Für und Wider erörtern und Ihre eigene Position begründen.",
+    "points": [
+     "Welche Vorteile hätte eine kürzere Arbeitswoche für Beschäftigte und Betriebe?",
+     "In welchen Berufen wäre die Umsetzung schwierig?",
+     "Wie aussagekräftig sind die bisherigen Versuche?",
+     "Wie ist die Situation in Ihrem Heimatland oder in Ihrem Umfeld?"
+    ],
+    "outline": [
+     "Einleitung: vom Wunschtraum zum Versuch in vielen Betrieben; Fragestellung",
+     "Pro: Erholung, Gesundheit, Zeit für Familie und Ehrenamt",
+     "Pro: gleiche Leistung durch straffere Abläufe; Vorteil bei der Personalsuche",
+     "Contra: nicht übertragbar auf Pflege, Verkehr, Handel; Fachkräftemangel, Kosten",
+     "Contra: Arbeitsverdichtung; Versuche nur mit freiwilligen, geeigneten Firmen",
+     "Eigene Position: keine gesetzliche Pflicht, sondern flexible Modelle; Beispiele aus dem Bekanntenkreis",
+     "Schluss: vielversprechend, aber kein Allheilmittel"
+    ],
+    "model": "Vier Tage arbeiten, drei Tage frei, und das bei gleichem Gehalt: Was lange wie ein Wunschtraum klang, wird inzwischen in zahlreichen Betrieben erprobt. Angesichts der ersten Erfahrungen stellt sich die Frage, ob dieses Modell zum Standard für alle Beschäftigten werden sollte. Diese Frage ist keineswegs leicht zu beantworten.\n\nDie Befürworter verweisen vor allem auf die Gesundheit. Wer einen zusätzlichen freien Tag hat, kann sich besser erholen, hat mehr Zeit für Familie, Sport und Ehrenamt und fällt seltener wegen Erschöpfung aus. Darüber hinaus wird argumentiert, dass ausgeruhte Menschen konzentrierter arbeiten, sodass in vier Tagen nahezu dasselbe geleistet werde wie zuvor in fünf. Tatsächlich berichten viele Unternehmen, die an Versuchen teilgenommen haben, von gleichbleibenden Ergebnissen, weil überflüssige Besprechungen gestrichen und Abläufe gestrafft wurden. Ein weiterer Vorteil besteht darin, dass Arbeitgeber mit einem solchen Angebot leichter Personal gewinnen.\n\nAuf der anderen Seite darf man nicht übersehen, dass sich diese Erfahrungen kaum auf alle Branchen übertragen lassen. Im Büro mag sich die Arbeit verdichten lassen; eine Pflegekraft kann ihre Patienten jedoch nicht schneller versorgen, und ein Bus legt in vier Tagen nicht dieselbe Strecke zurück wie in fünf. In solchen Berufen müsste zusätzliches Personal eingestellt werden, das es angesichts des Fachkräftemangels oft gar nicht gibt. Kleine Betriebe könnten die höheren Kosten womöglich nicht tragen. Hinzu kommt die Gefahr, dass der Druck an den verbleibenden Tagen steigt und der gewonnene freie Tag lediglich dazu dient, sich von vier überlangen Arbeitstagen zu erholen. Kritisch ist auch anzumerken, dass an den bisherigen Versuchen überwiegend Firmen teilgenommen haben, die sich freiwillig gemeldet hatten und daher besonders geeignet waren.\n\nWägt man beide Seiten ab, so halte ich eine gesetzliche Vier-Tage-Woche für alle für verfrüht. Sinnvoller erscheint es mir, den Betrieben und ihren Beschäftigten die Entscheidung zu überlassen und flexible Modelle zu fördern. In meinem Bekanntenkreis arbeitet eine Ingenieurin seit einem Jahr an vier Tagen und möchte nicht mehr zurück, während ein Freund im Einzelhandel befürchtet, dass seine Kolleginnen die Lücke füllen müssten. Beide Erfahrungen sind berechtigt. Dort, wo die Arbeit es zulässt, sollte die verkürzte Woche deshalb ermöglicht werden; wo dies nicht der Fall ist, wären andere Entlastungen wie verlässliche Dienstpläne oder zusätzliche Urlaubstage der bessere Weg.\n\nAbschließend lässt sich festhalten, dass die Vier-Tage-Woche ein vielversprechendes Modell ist, aber kein Allheilmittel. Entscheidend ist nicht die Zahl der Arbeitstage, sondern dass Arbeit so gestaltet wird, dass Menschen sie auf Dauer gesund und gern ausüben können."
+   }
+  ]
+ },
+ "ma": {
+  "praesentation": [
+   {
+    "title": "Stellen Sie eine Persönlichkeit vor, die Ihr Fachgebiet geprägt hat.",
+    "points": [
+     "Wer ist die Person, und in welcher Zeit hat sie gewirkt?",
+     "Worin besteht ihr wichtigster Beitrag zu Ihrem Fach?",
+     "Wie wirkt dieser Beitrag bis heute nach?",
+     "Was beeindruckt Sie persönlich an dieser Person, und was sehen Sie kritisch?"
+    ],
+    "outline": [
+     "Einstieg: eine Frage oder ein Gegenstand aus dem Alltag, der auf die Person zurückgeht",
+     "Kurzer Überblick: Name, Zeit, Fachgebiet, Lebensumstände in zwei bis drei Sätzen",
+     "Der zentrale Beitrag: eine Entdeckung, Theorie oder Methode, einfach erklärt",
+     "Nachwirkung: Wo begegnet uns diese Leistung heute in Studium, Forschung oder Beruf?",
+     "Persönliche Einschätzung: Vorbildliches und Kritisches abwägen",
+     "Schluss: ein Satz zum Mitnehmen und Überleitung zu den Fragen"
+    ]
+   },
+   {
+    "title": "Erläutern Sie Chancen und Risiken sozialer Medien für Studierende.",
+    "points": [
+     "Wofür nutzen Studierende soziale Medien im Studienalltag?",
+     "Welche Vorteile ergeben sich für das Lernen und für Kontakte?",
+     "Welche Gefahren sehen Sie, zum Beispiel Ablenkung oder Vergleichsdruck?",
+     "Welchen Umgang würden Sie empfehlen?"
+    ],
+    "outline": [
+     "Einstieg: eine eigene Beobachtung, etwa der Blick aufs Handy in der Vorlesung",
+     "Nutzung: Lerngruppen, Austausch von Material, Kontakt zu Lehrenden und Fachleuten",
+     "Chancen: schnelle Hilfe, Vernetzung über Hochschulen und Länder hinweg, Zugang zu Fachdebatten",
+     "Risiken: Ablenkung, ständiger Vergleich mit anderen, ungeprüfte Informationen, Datenschutz",
+     "Empfehlung: feste Zeiten ohne Handy, Quellen prüfen, berufliche und private Profile trennen",
+     "Schluss: Es kommt auf die Art der Nutzung an, nicht auf die Technik selbst"
+    ]
+   }
+  ],
+  "fragen": [
+   "Sie haben gesagt, dass diese Leistung bis heute nachwirkt. Könnten Sie dafür noch ein konkretes Beispiel nennen?",
+   "Gibt es an der Person oder an ihrem Werk etwas, das man aus heutiger Sicht kritisch sehen muss?",
+   "Wie gehen Sie selbst damit um, wenn soziale Medien Sie vom Lernen ablenken?",
+   "Sollten Hochschulen Ihrer Meinung nach soziale Medien stärker in die Lehre einbeziehen, oder wäre das eher schädlich?"
+  ],
+  "diskussion": {
+   "these": "Wer in der Wissenschaft nie zweifelt, hat aufgehört zu forschen – der Zweifel ist ihr eigentlicher Motor.",
+   "pro": [
+    "Neue Erkenntnisse entstehen, wenn jemand scheinbar gesichertes Wissen infrage stellt",
+    "Zweifel zwingt dazu, Ergebnisse zu überprüfen und Versuche zu wiederholen",
+    "Ohne Zweifel werden Lehrmeinungen zu Dogmen, und Irrtümer bleiben lange unentdeckt",
+    "Auch im Studium lernt man mehr, wenn man Quellen und eigene Annahmen hinterfragt"
+   ],
+   "contra": [
+    "Der eigentliche Antrieb ist oft Neugier oder ein praktisches Problem, nicht der Zweifel",
+    "Ständiges Zweifeln kann lähmen: Forschung muss auf gesichertem Wissen aufbauen können",
+    "Öffentlich geäußerter Zweifel wird leicht missbraucht, um gut belegte Befunde zu bestreiten",
+    "Viele Fortschritte verdanken sich geduldiger Fleißarbeit, besseren Geräten oder dem Zufall"
+   ]
+  }
+ }
+}

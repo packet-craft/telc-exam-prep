@@ -1,0 +1,1447 @@
+{
+ "id": "hoeren-2",
+ "title": "Hörverstehen 2: Interview",
+ "part": "Hörverstehen, Teil 2",
+ "description": "Vom kurzen Gesprächsausschnitt zum ganzen Radiointerview: Lesezeit nutzen, Umschreibungen erkennen, falsche Antworten durchschauen und im Tempo bleiben.",
+ "color": "rose",
+ "exam": "In der Prüfung hörst du einmal ein Radiointerview von etwa 1100 Wörtern mit einer Fachperson. Dazu löst du zehn Aufgaben mit je drei Antworten, von denen eine stimmt. Vor dem Hören hast du drei Minuten Lesezeit. Jede richtige Antwort bringt 2 Punkte, zusammen 20 der 48 Punkte im Hörverstehen.",
+ "stages": [
+  {
+   "id": "st1",
+   "title": "Die Aufgabe verstehen",
+   "goal": "Ich kann erklären, was Hörverstehen Teil 2 verlangt, und weiß, woran man die richtige Antwort erkennt.",
+   "help": "viel",
+   "steps": [
+    {
+     "id": "h2-1",
+     "type": "info",
+     "title": "Was in Teil 2 verlangt wird",
+     "minutes": 5,
+     "text": "Im zweiten Teil des Hörverstehens hörst du ein Interview aus dem Radio: Eine Moderatorin oder ein Moderator befragt eine Fachperson zu ihrem Forschungsgebiet. Das Gespräch hat etwa 1100 Wörter und dauert sieben bis acht Minuten. Du hörst es nur ein einziges Mal.\n\nDazu löst du zehn Aufgaben. Jede besteht aus einer Frage oder einem Satzanfang und drei Antworten, von denen genau eine stimmt. Jede richtige Antwort bringt 2 Punkte, zusammen also 20 von 48 Punkten im Hörverstehen. Kein anderer Hörteil zählt so viel wie dieser und Teil 3.\n\nBevor das Interview beginnt, hast du drei Minuten Zeit, die Aufgaben zu lesen. Diese drei Minuten entscheiden über deinen Erfolg: Wer die Fragen kennt, hört gezielt. Wer sie erst beim Hören liest, verpasst die Antworten.\n\nGeprüft wird Detailverstehen. Du musst also genau verstehen, was die Fachperson meint, behauptet, einschränkt oder zurückweist. Die richtige Antwort steht fast nie wörtlich im Interview. Sie sagt dasselbe mit anderen Wörtern. Die falschen Antworten dagegen klingen vertraut, weil sie einzelne Wörter aus dem Interview wiederholen.",
+     "rules": [
+      {
+       "rule": "Die Aufgaben folgen der Reihenfolge des Interviews.",
+       "example": "Aufgabe 4 wird nie vor Aufgabe 3 beantwortet. Wenn du die Antwort auf Aufgabe 5 hörst, ist Aufgabe 4 vorbei."
+      },
+      {
+       "rule": "Meist gehört zu jeder Aufgabe eine Frage der Moderation.",
+       "example": "Moderatorin: „Und woran scheitert es bislang?“ – Aufgabe: „Was hindert die Betriebe am Umstieg?“"
+      },
+      {
+       "rule": "Die richtige Antwort umschreibt das Gehörte.",
+       "example": "Gehört: „Es fehlt an sicheren Abstellmöglichkeiten.“ – Richtige Antwort: „Man kann die Räder nirgends geschützt unterbringen.“"
+      },
+      {
+       "rule": "Falsche Antworten sind nicht absurd. Sie verwenden Wörter aus dem Interview, verdrehen aber den Sinn.",
+       "example": "Gehört: „Viele vermuten, es liege am Preis.“ – Falsche Antwort: „Der Preis ist das größte Hindernis.“"
+      },
+      {
+       "rule": "Es gibt keinen Punktabzug für falsche Antworten.",
+       "example": "Kreuze immer etwas an, auch wenn du raten musst."
+      }
+     ]
+    },
+    {
+     "id": "h2-2",
+     "type": "info",
+     "title": "Ein Beispiel Schritt für Schritt",
+     "minutes": 8,
+     "intro": "Hier siehst du an einem kurzen Ausschnitt, wie eine Aufgabe gebaut ist und wie du zur Lösung kommst.",
+     "text": "Die Aufgabe lautet: „Was sagt der Forscher über die Wirkung des Homeoffice auf den Verkehr?“\na) Die Beschäftigten fahren seltener, aber weiter, sodass sich insgesamt wenig ändert.\nb) Der Berufsverkehr ist deutlich zurückgegangen, weil viele an zwei oder drei Tagen zu Hause bleiben.\nc) Die Beschäftigten ziehen aufs Land, weil sie gar nicht mehr ins Büro fahren müssen.\n\nSchritt 1, vor dem Hören: Du liest die Frage und unterstreichst „Wirkung … auf den Verkehr“. Dann vergleichst du die Antworten. Worin unterscheiden sie sich? a) sagt „wenig Änderung“, b) sagt „deutlich weniger Verkehr“, c) nennt einen Grund für einen Umzug. Du weißt jetzt: Du musst heraushören, ob der Verkehr abgenommen hat oder nicht.\n\nSchritt 2, beim Hören. Die Moderatorin fragt: „Hat das Arbeiten von zu Hause den Berufsverkehr entlastet?“ Das ist dein Signal: Jetzt kommt die Antwort. Der Forscher sagt: „Weniger, als man erwarten würde. Zwar fahren die Beschäftigten an zwei oder drei Tagen nicht ins Büro. Dafür ziehen viele weiter aufs Land hinaus, weil sie den langen Weg ja nur noch selten zurücklegen müssen. Unter dem Strich sind die gefahrenen Kilometer pro Woche kaum gesunken.“\n\nSchritt 3, die Entscheidung. Schon der erste Satz, „weniger, als man erwarten würde“, spricht gegen b). Die Wörter „zwei oder drei Tage“ kommen zwar vor, aber nach „zwar“ folgt ein „dafür“: Der Vorteil wird wieder aufgehoben. Antwort c) macht aus „nur noch selten“ ein „gar nicht mehr“ und ist damit zu absolut. Antwort a) verwendet kein einziges auffälliges Wort aus dem Interview und trifft doch genau den Sinn: „seltener, aber weiter“ entspricht „an zwei oder drei Tagen nicht“ und „weiter aufs Land hinaus“, und „insgesamt wenig“ entspricht „unter dem Strich … kaum gesunken“.\n\nMerke dir das Muster: zwar – dafür, weniger als erwartet, unter dem Strich. Solche Wörter zeigen, wohin die Aussage wirklich führt.",
+     "items": [
+      {
+       "question": "Du hörst: „Früher hieß es, wer weit pendelt, sei unzufriedener. Unsere Daten zeigen: Unzufrieden macht nicht die Länge des Weges, sondern seine Unberechenbarkeit. Eine Stunde im pünktlichen Zug wird besser ertragen als vierzig Minuten im Stau.“ – Was macht Pendler laut dem Forscher unzufrieden?",
+       "options": [
+        "Dass der Arbeitsweg sehr lang ist.",
+        "Dass sich die Fahrzeit nicht planen lässt.",
+        "Dass sie mit dem Zug fahren müssen."
+       ],
+       "answer": 1,
+       "explanation": "„Nicht die Länge …, sondern seine Unberechenbarkeit“: Die Länge wird ausdrücklich zurückgewiesen. „Nicht planen lässt“ umschreibt „Unberechenbarkeit“. Der Zug ist nur das Beispiel für eine gut erträgliche Fahrt."
+      },
+      {
+       "question": "In demselben Ausschnitt: Welche Wörter zeigen dir, dass die erste Aussage nicht die Meinung des Forschers ist?",
+       "options": [
+        "„Früher hieß es“",
+        "„Unsere Daten zeigen“",
+        "„besser ertragen“"
+       ],
+       "answer": 0,
+       "explanation": "Mit „Früher hieß es“ gibt der Forscher eine alte Ansicht wieder, die er gleich danach korrigiert. Seine eigene Aussage beginnt mit „Unsere Daten zeigen“."
+      },
+      {
+       "question": "Richtig oder falsch? Die richtige Antwort erkennt man daran, dass sie dieselben Wörter verwendet wie das Interview.",
+       "options": [
+        "Richtig",
+        "Falsch"
+       ],
+       "answer": 1,
+       "explanation": "Es ist eher umgekehrt: Die richtige Antwort umschreibt, die falschen wiederholen auffällige Wörter. Ein vertrautes Wort ist ein Grund, genauer hinzuhören, kein Grund anzukreuzen."
+      }
+     ]
+    },
+    {
+     "id": "h2-3",
+     "type": "teil",
+     "kind": "hv2",
+     "title": "Ein erstes kurzes Interview",
+     "minutes": 8,
+     "intro": "Ein Ausschnitt von etwa 200 Wörtern mit drei Aufgaben. Lies zuerst eine Minute lang die Fragen und die Antworten. Höre dann zu. Wenn du unsicher bist, öffne die Hinweise.",
+     "hints": [
+      "Aufgabe 1: Achte auf „Wir waren davon ausgegangen, dass … Tatsächlich …“. Nach „tatsächlich“ kommt das, was den Forscher überrascht hat.",
+      "Aufgabe 2: Die Moderatorin fragt, ob das Lastenrad den Lieferwagen ersetzt. Der Forscher antwortet: „So weit würde ich nicht gehen.“ Was genau wird ersetzt? Höre auf den Satz mit „nicht …, sondern …“.",
+      "Aufgabe 3: „Viele vermuten, es liege am Preis“ ist eine fremde Meinung. Das Wort „aber“ leitet die Antwort des Forschers ein."
+     ],
+     "data": {
+      "title": "Lastenräder in der Stadt",
+      "intro": "Du hörst einen Ausschnitt aus einem Radiointerview. Die Moderatorin Carla Albers spricht mit dem Verkehrsforscher Jonas Wiegand über Lastenräder.",
+      "speakers": {
+       "A": {
+        "name": "Carla Albers",
+        "voice": "f"
+       },
+       "B": {
+        "name": "Jonas Wiegand",
+        "voice": "m"
+       }
+      },
+      "transcript": [
+       {
+        "speaker": "A",
+        "text": "Herr Doktor Wiegand, Sie haben zwei Jahre lang untersucht, wie Lastenräder in mittelgroßen Städten genutzt werden. Was hat Sie dabei am meisten überrascht?"
+       },
+       {
+        "speaker": "B",
+        "text": "Überrascht hat mich vor allem, wer diese Räder nutzt. Wir waren davon ausgegangen, dass es in erster Linie junge Familien sind, die damit ihre Kinder zur Kita bringen. Tatsächlich stellen Handwerksbetriebe und kleine Lieferdienste inzwischen fast die Hälfte der Nutzer. Für sie zählt weniger der Umweltgedanke als schlicht die Zeit: Mit dem Rad stehen sie nicht im Stau und müssen keinen Parkplatz suchen."
+       },
+       {
+        "speaker": "A",
+        "text": "Heißt das, das Lastenrad ersetzt den Lieferwagen?"
+       },
+       {
+        "speaker": "B",
+        "text": "So weit würde ich nicht gehen. Schwere Güter und lange Strecken bleiben eine Sache des Autos. Aber bei Wegen unter fünf Kilometern, und das ist in der Innenstadt die Mehrheit, ist das Rad im Schnitt sogar schneller. Ersetzt wird also nicht das Fahrzeug, sondern ein Teil der Fahrten."
+       },
+       {
+        "speaker": "A",
+        "text": "Und woran scheitert es bislang, dass noch mehr Betriebe umsteigen?"
+       },
+       {
+        "speaker": "B",
+        "text": "Viele vermuten, es liege am Preis, denn ein gutes Lastenrad kostet schnell fünftausend Euro. In unseren Befragungen wurde aber etwas anderes weit häufiger genannt: Es fehlt an sicheren Abstellmöglichkeiten. Wer ein so teures Rad nachts auf der Straße stehen lassen muss, kauft es gar nicht erst. Fördergelder gibt es ja vielerorts, überdachte und abschließbare Stellplätze dagegen kaum."
+       }
+      ],
+      "items": [
+       {
+        "question": "Was hat Herrn Wiegand bei seiner Untersuchung überrascht?",
+        "options": [
+         "Dass junge Familien Lastenräder kaum noch nutzen.",
+         "Dass ein so großer Teil der Nutzer Gewerbetreibende sind.",
+         "Dass Betriebe vor allem der Umwelt zuliebe umsteigen."
+        ],
+        "answer": 1,
+        "explanation": "„Tatsächlich stellen Handwerksbetriebe und kleine Lieferdienste inzwischen fast die Hälfte der Nutzer.“ Über einen Rückgang bei den Familien sagt er nichts (a ist zu absolut), und für die Betriebe „zählt weniger der Umweltgedanke als schlicht die Zeit“ (c kehrt das Verhältnis um)."
+       },
+       {
+        "question": "Wie beurteilt er das Verhältnis von Lastenrad und Lieferwagen?",
+        "options": [
+         "Das Lastenrad übernimmt einen Teil der kurzen Wege.",
+         "Das Lastenrad macht den Lieferwagen in der Innenstadt überflüssig.",
+         "Der Lieferwagen ist auf kurzen Strecken im Schnitt schneller."
+        ],
+        "answer": 0,
+        "explanation": "„Ersetzt wird also nicht das Fahrzeug, sondern ein Teil der Fahrten“, nämlich die Wege unter fünf Kilometern. „Überflüssig“ (b) weist er mit „So weit würde ich nicht gehen“ zurück. Schneller ist auf kurzen Wegen das Rad, nicht der Wagen (c kehrt den Vergleich um)."
+       },
+       {
+        "question": "Was hält die Betriebe nach den Befragungen am häufigsten vom Umstieg ab?",
+        "options": [
+         "Der hohe Kaufpreis eines Lastenrads.",
+         "Das Fehlen staatlicher Förderung.",
+         "Der Mangel an geschützten Stellplätzen."
+        ],
+        "answer": 2,
+        "explanation": "„Es fehlt an sicheren Abstellmöglichkeiten“ wurde „weit häufiger genannt“. Den Preis „vermuten viele“ nur als Grund (a ist ein Wortecho), und Fördergelder „gibt es ja vielerorts“ (b behauptet das Gegenteil)."
+       }
+      ]
+     }
+    },
+    {
+     "id": "h2-4",
+     "type": "aufgaben",
+     "title": "Kennst du die Regeln des Prüfungsteils?",
+     "minutes": 4,
+     "lead": "Prüfe, ob du das Wichtigste über Teil 2 behalten hast.",
+     "items": [
+      {
+       "text": "Vor dem Interview hast du {drei} Minuten Zeit, die Aufgaben zu lesen.",
+       "choices": [
+        "eine",
+        "drei",
+        "fünf"
+       ],
+       "explanation": "Drei Minuten für zehn Aufgaben: Das sind knapp zwanzig Sekunden pro Aufgabe."
+      },
+      {
+       "text": "Du hörst das Interview {einmal}.",
+       "choices": [
+        "einmal",
+        "zweimal",
+        "so oft du willst"
+       ],
+       "explanation": "In der Prüfung telc Deutsch C1 Hochschule werden alle Hörtexte nur einmal abgespielt."
+      },
+      {
+       "question": "Du hörst gerade die Antwort auf Aufgabe 6, hast aber Aufgabe 5 noch nicht gelöst. Was tust du?",
+       "options": [
+        "Ich denke weiter über Aufgabe 5 nach, bis ich sicher bin.",
+        "Ich kreuze bei Aufgabe 5 die wahrscheinlichste Antwort an und höre bei Aufgabe 6 zu.",
+        "Ich lasse Aufgabe 5 frei, weil falsche Antworten Punkte kosten."
+       ],
+       "answer": 1,
+       "explanation": "Die Aufgaben folgen dem Interview. Wer bei Aufgabe 5 hängen bleibt, verliert auch Aufgabe 6. Für falsche Antworten wird nichts abgezogen, also immer ankreuzen."
+      },
+      {
+       "question": "Die Fachperson sagt: „Oft wird behauptet, die Mieten seien der Hauptgrund. Das können wir nicht bestätigen.“ Eine Antwort lautet: „Die Mieten sind der Hauptgrund.“ Diese Antwort ist …",
+       "options": [
+        "richtig, weil die Wörter genau so im Interview vorkommen.",
+        "falsch, weil die Fachperson diese Behauptung zurückweist."
+       ],
+       "answer": 1,
+       "explanation": "„Oft wird behauptet“ kündigt eine fremde Meinung an, „Das können wir nicht bestätigen“ weist sie zurück. Gefragt ist immer, was die Fachperson selbst meint."
+      },
+      {
+       "question": "Woran erkennst du im Interview am sichersten, dass die nächste Aufgabe beginnt?",
+       "options": [
+        "An einer neuen Frage der Moderation.",
+        "An einer längeren Pause der Fachperson.",
+        "An einem Wort aus der Antwort a)."
+       ],
+       "answer": 0,
+       "explanation": "Fast jede Aufgabe gehört zu einer Frage der Moderation. Mit jeder neuen Frage gehst du zur nächsten Aufgabe."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "st2",
+   "title": "Bausteine",
+   "goal": "Ich kann die Lesezeit nutzen, Umschreibungen erkennen und die drei häufigsten Arten falscher Antworten durchschauen.",
+   "help": "viel",
+   "steps": [
+    {
+     "id": "h2-5",
+     "type": "info",
+     "title": "Die drei Minuten Lesezeit",
+     "minutes": 8,
+     "text": "Drei Minuten reichen nicht, um dreißig Antworten gründlich zu lesen und zu behalten. Du brauchst deshalb eine feste Reihenfolge.\n\nErste Minute: Lies nur die zehn Fragen, ohne die Antworten. Sie sind dein Fahrplan durch das Interview: Du weißt danach, worüber gesprochen wird und in welcher Reihenfolge. Unterstreiche in jeder Frage ein oder zwei Schlüsselwörter.\n\nZweite und dritte Minute: Lies die Antworten und suche in jeder Aufgabe den Unterschied. Meist unterscheiden sich die drei Antworten nur in einem Punkt: wer, wie viel, warum, immer oder manchmal, mehr oder weniger. Markiere genau dieses eine Wort. Beim Hören musst du dann nicht drei Sätze im Kopf behalten, sondern nur eine Frage: mehr oder weniger? Grund A oder Grund B?\n\nSage dir bei jeder Aufgabe kurz voraus, was kommen wird: eine Zahl, ein Grund, eine Bewertung, ein Rat. Wer weiß, worauf er wartet, erkennt es schneller.",
+     "rules": [
+      {
+       "rule": "Zuerst alle Fragen, dann erst die Antworten.",
+       "example": "„Warum …?“ – „Was rät …?“ – „Wie beurteilt …?“: Nach einer Minute kennst du den Aufbau des Interviews."
+      },
+      {
+       "rule": "Schlüsselwort der Frage unterstreichen.",
+       "example": "„Was rät Frau Castell jungen Forschenden?“ → „rät“ und „jungen Forschenden“: Du wartest auf eine Empfehlung."
+      },
+      {
+       "rule": "In den Antworten den Unterschied markieren, nicht das Gemeinsame.",
+       "example": "a) „… ist leicht gestiegen“ – b) „… ist stark gesunken“ – c) „… ist gleich geblieben“: Markiere nur „gestiegen“, „gesunken“, „gleich“."
+      },
+      {
+       "rule": "Verdächtige Wörter einkreisen: alle, nie, immer, nur, ausschließlich, grundsätzlich.",
+       "example": "„Online-Kurse ersetzen die Vorlesung vollständig.“ Fachleute formulieren selten so absolut."
+      },
+      {
+       "rule": "Wenn die Zeit nicht reicht: Lieber alle zehn Fragen und die Antworten der ersten fünf als alles nur halb.",
+       "example": "Die Antworten zu den Aufgaben 6 bis 10 kannst du überfliegen, während die Moderation den Gast vorstellt."
+      }
+     ],
+     "items": [
+      {
+       "question": "Aufgabe: „Weshalb hat die Stadt das Projekt verlängert?“ – Worauf wartest du beim Hören?",
+       "options": [
+        "Auf einen Grund.",
+        "Auf einen Zeitpunkt.",
+        "Auf eine Person."
+       ],
+       "answer": 0,
+       "explanation": "„Weshalb“ fragt nach dem Grund. Achte beim Hören auf Wörter wie „weil“, „denn“, „deshalb“, „der Grund ist“."
+      },
+      {
+       "question": "a) „Die meisten Teilnehmenden brachen den Kurs ab.“ – b) „Ein kleiner Teil der Teilnehmenden brach den Kurs ab.“ – c) „Niemand brach den Kurs ab.“ Worin liegt der Unterschied?",
+       "options": [
+        "In der Ursache.",
+        "In der Menge.",
+        "In der Bewertung."
+       ],
+       "answer": 1,
+       "explanation": "Die meisten – ein kleiner Teil – niemand: Die Antworten unterscheiden sich nur in der Menge. Beim Hören achtest du auf Zahlen und Wörter wie „kaum“, „etliche“, „die Mehrheit“."
+      },
+      {
+       "question": "Aufgabe: „Wie beurteilt Herr Enke die Forderung nach einem Pflichtjahr?“ – Welche Art von Aussage erwartest du?",
+       "options": [
+        "Eine Zahl aus einer Studie.",
+        "Eine Schilderung, wie das Pflichtjahr abläuft.",
+        "Eine Meinung, vermutlich mit Zustimmung und Einwand."
+       ],
+       "answer": 2,
+       "explanation": "„Beurteilen“ verlangt eine Meinung. Fachleute antworten darauf oft zweiteilig: „Ich verstehe den Gedanken …, dennoch …“. Die Antwort steckt im zweiten Teil."
+      },
+      {
+       "question": "Du hast noch zwanzig Sekunden Lesezeit und die Aufgaben 8 bis 10 noch gar nicht angesehen. Was ist am sinnvollsten?",
+       "options": [
+        "Die Antworten von Aufgabe 8 genau lesen.",
+        "Die Fragen 8, 9 und 10 lesen, ohne die Antworten.",
+        "Noch einmal Aufgabe 1 lesen, weil sie gleich kommt."
+       ],
+       "answer": 1,
+       "explanation": "Die Fragen sind der Fahrplan. Die Antworten zu 8 bis 10 kannst du später überfliegen, zum Beispiel während der Begrüßung. Ohne die Fragen weißt du nicht, wo du im Interview bist."
+      }
+     ]
+    },
+    {
+     "id": "h2-6",
+     "type": "redemittel",
+     "title": "Die Fragen der Moderation als Wegweiser",
+     "minutes": 7,
+     "intro": "Diese Wendungen sprichst du nicht selbst, du sollst sie wiedererkennen. Mit ihnen führt die Moderation durch das Gespräch. Jede zeigt dir, wo du in den Aufgaben bist.",
+     "groups": [
+      {
+       "title": "Neues Thema: Gehe zur nächsten Aufgabe",
+       "phrases": [
+        "Kommen wir zu …",
+        "Lassen Sie uns über … sprechen.",
+        "Ein ganz anderer Punkt: …",
+        "Wie sieht es eigentlich mit … aus?",
+        "Welche Rolle spielt dabei …?"
+       ]
+      },
+      {
+       "title": "Nachfrage: Die Antwort wird jetzt genauer",
+       "phrases": [
+        "Was heißt das konkret?",
+        "Können Sie das an einem Beispiel zeigen?",
+        "Woran liegt das?",
+        "Heißt das, dass …?",
+        "Sie sagten eben, …"
+       ]
+      },
+      {
+       "title": "Einwand: Jetzt kommt eine Bewertung",
+       "phrases": [
+        "Kritiker wenden ein, dass …",
+        "Man hört oft, …",
+        "Ist das nicht ein Widerspruch?",
+        "Manche fordern …",
+        "Wäre das eine Lösung?"
+       ]
+      },
+      {
+       "title": "Schluss: Die letzte Aufgabe beginnt",
+       "phrases": [
+        "Zum Abschluss: …",
+        "Wagen Sie eine Prognose?",
+        "Was müsste geschehen, damit …?",
+        "Was raten Sie …?",
+        "Wenn Sie einen Wunsch frei hätten: …"
+       ]
+      }
+     ],
+     "tip": "Die Meinung in der Frage der Moderation („Kritiker sagen …“, „Man hört oft …“) ist nie automatisch die Meinung des Gastes. Häufig steht sie als falsche Antwort in der Aufgabe.",
+     "items": [
+      {
+       "question": "Die Moderatorin sagt: „Kritiker wenden ein, die Qualität leide darunter.“ Was folgt mit großer Wahrscheinlichkeit?",
+       "options": [
+        "Der Gast nennt eine Jahreszahl.",
+        "Der Gast nimmt Stellung: Er stimmt zu, schränkt ein oder widerspricht.",
+        "Der Gast wechselt das Thema."
+       ],
+       "answer": 1,
+       "explanation": "Ein Einwand verlangt eine Stellungnahme. Achte darauf, ob der Gast dem Einwand folgt („Das sehe ich auch so“) oder ihn einschränkt („Die Sorge verstehe ich, trotzdem …“)."
+      },
+      {
+       "question": "Du bist bei Aufgabe 3. Der Moderator fragt: „Was heißt das konkret?“ Zu welcher Aufgabe gehört die Antwort wahrscheinlich?",
+       "options": [
+        "Noch zu Aufgabe 3 oder zu einer Aufgabe über dasselbe Thema.",
+        "Sicher schon zu Aufgabe 5.",
+        "Zu keiner Aufgabe, Nachfragen sind unwichtig."
+       ],
+       "answer": 0,
+       "explanation": "Eine Nachfrage vertieft das Thema, über das gerade gesprochen wird. Oft kommt die gesuchte Information erst hier, in dem Beispiel oder der Erklärung."
+      },
+      {
+       "question": "Der Moderator sagt: „Welche Rolle spielen dabei eigentlich die sozialen Medien?“ Was tust du?",
+       "options": [
+        "Ich bleibe bei der Aufgabe, die ich gerade bearbeite.",
+        "Ich suche die Aufgabe, in der es um soziale Medien oder das Internet geht, und höre von dort weiter.",
+        "Ich lese alle restlichen Aufgaben noch einmal durch."
+       ],
+       "answer": 1,
+       "explanation": "„Welche Rolle spielt …“ eröffnet ein neues Thema. Das Schlüsselwort der Frage („soziale Medien“) findest du in der Aufgabe wieder, oft umschrieben („Online-Aktivität“, „das Netz“)."
+      },
+      {
+       "question": "Die Moderatorin beginnt mit: „Man hört oft, junge Leute läsen keine Bücher mehr.“ Eine Antwort lautet: „Junge Leute lesen keine Bücher mehr.“ Wie gehst du damit um?",
+       "options": [
+        "Ich kreuze sie sofort an, denn genau das wurde gesagt.",
+        "Ich warte ab, was der Gast dazu sagt.",
+        "Ich streiche sie sofort, denn die Moderation hat immer unrecht."
+       ],
+       "answer": 1,
+       "explanation": "Die Moderatorin gibt nur eine verbreitete Meinung wieder. Entscheidend ist die Reaktion des Gastes. Meist widerspricht er wenigstens teilweise, aber sicher ist das nicht: Also zuhören."
+      }
+     ]
+    },
+    {
+     "id": "h2-7",
+     "type": "zuordnen",
+     "title": "Gehört und umschrieben",
+     "minutes": 5,
+     "lead": "Links steht, was die Fachperson sagt, rechts, wie es in der richtigen Antwort steht. Ordne zu.",
+     "pairs": [
+      [
+       "„Das lässt sich mit unseren Daten nicht belegen.“",
+       "Die Untersuchung liefert dafür keinen Nachweis."
+      ],
+      [
+       "„Davon bin ich inzwischen abgerückt.“",
+       "Sie vertritt diese Ansicht heute nicht mehr."
+      ],
+      [
+       "„Das fällt kaum ins Gewicht.“",
+       "Dieser Umstand ist von geringer Bedeutung."
+      ],
+      [
+       "„Die Kosten haben sich lediglich verlagert.“",
+       "Bezahlt wird weiterhin, nur von jemand anderem."
+      ],
+      [
+       "„Hier muss ich die Erwartungen dämpfen.“",
+       "Sie warnt vor zu großen Hoffnungen."
+      ],
+      [
+       "„Das ist die Ausnahme, nicht die Regel.“",
+       "Das kommt nur in wenigen Fällen vor."
+      ],
+      [
+       "„Dem kann ich nur bedingt zustimmen.“",
+       "Sie teilt diese Auffassung nur zum Teil."
+      ]
+     ]
+    },
+    {
+     "id": "h2-8",
+     "type": "aufgaben",
+     "title": "Drei Arten falscher Antworten",
+     "minutes": 12,
+     "intro": "Fast jede falsche Antwort in Teil 2 gehört zu einer von drei Arten. Wortecho: Die Antwort wiederholt auffällige Wörter aus dem Interview, sagt aber etwas anderes. Zu absolut: Aus „oft“ wird „immer“, aus „ein Teil“ wird „alle“. Umgekehrtes Verhältnis: Ursache und Folge, mehr und weniger, früher und heute werden vertauscht.",
+     "lead": "Lies, was die Fachperson sagt. Entscheide dann, welche Antwort stimmt oder warum eine Antwort falsch ist.",
+     "items": [
+      {
+       "question": "Du hörst: „In den meisten Wohnheimen ist das Internet inzwischen zuverlässig, auch wenn es abends gelegentlich langsamer wird.“ – Antwort: „In den Wohnheimen funktioniert das Internet jederzeit einwandfrei.“ Warum ist die Antwort falsch?",
+       "options": [
+        "Wortecho",
+        "zu absolut",
+        "umgekehrtes Verhältnis"
+       ],
+       "answer": 1,
+       "explanation": "„In den meisten“ und „gelegentlich langsamer“ werden zu „jederzeit einwandfrei“. Die Antwort streicht die Einschränkungen."
+      },
+      {
+       "question": "Du hörst: „Nicht die schlechten Noten führen zum Studienabbruch. Meist ist es umgekehrt: Wer innerlich schon abgeschlossen hat, lernt nicht mehr, und dann werden die Noten schlecht.“ – Antwort: „Schlechte Noten sind die häufigste Ursache für den Studienabbruch.“ Warum ist die Antwort falsch?",
+       "options": [
+        "Wortecho",
+        "zu absolut",
+        "umgekehrtes Verhältnis"
+       ],
+       "answer": 2,
+       "explanation": "Die Fachperson sagt: Erst kommt die innere Entscheidung, dann kommen die schlechten Noten. Die Antwort vertauscht Ursache und Folge."
+      },
+      {
+       "question": "Du hörst: „Wir haben die Teilnehmenden gefragt, ob ein Stipendium ihre Entscheidung beeinflusst hätte. Die wenigsten wussten überhaupt, dass es solche Stipendien gibt.“ – Antwort: „Ein Stipendium hat die Entscheidung der Teilnehmenden beeinflusst.“ Warum ist die Antwort falsch?",
+       "options": [
+        "Wortecho",
+        "zu absolut",
+        "umgekehrtes Verhältnis"
+       ],
+       "answer": 0,
+       "explanation": "„Stipendium“, „Entscheidung“ und „beeinflusst“ kommen alle vor, aber nur in der Frage an die Teilnehmenden. Das Ergebnis ist ein anderes: Die meisten kannten die Stipendien gar nicht."
+      },
+      {
+       "question": "Du hörst: „Die Zahl der Bewerbungen ist zurückgegangen, seit die Gebühren erhöht wurden. Ob das eine die Folge des anderen ist, wissen wir allerdings nicht.“ – Welche Antwort stimmt?",
+       "options": [
+        "Die höheren Gebühren haben zu weniger Bewerbungen geführt.",
+        "Nach der Gebührenerhöhung gab es weniger Bewerbungen, ein Zusammenhang ist aber nicht gesichert.",
+        "Die Gebühren wurden erhöht, weil die Bewerbungen zurückgingen."
+       ],
+       "answer": 1,
+       "explanation": "Die Fachperson nennt nur die zeitliche Abfolge („seit“) und sagt ausdrücklich, dass die Ursache offen ist. a) ist zu sicher formuliert, c) kehrt die Reihenfolge um."
+      },
+      {
+       "question": "Du hörst: „Es stimmt, dass Vorlesungsaufzeichnungen den Hörsaal leerer machen. Für die Prüfungsergebnisse macht es aber, soweit wir sehen, keinen Unterschied, ob jemand im Saal sitzt oder zu Hause zuschaut.“ – Welche Antwort stimmt?",
+       "options": [
+        "Aufzeichnungen verschlechtern die Prüfungsergebnisse.",
+        "Aufzeichnungen verändern weder den Besuch der Vorlesung noch die Ergebnisse.",
+        "Aufzeichnungen senken die Anwesenheit, nicht aber die Leistungen."
+       ],
+       "answer": 2,
+       "explanation": "„Leerer“ = geringere Anwesenheit, „keinen Unterschied“ bei den Prüfungsergebnissen. b) übersieht das Zugeständnis im ersten Satz, a) behauptet einen Effekt, den die Fachperson bestreitet."
+      },
+      {
+       "question": "Du hörst: „Vor zehn Jahren kam ein Drittel unserer Studierenden aus dem Ausland, heute ist es knapp die Hälfte.“ – Welche Antwort stimmt?",
+       "options": [
+        "Der Anteil ausländischer Studierender ist gestiegen.",
+        "Der Anteil ausländischer Studierender ist von der Hälfte auf ein Drittel gefallen.",
+        "Die Hälfte der ausländischen Studierenden ist seit zehn Jahren dort."
+       ],
+       "answer": 0,
+       "explanation": "Früher ein Drittel, heute knapp die Hälfte: ein Anstieg. b) vertauscht früher und heute (umgekehrtes Verhältnis), c) setzt die gehörten Wörter „Hälfte“ und „zehn Jahre“ neu zusammen (Wortecho)."
+      },
+      {
+       "question": "Du hörst: „Gruppenarbeit hilft vor allem denen, die den Stoff schon halbwegs beherrschen. Wer große Lücken hat, profitiert davon nach unseren Beobachtungen wenig.“ – Welche Antwort stimmt?",
+       "options": [
+        "Gruppenarbeit nützt allen Studierenden gleichermaßen.",
+        "Von Gruppenarbeit profitieren vor allem Studierende mit großen Lücken.",
+        "Gruppenarbeit nützt eher den Studierenden mit soliden Vorkenntnissen."
+       ],
+       "answer": 2,
+       "explanation": "„Die den Stoff schon halbwegs beherrschen“ = „mit soliden Vorkenntnissen“. a) ist zu absolut („allen … gleichermaßen“), b) kehrt das Verhältnis um und wiederholt dabei „große Lücken“."
+      }
+     ]
+    },
+    {
+     "id": "h2-9",
+     "type": "redemittel",
+     "title": "Korrekturen und Zugeständnisse heraushören",
+     "minutes": 8,
+     "intro": "Fachleute sagen selten einfach „ja“ oder „nein“. Sie geben erst eine fremde oder frühere Ansicht wieder und korrigieren sie dann, oder sie räumen etwas ein und widersprechen danach. Die Antwort auf die Aufgabe steckt fast immer im zweiten Teil.",
+     "groups": [
+      {
+       "title": "Fremde Meinung: Vorsicht, das ist noch nicht die Antwort",
+       "phrases": [
+        "Viele vermuten, dass …",
+        "Verbreitet ist die Vorstellung, …",
+        "Oft wird behauptet, …",
+        "Man könnte meinen, …",
+        "Die gängige Erklärung lautet, …"
+       ]
+      },
+      {
+       "title": "Frühere eigene Meinung",
+       "phrases": [
+        "Früher dachte man …, heute wissen wir …",
+        "Wir waren davon ausgegangen, dass …",
+        "Ich habe das anfangs selbst vertreten.",
+        "Ich hatte lange angenommen, …",
+        "Davon bin ich abgerückt."
+       ]
+      },
+      {
+       "title": "Zugeständnis: Der erste Teil wird eingeräumt",
+       "phrases": [
+        "Es stimmt zwar, dass …",
+        "Die Sorge kann ich nachvollziehen, …",
+        "Natürlich gibt es …",
+        "Ich verstehe den Gedanken, …",
+        "Das ist nicht aus der Luft gegriffen."
+       ]
+      },
+      {
+       "title": "Wende: Jetzt kommt die eigentliche Aussage",
+       "phrases": [
+        "Tatsächlich aber …",
+        "Unsere Daten legen etwas anderes nahe.",
+        "Trotzdem halte ich … für falsch.",
+        "Nur: Entscheidend ist …",
+        "Dennoch bin ich skeptisch.",
+        "Das Gegenteil ist der Fall."
+       ]
+      }
+     ],
+     "items": [
+      {
+       "question": "„Ich hatte lange angenommen, das Lehrbuch werde bald verschwinden. Davon bin ich abgerückt.“ – Was meint die Sprecherin heute?",
+       "options": [
+        "Das Lehrbuch wird bald verschwinden.",
+        "Das Lehrbuch wird nicht so schnell verschwinden.",
+        "Sie hat dazu keine Meinung mehr."
+       ],
+       "answer": 1,
+       "explanation": "„Davon bin ich abgerückt“ heißt: Ich vertrete diese Ansicht nicht mehr. „Ich hatte lange angenommen“ steht im Plusquamperfekt und markiert die überholte Meinung."
+      },
+      {
+       "question": "„Es stimmt zwar, dass Tutorien Geld kosten. Sie sparen der Hochschule aber weit mehr, als sie kosten, weil weniger Studierende das Fach wechseln.“ – Welche Antwort gibt die Meinung des Sprechers wieder?",
+       "options": [
+        "Tutorien sind für die Hochschule zu teuer.",
+        "Tutorien lohnen sich für die Hochschule finanziell.",
+        "Tutorien führen dazu, dass Studierende das Fach wechseln."
+       ],
+       "answer": 1,
+       "explanation": "Nach „zwar“ kommt das Zugeständnis (Kosten), nach „aber“ die eigentliche Aussage: Sie sparen mehr, als sie kosten. c) verdreht den „weil“-Satz."
+      },
+      {
+       "text": "„Verbreitet ist die Vorstellung, Fremdsprachen lerne man als Kind mühelos. {Tatsächlich} lernen Erwachsene in den ersten Monaten sogar schneller.“",
+       "choices": [
+        "Tatsächlich",
+        "Deshalb",
+        "Außerdem"
+       ],
+       "explanation": "Die verbreitete Vorstellung wird korrigiert, dafür braucht man ein Wort der Wende: „Tatsächlich“. „Deshalb“ und „außerdem“ würden die Vorstellung bestätigen."
+      },
+      {
+       "question": "„Die Sorge, dass Prüfungen am Computer Betrug erleichtern, ist nicht aus der Luft gegriffen. In unserer Untersuchung fanden wir allerdings nicht mehr Täuschungsversuche als bei Klausuren im Hörsaal.“ – Was stimmt?",
+       "options": [
+        "Der Sprecher hält die Sorge für völlig unbegründet.",
+        "Der Sprecher hält die Sorge für verständlich, seine Daten bestätigen sie aber nicht.",
+        "Der Sprecher hat mehr Täuschungsversuche am Computer festgestellt."
+       ],
+       "answer": 1,
+       "explanation": "„Nicht aus der Luft gegriffen“ = verständlich, begründbar (Zugeständnis). „Allerdings“ leitet die Wende ein: nicht mehr Täuschungsversuche. a) ist zu absolut, c) sagt das Gegenteil."
+      },
+      {
+       "text": "„Wir waren davon ausgegangen, dass die Beratung vor allem Erstsemester nutzen. {Tatsächlich|In Wirklichkeit} kamen die meisten kurz vor dem Abschluss.“",
+       "choices": [
+        "Folglich",
+        "Tatsächlich",
+        "Ebenso"
+       ],
+       "explanation": "„Wir waren davon ausgegangen“ kündigt an, dass die Erwartung nicht eingetroffen ist. Das Ergebnis folgt nach „tatsächlich“."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "st3",
+   "title": "Mit Gerüst",
+   "goal": "Ich kann ein halb so langes Interview mit fünf Aufgaben lösen und dabei Zahlen, Vergleiche und Wortechos sicher einordnen.",
+   "help": "mittel",
+   "steps": [
+    {
+     "id": "h2-10",
+     "type": "aufgaben",
+     "title": "Zahlen und Vergleiche",
+     "minutes": 8,
+     "intro": "In fast jedem Interview fallen Zahlen. Gefragt wird selten nach der Zahl selbst, sondern nach dem, was sie bedeutet: mehr oder weniger, gestiegen oder gesunken, die Mehrheit oder eine Minderheit. Rechne beim Hören nicht, sondern übersetze jede Zahl sofort in ein Wort.",
+     "lead": "Was bedeutet die Angabe? Wähle die Aussage, die dasselbe sagt.",
+     "items": [
+      {
+       "question": "„Nicht einmal jedes zehnte Projekt bezieht Laien in die Planung ein.“",
+       "options": [
+        "Etwas mehr als zehn Prozent der Projekte tun das.",
+        "Weniger als zehn Prozent der Projekte tun das.",
+        "Genau jedes zehnte Projekt tut das."
+       ],
+       "answer": 1,
+       "explanation": "„Nicht einmal“ bedeutet: weniger als die genannte Menge. Jedes zehnte wären zehn Prozent, „nicht einmal jedes zehnte“ liegt darunter."
+      },
+      {
+       "question": "„Gut die Hälfte der Aufsätze ist frei zugänglich, vor zehn Jahren war es kaum ein Fünftel.“",
+       "options": [
+        "Der Anteil hat sich mehr als verdoppelt.",
+        "Der Anteil ist um die Hälfte gesunken.",
+        "Der Anteil ist ungefähr gleich geblieben."
+       ],
+       "answer": 0,
+       "explanation": "„Gut die Hälfte“ = etwas über 50 Prozent, „kaum ein Fünftel“ = knapp 20 Prozent. Von unter 20 auf über 50 ist mehr als das Doppelte."
+      },
+      {
+       "text": "„Knapp ein Drittel“ bedeutet: etwas {weniger} als 33 Prozent.",
+       "choices": [
+        "weniger",
+        "mehr"
+       ],
+       "explanation": "„Knapp“ = etwas darunter, „gut“ = etwas darüber. Knapp ein Drittel sind also zum Beispiel 31 Prozent, gut ein Drittel 35 Prozent."
+      },
+      {
+       "question": "„Studierende mit vollem Stundenplan engagieren sich kaum seltener als andere.“",
+       "options": [
+        "Sie engagieren sich deutlich seltener.",
+        "Sie engagieren sich fast genauso häufig.",
+        "Sie engagieren sich überhaupt nicht."
+       ],
+       "answer": 1,
+       "explanation": "„Kaum seltener“ = fast nicht seltener, also fast genauso häufig. „Kaum“ macht den Unterschied klein. Das Wort wird oft überhört."
+      },
+      {
+       "question": "„Die Zahl der Anmeldungen ist um ein Viertel gestiegen.“ Im Vorjahr waren es 400. Wie viele sind es jetzt?",
+       "options": [
+        "100",
+        "425",
+        "500"
+       ],
+       "answer": 2,
+       "explanation": "„Um ein Viertel“ nennt den Zuwachs: 400 plus 100. „Auf ein Viertel gestiegen“ wäre etwas ganz anderes, nämlich der neue Stand. Achte auf „um“ und „auf“."
+      },
+      {
+       "question": "„Die Abbruchquote liegt bei uns mit 18 Prozent weit unter dem Landesdurchschnitt.“",
+       "options": [
+        "An dieser Hochschule brechen weniger Studierende ab als im Land üblich.",
+        "Im Land brechen 18 Prozent der Studierenden ab.",
+        "An dieser Hochschule brechen mehr Studierende ab als anderswo."
+       ],
+       "answer": 0,
+       "explanation": "„Weit unter dem Durchschnitt“ = deutlich weniger als üblich. Die 18 Prozent gelten für die Hochschule, nicht für das Land (b ist ein Wortecho)."
+      },
+      {
+       "question": "„Dreimal so viele Bewerbungen wie Plätze“ – Was stimmt?",
+       "options": [
+        "Jede dritte Bewerbung kann angenommen werden.",
+        "Auf jede Bewerbung kommen drei Plätze.",
+        "Zwei Drittel der Plätze bleiben frei."
+       ],
+       "answer": 0,
+       "explanation": "Dreimal so viele Bewerbungen wie Plätze: Auf einen Platz kommen drei Bewerbungen, also wird höchstens jede dritte angenommen. b) kehrt das Verhältnis um."
+      }
+     ]
+    },
+    {
+     "id": "h2-11",
+     "type": "teil",
+     "kind": "hv2",
+     "title": "Interview mit Hilfen: Frei zugängliche Forschung",
+     "minutes": 14,
+     "intro": "Ein Interview von etwa 400 Wörtern mit fünf Aufgaben. Nimm dir 90 Sekunden Lesezeit: erst die fünf Fragen, dann die Antworten, und markiere in jeder Aufgabe den Unterschied. Höre das Interview einmal. Die Hinweise öffnest du nur, wenn du nach dem Hören bei einer Aufgabe schwankst.",
+     "hints": [
+      "Aufgabe 1: Frau Castell sagt zuerst, was das Problem nicht ist: „weniger ein moralisches als ein ganz praktisches“.",
+      "Aufgabe 2: Zwei Zahlen, zwei Zeitpunkte. Welche gehört zu „heute“, welche zu „vor zehn Jahren“? Und was ist mit den Kosten geschehen: verschwunden oder verlagert?",
+      "Aufgabe 3: Zugeständnis und Wende: „Die Sorge kann ich nachvollziehen … Trotzdem halte ich den Schluss für falsch.“ Die Antwort steht nach „Entscheidend ist …“.",
+      "Aufgabe 4: Sie gibt drei Ratschläge. Achte bei jedem auf kleine Wörter: „nicht reagieren“, „zusätzlich“, „nach einer Frist“.",
+      "Aufgabe 5: „Ich hatte lange angenommen … Davon bin ich abgerückt.“ Was sie heute erwartet, kommt nach „Ich rechne eher damit“."
+     ],
+     "data": {
+      "title": "Frei zugängliche Forschung",
+      "intro": "Du hörst ein Radiointerview. Der Moderator Markus Thelen spricht mit der Bibliothekswissenschaftlerin Irene Castell über frei zugängliche wissenschaftliche Veröffentlichungen.",
+      "speakers": {
+       "A": {
+        "name": "Markus Thelen",
+        "voice": "m"
+       },
+       "B": {
+        "name": "Irene Castell",
+        "voice": "f"
+       }
+      },
+      "transcript": [
+       {
+        "speaker": "A",
+        "text": "Frau Professorin Castell, wissenschaftliche Aufsätze sollen für alle frei im Netz stehen. Das wird seit gut zwanzig Jahren gefordert. Warum ist das überhaupt nötig?"
+       },
+       {
+        "speaker": "B",
+        "text": "Weil die Forschung an den Hochschulen größtenteils aus Steuermitteln bezahlt wird, die Ergebnisse dann aber hinter Bezahlschranken verschwinden. Eine Universitätsbibliothek gibt heute einen beträchtlichen Teil ihres Etats für Zeitschriftenabonnements aus. Kleinere Hochschulen können sich manche Titel schlicht nicht mehr leisten, und ihre Studierenden kommen dann an wichtige Aufsätze nicht heran. Das Problem ist also weniger ein moralisches als ein ganz praktisches."
+       },
+       {
+        "speaker": "A",
+        "text": "Inzwischen erscheint ja schon vieles frei zugänglich. Ist das Problem damit nicht gelöst?"
+       },
+       {
+        "speaker": "B",
+        "text": "Leider nur zum Teil. Es stimmt, in unserer letzten Erhebung war gut die Hälfte der neuen Aufsätze frei lesbar, vor zehn Jahren war es kaum ein Fünftel. Aber die Kosten sind nicht verschwunden, sie haben sich verlagert. Früher zahlte, wer lesen wollte. Heute zahlt häufig, wer veröffentlichen will, und zwar Gebühren von mehreren tausend Euro pro Aufsatz. Für eine gut ausgestattete Arbeitsgruppe ist das kein Hindernis. Für eine Doktorandin ohne Projektmittel dagegen schon."
+       },
+       {
+        "speaker": "A",
+        "text": "Kritiker sagen, die Qualität leide, wenn Verlage an jedem angenommenen Aufsatz verdienen."
+       },
+       {
+        "speaker": "B",
+        "text": "Die Sorge kann ich nachvollziehen, und es gibt tatsächlich unseriöse Zeitschriften, die gegen Geld so gut wie alles drucken. Trotzdem halte ich den Schluss für falsch, frei zugängliche Zeitschriften seien grundsätzlich schlechter. In unserer Stichprobe wurden die Aufsätze dort genauso streng begutachtet wie in den klassischen Abonnementzeitschriften. Entscheidend ist nicht das Geschäftsmodell, sondern ob eine unabhängige Begutachtung stattfindet."
+       },
+       {
+        "speaker": "A",
+        "text": "Was raten Sie jungen Forschenden, die ihre erste Arbeit veröffentlichen wollen?"
+       },
+       {
+        "speaker": "B",
+        "text": "Zunächst einmal: nicht auf Einladungen per E-Mail reagieren, so schmeichelhaft sie klingen mögen. Seriöse Zeitschriften werben selten auf diese Weise um Autoren. Dann lohnt sich ein Gespräch mit der eigenen Bibliothek. Viele wissen gar nicht, dass ihre Hochschule Verträge mit Verlagen geschlossen hat und die Gebühren übernimmt. Und wer gar kein Geld auftreiben kann, darf seinen Text in den meisten Fällen nach einer Frist zusätzlich auf dem Server der Hochschule ablegen. Das kostet nichts und wird viel zu selten genutzt."
+       },
+       {
+        "speaker": "A",
+        "text": "Wagen Sie zum Schluss eine Prognose?"
+       },
+       {
+        "speaker": "B",
+        "text": "Ungern, aber gut. Ich hatte lange angenommen, die Abonnementzeitschrift werde binnen eines Jahrzehnts verschwinden. Davon bin ich abgerückt. Ich rechne eher damit, dass beide Modelle noch lange nebeneinander bestehen und dass sich der Streit vom Zugang auf die Preise verlagert."
+       }
+      ],
+      "items": [
+       {
+        "question": "Worin sieht Frau Castell das Hauptproblem des herkömmlichen Systems?",
+        "options": [
+         "Manche Hochschulen können den Zugang zu öffentlich finanzierter Forschung nicht mehr bezahlen.",
+         "Steuergelder fließen überwiegend an die Bibliotheken kleiner Hochschulen.",
+         "Es ist moralisch fragwürdig, mit Wissen Geld zu verdienen."
+        ],
+        "answer": 0,
+        "explanation": "Forschung wird „aus Steuermitteln bezahlt“, aber „kleinere Hochschulen können sich manche Titel schlicht nicht mehr leisten“. b) setzt „Steuermittel“, „Bibliothek“ und „kleinere Hochschulen“ falsch zusammen (Wortecho). c) widerspricht dem Satz „weniger ein moralisches als ein ganz praktisches“ Problem."
+       },
+       {
+        "question": "Was hat sich in den letzten zehn Jahren verändert?",
+        "options": [
+         "Der Anteil frei lesbarer Aufsätze ist von der Hälfte auf ein Fünftel gesunken.",
+         "Die Kosten tragen nun häufig die Autoren statt der Leser.",
+         "Das Veröffentlichen ist für alle Forschenden erschwinglich geworden."
+        ],
+        "answer": 1,
+        "explanation": "„Früher zahlte, wer lesen wollte. Heute zahlt häufig, wer veröffentlichen will.“ a) vertauscht die beiden Zeitpunkte: Der Anteil ist von kaum einem Fünftel auf gut die Hälfte gestiegen. c) ist zu absolut: Für eine Doktorandin ohne Projektmittel sind die Gebühren ein Hindernis."
+       },
+       {
+        "question": "Wie steht Frau Castell zu dem Einwand, die Qualität leide?",
+        "options": [
+         "Sie hält frei zugängliche Zeitschriften grundsätzlich für weniger streng.",
+         "Sie hält unseriöse Zeitschriften für eine Erfindung der Kritiker.",
+         "Für sie hängt die Qualität von der unabhängigen Begutachtung ab, nicht von der Finanzierung."
+        ],
+        "answer": 2,
+        "explanation": "„Entscheidend ist nicht das Geschäftsmodell, sondern ob eine unabhängige Begutachtung stattfindet.“ a) ist genau der Schluss, den sie „für falsch“ hält. b) widerspricht ihrem Zugeständnis: „es gibt tatsächlich unseriöse Zeitschriften“."
+       },
+       {
+        "question": "Was empfiehlt sie jungen Forschenden?",
+        "options": [
+         "Einladungen per E-Mail anzunehmen, wenn sie seriös klingen.",
+         "Sich bei der Bibliothek zu erkundigen, ob die Hochschule die Gebühren trägt.",
+         "Den Text statt in einer Zeitschrift auf dem Server der Hochschule zu veröffentlichen."
+        ],
+        "answer": 1,
+        "explanation": "„Dann lohnt sich ein Gespräch mit der eigenen Bibliothek“, denn viele Hochschulen übernehmen die Gebühren. Auf Einladungen soll man gar „nicht reagieren“ (a). Auf dem Server darf man den Text „zusätzlich“ ablegen, nicht stattdessen (c)."
+       },
+       {
+        "question": "Welche Entwicklung erwartet sie?",
+        "options": [
+         "Die Abonnementzeitschriften werden innerhalb von zehn Jahren verschwinden.",
+         "Der Streit um den freien Zugang wird sich weiter verschärfen.",
+         "Beide Modelle bleiben bestehen, und gestritten wird künftig über die Preise."
+        ],
+        "answer": 2,
+        "explanation": "„Ich rechne eher damit, dass beide Modelle noch lange nebeneinander bestehen und dass sich der Streit vom Zugang auf die Preise verlagert.“ a) ist ihre frühere Annahme, von der sie „abgerückt“ ist. b) übersieht, dass sich der Streit vom Zugang wegbewegt."
+       }
+      ]
+     }
+    },
+    {
+     "id": "h2-12",
+     "type": "aufgaben",
+     "title": "Der häufigste Fehler: das Wortecho",
+     "minutes": 8,
+     "intro": "Die meisten Punkte gehen in Teil 2 verloren, weil ein bekanntes Wort zum Ankreuzen verführt. Die Regel lautet: Ein Wort aus dem Interview in einer Antwort ist kein Beweis. Prüfe, wer es sagt, ob es bejaht oder verneint wird und worauf es sich bezieht.",
+     "lead": "In jeder Aufgabe wiederholen zwei Antworten Wörter aus dem Gehörten. Nur eine Antwort trifft den Sinn.",
+     "items": [
+      {
+       "question": "Du hörst: „Die Bibliothek bleibt am Wochenende geöffnet, ausleihen kann man dann allerdings nur an den Automaten, denn das Personal ist nicht im Haus.“",
+       "options": [
+        "Am Wochenende ist die Ausleihe ohne Personal möglich.",
+        "Am Wochenende hilft das Personal an den Automaten.",
+        "Am Wochenende bleibt die Bibliothek für die Ausleihe geschlossen."
+       ],
+       "answer": 0,
+       "explanation": "Ausleihe „nur an den Automaten“, das Personal ist „nicht im Haus“: also ohne Personal. b) und c) verwenden „Personal“, „Automaten“, „Wochenende“ und „Ausleihe“, verbinden sie aber falsch."
+      },
+      {
+       "question": "Du hörst: „Dass Studierende heute weniger lesen, höre ich ständig. Belegen lässt es sich nicht. Gelesen wird anders: kürzere Texte, dafür mehr davon.“",
+       "options": [
+        "Studierende lesen heute weniger als früher.",
+        "Studierende lesen heute nicht weniger, aber in anderer Form.",
+        "Studierende lesen heute kürzere Texte und deshalb insgesamt weniger."
+       ],
+       "answer": 1,
+       "explanation": "„Belegen lässt es sich nicht“ weist die Behauptung zurück, „gelesen wird anders“ nennt die eigene Aussage. a) ist nur die Meinung, die die Sprecherin „ständig hört“. c) zieht einen Schluss, den sie nicht zieht („dafür mehr davon“)."
+      },
+      {
+       "question": "Du hörst: „Der neue Studiengang war nicht als Antwort auf den Fachkräftemangel gedacht. Dass die Wirtschaft ihn jetzt so begrüßt, ist ein angenehmer Nebeneffekt.“",
+       "options": [
+        "Der Studiengang wurde wegen des Fachkräftemangels eingerichtet.",
+        "Die Wirtschaft hat den Studiengang als Antwort auf den Mangel entwickelt.",
+        "Die Zustimmung der Wirtschaft war nicht das Ziel, ist aber willkommen."
+       ],
+       "answer": 2,
+       "explanation": "„Nicht als Antwort … gedacht“ und „angenehmer Nebeneffekt“: nicht beabsichtigt, aber willkommen. a) überhört das „nicht“, b) macht die Wirtschaft zur Urheberin."
+      },
+      {
+       "question": "Du hörst: „Wir haben die Sprechstunden nicht abgeschafft, wie manche befürchtet hatten, sondern ins Netz verlegt. Seitdem kommen mehr Studierende als vorher.“",
+       "options": [
+        "Seit die Sprechstunden abgeschafft wurden, kommen mehr Studierende.",
+        "Die Sprechstunden finden jetzt online statt und werden stärker genutzt.",
+        "Manche Studierende befürchten, dass mehr Sprechstunden ins Netz verlegt werden."
+       ],
+       "answer": 1,
+       "explanation": "„Nicht abgeschafft …, sondern ins Netz verlegt“ = finden online statt, „mehr Studierende als vorher“ = stärker genutzt. Die richtige Antwort umschreibt, die beiden anderen wiederholen „abgeschafft“ und „befürchtet“."
+      },
+      {
+       "question": "Du hörst: „Ob jemand das Studium abschließt, hängt weniger von der Abiturnote ab als davon, ob er im ersten Semester Anschluss findet.“",
+       "options": [
+        "Die Abiturnote entscheidet darüber, wer im ersten Semester Anschluss findet.",
+        "Soziale Einbindung zu Beginn ist für den Studienerfolg wichtiger als die Abiturnote.",
+        "Wer eine gute Abiturnote hat, schließt das Studium in weniger Semestern ab."
+       ],
+       "answer": 1,
+       "explanation": "„Weniger von A als von B“ heißt: B ist wichtiger. „Anschluss finden“ wird zu „soziale Einbindung“. a) und c) kombinieren „Abiturnote“, „Semester“ und „abschließen“ zu neuen Behauptungen."
+      }
+     ]
+    },
+    {
+     "id": "h2-13",
+     "type": "info",
+     "title": "Im Tempo bleiben, auch wenn du etwas verpasst",
+     "minutes": 6,
+     "text": "Das Interview hält nicht an. Niemand versteht jedes Wort, und das ist auch nicht nötig. Gefährlich ist nicht die eine Stelle, die du verpasst, sondern das Nachdenken darüber: Während du grübelst, läuft die nächste Antwort vorbei, und aus einem verlorenen Punkt werden drei.\n\nGewöhne dir deshalb einen festen Ablauf an. Sobald die Moderation eine neue Frage stellt, ist die alte Aufgabe für dich beendet. Hast du die Antwort gehört, kreuzt du an. Hast du sie nicht gehört, streichst du, was sicher falsch ist, kreuzt eine der übrigen Antworten an und setzt ein kleines Fragezeichen daneben. Dann hörst du weiter.\n\nRaten ist dabei keine Schande, sondern Teil der Technik. Und du rätst nicht blind: Antworten mit „alle“, „nie“, „ausschließlich“ sind selten richtig. Eine Antwort, die nur die Meinung aus der Frage der Moderation wiederholt, ist selten richtig. Eine vorsichtig formulierte Antwort mit „eher“, „zum Teil“, „häufig“ ist öfter richtig als eine scharfe.",
+     "rules": [
+      {
+       "rule": "Neue Frage der Moderation = nächste Aufgabe, ohne Ausnahme.",
+       "example": "Du überlegst noch bei Aufgabe 4, da fragt der Moderator: „Welche Rolle spielt dabei das Geld?“ → Ankreuzen, weiter zu Aufgabe 5."
+      },
+      {
+       "rule": "Erst streichen, dann raten.",
+       "example": "a) enthält „grundsätzlich“, b) wiederholt die Moderation wörtlich → Du nimmst c)."
+      },
+      {
+       "rule": "Wenn du nicht mehr weißt, wo du bist: Suche das nächste Schlüsselwort.",
+       "example": "Du hörst „Pflichtjahr“. In Aufgabe 7 steht „verpflichtendes soziales Jahr“. Dort steigst du wieder ein."
+      },
+      {
+       "rule": "Am Ende keine Aufgabe ohne Kreuz.",
+       "example": "Ein geratenes Kreuz ist mit einer Wahrscheinlichkeit von einem Drittel richtig, ein leeres Feld nie."
+      }
+     ],
+     "items": [
+      {
+       "question": "Du hast bei Aufgabe 6 nichts verstanden. Zur Wahl stehen: a) „Die Maßnahme hat in allen Fächern versagt.“ – b) „Die Maßnahme wirkt in einigen Fächern besser als in anderen.“ – c) „Die Maßnahme wurde nie überprüft.“ Welche Antwort ist die beste Wahl beim Raten?",
+       "options": [
+        "a)",
+        "b)",
+        "c)"
+       ],
+       "answer": 1,
+       "explanation": "a) und c) sind absolut formuliert („in allen“, „nie“). Fachleute differenzieren meist, deshalb ist die vorsichtige Antwort b) die wahrscheinlichste. Sicher ist das nicht, aber besser als blind zu raten."
+      },
+      {
+       "question": "Du merkst mitten im Interview, dass du nicht mehr weißt, bei welcher Aufgabe du bist. Was tust du?",
+       "options": [
+        "Ich lese die letzten drei Aufgaben noch einmal genau durch.",
+        "Ich höre auf das nächste Thema, das genannt wird, und suche sein Schlüsselwort in den Fragen.",
+        "Ich warte auf das Ende und kreuze dann überall b) an."
+       ],
+       "answer": 1,
+       "explanation": "Lesen kostet Zeit, in der das Interview weiterläuft. Die Fragen der Moderation nennen das Thema fast immer ausdrücklich. Mit dem Schlüsselwort findest du die passende Aufgabe wieder."
+      },
+      {
+       "question": "Richtig oder falsch? Es lohnt sich, während des Interviews noch einmal über eine frühere Aufgabe nachzudenken, wenn man dort unsicher war.",
+       "options": [
+        "Richtig",
+        "Falsch"
+       ],
+       "answer": 1,
+       "explanation": "Während du zurückdenkst, verpasst du die aktuelle Antwort. Setze ein Fragezeichen und entscheide nach dem Hören. Neue Informationen zu einer alten Aufgabe kommen nicht mehr."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "st4",
+   "title": "Fast allein",
+   "goal": "Ich kann ein längeres Interview mit sieben Aufgaben ohne Hinweise lösen und meine Fehler einer Fehlerart zuordnen.",
+   "help": "wenig",
+   "steps": [
+    {
+     "id": "h2-14",
+     "type": "teil",
+     "kind": "hv2",
+     "title": "Längeres Interview: Engagement auf Zeit",
+     "minutes": 15,
+     "intro": "Ein Interview von gut 600 Wörtern mit sieben Aufgaben. Nimm dir zwei Minuten Lesezeit, dann höre das Interview einmal und ohne Pause.",
+     "tip": "Erst die sieben Fragen, dann die Unterschiede in den Antworten. Mit jeder neuen Frage der Moderatorin gehst du zur nächsten Aufgabe.",
+     "seconds": 540,
+     "data": {
+      "title": "Engagement auf Zeit",
+      "intro": "Du hörst ein Radiointerview. Die Moderatorin Sabine Rohde spricht mit dem Soziologen Tobias Enke über das freiwillige Engagement junger Menschen.",
+      "speakers": {
+       "A": {
+        "name": "Sabine Rohde",
+        "voice": "f"
+       },
+       "B": {
+        "name": "Tobias Enke",
+        "voice": "m"
+       }
+      },
+      "transcript": [
+       {
+        "speaker": "A",
+        "text": "Herr Doktor Enke, man hört oft, junge Leute engagierten sich nicht mehr. Die Vereine klagen über Nachwuchsmangel. Stimmt dieses Bild?"
+       },
+       {
+        "speaker": "B",
+        "text": "Es stimmt und es stimmt nicht. Richtig ist, dass klassische Vereine, also der Sportverein, die Freiwillige Feuerwehr oder der Chor, Mitglieder verlieren. Falsch wäre es aber, daraus zu schließen, die Bereitschaft zum Engagement sei gesunken. In unserer Befragung von rund 3000 Personen zwischen 18 und 29 Jahren gaben 42 Prozent an, sich im letzten Jahr freiwillig engagiert zu haben. Das ist etwas mehr als vor zehn Jahren, damals waren es 38 Prozent. Verändert hat sich nicht das Ob, sondern das Wie."
+       },
+       {
+        "speaker": "A",
+        "text": "Was heißt das konkret?"
+       },
+       {
+        "speaker": "B",
+        "text": "Junge Menschen binden sich seltener auf Dauer. Früher trat man mit sechzehn in einen Verein ein und blieb dort im Idealfall dreißig Jahre. Heute engagiert man sich eher für ein Projekt: drei Monate Nachhilfe für geflüchtete Kinder, ein Wochenende Müllsammeln am Fluss, die Organisation eines Stadtteilfestes. Danach ist Schluss, bis etwas Neues kommt. Wir sprechen von Engagement auf Zeit."
+       },
+       {
+        "speaker": "A",
+        "text": "Woran liegt das? An mangelnder Verbindlichkeit?"
+       },
+       {
+        "speaker": "B",
+        "text": "Das ist die gängige Erklärung, und ich habe sie anfangs selbst vertreten. Unsere Daten legen aber etwas anderes nahe. Wer studiert oder eine Ausbildung macht, weiß häufig nicht, in welcher Stadt er in zwei Jahren leben wird. Ein Amt als Kassenwart für vier Jahre zu übernehmen, wäre unter diesen Umständen geradezu unverantwortlich. Die jungen Leute sind also nicht unzuverlässiger, ihre Lebensumstände sind unsicherer geworden. Hinzu kommt der Zeitdruck im Studium, wobei der eine geringere Rolle spielt, als man denkt: Studierende mit vollem Stundenplan engagieren sich kaum seltener als andere."
+       },
+       {
+        "speaker": "A",
+        "text": "Was bedeutet das für die Vereine? Müssen die sich einfach damit abfinden?"
+       },
+       {
+        "speaker": "B",
+        "text": "Abfinden nicht, aber umdenken. Wir haben Vereine begleitet, die ihre Aufgaben in kleinere Pakete zerlegt haben. Statt eines Vorstandspostens, an dem alles hängt, gibt es dort überschaubare Aufgaben mit klarem Anfang und klarem Ende. Diese Vereine haben innerhalb von drei Jahren deutlich mehr junge Aktive gewonnen als vergleichbare Vereine, die alles beim Alten ließen. Interessant ist übrigens, dass ein Teil derer, die nur für ein Projekt kamen, am Ende doch geblieben ist. Etwa jeder Vierte."
+       },
+       {
+        "speaker": "A",
+        "text": "Welche Rolle spielen soziale Medien? Ersetzt der Klick auf eine Petition das Engagement vor Ort?"
+       },
+       {
+        "speaker": "B",
+        "text": "Diese Befürchtung wird oft geäußert, aber wir können sie nicht bestätigen. Wer online Petitionen unterschreibt oder Aufrufe teilt, ist im Gegenteil überdurchschnittlich häufig auch vor Ort aktiv. Das Netz ersetzt das Engagement nicht, es dient als Einstieg. Viele erfahren dort überhaupt erst, dass es in ihrer Nachbarschaft eine Initiative gibt. Problematisch finde ich etwas anderes, nämlich die Kurzlebigkeit der Aufmerksamkeit. Ein Thema, das heute alle bewegt, ist in drei Wochen vergessen, und die Helfer sind dann auch wieder weg."
+       },
+       {
+        "speaker": "A",
+        "text": "Engagieren sich eigentlich alle jungen Menschen gleichermaßen?"
+       },
+       {
+        "speaker": "B",
+        "text": "Nein, und das ist der Befund, der mir am meisten Sorgen macht. Engagement hängt stark vom Bildungsweg ab. Von den Studierenden in unserer Stichprobe war gut die Hälfte aktiv, von den Gleichaltrigen ohne Abitur nicht einmal ein Drittel. Das liegt nicht an fehlendem Interesse. Wer im Schichtdienst arbeitet, kann nicht jeden Dienstag um 18 Uhr zur Sitzung kommen. Und wer nie gefragt wird, kommt selten von selbst. Die meisten sind nämlich nicht durch eine Anzeige zum Ehrenamt gekommen, sondern weil jemand sie persönlich angesprochen hat."
+       },
+       {
+        "speaker": "A",
+        "text": "Manche fordern ein verpflichtendes soziales Jahr für alle. Wäre das eine Lösung?"
+       },
+       {
+        "speaker": "B",
+        "text": "Ich verstehe den Gedanken, alle einmal zu erreichen, gerade die, die sonst nie gefragt werden. Dennoch bin ich skeptisch. Pflicht und Freiwilligkeit vertragen sich schlecht, und Einrichtungen, die jedes Jahr Unmotivierte anleiten müssen, hätten mehr Arbeit als Hilfe. Sinnvoller fände ich es, Engagement stärker anzuerkennen, etwa durch Wartesemester oder Leistungspunkte im Studium. Das wäre ein Anreiz, kein Zwang."
+       }
+      ],
+      "items": [
+       {
+        "question": "Wie hat sich das Engagement junger Menschen laut Herrn Enke entwickelt?",
+        "options": [
+         "Der Anteil der Engagierten ist leicht gestiegen.",
+         "Der Anteil der Engagierten ist von 42 auf 38 Prozent gesunken.",
+         "Die Bereitschaft zum Engagement ist mit den Mitgliederzahlen der Vereine gesunken."
+        ],
+        "answer": 0,
+        "explanation": "42 Prozent heute, „etwas mehr als vor zehn Jahren, damals waren es 38 Prozent“. b) vertauscht die beiden Zahlen. c) ist der Schluss, den er ausdrücklich „falsch“ nennt."
+       },
+       {
+        "question": "Was versteht er unter „Engagement auf Zeit“?",
+        "options": [
+         "Eine Mitgliedschaft, die schon in der Jugend beginnt.",
+         "Die Mitarbeit an einem befristeten Vorhaben ohne dauerhafte Bindung.",
+         "Ein Engagement, das auf wenige Stunden pro Woche begrenzt ist."
+        ],
+        "answer": 1,
+        "explanation": "„Heute engagiert man sich eher für ein Projekt … Danach ist Schluss, bis etwas Neues kommt.“ a) beschreibt das frühere Modell („mit sechzehn in einen Verein“). Von Wochenstunden (c) ist keine Rede: Begrenzt ist die Dauer, nicht der Umfang pro Woche."
+       },
+       {
+        "question": "Worin sieht er den wichtigsten Grund für diese Veränderung?",
+        "options": [
+         "In der geringeren Verlässlichkeit der jungen Generation.",
+         "Im Zeitdruck des Studiums.",
+         "In der Ungewissheit, wo man in einigen Jahren leben wird."
+        ],
+        "answer": 2,
+        "explanation": "Wer studiert, „weiß häufig nicht, in welcher Stadt er in zwei Jahren leben wird“; die „Lebensumstände sind unsicherer geworden“. a) ist die „gängige Erklärung“, die er nicht mehr vertritt. Der Zeitdruck (b) spielt „eine geringere Rolle …, als man denkt“."
+       },
+       {
+        "question": "Was hat die Begleitung der Vereine mit kleineren Aufgabenpaketen ergeben?",
+        "options": [
+         "Sie konnten jeden vierten Vorstandsposten mit jungen Leuten besetzen.",
+         "Sie haben die Helfer nach dem Ende der Projekte wieder verloren.",
+         "Sie haben mehr junge Aktive gewonnen als Vereine, die nichts verändert haben."
+        ],
+        "answer": 2,
+        "explanation": "„Deutlich mehr junge Aktive … als vergleichbare Vereine, die alles beim Alten ließen.“ „Jeder Vierte“ bezieht sich auf die Projekthelfer, die geblieben sind, nicht auf Vorstandsposten (a, Wortecho). b) ist zu absolut: Ein Teil ist „am Ende doch geblieben“."
+       },
+       {
+        "question": "Was sagt er über soziale Medien und Engagement?",
+        "options": [
+         "Wer sich online beteiligt, ist häufiger auch vor Ort aktiv.",
+         "Die Beteiligung im Netz tritt an die Stelle des Engagements vor Ort.",
+         "Soziale Medien halten die Aufmerksamkeit für ein Thema lange wach."
+        ],
+        "answer": 0,
+        "explanation": "Wer online unterschreibt, ist „überdurchschnittlich häufig auch vor Ort aktiv“. b) ist die Befürchtung aus der Frage, die er „nicht bestätigen“ kann. c) kehrt seine Kritik um: Er beklagt gerade die „Kurzlebigkeit der Aufmerksamkeit“."
+       },
+       {
+        "question": "Warum engagieren sich junge Menschen ohne Abitur seltener?",
+        "options": [
+         "Weil sie sich für ehrenamtliche Arbeit weniger interessieren.",
+         "Weil ihre Arbeitszeiten es erschweren und sie seltener angesprochen werden.",
+         "Weil sie auf Anzeigen von Vereinen nicht reagieren."
+        ],
+        "answer": 1,
+        "explanation": "„Wer im Schichtdienst arbeitet, kann nicht jeden Dienstag … kommen. Und wer nie gefragt wird, kommt selten von selbst.“ a) verneint er: „Das liegt nicht an fehlendem Interesse.“ Die Anzeige (c) wird nur erwähnt, um zu zeigen, dass die persönliche Ansprache für alle der übliche Weg ist."
+       },
+       {
+        "question": "Wie steht er zu einem verpflichtenden sozialen Jahr?",
+        "options": [
+         "Er befürwortet es, weil man damit alle erreichen würde.",
+         "Er setzt lieber auf Anreize als auf Zwang.",
+         "Er lehnt es ab, Engagement im Studium mit Leistungspunkten zu belohnen."
+        ],
+        "answer": 1,
+        "explanation": "„Dennoch bin ich skeptisch … Das wäre ein Anreiz, kein Zwang.“ Das Argument in a) „versteht“ er nur (Zugeständnis vor „dennoch“). c) kehrt seinen Vorschlag um: Leistungspunkte fände er gerade „sinnvoller“."
+       }
+      ]
+     }
+    },
+    {
+     "id": "h2-15",
+     "type": "aufgaben",
+     "title": "Fehler bestimmen: Warum war die Antwort falsch?",
+     "minutes": 7,
+     "intro": "Wer weiß, auf welche Art falscher Antworten er hereinfällt, fällt seltener herein. Hier geht es noch einmal um das Interview mit Herrn Enke.",
+     "lead": "Zu welcher Fehlerart gehört die falsche Antwort?",
+     "items": [
+      {
+       "question": "Falsche Antwort: „Der Anteil der Engagierten ist von 42 auf 38 Prozent gesunken.“ Gesagt wurde: heute 42 Prozent, vor zehn Jahren 38.",
+       "options": [
+        "Wortecho",
+        "zu absolut",
+        "umgekehrtes Verhältnis"
+       ],
+       "answer": 2,
+       "explanation": "Beide Zahlen stimmen, aber früher und heute sind vertauscht. Bei zwei Zahlen notierst du dir am besten sofort einen Pfeil: 38 → 42."
+      },
+      {
+       "question": "Falsche Antwort: „Sie haben die Helfer nach dem Ende der Projekte wieder verloren.“ Gesagt wurde: Etwa jeder Vierte ist geblieben.",
+       "options": [
+        "Wortecho",
+        "zu absolut",
+        "umgekehrtes Verhältnis"
+       ],
+       "answer": 1,
+       "explanation": "Drei von vier gehen tatsächlich wieder, aber eben nicht alle. Die Antwort unterschlägt die Einschränkung und macht aus „die meisten“ ein „die Helfer“ insgesamt."
+      },
+      {
+       "question": "Falsche Antwort: „Sie konnten jeden vierten Vorstandsposten mit jungen Leuten besetzen.“ Gesagt wurde: „Statt eines Vorstandspostens … überschaubare Aufgaben“ und später „Etwa jeder Vierte“ der Projekthelfer blieb.",
+       "options": [
+        "Wortecho",
+        "zu absolut",
+        "umgekehrtes Verhältnis"
+       ],
+       "answer": 0,
+       "explanation": "„Vorstandsposten“ und „jeder Vierte“ kommen beide vor, aber in verschiedenen Sätzen und mit anderem Bezug. Die Antwort klebt zwei gehörte Wörter zu einer neuen Behauptung zusammen."
+      },
+      {
+       "question": "Falsche Antwort: „Soziale Medien halten die Aufmerksamkeit für ein Thema lange wach.“ Gesagt wurde: „Problematisch finde ich … die Kurzlebigkeit der Aufmerksamkeit.“",
+       "options": [
+        "Wortecho",
+        "zu absolut",
+        "umgekehrtes Verhältnis"
+       ],
+       "answer": 2,
+       "explanation": "Kurzlebig wird zu „lange wach“: Die Aussage ist ins Gegenteil gedreht. Das Wort „Aufmerksamkeit“ dient dabei als Köder."
+      },
+      {
+       "question": "Falsche Antwort: „Er befürwortet es, weil man damit alle erreichen würde.“ Gesagt wurde: „Ich verstehe den Gedanken, alle einmal zu erreichen … Dennoch bin ich skeptisch.“ Was wurde hier überhört?",
+       "options": [
+        "Eine Zahl.",
+        "Die Wende nach dem Zugeständnis.",
+        "Die Frage der Moderatorin."
+       ],
+       "answer": 1,
+       "explanation": "„Ich verstehe den Gedanken“ ist nur das Zugeständnis. Die eigene Meinung kommt nach „dennoch“. Wer nach dem ersten Halbsatz ankreuzt, liegt falsch."
+      }
+     ]
+    },
+    {
+     "id": "h2-16",
+     "type": "info",
+     "title": "Dein Fehlerprotokoll",
+     "minutes": 4,
+     "text": "Bevor du in die letzte Stufe gehst, sieh dir dein Ergebnis aus dem Interview über das Engagement an. Fünf oder mehr richtige Antworten von sieben entsprechen etwa dem, was du in der Prüfung brauchst. Wichtiger als die Zahl ist aber die Art deiner Fehler.\n\nLies zu jeder falsch gelösten Aufgabe noch einmal die Stelle im Transkript und beantworte dir zwei Fragen: Habe ich die Stelle nicht verstanden, oder habe ich sie verstanden und trotzdem falsch angekreuzt? Im ersten Fall fehlt dir Übung im Hören bei normalem Sprechtempo. Höre dann die Interviews dieser Strecke noch einmal und lies dabei das Transkript mit. Im zweiten Fall bist du auf eine falsche Antwort hereingefallen. Dann hilft dir die Liste unten.",
+     "rules": [
+      {
+       "rule": "Fehler durch Wortecho: Du kreuzt an, was vertraut klingt.",
+       "example": "Gegenmittel: Bei jedem bekannten Wort fragen: Wer sagt das? Wird es bejaht oder verneint?"
+      },
+      {
+       "rule": "Fehler durch überhörte Wende: Du entscheidest dich nach dem ersten Halbsatz.",
+       "example": "Gegenmittel: Nach „zwar“, „es stimmt“, „ich verstehe“ immer auf „aber“, „dennoch“, „trotzdem“ warten."
+      },
+      {
+       "rule": "Fehler bei Zahlen und Vergleichen: Du verwechselst früher und heute, mehr und weniger.",
+       "example": "Gegenmittel: Zahlen sofort mit Pfeil notieren: 38 → 42."
+      },
+      {
+       "rule": "Fehler durch Tempo: Du hängst noch an der letzten Aufgabe.",
+       "example": "Gegenmittel: Neue Frage der Moderation = ankreuzen und weiter."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "st5",
+   "title": "Wie in der Prüfung",
+   "goal": "Ich kann ein vollständiges Interview mit zehn Aufgaben unter Prüfungsbedingungen lösen.",
+   "help": "keine",
+   "steps": [
+    {
+     "id": "h2-17",
+     "type": "info",
+     "title": "Die Bedingungen",
+     "minutes": 3,
+     "text": "Jetzt arbeitest du wie in der Prüfung: ein Interview in voller Länge, zehn Aufgaben, keine Hinweise, kein zweites Hören.\n\nSorge dafür, dass du etwa fünfzehn Minuten ungestört bist. Lege Stift und Papier bereit, falls du dir Zahlen notieren möchtest. Lies die Aufgaben genau drei Minuten lang, starte dann die Aufnahme und halte sie nicht an. Kreuze bei jeder Aufgabe etwas an, auch wenn du raten musst. Das Transkript und die Erklärungen siehst du dir erst an, wenn du fertig bist.",
+     "rules": [
+      {
+       "rule": "Drei Minuten lesen: erst alle zehn Fragen, dann die Unterschiede in den Antworten.",
+       "example": "Stelle dir einen Wecker, damit du ein Gefühl für die drei Minuten bekommst."
+      },
+      {
+       "rule": "Einmal hören, ohne Pause.",
+       "example": "Wenn du anhältst oder zurückspulst, sagt dein Ergebnis nichts über die Prüfung aus."
+      }
+     ]
+    },
+    {
+     "id": "h2-18",
+     "type": "teil",
+     "kind": "hv2",
+     "title": "Prüfungsaufgabe: Wenn Laien forschen",
+     "minutes": 14,
+     "seconds": 840,
+     "data": {
+      "title": "Wenn Laien forschen",
+      "intro": "Du hörst ein Radiointerview aus der Sendung „Campus im Gespräch“. Der Moderator Henrik Vossen spricht mit der Wissenschaftsforscherin Marlene Aydin über Bürgerwissenschaft. Lies zuerst die Aufgaben 1 bis 10. Dafür hast du drei Minuten Zeit. Du hörst das Interview einmal.",
+      "speakers": {
+       "A": {
+        "name": "Henrik Vossen",
+        "voice": "m"
+       },
+       "B": {
+        "name": "Marlene Aydin",
+        "voice": "f"
+       }
+      },
+      "transcript": [
+       {
+        "speaker": "A",
+        "text": "Liebe Hörerinnen und Hörer, willkommen bei „Campus im Gespräch“. Vögel zählen, Sterne klassifizieren, alte Handschriften abschreiben: Immer mehr Menschen ohne wissenschaftliche Ausbildung beteiligen sich an Forschungsprojekten. Bürgerwissenschaft nennt man das. Bei mir im Studio ist Professorin Marlene Aydin, die am Institut für Wissenschaftskommunikation in Greifenberg seit Jahren untersucht, was solche Projekte leisten. Frau Aydin, ist das eigentlich eine neue Erscheinung?"
+       },
+       {
+        "speaker": "B",
+        "text": "Neu ist vor allem der Name. Die Sache selbst ist alt. Im neunzehnten Jahrhundert haben Pfarrer, Lehrer und Apotheker Wetterdaten aufgezeichnet oder Pflanzen gesammelt, und die Naturkunde verdankt diesen Liebhabern einen großen Teil ihrer Sammlungen. Erst mit der Professionalisierung der Forschung im zwanzigsten Jahrhundert sind die Laien an den Rand gedrängt worden. Was wir heute erleben, ist also eher eine Rückkehr als eine Erfindung. Wirklich neu ist allerdings die Größenordnung: Mit dem Smartphone können sich Zehntausende gleichzeitig beteiligen, und das war früher schlicht undenkbar."
+       },
+       {
+        "speaker": "A",
+        "text": "Welche Aufgaben übernehmen die Freiwilligen denn typischerweise?"
+       },
+       {
+        "speaker": "B",
+        "text": "Die allermeisten Projekte beschränken sich darauf, dass Freiwillige Daten sammeln oder sortieren: Sie melden Beobachtungen, fotografieren Insekten oder ordnen Aufnahmen ein, die für Computer noch schwer zu deuten sind. Die Fragestellung kommt von den Forschenden, die wissenschaftliche Auswertung ebenfalls. Projekte, in denen Bürgerinnen und Bürger schon die Forschungsfrage mitbestimmen, gibt es, aber sie sind die Ausnahme. In unserer Übersicht über 240 Projekte im deutschsprachigen Raum traf das auf nicht einmal jedes zehnte zu. Ich sage das ohne Vorwurf, denn Mitbestimmung kostet Zeit, und die fehlt in befristeten Projekten fast immer."
+       },
+       {
+        "speaker": "A",
+        "text": "Kann man solchen Daten überhaupt trauen? Laien machen doch Fehler."
+       },
+       {
+        "speaker": "B",
+        "text": "Das ist der häufigste Einwand, und er ist nicht aus der Luft gegriffen. Einzelne Meldungen sind tatsächlich oft fehlerhaft, gerade bei Arten, die sich ähneln. Nur: Entscheidend ist nicht die einzelne Meldung, sondern die Menge. Wenn dieselbe Aufnahme von zwanzig Personen unabhängig voneinander eingeordnet wird, ist das gemeinsame Urteil erstaunlich zuverlässig. In einer Vergleichsstudie unseres Instituts stimmte es in 94 Prozent der Fälle mit dem Urteil von Fachleuten überein. Fachleute untereinander waren sich übrigens auch nicht häufiger einig. Problematischer als die Fehler ist etwas anderes: Gemeldet wird, wo Menschen wohnen und was ihnen gefällt. Über Schmetterlinge im Stadtpark wissen wir deshalb viel, über Käfer im abgelegenen Moor fast nichts."
+       },
+       {
+        "speaker": "A",
+        "text": "Was bewegt Menschen dazu, ihre Freizeit dafür herzugeben?"
+       },
+       {
+        "speaker": "B",
+        "text": "Wir haben lange angenommen, es gehe den meisten darum, etwas zu lernen. Das stand jedenfalls in allen Projektanträgen. Als wir dann rund 1800 Teilnehmende befragt haben, ergab sich ein anderes Bild. An erster Stelle stand der Wunsch, zu etwas Sinnvollem beizutragen, also einen Nutzen für Natur oder Gesellschaft zu stiften. Das Lernen folgte erst an dritter Stelle, noch hinter der Freude, draußen zu sein. Für die Projekte ist das eine wichtige Einsicht. Wer bleiben soll, muss erfahren, was aus seinen Daten geworden ist. Wo diese Rückmeldung ausbleibt, springt die Hälfte der Freiwilligen innerhalb weniger Wochen ab."
+       },
+       {
+        "speaker": "A",
+        "text": "Und wer macht mit? Erreicht man wirklich die breite Bevölkerung?"
+       },
+       {
+        "speaker": "B",
+        "text": "Hier muss ich die Erwartungen dämpfen. Das Versprechen lautet ja, Wissenschaft für alle zu öffnen. Tatsächlich haben in unserer Befragung fast zwei Drittel der Teilnehmenden selbst studiert, und viele sind bereits im Ruhestand. Man erreicht also vor allem diejenigen, die der Wissenschaft ohnehin nahestehen. Ausnahmen gibt es dort, wo Projekte nicht darauf warten, dass die Leute zu ihnen kommen, sondern über Schulen, Sportvereine oder Stadtteilzentren gehen. Ein Projekt zur Luftqualität, das seine Messgeräte über einen Mieterverein verteilt hat, hatte eine völlig andere Zusammensetzung als üblich."
+       },
+       {
+        "speaker": "A",
+        "text": "Hat die Bürgerwissenschaft denn auch echte wissenschaftliche Erfolge vorzuweisen?"
+       },
+       {
+        "speaker": "B",
+        "text": "Durchaus. Der Rückgang der Fluginsekten, über den seit einigen Jahren so viel gesprochen wird, wäre ohne ehrenamtliche Insektenkundler nicht belegt worden, denn nur sie hatten über Jahrzehnte nach derselben Methode gesammelt. Keine Universität hätte eine so lange Messreihe finanziert bekommen. Ähnliches gilt für die Vogelkunde. Ich würde aber davor warnen, den Wert nur an Veröffentlichungen zu messen. Manche Projekte bringen wissenschaftlich wenig Neues, verändern aber vor Ort etwas, etwa wenn eine Gemeinde nach einer Messaktion den Verkehr in einer Straße beruhigt."
+       },
+       {
+        "speaker": "A",
+        "text": "Sie haben vorhin die Projektanträge erwähnt. Gibt es auch Fälle, in denen Bürgerwissenschaft nur ein Etikett ist?"
+       },
+       {
+        "speaker": "B",
+        "text": "Die gibt es, leider. Seit Förderprogramme Beteiligung ausdrücklich verlangen, wird der Begriff recht großzügig verwendet. Da wird eine Umfrage, bei der Menschen lediglich einen Fragebogen ausfüllen, kurzerhand zur Bürgerforschung erklärt. Und es gibt Projekte, die Freiwillige im Grunde als kostenlose Arbeitskräfte behandeln: Tausende sortieren Bilder, aber niemand erklärt ihnen, wozu. Das halte ich für unredlich. Ein brauchbares Kriterium ist für mich, ob die Beteiligten im Ergebnis genannt werden und ob sie die Daten, die sie selbst erhoben haben, einsehen können."
+       },
+       {
+        "speaker": "A",
+        "text": "Wie verändert das die Arbeit der Forschenden selbst?"
+       },
+       {
+        "speaker": "B",
+        "text": "Stärker, als viele vorher glauben. Wer mit Freiwilligen arbeitet, verbringt einen großen Teil seiner Zeit nicht mit Forschung, sondern mit Kommunikation: Anleitungen schreiben, Fragen beantworten, Treffen organisieren. In den Projekten, die wir begleitet haben, war das im Schnitt ein Drittel der Arbeitszeit. Das Problem ist, dass diese Arbeit für eine wissenschaftliche Laufbahn kaum zählt. Berufen wird, wer viel veröffentlicht, nicht, wer gut erklärt. Gerade für junge Forschende kann ein solches Projekt deshalb ein Risiko sein, so bereichernd sie es persönlich oft finden."
+       },
+       {
+        "speaker": "A",
+        "text": "Und was bringt es den Freiwilligen? Verstehen sie hinterher mehr von Wissenschaft?"
+       },
+       {
+        "speaker": "B",
+        "text": "Das hängt davon ab, was man unter Verstehen versteht. Das Fachwissen wächst messbar: Wer ein Jahr lang Wildbienen bestimmt, kennt danach Wildbienen. Erhofft hatte man sich aber mehr, nämlich ein besseres Verständnis dafür, wie Forschung arbeitet, also warum man Kontrollgruppen braucht oder warum ein einzelnes Ergebnis wenig beweist. Dafür finden wir kaum Belege, jedenfalls nicht bei Projekten, in denen nur gesammelt wird. Anders sieht es aus, wenn die Freiwilligen an der Auswertung beteiligt sind und miterleben, wie unsicher Daten sein können. Was sich dagegen fast immer verändert, ist das Vertrauen: Wer Forschende persönlich kennengelernt hat, hält Wissenschaft anschließend für glaubwürdiger."
+       },
+       {
+        "speaker": "A",
+        "text": "Zum Abschluss: Was müsste geschehen, damit die Bürgerwissenschaft ihr Potenzial ausschöpft?"
+       },
+       {
+        "speaker": "B",
+        "text": "Mehr Geld wäre die naheliegende Antwort, aber nicht meine erste. Wichtiger wäre mir Dauer. Die übliche Förderung läuft nach drei Jahren aus, und dann verschwinden die Plattform, die Ansprechperson und nicht selten auch die Daten. Die Freiwilligen, die man mühsam gewonnen hat, stehen vor verschlossener Tür. Ich wünsche mir deshalb feste Stellen an Museen und Bibliotheken, die solche Projekte über Jahre betreuen, auch wenn einzelne Forschungsvorhaben kommen und gehen. Und ich wünsche mir, dass Hochschulen diese Arbeit bei Berufungen berücksichtigen. Solange das nicht geschieht, bleibt Bürgerwissenschaft das Hobby einiger Idealisten."
+       },
+       {
+        "speaker": "A",
+        "text": "Frau Professorin Aydin, herzlichen Dank für das Gespräch."
+       }
+      ],
+      "items": [
+       {
+        "question": "Was sagt Frau Aydin über die Geschichte der Bürgerwissenschaft?",
+        "options": [
+         "Die Beteiligung von Laien ist erst durch das Smartphone entstanden.",
+         "Laien haben schon früher geforscht, neu ist der Umfang der Beteiligung.",
+         "Im neunzehnten Jahrhundert wurden die Laien von Berufsforschern verdrängt."
+        ],
+        "answer": 1,
+        "explanation": "„Die Sache selbst ist alt … Wirklich neu ist allerdings die Größenordnung.“ a) widerspricht „eher eine Rückkehr als eine Erfindung“. c) verlegt die Verdrängung ins falsche Jahrhundert: Sie geschah „im zwanzigsten Jahrhundert“."
+       },
+       {
+        "question": "Wie sind Freiwillige an den meisten Projekten beteiligt?",
+        "options": [
+         "Sie liefern oder ordnen Daten zu Fragen, die die Forschenden stellen.",
+         "Sie legen gemeinsam mit den Forschenden die Forschungsfrage fest.",
+         "Sie übernehmen in der Regel auch die wissenschaftliche Auswertung."
+        ],
+        "answer": 0,
+        "explanation": "Freiwillige „sammeln oder sortieren“ Daten; „die Fragestellung kommt von den Forschenden, die wissenschaftliche Auswertung ebenfalls“ (gegen c). Mitbestimmung bei der Forschungsfrage (b) ist „die Ausnahme“, „nicht einmal jedes zehnte“ Projekt."
+       },
+       {
+        "question": "Worin sieht sie die größte Schwäche der Daten?",
+        "options": [
+         "Die Meldungen sind so fehlerhaft, dass sie sich kaum verwenden lassen.",
+         "Laiengruppen stimmen seltener überein als Fachleute untereinander.",
+         "Manche Orte und Arten werden kaum erfasst."
+        ],
+        "answer": 2,
+        "explanation": "„Problematischer als die Fehler ist etwas anderes: Gemeldet wird, wo Menschen wohnen und was ihnen gefällt.“ a) ist zu absolut: Das gemeinsame Urteil ist „erstaunlich zuverlässig“. b) widerspricht dem Satz, Fachleute seien sich „auch nicht häufiger einig“."
+       },
+       {
+        "question": "Was ist nach der Befragung das wichtigste Motiv der Teilnehmenden?",
+        "options": [
+         "Sie möchten etwas Neues lernen.",
+         "Sie möchten etwas Nützliches bewirken.",
+         "Sie möchten Zeit in der Natur verbringen."
+        ],
+        "answer": 1,
+        "explanation": "„An erster Stelle stand der Wunsch, zu etwas Sinnvollem beizutragen.“ Das Lernen (a) war nur die frühere Annahme („Wir haben lange angenommen“) und kam „erst an dritter Stelle“, hinter der Freude, draußen zu sein (c)."
+       },
+       {
+        "question": "Was stellt sie über die Zusammensetzung der Teilnehmenden fest?",
+        "options": [
+         "Die meisten haben eine Hochschule besucht.",
+         "Inzwischen wird ein Querschnitt der Bevölkerung erreicht.",
+         "Projekte, die über Vereine gehen, erreichen dieselben Gruppen wie alle anderen."
+        ],
+        "answer": 0,
+        "explanation": "„Fast zwei Drittel der Teilnehmenden [haben] selbst studiert.“ b) ist das Versprechen, bei dem sie „die Erwartungen dämpfen“ muss. c) widerspricht dem Beispiel des Mietervereins mit einer „völlig anderen Zusammensetzung“."
+       },
+       {
+        "question": "Weshalb konnten gerade Ehrenamtliche den Rückgang der Insekten nachweisen?",
+        "options": [
+         "Weil Universitäten ihre Messreihen finanziert hatten.",
+         "Weil sie mehr veröffentlichen als Berufsforscher.",
+         "Weil sie sehr lange auf einheitliche Weise gesammelt hatten."
+        ],
+        "answer": 2,
+        "explanation": "„Nur sie hatten über Jahrzehnte nach derselben Methode gesammelt.“ a) kehrt die Aussage um: „Keine Universität hätte eine so lange Messreihe finanziert bekommen.“ Veröffentlichungen (b) nennt sie nur als Maßstab, vor dem sie warnt."
+       },
+       {
+        "question": "Woran erkennt man für Frau Aydin ein redliches Projekt?",
+        "options": [
+         "Daran, dass ein Förderprogramm es unterstützt.",
+         "Daran, dass die Freiwilligen genannt werden und ihre Daten sehen können.",
+         "Daran, dass möglichst viele Freiwillige Bilder sortieren."
+        ],
+        "answer": 1,
+        "explanation": "Ihr Kriterium: „ob die Beteiligten im Ergebnis genannt werden und ob sie die Daten … einsehen können“. Förderprogramme (a) sind für sie gerade der Grund, warum der Begriff „großzügig verwendet“ wird; das Bildersortieren ohne Erklärung (c) ist ihr Beispiel für unredliche Projekte."
+       },
+       {
+        "question": "Warum kann ein solches Projekt für junge Forschende riskant sein?",
+        "options": [
+         "Weil die Arbeit mit Freiwilligen Zeit kostet, die für die Laufbahn kaum angerechnet wird.",
+         "Weil sie die Arbeit mit Freiwilligen persönlich als wenig bereichernd erleben.",
+         "Weil sich aus solchen Projekten grundsätzlich nichts veröffentlichen lässt."
+        ],
+        "answer": 0,
+        "explanation": "Kommunikation macht „ein Drittel der Arbeitszeit“ aus, und „diese Arbeit [zählt] für eine wissenschaftliche Laufbahn kaum“. b) kehrt um, was sie sagt („so bereichernd sie es persönlich oft finden“). c) ist zu absolut und wird nirgends behauptet."
+       },
+       {
+        "question": "Was lernen Freiwillige in Projekten, in denen nur gesammelt wird?",
+        "options": [
+         "Vor allem, wie wissenschaftliche Methoden funktionieren.",
+         "Fachliches Wissen, aber kaum etwas über die Arbeitsweise der Forschung.",
+         "Weder Fachwissen noch Methoden, nur das Vertrauen wächst."
+        ],
+        "answer": 1,
+        "explanation": "„Das Fachwissen wächst messbar“, für ein besseres Verständnis, „wie Forschung arbeitet“, „finden wir kaum Belege, jedenfalls nicht bei Projekten, in denen nur gesammelt wird“. a) nennt die enttäuschte Hoffnung, c) übergeht den Zuwachs an Fachwissen."
+       },
+       {
+        "question": "Was hält sie für die wichtigste Voraussetzung, damit die Bürgerwissenschaft ihr Potenzial entfaltet?",
+        "options": [
+         "Deutlich höhere Fördersummen.",
+         "Mehr Idealisten, die sich in ihrer Freizeit engagieren.",
+         "Dauerhafte Einrichtungen, die die Projekte über Jahre betreuen."
+        ],
+        "answer": 2,
+        "explanation": "„Wichtiger wäre mir Dauer … feste Stellen an Museen und Bibliotheken, die solche Projekte über Jahre betreuen.“ Mehr Geld (a) ist „die naheliegende Antwort, aber nicht meine erste“. Das „Hobby einiger Idealisten“ (b) ist gerade der Zustand, den sie überwinden will."
+       }
+      ]
+     }
+    },
+    {
+     "id": "h2-19",
+     "type": "info",
+     "title": "Auswertung und nächste Schritte",
+     "minutes": 6,
+     "text": "Zähle deine richtigen Antworten und nimm sie mal zwei: Das sind deine Punkte von 20. Mit sechs richtigen Antworten, also 12 Punkten, hast du die 60 Prozent erreicht, die du im schriftlichen Teil der Prüfung insgesamt brauchst. Mit acht oder mehr bist du in diesem Teil sicher.\n\nSieh dir danach jede falsche Antwort einzeln an. Lies die Stelle im Transkript, lies die Erklärung und ordne den Fehler ein: nicht verstanden, Wortecho, überhörte Wende, Zahl oder Vergleich verwechselt, im Tempo zurückgeblieben. Häuft sich eine Fehlerart, weißt du, was du wiederholen solltest.\n\nWenn du mit dem Ergebnis zufrieden bist, geh zu den Modelltests auf der Seite „Prüfung“. Dort findest du zehn weitere Interviews in voller Länge, eingebettet in das ganze Hörverstehen. Übe Teil 2 dort immer im Zusammenhang, denn in der Prüfung kommst du schon mit acht Kurzbeiträgen im Ohr zum Interview, und danach folgt ohne lange Pause der Vortrag.",
+     "rules": [
+      {
+       "rule": "Weniger als 6 richtig und viele Stellen nicht verstanden:",
+       "example": "Höre die Interviews der Stufen 3 und 4 noch einmal und lies das Transkript mit. Wiederhole dann Stufe 4."
+      },
+      {
+       "rule": "Weniger als 6 richtig, obwohl du fast alles verstanden hast:",
+       "example": "Wiederhole in Stufe 2 „Drei Arten falscher Antworten“ und in Stufe 3 „Der häufigste Fehler: das Wortecho“."
+      },
+      {
+       "rule": "Fehler vor allem bei den letzten Aufgaben:",
+       "example": "Das ist eine Frage der Ausdauer und der Lesezeit. Übe mit den Modelltests das ganze Hörverstehen am Stück."
+      },
+      {
+       "rule": "8 oder mehr richtig:",
+       "example": "Weiter mit den Modelltests. Beginne mit einem Test der Stufe „Prüfung“ und steigere dich zu „schwer“ und „extrem“."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

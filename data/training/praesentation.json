@@ -1,0 +1,1041 @@
+{
+ "id": "praesentation",
+ "title": "Mündlich 1: Präsentation, Zusammenfassung, Fragen",
+ "part": "Mündlicher Ausdruck, Teil 1A und 1B",
+ "description": "Vom ersten Satz bis zum vollständigen Drei-Minuten-Vortrag: Du lernst, ein Thema zu gliedern, frei zu sprechen, den Vortrag einer anderen Person zusammenzufassen und Anschlussfragen zu stellen und zu beantworten.",
+ "color": "peach",
+ "exam": "Paarprüfung, etwa 16 Minuten, davor 20 Minuten Vorbereitung für alle Teile (Notizen erlaubt, keine Hilfsmittel). Teil 1A: Du wählst eines von zwei Themen und hältst eine Präsentation von etwa drei Minuten mit Einleitung, Hauptteil und Schluss. Teil 1B: Die andere Person fasst deine Präsentation zusammen und stellt Anschlussfragen, du antwortest (etwa zwei Minuten); dann wird getauscht. Bewertet werden Aufgabengerechtheit, Flüssigkeit, Repertoire, grammatische Richtigkeit sowie Aussprache und Intonation. Die mündliche Prüfung bringt insgesamt 48 Punkte; bestanden ist sie mit 60 Prozent.",
+ "stages": [
+  {
+   "id": "st1",
+   "title": "Die Aufgabe verstehen",
+   "goal": "Ich kann erklären, was in Teil 1A und 1B von mir verlangt wird, wie viel Zeit ich habe und wonach bewertet wird.",
+   "help": "viel",
+   "steps": [
+    {
+     "id": "p1-ablauf",
+     "type": "info",
+     "title": "Ablauf und Zeiten",
+     "minutes": 6,
+     "text": "Die mündliche Prüfung ist eine Paarprüfung: Du wirst zusammen mit einer zweiten Person geprüft, zwei Prüfende hören zu und bewerten. Das Ganze dauert etwa 16 Minuten. Davor hast du 20 Minuten Vorbereitungszeit – und zwar für alles: für deine Präsentation und für die Diskussion in Teil 2. Du darfst dir Notizen machen; Hilfsmittel wie Wörterbuch oder Handy sind nicht erlaubt.\n\nTeil 1A: Du bekommst zwei Themen und wählst eines aus. Dazu hältst du einen zusammenhängenden Vortrag von etwa drei Minuten, mit Einleitung, Hauptteil und Schluss. Niemand unterbricht dich.\n\nTeil 1B: Direkt danach fasst deine Partnerin oder dein Partner deinen Vortrag kurz zusammen und stellt dir Anschlussfragen; du antwortest. Das dauert etwa zwei Minuten. Dann wird getauscht: Die andere Person präsentiert, du hörst zu, notierst Stichworte, fasst zusammen und fragst nach.\n\nDas heißt: Zuhören ist Teil deiner Prüfung. Wer während des Vortrags der anderen Person nur an den eigenen Text denkt, verliert in Teil 1B Punkte. Für die gesamte mündliche Prüfung gibt es 48 Punkte; bestanden hast du mit mindestens 60 Prozent.",
+     "rules": [
+      {
+       "rule": "Die 20 Minuten Vorbereitung gelten für beide Teile.",
+       "example": "Faustregel: etwa 12 Minuten für die Präsentation, etwa 8 Minuten für die Diskussion in Teil 2."
+      },
+      {
+       "rule": "Drei Minuten heißt wirklich drei Minuten.",
+       "example": "Das sind ungefähr 350 bis 400 gesprochene Wörter. Wer nach 90 Sekunden fertig ist, hat die Aufgabe nicht erfüllt; wer nach vier Minuten noch redet, wird unterbrochen und kommt nicht mehr zu seinem Schluss."
+      },
+      {
+       "rule": "Frei sprechen, nicht vorlesen.",
+       "example": "Auf dem Notizzettel steht „WG → günstiger, aber Lärm“, nicht der ausformulierte Satz."
+      },
+      {
+       "rule": "Zuhören wird mitbewertet.",
+       "example": "Während die andere Person spricht, notierst du: Thema, zwei bis drei Hauptpunkte, ein Beispiel, das Fazit – und eine Stelle, zu der du nachfragen kannst."
+      }
+     ],
+     "items": [
+      {
+       "question": "Wofür gelten die 20 Minuten Vorbereitungszeit?",
+       "options": [
+        "Nur für die Präsentation.",
+        "Für die Präsentation und für die Diskussion in Teil 2.",
+        "Nur für die Diskussion; die Präsentation bereitet man zu Hause vor."
+       ],
+       "answer": 1,
+       "explanation": "Die Vorbereitungszeit gilt „für alles“. Du musst sie dir selbst einteilen, zum Beispiel 12 und 8 Minuten."
+      },
+      {
+       "question": "Was tust du, während die andere Person präsentiert?",
+       "options": [
+        "Ich wiederhole im Kopf meinen eigenen Vortrag.",
+        "Ich ruhe mich aus, denn dieser Teil wird bei mir nicht bewertet.",
+        "Ich höre zu und notiere Stichworte, weil ich danach zusammenfassen und Fragen stellen muss."
+       ],
+       "answer": 2,
+       "explanation": "In Teil 1B fasst du den Vortrag der anderen Person zusammen und stellst Anschlussfragen. Ohne Stichworte gelingt das kaum."
+      },
+      {
+       "question": "In Teil 1A darf die Partnerin oder der Partner Zwischenfragen stellen.",
+       "options": [
+        "Richtig",
+        "Falsch"
+       ],
+       "answer": 1,
+       "explanation": "Der Vortrag ist zusammenhängend, niemand unterbricht. Fragen kommen erst danach, in Teil 1B."
+      },
+      {
+       "question": "Wie lang soll dein Vortrag sein?",
+       "options": [
+        "Etwa anderthalb Minuten, damit Zeit für Fragen bleibt.",
+        "Etwa drei Minuten.",
+        "Mindestens fünf Minuten."
+       ],
+       "answer": 1,
+       "explanation": "Verlangt sind etwa drei Minuten. Viel kürzer oder viel länger bedeutet: Aufgabe nicht erfüllt."
+      }
+     ]
+    },
+    {
+     "id": "p1-kriterien",
+     "type": "info",
+     "title": "Die fünf Kriterien in einfachen Worten",
+     "minutes": 7,
+     "text": "Die Prüfenden bewerten deine Leistung nach fünf Kriterien. Sie gelten für die ganze mündliche Prüfung, also für die Präsentation, für Teil 1B und für die Diskussion. Wenn du weißt, worauf sie achten, kannst du gezielt üben – und nach jeder Aufnahme selbst prüfen, wo du stehst.\n\nWichtig: Niemand erwartet fehlerfreies Deutsch. Auf dem Niveau C1 sind einzelne Fehler erlaubt, solange man dich mühelos versteht und du dich selbst korrigieren kannst.",
+     "rules": [
+      {
+       "rule": "Aufgabengerechtheit: Du tust, was verlangt ist.",
+       "example": "Thema getroffen, Einleitung – Hauptteil – Schluss, etwa drei Minuten; in Teil 1B wirklich zusammenfassen und wirklich fragen."
+      },
+      {
+       "rule": "Flüssigkeit: Du sprichst zusammenhängend, ohne lange Suchpausen.",
+       "example": "Kurze Denkpausen sind normal. Ein „Wie soll ich das am besten ausdrücken?“ ist besser als zehn Sekunden Schweigen."
+      },
+      {
+       "rule": "Repertoire: Wortschatz und Satzbau sind vielfältig und passen zum Thema.",
+       "example": "Nicht fünfmal „Das ist gut“, sondern auch „Dafür spricht, dass …“ oder „Ein entscheidender Vorteil besteht darin, dass …“."
+      },
+      {
+       "rule": "Grammatische Richtigkeit: Deine Sätze sind überwiegend korrekt.",
+       "example": "Achte vor allem auf die Verbstellung im Nebensatz und auf Endungen: „…, weil viele Studierende nebenbei arbeiten müssen.“"
+      },
+      {
+       "rule": "Aussprache und Intonation: Man versteht dich ohne Anstrengung.",
+       "example": "Wortakzent und Satzmelodie: „Präsentati-ON“, „Uni-ver-si-TÄT“; am Ende eines Aussagesatzes geht die Stimme nach unten."
+      }
+     ],
+     "items": [
+      {
+       "question": "Ein Kandidat spricht fast fehlerfrei, ist aber nach 70 Sekunden fertig und hat keinen Schluss. Welches Kriterium leidet am meisten?",
+       "options": [
+        "Aufgabengerechtheit",
+        "Grammatische Richtigkeit",
+        "Aussprache und Intonation"
+       ],
+       "answer": 0,
+       "explanation": "Verlangt sind etwa drei Minuten mit Einleitung, Hauptteil und Schluss. Wer das nicht liefert, hat die Aufgabe nicht erfüllt, auch wenn die Sprache gut ist."
+      },
+      {
+       "question": "Eine Kandidatin bewertet alles mit denselben Wörtern: „gut“, „nicht gut“, „sehr gut“. Welches Kriterium leidet?",
+       "options": [
+        "Flüssigkeit",
+        "Repertoire",
+        "Aufgabengerechtheit"
+       ],
+       "answer": 1,
+       "explanation": "Repertoire heißt: Vielfalt in Wortschatz und Satzbau. Statt „gut“ zum Beispiel „sinnvoll“, „von Vorteil“, „eine wertvolle Ergänzung“."
+      },
+      {
+       "question": "Ein Kandidat sagt: „Ich denke, dass die Universität sollte mehr Wohnheime bauen.“ Welches Kriterium ist betroffen?",
+       "options": [
+        "Aussprache und Intonation",
+        "Repertoire",
+        "Grammatische Richtigkeit"
+       ],
+       "answer": 2,
+       "explanation": "Im dass-Satz steht das konjugierte Verb am Ende: „…, dass die Universität mehr Wohnheime bauen sollte.“"
+      },
+      {
+       "question": "Eine Kandidatin liest ihre Notizen Wort für Wort ab, stockt bei jedem Zeilenwechsel und beginnt viele Sätze zweimal. Welches Kriterium leidet am meisten?",
+       "options": [
+        "Flüssigkeit",
+        "Repertoire",
+        "Grammatische Richtigkeit"
+       ],
+       "answer": 0,
+       "explanation": "Stocken und Neuansätze betreffen die Flüssigkeit. Die Ursache sind ausformulierte Notizen – deshalb gehören nur Stichworte auf den Zettel."
+      }
+     ]
+    },
+    {
+     "id": "p1-aufbau",
+     "type": "ordnen",
+     "title": "Wie ein Drei-Minuten-Vortrag aufgebaut ist",
+     "minutes": 8,
+     "intro": "Ein guter Vortrag folgt immer demselben Muster: Thema nennen – Gliederung ankündigen – zwei bis drei Punkte mit Beispiel – Fazit – Dank. Bring zuerst die Teile eines Mustervortrags zum Thema „Lerngruppen“ in die richtige Reihenfolge, danach die Schritte von Teil 1B. Achte auf die Signalwörter am Anfang jedes Teils.",
+     "items": [
+      {
+       "parts": [
+        "Ich möchte heute über das Thema Lerngruppen sprechen, genauer gesagt über die Frage, ob man in der Gruppe besser lernt als allein. Ich habe mich für dieses Thema entschieden, weil ich im ersten Semester lange allein gelernt habe und das heute bereue.",
+        "Meine Präsentation gliedert sich in drei Teile. Zunächst möchte ich kurz erläutern, was ich unter einer Lerngruppe verstehe. Anschließend gehe ich auf die Vorteile und die Schwierigkeiten ein. Zum Schluss ziehe ich ein kurzes Fazit.",
+        "Zunächst zum Begriff: Unter einer Lerngruppe verstehe ich drei bis fünf Studierende, die sich regelmäßig treffen, um den Stoff einer Veranstaltung gemeinsam zu wiederholen.",
+        "Damit komme ich zu den Vorteilen. Ein entscheidender Vorteil besteht darin, dass man den Stoff erklären muss – und erst beim Erklären merkt man, was man selbst noch nicht verstanden hat. Aus eigener Erfahrung kann ich sagen, dass mir das vor der Statistikklausur sehr geholfen hat.",
+        "So viel zu den Vorteilen. Kommen wir nun zu den Schwierigkeiten. Wenn die Gruppe zu groß ist oder niemand vorbereitet kommt, wird aus dem Treffen schnell ein Kaffeeklatsch. Hinzu kommt, dass es schwer ist, einen Termin zu finden, der allen passt.",
+        "Damit komme ich zum Schluss. Zusammenfassend lässt sich sagen, dass eine Lerngruppe das Lernen allein nicht ersetzt, aber sehr gut ergänzt – vorausgesetzt, sie ist klein und alle kommen vorbereitet.",
+        "Vielen Dank für deine Aufmerksamkeit. Wenn du Fragen hast, beantworte ich sie gern."
+       ],
+       "explanation": "Einleitung: Thema und persönlicher Bezug („Ich möchte heute über … sprechen“), dann die Gliederung („gliedert sich in drei Teile“). Der Hauptteil folgt genau der angekündigten Reihenfolge: Begriff („Zunächst“), Vorteile („Damit komme ich zu …“), Schwierigkeiten („So viel zu …, kommen wir nun zu …“). Der Schluss beginnt mit „Damit komme ich zum Schluss“ und enthält das Fazit; der Dank steht ganz am Ende."
+      },
+      {
+       "parts": [
+        "Vielen Dank für deine Präsentation, das Thema fand ich sehr interessant.",
+        "Du hast zunächst erläutert, was du unter einer Lerngruppe verstehst, nämlich drei bis fünf Studierende, die sich regelmäßig treffen.",
+        "Anschließend bist du auf die Vorteile und die Schwierigkeiten eingegangen, zum Beispiel darauf, dass man beim Erklären die eigenen Lücken bemerkt.",
+        "Am Ende bist du zu dem Ergebnis gekommen, dass eine Lerngruppe das Lernen allein gut ergänzt, wenn sie klein ist.",
+        "Dazu hätte ich noch eine Frage: Wie habt ihr es geschafft, dass wirklich alle vorbereitet gekommen sind?"
+       ],
+       "explanation": "Teil 1B beginnt mit einem kurzen Dank, dann folgt die Zusammenfassung in der Reihenfolge des Vortrags („zunächst“ – „anschließend“ – „am Ende“). Erst danach kommt die Anschlussfrage („Dazu hätte ich noch eine Frage“)."
+      }
+     ]
+    },
+    {
+     "id": "p1-notizen",
+     "type": "aufgaben",
+     "title": "Was auf den Notizzettel gehört",
+     "minutes": 6,
+     "lead": "In der Vorbereitungszeit schreibst du keinen Text, sondern einen Plan. Entscheide bei jeder Aufgabe, was auf einen guten Notizzettel gehört. Thema des Beispiels: „Nebenjob im Studium“.",
+     "tip": "Ein guter Zettel hat vier bis fünf Zeilen: Thema und Einstieg – Punkt 1 mit Beispiel – Punkt 2 mit Beispiel – eventuell Punkt 3 – Fazit. Pfeile und Abkürzungen sparen Zeit.",
+     "items": [
+      {
+       "question": "Welche Notiz ist für den ersten Hauptpunkt am besten?",
+       "options": [
+        "„Als ersten Punkt möchte ich erwähnen, dass viele Studierende aufgrund der hohen Mieten darauf angewiesen sind, neben dem Studium zu arbeiten.“",
+        "„1. Geld: Miete hoch → viele jobben (Bsp.: ich, Café, 10 Std./Woche)“",
+        "„Geld“"
+       ],
+       "answer": 1,
+       "explanation": "Die zweite Notiz enthält Stichwort, Zusammenhang und Beispiel, aber keinen fertigen Satz. Der ganze Satz verführt zum Ablesen, das einzelne Wort „Geld“ hilft dir nach zwei Minuten nicht mehr weiter."
+      },
+      {
+       "question": "Die Einleitung und den letzten Satz darf man etwas genauer notieren als den Rest.",
+       "options": [
+        "Richtig",
+        "Falsch"
+       ],
+       "answer": 0,
+       "explanation": "Am Anfang ist die Nervosität am größten, und der Schluss bleibt im Gedächtnis. Ein sicherer erster und ein sicherer letzter Satz geben Halt; alles dazwischen sprichst du frei nach Stichworten."
+      },
+      {
+       "question": "Was gehört nicht auf den Notizzettel?",
+       "options": [
+        "Die Gliederung in drei bis vier Punkten.",
+        "Ein Beispiel pro Punkt, als Stichwort.",
+        "Ausformulierte Absätze zum Ablesen."
+       ],
+       "answer": 2,
+       "explanation": "Wer abliest, spricht monoton und stockt beim Zeilenwechsel. Außerdem reicht die Zeit gar nicht, um drei Minuten Text auszuschreiben."
+      },
+      {
+       "text": "Auf dem Zettel stehen {Stichworte}, keine ganzen Sätze.",
+       "choices": [
+        "Stichworte",
+        "Übersetzungen",
+        "Absätze"
+       ],
+       "explanation": "Stichworte (Schlüsselwörter) erinnern dich an den Inhalt; die Sätze bildest du beim Sprechen."
+      },
+      {
+       "question": "Du hast noch acht Minuten, und für die Präsentation fehlt dir nur noch der Schluss. Was tust du?",
+       "options": [
+        "Ich formuliere bis zum Ende der Zeit an der Präsentation weiter, damit sie perfekt wird.",
+        "Ich notiere das Fazit in Stichworten und nutze die restliche Zeit für die Aussage in Teil 2.",
+        "Ich bereite die Diskussion gar nicht vor, denn sie ist ohnehin spontan."
+       ],
+       "answer": 1,
+       "explanation": "Die 20 Minuten gelten für beide Teile. Für die Diskussion brauchst du eine Deutung der Aussage und je zwei Argumente dafür und dagegen – das lässt sich nicht nebenbei im Gespräch erfinden."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "st2",
+   "title": "Bausteine: Redemittel für Vortrag und Nachgespräch",
+   "goal": "Ich kann meinen Vortrag mit festen Wendungen eröffnen, gliedern und abschließen und im Nachgespräch zusammenfassen, fragen und antworten.",
+   "help": "viel",
+   "steps": [
+    {
+     "id": "p2-einstieg",
+     "type": "redemittel",
+     "title": "Einstieg, Thema und Gliederung",
+     "minutes": 8,
+     "intro": "Die ersten zwanzig Sekunden entscheiden über den ersten Eindruck. Lerne zwei oder drei dieser Wendungen so gut, dass du sie auch nervös sicher sagen kannst. Lies sie zuerst laut, dann löse die Aufgaben.",
+     "groups": [
+      {
+       "title": "Einstieg und Thema nennen",
+       "phrases": [
+        "Ich möchte heute über das Thema … sprechen.",
+        "In meiner Präsentation geht es um die Frage, ob …",
+        "Mein Thema lautet: …",
+        "Ich habe mich für dieses Thema entschieden, weil …",
+        "Vielleicht kennst du das aus eigener Erfahrung: …"
+       ]
+      },
+      {
+       "title": "Die Gliederung ankündigen",
+       "phrases": [
+        "Meine Präsentation gliedert sich in drei Teile.",
+        "Zunächst möchte ich kurz erläutern, was …",
+        "Anschließend gehe ich auf … ein.",
+        "Danach komme ich auf … zu sprechen.",
+        "Zum Schluss ziehe ich ein kurzes Fazit."
+       ]
+      }
+     ],
+     "items": [
+      {
+       "text": "Ich habe mich für dieses Thema {entschieden}, weil es mich als Studentin direkt betrifft.",
+       "choices": [
+        "entschieden",
+        "beschlossen",
+        "gewählt"
+       ],
+       "explanation": "Es heißt „sich für etwas entscheiden“. „Beschließen“ und „wählen“ stehen ohne „sich für“."
+      },
+      {
+       "text": "In meiner Präsentation {geht} es um die Frage, ob ein Auslandssemester für alle sinnvoll ist.",
+       "choices": [
+        "geht",
+        "handelt",
+        "spricht"
+       ],
+       "explanation": "Feste Wendung: „Es geht um …“. Mit „handeln“ hieße es „Es handelt sich um …“."
+      },
+      {
+       "text": "Meine Präsentation {gliedert} sich in drei Teile.",
+       "choices": [
+        "gliedert",
+        "besteht",
+        "sortiert"
+       ],
+       "explanation": "„Sich gliedern in“ ist reflexiv. „Bestehen“ steht ohne „sich“ und mit „aus“: „Sie besteht aus drei Teilen.“"
+      },
+      {
+       "text": "Anschließend gehe ich {auf} die wichtigsten Vorteile ein.",
+       "choices": [
+        "auf",
+        "in",
+        "über"
+       ],
+       "explanation": "„Auf etwas eingehen“ = etwas behandeln."
+      },
+      {
+       "text": "Danach komme ich auf mögliche Nachteile zu {sprechen}.",
+       "choices": [
+        "sprechen",
+        "reden",
+        "sagen"
+       ],
+       "explanation": "Feste Wendung: „auf etwas zu sprechen kommen“."
+      },
+      {
+       "question": "Welcher Einstieg passt am besten in die Prüfung?",
+       "options": [
+        "„Also, äh, ich fang dann einfach mal an.“",
+        "„Ich möchte heute über das Thema Auslandssemester sprechen, genauer gesagt über die Frage, ob es sich für alle Studierenden lohnt.“",
+        "„Sehr geehrte Damen und Herren, hiermit eröffne ich meinen Vortrag.“"
+       ],
+       "answer": 1,
+       "explanation": "Der zweite Einstieg nennt das Thema und grenzt es ein, im neutralen Ton eines Referats. Der erste ist zu salopp und sagt nichts, der dritte ist für ein Gespräch zu zweit viel zu feierlich."
+      }
+     ]
+    },
+    {
+     "id": "p2-hauptteil",
+     "type": "redemittel",
+     "title": "Überleitungen, Beispiele und eigene Erfahrung",
+     "minutes": 8,
+     "intro": "Überleitungen sind die Wegweiser deines Vortrags: Sie zeigen der zuhörenden Person, wo du gerade bist – und sie machen ihr das Zusammenfassen leicht. Beispiele und eigene Erfahrungen füllen die drei Minuten mit Inhalt.",
+     "groups": [
+      {
+       "title": "Überleiten",
+       "phrases": [
+        "Damit komme ich zu meinem zweiten Punkt.",
+        "Nachdem ich … dargestellt habe, möchte ich nun auf … eingehen.",
+        "Ein weiterer wichtiger Aspekt ist …",
+        "Das führt mich zu der Frage, …",
+        "So viel zu den Vorteilen. Kommen wir nun zu den Nachteilen."
+       ]
+      },
+      {
+       "title": "Beispiele geben",
+       "phrases": [
+        "Ein gutes Beispiel dafür ist …",
+        "Das lässt sich an einem Beispiel verdeutlichen: …",
+        "Nehmen wir zum Beispiel …",
+        "Das zeigt sich etwa daran, dass …"
+       ]
+      },
+      {
+       "title": "Eigene Erfahrung einbringen",
+       "phrases": [
+        "Aus eigener Erfahrung kann ich sagen, dass …",
+        "In meinem Heimatland ist es üblich, dass …",
+        "Ich habe selbst erlebt, wie …",
+        "Bei mir persönlich war es so, dass …"
+       ]
+      }
+     ],
+     "items": [
+      {
+       "text": "Damit {komme} ich zu meinem zweiten Punkt.",
+       "choices": [
+        "komme",
+        "mache",
+        "bringe"
+       ],
+       "explanation": "Feste Wendung: „zu einem Punkt kommen“."
+      },
+      {
+       "text": "Nachdem ich die Vorteile dargestellt {habe}, möchte ich nun auf die Risiken eingehen.",
+       "choices": [
+        "habe",
+        "bin",
+        "werde"
+       ],
+       "explanation": "„Darstellen“ bildet das Perfekt mit „haben“; nach „nachdem“ steht hier das Perfekt."
+      },
+      {
+       "text": "Das {lässt} sich an einem Beispiel verdeutlichen.",
+       "choices": [
+        "lässt",
+        "kann",
+        "macht"
+       ],
+       "explanation": "„Sich lassen“ + Infinitiv ersetzt das Passiv: „Das kann an einem Beispiel verdeutlicht werden.“ Mit „kann“ fehlte „werden“."
+      },
+      {
+       "text": "Das zeigt sich etwa {daran}, dass viele Erstsemester monatelang kein Zimmer finden.",
+       "choices": [
+        "daran",
+        "darauf",
+        "dafür"
+       ],
+       "explanation": "„Sich an etwas zeigen“ → „daran, dass …“."
+      },
+      {
+       "text": "Aus eigener Erfahrung kann ich sagen, dass {Karteikarten beim Wiederholen sehr helfen}.",
+       "choices": [
+        "Karteikarten beim Wiederholen sehr helfen",
+        "Karteikarten helfen beim Wiederholen sehr",
+        "helfen Karteikarten beim Wiederholen sehr"
+       ],
+       "explanation": "Nach „dass“ steht das konjugierte Verb am Ende. Dieser Fehler passiert besonders oft direkt nach einem auswendig gelernten Redemittel."
+      },
+      {
+       "text": "In meinem Heimatland ist es {üblich}, dass Studierende bis zum Abschluss bei den Eltern wohnen.",
+       "choices": [
+        "üblich",
+        "gewöhnt",
+        "normalerweise"
+       ],
+       "explanation": "„Es ist üblich, dass …“ = es ist normal, verbreitet. „Gewöhnt“ braucht eine Person („Ich bin daran gewöhnt“), „normalerweise“ ist ein Adverb."
+      }
+     ]
+    },
+    {
+     "id": "p2-schluss",
+     "type": "redemittel",
+     "title": "Schluss und Fazit",
+     "minutes": 7,
+     "intro": "Ein Vortrag ohne erkennbaren Schluss wirkt abgebrochen. Kündige das Ende an, fasse in einem Satz zusammen, sag deine Meinung und bedanke dich. Das dauert zwanzig bis dreißig Sekunden.",
+     "groups": [
+      {
+       "title": "Den Schluss ankündigen",
+       "phrases": [
+        "Damit komme ich zum Schluss.",
+        "Ich komme nun zum Ende meiner Präsentation.",
+        "Abschließend möchte ich festhalten, dass …"
+       ]
+      },
+      {
+       "title": "Zusammenfassen und Stellung nehmen",
+       "phrases": [
+        "Zusammenfassend lässt sich sagen, dass …",
+        "Wenn ich die Argumente abwäge, komme ich zu dem Ergebnis, dass …",
+        "Meiner Ansicht nach überwiegen die Vorteile, weil …",
+        "Alles in allem bin ich der Meinung, dass …"
+       ]
+      },
+      {
+       "title": "Ausblick und Dank",
+       "phrases": [
+        "Es bleibt abzuwarten, ob …",
+        "Für die Zukunft würde ich mir wünschen, dass …",
+        "Vielen Dank für deine Aufmerksamkeit.",
+        "Wenn du Fragen hast, beantworte ich sie gern."
+       ]
+      }
+     ],
+     "items": [
+      {
+       "text": "Zusammenfassend lässt sich {sagen}, dass ein Sprachkurs vor dem Studium viel Stress erspart.",
+       "choices": [
+        "sagen",
+        "sprechen",
+        "meinen"
+       ],
+       "explanation": "Feste Wendung: „Zusammenfassend lässt sich sagen, dass …“."
+      },
+      {
+       "text": "Wenn ich die Argumente abwäge, komme ich zu dem {Ergebnis}, dass sich der Aufwand lohnt.",
+       "choices": [
+        "Ergebnis",
+        "Ereignis",
+        "Erlebnis"
+       ],
+       "explanation": "„Zu einem Ergebnis kommen“ = einen Schluss ziehen. Ein „Ereignis“ ist etwas, das passiert, ein „Erlebnis“ etwas, das man erlebt."
+      },
+      {
+       "text": "Meiner Ansicht nach {überwiegen} die Vorteile.",
+       "choices": [
+        "überwiegen",
+        "übertreffen",
+        "überholen"
+       ],
+       "explanation": "„Überwiegen“ = stärker ins Gewicht fallen; es braucht kein Objekt. „Übertreffen“ und „überholen“ verlangen ein Akkusativobjekt."
+      },
+      {
+       "text": "Für die Zukunft würde ich {mir} wünschen, dass die Bibliothek auch sonntags geöffnet ist.",
+       "choices": [
+        "mir",
+        "mich",
+        "sich"
+       ],
+       "explanation": "„Sich (Dativ) etwas wünschen“: ich wünsche mir, du wünschst dir."
+      },
+      {
+       "text": "Es bleibt {abzuwarten}, ob die Hochschulen dieses Angebot ausbauen.",
+       "choices": [
+        "abzuwarten",
+        "zu abwarten",
+        "abwarten"
+       ],
+       "explanation": "Bei trennbaren Verben steht „zu“ zwischen Vorsilbe und Verb: ab-zu-warten."
+      },
+      {
+       "question": "Welcher Schluss kostet Punkte?",
+       "options": [
+        "„Ja, das war’s eigentlich. Mehr fällt mir dazu nicht ein.“",
+        "„Alles in allem bin ich der Meinung, dass sich ein Sprachkurs lohnt. Vielen Dank für deine Aufmerksamkeit.“",
+        "„Zusammenfassend lässt sich sagen, dass die Vorteile überwiegen. Wenn du Fragen hast, beantworte ich sie gern.“"
+       ],
+       "answer": 0,
+       "explanation": "Der erste Schluss enthält weder Zusammenfassung noch Stellungnahme und wirkt, als sei dir der Stoff ausgegangen. Verlangt ist ein Vortrag mit erkennbarem Schluss."
+      }
+     ]
+    },
+    {
+     "id": "p2-zusammenfassen",
+     "type": "redemittel",
+     "title": "Teil 1B: zusammenfassen und Anschlussfragen stellen",
+     "minutes": 9,
+     "intro": "Nach dem Vortrag der anderen Person bist du dran: zuerst eine kurze Zusammenfassung in eigenen Worten, dann zwei bis drei Fragen. Eine Zusammenfassung ist keine Bewertung und keine Nacherzählung: Thema, Hauptpunkte, Fazit – fertig. Eine gute Anschlussfrage lässt sich nicht mit „ja“ oder „nein“ beantworten und fragt nichts, was schon gesagt wurde.",
+     "groups": [
+      {
+       "title": "Eine Präsentation zusammenfassen",
+       "phrases": [
+        "Du hast über das Thema … gesprochen.",
+        "Du hast zunächst erläutert, dass …",
+        "Anschließend bist du auf … eingegangen.",
+        "Als Beispiel hast du … genannt.",
+        "Am Ende bist du zu dem Ergebnis gekommen, dass …",
+        "Wenn ich dich richtig verstanden habe, ist dein wichtigstes Argument, dass …"
+       ]
+      },
+      {
+       "title": "Anschlussfragen stellen",
+       "phrases": [
+        "Dazu hätte ich noch eine Frage: …",
+        "Mich würde noch interessieren, ob …",
+        "Du hast erwähnt, dass … Könntest du das noch etwas genauer erklären?",
+        "Wie ist das eigentlich in deinem Heimatland?",
+        "Was würdest du jemandem raten, der …?",
+        "Siehst du auch Nachteile, wenn …?"
+       ]
+      }
+     ],
+     "items": [
+      {
+       "text": "Anschließend {bist} du auf die Kosten eingegangen.",
+       "choices": [
+        "bist",
+        "hast",
+        "wirst"
+       ],
+       "explanation": "„Eingehen“ bildet das Perfekt mit „sein“: Du bist auf … eingegangen."
+      },
+      {
+       "text": "Am Ende bist du zu dem Ergebnis {gekommen}, dass frei zugängliche Fachzeitschriften der Forschung nützen.",
+       "choices": [
+        "gekommen",
+        "gegangen",
+        "gebracht"
+       ],
+       "explanation": "„Zu einem Ergebnis kommen“ – im Perfekt: „bist … gekommen“."
+      },
+      {
+       "text": "Mich würde noch interessieren, {ob} du selbst schon einmal einen Artikel veröffentlicht hast.",
+       "choices": [
+        "ob",
+        "dass",
+        "wenn"
+       ],
+       "explanation": "Indirekte Ja-Nein-Frage → „ob“. Die direkte Frage wäre: „Hast du selbst schon einmal …?“"
+      },
+      {
+       "text": "Du hast {erwähnt}, dass die Qualität nicht immer geprüft wird. Könntest du das noch etwas genauer erklären?",
+       "choices": [
+        "erwähnt",
+        "erinnert",
+        "gesprochen"
+       ],
+       "explanation": "„Erwähnen, dass …“ = kurz nennen. „Erinnern“ braucht „an“, „sprechen“ braucht „über“ oder „davon“."
+      },
+      {
+       "question": "Deine Partnerin hat gesagt: „In meinem Studiengang sind drei Praktika Pflicht.“ Welche Frage eignet sich als Anschlussfrage?",
+       "options": [
+        "„Wie viele Praktika sind in deinem Studiengang Pflicht?“",
+        "„Welches der drei Praktika hat dir am meisten gebracht, und warum?“",
+        "„Findest du Praktika gut?“"
+       ],
+       "answer": 1,
+       "explanation": "Die erste Frage wurde schon beantwortet – sie zeigt, dass du nicht zugehört hast. Die dritte lässt sich mit einem Wort beantworten. Die zweite knüpft an das Gesagte an und verlangt eine Begründung."
+      },
+      {
+       "question": "Was gehört in die Zusammenfassung?",
+       "options": [
+        "Deine eigene Meinung zum Thema.",
+        "Jedes Beispiel und jede Zahl, möglichst wörtlich.",
+        "Das Thema, die Hauptpunkte und das Fazit der anderen Person, in eigenen Worten."
+       ],
+       "answer": 2,
+       "explanation": "Zusammenfassen heißt auswählen und umformulieren. Deine Meinung ist hier nicht gefragt, und für alle Einzelheiten fehlt die Zeit."
+      }
+     ]
+    },
+    {
+     "id": "p2-antworten",
+     "type": "redemittel",
+     "title": "Auf Fragen antworten, Zeit gewinnen, nachfragen",
+     "minutes": 8,
+     "intro": "Die Fragen deiner Partnerin oder deines Partners kannst du nicht vorbereiten. Das musst du auch nicht: Mit ein paar Wendungen gewinnst du Zeit zum Nachdenken, und wenn du eine Frage nicht verstanden hast, fragst du einfach nach. Das ist kein Fehler, sondern zeigt, dass du ein Gespräch führen kannst.",
+     "groups": [
+      {
+       "title": "Auf Fragen antworten",
+       "phrases": [
+        "Das ist eine interessante Frage.",
+        "Darüber habe ich ehrlich gesagt noch nicht nachgedacht, aber spontan würde ich sagen, dass …",
+        "Das hängt davon ab, ob …",
+        "Soweit ich weiß, …",
+        "Genaue Zahlen kenne ich leider nicht, aber ich vermute, dass …"
+       ]
+      },
+      {
+       "title": "Zeit gewinnen",
+       "phrases": [
+        "Lass mich kurz überlegen.",
+        "Wie soll ich das am besten ausdrücken?",
+        "Gute Frage – da muss ich einen Moment nachdenken.",
+        "Mir fällt das Wort gerade nicht ein, ich meine …"
+       ]
+      },
+      {
+       "title": "Nachfragen, wenn man etwas nicht verstanden hat",
+       "phrases": [
+        "Entschuldige, ich habe deine Frage nicht ganz verstanden. Könntest du sie bitte wiederholen?",
+        "Was genau meinst du mit …?",
+        "Habe ich dich richtig verstanden: Du möchtest wissen, ob …?",
+        "Könntest du die Frage bitte noch einmal anders formulieren?"
+       ]
+      }
+     ],
+     "items": [
+      {
+       "text": "Das hängt davon {ab}, ob man neben dem Studium arbeiten muss.",
+       "choices": [
+        "ab",
+        "an",
+        "aus"
+       ],
+       "explanation": "„Von etwas abhängen“: Das hängt davon ab, ob …"
+      },
+      {
+       "text": "Darüber habe ich ehrlich gesagt noch nicht {nachgedacht}.",
+       "choices": [
+        "nachgedacht",
+        "gedacht",
+        "überlegt"
+       ],
+       "explanation": "„Über etwas nachdenken“. „Denken“ steht mit „an“, und bei „überlegen“ hieße es „Das habe ich mir noch nicht überlegt“."
+      },
+      {
+       "text": "Mir {fällt} das Wort gerade nicht ein.",
+       "choices": [
+        "fällt",
+        "kommt",
+        "geht"
+       ],
+       "explanation": "„Jemandem einfallen“ = in den Sinn kommen. Danach umschreibst du: „ich meine …“."
+      },
+      {
+       "text": "Was genau meinst du {mit} „Verschulung“?",
+       "choices": [
+        "mit",
+        "von",
+        "über"
+       ],
+       "explanation": "„Etwas mit einem Wort meinen“: Was meinst du mit …?"
+      },
+      {
+       "question": "Du hast eine Frage überhaupt nicht verstanden. Was ist die beste Reaktion?",
+       "options": [
+        "Irgendetwas zum Thema sagen und hoffen, dass es passt.",
+        "„Entschuldige, könntest du die Frage bitte noch einmal anders formulieren?“",
+        "Schweigen und warten, bis die Prüfenden helfen."
+       ],
+       "answer": 1,
+       "explanation": "Nachfragen ist eine normale Gesprächsstrategie und kostet keine Punkte. Eine Antwort, die an der Frage vorbeigeht, oder langes Schweigen dagegen schon."
+      },
+      {
+       "question": "Du wirst nach einer Zahl gefragt, die du nicht kennst. Welche Antwort ist am besten?",
+       "options": [
+        "„Das weiß ich nicht.“",
+        "„Genaue Zahlen kenne ich leider nicht, aber ich vermute, dass es mehr als die Hälfte ist, denn in meinem Seminar arbeiten fast alle.“",
+        "„Das gehört eigentlich nicht zu meinem Thema.“"
+       ],
+       "answer": 1,
+       "explanation": "Bewertet wird deine Sprache, nicht dein Fachwissen. Wer zugibt, etwas nicht genau zu wissen, und trotzdem eine begründete Vermutung äußert, hält das Gespräch in Gang."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "st3",
+   "title": "Mit Gerüst: einzelne Teile sprechen",
+   "goal": "Ich kann Einleitung, Hauptpunkt und Schluss einzeln frei sprechen und einen kurzen Vortrag zusammenfassen.",
+   "help": "mittel",
+   "steps": [
+    {
+     "id": "p3-einleitung",
+     "type": "sprechen",
+     "title": "Nur die Einleitung",
+     "minutes": 6,
+     "intro": "Ab jetzt sprichst du laut – am besten mit Aufnahme. Du übst die Teile des Vortrags einzeln, jeweils mit Redemitteln und Stichworten als Gerüst. Höre dir danach das Muster an und vergleiche.",
+     "task": "Thema: „Ein Jahr Pause zwischen Schule und Studium – verlorene Zeit oder sinnvolle Orientierung?“\n\nSprich nur die Einleitung: Nenne das Thema, sag in einem Satz, warum es dich betrifft oder warum es wichtig ist, und kündige deine Gliederung an. Den Hauptteil sprichst du noch nicht.",
+     "prep": 60,
+     "seconds": 45,
+     "phrases": [
+      "Ich möchte heute über das Thema … sprechen.",
+      "Ich habe mich für dieses Thema entschieden, weil …",
+      "Meine Präsentation gliedert sich in drei Teile.",
+      "Zunächst möchte ich kurz erläutern, was …",
+      "Anschließend gehe ich auf … ein.",
+      "Zum Schluss ziehe ich ein kurzes Fazit."
+     ],
+     "outline": [
+      "Thema: Pausenjahr nach der Schule – verlorene Zeit?",
+      "Bezug: selbst lange unsicher bei der Studienwahl",
+      "Teil 1: Was macht man in so einem Jahr?",
+      "Teil 2: Vorteile und Risiken",
+      "Teil 3: Fazit und Empfehlung"
+     ],
+     "checklist": [
+      "Ich habe das Thema klar genannt.",
+      "Ich habe gesagt, warum mich das Thema betrifft oder warum es wichtig ist.",
+      "Ich habe drei Teile angekündigt.",
+      "Ich habe frei gesprochen und nicht abgelesen.",
+      "Ich war nach etwa 45 Sekunden fertig."
+     ],
+     "model": "Ich möchte heute über das Thema Pausenjahr sprechen, genauer gesagt über die Frage, ob ein Jahr Pause zwischen Schule und Studium verlorene Zeit ist oder eine sinnvolle Orientierung. Ich habe mich für dieses Thema entschieden, weil ich selbst lange unsicher war, was ich studieren soll. Meine Präsentation gliedert sich in drei Teile. Zunächst möchte ich kurz erläutern, was junge Leute in so einem Jahr eigentlich machen. Anschließend gehe ich auf die Vorteile und die Risiken ein. Zum Schluss ziehe ich ein kurzes Fazit und sage, was ich persönlich empfehlen würde."
+    },
+    {
+     "id": "p3-hauptpunkt",
+     "type": "sprechen",
+     "title": "Ein Hauptpunkt mit Beispiel",
+     "minutes": 8,
+     "intro": "Ein Hauptpunkt hat vier Schritte: Behauptung – Begründung – Beispiel – Überleitung. Wer diese Folge beherrscht, füllt den Hauptteil ohne Mühe: drei Punkte zu je 40 bis 50 Sekunden.",
+     "task": "Thema: „Pendeln oder am Studienort wohnen?“\n\nSprich nur einen Hauptpunkt, nämlich den Punkt „Zeit“: Stelle eine Behauptung auf, begründe sie, gib ein Beispiel aus eigener Erfahrung (du darfst es erfinden) und leite zum nächsten Punkt „Kosten“ über.",
+     "prep": 90,
+     "seconds": 60,
+     "phrases": [
+      "Damit komme ich zu meinem ersten Punkt.",
+      "Das liegt vor allem daran, dass …",
+      "Das lässt sich an einem Beispiel verdeutlichen: …",
+      "Aus eigener Erfahrung kann ich sagen, dass …",
+      "So viel zum Thema Zeit. Kommen wir nun zu den Kosten."
+     ],
+     "outline": [
+      "Behauptung: am Studienort wohnen = mehr Zeit, leichter Anschluss",
+      "Begründung: keine Fahrzeit, spontan bleiben können (Lerngruppe, Abendvortrag)",
+      "Beispiel: 1. Semester täglich 3 Std. Zug → abends zu müde, niemanden gekannt",
+      "Überleitung: → Kosten"
+     ],
+     "checklist": [
+      "Meine Behauptung war ein klarer Satz.",
+      "Ich habe sie begründet.",
+      "Ich habe ein konkretes Beispiel genannt.",
+      "Ich habe am Ende zum nächsten Punkt übergeleitet.",
+      "In den Nebensätzen stand das Verb am Ende."
+     ],
+     "model": "Damit komme ich zu meinem ersten Punkt, der Zeit. Wer am Studienort wohnt, gewinnt jeden Tag Zeit und findet leichter Anschluss. Das liegt vor allem daran, dass die Fahrzeit wegfällt und man spontan bleiben kann, wenn sich nach dem Seminar eine Lerngruppe trifft oder abends ein Vortrag stattfindet. Das lässt sich an einem Beispiel verdeutlichen: Aus eigener Erfahrung kann ich sagen, dass Pendeln sehr anstrengend ist. In meinem ersten Semester bin ich jeden Tag insgesamt drei Stunden mit dem Zug gefahren. Abends war ich so müde, dass ich kaum noch lernen konnte, und meine Kommilitonen kannte ich nur aus der Vorlesung. Seit ich im Wohnheim wohne, hat sich das völlig geändert. So viel zum Thema Zeit. Kommen wir nun zu den Kosten, denn hier sieht die Rechnung anders aus."
+    },
+    {
+     "id": "p3-schluss",
+     "type": "sprechen",
+     "title": "Nur der Schluss",
+     "minutes": 6,
+     "task": "Thema: „Ehrenamt neben dem Studium – Belastung oder Gewinn?“\n\nStell dir vor, du hast im Hauptteil drei Dinge gesagt: Ein Ehrenamt kostet vier bis fünf Stunden pro Woche. Man lernt dabei, was im Hörsaal nicht vorkommt, zum Beispiel Verantwortung zu übernehmen. Arbeitgeber schätzen solches Engagement.\n\nSprich jetzt nur den Schluss: Kündige das Ende an, fasse in einem Satz zusammen, nimm Stellung, gib einen kurzen Ausblick und bedanke dich.",
+     "prep": 60,
+     "seconds": 40,
+     "phrases": [
+      "Damit komme ich zum Schluss.",
+      "Zusammenfassend lässt sich sagen, dass …",
+      "Wenn ich die Argumente abwäge, komme ich zu dem Ergebnis, dass …",
+      "Für die Zukunft würde ich mir wünschen, dass …",
+      "Vielen Dank für deine Aufmerksamkeit."
+     ],
+     "outline": [
+      "Zusammenfassung: kostet Zeit, aber man lernt viel",
+      "Stellungnahme: lohnt sich, solange das Studium nicht leidet",
+      "Ausblick: Hochschulen sollen Engagement anerkennen",
+      "Dank"
+     ],
+     "checklist": [
+      "Ich habe den Schluss angekündigt.",
+      "Ich habe den Hauptteil in einem Satz zusammengefasst und nichts Neues begonnen.",
+      "Meine eigene Meinung war deutlich.",
+      "Ich habe mich bedankt.",
+      "Meine Stimme ist am Ende nach unten gegangen."
+     ],
+     "model": "Damit komme ich zum Schluss. Zusammenfassend lässt sich sagen, dass ein Ehrenamt zwar Zeit kostet, dass man dabei aber vieles lernt, was im Hörsaal nicht vorkommt, zum Beispiel Verantwortung zu übernehmen. Wenn ich die Argumente abwäge, komme ich zu dem Ergebnis, dass sich das Engagement lohnt, solange das Studium nicht darunter leidet. Für die Zukunft würde ich mir wünschen, dass die Hochschulen solches Engagement stärker anerkennen. Vielen Dank für deine Aufmerksamkeit."
+    },
+    {
+     "id": "p3-zusammenfassen",
+     "type": "sprechen",
+     "title": "Einen Vortrag zusammenfassen und zwei Fragen stellen",
+     "minutes": 10,
+     "intro": "In der Prüfung hörst du den Vortrag nur einmal. Hier steht er gedruckt: Lies ihn deshalb nur ein einziges Mal in normalem Tempo, notiere dabei höchstens sechs Stichworte und decke den Text dann ab.",
+     "task": "Deine Partnerin Mira hat diesen Vortrag gehalten:\n\n„Ich möchte heute über Klausuren sprechen, bei denen man Bücher und eigene Unterlagen benutzen darf. Zunächst zur Idee: Bei dieser Prüfungsform wird nicht abgefragt, was man auswendig weiß, sondern man muss Wissen anwenden, zum Beispiel einen Fall lösen oder zwei Theorien vergleichen. Der größte Vorteil ist meiner Meinung nach, dass diese Form näher an der Wirklichkeit ist. Im Beruf darf man schließlich auch nachschlagen. Außerdem haben viele Studierende weniger Prüfungsangst. Es gibt allerdings auch Schwierigkeiten. Viele unterschätzen die Prüfung und bereiten sich kaum vor; in der Klausur verlieren sie dann viel Zeit mit Blättern. In meinem ersten Semester ist mir genau das passiert: Ich habe in Statistik zwanzig Minuten lang eine Formel gesucht. Hinzu kommt, dass die Aufgaben für die Lehrenden aufwendiger zu erstellen und zu korrigieren sind. Zusammenfassend lässt sich sagen, dass solche Klausuren sinnvoll sind, wenn es um Verstehen und Anwenden geht. Man muss sich aber genauso gründlich vorbereiten wie auf eine normale Klausur – nur anders. Vielen Dank.“\n\nFasse Miras Vortrag in etwa 60 Sekunden zusammen und stelle ihr danach zwei Anschlussfragen.",
+     "prep": 120,
+     "seconds": 90,
+     "phrases": [
+      "Du hast über das Thema … gesprochen.",
+      "Du hast zunächst erläutert, dass …",
+      "Anschließend bist du auf … eingegangen.",
+      "Als Beispiel hast du … genannt.",
+      "Am Ende bist du zu dem Ergebnis gekommen, dass …",
+      "Mich würde noch interessieren, ob …",
+      "Du hast erwähnt, dass … Könntest du das noch etwas genauer erklären?"
+     ],
+     "outline": [
+      "Thema: Klausuren mit Unterlagen",
+      "Idee: anwenden statt auswendig lernen",
+      "Vorteile: näher am Beruf, weniger Angst",
+      "Schwierigkeiten: zu wenig Vorbereitung → Zeitverlust (Bsp. Statistik); Aufwand für Lehrende",
+      "Fazit: sinnvoll, aber gründlich vorbereiten – nur anders",
+      "Fragen: „anders vorbereiten“ – wie? Für alle Fächer geeignet?"
+     ],
+     "checklist": [
+      "Ich habe Thema, Hauptpunkte und Fazit genannt.",
+      "Ich habe in eigenen Worten gesprochen und keine ganzen Sätze übernommen.",
+      "Ich habe meine eigene Meinung weggelassen.",
+      "Ich habe zwei Fragen gestellt, die Mira nicht schon beantwortet hat.",
+      "Nach „dass“ und „ob“ stand das Verb am Ende."
+     ],
+     "model": "Vielen Dank für deine Präsentation, Mira. Du hast über Klausuren gesprochen, in denen man Bücher und eigene Unterlagen benutzen darf. Du hast zunächst erläutert, dass es bei dieser Prüfungsform nicht um auswendig gelerntes Wissen geht, sondern darum, Wissen anzuwenden. Anschließend bist du auf die Vorteile eingegangen: Die Prüfung ist näher am Berufsleben, und viele haben weniger Angst. Als Schwierigkeit hast du genannt, dass manche sich zu wenig vorbereiten und dann Zeit mit Suchen verlieren, und als Beispiel hast du deine Statistikklausur erwähnt. Am Ende bist du zu dem Ergebnis gekommen, dass solche Klausuren sinnvoll sind, wenn man sich trotzdem gründlich vorbereitet. Dazu hätte ich zwei Fragen. Du hast gesagt, man müsse sich anders vorbereiten. Könntest du das noch etwas genauer erklären? Und mich würde noch interessieren, ob diese Prüfungsform deiner Meinung nach für alle Fächer geeignet ist, zum Beispiel auch für Medizin."
+    },
+    {
+     "id": "p3-wortstellung",
+     "type": "aufgaben",
+     "title": "Der häufigste Fehler: Schriftdeutsch und falsche Verbstellung",
+     "minutes": 6,
+     "lead": "Zwei Dinge kosten in der Präsentation am häufigsten Punkte: Das Verb steht nach einem Redemittel an der falschen Stelle, und die Sätze sind so lang, dass man sich darin verliert. Wähle jeweils die richtige oder die besser sprechbare Fassung.",
+     "tip": "Faustregel für das Sprechen: ein Gedanke – ein Satz. Zwei kurze Hauptsätze sind besser als ein Satz mit drei Nebensätzen, an dessen Ende dir das Verb fehlt.",
+     "items": [
+      {
+       "text": "Zunächst {möchte ich} kurz erklären, worum es geht.",
+       "choices": [
+        "möchte ich",
+        "ich möchte"
+       ],
+       "explanation": "Im Hauptsatz steht das Verb an zweiter Stelle. „Zunächst“ besetzt die erste Stelle, also folgt sofort „möchte“, dann erst „ich“."
+      },
+      {
+       "text": "Aus diesem Grund {halte ich} einen Sprachkurs vor dem Studium für sinnvoll.",
+       "choices": [
+        "halte ich",
+        "ich halte"
+       ],
+       "explanation": "„Aus diesem Grund“ steht an erster Stelle, das Verb „halte“ an zweiter."
+      },
+      {
+       "text": "Nachdem ich die Vorteile dargestellt habe, {möchte ich} nun auf die Nachteile eingehen.",
+       "choices": [
+        "möchte ich",
+        "ich möchte"
+       ],
+       "explanation": "Der ganze Nebensatz besetzt die erste Stelle. Direkt nach dem Komma folgt deshalb das Verb des Hauptsatzes."
+      },
+      {
+       "text": "Du hast erläutert, dass {Pendeln viel Zeit kostet}.",
+       "choices": [
+        "Pendeln viel Zeit kostet",
+        "Pendeln kostet viel Zeit"
+       ],
+       "explanation": "Im dass-Satz steht das konjugierte Verb am Ende."
+      },
+      {
+       "text": "Mich würde interessieren, ob {du das noch einmal machen würdest}.",
+       "choices": [
+        "du das noch einmal machen würdest",
+        "würdest du das noch einmal machen"
+       ],
+       "explanation": "Auch die indirekte Frage mit „ob“ ist ein Nebensatz: Verb am Ende."
+      },
+      {
+       "question": "Welche Fassung eignet sich besser für einen frei gesprochenen Vortrag?",
+       "options": [
+        "„Die von vielen Studierenden aufgrund der in den letzten Jahren stark gestiegenen Mieten als belastend empfundene Wohnsituation stellt ein ernstes Problem dar.“",
+        "„Die Mieten sind in den letzten Jahren stark gestiegen. Viele Studierende empfinden ihre Wohnsituation deshalb als belastend.“"
+       ],
+       "answer": 1,
+       "explanation": "Die erste Fassung ist Schriftdeutsch: Zwischen Artikel und Nomen stehen fünfzehn Wörter. Beim Sprechen verliert man dabei leicht den Faden, und beim Zuhören auch. Zwei klare Sätze zeigen genauso viel Sprachkönnen und sind sicherer."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "st4",
+   "title": "Fast allein: der ganze Vortrag und das Nachgespräch",
+   "goal": "Ich kann mit einer vorgegebenen Gliederung drei Minuten frei sprechen, Anschlussfragen beantworten und einen längeren Vortrag zusammenfassen.",
+   "help": "wenig",
+   "steps": [
+    {
+     "id": "p4-vortrag",
+     "type": "sprechen",
+     "title": "Ein vollständiger Vortrag mit Gliederung",
+     "minutes": 15,
+     "task": "Thema: „Praktika im Studium – sollten sie für alle Studierenden Pflicht sein?“\n\nHalte einen Vortrag von etwa drei Minuten mit Einleitung, Hauptteil und Schluss. Die Gliederung ist vorgegeben; die Redemittel wählst du selbst. Du hast fünf Minuten Vorbereitung: Ergänze die Gliederung mit eigenen Beispielen in Stichworten. Nimm dich auf.",
+     "tip": "Schau beim Sprechen auf die Uhr: Nach etwa 30 Sekunden sollte die Einleitung fertig sein, bei 2:30 beginnst du mit dem Schluss.",
+     "prep": 300,
+     "seconds": 180,
+     "outline": [
+      "Einleitung: Thema, persönlicher Bezug, Gliederung",
+      "1. Situation: in manchen Fächern Pflicht, in anderen freiwillig",
+      "2. Vorteile: Berufsalltag kennenlernen, Orientierung, Kontakte (eigenes Beispiel)",
+      "3. Probleme: schlechte Bezahlung, nicht jedes Praktikum ist sinnvoll (Beispiel)",
+      "Schluss: Zusammenfassung, eigene Meinung mit Bedingung, Ausblick, Dank"
+     ],
+     "checklist": [
+      "Mein Vortrag hatte Einleitung, Hauptteil und Schluss.",
+      "Ich habe zwischen zweieinhalb und dreieinhalb Minuten gesprochen.",
+      "Jeder Hauptpunkt hatte eine Begründung oder ein Beispiel.",
+      "Ich habe jeden neuen Punkt mit einer Überleitung angekündigt.",
+      "Ich habe am Schluss klar Stellung genommen.",
+      "Ich habe frei gesprochen und nur kurz auf die Stichworte geschaut."
+     ],
+     "model": "Ich möchte heute über das Thema Praktika im Studium sprechen, genauer gesagt über die Frage, ob Praktika für alle Studierenden Pflicht sein sollten. Ich habe mich für dieses Thema entschieden, weil ich selbst vor einem Jahr ein Praktikum gemacht habe und seitdem anders über mein Studium denke. Meine Präsentation gliedert sich in drei Teile. Zunächst möchte ich kurz erläutern, wie die Situation im Moment aussieht. Anschließend gehe ich auf die Vorteile und auf die Probleme ein. Zum Schluss ziehe ich ein kurzes Fazit.\n\nZunächst zur Situation. In manchen Studiengängen, zum Beispiel in den Ingenieurwissenschaften, ist ein Praktikum fest vorgeschrieben. In anderen Fächern, etwa in den Geisteswissenschaften, ist es dagegen freiwillig, und viele Studierende verzichten darauf, weil sie ihr Studium nicht verlängern wollen.\n\nDamit komme ich zu meinem zweiten Punkt, den Vorteilen. Ein entscheidender Vorteil besteht darin, dass man im Praktikum erfährt, wie die Arbeit in einem Beruf wirklich aussieht. Das lässt sich an einem Beispiel verdeutlichen: Ich habe drei Monate in einem kleinen Planungsbüro gearbeitet. Dort habe ich gemerkt, dass mir die Arbeit mit Kunden viel mehr liegt als das Rechnen am Schreibtisch. Aus eigener Erfahrung kann ich also sagen, dass ein Praktikum bei der Orientierung hilft. Ein weiterer wichtiger Aspekt ist, dass man Kontakte knüpft, die später bei der Stellensuche nützlich sind.\n\nSo viel zu den Vorteilen. Kommen wir nun zu den Problemen. Viele Praktika werden schlecht oder gar nicht bezahlt. Wer keine Unterstützung von den Eltern bekommt, kann sich das kaum leisten. Hinzu kommt, dass nicht jedes Praktikum sinnvoll ist. Eine Freundin von mir hat sechs Wochen lang fast nur Akten sortiert. Wenn Praktika Pflicht sind, müssen die Hochschulen also auch auf die Qualität achten.\n\nDamit komme ich zum Schluss. Zusammenfassend lässt sich sagen, dass Praktika eine wertvolle Ergänzung zum Studium sind, dass sie aber nur dann für alle Pflicht sein sollten, wenn sie fair bezahlt und gut betreut werden. Wenn ich die Argumente abwäge, komme ich zu dem Ergebnis, dass ein Pflichtpraktikum sinnvoll ist, allerdings nur unter diesen Bedingungen. Für die Zukunft würde ich mir wünschen, dass Hochschulen und Unternehmen dabei enger zusammenarbeiten. Vielen Dank für deine Aufmerksamkeit. Wenn du Fragen hast, beantworte ich sie gern."
+    },
+    {
+     "id": "p4-fragen",
+     "type": "sprechen",
+     "title": "Anschlussfragen beantworten",
+     "minutes": 8,
+     "task": "Deine Partnerin Jelena hat deinen Vortrag über Praktika gehört und stellt dir drei Fragen. Beantworte jede Frage in zwei bis vier Sätzen. Lies die Fragen erst, wenn die Zeit läuft – in der Prüfung kennst du sie auch nicht vorher.\n\n1. „Du hast gesagt, viele Praktika seien schlecht bezahlt. Wer sollte das deiner Meinung nach ändern: der Staat oder die Unternehmen?“\n\n2. „Wie ist das eigentlich in deinem Heimatland? Sind Praktika während des Studiums dort üblich?“\n\n3. „Was würdest du jemandem raten, der in seinem Praktikum nur kopieren und Kaffee kochen darf?“",
+     "tip": "Erst kurz reagieren („Das ist eine interessante Frage.“), dann antworten und begründen. Wenn du etwas nicht weißt, sag es und äußere eine Vermutung.",
+     "seconds": 90,
+     "checklist": [
+      "Ich habe auf jede der drei Fragen geantwortet.",
+      "Ich habe jede Antwort begründet oder mit einem Beispiel gestützt.",
+      "Ich habe mindestens einmal eine Wendung benutzt, um Zeit zu gewinnen.",
+      "Es gab keine Pause, die länger als drei Sekunden war."
+     ],
+     "model": "Das ist eine interessante Frage. Meiner Ansicht nach sind zuerst die Unternehmen verantwortlich, denn sie profitieren ja von der Arbeit der Praktikantinnen und Praktikanten. Der Staat sollte aber eine Untergrenze festlegen, damit niemand ganz ohne Bezahlung arbeitet.\n\nZu deiner zweiten Frage: In meinem Heimatland ist es eher unüblich, schon während des Studiums ein Praktikum zu machen. Die meisten sammeln erst nach dem Abschluss praktische Erfahrung. Soweit ich weiß, ändert sich das aber gerade, vor allem in den technischen Fächern.\n\nBei der dritten Frage muss ich einen Moment nachdenken. Spontan würde ich sagen, dass man zuerst das Gespräch mit der Betreuerin oder dem Betreuer suchen sollte. Man kann zum Beispiel selbst eine kleine Aufgabe vorschlagen. Wenn sich nach zwei Wochen nichts ändert, würde ich das Praktikum abbrechen und mir ein anderes suchen."
+    },
+    {
+     "id": "p4-zusammenfassen",
+     "type": "sprechen",
+     "title": "Einen längeren Vortrag zusammenfassen",
+     "minutes": 12,
+     "task": "Dein Partner Tomasz hält den folgenden Vortrag. Am besten lässt du ihn dir von jemandem vorlesen. Wenn du allein übst: Lies ihn ein einziges Mal in Sprechtempo, notiere dabei Stichworte und decke ihn dann ab.\n\n„In meiner Präsentation geht es um Bürgerwissenschaft, also um Forschungsprojekte, an denen Laien mitarbeiten. Ich erkläre zuerst, wie das funktioniert, dann spreche ich über Chancen und Grenzen, und am Ende sage ich, was ich davon halte. Zunächst zur Idee: Bei solchen Projekten sammeln Freiwillige Daten für die Forschung. Sie messen zum Beispiel die Luftqualität vor ihrer Haustür, fotografieren Pflanzen am Wegrand oder werten am Computer Aufnahmen von Galaxien aus. Die Forschenden bekommen dadurch Datenmengen, die sie allein nie erheben könnten. Damit bin ich bei den Chancen. Erstens entstehen Daten aus Tausenden von Orten gleichzeitig. Zweitens verstehen die Beteiligten besser, wie Wissenschaft arbeitet, und vertrauen ihr danach eher. Ich habe selbst an einem Projekt teilgenommen, bei dem wir einen Monat lang Mücken gefangen und an ein Institut geschickt haben. Seitdem weiß ich, wie viel Geduld hinter einer einzigen Zahl in einer Studie steckt. Es gibt aber auch Grenzen. Laien machen Fehler, deshalb müssen die Daten sorgfältig geprüft werden, und das kostet Zeit. Außerdem machen vor allem Menschen mit, die ohnehin an Wissenschaft interessiert sind; andere Gruppen erreicht man kaum. Und nicht jedes Fach eignet sich: In der Teilchenphysik können Laien wenig beitragen. Mein Fazit: Bürgerwissenschaft ersetzt keine professionelle Forschung, aber sie ergänzt sie sinnvoll, und sie bringt Wissenschaft und Gesellschaft näher zusammen. Ich würde mir wünschen, dass auch die Hochschulen ihre Studierenden stärker an solchen Projekten beteiligen. Danke fürs Zuhören.“\n\nFasse den Vortrag in etwa einer Minute zusammen und stelle Tomasz zwei Anschlussfragen.",
+     "tip": "Notiere beim Zuhören nach dem Muster des Vortrags: Thema – Idee – Chancen – Grenzen – Fazit. Markiere eine Stelle mit einem Fragezeichen: Daraus wird deine Frage.",
+     "prep": 150,
+     "seconds": 120,
+     "checklist": [
+      "Ich habe Thema, Hauptpunkte und Fazit genannt.",
+      "Meine Zusammenfassung hat der Reihenfolge des Vortrags entsprochen.",
+      "Ich habe ausgewählt und nicht jedes Detail wiederholt.",
+      "Meine beiden Fragen knüpfen an etwas an, das Tomasz gesagt hat.",
+      "Ich habe verschiedene Verben benutzt: erläutern, eingehen auf, nennen, darstellen, erwähnen."
+     ],
+     "model": "Vielen Dank, Tomasz, das war ein spannender Vortrag. Du hast über Bürgerwissenschaft gesprochen, also über Forschung, an der Laien mitarbeiten. Du hast zunächst erläutert, dass Freiwillige dabei Daten sammeln, zum Beispiel die Luftqualität messen oder Pflanzen fotografieren. Anschließend bist du auf die Chancen eingegangen: Es entstehen sehr viele Daten von vielen Orten, und die Beteiligten verstehen besser, wie Wissenschaft arbeitet. Als Beispiel hast du dein Mückenprojekt genannt. Danach hast du die Grenzen dargestellt, nämlich dass die Daten geprüft werden müssen, dass vor allem ohnehin Interessierte mitmachen und dass sich nicht jedes Fach eignet. Am Ende bist du zu dem Ergebnis gekommen, dass Bürgerwissenschaft die professionelle Forschung nicht ersetzt, aber sinnvoll ergänzt. Ich hätte dazu zwei Fragen. Du hast erwähnt, dass man bestimmte Gruppen kaum erreicht. Was könnte man deiner Meinung nach tun, um auch diese Menschen zu gewinnen? Und mich würde noch interessieren, wie die Forschenden in deinem Mückenprojekt geprüft haben, ob eure Daten stimmen."
+    }
+   ]
+  },
+  {
+   "id": "st5",
+   "title": "Wie in der Prüfung",
+   "goal": "Ich kann unter Prüfungsbedingungen ein Thema wählen, in der Vorbereitungszeit planen, drei Minuten präsentieren und den Vortrag einer anderen Person zusammenfassen.",
+   "help": "keine",
+   "steps": [
+    {
+     "id": "p5-pruefung",
+     "type": "sprechen",
+     "title": "Prüfungssimulation Teil 1A: Präsentation",
+     "minutes": 25,
+     "intro": "Jetzt gilt alles wie in der Prüfung: zwei Themen zur Wahl, 20 Minuten Vorbereitung, nur Stift und Papier, keine Redemittelliste, keine Gliederung. Die 20 Minuten gelten in der Prüfung auch für die Diskussion in Teil 2. Nutze deshalb etwa 12 Minuten für die Präsentation und die restlichen 8 Minuten für die Aussage aus der Prüfungssimulation im Training „Mündlich 2: Diskussion“ – oder beende die Vorbereitung nach 12 Minuten. Nimm deinen Vortrag auf.",
+     "task": "Mündlicher Ausdruck, Teil 1A: Präsentation\n\nWählen Sie eines der beiden Themen aus. Halten Sie dazu eine Präsentation von etwa drei Minuten. Gliedern Sie Ihre Präsentation in Einleitung, Hauptteil und Schluss. Ihre Partnerin oder Ihr Partner hört zu, fasst Ihre Präsentation anschließend zusammen und stellt Ihnen Fragen.\n\nThema 1: Vorlesungen als Video – Sollten Hochschulen alle Vorlesungen aufzeichnen und online zur Verfügung stellen? Beschreiben Sie die Situation, nennen Sie Vor- und Nachteile und nehmen Sie Stellung.\n\nThema 2: Breites Grundlagenstudium oder frühe Spezialisierung – Was bereitet besser auf das Berufsleben vor? Erläutern Sie beide Wege, geben Sie Beispiele und begründen Sie Ihre Meinung.",
+     "prep": 1200,
+     "seconds": 180,
+     "checklist": [
+      "Aufgabengerechtheit: Ich habe zum gewählten Thema gesprochen, mit Einleitung, Hauptteil und Schluss, etwa drei Minuten lang.",
+      "Aufgabengerechtheit: Ich habe die Situation beschrieben, beide Seiten dargestellt und selbst Stellung genommen.",
+      "Flüssigkeit: Ich habe zusammenhängend gesprochen; Pausen habe ich mit einer Wendung überbrückt.",
+      "Repertoire: Ich habe verschiedene Überleitungen benutzt und Wörter wie „gut“ oder „Problem“ nicht ständig wiederholt.",
+      "Grammatische Richtigkeit: In Nebensätzen stand das Verb am Ende; Fehler habe ich zum Teil selbst korrigiert.",
+      "Aussprache und Intonation: In der Aufnahme verstehe ich jedes Wort; am Satzende geht meine Stimme nach unten."
+     ],
+     "model": "Ich möchte heute über das Thema Vorlesungsaufzeichnungen sprechen, also über die Frage, ob Hochschulen alle Vorlesungen aufzeichnen und online stellen sollten. Das Thema betrifft mich direkt, denn an meiner Hochschule wird darüber gerade heftig gestritten. Zunächst möchte ich kurz die Situation beschreiben. Anschließend gehe ich auf die Vorteile und die Nachteile ein, und zum Schluss sage ich, wie ich selbst dazu stehe.\n\nZunächst zur Situation. An vielen Hochschulen sind die Hörsäle inzwischen mit der nötigen Technik ausgestattet. Trotzdem entscheidet in der Regel jede Lehrperson selbst, ob sie ihre Vorlesung aufzeichnet. Das führt dazu, dass es in manchen Fächern alles als Video gibt und in anderen gar nichts.\n\nDamit komme ich zu den Vorteilen. Ein entscheidender Vorteil besteht darin, dass man schwierige Stellen so oft anhören kann, wie man möchte. Gerade für internationale Studierende ist das eine große Hilfe. Aus eigener Erfahrung kann ich sagen, dass ich in meinem ersten Semester in der Vorlesung oft nur die Hälfte verstanden habe. Mit der Aufzeichnung konnte ich anhalten, ein Wort nachschlagen und weiterhören. Ein weiterer wichtiger Aspekt ist die Flexibilität: Wer arbeitet oder Kinder betreut, verpasst nichts mehr. Das zeigt sich etwa daran, dass in meinem Studiengang gerade die berufstätigen Studierenden die Aufzeichnungen am häufigsten nutzen.\n\nSo viel zu den Vorteilen. Kommen wir nun zu den Nachteilen. Viele Lehrende befürchten, dass die Hörsäle leer bleiben, und diese Sorge ist nicht unbegründet. Wer nur noch Videos schaut, stellt keine Fragen und lernt seine Kommilitonen kaum kennen. Hinzu kommt die Gefahr, dass man alles aufschiebt. Ein Freund von mir wollte sich vor der Klausur vierzig Stunden Videomaterial in einer Woche ansehen. Das hat natürlich nicht funktioniert. Außerdem geht im Video etwas verloren, das sich schwer beschreiben lässt: die Stimmung im Raum und das Gespräch nach der Vorlesung.\n\nDamit komme ich zum Schluss. Zusammenfassend lässt sich sagen, dass Aufzeichnungen das Lernen erleichtern, den Hörsaal aber nicht ersetzen können. Wenn ich die Argumente abwäge, komme ich zu dem Ergebnis, dass Hochschulen ihre Vorlesungen grundsätzlich aufzeichnen sollten, und zwar als Ergänzung und nicht als Ersatz. Für die Zukunft würde ich mir wünschen, dass die gewonnene Zeit im Hörsaal stärker für Fragen und Diskussionen genutzt wird. Vielen Dank für deine Aufmerksamkeit."
+    },
+    {
+     "id": "p5-partner",
+     "type": "sprechen",
+     "title": "Prüfungssimulation Teil 1B: zusammenfassen und fragen",
+     "minutes": 12,
+     "intro": "Lass dir den Vortrag vorlesen oder lies ihn ein einziges Mal in Sprechtempo. Notizen sind erlaubt. Danach deckst du den Text ab und sprichst sofort – ohne weitere Vorbereitung, wie in der Prüfung.",
+     "task": "Ihre Partnerin Aylin hat folgende Präsentation gehalten. Fassen Sie die Präsentation kurz zusammen und stellen Sie anschließend Fragen dazu.\n\n„Mein Thema lautet: Weiterbildung nach dem Studium – ist der Abschluss heute nur noch ein Anfang? Ich gehe in drei Schritten vor: Erst beschreibe ich, was sich verändert hat, dann nenne ich Gründe für und gegen ständige Weiterbildung, und zum Schluss ziehe ich ein Fazit. Früher galt: Man lernt einen Beruf oder studiert, und dieses Wissen reicht für das ganze Arbeitsleben. Das stimmt heute in vielen Branchen nicht mehr. Meine Mutter ist Buchhalterin; in dreißig Jahren musste sie viermal ein völlig neues Programm lernen, und inzwischen erledigt Software einen Teil ihrer früheren Aufgaben. Für Weiterbildung spricht also zunächst, dass Wissen schneller veraltet. Dazu kommt, dass Lernen auch persönlich guttut: Wer sich neue Dinge zutraut, bleibt beweglich und wechselt leichter die Stelle. Es gibt aber auch eine Kehrseite. Weiterbildung kostet Zeit und oft Geld, und beides ist ungleich verteilt. Wer in Vollzeit arbeitet und Kinder hat, kann abends kaum noch einen Kurs besuchen. Außerdem entsteht ein Druck, sich ständig zu verbessern. Manche sammeln Zertifikate, nur um im Lebenslauf etwas vorweisen zu können, ohne wirklich etwas zu lernen. Mein Fazit: Der Abschluss ist tatsächlich nur ein Anfang, aber Weiterbildung darf keine Privatsache sein. Die Arbeitgeber sollten dafür Arbeitszeit zur Verfügung stellen, denn sie profitieren am meisten davon. Vielen Dank.“",
+     "seconds": 120,
+     "checklist": [
+      "Aufgabengerechtheit: Ich habe Thema, Hauptpunkte und Fazit in etwa einer Minute wiedergegeben und danach mindestens zwei Fragen gestellt.",
+      "Aufgabengerechtheit: Meine Fragen gehen über das Gesagte hinaus und lassen sich nicht mit „ja“ oder „nein“ beantworten.",
+      "Flüssigkeit: Ich habe ohne längere Pausen gesprochen.",
+      "Repertoire: Ich habe in eigenen Worten zusammengefasst und die Verben variiert.",
+      "Grammatische Richtigkeit: Nach „dass“ und „ob“ stand das Verb am Ende; das Perfekt war richtig gebildet.",
+      "Aussprache und Intonation: Meine Fragen klingen wie Fragen."
+     ],
+     "model": "Vielen Dank für deine Präsentation, Aylin. Du hast über Weiterbildung nach dem Studium gesprochen und über die Frage, ob der Abschluss heute nur noch ein Anfang ist. Du hast zunächst erläutert, dass Wissen früher für ein ganzes Arbeitsleben gereicht hat und dass das heute in vielen Branchen nicht mehr gilt. Als Beispiel hast du deine Mutter genannt, die als Buchhalterin mehrmals neue Programme lernen musste. Anschließend bist du auf die Gründe für Weiterbildung eingegangen: Wissen veraltet schneller, und wer lernt, bleibt beweglich. Danach hast du die Kehrseite dargestellt, nämlich dass Zeit und Geld ungleich verteilt sind und dass ein Druck entsteht, Zertifikate zu sammeln. Am Ende bist du zu dem Ergebnis gekommen, dass Weiterbildung keine Privatsache sein darf und dass die Arbeitgeber dafür Arbeitszeit bereitstellen sollten. Dazu hätte ich zwei Fragen. Wenn ich dich richtig verstanden habe, siehst du vor allem die Arbeitgeber in der Pflicht. Welche Rolle sollten deiner Meinung nach die Hochschulen spielen? Und du hast erwähnt, dass manche nur Zertifikate sammeln. Woran erkennt man denn, ob eine Weiterbildung wirklich etwas bringt?"
+    },
+    {
+     "id": "p5-abschluss",
+     "type": "info",
+     "title": "Auswerten und weiterüben",
+     "minutes": 8,
+     "text": "Höre dir deine Aufnahme aus der Prüfungssimulation zweimal an. Beim ersten Mal stoppst du nur die Zeit: Wie lang war die Einleitung, wann hat der Schluss begonnen, wie lang war der ganze Vortrag? Beim zweiten Mal gehst du die Checkliste durch und notierst zu jedem der fünf Kriterien eine Sache, die gelungen ist, und eine, die du verbessern willst.\n\nSo beurteilst du dich ehrlich: Lag dein Vortrag zwischen zweieinhalb und dreieinhalb Minuten, hatte er einen erkennbaren Schluss, und verstehst du in der Aufnahme alles ohne Mühe, dann bist du auf einem guten Weg. Einzelne Fehler sind kein Grund zur Sorge. Bedenklich sind lange Pausen, ein fehlender Schluss und abgelesene Sätze.\n\nAllein üben mit der Aufnahme: Wähle jeden zweiten Tag ein neues Thema, plane es in zwölf Minuten und nimm den Vortrag auf. Am nächsten Tag hörst du dir die Aufnahme an – und zwar als Partnerin oder Partner: Mach dir Stichworte, fasse deinen eigenen Vortrag in einer Minute zusammen und stelle dir zwei Fragen. So trainierst du Teil 1A und 1B mit demselben Material.\n\nÜben zu zweit: Mit einer Tandempartnerin oder einem Tandempartner spielst du die Prüfung vollständig durch: A präsentiert drei Minuten, B fasst zusammen und stellt zwei bis drei Fragen, A antwortet, dann wird getauscht. Gebt euch danach zu jedem Kriterium einen Satz Rückmeldung. Es ist kein Nachteil, wenn die andere Person ebenfalls Deutsch lernt – in der Prüfung ist es genauso.\n\nWeiter geht es mit dem Training „Mündlich 2: Diskussion“ und dann mit den Modelltests auf der Seite „Prüfung“: Dort findest du in jedem Test zwei neue Präsentationsthemen mit Leitpunkten und Anschlussfragen.",
+     "rules": [
+      {
+       "rule": "Zu kurz (unter zweieinhalb Minuten)?",
+       "example": "Wiederhole die Stufe „Mit Gerüst“, Schritt „Ein Hauptpunkt mit Beispiel“: Jeder Punkt braucht Begründung und Beispiel."
+      },
+      {
+       "rule": "Viele Pausen und Neuansätze?",
+       "example": "Wiederhole die Redemittel der Stufe „Bausteine“ laut, bis sie automatisch kommen, und schreibe auf den Zettel wirklich nur Stichworte."
+      },
+      {
+       "rule": "Die Zusammenfassung wird zur Nacherzählung?",
+       "example": "Beschränke dich auf fünf Sätze: Thema – Punkt 1 – Punkt 2 – Beispiel – Fazit. Danach sofort die Fragen."
+      },
+      {
+       "rule": "Dir fallen keine Anschlussfragen ein?",
+       "example": "Drei Fragen passen fast immer: nach einem genaueren Beispiel, nach der Situation im Heimatland, nach einem Rat für andere."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
