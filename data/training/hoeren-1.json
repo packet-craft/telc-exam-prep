@@ -42,11 +42,11 @@
      "type": "info",
      "title": "Ein Beispiel Schritt für Schritt",
      "minutes": 6,
-     "text": "Thema der Umfrage: Arbeiten neben dem Studium. Eine Studentin sagt:\n\n„Klar, das Geld kann ich gut gebrauchen, das will ich gar nicht bestreiten. Aber was mir mein Job im Buchladen wirklich gebracht hat, ist etwas anderes: Ich habe gelernt, meine Woche zu planen. Seit ich arbeite, schiebe ich nichts mehr auf.“\n\nZur Wahl stehen: A – Ein Nebenjob ist nötig, um das Studium zu finanzieren. B – Durch einen Nebenjob lernt man, sich die Zeit einzuteilen. C – Ein Nebenjob lenkt vom Studium ab.\n\nSo denkst du beim Hören: Die Studentin beginnt mit dem Geld. Das Wort „Klar“ und der Zusatz „das will ich gar nicht bestreiten“ zeigen aber, dass sie hier nur etwas einräumt. Dann kommt „Aber“ und gleich darauf „was mir der Job wirklich gebracht hat“: Jetzt folgt ihre eigentliche Aussage. Sie hat gelernt, ihre Woche zu planen, sie schiebt nichts mehr auf. Das entspricht Aussage B, auch wenn dort ganz andere Wörter stehen.\n\nAussage A greift das Geld auf, aber die Studentin sagt nicht, dass der Job nötig sei, und es ist nicht ihr Hauptpunkt. Aussage C behauptet das Gegenteil dessen, was sie erlebt hat.",
+     "text": "Thema der Umfrage: Arbeiten neben dem Studium. Eine Studentin sagt:\n\n„Klar, das Geld kann ich gut gebrauchen, das will ich gar nicht bestreiten. Aber was mir mein Job im Buchladen wirklich gebracht hat, ist etwas anderes: Ich habe gelernt, meine Woche zu planen. Seit ich arbeite, schiebe ich nichts mehr auf.“\n\nZur Wahl stehen: A – Ein Nebenjob ist nötig, um das Studium zu finanzieren. B – Durch einen Nebenjob lernt man, sich die Zeit einzuteilen. C – Ein Nebenjob lenkt vom Studium ab.\n\nSo denkst du beim Hören: Die Studentin beginnt mit dem Geld. Das Wort „Klar“ und der Zusatz „das will ich gar nicht bestreiten“ zeigen aber, dass sie hier nur etwas einräumt. Dann kommt „Aber“ und gleich darauf „was mir mein Job im Buchladen wirklich gebracht hat“: Jetzt folgt ihre eigentliche Aussage. Sie hat gelernt, ihre Woche zu planen, sie schiebt nichts mehr auf. Das entspricht Aussage B, auch wenn dort ganz andere Wörter stehen.\n\nAussage A greift das Geld auf, aber die Studentin sagt nicht, dass der Job nötig sei, und es ist nicht ihr Hauptpunkt. Aussage C behauptet das Gegenteil dessen, was sie erlebt hat.",
      "rules": [
       {
        "rule": "Was vor dem „aber“ steht, wird meist nur eingeräumt. Die Meinung kommt danach.",
-       "example": "„Klar, das Geld … Aber was mir der Job wirklich gebracht hat …“"
+       "example": "„Klar, das Geld … Aber was mir mein Job im Buchladen wirklich gebracht hat …“"
       },
       {
        "rule": "Achte auf Ankündigungen der Hauptaussage.",
@@ -516,7 +516,7 @@
         "In der Leseminute alle zehn Aussagen überfliegen und in jeder das Wort unterstreichen, das die Haltung trägt.",
         "Ähnliche Aussagen mit einer Klammer verbinden und Plus oder Minus an den Rand setzen.",
         "Beim ersten Sprecher zuhören, bis klar ist, ob er dafür oder dagegen ist und warum.",
-        "Noch während er zu Ende spricht, unter den passenden Aussagen die beste auswählen und ihre Nummer notieren.",
+        "Noch während er zu Ende spricht, unter den passenden Aussagen die beste auswählen und ihren Buchstaben notieren.",
         "Die gewählte Aussage durchstreichen, damit du sie nicht noch einmal liest.",
         "Den Blick sofort wieder auf die übrigen Aussagen richten und auf die nächste Stimme warten.",
         "Am Ende prüfen, ob acht verschiedene Aussagen zugeordnet sind, und offene Stellen mit einer der übrigen Aussagen füllen."
@@ -539,7 +539,7 @@
      "kind": "hv1",
      "title": "Fünf Stimmen, sechs Aussagen",
      "minutes": 10,
-     "intro": "Fünf Meinungen von je etwa 75 Wörtern. Nimm dir 40 Sekunden für die sechs Aussagen: Haltung unterstreichen, Plus oder Minus setzen. Höre dann jede Person nur einmal. Die Hinweise sind für den Fall gedacht, dass du nach dem Hören bei einer Zuordnung unsicher bist.",
+     "intro": "Fünf Meinungen von je etwa 60 Wörtern. Nimm dir 40 Sekunden für die sechs Aussagen: Haltung unterstreichen, Plus oder Minus setzen. Höre dann jede Person nur einmal. Die Hilfen sind für den Fall gedacht, dass du nach dem Hören bei einer Zuordnung unsicher bist.",
      "hints": [
       "Lena: Sie erwähnt Teamfähigkeit, aber nur als etwas, das „immer alle sagen“. Was hat sie selbst erlebt?",
       "Karim: Sein Beispiel ist das Praktikum. Wozu war die Übung an der Uni gut?",
@@ -791,7 +791,7 @@
      "kind": "hv1",
      "title": "Sechs Stimmen, acht Aussagen",
      "minutes": 12,
-     "intro": "Sechs Meinungen von je etwa 100 Wörtern, acht Aussagen. Stell dir eine Uhr auf 50 Sekunden zum Lesen und höre dann jede Person genau einmal.",
+     "intro": "Sechs Meinungen von je etwa 90 Wörtern, acht Aussagen. Stell dir eine Uhr auf 50 Sekunden zum Lesen und höre dann jede Person genau einmal.",
      "tip": "Haltung unterstreichen, ähnliche Aussagen klammern, beim Hören auf das achten, was nach „aber“ kommt. Verpasst? Fragezeichen setzen und weiter.",
      "data": {
       "topic": "Ein Semester im Ausland – lohnt sich das?",
@@ -872,7 +872,7 @@
       ],
       [
        "„Das ist in meinen Augen reine Augenwischerei.“",
-       "Die Maßnahme löst das eigentliche Problem nicht."
+       "Die Maßnahme erweckt nur den Anschein einer Lösung."
       ],
       [
        "„Da wird an der falschen Stelle gespart.“",
@@ -901,7 +901,7 @@
      "type": "info",
      "title": "Vor dem Start",
      "minutes": 2,
-     "text": "Jetzt gelten die Bedingungen der Prüfung: acht Stimmen, zehn Aussagen, eine Minute zum Lesen, jede Äußerung genau einmal. Es gibt keine Hinweise und kein Zurück.\n\nSorge für Ruhe, benutze Kopfhörer oder Lautsprecher in normaler Lautstärke und leg dir Stift und Papier bereit, falls du dir Plus und Minus notieren möchtest. Die Uhr läuft, sobald du die Aufgabe öffnest: Die erste Minute gehört den Aussagen, danach startest du die erste Stimme und hörst alle acht ohne Unterbrechung nacheinander.",
+     "text": "Jetzt gelten die Bedingungen der Prüfung: acht Stimmen, zehn Aussagen, eine Minute zum Lesen, jede Äußerung genau einmal. Es gibt keine Hilfen und kein Zurück.\n\nSorge für Ruhe, benutze Kopfhörer oder Lautsprecher in normaler Lautstärke und leg dir Stift und Papier bereit, falls du dir Plus und Minus notieren möchtest. Die Uhr läuft, sobald du die Aufgabe öffnest: Die erste Minute gehört den Aussagen, danach startest du die erste Stimme und hörst alle acht ohne Unterbrechung nacheinander.",
      "rules": [
       {
        "rule": "Leseminute: Haltung unterstreichen, ähnliche Aussagen klammern, Plus oder Minus.",

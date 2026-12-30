@@ -4,7 +4,7 @@
  "part": "Mündlicher Ausdruck, Teil 1A und 1B",
  "description": "Vom ersten Satz bis zum vollständigen Drei-Minuten-Vortrag: Du lernst, ein Thema zu gliedern, frei zu sprechen, den Vortrag einer anderen Person zusammenzufassen und Anschlussfragen zu stellen und zu beantworten.",
  "color": "peach",
- "exam": "Paarprüfung, etwa 16 Minuten, davor 20 Minuten Vorbereitung für alle Teile (Notizen erlaubt, keine Hilfsmittel). Teil 1A: Du wählst eines von zwei Themen und hältst eine Präsentation von etwa drei Minuten mit Einleitung, Hauptteil und Schluss. Teil 1B: Die andere Person fasst deine Präsentation zusammen und stellt Anschlussfragen, du antwortest (etwa zwei Minuten); dann wird getauscht. Bewertet werden Aufgabengerechtheit, Flüssigkeit, Repertoire, grammatische Richtigkeit sowie Aussprache und Intonation. Die mündliche Prüfung bringt insgesamt 48 Punkte; bestanden ist sie mit 60 Prozent.",
+ "exam": "Paarprüfung, etwa 16 Minuten, davor 20 Minuten Vorbereitung für die Präsentation (Notizen erlaubt, keine Hilfsmittel); das Aufgabenblatt für die Diskussion bekommst du erst im Prüfungsraum. Teil 1A: Du wählst eines von zwei Themen und hältst eine Präsentation von etwa drei Minuten mit Einleitung, Hauptteil und Schluss. Teil 1B: Die andere Person fasst zusammen, was ihr an deiner Präsentation besonders bemerkenswert erschien, und stellt mindestens eine Anschlussfrage, du antwortest (etwa zwei Minuten); auch die Prüfenden dürfen nachfragen. Dann wird getauscht. Bewertet werden Aufgabengerechtheit, Flüssigkeit, Repertoire, grammatische Richtigkeit sowie Aussprache und Intonation. Die mündliche Prüfung bringt insgesamt 48 Punkte; bestanden ist sie mit 60 Prozent.",
  "stages": [
   {
    "id": "st1",
@@ -17,11 +17,11 @@
      "type": "info",
      "title": "Ablauf und Zeiten",
      "minutes": 6,
-     "text": "Die mündliche Prüfung ist eine Paarprüfung: Du wirst zusammen mit einer zweiten Person geprüft, zwei Prüfende hören zu und bewerten. Das Ganze dauert etwa 16 Minuten. Davor hast du 20 Minuten Vorbereitungszeit – und zwar für alles: für deine Präsentation und für die Diskussion in Teil 2. Du darfst dir Notizen machen; Hilfsmittel wie Wörterbuch oder Handy sind nicht erlaubt.\n\nTeil 1A: Du bekommst zwei Themen und wählst eines aus. Dazu hältst du einen zusammenhängenden Vortrag von etwa drei Minuten, mit Einleitung, Hauptteil und Schluss. Niemand unterbricht dich.\n\nTeil 1B: Direkt danach fasst deine Partnerin oder dein Partner deinen Vortrag kurz zusammen und stellt dir Anschlussfragen; du antwortest. Das dauert etwa zwei Minuten. Dann wird getauscht: Die andere Person präsentiert, du hörst zu, notierst Stichworte, fasst zusammen und fragst nach.\n\nDas heißt: Zuhören ist Teil deiner Prüfung. Wer während des Vortrags der anderen Person nur an den eigenen Text denkt, verliert in Teil 1B Punkte. Für die gesamte mündliche Prüfung gibt es 48 Punkte; bestanden hast du mit mindestens 60 Prozent.",
+     "text": "Die mündliche Prüfung ist eine Paarprüfung: Du wirst zusammen mit einer zweiten Person geprüft, zwei Prüfende hören zu und bewerten. Das Ganze dauert etwa 16 Minuten. Davor hast du 20 Minuten Vorbereitungszeit – und zwar nur für deine Präsentation: Das Aufgabenblatt für die Diskussion in Teil 2 bekommst du erst im Prüfungsraum. Du darfst dir Notizen machen; Hilfsmittel wie Wörterbuch oder Handy sind nicht erlaubt.\n\nTeil 1A: Du bekommst zwei Themen und wählst eines aus. Dazu hältst du einen zusammenhängenden Vortrag von etwa drei Minuten, mit Einleitung, Hauptteil und Schluss. Niemand unterbricht dich.\n\nTeil 1B: Direkt danach fasst deine Partnerin oder dein Partner kurz zusammen, was ihr oder ihm an deinem Vortrag besonders bemerkenswert erschien, und stellt dir mindestens eine Anschlussfrage; du antwortest. Auch die Prüfenden dürfen nachfragen. Das dauert etwa zwei Minuten. Dann wird getauscht: Die andere Person präsentiert, du hörst zu, notierst Stichworte, fasst zusammen und fragst nach.\n\nDas heißt: Zuhören ist Teil deiner Prüfung. Wer während des Vortrags der anderen Person nur an den eigenen Text denkt, verliert in Teil 1B Punkte. Für die gesamte mündliche Prüfung gibt es 48 Punkte; bestanden hast du mit mindestens 60 Prozent.",
      "rules": [
       {
-       "rule": "Die 20 Minuten Vorbereitung gelten für beide Teile.",
-       "example": "Faustregel: etwa 12 Minuten für die Präsentation, etwa 8 Minuten für die Diskussion in Teil 2."
+       "rule": "Die 20 Minuten Vorbereitung gehören allein der Präsentation.",
+       "example": "Faustregel: 2 Minuten für die Wahl des Themas, 12 Minuten für Gliederung und Beispiele in Stichworten, 4 Minuten für Einleitung und Schluss, 2 Minuten, um alles einmal leise durchzugehen. Die Diskussion in Teil 2 kannst du nicht vorbereiten: Das Zitat siehst du erst im Prüfungsraum."
       },
       {
        "rule": "Drei Minuten heißt wirklich drei Minuten.",
@@ -33,7 +33,7 @@
       },
       {
        "rule": "Zuhören wird mitbewertet.",
-       "example": "Während die andere Person spricht, notierst du: Thema, zwei bis drei Hauptpunkte, ein Beispiel, das Fazit – und eine Stelle, zu der du nachfragen kannst."
+       "example": "Während die andere Person spricht, notierst du: Thema, zwei bis drei Hauptpunkte, ein Beispiel – und du markierst, was dir besonders bemerkenswert erscheint und wozu du nachfragen kannst."
       }
      ],
      "items": [
@@ -44,8 +44,8 @@
         "Für die Präsentation und für die Diskussion in Teil 2.",
         "Nur für die Diskussion; die Präsentation bereitet man zu Hause vor."
        ],
-       "answer": 1,
-       "explanation": "Die Vorbereitungszeit gilt „für alles“. Du musst sie dir selbst einteilen, zum Beispiel 12 und 8 Minuten."
+       "answer": 0,
+       "explanation": "Vorbereitet wird nur die Präsentation. Das Aufgabenblatt für die Diskussion bekommst du erst im Prüfungsraum; dort liest die Prüferin oder der Prüfer das Zitat vor, und das Gespräch beginnt."
       },
       {
        "question": "Was tust du, während die andere Person präsentiert?",
@@ -196,7 +196,7 @@
         "„Geld“"
        ],
        "answer": 1,
-       "explanation": "Die zweite Notiz enthält Stichwort, Zusammenhang und Beispiel, aber keinen fertigen Satz. Der ganze Satz verführt zum Ablesen, das einzelne Wort „Geld“ hilft dir nach zwei Minuten nicht mehr weiter."
+       "explanation": "Die Notiz mit Nummer, Pfeil und Beispiel enthält Stichwort, Zusammenhang und Beispiel, aber keinen fertigen Satz. Der ganze Satz verführt zum Ablesen, das einzelne Wort „Geld“ hilft dir nach zwei Minuten nicht mehr weiter."
       },
       {
        "question": "Die Einleitung und den letzten Satz darf man etwas genauer notieren als den Rest.",
@@ -230,11 +230,11 @@
        "question": "Du hast noch acht Minuten, und für die Präsentation fehlt dir nur noch der Schluss. Was tust du?",
        "options": [
         "Ich formuliere bis zum Ende der Zeit an der Präsentation weiter, damit sie perfekt wird.",
-        "Ich notiere das Fazit in Stichworten und nutze die restliche Zeit für die Aussage in Teil 2.",
-        "Ich bereite die Diskussion gar nicht vor, denn sie ist ohnehin spontan."
+        "Ich notiere das Fazit in Stichworten und gehe den Vortrag dann einmal leise von Anfang bis Ende durch.",
+        "Ich lege die Notizen weg und überlege mir schon Argumente für die Diskussion in Teil 2."
        ],
        "answer": 1,
-       "explanation": "Die 20 Minuten gelten für beide Teile. Für die Diskussion brauchst du eine Deutung der Aussage und je zwei Argumente dafür und dagegen – das lässt sich nicht nebenbei im Gespräch erfinden."
+       "explanation": "Ein Fazit in Stichworten genügt. Wer danach den ganzen Vortrag einmal im Kopf durchgeht, merkt, wo ein Beispiel oder ein Übergang fehlt. Die Diskussion lässt sich nicht vorbereiten: Das Zitat bekommst du erst im Prüfungsraum."
       }
      ]
     }
@@ -328,7 +328,7 @@
         "„Sehr geehrte Damen und Herren, hiermit eröffne ich meinen Vortrag.“"
        ],
        "answer": 1,
-       "explanation": "Der zweite Einstieg nennt das Thema und grenzt es ein, im neutralen Ton eines Referats. Der erste ist zu salopp und sagt nichts, der dritte ist für ein Gespräch zu zweit viel zu feierlich."
+       "explanation": "Der Einstieg mit „Ich möchte heute über … sprechen“ nennt das Thema und grenzt es ein, im neutralen Ton eines Referats. „Ich fang dann einfach mal an“ ist zu salopp und sagt nichts, „Sehr geehrte Damen und Herren“ ist für eine Paarprüfung viel zu feierlich."
       }
      ]
     },
@@ -513,7 +513,7 @@
         "„Zusammenfassend lässt sich sagen, dass die Vorteile überwiegen. Wenn du Fragen hast, beantworte ich sie gern.“"
        ],
        "answer": 0,
-       "explanation": "Der erste Schluss enthält weder Zusammenfassung noch Stellungnahme und wirkt, als sei dir der Stoff ausgegangen. Verlangt ist ein Vortrag mit erkennbarem Schluss."
+       "explanation": "„Ja, das war’s eigentlich“ enthält weder Zusammenfassung noch Stellungnahme und wirkt, als sei dir der Stoff ausgegangen. Verlangt ist ein Vortrag mit erkennbarem Schluss."
       }
      ]
     },
@@ -522,7 +522,7 @@
      "type": "redemittel",
      "title": "Teil 1B: zusammenfassen und Anschlussfragen stellen",
      "minutes": 9,
-     "intro": "Nach dem Vortrag der anderen Person bist du dran: zuerst eine kurze Zusammenfassung in eigenen Worten, dann zwei bis drei Fragen. Eine Zusammenfassung ist keine Bewertung und keine Nacherzählung: Thema, Hauptpunkte, Fazit – fertig. Eine gute Anschlussfrage lässt sich nicht mit „ja“ oder „nein“ beantworten und fragt nichts, was schon gesagt wurde.",
+     "intro": "Nach dem Vortrag der anderen Person bist du dran: zuerst eine kurze Zusammenfassung in eigenen Worten, dann ein bis zwei Fragen – mindestens eine. Eine Zusammenfassung ist keine Bewertung und keine Nacherzählung: Nenne das Thema und die Punkte, die dir besonders bemerkenswert erschienen. Hat die andere Person am Ende selbst ein Fazit gezogen, dann wiederhole es nicht einfach, sondern setze eigene Schwerpunkte. Eine gute Anschlussfrage ist möglichst offen (wie, warum, inwiefern) und fragt nichts, was schon gesagt wurde. Rechne damit, dass auch die Prüfenden dir eine Frage zu deinem Vortrag stellen.",
      "groups": [
       {
        "title": "Eine Präsentation zusammenfassen",
@@ -532,6 +532,7 @@
         "Anschließend bist du auf … eingegangen.",
         "Als Beispiel hast du … genannt.",
         "Am Ende bist du zu dem Ergebnis gekommen, dass …",
+        "Besonders bemerkenswert fand ich, dass …",
         "Wenn ich dich richtig verstanden habe, ist dein wichtigstes Argument, dass …"
        ]
       },
@@ -540,6 +541,7 @@
        "phrases": [
         "Dazu hätte ich noch eine Frage: …",
         "Mich würde noch interessieren, ob …",
+        "Mich würde noch interessieren, wie (warum, inwiefern) …",
         "Du hast erwähnt, dass … Könntest du das noch etwas genauer erklären?",
         "Wie ist das eigentlich in deinem Heimatland?",
         "Was würdest du jemandem raten, der …?",
@@ -592,14 +594,14 @@
         "„Findest du Praktika gut?“"
        ],
        "answer": 1,
-       "explanation": "Die erste Frage wurde schon beantwortet – sie zeigt, dass du nicht zugehört hast. Die dritte lässt sich mit einem Wort beantworten. Die zweite knüpft an das Gesagte an und verlangt eine Begründung."
+       "explanation": "Die Frage nach der Zahl der Praktika wurde schon beantwortet – sie zeigt, dass du nicht zugehört hast. „Findest du Praktika gut?“ lässt sich mit einem Wort beantworten. Die Frage nach dem wichtigsten Praktikum knüpft an das Gesagte an und verlangt eine Begründung."
       },
       {
        "question": "Was gehört in die Zusammenfassung?",
        "options": [
         "Deine eigene Meinung zum Thema.",
         "Jedes Beispiel und jede Zahl, möglichst wörtlich.",
-        "Das Thema, die Hauptpunkte und das Fazit der anderen Person, in eigenen Worten."
+        "Das Thema und die Punkte der anderen Person, die dir am wichtigsten erscheinen, in eigenen Worten."
        ],
        "answer": 2,
        "explanation": "Zusammenfassen heißt auswählen und umformulieren. Deine Meinung ist hier nicht gefragt, und für alle Einzelheiten fehlt die Zeit."
@@ -727,7 +729,7 @@
       "Zum Schluss ziehe ich ein kurzes Fazit."
      ],
      "outline": [
-      "Thema: Pausenjahr nach der Schule – verlorene Zeit?",
+      "Thema: Auszeit nach der Schule – verlorene Zeit?",
       "Bezug: selbst lange unsicher bei der Studienwahl",
       "Teil 1: Was macht man in so einem Jahr?",
       "Teil 2: Vorteile und Risiken",
@@ -740,7 +742,7 @@
       "Ich habe frei gesprochen und nicht abgelesen.",
       "Ich war nach etwa 45 Sekunden fertig."
      ],
-     "model": "Ich möchte heute über das Thema Pausenjahr sprechen, genauer gesagt über die Frage, ob ein Jahr Pause zwischen Schule und Studium verlorene Zeit ist oder eine sinnvolle Orientierung. Ich habe mich für dieses Thema entschieden, weil ich selbst lange unsicher war, was ich studieren soll. Meine Präsentation gliedert sich in drei Teile. Zunächst möchte ich kurz erläutern, was junge Leute in so einem Jahr eigentlich machen. Anschließend gehe ich auf die Vorteile und die Risiken ein. Zum Schluss ziehe ich ein kurzes Fazit und sage, was ich persönlich empfehlen würde."
+     "model": "Ich möchte heute über das Thema Auszeit nach der Schule sprechen, genauer gesagt über die Frage, ob ein Jahr Pause zwischen Schule und Studium verlorene Zeit ist oder eine sinnvolle Orientierung. Ich habe mich für dieses Thema entschieden, weil ich selbst lange unsicher war, was ich studieren soll. Meine Präsentation gliedert sich in drei Teile. Zunächst möchte ich kurz erläutern, was junge Leute in so einem Jahr eigentlich machen. Anschließend gehe ich auf die Vorteile und die Risiken ein. Zum Schluss ziehe ich ein kurzes Fazit und sage, was ich persönlich empfehlen würde."
     },
     {
      "id": "p3-hauptpunkt",
@@ -771,7 +773,7 @@
       "Ich habe am Ende zum nächsten Punkt übergeleitet.",
       "In den Nebensätzen stand das Verb am Ende."
      ],
-     "model": "Damit komme ich zu meinem ersten Punkt, der Zeit. Wer am Studienort wohnt, gewinnt jeden Tag Zeit und findet leichter Anschluss. Das liegt vor allem daran, dass die Fahrzeit wegfällt und man spontan bleiben kann, wenn sich nach dem Seminar eine Lerngruppe trifft oder abends ein Vortrag stattfindet. Das lässt sich an einem Beispiel verdeutlichen: Aus eigener Erfahrung kann ich sagen, dass Pendeln sehr anstrengend ist. In meinem ersten Semester bin ich jeden Tag insgesamt drei Stunden mit dem Zug gefahren. Abends war ich so müde, dass ich kaum noch lernen konnte, und meine Kommilitonen kannte ich nur aus der Vorlesung. Seit ich im Wohnheim wohne, hat sich das völlig geändert. So viel zum Thema Zeit. Kommen wir nun zu den Kosten, denn hier sieht die Rechnung anders aus."
+     "model": "Damit komme ich zu meinem ersten Punkt, der Zeit. Wer am Studienort wohnt, gewinnt jeden Tag Zeit und findet leichter Anschluss. Das liegt vor allem daran, dass die Fahrzeit wegfällt und man spontan bleiben kann, wenn sich nach dem Seminar eine Lerngruppe trifft oder abends ein Vortrag stattfindet. Aus eigener Erfahrung kann ich sagen, dass Pendeln sehr anstrengend ist. Das lässt sich an einem Beispiel verdeutlichen: In meinem ersten Semester bin ich jeden Tag insgesamt drei Stunden mit dem Zug gefahren. Abends war ich so müde, dass ich kaum noch lernen konnte, und meine Kommilitonen kannte ich nur aus der Vorlesung. Seit ich im Wohnheim wohne, hat sich das völlig geändert. So viel zum Thema Zeit. Kommen wir nun zu den Kosten, denn hier sieht die Rechnung anders aus."
     },
     {
      "id": "p3-schluss",
@@ -817,7 +819,7 @@
       "Du hast zunächst erläutert, dass …",
       "Anschließend bist du auf … eingegangen.",
       "Als Beispiel hast du … genannt.",
-      "Am Ende bist du zu dem Ergebnis gekommen, dass …",
+      "Besonders bemerkenswert fand ich …",
       "Mich würde noch interessieren, ob …",
       "Du hast erwähnt, dass … Könntest du das noch etwas genauer erklären?"
      ],
@@ -830,18 +832,18 @@
       "Fragen: „anders vorbereiten“ – wie? Für alle Fächer geeignet?"
      ],
      "checklist": [
-      "Ich habe Thema, Hauptpunkte und Fazit genannt.",
+      "Ich habe das Thema und die Punkte genannt, die mir am wichtigsten erschienen.",
       "Ich habe in eigenen Worten gesprochen und keine ganzen Sätze übernommen.",
       "Ich habe meine eigene Meinung weggelassen.",
       "Ich habe zwei Fragen gestellt, die Mira nicht schon beantwortet hat.",
       "Nach „dass“ und „ob“ stand das Verb am Ende."
      ],
-     "model": "Vielen Dank für deine Präsentation, Mira. Du hast über Klausuren gesprochen, in denen man Bücher und eigene Unterlagen benutzen darf. Du hast zunächst erläutert, dass es bei dieser Prüfungsform nicht um auswendig gelerntes Wissen geht, sondern darum, Wissen anzuwenden. Anschließend bist du auf die Vorteile eingegangen: Die Prüfung ist näher am Berufsleben, und viele haben weniger Angst. Als Schwierigkeit hast du genannt, dass manche sich zu wenig vorbereiten und dann Zeit mit Suchen verlieren, und als Beispiel hast du deine Statistikklausur erwähnt. Am Ende bist du zu dem Ergebnis gekommen, dass solche Klausuren sinnvoll sind, wenn man sich trotzdem gründlich vorbereitet. Dazu hätte ich zwei Fragen. Du hast gesagt, man müsse sich anders vorbereiten. Könntest du das noch etwas genauer erklären? Und mich würde noch interessieren, ob diese Prüfungsform deiner Meinung nach für alle Fächer geeignet ist, zum Beispiel auch für Medizin."
+     "model": "Vielen Dank für deine Präsentation, Mira. Du hast über Klausuren gesprochen, in denen man Bücher und eigene Unterlagen benutzen darf. Du hast zunächst erläutert, dass es bei dieser Prüfungsform nicht um auswendig gelerntes Wissen geht, sondern darum, Wissen anzuwenden. Anschließend bist du auf die Vorteile eingegangen: Die Prüfung ist näher am Berufsleben, und viele haben weniger Angst. Als Schwierigkeit hast du genannt, dass manche sich zu wenig vorbereiten und dann Zeit mit Suchen verlieren, und als Beispiel hast du deine Statistikklausur erwähnt. Besonders bemerkenswert fand ich deine Einschätzung, dass solche Klausuren nur dann sinnvoll sind, wenn man sich trotzdem gründlich vorbereitet. Dazu hätte ich zwei Fragen. Du hast gesagt, man müsse sich anders vorbereiten. Könntest du das noch etwas genauer erklären? Und mich würde noch interessieren, ob diese Prüfungsform deiner Meinung nach für alle Fächer geeignet ist, zum Beispiel auch für Medizin."
     },
     {
      "id": "p3-wortstellung",
      "type": "aufgaben",
-     "title": "Der häufigste Fehler: Schriftdeutsch und falsche Verbstellung",
+     "title": "Die zwei häufigsten Fehler: Schriftdeutsch und falsche Verbstellung",
      "minutes": 6,
      "lead": "Zwei Dinge kosten in der Präsentation am häufigsten Punkte: Das Verb steht nach einem Redemittel an der falschen Stelle, und die Sätze sind so lang, dass man sich darin verliert. Wähle jeweils die richtige oder die besser sprechbare Fassung.",
      "tip": "Faustregel für das Sprechen: ein Gedanke – ein Satz. Zwei kurze Hauptsätze sind besser als ein Satz mit drei Nebensätzen, an dessen Ende dir das Verb fehlt.",
@@ -929,7 +931,7 @@
       "Ich habe am Schluss klar Stellung genommen.",
       "Ich habe frei gesprochen und nur kurz auf die Stichworte geschaut."
      ],
-     "model": "Ich möchte heute über das Thema Praktika im Studium sprechen, genauer gesagt über die Frage, ob Praktika für alle Studierenden Pflicht sein sollten. Ich habe mich für dieses Thema entschieden, weil ich selbst vor einem Jahr ein Praktikum gemacht habe und seitdem anders über mein Studium denke. Meine Präsentation gliedert sich in drei Teile. Zunächst möchte ich kurz erläutern, wie die Situation im Moment aussieht. Anschließend gehe ich auf die Vorteile und auf die Probleme ein. Zum Schluss ziehe ich ein kurzes Fazit.\n\nZunächst zur Situation. In manchen Studiengängen, zum Beispiel in den Ingenieurwissenschaften, ist ein Praktikum fest vorgeschrieben. In anderen Fächern, etwa in den Geisteswissenschaften, ist es dagegen freiwillig, und viele Studierende verzichten darauf, weil sie ihr Studium nicht verlängern wollen.\n\nDamit komme ich zu meinem zweiten Punkt, den Vorteilen. Ein entscheidender Vorteil besteht darin, dass man im Praktikum erfährt, wie die Arbeit in einem Beruf wirklich aussieht. Das lässt sich an einem Beispiel verdeutlichen: Ich habe drei Monate in einem kleinen Planungsbüro gearbeitet. Dort habe ich gemerkt, dass mir die Arbeit mit Kunden viel mehr liegt als das Rechnen am Schreibtisch. Aus eigener Erfahrung kann ich also sagen, dass ein Praktikum bei der Orientierung hilft. Ein weiterer wichtiger Aspekt ist, dass man Kontakte knüpft, die später bei der Stellensuche nützlich sind.\n\nSo viel zu den Vorteilen. Kommen wir nun zu den Problemen. Viele Praktika werden schlecht oder gar nicht bezahlt. Wer keine Unterstützung von den Eltern bekommt, kann sich das kaum leisten. Hinzu kommt, dass nicht jedes Praktikum sinnvoll ist. Eine Freundin von mir hat sechs Wochen lang fast nur Akten sortiert. Wenn Praktika Pflicht sind, müssen die Hochschulen also auch auf die Qualität achten.\n\nDamit komme ich zum Schluss. Zusammenfassend lässt sich sagen, dass Praktika eine wertvolle Ergänzung zum Studium sind, dass sie aber nur dann für alle Pflicht sein sollten, wenn sie fair bezahlt und gut betreut werden. Wenn ich die Argumente abwäge, komme ich zu dem Ergebnis, dass ein Pflichtpraktikum sinnvoll ist, allerdings nur unter diesen Bedingungen. Für die Zukunft würde ich mir wünschen, dass Hochschulen und Unternehmen dabei enger zusammenarbeiten. Vielen Dank für deine Aufmerksamkeit. Wenn du Fragen hast, beantworte ich sie gern."
+     "model": "Ich möchte heute über das Thema Praktika im Studium sprechen, genauer gesagt über die Frage, ob Praktika für alle Studierenden Pflicht sein sollten. Ich habe mich für dieses Thema entschieden, weil ich selbst vor einem Jahr ein Praktikum gemacht habe und seitdem anders über mein Studium denke. Meine Präsentation gliedert sich in drei Teile. Zunächst möchte ich kurz erläutern, wie die Situation im Moment aussieht. Anschließend gehe ich auf die Vorteile und auf die Probleme ein. Zum Schluss ziehe ich ein kurzes Fazit.\n\nZunächst zur Situation. In manchen Studiengängen, zum Beispiel in den Ingenieurwissenschaften, ist ein Praktikum fest vorgeschrieben. In anderen Fächern, etwa in den Geisteswissenschaften, ist es dagegen freiwillig, und viele Studierende verzichten darauf, weil sie ihr Studium nicht verlängern wollen.\n\nDamit komme ich zu meinem zweiten Punkt, den Vorteilen. Ein entscheidender Vorteil besteht darin, dass man im Praktikum erfährt, wie die Arbeit in einem Beruf wirklich aussieht. Das lässt sich an einem Beispiel verdeutlichen: Ich habe drei Monate in einem kleinen Planungsbüro gearbeitet. Dort habe ich gemerkt, dass mir die Arbeit mit Kunden viel mehr liegt als das Rechnen am Schreibtisch. Aus eigener Erfahrung kann ich also sagen, dass ein Praktikum bei der Orientierung hilft. Ein weiterer wichtiger Aspekt ist, dass man Kontakte knüpft, die später bei der Stellensuche nützlich sind.\n\nSo viel zu den Vorteilen. Kommen wir nun zu den Problemen. Viele Praktika werden schlecht oder gar nicht bezahlt. Wer keine Unterstützung von den Eltern bekommt, kann sich das kaum leisten. Hinzu kommt, dass nicht jedes Praktikum sinnvoll ist. Eine Freundin von mir hat sechs Wochen lang fast nur Akten sortiert. Wenn Praktika Pflicht sind, müssen die Hochschulen also auch auf die Qualität achten.\n\nDamit komme ich zum Schluss. Zusammenfassend lässt sich sagen, dass Praktika eine wertvolle Ergänzung zum Studium sind, dass schlecht betreute und unbezahlte Praktika aber wenig nützen. Wenn ich die Argumente abwäge, komme ich zu dem Ergebnis, dass ein Pflichtpraktikum sinnvoll ist, allerdings nur dann, wenn es fair bezahlt und gut betreut wird. Für die Zukunft würde ich mir wünschen, dass Hochschulen und Unternehmen dabei enger zusammenarbeiten. Vielen Dank für deine Aufmerksamkeit. Wenn du Fragen hast, beantworte ich sie gern."
     },
     {
      "id": "p4-fragen",
@@ -957,13 +959,13 @@
      "prep": 150,
      "seconds": 120,
      "checklist": [
-      "Ich habe Thema, Hauptpunkte und Fazit genannt.",
+      "Ich habe das Thema und die Punkte genannt, die mir am wichtigsten erschienen.",
       "Meine Zusammenfassung hat der Reihenfolge des Vortrags entsprochen.",
       "Ich habe ausgewählt und nicht jedes Detail wiederholt.",
       "Meine beiden Fragen knüpfen an etwas an, das Tomasz gesagt hat.",
       "Ich habe verschiedene Verben benutzt: erläutern, eingehen auf, nennen, darstellen, erwähnen."
      ],
-     "model": "Vielen Dank, Tomasz, das war ein spannender Vortrag. Du hast über Bürgerwissenschaft gesprochen, also über Forschung, an der Laien mitarbeiten. Du hast zunächst erläutert, dass Freiwillige dabei Daten sammeln, zum Beispiel die Luftqualität messen oder Pflanzen fotografieren. Anschließend bist du auf die Chancen eingegangen: Es entstehen sehr viele Daten von vielen Orten, und die Beteiligten verstehen besser, wie Wissenschaft arbeitet. Als Beispiel hast du dein Mückenprojekt genannt. Danach hast du die Grenzen dargestellt, nämlich dass die Daten geprüft werden müssen, dass vor allem ohnehin Interessierte mitmachen und dass sich nicht jedes Fach eignet. Am Ende bist du zu dem Ergebnis gekommen, dass Bürgerwissenschaft die professionelle Forschung nicht ersetzt, aber sinnvoll ergänzt. Ich hätte dazu zwei Fragen. Du hast erwähnt, dass man bestimmte Gruppen kaum erreicht. Was könnte man deiner Meinung nach tun, um auch diese Menschen zu gewinnen? Und mich würde noch interessieren, wie die Forschenden in deinem Mückenprojekt geprüft haben, ob eure Daten stimmen."
+     "model": "Vielen Dank, Tomasz, das war ein spannender Vortrag. Du hast über Bürgerwissenschaft gesprochen, also über Forschung, an der Laien mitarbeiten. Du hast zunächst erläutert, dass Freiwillige dabei Daten sammeln, zum Beispiel die Luftqualität messen oder Pflanzen fotografieren. Anschließend bist du auf die Chancen eingegangen: Es entstehen sehr viele Daten von vielen Orten, und die Beteiligten verstehen besser, wie Wissenschaft arbeitet. Als Beispiel hast du dein Mückenprojekt genannt. Danach hast du die Grenzen dargestellt, nämlich dass die Daten geprüft werden müssen, dass vor allem ohnehin Interessierte mitmachen und dass sich nicht jedes Fach eignet. Besonders bemerkenswert fand ich deine Einschätzung, dass Bürgerwissenschaft die professionelle Forschung nicht ersetzt, aber sinnvoll ergänzt. Ich hätte dazu zwei Fragen. Du hast erwähnt, dass man bestimmte Gruppen kaum erreicht. Was könnte man deiner Meinung nach tun, um auch diese Menschen zu gewinnen? Und mich würde noch interessieren, wie die Forschenden in deinem Mückenprojekt geprüft haben, ob eure Daten stimmen."
     }
    ]
   },
@@ -978,7 +980,7 @@
      "type": "sprechen",
      "title": "Prüfungssimulation Teil 1A: Präsentation",
      "minutes": 25,
-     "intro": "Jetzt gilt alles wie in der Prüfung: zwei Themen zur Wahl, 20 Minuten Vorbereitung, nur Stift und Papier, keine Redemittelliste, keine Gliederung. Die 20 Minuten gelten in der Prüfung auch für die Diskussion in Teil 2. Nutze deshalb etwa 12 Minuten für die Präsentation und die restlichen 8 Minuten für die Aussage aus der Prüfungssimulation im Training „Mündlich 2: Diskussion“ – oder beende die Vorbereitung nach 12 Minuten. Nimm deinen Vortrag auf.",
+     "intro": "Jetzt gilt alles wie in der Prüfung: zwei Themen zur Wahl, 20 Minuten Vorbereitung, nur Stift und Papier, keine Redemittelliste, keine Gliederung. Die 20 Minuten gehören allein der Präsentation; die Aussage für die Diskussion in Teil 2 bekommst du in der Prüfung erst im Prüfungsraum. Nimm deinen Vortrag auf.",
      "task": "Mündlicher Ausdruck, Teil 1A: Präsentation\n\nWählen Sie eines der beiden Themen aus. Halten Sie dazu eine Präsentation von etwa drei Minuten. Gliedern Sie Ihre Präsentation in Einleitung, Hauptteil und Schluss. Ihre Partnerin oder Ihr Partner hört zu, fasst Ihre Präsentation anschließend zusammen und stellt Ihnen Fragen.\n\nThema 1: Vorlesungen als Video – Sollten Hochschulen alle Vorlesungen aufzeichnen und online zur Verfügung stellen? Beschreiben Sie die Situation, nennen Sie Vor- und Nachteile und nehmen Sie Stellung.\n\nThema 2: Breites Grundlagenstudium oder frühe Spezialisierung – Was bereitet besser auf das Berufsleben vor? Erläutern Sie beide Wege, geben Sie Beispiele und begründen Sie Ihre Meinung.",
      "prep": 1200,
      "seconds": 180,
@@ -990,7 +992,7 @@
       "Grammatische Richtigkeit: In Nebensätzen stand das Verb am Ende; Fehler habe ich zum Teil selbst korrigiert.",
       "Aussprache und Intonation: In der Aufnahme verstehe ich jedes Wort; am Satzende geht meine Stimme nach unten."
      ],
-     "model": "Ich möchte heute über das Thema Vorlesungsaufzeichnungen sprechen, also über die Frage, ob Hochschulen alle Vorlesungen aufzeichnen und online stellen sollten. Das Thema betrifft mich direkt, denn an meiner Hochschule wird darüber gerade heftig gestritten. Zunächst möchte ich kurz die Situation beschreiben. Anschließend gehe ich auf die Vorteile und die Nachteile ein, und zum Schluss sage ich, wie ich selbst dazu stehe.\n\nZunächst zur Situation. An vielen Hochschulen sind die Hörsäle inzwischen mit der nötigen Technik ausgestattet. Trotzdem entscheidet in der Regel jede Lehrperson selbst, ob sie ihre Vorlesung aufzeichnet. Das führt dazu, dass es in manchen Fächern alles als Video gibt und in anderen gar nichts.\n\nDamit komme ich zu den Vorteilen. Ein entscheidender Vorteil besteht darin, dass man schwierige Stellen so oft anhören kann, wie man möchte. Gerade für internationale Studierende ist das eine große Hilfe. Aus eigener Erfahrung kann ich sagen, dass ich in meinem ersten Semester in der Vorlesung oft nur die Hälfte verstanden habe. Mit der Aufzeichnung konnte ich anhalten, ein Wort nachschlagen und weiterhören. Ein weiterer wichtiger Aspekt ist die Flexibilität: Wer arbeitet oder Kinder betreut, verpasst nichts mehr. Das zeigt sich etwa daran, dass in meinem Studiengang gerade die berufstätigen Studierenden die Aufzeichnungen am häufigsten nutzen.\n\nSo viel zu den Vorteilen. Kommen wir nun zu den Nachteilen. Viele Lehrende befürchten, dass die Hörsäle leer bleiben, und diese Sorge ist nicht unbegründet. Wer nur noch Videos schaut, stellt keine Fragen und lernt seine Kommilitonen kaum kennen. Hinzu kommt die Gefahr, dass man alles aufschiebt. Ein Freund von mir wollte sich vor der Klausur vierzig Stunden Videomaterial in einer Woche ansehen. Das hat natürlich nicht funktioniert. Außerdem geht im Video etwas verloren, das sich schwer beschreiben lässt: die Stimmung im Raum und das Gespräch nach der Vorlesung.\n\nDamit komme ich zum Schluss. Zusammenfassend lässt sich sagen, dass Aufzeichnungen das Lernen erleichtern, den Hörsaal aber nicht ersetzen können. Wenn ich die Argumente abwäge, komme ich zu dem Ergebnis, dass Hochschulen ihre Vorlesungen grundsätzlich aufzeichnen sollten, und zwar als Ergänzung und nicht als Ersatz. Für die Zukunft würde ich mir wünschen, dass die gewonnene Zeit im Hörsaal stärker für Fragen und Diskussionen genutzt wird. Vielen Dank für deine Aufmerksamkeit."
+     "model": "Ich möchte heute über das Thema Vorlesungsaufzeichnungen sprechen, also über die Frage, ob Hochschulen alle Vorlesungen aufzeichnen und online stellen sollten. Das Thema betrifft mich direkt, denn an meiner Hochschule wird darüber gerade heftig gestritten. Zunächst möchte ich kurz die Situation beschreiben. Anschließend gehe ich auf die Vorteile und die Nachteile ein, und zum Schluss sage ich, wie ich selbst dazu stehe.\n\nZunächst zur Situation. An vielen Hochschulen sind die Hörsäle inzwischen mit der nötigen Technik ausgestattet. Trotzdem entscheidet in der Regel jede Lehrperson selbst, ob sie ihre Vorlesung aufzeichnet. Das führt dazu, dass es in manchen Fächern alles als Video gibt und in anderen gar nichts.\n\nDamit komme ich zu den Vorteilen. Ein entscheidender Vorteil besteht darin, dass man schwierige Stellen so oft anhören kann, wie man möchte. Gerade für internationale Studierende ist das eine große Hilfe. Aus eigener Erfahrung kann ich sagen, dass ich in meinem ersten Semester in der Vorlesung oft nur die Hälfte verstanden habe. Mit der Aufzeichnung konnte ich anhalten, ein Wort nachschlagen und weiterhören. Ein weiterer wichtiger Aspekt ist die Flexibilität: Wer arbeitet oder Kinder betreut, verpasst nichts mehr. Das zeigt sich etwa daran, dass in meinem Studiengang gerade die berufstätigen Studierenden die Aufzeichnungen am häufigsten nutzen.\n\nSo viel zu den Vorteilen. Kommen wir nun zu den Nachteilen. Viele Lehrende befürchten, dass die Hörsäle leer bleiben, und diese Sorge ist nicht unbegründet. Wer nur noch Videos schaut, stellt keine Fragen und lernt seine Kommilitonen kaum kennen. Hinzu kommt die Gefahr, dass man alles aufschiebt. Ein Freund von mir wollte sich vor der Klausur vierzig Stunden Videomaterial in einer Woche ansehen. Das hat natürlich nicht funktioniert. Außerdem geht im Video etwas verloren, das sich schwer beschreiben lässt: die Stimmung im Raum und das Gespräch nach der Vorlesung.\n\nDamit komme ich zum Schluss. Zusammenfassend lässt sich sagen, dass Aufzeichnungen das Lernen erleichtern, den Hörsaal aber nicht ersetzen können. Wenn ich die Argumente abwäge, komme ich zu dem Ergebnis, dass Hochschulen ihre Vorlesungen grundsätzlich aufzeichnen sollten, und zwar als Ergänzung und nicht als Ersatz. Für die Zukunft würde ich mir wünschen, dass die Zeit im Hörsaal dann stärker für Fragen und Diskussionen genutzt wird. Vielen Dank für deine Aufmerksamkeit."
     },
     {
      "id": "p5-partner",
@@ -1001,21 +1003,21 @@
      "task": "Ihre Partnerin Aylin hat folgende Präsentation gehalten. Fassen Sie die Präsentation kurz zusammen und stellen Sie anschließend Fragen dazu.\n\n„Mein Thema lautet: Weiterbildung nach dem Studium – ist der Abschluss heute nur noch ein Anfang? Ich gehe in drei Schritten vor: Erst beschreibe ich, was sich verändert hat, dann nenne ich Gründe für und gegen ständige Weiterbildung, und zum Schluss ziehe ich ein Fazit. Früher galt: Man lernt einen Beruf oder studiert, und dieses Wissen reicht für das ganze Arbeitsleben. Das stimmt heute in vielen Branchen nicht mehr. Meine Mutter ist Buchhalterin; in dreißig Jahren musste sie viermal ein völlig neues Programm lernen, und inzwischen erledigt Software einen Teil ihrer früheren Aufgaben. Für Weiterbildung spricht also zunächst, dass Wissen schneller veraltet. Dazu kommt, dass Lernen auch persönlich guttut: Wer sich neue Dinge zutraut, bleibt beweglich und wechselt leichter die Stelle. Es gibt aber auch eine Kehrseite. Weiterbildung kostet Zeit und oft Geld, und beides ist ungleich verteilt. Wer in Vollzeit arbeitet und Kinder hat, kann abends kaum noch einen Kurs besuchen. Außerdem entsteht ein Druck, sich ständig zu verbessern. Manche sammeln Zertifikate, nur um im Lebenslauf etwas vorweisen zu können, ohne wirklich etwas zu lernen. Mein Fazit: Der Abschluss ist tatsächlich nur ein Anfang, aber Weiterbildung darf keine Privatsache sein. Die Arbeitgeber sollten dafür Arbeitszeit zur Verfügung stellen, denn sie profitieren am meisten davon. Vielen Dank.“",
      "seconds": 120,
      "checklist": [
-      "Aufgabengerechtheit: Ich habe Thema, Hauptpunkte und Fazit in etwa einer Minute wiedergegeben und danach mindestens zwei Fragen gestellt.",
-      "Aufgabengerechtheit: Meine Fragen gehen über das Gesagte hinaus und lassen sich nicht mit „ja“ oder „nein“ beantworten.",
+      "Aufgabengerechtheit: Ich habe das Thema und die wichtigsten Punkte in etwa einer Minute wiedergegeben und danach ein bis zwei Fragen gestellt.",
+      "Aufgabengerechtheit: Meine Fragen gehen über das Gesagte hinaus und sind möglichst offen gestellt.",
       "Flüssigkeit: Ich habe ohne längere Pausen gesprochen.",
       "Repertoire: Ich habe in eigenen Worten zusammengefasst und die Verben variiert.",
       "Grammatische Richtigkeit: Nach „dass“ und „ob“ stand das Verb am Ende; das Perfekt war richtig gebildet.",
       "Aussprache und Intonation: Meine Fragen klingen wie Fragen."
      ],
-     "model": "Vielen Dank für deine Präsentation, Aylin. Du hast über Weiterbildung nach dem Studium gesprochen und über die Frage, ob der Abschluss heute nur noch ein Anfang ist. Du hast zunächst erläutert, dass Wissen früher für ein ganzes Arbeitsleben gereicht hat und dass das heute in vielen Branchen nicht mehr gilt. Als Beispiel hast du deine Mutter genannt, die als Buchhalterin mehrmals neue Programme lernen musste. Anschließend bist du auf die Gründe für Weiterbildung eingegangen: Wissen veraltet schneller, und wer lernt, bleibt beweglich. Danach hast du die Kehrseite dargestellt, nämlich dass Zeit und Geld ungleich verteilt sind und dass ein Druck entsteht, Zertifikate zu sammeln. Am Ende bist du zu dem Ergebnis gekommen, dass Weiterbildung keine Privatsache sein darf und dass die Arbeitgeber dafür Arbeitszeit bereitstellen sollten. Dazu hätte ich zwei Fragen. Wenn ich dich richtig verstanden habe, siehst du vor allem die Arbeitgeber in der Pflicht. Welche Rolle sollten deiner Meinung nach die Hochschulen spielen? Und du hast erwähnt, dass manche nur Zertifikate sammeln. Woran erkennt man denn, ob eine Weiterbildung wirklich etwas bringt?"
+     "model": "Vielen Dank für deine Präsentation, Aylin. Du hast über Weiterbildung nach dem Studium gesprochen und über die Frage, ob der Abschluss heute nur noch ein Anfang ist. Du hast zunächst erläutert, dass Wissen früher für ein ganzes Arbeitsleben gereicht hat und dass das heute in vielen Branchen nicht mehr gilt. Als Beispiel hast du deine Mutter genannt, die als Buchhalterin mehrmals neue Programme lernen musste. Anschließend bist du auf die Gründe für Weiterbildung eingegangen: Wissen veraltet schneller, und wer lernt, bleibt beweglich. Danach hast du die Kehrseite dargestellt, nämlich dass Zeit und Geld ungleich verteilt sind und dass ein Druck entsteht, Zertifikate zu sammeln. Besonders bemerkenswert fand ich deine Forderung, dass Weiterbildung keine Privatsache sein darf und dass die Arbeitgeber dafür Arbeitszeit bereitstellen sollten. Dazu hätte ich zwei Fragen. Wenn ich dich richtig verstanden habe, siehst du vor allem die Arbeitgeber in der Pflicht. Welche Rolle sollten deiner Meinung nach die Hochschulen spielen? Und du hast erwähnt, dass manche nur Zertifikate sammeln. Woran erkennt man denn, ob eine Weiterbildung wirklich etwas bringt?"
     },
     {
      "id": "p5-abschluss",
      "type": "info",
      "title": "Auswerten und weiterüben",
      "minutes": 8,
-     "text": "Höre dir deine Aufnahme aus der Prüfungssimulation zweimal an. Beim ersten Mal stoppst du nur die Zeit: Wie lang war die Einleitung, wann hat der Schluss begonnen, wie lang war der ganze Vortrag? Beim zweiten Mal gehst du die Checkliste durch und notierst zu jedem der fünf Kriterien eine Sache, die gelungen ist, und eine, die du verbessern willst.\n\nSo beurteilst du dich ehrlich: Lag dein Vortrag zwischen zweieinhalb und dreieinhalb Minuten, hatte er einen erkennbaren Schluss, und verstehst du in der Aufnahme alles ohne Mühe, dann bist du auf einem guten Weg. Einzelne Fehler sind kein Grund zur Sorge. Bedenklich sind lange Pausen, ein fehlender Schluss und abgelesene Sätze.\n\nAllein üben mit der Aufnahme: Wähle jeden zweiten Tag ein neues Thema, plane es in zwölf Minuten und nimm den Vortrag auf. Am nächsten Tag hörst du dir die Aufnahme an – und zwar als Partnerin oder Partner: Mach dir Stichworte, fasse deinen eigenen Vortrag in einer Minute zusammen und stelle dir zwei Fragen. So trainierst du Teil 1A und 1B mit demselben Material.\n\nÜben zu zweit: Mit einer Tandempartnerin oder einem Tandempartner spielst du die Prüfung vollständig durch: A präsentiert drei Minuten, B fasst zusammen und stellt zwei bis drei Fragen, A antwortet, dann wird getauscht. Gebt euch danach zu jedem Kriterium einen Satz Rückmeldung. Es ist kein Nachteil, wenn die andere Person ebenfalls Deutsch lernt – in der Prüfung ist es genauso.\n\nWeiter geht es mit dem Training „Mündlich 2: Diskussion“ und dann mit den Modelltests auf der Seite „Prüfung“: Dort findest du in jedem Test zwei neue Präsentationsthemen mit Leitpunkten und Anschlussfragen.",
+     "text": "Höre dir deine Aufnahme aus der Prüfungssimulation zweimal an. Beim ersten Mal stoppst du nur die Zeit: Wie lang war die Einleitung, wann hat der Schluss begonnen, wie lang war der ganze Vortrag? Beim zweiten Mal gehst du die Checkliste durch und notierst zu jedem der fünf Kriterien eine Sache, die gelungen ist, und eine, die du verbessern willst.\n\nSo beurteilst du dich ehrlich: Lag dein Vortrag zwischen zweieinhalb und dreieinhalb Minuten, hatte er einen erkennbaren Schluss, und verstehst du in der Aufnahme alles ohne Mühe, dann bist du auf einem guten Weg. Einzelne Fehler sind kein Grund zur Sorge. Bedenklich sind lange Pausen, ein fehlender Schluss und abgelesene Sätze.\n\nAllein üben mit der Aufnahme: Wähle jeden zweiten Tag ein neues Thema, plane es in zwölf Minuten und nimm den Vortrag auf. Am nächsten Tag hörst du dir die Aufnahme an – und zwar als Partnerin oder Partner: Mach dir Stichworte, fasse deinen eigenen Vortrag in einer Minute zusammen und stelle dir zwei Fragen. So trainierst du Teil 1A und 1B mit demselben Material.\n\nÜben zu zweit: Mit einer Tandempartnerin oder einem Tandempartner spielst du die Prüfung vollständig durch: A präsentiert drei Minuten, B fasst zusammen und stellt ein bis zwei Fragen, A antwortet, dann wird getauscht. Gebt euch danach zu jedem Kriterium einen Satz Rückmeldung. Es ist kein Nachteil, wenn die andere Person ebenfalls Deutsch lernt – in der Prüfung ist es genauso.\n\nWeiter geht es mit dem Training „Mündlich 2: Diskussion“ und dann mit den Modelltests auf der Seite „Prüfung“: Dort findest du in jedem Test zwei neue Präsentationsthemen mit Leitpunkten und Anschlussfragen.",
      "rules": [
       {
        "rule": "Zu kurz (unter zweieinhalb Minuten)?",
@@ -1027,7 +1029,7 @@
       },
       {
        "rule": "Die Zusammenfassung wird zur Nacherzählung?",
-       "example": "Beschränke dich auf fünf Sätze: Thema – Punkt 1 – Punkt 2 – Beispiel – Fazit. Danach sofort die Fragen."
+       "example": "Beschränke dich auf fünf Sätze: Thema – Punkt 1 – Punkt 2 – Beispiel – was dir besonders aufgefallen ist. Danach sofort die Fragen."
       },
       {
        "rule": "Dir fallen keine Anschlussfragen ein?",

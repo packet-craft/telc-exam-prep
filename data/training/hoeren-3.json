@@ -4,7 +4,7 @@
  "part": "Hörverstehen, Teil 3",
  "description": "Vom kurzen Vortragsausschnitt zum ganzen Vortrag: Folien vorab lesen, Wegweiser erkennen, knapp notieren und beim Schreiben weiter zuhören.",
  "color": "sky",
- "exam": "In der Prüfung hörst du einmal einen Vortrag von etwa zehn Minuten. Auf den Folien dazu fehlen zehn Angaben, die du beim Hören in Stichwörtern ergänzt. Jede vollständig richtige Notiz bringt 2 Punkte, eine teilweise richtige 1 Punkt, zusammen 20 der 48 Punkte im Hörverstehen.",
+ "exam": "In der Prüfung hörst du einmal einen Vortrag von acht bis zehn Minuten. Auf den Folien dazu fehlen zehn Angaben, die du beim Hören in Stichwörtern ergänzt. Jede vollständig richtige Notiz bringt 2 Punkte, eine teilweise richtige 1 Punkt, zusammen 20 der 48 Punkte im Hörverstehen.",
  "stages": [
   {
    "id": "st1",
@@ -17,7 +17,7 @@
      "type": "info",
      "title": "Was in Teil 3 verlangt wird",
      "minutes": 5,
-     "text": "Im dritten Teil des Hörverstehens hörst du einen Vortrag, wie er an einer Hochschule gehalten wird: eine kurze Begrüßung durch die Moderation, dann spricht eine Fachperson etwa zehn Minuten lang über ihr Thema. Du hörst den Vortrag nur einmal.\n\nVor dir liegen die Folien zu diesem Vortrag. Auf den Folien fehlen zehn Angaben. Deine Aufgabe ist es, diese zehn Lücken beim Hören mit Notizen zu füllen. Es gibt keine Antworten zum Ankreuzen: Du schreibst selbst.\n\nJede Lücke bringt 2 Punkte, zusammen 20 von 48 Punkten im Hörverstehen. Ist eine Notiz nur zum Teil richtig oder unvollständig, gibt es 1 Punkt. Bewertet wird der Inhalt, nicht die Schönheit: Stichwörter genügen, ganze Sätze werden nicht erwartet. Kleine Rechtschreibfehler schaden in der Regel nicht, solange das Wort eindeutig zu erkennen ist.\n\nDas Schwierige an diesem Teil ist nicht das Verstehen allein, sondern das Gleichzeitige: Du liest die Folie, hörst zu und schreibst, während der Vortrag weiterläuft. Genau das übst du in dieser Strecke, Schritt für Schritt.",
+     "text": "Im dritten Teil des Hörverstehens hörst du einen Vortrag, wie er an einer Hochschule gehalten wird: eine kurze Begrüßung durch die Moderation, dann spricht eine Fachperson acht bis zehn Minuten lang über ihr Thema. Du hörst den Vortrag nur einmal.\n\nVor dir liegen die Folien zu diesem Vortrag. Auf den Folien fehlen zehn Angaben. Deine Aufgabe ist es, diese zehn Lücken beim Hören mit Notizen zu füllen. Es gibt keine Antworten zum Ankreuzen: Du schreibst selbst.\n\nJede Lücke bringt 2 Punkte, zusammen 20 von 48 Punkten im Hörverstehen. Ist eine Notiz nur zum Teil richtig oder unvollständig, gibt es 1 Punkt. Bewertet wird der Inhalt, nicht die Schönheit: Stichwörter genügen, ganze Sätze werden nicht erwartet. Kleine Rechtschreibfehler schaden in der Regel nicht, solange das Wort eindeutig zu erkennen ist.\n\nDas Schwierige an diesem Teil ist nicht das Verstehen allein, sondern das Gleichzeitige: Du liest die Folie, hörst zu und schreibst, während der Vortrag weiterläuft. Genau das übst du in dieser Strecke, Schritt für Schritt.",
      "rules": [
       {
        "rule": "Die Lücken folgen der Reihenfolge des Vortrags.",
@@ -87,7 +87,7 @@
      "kind": "hv3",
      "title": "Ein erster kurzer Vortrag",
      "minutes": 8,
-     "intro": "Ein Ausschnitt von etwa 180 Wörtern, eine Folie, drei Lücken. Lies zuerst die Folie und überlege bei jeder Lücke, was fehlt: eine Zahl, ein Begriff, ein Grund? Höre dann zu und schreibe Stichwörter. Die Hinweise helfen dir, wenn du eine Lücke nicht füllen konntest.",
+     "intro": "Ein Ausschnitt von etwa 180 Wörtern, eine Folie, drei Lücken. Lies zuerst die Folie und überlege bei jeder Lücke, was fehlt: eine Zahl, ein Begriff, ein Grund? Höre dann zu und schreibe Stichwörter. Die Hilfen helfen dir, wenn du eine Lücke nicht füllen konntest.",
      "hints": [
       "Lücke 1: Der Professor nennt zuerst, woran „viele denken“ (Flugzeuge, Baustellen). Die gesuchte Quelle kommt nach „jedoch“.",
       "Lücke 2: Hier fehlt eine Zahl mit Einheit. Die Einheit für Lautstärke heißt „Dezibel“.",
@@ -461,7 +461,7 @@
      "type": "info",
      "title": "Notieren wie ein Profi",
      "minutes": 8,
-     "text": "Eine gute Notiz ist kurz, eindeutig und vollständig. Kurz, weil der Vortrag weiterläuft. Eindeutig, weil eine andere Person sie verstehen muss. Vollständig, weil nur die ganze Information 2 Punkte bringt.\n\nSchreibe Stichwörter, vor allem Substantive. Artikel, Hilfsverben und Füllwörter lässt du weg. Aus „Der Boden ist in der Stadt versiegelt, und deshalb kann das Wasser nicht verdunsten“ wird „Boden versiegelt → keine Verdunstung“.\n\nVerwende Zeichen und Abkürzungen, die jeder versteht: Pfeile für „steigt“, „sinkt“ und „führt zu“, das Prozentzeichen, „Mio.“ und „Mrd.“, „J.“ für Jahre. Eigene Geheimzeichen sind riskant, denn am Ende muss die Notiz lesbar sein.\n\nZahlen schreibst du immer als Ziffern und immer mit Einheit oder Bezug. „55“ allein kann vieles heißen, „55 Dezibel“ ist eine Information. Bei Zahlen aus dem Deutschen lauert außerdem der Zahlendreher: „vierundfünfzig“ ist 54, nicht 45. Schreibe erst die Einerstelle rechts, dann die Zehnerstelle links davor, oder warte, bis die Zahl zu Ende gesprochen ist.\n\nBei Fachbegriffen schreibst du, was du hörst. Viele Fachwörter sind aus bekannten Teilen zusammengesetzt. Wenn du die Teile erkennst, kannst du das Wort schreiben, auch wenn du es noch nie gesehen hast.",
+     "text": "Eine gute Notiz ist kurz, eindeutig und vollständig. Kurz, weil der Vortrag weiterläuft. Eindeutig, weil eine andere Person sie verstehen muss. Vollständig, weil nur die ganze Information 2 Punkte bringt.\n\nSchreibe Stichwörter, vor allem Substantive. Artikel, Hilfsverben und Füllwörter lässt du weg. Aus „Der Boden ist in der Stadt versiegelt, und deshalb kann das Wasser nicht verdunsten“ wird „Boden versiegelt → keine Verdunstung“.\n\nVerwende Zeichen und Abkürzungen, die jeder versteht: Pfeile für „steigt“, „sinkt“ und „führt zu“, das Prozentzeichen, „Mio.“ und „Mrd.“, „J.“ für Jahre. Eigene Geheimzeichen sind riskant, denn am Ende muss die Notiz lesbar sein.\n\nZahlen schreibst du immer als Ziffern und immer mit Einheit oder Bezug. „55“ allein kann vieles heißen, „55 Dezibel“ ist eine Information. Bei deutschen Zahlen lauert außerdem der Zahlendreher: „vierundfünfzig“ ist 54, nicht 45. Schreibe erst die Einerstelle rechts, dann die Zehnerstelle links davor, oder warte, bis die Zahl zu Ende gesprochen ist.\n\nBei Fachbegriffen schreibst du, was du hörst. Viele Fachwörter sind aus bekannten Teilen zusammengesetzt. Wenn du die Teile erkennst, kannst du das Wort schreiben, auch wenn du es noch nie gesehen hast.",
      "rules": [
       {
        "rule": "Stichwörter statt Sätze: höchstens vier, fünf Wörter.",
@@ -609,7 +609,7 @@
         "Klimanlagen",
         "Klima Anlagen"
        ],
-       "explanation": "Deutsche Zusammensetzungen schreibt man in einem Wort, und kein Buchstabe fällt weg: Klima + Anlagen = Klimaanlagen."
+       "explanation": "Deutsche Zusammensetzungen schreibt man in einem Wort. Treffen dabei gleiche Buchstaben zusammen, bleiben alle erhalten: Klima + Anlagen = Klimaanlagen."
       },
       {
        "question": "Du hörst ein Fachwort, das du nicht kennst, etwa „Evapotranspiration“. Was tust du?",
@@ -694,7 +694,7 @@
      "kind": "hv3",
      "title": "Vortrag mit Hilfen: Verstecktes Wasser",
      "minutes": 14,
-     "intro": "Ein Vortrag von gut 300 Wörtern, drei Folien, fünf Lücken. Lies zuerst eine Minute lang die Folien: erst die Überschriften, dann die Zeilen mit Lücken. Was fehlt jeweils, eine Zahl, ein Begriff, eine Ursache? Höre den Vortrag einmal. Öffne die Hinweise erst danach.",
+     "intro": "Ein Vortrag von gut 300 Wörtern, drei Folien, fünf Lücken. Lies zuerst eine Minute lang die Folien: erst die Überschriften, dann die Zeilen mit Lücken. Was fehlt jeweils, eine Zahl, ein Begriff, eine Ursache? Höre den Vortrag einmal. Öffne die Hilfen erst danach.",
      "hints": [
       "Lücke 1: Gesucht ist ein Fachbegriff. Achte auf „… bezeichnet man als …“.",
       "Lücke 2: Zwei Zahlen stehen sich gegenüber: „nicht 125, sondern …“. Die erste steht schon auf der Folie.",
@@ -910,7 +910,7 @@
       {
        "parts": [
         "Man könnte meinen, längere Öffnungszeiten brächten mehr Besucher ins Museum.",
-        "Unsere Zählungen zeigen jedoch das Gegenteil: Die Besucherzahl blieb gleich.",
+        "Unsere Zählungen bestätigen das jedoch nicht: Die Besucherzahl blieb gleich.",
         "Entscheidend ist vielmehr der Eintrittspreis.",
         "Lassen Sie mich das an einem Beispiel verdeutlichen: Am kostenlosen Sonntag kommen dreimal so viele Menschen."
        ],
@@ -932,7 +932,7 @@
   {
    "id": "st4",
    "title": "Fast allein",
-   "goal": "Ich kann bei einem längeren Vortrag mit vier Folien sieben Lücken ohne Hinweise füllen und meine Notizen selbst bewerten.",
+   "goal": "Ich kann bei einem längeren Vortrag mit vier Folien sieben Lücken ohne Hilfen füllen und meine Notizen selbst bewerten.",
    "help": "wenig",
    "steps": [
     {
@@ -1204,7 +1204,7 @@
      "type": "info",
      "title": "Die Bedingungen",
      "minutes": 3,
-     "text": "Jetzt arbeitest du wie in der Prüfung: ein Vortrag in voller Länge, sechs Folien, zehn Lücken, keine Hinweise, kein zweites Hören.\n\nSorge dafür, dass du etwa fünfzehn Minuten ungestört bist. Lies die Folien zwei Minuten lang: zuerst alle Überschriften, dann die Zeilen mit Lücken. Starte den Vortrag und halte ihn nicht an. Schreibe Stichwörter. Wenn der Vortrag zu Ende ist, hast du noch zwei Minuten, um deine Notizen lesbar zu machen und offene Lücken aus dem Zusammenhang zu füllen. Erst dann siehst du dir die Lösungen an.",
+     "text": "Jetzt arbeitest du wie in der Prüfung: ein Vortrag in voller Länge, sechs Folien, zehn Lücken, keine Hilfen, kein zweites Hören.\n\nSorge dafür, dass du etwa fünfzehn Minuten ungestört bist. Lies die Folien zwei Minuten lang: zuerst alle Überschriften, dann die Zeilen mit Lücken. Starte den Vortrag und halte ihn nicht an. Schreibe Stichwörter. Wenn der Vortrag zu Ende ist, hast du noch zwei Minuten, um deine Notizen lesbar zu machen und offene Lücken aus dem Zusammenhang zu füllen. Erst dann siehst du dir die Lösungen an.",
      "rules": [
       {
        "rule": "Keine Lücke bleibt leer.",
@@ -1263,7 +1263,7 @@
        },
        {
         "speaker": "B",
-        "text": "Die zweite große Quelle ist die Tierhaltung. Weltweit, so die Schätzungen, werden mehr Antibiotika an Tiere verabreicht als an Menschen, und zwar oft nicht an kranke, sondern vorbeugend an gesunde Tiere. In der Europäischen Union ist der Einsatz als Wachstumsförderer seit 2006 verboten, in vielen anderen Regionen nicht. Und Bakterien kennen keine Grenzen: Sie reisen mit Lebensmitteln, mit dem Abwasser und mit Flugpassagieren um die Welt."
+        "text": "Die zweite große Quelle ist die Tierhaltung. Weltweit, so die Schätzungen, werden Tieren mehr Antibiotika verabreicht als Menschen, und zwar oft nicht kranken, sondern vorbeugend gesunden Tieren. In der Europäischen Union ist der Einsatz als Wachstumsförderer seit 2006 verboten, in vielen anderen Regionen nicht. Und Bakterien kennen keine Grenzen: Sie reisen mit Lebensmitteln, mit dem Abwasser und mit Flugpassagieren um die Welt."
        },
        {
         "speaker": "B",
@@ -1296,10 +1296,12 @@
           "label": "Keine grundlegend neue Wirkstoffklasse mehr seit:",
           "solution": "Ende der 1980er-Jahre",
           "accept": [
-           "80",
-           "1980",
-           "1980er",
-           "achtzig"
+           "ende 80",
+           "ende 1980",
+           "ende achtzig",
+           "späte 80",
+           "späte 1980",
+           "späte achtzig"
           ]
          }
         ]
@@ -1334,8 +1336,7 @@
           "solution": "horizontaler Gentransfer",
           "accept": [
            "gen transfer",
-           "gen tranfer",
-           "horizontal"
+           "gen tranfer"
           ]
          }
         ]
@@ -1405,8 +1406,7 @@
            "verdien",
            "profit",
            "finanz",
-           "ökonom",
-           "geld"
+           "ökonom"
           ]
          },
          "Idee: feste Vergütung nach dem Prinzip eines Abonnements"

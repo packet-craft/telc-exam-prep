@@ -82,8 +82,8 @@
     {
       "id": "kultur-deutschland-g4",
       "source": "Vermutlich hat der neue Nachbar die Hausordnung noch nicht gelesen.",
-      "text": "Der neue Nachbar {dürfte} die Hausordnung noch nicht gelesen {haben}.",
-      "explanation": "„dürfte“ drückt eine Vermutung aus (= vermutlich, wahrscheinlich). Vergangenheit: Modalverb + Partizip II + haben."
+      "text": "Der neue Nachbar {dürfte|wird} die Hausordnung noch nicht gelesen {haben}.",
+      "explanation": "„dürfte“ drückt eine Vermutung aus (= vermutlich, wahrscheinlich). Vergangenheit: Modalverb + Partizip II + haben. Auch möglich: „wird … gelesen haben“ (Futur II als Vermutung)."
     },
     {
       "id": "kultur-deutschland-g5",

@@ -63,7 +63,7 @@
         { "rule": "sowohl … als auch: beides gilt (Aufzählung, etwas formeller als „und“)", "example": "Im Nationalpark wachsen sowohl Buchen als auch Kiefern." },
         { "rule": "nicht nur …, sondern auch: beides gilt, das Zweite wird betont; Komma vor „sondern“", "example": "Der Wald speichert nicht nur Wasser, sondern kühlt auch die Luft." },
         { "rule": "weder … noch: beides gilt nicht; kein zusätzliches „nicht“ oder „kein“", "example": "Meena hat weder Handschuhe noch eine Mütze dabei." },
-        { "rule": "entweder … oder: nur eins von beiden (Alternative)", "example": "Entweder nehmen wir die Fähre, oder wir laufen bis Wehlen." },
+        { "rule": "entweder … oder: nur eins von beiden (Alternative). „entweder“ steht auf Position 1 (Entweder nehmen wir …) oder davor auf Position 0 (Entweder wir nehmen …)", "example": "Entweder nehmen wir die Fähre, oder wir laufen bis Wehlen." },
         { "rule": "zwar …, aber: Einschränkung; das Wichtige steht im aber-Teil; Komma vor „aber“", "example": "Der Aufstieg ist zwar steil, aber die Aussicht entschädigt für alles." },
         { "rule": "einerseits …, andererseits: zwei Seiten abwägen; nach „andererseits“ folgt direkt das Verb", "example": "Einerseits ist das Totholz ein trauriger Anblick, andererseits leben darin unzählige Tiere." },
         { "rule": "mal …, mal: etwas wechselt ständig", "example": "Mal scheint die Sonne, mal fällt Graupel." },
@@ -79,7 +79,7 @@
           ["Hauptsatz mit „umso“", "umso größer", "ist (Verb!)", "die Brandgefahr."]
         ]
       },
-      "tip": "Nach „desto“ und „umso“ steht immer zuerst der Komparativ und gleich danach das Verb: „desto schneller geht sie“, nicht „desto sie geht schneller“. Bei „weder … noch“ ist der Satz schon verneint: „Ich habe weder Zeit noch Lust“, nie „Ich habe nicht weder Zeit …“.",
+      "tip": "Nach „desto“ und „umso“ steht zuerst der Komparativ (mit seinem Nomen, falls er zu einem gehört: „desto mehr Regen fällt“) und gleich danach das Verb: „desto schneller geht sie“, nicht „desto sie geht schneller“. Bei „weder … noch“ ist der Satz schon verneint: „Ich habe weder Zeit noch Lust“, nie „Ich habe nicht weder Zeit …“.",
       "lead": "Ergänze die Konnektoren aus den Regeln. Über manchen Lücken steht der Satz, den du umformen sollst; in Klammern steht das Adjektiv, das du steigern sollst.",
       "items": [
         { "text": "Im Nationalpark darf man {weder} Feuer machen {noch} die markierten Wege verlassen.", "explanation": "weder … noch: Beides ist verboten. Der Satz enthält kein weiteres „nicht“." },
@@ -113,7 +113,7 @@
       "title": "Regen, Rucksack, Wetter",
       "minutes": 6,
       "focus": "Das deutsche R: gesprochen und vokalisiert",
-      "explanation": "Im Tamil und im Malayalam wird das R mit der Zungenspitze gebildet: Sie schlägt oder rollt vorn am Gaumen. Das deutsche Standard-R entsteht dagegen ganz hinten im Rachen, die Zungenspitze bleibt dabei unten liegen. Ein gerolltes R wird zwar überall verstanden, klingt aber sofort nach Akzent.\n\nNoch wichtiger ist die zweite Regel: Am Silbenende wird das R meist gar nicht als Konsonant gesprochen. Nach einem langen Vokal (Uhr, hier, Natur) und in der Endung -er (Wetter, Wasser, wandern) wird es zu einem schwachen, kurzen „a“. „Wetter“ klingt also fast wie „Wetta“. Folgt aber ein Vokal, kehrt das R zurück: Wanderung, Tiere, hören.",
+      "explanation": "Im Tamil und im Malayalam wird das R mit der Zungenspitze gebildet: Sie schlägt oder rollt vorn am Gaumen. Das deutsche Standard-R entsteht dagegen ganz hinten im Rachen, die Zungenspitze bleibt dabei unten liegen. Ein gerolltes Zungenspitzen-R ist kein Fehler (in Bayern, Österreich und der Schweiz ist es üblich), in Leipzig hörst du aber fast nur das Rachen-R.\n\nNoch wichtiger ist die zweite Regel: Am Silbenende wird das R meist gar nicht als Konsonant gesprochen. Nach einem langen Vokal (Uhr, hier, Natur) und in der Endung -er (Wetter, Wasser, wandern) wird es zu einem schwachen, kurzen „a“. „Wetter“ klingt also fast wie „Wetta“. Folgt aber ein Vokal, kehrt das R zurück: Wanderung, Tiere, hören.",
       "tip": "Sag „ach“ und halte das „ch“ fest. Jetzt gib an derselben Stelle Stimme dazu, ganz ohne Druck: Das ist das deutsche R. Es fühlt sich an wie leises Gurgeln ohne Wasser. Die Zungenspitze liegt die ganze Zeit hinter den unteren Zähnen. Für die Endung -er: einfach ein kurzes, unbetontes „a“ sprechen und die Zunge ruhen lassen.",
       "items": [
         { "text": "der Regen – der Rucksack – der Rand", "note": "R am Wortanfang: hinten im Rachen, nicht gerollt" },
@@ -196,7 +196,7 @@
         { "parts": ["Weder", "der Regen", "noch", "der steile Aufstieg", "kann", "sie", "aufhalten."], "also": [["Weder", "der steile Aufstieg", "noch", "der Regen", "kann", "sie", "aufhalten."]], "explanation": "„weder … noch“ verbindet hier zwei Subjekte; zusammen stehen sie auf Position 1, danach folgt das Verb." },
         { "parts": ["Im Nationalpark", "darf", "man", "nicht nur", "wandern,", "sondern", "auch", "klettern."], "explanation": "„nicht nur“ steht vor dem ersten Infinitiv, „sondern auch“ vor dem zweiten. Das Modalverb bleibt auf Position 2." },
         { "parts": ["Entweder", "nehmen wir", "die Fähre,", "oder", "wir laufen", "bis Wehlen."], "explanation": "Nach „entweder“ auf Position 1 folgt das Verb. „oder“ steht auf Position 0, danach kommt das Subjekt." },
-        { "parts": ["Je besser", "Meena", "sich", "auf den Weg", "konzentriert,", "desto seltener", "stolpert", "sie."], "explanation": "sich konzentrieren auf + Akk. Im je-Teil steht das Verb am Ende, im desto-Teil direkt nach dem Komparativ." }
+        { "parts": ["Je besser", "Meena", "sich", "auf den Weg", "konzentriert,", "desto seltener", "stolpert", "sie."], "also": [["Je besser", "sich", "Meena", "auf den Weg", "konzentriert,", "desto seltener", "stolpert", "sie."]], "explanation": "sich konzentrieren auf + Akk. Im je-Teil steht das Verb am Ende, im desto-Teil direkt nach dem Komparativ." }
       ],
       "uses": ["vp-043"]
     },
@@ -399,7 +399,7 @@
       "minutes": 5,
       "text": "Mach in den nächsten Tagen einen Spaziergang von zwanzig Minuten, im Park, am Fluss oder im Wald. Das Handy bleibt in der Tasche. Benenne unterwegs zehn Dinge laut auf Deutsch und sag zu jedem einen Satz.",
       "points": [
-        "Nenn jedes Ding mit Artikel und einem Adjektiv: „eine alte Buche“, „ein nasser Weg“, „kalter Wind“.",
+        "Nenn jedes Ding mit Artikel und einem Adjektiv: „eine alte Buche“, „ein nasser Weg“, „ein kalter Wind“.",
         "Bilde zu mindestens drei Dingen einen Satz mit „je … desto“: „Je näher ich dem Fluss komme, desto kühler wird es.“",
         "Beschreib das Wetter mit „weder … noch“ oder „mal … mal“ und achte beim Sprechen auf das R: Regen hinten im Rachen, Wetter mit „a“ am Ende.",
         "Wenn du ein Schild oder eine Infotafel siehst: Lies sie laut und such einen zweiteiligen Konnektor."

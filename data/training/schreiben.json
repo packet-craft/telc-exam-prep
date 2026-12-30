@@ -4,7 +4,7 @@
  "part": "Schriftlicher Ausdruck",
  "description": "Von den ersten Redemitteln bis zum ganzen Prüfungstext: Du lernst den Bauplan einer Erörterung, übst jeden Textteil einzeln und schreibst am Ende allein, in 70 Minuten, mindestens 350 Wörter.",
  "color": "mint",
- "exam": "In der Prüfung: 70 Minuten, zwei Themen zur Wahl, ein argumentativer Text (Erörterung oder Stellungnahme) von mindestens 350 Wörtern, ohne Hilfsmittel.\n\nBewertet wird nach vier Kriterien – Aufgabengerechtheit, Korrektheit, Repertoire und Kommunikative Gestaltung –, jeweils von A bis D. Insgesamt gibt es bis zu 48 Punkte.",
+ "exam": "In der Prüfung: 70 Minuten, zwei Themen zur Wahl – jeweils ein Stichwort mit zwei gegensätzlichen Zitaten –, ein argumentativer Text (Erörterung oder Stellungnahme) von mindestens 350 Wörtern, ohne Hilfsmittel.\n\nBewertet wird nach vier Kriterien – Aufgabengerechtheit, Korrektheit, Repertoire und Kommunikative Gestaltung –, jeweils von A bis D. Insgesamt gibt es bis zu 48 Punkte.",
  "stages": [
   {
    "id": "st1",
@@ -17,15 +17,15 @@
      "type": "info",
      "title": "Was dich erwartet: 70 Minuten, ein Thema, ein Text",
      "minutes": 6,
-     "text": "Im Schriftlichen Ausdruck bekommst du zwei Themen und wählst eines davon. Dazu schreibst du in 70 Minuten einen argumentativen Text von mindestens 350 Wörtern – eine Erörterung oder Stellungnahme. Hilfsmittel wie Wörterbuch oder Handy sind nicht erlaubt. Für den Text gibt es bis zu 48 Punkte.\n\nJedes Thema besteht aus zwei Teilen: einer kurzen Aussage, die ein strittiges Problem beschreibt, und einer Arbeitsanweisung, die dir sagt, was du tun sollst. Eine Erörterung ist kein Erlebnisbericht und kein Brief: Du stellst Argumente dar, wägst sie gegeneinander ab und kommst zu einem begründeten Urteil. Die Leserin soll am Ende wissen, was du denkst und warum.\n\nDer Text hat immer drei Teile: eine Einleitung, die zum Thema hinführt, einen Hauptteil mit Argumenten und Gegenargumenten und einen Schluss mit deiner Position. In diesem Kurs baust du diese Teile einzeln auf und setzt sie dann zusammen.",
+     "text": "Im Schriftlichen Ausdruck bekommst du zwei Themen und wählst eines davon. Dazu schreibst du in 70 Minuten einen argumentativen Text von mindestens 350 Wörtern – eine Erörterung oder Stellungnahme. Hilfsmittel wie Wörterbuch oder Handy sind nicht erlaubt. Für den Text gibt es bis zu 48 Punkte.\n\nDie Aufgabe ist knapp gehalten. Jedes Thema besteht aus einem Stichwort, zum Beispiel „Gruppenarbeit“, das du „in einer Seminararbeit aus unterschiedlichen Perspektiven beleuchten“ sollst, und aus zwei kurzen Zitaten, die gegensätzliche Meinungen dazu ausdrücken. Die Zitate dienen nur zur Orientierung; du darfst auch andere Aspekte behandeln. Die Anweisung ist immer dieselbe: einen eigenen Standpunkt erarbeiten, überzeugend argumentieren, Beispiele anführen und den Text in Einleitung, Hauptteil und Schluss gliedern. Die Streitfrage musst du also selbst formulieren. In den ersten Stufen dieses Kurses ist sie schon vorgegeben, damit du dich auf den Aufbau konzentrieren kannst; ab der Stufe mit Leitfragen arbeitest du mit Aufgaben im Prüfungsformat. Eine Erörterung ist kein Erlebnisbericht und kein Brief: Du stellst Argumente dar, wägst sie gegeneinander ab und kommst zu einem begründeten Urteil. Die Leserin soll am Ende wissen, was du denkst und warum.\n\nDer Text hat immer drei Teile: eine Einleitung, die zum Thema hinführt, einen Hauptteil mit Argumenten und Gegenargumenten und einen Schluss mit deiner Position. In diesem Kurs baust du diese Teile einzeln auf und setzt sie dann zusammen.",
      "rules": [
       {
        "rule": "Lies beide Themen und entscheide dich in zwei Minuten. Wähle das Thema, zu dem dir sofort Argumente und Beispiele einfallen – nicht das, das dich am meisten interessiert.",
        "example": "Zu „Pflichtpraktikum“ fallen dir drei Argumente und ein eigenes Erlebnis ein, zu „Forschungsfinanzierung“ nur eine Meinung: Nimm das Praktikum."
       },
       {
-       "rule": "Unterstreiche in der Arbeitsanweisung jedes Verb. Jedes Verb ist ein Auftrag, den dein Text erfüllen muss.",
-       "example": "„Erörtern Sie Vor- und Nachteile und nehmen Sie begründet Stellung.“ → drei Aufträge: Vorteile, Nachteile, eigene Position mit Begründung."
+       "rule": "Mach aus dem Stichwort eine Streitfrage. Die beiden Zitate zeigen dir die Pole, zwischen denen sich dein Text bewegt.",
+       "example": "Thema „Gruppenarbeit“, Zitate „kostet nur Zeit“ und „bietet dem Einzelnen mehr Möglichkeiten“ → Streitfrage: Lernt man in der Gruppe mehr als allein? Dein Text braucht beide Sichtweisen, Beispiele und deinen eigenen Standpunkt."
       },
       {
        "rule": "350 Wörter sind die Untergrenze. Wer deutlich darunter bleibt, verliert Punkte; wer 600 schreibt, hat keine Zeit mehr zum Korrigieren. Ziel: 370 bis 420 Wörter.",
@@ -43,14 +43,14 @@
        "explanation": "Falsch: Du bekommst zwei Themen und wählst eines davon aus."
       },
       {
-       "question": "Die Anweisung lautet: „Wägen Sie die Argumente ab und begründen Sie Ihre Position.“ Was fehlt in einem Text, der nur erklärt, warum die Verfasserin dafür ist?",
+       "question": "Du sollst das Thema „aus unterschiedlichen Perspektiven beleuchten“ und deinen eigenen Standpunkt darlegen. Was fehlt in einem Text, der nur erklärt, warum die Verfasserin dafür ist?",
        "options": [
         "die Darstellung der Gegenseite",
         "eine persönliche Anrede",
         "eine Überschrift mit Datum"
        ],
        "answer": 0,
-       "explanation": "„Abwägen“ heißt, beide Seiten zu zeigen. Ein Text ohne Gegenargumente erfüllt nur die Hälfte der Aufgabe. Anrede und Datum gehören in einen Brief, nicht in eine Erörterung."
+       "explanation": "„Aus unterschiedlichen Perspektiven“ heißt, beide Seiten zu zeigen. Ein Text ohne Gegenargumente erfüllt nur die Hälfte der Aufgabe. Anrede und Datum gehören in einen Brief, nicht in eine Erörterung."
       },
       {
        "question": "Welcher Zeitplan ist für die 70 Minuten sinnvoll?",
@@ -169,7 +169,7 @@
         "Er fasst die Argumente zusammen."
        ],
        "answer": 0,
-       "explanation": "„Im Folgenden soll … erörtert werden“ blickt nach vorn: Der Satz sagt, was der Text tun wird. Eine Meinung enthält er noch nicht – sie gehört nicht in die Einleitung."
+       "explanation": "„Im Folgenden soll … erörtert werden“ blickt nach vorn: Der Satz sagt, was der Text tun wird. Eine Meinung enthält er noch nicht – sie gehört beim dialektischen Aufbau nicht in die Einleitung."
       },
       {
        "question": "„Für eine Anwesenheitspflicht spricht zunächst, dass Seminare vom Austausch leben.“",
@@ -238,14 +238,14 @@
      "type": "info",
      "title": "Zehn Minuten Planung: Aufgabe zerlegen, Stoff sammeln, gliedern",
      "minutes": 12,
-     "text": "Die ersten zehn Minuten entscheiden über den Text. Wer plant, schreibt danach schneller, wiederholt sich nicht und vergisst keinen Teil der Aufgabe. Am Beispiel: „Viele Hochschulen zeichnen ihre Vorlesungen auf und stellen sie online bereit. Manche fordern, dies zur Pflicht zu machen. Erörtern Sie Vor- und Nachteile und nehmen Sie begründet Stellung.“\n\nSchritt 1 – die Aufgabe zerlegen (2 Minuten). Schlüsselwörter: „Vorlesungen aufzeichnen“, „online bereitstellen“, „zur Pflicht machen“. Aufträge: Vorteile, Nachteile, Stellung mit Begründung. Die strittige Frage in deinen eigenen Worten: Sollten Hochschulen verpflichtet werden, alle Vorlesungen aufzuzeichnen?\n\nSchritt 2 – Stoff sammeln (4 Minuten). Zeichne zwei Spalten und schreibe Stichwörter, keine Sätze. Pro: Wiederholen vor Prüfungen; Studierende mit Job, Kind oder Krankheit; Nichtmuttersprachler können anhalten und nachschlagen. Contra: leere Hörsäle, weniger Austausch; man schiebt das Anschauen auf; Lehrende sprechen weniger frei, wenn alles gespeichert wird. Frage bei jedem Stichwort: Wer ist betroffen – Studierende, Lehrende, Hochschule, Gesellschaft? So findest du auch Argumente, wenn dir zuerst nichts einfällt. Notiere zu jedem Argument ein Beispiel.\n\nSchritt 3 – auswählen und gliedern (4 Minuten). Streiche schwache Punkte: Zwei bis drei Argumente pro Seite genügen. Dann entscheide dich für einen Aufbau. Lautet die Anweisung „Erörtern Sie Vor- und Nachteile“, brauchst du den dialektischen Aufbau: Beide Seiten bekommen eigene Absätze, danach wägst du ab. Die sichere Reihenfolge ist die der Aufgabe – erst die Vorteile, dann die Nachteile, dann dein Urteil; sie passt besonders gut, wenn deine Position ein „Ja, aber“ ist. Hast du eine eindeutige Meinung, ist eine zweite Reihenfolge noch überzeugender: erst die Seite, der du nicht zustimmst, dann deine eigene – so endet der Hauptteil mit den Argumenten, die zu deinem Urteil führen. Lautet die Anweisung nur „Begründen Sie Ihre Meinung“, genügt der lineare Aufbau: Du reihst die Argumente für deine Position, vom schwächsten zum stärksten, und entkräftest mindestens einen Einwand.\n\nDer Zeitplan für die 70 Minuten: 10 Minuten planen – 50 Minuten schreiben – 10 Minuten korrigieren. Schreibe gleich ins Reine; zum Abschreiben reicht die Zeit nicht.",
+     "text": "Die ersten zehn Minuten entscheiden über den Text. Wer plant, schreibt danach schneller, wiederholt sich nicht und vergisst keinen Teil der Aufgabe. Am Beispiel: „Viele Hochschulen zeichnen ihre Vorlesungen auf und stellen sie online bereit. Manche fordern, dies zur Pflicht zu machen. Erörtern Sie Vor- und Nachteile und nehmen Sie begründet Stellung.“\n\nSchritt 1 – die Aufgabe zerlegen (2 Minuten). Schlüsselwörter: „Vorlesungen aufzeichnen“, „online bereitstellen“, „zur Pflicht machen“. Aufträge: Vorteile, Nachteile, Stellung mit Begründung. Die strittige Frage in deinen eigenen Worten: Sollten Hochschulen verpflichtet werden, alle Vorlesungen aufzuzeichnen?\n\nSchritt 2 – Stoff sammeln (4 Minuten). Zeichne zwei Spalten und schreibe Stichwörter, keine Sätze. Pro: Wiederholen vor Prüfungen; Studierende mit Job, Kind oder Krankheit; Nichtmuttersprachler können anhalten und nachschlagen. Contra: leere Hörsäle, weniger Austausch; man schiebt das Anschauen auf; Lehrende sprechen weniger frei, wenn alles gespeichert wird. Frage bei jedem Stichwort: Wer ist betroffen – Studierende, Lehrende, Hochschule, Gesellschaft? So findest du auch Argumente, wenn dir zuerst nichts einfällt. Notiere zu jedem Argument ein Beispiel.\n\nSchritt 3 – auswählen und gliedern (4 Minuten). Streiche schwache Punkte: Zwei bis drei Argumente pro Seite genügen. Dann entscheide dich für einen Aufbau. In der Prüfung sollst du das Thema „aus unterschiedlichen Perspektiven beleuchten“; dafür brauchst du den dialektischen Aufbau: Beide Seiten bekommen eigene Absätze, danach wägst du ab. Die sichere Reihenfolge ist: erst die Vorteile, dann die Nachteile, dann dein Urteil; sie passt besonders gut, wenn deine Position ein „Ja, aber“ ist. Hast du eine eindeutige Meinung, ist eine zweite Reihenfolge noch überzeugender: erst die Seite, der du nicht zustimmst, dann deine eigene – so endet der Hauptteil mit den Argumenten, die zu deinem Urteil führen. Beim linearen Aufbau reihst du nur die Argumente für deine Position, vom schwächsten zum stärksten, und entkräftest mindestens einen Einwand. Er passt zu Aufgaben, die allein nach deiner Meinung fragen; für die Prüfung ist er die zweite Wahl, weil dort mehrere Perspektiven verlangt sind.\n\nDer Zeitplan für die 70 Minuten: 10 Minuten planen – 50 Minuten schreiben – 10 Minuten korrigieren. Schreibe gleich ins Reine; zum Abschreiben reicht die Zeit nicht.",
      "rules": [
       {
        "rule": "Dialektischer Aufbau (Pro und Contra): Einleitung – die eine Seite – die andere Seite – Abwägung und Position – Schluss. Bei einer eindeutigen Meinung steht die Gegenseite zuerst.",
        "example": "Du bist klar für die Aufzeichnungspflicht: erst „leere Hörsäle“ und „Aufschieben“, dann „Wiederholen“ und „Vereinbarkeit mit Job und Familie“."
       },
       {
-       "rule": "Linearer Aufbau (steigernd): Einleitung mit deiner These – Argument 1 (wichtig) – Argument 2 (wichtiger) – Argument 3 (am wichtigsten) – ein Einwand und seine Entkräftung – Schluss.",
+       "rule": "Linearer Aufbau (steigernd; nur hier steht deine These schon in der Einleitung): Einleitung mit deiner These – Argument 1 (wichtig) – Argument 2 (wichtiger) – Argument 3 (am wichtigsten) – ein Einwand und seine Entkräftung – Schluss.",
        "example": "„Zunächst … Darüber hinaus … Vor allem aber …“ – das stärkste Argument steht zuletzt, weil man sich an das Letzte am besten erinnert."
       },
       {
@@ -293,7 +293,7 @@
         "Ich finde Aufzeichnungen gut"
        ],
        "answer": 0,
-       "explanation": "Nur die erste Notiz enthält Behauptung, Begründung und Beispiel. „Modern“ und „gut“ sind bloße Wertungen ohne Begründung."
+       "explanation": "Nur die Notiz zu den Berufstätigen enthält Behauptung, Begründung und Beispiel. „Modern“ und „gut“ sind bloße Wertungen ohne Begründung."
       }
      ]
     }
@@ -310,12 +310,12 @@
      "type": "redemittel",
      "title": "Redemittel für die Einleitung",
      "minutes": 6,
-     "intro": "Die Einleitung hat drei Aufgaben: zum Thema hinführen, die strittigen Positionen andeuten, die Fragestellung nennen. Drei bis vier Sätze genügen. Deine eigene Meinung verrätst du hier noch nicht. Grammatik: „angesichts“ verlangt den Genitiv („angesichts steigender Kosten“).",
+     "intro": "Die Einleitung hat drei Aufgaben: zum Thema hinführen, die strittigen Positionen andeuten, die Fragestellung nennen. Drei bis vier Sätze genügen. Deine eigene Meinung verrätst du beim dialektischen Aufbau hier noch nicht. Grammatik: „angesichts“ verlangt den Genitiv („angesichts steigender Kosten“).",
      "groups": [
       {
        "title": "Zum Thema hinführen",
        "phrases": [
-        "In den letzten Jahren wird zunehmend darüber diskutiert, ob …",
+        "Seit einigen Jahren wird zunehmend darüber diskutiert, ob …",
         "Kaum ein Thema wird derzeit so kontrovers diskutiert wie …",
         "Angesichts dieser Entwicklung stellt sich die Frage, ob …",
         "Die Frage, ob …, gewinnt zunehmend an Bedeutung.",
@@ -382,7 +382,7 @@
         "erörtern",
         "zu erörtern"
        ],
-       "explanation": "Passiv mit Modalverb: „soll“ + Partizip II + „werden“. Dieses unpersönliche Passiv ist typisch für die Wissenschaftssprache."
+       "explanation": "Passiv mit Modalverb: „soll“ + Partizip II + „werden“. Diese unpersönliche Formulierung im Passiv ist typisch für die Wissenschaftssprache."
       },
       {
        "text": "Die Frage, ob ein Studium auch ohne Abitur möglich sein sollte, {gewinnt} zunehmend an Bedeutung.",
@@ -621,7 +621,7 @@
       {
        "source": "Manche sagen, mündliche Prüfungen seien subjektiv. Aber man übersieht dabei, dass auch Klausuren unterschiedlich bewertet werden.",
        "text": "Manche sagen, mündliche Prüfungen seien subjektiv. Dabei wird {übersehen}, dass auch Klausuren unterschiedlich bewertet werden.",
-       "explanation": "„Dabei wird übersehen, dass …“: unpersönliches Passiv, „übersehen“ ist untrennbar (Partizip II ohne „ge-“)."
+       "explanation": "„Dabei wird übersehen, dass …“: Passiv ohne Nennung der handelnden Person; „übersehen“ ist untrennbar (Partizip II ohne „ge-“)."
       }
      ]
     },
@@ -833,15 +833,15 @@
        "example": "Weil die Kosten steigen, … → Aufgrund steigender Kosten … / Obwohl es Kritik gab, … → Trotz der Kritik …"
       },
       {
-       "rule": "Nomen-Verb-Verbindungen statt einfacher Verben.",
-       "example": "beachten → in Betracht ziehen; kritisieren → Kritik üben an; beeinflussen → Einfluss nehmen auf; fragen → die Frage aufwerfen"
+       "rule": "Nomen-Verb-Verbindungen, wo sie in der Wissenschaftssprache üblich sind – nicht mechanisch für jedes Verb.",
+       "example": "berücksichtigen → in Betracht ziehen; kritisieren → Kritik üben an; beeinflussen → Einfluss ausüben auf; bezweifeln → in Frage stellen"
       },
       {
        "rule": "Unpersönlich formulieren: Passiv, „sich lassen“, „sein + zu + Infinitiv“ statt „man muss“ und „ich“.",
        "example": "Man muss das genau prüfen. → Dies ist genau zu prüfen. / Das kann man leicht erklären. → Dies lässt sich leicht erklären."
       },
       {
-       "rule": "Umgangssprache ersetzen.",
+       "rule": "Umgangssprache und Alltagsformulierungen ersetzen.",
        "example": "kriegen → erhalten; super → vorteilhaft; echt viele Leute → ein Großteil der Studierenden; Ich finde … → Meines Erachtens …; Das bringt nichts. → Dies ist wenig zielführend."
       }
      ],
@@ -868,9 +868,9 @@
        "explanation": "„kriegen“ ist umgangssprachlich; „erhalten“ ist das sachliche Verb. Beachte auch: „Uni“ → „Universität“, „Geld“ → „Mittel“, „Firmen“ → „Unternehmen“."
       },
       {
-       "source": "Man muss die Kosten beachten.",
-       "text": "Die Kosten sind in {Betracht|Erwägung} zu ziehen.",
-       "explanation": "Nomen-Verb-Verbindung „in Betracht ziehen“ (auch: „in Erwägung ziehen“) und unpersönliches „sein + zu + Infinitiv“ statt „man muss“."
+       "source": "Man muss die Kosten berücksichtigen.",
+       "text": "Die Kosten sind in {Betracht} zu ziehen.",
+       "explanation": "Nomen-Verb-Verbindung „in Betracht ziehen“ (= berücksichtigen) und unpersönliches „sein + zu + Infinitiv“ statt „man muss“."
       },
       {
        "source": "Wenn man die Ergebnisse vergleicht, sieht man große Unterschiede.",
@@ -933,7 +933,7 @@
      ],
      "starters": [
       "In einer zunehmend vernetzten Arbeitswelt …",
-      "Angesichts dieser Entwicklung wird zunehmend darüber diskutiert, ob …",
+      "Angesichts dieser Entwicklung wird immer häufiger darüber diskutiert, ob …",
       "Während die einen darin …",
       "Im Folgenden soll erörtert werden, ob …"
      ],
@@ -944,7 +944,7 @@
       "Meine eigene Meinung kommt noch nicht vor.",
       "Die Verben stehen richtig: am Ende nach „ob“ und „während“."
      ],
-     "model": "In einer zunehmend vernetzten Arbeitswelt gelten Auslandserfahrungen als wertvolle Qualifikation. Angesichts dieser Entwicklung wird zunehmend darüber diskutiert, ob ein Semester im Ausland für alle Studierenden verpflichtend sein sollte. Während die einen darin eine einzigartige Chance zur persönlichen und fachlichen Entwicklung sehen, befürchten die anderen eine finanzielle und organisatorische Überforderung. Im Folgenden soll erörtert werden, ob eine solche Pflicht tatsächlich sinnvoll ist."
+     "model": "In einer zunehmend vernetzten Arbeitswelt gelten Auslandserfahrungen als wertvolle Qualifikation. Angesichts dieser Entwicklung wird immer häufiger darüber diskutiert, ob ein Semester im Ausland für alle Studierenden verpflichtend sein sollte. Während die einen darin eine einzigartige Chance zur persönlichen und fachlichen Entwicklung sehen, befürchten die anderen eine finanzielle und organisatorische Überforderung. Im Folgenden soll erörtert werden, ob eine solche Pflicht tatsächlich sinnvoll ist."
     },
     {
      "id": "s3-argument",
@@ -1127,7 +1127,7 @@
      "type": "schreiben",
      "title": "Ganzer Text mit Leitfragen",
      "minutes": 75,
-     "task": "Viele Arbeitgeber beklagen, Hochschulabsolventen fehle die praktische Erfahrung. Deshalb wird gefordert, in jedem Studiengang ein mehrmonatiges Pflichtpraktikum einzuführen. Erörtern Sie Vor- und Nachteile dieser Forderung und begründen Sie Ihre eigene Position.",
+     "task": "In einer Seminararbeit sollen Sie das Thema „Pflichtpraktikum im Studium“ aus unterschiedlichen Perspektiven beleuchten. Sie können die unten stehenden Zitate zur Orientierung verwenden, aber auch andere Aspekte des Themas darlegen. Argumentieren Sie überzeugend, führen Sie Beispiele an und gliedern Sie Ihren Text in Einleitung, Hauptteil und Schluss.\n\n„Ohne Praktikum weiß niemand, ob das eigene Studium zum Beruf passt.“\n\n„Ein Pflichtpraktikum verlängert nur das Studium und verschafft den Unternehmen billige Arbeitskräfte.“",
      "scope": "Ganzer Text · mindestens 350 Wörter · 70 Minuten",
      "words": 350,
      "seconds": 4200,
@@ -1137,7 +1137,7 @@
       "Gilt dasselbe für alle Fächer, etwa für Maschinenbau und für Philosophie?",
       "Unter welchen Bedingungen wäre eine Pflicht für dich annehmbar?"
      ],
-     "tip": "Starte die Uhr und halte dich an 10 – 50 – 10: Aufträge unterstreichen, zwei Spalten Stichwörter, sechs Zeilen Gliederung – erst dann schreiben. Die letzten zehn Minuten gehören der Korrektur.",
+     "tip": "Starte die Uhr und halte dich an 10 – 50 – 10: Streitfrage formulieren, zwei Spalten Stichwörter, sechs Zeilen Gliederung – erst dann schreiben. Die letzten zehn Minuten gehören der Korrektur.",
      "checklist": [
       "Aufgabengerechtheit: Ich habe Vorteile, Nachteile und meine begründete Position dargestellt und mindestens 350 Wörter geschrieben.",
       "Kommunikative Gestaltung: Einleitung, Hauptteil und Schluss sind erkennbar; jeder Absatz beginnt mit einem Signal (zunächst, darüber hinaus, allerdings …).",
@@ -1145,7 +1145,7 @@
       "Korrektheit: Ich habe Verbstellung, Kasus nach Präpositionen, Kommas und das/dass geprüft.",
       "Zeit: Ich bin mit Planung, Schreiben und Korrektur in 70 Minuten fertig geworden."
      ],
-     "model": "Kaum ein Vorwurf wird Hochschulen so häufig gemacht wie der, sie bildeten an den Bedürfnissen des Arbeitsmarktes vorbei aus. Vor diesem Hintergrund wird immer wieder gefordert, in jedem Studiengang ein mehrmonatiges Pflichtpraktikum zu verankern. Ob eine solche Verpflichtung tatsächlich hält, was sie verspricht, ist jedoch umstritten. Dieser Frage soll im Folgenden nachgegangen werden.\n\nEin wesentliches Argument für ein Pflichtpraktikum ist, dass Studierende ihr theoretisches Wissen erstmals anwenden müssen. Erst im Betrieb zeigt sich, ob man eine statistische Methode wirklich verstanden oder sie lediglich für die Klausur auswendig gelernt hat. Aus eigener Erfahrung kann ich bestätigen, dass ein einziges Projekt in einem Ingenieurbüro mir mehr über meine Wissenslücken verraten hat als zwei Semester Vorlesungen.\n\nDarüber hinaus erleichtert ein Praktikum die berufliche Orientierung. Viele Studierende haben nur eine vage Vorstellung davon, welche Tätigkeiten sie nach dem Abschluss erwarten. Wer hingegen einige Monate in einem Verlag, einem Labor oder einer Verwaltung verbracht hat, kann seine Schwerpunkte gezielter wählen und knüpft zudem Kontakte, die den Berufseinstieg erheblich erleichtern. Nicht selten ergibt sich aus einem gelungenen Praktikum sogar das Thema der Abschlussarbeit oder ein erstes Stellenangebot.\n\nDiesen Vorteilen stehen allerdings ernst zu nehmende Nachteile gegenüber. Zunächst verlängert ein mehrmonatiges Praktikum das Studium, was vor allem diejenigen belastet, die ihren Lebensunterhalt selbst finanzieren. Besonders schwer wiegt, dass viele Praktika nicht oder nur gering vergütet werden; eine Pflicht würde demnach ausgerechnet Studierende aus einkommensschwachen Familien benachteiligen. Nicht zu unterschätzen ist ferner, dass es in Fächern wie Philosophie oder Mathematik kaum genügend geeignete Plätze gibt. Wenngleich sich manche dieser Probleme durch gute Organisation lösen ließen, bliebe doch die Gefahr bestehen, dass Praktikanten als billige Arbeitskräfte eingesetzt werden.\n\nNach Abwägung aller Argumente bin ich der Überzeugung, dass ein Pflichtpraktikum sinnvoll ist, allerdings nur unter bestimmten Bedingungen. Es muss angemessen bezahlt, von der Hochschule betreut und auf die Studienzeit angerechnet werden. Wo diese Voraussetzungen fehlen, sollte es bei einer Empfehlung bleiben, denn eine Pflicht, die sich nur ein Teil der Studierenden leisten kann, verfehlt ihren Zweck.\n\nAbschließend lässt sich sagen, dass Praxiserfahrung ein Studium bereichert, sofern sie nicht zum Vorrecht derjenigen wird, die sie sich leisten können. Wünschenswert wäre daher, dass Hochschulen und Unternehmen gemeinsam verbindliche Standards für Praktika vereinbaren und deren Einhaltung auch überprüfen."
+     "model": "Kaum ein Vorwurf wird Hochschulen so häufig gemacht wie der, sie bildeten an den Bedürfnissen des Arbeitsmarktes vorbei aus. Vor diesem Hintergrund wird immer wieder gefordert, in jedem Studiengang ein mehrmonatiges Pflichtpraktikum zu verankern. Ob eine solche Verpflichtung tatsächlich hält, was sie verspricht, ist jedoch umstritten. Dieser Frage soll im Folgenden nachgegangen werden.\n\nEin wesentliches Argument für ein Pflichtpraktikum ist, dass Studierende ihr theoretisches Wissen erstmals anwenden müssen. Erst im Betrieb zeigt sich, ob man eine statistische Methode wirklich verstanden oder sie lediglich für die Klausur auswendig gelernt hat. Aus eigener Erfahrung kann ich bestätigen, dass mir ein einziges Projekt in einem Ingenieurbüro mehr über meine Wissenslücken verraten hat als zwei Semester Vorlesungen.\n\nDarüber hinaus erleichtert ein Praktikum die berufliche Orientierung. Viele Studierende haben nur eine vage Vorstellung davon, welche Tätigkeiten sie nach dem Abschluss erwarten. Wer hingegen einige Monate in einem Verlag, einem Labor oder einer Verwaltung verbracht hat, kann seine Schwerpunkte gezielter wählen und knüpft zudem Kontakte, die den Berufseinstieg erheblich erleichtern. Nicht selten ergibt sich aus einem gelungenen Praktikum sogar das Thema der Abschlussarbeit oder ein erstes Stellenangebot.\n\nDiesen Vorteilen stehen allerdings ernst zu nehmende Nachteile gegenüber. Zunächst verlängert ein mehrmonatiges Praktikum das Studium, was vor allem diejenigen belastet, die ihren Lebensunterhalt selbst finanzieren. Besonders schwer wiegt, dass viele Praktika nicht oder nur gering vergütet werden; eine Pflicht würde demnach ausgerechnet Studierende aus einkommensschwachen Familien benachteiligen. Nicht zu unterschätzen ist ferner, dass es in Fächern wie Philosophie oder Mathematik kaum genügend geeignete Plätze gibt. Wenngleich sich manche dieser Probleme durch gute Organisation lösen ließen, bliebe doch die Gefahr bestehen, dass Praktikanten als billige Arbeitskräfte eingesetzt werden.\n\nNach Abwägung aller Argumente bin ich der Überzeugung, dass ein Pflichtpraktikum sinnvoll ist, allerdings nur unter bestimmten Bedingungen. Es muss angemessen bezahlt, von der Hochschule betreut und auf die Studienzeit angerechnet werden. Wo diese Voraussetzungen fehlen, sollte es bei einer Empfehlung bleiben, denn eine Pflicht, die sich nur ein Teil der Studierenden leisten kann, verfehlt ihren Zweck.\n\nAbschließend lässt sich sagen, dass Praxiserfahrung ein Studium bereichert, sofern sie nicht zum Vorrecht derjenigen wird, die sie sich leisten können. Wünschenswert wäre daher, dass Hochschulen und Unternehmen gemeinsam verbindliche Standards für Praktika vereinbaren und deren Einhaltung auch überprüfen."
     },
     {
      "id": "s5-fehler",
@@ -1303,24 +1303,24 @@
      "type": "schreiben",
      "title": "Prüfungssimulation: zwei Themen, 70 Minuten",
      "minutes": 70,
-     "task": "Wählen Sie eines der beiden Themen und schreiben Sie dazu einen Text von mindestens 350 Wörtern.\n\nThema A: An vielen deutschen Hochschulen entscheidet vor allem die Abiturnote darüber, wer einen Studienplatz in besonders begehrten Fächern wie Medizin oder Pharmazie erhält. Kritiker halten dieses Verfahren für ungerecht und fordern, auch andere Auswahlkriterien zu berücksichtigen. Erörtern Sie Vor- und Nachteile der Zulassung nach Abiturnote und nehmen Sie begründet Stellung.\n\nThema B: Wissenschaftliche Ergebnisse werden häufig in Fachzeitschriften veröffentlicht, deren Abonnements für Bibliotheken und Privatpersonen sehr teuer sind. Deshalb wird gefordert, dass alle mit öffentlichen Mitteln finanzierten Forschungsergebnisse kostenlos und für alle im Internet zugänglich sein müssen. Wägen Sie die Argumente für und gegen diese Forderung ab und begründen Sie Ihre eigene Position.",
+     "task": "Wählen Sie eines der folgenden zwei Themen. Schreiben Sie einen Text, in dem Sie Ihren eigenen Standpunkt dazu erarbeiten und argumentativ darlegen. Ihr Text soll mindestens 350 Wörter umfassen. Sie haben 70 Minuten Zeit.\n\nThema 1\n\nIn einer Seminararbeit sollen Sie das Thema „Studienplatzvergabe nach Abiturnote“ aus unterschiedlichen Perspektiven beleuchten. Sie können die unten stehenden Zitate zur Orientierung verwenden, aber auch andere Aspekte des Themas darlegen. Argumentieren Sie überzeugend, führen Sie Beispiele an und gliedern Sie Ihren Text in Einleitung, Hauptteil und Schluss.\n\n„Die Abiturnote ist das einzige Kriterium, das für alle gleich und überprüfbar ist.“\n\n„Eine Zahl im Zeugnis sagt nichts darüber, wer später eine gute Ärztin oder ein guter Arzt wird.“\n\nThema 2\n\nIn einer Seminararbeit sollen Sie das Thema „Freier Zugang zu Forschungsergebnissen“ aus unterschiedlichen Perspektiven beleuchten. Sie können die unten stehenden Zitate zur Orientierung verwenden, aber auch andere Aspekte des Themas darlegen. Argumentieren Sie überzeugend, führen Sie Beispiele an und gliedern Sie Ihren Text in Einleitung, Hauptteil und Schluss.\n\n„Was mit Steuergeld erforscht wurde, muss für alle kostenlos zu lesen sein.“\n\n„Ohne die Arbeit der Fachverlage gibt es keine verlässliche Qualitätsprüfung.“",
      "scope": "Prüfung · mindestens 350 Wörter · 70 Minuten",
      "words": 350,
      "seconds": 4200,
      "checklist": [
-      "Aufgabengerechtheit: Habe ich alle Aufträge der Anweisung erfüllt, eine eindeutige Position bezogen und mindestens 350 Wörter geschrieben?",
+      "Aufgabengerechtheit: Habe ich das Thema aus mehreren Perspektiven beleuchtet, Beispiele angeführt, eine eindeutige Position bezogen und mindestens 350 Wörter geschrieben?",
       "Korrektheit: Stören meine Fehler das Verstehen nicht – stimmen Verbstellung, Kasus, Kommas und Rechtschreibung weitgehend?",
       "Repertoire: Ist mein Wortschatz genau und abwechslungsreich, mein Stil sachlich, und nutze ich unterschiedliche Satzstrukturen?",
       "Kommunikative Gestaltung: Hat mein Text Einleitung, Hauptteil und Schluss, klare Absätze und einen roten Faden durch Konnektoren?"
      ],
-     "model": "Mustertext zu Thema A\n\nWer in Deutschland Medizin studieren möchte, braucht vor allem eines: ein hervorragendes Abiturzeugnis. Angesichts tausender Bewerberinnen und Bewerber, die Jahr für Jahr leer ausgehen, wird zunehmend darüber diskutiert, ob die Abiturnote ein geeignetes Auswahlkriterium ist. Im Folgenden werden zunächst die Vorzüge, anschließend die Schwächen dieses Verfahrens dargestellt, bevor ich meine eigene Position begründe.\n\nFür die Auswahl nach Noten spricht zunächst ihre Transparenz. Jede Bewerberin weiß im Voraus, welche Leistung erwartet wird, und die Entscheidung lässt sich jederzeit überprüfen. Verfahren, die auf Gesprächen beruhen, sind dagegen anfällig für persönliche Vorlieben der Prüfenden.\n\nEin weiteres Argument besteht darin, dass die Abiturnote den Studienerfolg vergleichsweise zuverlässig vorhersagt. Untersuchungen zufolge brechen Studierende mit sehr guten Schulnoten ihr Studium seltener ab. Dies ist kaum verwunderlich, denn die Note spiegelt nicht eine einzelne Prüfung wider, sondern Fleiß und Ausdauer über mehrere Jahre hinweg – Eigenschaften, die auch ein anspruchsvolles Studium verlangt.\n\nGegen dieses Verfahren lässt sich jedoch einwenden, dass Noten nur bedingt vergleichbar sind. Die Anforderungen unterscheiden sich von Bundesland zu Bundesland und sogar von Schule zu Schule, sodass dieselbe Leistung zu unterschiedlichen Ergebnissen führt. Besonders schwer wiegt, dass die Schulnote in hohem Maße von der Herkunft abhängt: Wer sich Nachhilfe leisten kann und zu Hause ein ruhiges Arbeitszimmer hat, ist klar im Vorteil. Hinzu kommt, dass ein Zeugnis nichts über Eigenschaften aussagt, die für manche Berufe unverzichtbar sind. Man denke nur an das Einfühlungsvermögen, das eine gute Ärztin braucht. Zwar ließe sich entgegnen, solche Fähigkeiten könne man im Studium erwerben, aber ob jemand dazu bereit ist, verrät keine Mathematiknote.\n\nWägt man beide Seiten gegeneinander ab, so sollte die Abiturnote meines Erachtens ein wichtiges, jedoch nicht das einzige Kriterium bleiben. Ich halte eine Kombination für sinnvoll, bei der neben der Note ein fachbezogener Eignungstest und praktische Erfahrungen, etwa eine Ausbildung in der Pflege, berücksichtigt werden. Auf diese Weise bliebe das Verfahren überprüfbar und würde zugleich Bewerbern eine Chance eröffnen, deren Stärken sich im Zeugnis nicht abbilden.\n\nZusammenfassend lässt sich festhalten, dass die Abiturnote zwar transparent und aussagekräftig, als alleiniger Maßstab aber zu eng ist. Es bleibt zu hoffen, dass die Hochschulen ihre Auswahl künftig breiter anlegen, denn von einer gerechten Zulassung profitieren letztlich nicht nur die Studierenden, sondern auch die Gesellschaft, die auf gute Fachkräfte angewiesen ist."
+     "model": "Mustertext zu Thema 1\n\nWer in Deutschland Medizin studieren möchte, braucht vor allem eines: ein hervorragendes Abiturzeugnis. Angesichts tausender Bewerberinnen und Bewerber, die Jahr für Jahr leer ausgehen, wird zunehmend darüber diskutiert, ob die Abiturnote ein geeignetes Auswahlkriterium ist. Im Folgenden werden zunächst die Vorzüge, anschließend die Schwächen dieses Verfahrens dargestellt, bevor ich meine eigene Position begründe.\n\nFür die Auswahl nach Noten spricht zunächst ihre Transparenz. Alle Bewerberinnen und Bewerber wissen im Voraus, welche Leistung erwartet wird, und die Entscheidung lässt sich jederzeit überprüfen. Verfahren, die auf Gesprächen beruhen, sind dagegen anfällig für persönliche Vorlieben der Prüfenden.\n\nEin weiteres Argument besteht darin, dass die Abiturnote den Studienerfolg vergleichsweise zuverlässig vorhersagt. Untersuchungen zufolge brechen Studierende mit sehr guten Schulnoten ihr Studium seltener ab. Dies ist kaum verwunderlich, denn die Note spiegelt nicht eine einzelne Prüfung wider, sondern Fleiß und Ausdauer über mehrere Jahre hinweg – Eigenschaften, die auch ein anspruchsvolles Studium verlangt.\n\nGegen dieses Verfahren lässt sich jedoch einwenden, dass Noten nur bedingt vergleichbar sind. Die Anforderungen unterscheiden sich von Bundesland zu Bundesland und sogar von Schule zu Schule, sodass dieselbe Leistung zu unterschiedlichen Ergebnissen führt. Besonders schwer wiegt, dass die Schulnote in hohem Maße von der Herkunft abhängt: Wer sich Nachhilfe leisten kann und zu Hause ein ruhiges Arbeitszimmer hat, ist klar im Vorteil. Hinzu kommt, dass ein Zeugnis nichts über Eigenschaften aussagt, die für manche Berufe unverzichtbar sind. Man denke nur an das Einfühlungsvermögen, das eine gute Ärztin braucht. Zwar ließe sich entgegnen, solche Fähigkeiten könne man im Studium erwerben, aber ob jemand dazu bereit ist, verrät keine Mathematiknote.\n\nWägt man beide Seiten gegeneinander ab, so sollte die Abiturnote meines Erachtens ein wichtiges, jedoch nicht das einzige Kriterium bleiben. Ich halte eine Kombination für sinnvoll, bei der neben der Note ein fachbezogener Eignungstest und praktische Erfahrungen, etwa eine Ausbildung in der Pflege, berücksichtigt werden. Auf diese Weise bliebe das Verfahren überprüfbar und würde zugleich jenen Bewerberinnen und Bewerbern eine Chance eröffnen, deren Stärken sich im Zeugnis nicht niederschlagen.\n\nZusammenfassend lässt sich festhalten, dass die Abiturnote zwar transparent und aussagekräftig, als alleiniger Maßstab aber zu eng ist. Es bleibt zu hoffen, dass die Hochschulen ihre Auswahl künftig breiter anlegen, denn von einer gerechten Zulassung profitieren letztlich nicht nur die Studierenden, sondern auch die Gesellschaft, die auf gute Fachkräfte angewiesen ist."
     },
     {
      "id": "s6-auswertung",
      "type": "info",
      "title": "Auswerten und weitermachen",
      "minutes": 10,
-     "text": "Leg den Text eine Stunde weg, bevor du ihn bewertest – mit Abstand siehst du mehr. Dann geh so vor: Zähle die Wörter. Markiere mit drei Farben Einleitung, Hauptteil und Schluss. Unterstreiche jedes Redemittel und jeden Konnektor. Zähle die Fehler, die du selbst findest, getrennt nach Verbstellung, Kasus, Zeichensetzung und Rechtschreibung. Vergleiche erst danach mit dem Mustertext (er behandelt Thema A): Nicht der Inhalt muss übereinstimmen, sondern der Bauplan.\n\nGib dir für jedes der vier Kriterien eine Stufe von A bis D. Bestanden ist die Prüfung, wenn du in der schriftlichen und in der mündlichen Prüfung jeweils 60 Prozent der Punkte erreichst; der Schriftliche Ausdruck trägt dazu bis zu 48 Punkte bei. Als Faustregel für diesen Kurs: Wenn du dir bei keinem Kriterium ein D und höchstens einmal ein C geben musst, bist du auf einem guten Weg. Noch besser: Bitte eine Lehrkraft oder eine Person mit Deutsch als Muttersprache, deinen Text nach denselben vier Fragen zu beurteilen.\n\nDu bist mit diesem Kurs fertig – aber Schreiben bleibt Übungssache. Geh jetzt zu den Modelltests auf der Seite „Prüfung“: Jeder der zehn Tests enthält zwei neue Themen für den Schriftlichen Ausdruck. Schreib jede Woche einen Text unter Prüfungsbedingungen und wechsle dabei zwischen Themen, die dir liegen, und solchen, die dir schwerfallen.",
+     "text": "Leg den Text eine Stunde weg, bevor du ihn bewertest – mit Abstand siehst du mehr. Dann geh so vor: Zähle die Wörter. Markiere mit drei Farben Einleitung, Hauptteil und Schluss. Unterstreiche jedes Redemittel und jeden Konnektor. Zähle die Fehler, die du selbst findest, getrennt nach Verbstellung, Kasus, Zeichensetzung und Rechtschreibung. Vergleiche erst danach mit dem Mustertext (er behandelt Thema 1): Nicht der Inhalt muss übereinstimmen, sondern der Bauplan.\n\nGib dir für jedes der vier Kriterien eine Stufe von A bis D. Bestanden ist die Prüfung, wenn du in der schriftlichen und in der mündlichen Prüfung jeweils 60 Prozent der Punkte erreichst; der Schriftliche Ausdruck trägt dazu bis zu 48 Punkte bei. Als Faustregel für diesen Kurs: Wenn du dir bei keinem Kriterium ein D und höchstens einmal ein C geben musst, bist du auf einem guten Weg. Noch besser: Bitte eine Lehrkraft oder eine Person mit Deutsch als Muttersprache, deinen Text nach denselben vier Fragen zu beurteilen.\n\nDu bist mit diesem Kurs fertig – aber Schreiben bleibt Übungssache. Geh jetzt zu den Modelltests auf der Seite „Prüfung“: Jeder der zehn Tests enthält zwei neue Themen für den Schriftlichen Ausdruck. Schreib jede Woche einen Text unter Prüfungsbedingungen und wechsle dabei zwischen Themen, die dir liegen, und solchen, die dir schwerfallen.",
      "rules": [
       {
        "rule": "Zu kurz oder ein Auftrag vergessen? Wiederhole Stufe 1 (Planung) und plane fünf Themen nur auf dem Papier – je zehn Minuten, ohne den Text zu schreiben.",

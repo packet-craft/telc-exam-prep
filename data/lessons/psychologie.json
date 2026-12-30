@@ -51,7 +51,7 @@
         ["die Illusion des Könnens", "das trügerische Gefühl, etwas zu beherrschen, nur weil es vertraut wirkt"],
         ["der Auslöser", "Ort, Uhrzeit oder Handlung, die eine Gewohnheit in Gang setzt"],
         ["die Prokrastination", "eine Aufgabe vor sich herschieben, obwohl man weiß, dass man sich damit schadet"],
-        ["die Nachtschicht", "bis zum Morgen am Schreibtisch sitzen und auf Schlaf verzichten"]
+        ["eine Nachtschicht einlegen", "bis zum Morgen am Schreibtisch sitzen und auf Schlaf verzichten"]
       ]
     },
     {
@@ -185,17 +185,17 @@
     {
       "id": "s9",
       "type": "aussprache",
-      "title": "ÜBERsetzen oder überSETZen?",
+      "title": "ÜBERsetzen oder überSETzen?",
       "minutes": 7,
       "uses": ["px-088", "px-042", "px-023", "px-007", "px-069"],
       "focus": "Wortakzent bei trennbaren und untrennbaren Verben und bei Fremdwörtern",
       "explanation": "Im Tamil und im Malayalam ist der Wortakzent schwach und liegt meist am Wortanfang; die Bedeutung eines Wortes hängt nie von ihm ab. Im Deutschen ist das anders: Die betonte Silbe ist deutlich lauter, länger und höher, und manchmal entscheidet sie über die Bedeutung. Wer mit der Fähre ÜBERsetzt, fährt ans andere Ufer. Wer einen Text überSETZT, überträgt ihn in eine andere Sprache.\n\nDie Regel ist einfach: Bei trennbaren Verben ist das Präfix betont (ANfangen, AUFschieben), bei untrennbaren der Verbstamm (verGESsen, beHALten). Fremdwörter wie Psychologie, Motivation oder Experiment tragen den Akzent weit hinten. Und anders als im Englischen wird das p in „Ps-“ gesprochen: p und s direkt hintereinander.",
       "tip": "Klopf bei der betonten Silbe mit der Hand auf den Tisch und zieh sie etwas in die Länge. Zur Probe bildest du einen Satz im Präsens: Wandert das Präfix ans Satzende (ich fange an), dann ist es betont. Für „Ps-“ schließt du kurz die Lippen und lässt sie direkt in das s hinein aufspringen.",
       "items": [
-        { "text": "Wir setzen mit der Fähre über. – Wir übersetzen den Text.", "note": "ÜBERsetzen (ans andere Ufer fahren, trennbar) – überSETZen (in eine andere Sprache übertragen, untrennbar)" },
+        { "text": "Wir setzen mit der Fähre über. – Wir übersetzen den Text.", "note": "ÜBERsetzen (ans andere Ufer fahren, trennbar) – überSETzen (in eine andere Sprache übertragen, untrennbar)" },
         { "text": "Ich hole den Ball wieder. – Ich wiederhole die Vokabeln.", "note": "WIEderholen (zurückholen, trennbar) – wiederHOlen (noch einmal lernen, untrennbar)" },
         { "text": "Sie schreibt den Aufsatz um. – Sie umschreibt das fehlende Wort.", "note": "UMschreiben (neu schreiben, trennbar) – umSCHREIben (mit anderen Worten sagen, untrennbar)" },
-        { "text": "Er stellt das Fahrrad unter. – Er unterstellt mir Faulheit.", "note": "UNterstellen (unter ein Dach stellen, trennbar) – unterSTELLen (etwas Schlechtes behaupten, untrennbar)" },
+        { "text": "Er stellt das Fahrrad unter. – Er unterstellt mir Faulheit.", "note": "UNterstellen (unter ein Dach stellen, trennbar) – unterSTELlen (etwas Schlechtes behaupten, untrennbar)" },
         { "text": "anfangen, aufschieben – vergessen, behalten", "note": "trennbar: ANfangen, AUFschieben – untrennbar: verGESsen, beHALten" },
         { "text": "die Psyche, die Psychologie, die Psychologin", "note": "PSYche, PsycholoGIE, PsychoLOgin; p und s werden beide gesprochen" },
         { "text": "die Motivation, die Konzentration, das Experiment", "note": "MotivaTION, KonzentraTION, ExperiMENT: Der Akzent liegt auf der letzten Silbe." },
@@ -323,7 +323,7 @@
         "Ich muss einräumen, dass …",
         "Im Rückblick hätte ich … sollen.",
         "Wenn ich mehr Zeit hätte, würde ich …",
-        "Seit Kurzem habe ich auf … umgestellt.",
+        "Vor Kurzem habe ich auf … umgestellt.",
         "An deiner Stelle würde ich …"
       ],
       "cards": ["vp-064", "ws-v-012", "px-102", "nv-014", "c1-nv-074"],

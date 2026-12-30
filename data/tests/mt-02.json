@@ -184,7 +184,7 @@
     "options": [
      "auseinandersetzen",
      "auseinanderzusetzen",
-     "auseinander setzt",
+     "auseinandersetzt",
      "auseinandergesetzt"
     ],
     "answer": 1,
@@ -262,13 +262,13 @@
    },
    {
     "options": [
-     "schriftig",
+     "beschrieben",
      "geschrieben",
      "schreibend",
      "schriftlich"
     ],
     "answer": 3,
-    "explanation": "Wortbildung: Das Adjektiv zu „Schrift“ lautet „schriftlich“; „etwas schriftlich festhalten“ = notieren."
+    "explanation": "Feste Verbindung: „etwas schriftlich festhalten“ = notieren. Die Partizipien „geschrieben“, „beschrieben“ und „schreibend“ bilden mit „festhalten“ keine Wendung."
    },
    {
     "options": [
@@ -318,7 +318,7 @@
      "würde"
     ],
     "answer": 0,
-    "explanation": "Irreale Bedingung in der Vergangenheit („Ohne meine Gruppe …“): Konjunktiv II Vergangenheit „hätte … bestanden“. „Würde“ lässt sich nicht mit dem Partizip II verbinden."
+    "explanation": "Irreale Bedingung in der Vergangenheit („Ohne meine Gruppe …“): Konjunktiv II Vergangenheit „hätte … bestanden“. „Würde“ verlangt hier einen Infinitiv („würde … bestanden haben“) und kann das Hilfsverb „hätte“ nicht ersetzen."
    },
    {
     "options": [
@@ -408,7 +408,7 @@
    {
     "name": "Rüdiger Paschke",
     "voice": "m",
-    "text": "Ich arbeite im Rechenzentrum einer mittelgroßen Hochschule und sehe die Sache von der technischen Seite. Alle reden über Didaktik, aber kaum jemand fragt, ob die Voraussetzungen überhaupt da sind. Bei uns gibt es Hörsäle, in denen das Mikrofon älter ist als die Studierenden. Das Funknetz bricht zusammen, sobald zweihundert Leute gleichzeitig online sind, und für die Videoplattform fehlen uns Speicherplatz und Personal. Dann sitzen die Leute zu Hause vor einem ruckelnden Bild mit rauschendem Ton und sagen: Online-Lehre taugt nichts. Dabei liegt es nicht am Format, sondern an der Ausstattung. Gute digitale Lehre kostet Geld, und zwar dauerhaft. Solange die Hochschulen das nicht einplanen, bleibt vieles ein Notbehelf."
+    "text": "Ich arbeite im Rechenzentrum einer mittelgroßen Hochschule und sehe die Sache von der technischen Seite. Alle reden über Didaktik, aber kaum jemand fragt, ob die Voraussetzungen überhaupt da sind. Bei uns gibt es Hörsäle, in denen das Mikrofon älter ist als die Studierenden. Das WLAN bricht zusammen, sobald zweihundert Leute gleichzeitig online sind, und für die Videoplattform fehlen uns Speicherplatz und Personal. Dann sitzen die Leute zu Hause vor einem ruckelnden Bild mit rauschendem Ton und sagen: Online-Lehre taugt nichts. Dabei liegt es nicht am Format, sondern an der Ausstattung. Gute digitale Lehre kostet Geld, und zwar dauerhaft. Solange die Hochschulen das nicht einplanen, bleibt vieles ein Notbehelf."
    },
    {
     "name": "Sophie Brandner",
@@ -445,7 +445,7 @@
    "Derya Aksoy studiert mit Kind und Beruf; Aufzeichnungen entscheiden für sie darüber, „ob wir überhaupt studieren können“, und sie spricht ausdrücklich von gleichen Chancen. Eine Abschaffung des Hörsaals fordert sie nicht.",
    "Henrik Vossen findet, die Debatte werde falsch geführt: Eine langweilige Vorlesung bleibe überall langweilig; es komme darauf an, wie die Lehrenden ihre Veranstaltung planen.",
    "Paul Reimann will sich nicht entscheiden: Stoff als Video, Präsenzzeit für Fragen und Übungen – so bekomme er „von beiden Seiten das Beste“. Die Kombination nennt er die vernünftigste Lösung.",
-   "Rüdiger Paschke schildert alte Mikrofone, ein überlastetes Funknetz und fehlenden Speicherplatz: Es liege „nicht am Format, sondern an der Ausstattung“. Er sagt, digitale Lehre koste Geld – vom Sparen spricht er nicht.",
+   "Rüdiger Paschke schildert alte Mikrofone, ein überlastetes WLAN und fehlenden Speicherplatz: Es liege „nicht am Format, sondern an der Ausstattung“. Er sagt, digitale Lehre koste Geld – vom Sparen spricht er nicht.",
    "Sophie Brandner hat sich im Hörsaal nie getraut zu fragen; im Chat konnte sie es, sogar ohne Namen. Diese Möglichkeit, sich „schriftlich und ohne Publikum zu melden“, soll bleiben."
   ]
  },
@@ -867,12 +867,12 @@
      "Einleitung: Auslandsaufenthalt als Höhepunkt des Studiums – soll er Pflicht werden?",
      "Pro 1: Selbstständigkeit, Sprache, Umgang mit Unsicherheit",
      "Pro 2: Erwartungen des Arbeitsmarkts; mehr Gerechtigkeit, wenn alle gehen können",
-     "Contra 1: Finanzierung, Verlust des Nebenjobs",
+     "Contra 1: Finanzierung, Verlust des Nebenjobs; Lage im Herkunftsland",
      "Contra 2: Lebenslagen (Kinder, Pflege, Gesundheit); erzwungener Aufenthalt bringt wenig",
      "Eigene Position: keine allgemeine Pflicht, aber Hürden abbauen (Stipendien, Anerkennung, kurze Formate)",
      "Schluss: erreichbar für viele statt verbindlich für alle"
     ],
-    "model": "Ein Semester in Lissabon, Krakau oder Seoul – für viele Studierende gehört der Auslandsaufenthalt zu den Höhepunkten des Studiums. An einigen Hochschulen wird inzwischen diskutiert, ob aus dieser Möglichkeit eine Pflicht für alle werden sollte. Im Folgenden möchte ich die wichtigsten Argumente beider Seiten abwägen und anschließend meine eigene Position darlegen.\n\nFür eine Pflicht spricht zunächst, dass ein Auslandssemester Fähigkeiten vermittelt, die sich im Hörsaal kaum erwerben lassen. Wer sich in einem fremden Land eine Wohnung suchen, Behördengänge erledigen und in einer anderen Sprache Referate halten muss, wird selbstständiger und lernt, mit Unsicherheit umzugehen. Hinzu kommt, dass Arbeitgeber in einer international vernetzten Wirtschaft Sprachkenntnisse und interkulturelle Erfahrung erwarten. Befürworter weisen außerdem darauf hin, dass bislang vor allem Studierende aus wohlhabenden Familien ins Ausland gehen. Eine Pflicht, so das Argument, würde die Hochschulen zwingen, allen den Aufenthalt zu ermöglichen, und damit für mehr Gerechtigkeit sorgen.\n\nDem stehen allerdings gewichtige Einwände gegenüber. Der wichtigste betrifft die Finanzierung: Selbst mit einem Stipendium reichen die Mittel in teuren Städten häufig nicht aus, und wer neben dem Studium arbeitet, verliert im Ausland seine Einnahmequelle. Darüber hinaus befinden sich nicht alle Studierenden in derselben Lebenslage. Eine Kommilitonin von mir zieht allein ein Kind groß; für sie wäre ein halbes Jahr in einem anderen Land schlicht nicht zu organisieren. Ähnliches gilt für Menschen, die Angehörige pflegen oder gesundheitlich eingeschränkt sind. Schließlich darf man bezweifeln, dass ein erzwungener Aufenthalt denselben Wert hat wie ein freiwilliger. Wer nur widerwillig fährt, bleibt womöglich unter Landsleuten und kehrt ohne nennenswerte Erfahrungen zurück.\n\nMeiner Ansicht nach überwiegen die Argumente gegen eine allgemeine Pflicht. Zwar bin ich überzeugt, dass ein Auslandssemester für die meisten ein großer Gewinn ist; ich selbst habe in meinem Jahr in Deutschland mehr gelernt als in jedem Seminar. Gerade deshalb halte ich Zwang jedoch für den falschen Weg. Sinnvoller wäre es, die Hürden abzubauen: durch höhere Stipendien, durch eine verlässliche Anerkennung der im Ausland erbrachten Leistungen und durch kürzere Formate wie Sommerschulen für diejenigen, die nicht lange fortbleiben können. In einzelnen Fächern, etwa in den Fremdsprachen, mag eine Pflicht dennoch berechtigt sein, sofern die Hochschule die Kosten trägt.\n\nZusammenfassend lässt sich sagen, dass Auslandserfahrung für möglichst viele erreichbar sein sollte, ohne für alle verbindlich zu werden. Eine Hochschule, die gute Bedingungen schafft, braucht keine Pflicht – ihre Studierenden gehen von selbst."
+    "model": "Ein Semester in Lissabon, Krakau oder Seoul – für viele Studierende gehört der Auslandsaufenthalt zu den Höhepunkten des Studiums. An einigen Hochschulen wird inzwischen diskutiert, ob aus dieser Möglichkeit eine Pflicht für alle werden sollte. Im Folgenden möchte ich die wichtigsten Argumente beider Seiten abwägen und anschließend meine eigene Position darlegen.\n\nFür eine Pflicht spricht zunächst, dass ein Auslandssemester Fähigkeiten vermittelt, die sich im Hörsaal kaum erwerben lassen. Wer sich in einem fremden Land eine Wohnung suchen, Behördengänge erledigen und in einer anderen Sprache Referate halten muss, wird selbstständiger und lernt, mit Unsicherheit umzugehen. Hinzu kommt, dass Arbeitgeber in einer international vernetzten Wirtschaft Sprachkenntnisse und interkulturelle Erfahrung erwarten. Befürworter weisen außerdem darauf hin, dass bislang vor allem Studierende aus wohlhabenden Familien ins Ausland gehen. Eine Pflicht, so das Argument, würde die Hochschulen zwingen, allen den Aufenthalt zu ermöglichen, und damit für mehr Gerechtigkeit sorgen.\n\nDem stehen allerdings gewichtige Einwände gegenüber. Der wichtigste betrifft die Finanzierung: Selbst mit einem Stipendium reichen die Mittel in teuren Städten häufig nicht aus, und wer neben dem Studium arbeitet, verliert im Ausland seine Einnahmequelle. In meinem Herkunftsland ist ein Auslandssemester ohnehin die Ausnahme, weil es für die meisten Familien mehr kostet als ein ganzes Studienjahr zu Hause. Eine Pflicht ließe sich dort nur mit einer umfassenden staatlichen Förderung durchsetzen. Darüber hinaus befinden sich nicht alle Studierenden in derselben Lebenslage. Eine Kommilitonin von mir zieht allein ein Kind groß; für sie wäre ein halbes Jahr in einem anderen Land schlicht nicht zu organisieren. Ähnliches gilt für Menschen, die Angehörige pflegen oder gesundheitlich eingeschränkt sind. Schließlich darf man bezweifeln, dass ein erzwungener Aufenthalt denselben Wert hat wie ein freiwilliger. Wer nur widerwillig fährt, bleibt womöglich unter Landsleuten und kehrt ohne nennenswerte Erfahrungen zurück.\n\nMeiner Ansicht nach überwiegen die Argumente gegen eine allgemeine Pflicht. Zwar bin ich überzeugt, dass ein Auslandssemester für die meisten ein großer Gewinn ist; ich selbst habe in meinem Jahr in Deutschland mehr gelernt als in jedem Seminar. Gerade deshalb halte ich Zwang jedoch für den falschen Weg. Sinnvoller wäre es, die Hürden abzubauen: durch höhere Stipendien, durch eine verlässliche Anerkennung der im Ausland erbrachten Leistungen und durch kürzere Formate wie Sommerschulen für diejenigen, die nicht lange fortbleiben können. In einzelnen Fächern, etwa in den Fremdsprachen, mag eine Pflicht dennoch berechtigt sein, sofern die Hochschule die Kosten trägt.\n\nZusammenfassend lässt sich sagen, dass Auslandserfahrung für möglichst viele erreichbar sein sollte, ohne für alle verbindlich zu werden. Eine Hochschule, die gute Bedingungen schafft, braucht keine Pflicht – ihre Studierenden gehen von selbst."
    },
    {
     "title": "Nur noch vegetarisch in der Mensa?",

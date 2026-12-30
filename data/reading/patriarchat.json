@@ -65,7 +65,7 @@
   "grammar": [
     {
       "id": "patriarchat-g1",
-      "text": "Es wäre falsch zu glauben, dort {herrsche} Gleichberechtigung.",
+      "text": "Es wäre falsch zu glauben, dort {herrsche} Gleichberechtigung. (herrschen)",
       "explanation": "Konjunktiv I für die Wiedergabe einer fremden Meinung: er/sie/es herrsche."
     },
     {

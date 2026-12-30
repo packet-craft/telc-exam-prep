@@ -2,7 +2,7 @@
  "id": "lesen-1",
  "title": "Leseverstehen 1: Textrekonstruktion",
  "part": "Leseverstehen, Teil 1",
- "description": "Sechs fehlende Sätze in einen Text einsetzen: Du lernst, an Pronomen, Verweiswörtern, Konnektoren und Artikeln zu erkennen, welcher Satz wohin gehört – von zwei Lücken mit Hinweisen bis zur vollen Aufgabe mit Zeitlimit.",
+ "description": "Sechs fehlende Sätze in einen Text einsetzen: Du lernst, an Pronomen, Verweiswörtern, Konnektoren und Artikeln zu erkennen, welcher Satz wohin gehört – von zwei Lücken mit Hilfen bis zur vollen Aufgabe mit Zeitlimit.",
  "color": "sky",
  "exam": "Ein Sachtext von 400 bis 500 Wörtern, aus dem sechs Sätze entfernt wurden. Zur Auswahl stehen acht Sätze, zwei passen nirgends. 2 Punkte pro Lücke, zusammen 12 Punkte. Leseverstehen und Sprachbausteine dauern gemeinsam 90 Minuten; für diesen Teil solltest du etwa 15 Minuten einplanen.",
  "stages": [
@@ -105,7 +105,7 @@
      "kind": "lv1",
      "title": "Erster Versuch: zwei Lücken",
      "minutes": 6,
-     "intro": "Ein kurzer Text mit zwei Lücken und vier Sätzen zur Auswahl. Zwei Sätze passen nicht. Wenn du nicht weiterkommst, öffne die Hinweise.",
+     "intro": "Ein kurzer Text mit zwei Lücken und vier Sätzen zur Auswahl. Zwei Sätze passen nicht. Wenn du nicht weiterkommst, öffne die Hilfen.",
      "hints": [
       "Lücke 1: Der Satz danach beginnt mit „Mehr als die Hälfte davon“. Wovon? In der Lücke muss eine Menge genannt werden.",
       "Lücke 2: Nach der Lücke folgt ein Beispiel („zum Beispiel“). Welche allgemeine Behauptung wird damit belegt?",
@@ -299,7 +299,7 @@
        "choices": [
         "Dadurch",
         "Dagegen",
-        "Darauf"
+        "Daran"
        ],
        "explanation": "Man protestiert gegen etwas: „Dagegen“ verweist auf die Preiserhöhung."
       },
@@ -500,7 +500,7 @@
      "kind": "lv1",
      "title": "Vier Lücken, sechs Sätze",
      "minutes": 10,
-     "intro": "Der Text ist halb so lang wie in der Prüfung. Lies ihn zuerst ganz, dann die sechs Sätze. Zwei davon passen nirgends. Die Hinweise helfen dir, wenn du bei einer Lücke hängst.",
+     "intro": "Der Text ist etwa ein Drittel so lang wie in der Prüfung. Lies ihn zuerst ganz, dann die sechs Sätze. Zwei davon passen nirgends. Die Hilfen helfen dir, wenn du bei einer Lücke hängst.",
      "hints": [
       "Lücke 1: Der Satz danach beginnt mit „Sie fotografieren“. Wer ist „sie“? Im ersten Satz kommt nur ein einzelner Biologe vor.",
       "Lücke 2: Davor geht es um das 19. Jahrhundert, danach um eine App. Welcher Satz schlägt die Brücke von damals zu heute?",
@@ -547,7 +547,7 @@
         "Weil der Satz im Passiv steht."
        ],
        "answer": 1,
-       "explanation": "Der Anschluss nach hinten stimmt („aufgezeichnet“ → „Die Aufzeichnung“). Aber „trotzdem“ braucht davor etwas wie „Man kann sie bequem zu Hause ansehen“. Dass die Aufzeichnung gelöscht wird, wäre eher ein Grund, zu kommen."
+       "explanation": "Der Anschluss an den Satz davor stimmt („aufgezeichnet“ → „Die Aufzeichnung“). Aber „trotzdem“ braucht davor etwas wie „Man kann sie bequem zu Hause ansehen“. Dass die Aufzeichnung gelöscht wird, wäre eher ein Grund, zu kommen."
       },
       {
        "question": "„Das Institut sucht Testpersonen für eine Schlafstudie. (…)“ Welcher Satz scheidet als Fortsetzung aus?",
@@ -596,7 +596,7 @@
      "type": "ordnen",
      "title": "Längere Absätze ordnen",
      "minutes": 7,
-     "intro": "Diesmal sind es fünf und sechs Sätze. Achte auf die Themenkette: Jeder Satz nimmt etwas aus dem vorigen auf.",
+     "intro": "Diesmal sind es sechs und fünf Sätze. Achte auf die Themenkette: Jeder Satz nimmt etwas aus dem vorigen auf.",
      "items": [
       {
        "parts": [
@@ -626,7 +626,7 @@
   {
    "id": "st4",
    "title": "Fast allein",
-   "goal": "Ich kann einen längeren Text mit fünf Lücken ohne Hinweise bearbeiten und meine Zeit einteilen.",
+   "goal": "Ich kann einen längeren Text mit fünf Lücken ohne Hilfen bearbeiten und meine Zeit einteilen.",
    "help": "wenig",
    "steps": [
     {
@@ -635,7 +635,7 @@
      "kind": "lv1",
      "title": "Fünf Lücken, sieben Sätze",
      "minutes": 14,
-     "intro": "Fast wie in der Prüfung: fünf Lücken, sieben Sätze, keine Hinweise mehr. Nimm dir etwa zwölf Minuten.",
+     "intro": "Fast wie in der Prüfung: fünf Lücken, sieben Sätze, keine Hilfen mehr. Nimm dir etwa zwölf Minuten.",
      "tip": "Erst den ganzen Text lesen, dann die Sätze. Bei jeder Lücke den Satz davor und den Satz danach prüfen. Sichere Lücken zuerst, eingesetzte Sätze streichen.",
      "data": {
       "title": "Lernen, wo früher verkauft wurde",
@@ -780,7 +780,7 @@
      "type": "info",
      "title": "Vor dem Start",
      "minutes": 2,
-     "text": "Jetzt arbeitest du unter Prüfungsbedingungen: ein Text in Prüfungslänge, sechs Lücken, acht Sätze, 15 Minuten. Es gibt keine Hinweise und keinen Tipp.\n\nLeg das Handy weg, benutze kein Wörterbuch und unterbrich nicht. Wenn die Zeit abläuft, entscheide dich bei offenen Lücken für den wahrscheinlichsten Satz – so würdest du es in der Prüfung auch tun.\n\nErst nach der Auswertung liest du die Erklärungen, und zwar zu allen Lücken, auch zu den richtig gelösten: Hast du aus dem richtigen Grund richtig gelegen?"
+     "text": "Jetzt arbeitest du unter Prüfungsbedingungen: ein Text in Prüfungslänge, sechs Lücken, acht Sätze, 15 Minuten. Es gibt keine Hilfen und keinen Tipp.\n\nLeg das Handy weg, benutze kein Wörterbuch und unterbrich nicht. Wenn die Zeit abläuft, entscheide dich bei offenen Lücken für den wahrscheinlichsten Satz – so würdest du es in der Prüfung auch tun.\n\nErst nach der Auswertung liest du die Erklärungen, und zwar zu allen Lücken, auch zu den richtig gelösten: Hast du aus dem richtigen Grund richtig gelegen?"
     },
     {
      "id": "s17",
@@ -825,7 +825,7 @@
      "type": "info",
      "title": "Auswertung: Wie geht es weiter?",
      "minutes": 4,
-     "text": "Zähle deine richtigen Lösungen und rechne mit 2 Punkten pro Lücke.\n\n10 bis 12 Punkte (5 oder 6 richtig): Du beherrschst diesen Prüfungsteil. Achte nur noch darauf, die 15 Minuten nicht zu überschreiten.\n\n8 Punkte (4 richtig): Das liegt über der Bestehensgrenze von 60 Prozent, ist aber knapp. Lies die Erklärungen zu den falschen Lücken und stelle fest, welches Signal du übersehen hast: ein Pronomen, einen Konnektor oder den Satz nach der Lücke?\n\n6 Punkte oder weniger: Wiederhole Stufe 2 (Bausteine) und die Schritte „Warum passt dieser Satz nicht?“ und „Was verlangt der Folgesatz?“. Bearbeite danach den Text aus Stufe 4 noch einmal.\n\nWar die Zeit dein Problem, dann übe das Vorgehen: erst den Text, dann die Sätze, sichere Lücken zuerst, am Ende die Probe.\n\nDer nächste Schritt sind die Modelltests auf der Seite „Prüfung“. Dort bearbeitest du Teil 1 im Zusammenhang mit den anderen Leseteilen – und merkst, wie viel Zeit dir wirklich bleibt.",
+     "text": "Zähle deine richtigen Lösungen und rechne mit 2 Punkten pro Lücke.\n\n10 bis 12 Punkte (5 oder 6 richtig): Du beherrschst diesen Prüfungsteil. Achte nur noch darauf, die 15 Minuten nicht zu überschreiten.\n\n8 Punkte (4 richtig): Das sind zwei Drittel der Punkte und damit etwas mehr als die 60 Prozent, die du im Durchschnitt der gesamten schriftlichen Prüfung brauchst. Eine eigene Bestehensgrenze für diesen Teil gibt es nicht; viel Spielraum lässt das Ergebnis aber nicht. Lies die Erklärungen zu den falschen Lücken und stelle fest, welches Signal du übersehen hast: ein Pronomen, einen Konnektor oder den Satz nach der Lücke?\n\n6 Punkte oder weniger: Wiederhole Stufe 2 (Bausteine) und die Schritte „Warum passt dieser Satz nicht?“ und „Was verlangt der Folgesatz?“. Bearbeite danach den Text aus Stufe 4 noch einmal.\n\nWar die Zeit dein Problem, dann übe das Vorgehen: erst den Text, dann die Sätze, sichere Lücken zuerst, am Ende die Probe.\n\nDer nächste Schritt sind die Modelltests auf der Seite „Prüfung“. Dort bearbeitest du Teil 1 im Zusammenhang mit den anderen Leseteilen – und merkst, wie viel Zeit dir wirklich bleibt.",
      "rules": [
       {
        "rule": "Falsche Lücke wegen eines Pronomens?",

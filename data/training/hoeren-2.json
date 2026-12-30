@@ -25,7 +25,7 @@
       },
       {
        "rule": "Meist gehört zu jeder Aufgabe eine Frage der Moderation.",
-       "example": "Moderatorin: „Und woran scheitert es bislang?“ – Aufgabe: „Was hindert die Betriebe am Umstieg?“"
+       "example": "Moderatorin: „Und woran liegt es, dass nicht noch mehr Betriebe umsteigen?“ – Aufgabe: „Was hindert die Betriebe am Umstieg?“"
       },
       {
        "rule": "Die richtige Antwort umschreibt das Gehörte.",
@@ -86,7 +86,7 @@
      "kind": "hv2",
      "title": "Ein erstes kurzes Interview",
      "minutes": 8,
-     "intro": "Ein Ausschnitt von etwa 200 Wörtern mit drei Aufgaben. Lies zuerst eine Minute lang die Fragen und die Antworten. Höre dann zu. Wenn du unsicher bist, öffne die Hinweise.",
+     "intro": "Ein Ausschnitt von etwa 200 Wörtern mit drei Aufgaben. Lies zuerst eine Minute lang die Fragen und die Antworten. Höre dann zu. Wenn du unsicher bist, öffne die Hilfen.",
      "hints": [
       "Aufgabe 1: Achte auf „Wir waren davon ausgegangen, dass … Tatsächlich …“. Nach „tatsächlich“ kommt das, was den Forscher überrascht hat.",
       "Aufgabe 2: Die Moderatorin fragt, ob das Lastenrad den Lieferwagen ersetzt. Der Forscher antwortet: „So weit würde ich nicht gehen.“ Was genau wird ersetzt? Höre auf den Satz mit „nicht …, sondern …“.",
@@ -124,7 +124,7 @@
        },
        {
         "speaker": "A",
-        "text": "Und woran scheitert es bislang, dass noch mehr Betriebe umsteigen?"
+        "text": "Und woran liegt es, dass nicht noch mehr Betriebe umsteigen?"
        },
        {
         "speaker": "B",
@@ -338,7 +338,7 @@
        ]
       },
       {
-       "title": "Schluss: Die letzte Aufgabe beginnt",
+       "title": "Gegen Ende: Die letzten Aufgaben beginnen",
        "phrases": [
         "Zum Abschluss: …",
         "Wagen Sie eine Prognose?",
@@ -671,7 +671,7 @@
         "500"
        ],
        "answer": 2,
-       "explanation": "„Um ein Viertel“ nennt den Zuwachs: 400 plus 100. „Auf ein Viertel gestiegen“ wäre etwas ganz anderes, nämlich der neue Stand. Achte auf „um“ und „auf“."
+       "explanation": "„Um ein Viertel“ nennt den Zuwachs: 400 plus 100. „Auf 500 gestiegen“ würde dagegen den neuen Stand nennen. Achte auf „um“ und „auf“."
       },
       {
        "question": "„Die Abbruchquote liegt bei uns mit 18 Prozent weit unter dem Landesdurchschnitt.“",
@@ -701,7 +701,7 @@
      "kind": "hv2",
      "title": "Interview mit Hilfen: Frei zugängliche Forschung",
      "minutes": 14,
-     "intro": "Ein Interview von etwa 400 Wörtern mit fünf Aufgaben. Nimm dir 90 Sekunden Lesezeit: erst die fünf Fragen, dann die Antworten, und markiere in jeder Aufgabe den Unterschied. Höre das Interview einmal. Die Hinweise öffnest du nur, wenn du nach dem Hören bei einer Aufgabe schwankst.",
+     "intro": "Ein Interview von etwa 400 Wörtern mit fünf Aufgaben. Nimm dir 90 Sekunden Lesezeit: erst die fünf Fragen, dann die Antworten, und markiere in jeder Aufgabe den Unterschied. Höre das Interview einmal. Die Hilfen öffnest du nur, wenn du nach dem Hören bei einer Aufgabe schwankst.",
      "hints": [
       "Aufgabe 1: Frau Castell sagt zuerst, was das Problem nicht ist: „weniger ein moralisches als ein ganz praktisches“.",
       "Aufgabe 2: Zwei Zahlen, zwei Zeitpunkte. Welche gehört zu „heute“, welche zu „vor zehn Jahren“? Und was ist mit den Kosten geschehen: verschwunden oder verlagert?",
@@ -886,7 +886,7 @@
      "text": "Das Interview hält nicht an. Niemand versteht jedes Wort, und das ist auch nicht nötig. Gefährlich ist nicht die eine Stelle, die du verpasst, sondern das Nachdenken darüber: Während du grübelst, läuft die nächste Antwort vorbei, und aus einem verlorenen Punkt werden drei.\n\nGewöhne dir deshalb einen festen Ablauf an. Sobald die Moderation eine neue Frage stellt, ist die alte Aufgabe für dich beendet. Hast du die Antwort gehört, kreuzt du an. Hast du sie nicht gehört, streichst du, was sicher falsch ist, kreuzt eine der übrigen Antworten an und setzt ein kleines Fragezeichen daneben. Dann hörst du weiter.\n\nRaten ist dabei keine Schande, sondern Teil der Technik. Und du rätst nicht blind: Antworten mit „alle“, „nie“, „ausschließlich“ sind selten richtig. Eine Antwort, die nur die Meinung aus der Frage der Moderation wiederholt, ist selten richtig. Eine vorsichtig formulierte Antwort mit „eher“, „zum Teil“, „häufig“ ist öfter richtig als eine scharfe.",
      "rules": [
       {
-       "rule": "Neue Frage der Moderation = nächste Aufgabe, ohne Ausnahme.",
+       "rule": "Neue Themenfrage der Moderation = nächste Aufgabe. Nur bei einer Nachfrage bleibst du bei der alten.",
        "example": "Du überlegst noch bei Aufgabe 4, da fragt der Moderator: „Welche Rolle spielt dabei das Geld?“ → Ankreuzen, weiter zu Aufgabe 5."
       },
       {
@@ -939,7 +939,7 @@
   {
    "id": "st4",
    "title": "Fast allein",
-   "goal": "Ich kann ein längeres Interview mit sieben Aufgaben ohne Hinweise lösen und meine Fehler einer Fehlerart zuordnen.",
+   "goal": "Ich kann ein längeres Interview mit sieben Aufgaben ohne Hilfen lösen und meine Fehler einer Fehlerart zuordnen.",
    "help": "wenig",
    "steps": [
     {
@@ -1102,7 +1102,7 @@
      "title": "Fehler bestimmen: Warum war die Antwort falsch?",
      "minutes": 7,
      "intro": "Wer weiß, auf welche Art falscher Antworten er hereinfällt, fällt seltener herein. Hier geht es noch einmal um das Interview mit Herrn Enke.",
-     "lead": "Zu welcher Fehlerart gehört die falsche Antwort?",
+     "lead": "Zu welcher Fehlerart gehört die falsche Antwort? Manchmal treffen zwei zu: Wähle die, die am genauesten passt.",
      "items": [
       {
        "question": "Falsche Antwort: „Der Anteil der Engagierten ist von 42 auf 38 Prozent gesunken.“ Gesagt wurde: heute 42 Prozent, vor zehn Jahren 38.",
@@ -1194,7 +1194,7 @@
      "type": "info",
      "title": "Die Bedingungen",
      "minutes": 3,
-     "text": "Jetzt arbeitest du wie in der Prüfung: ein Interview in voller Länge, zehn Aufgaben, keine Hinweise, kein zweites Hören.\n\nSorge dafür, dass du etwa fünfzehn Minuten ungestört bist. Lege Stift und Papier bereit, falls du dir Zahlen notieren möchtest. Lies die Aufgaben genau drei Minuten lang, starte dann die Aufnahme und halte sie nicht an. Kreuze bei jeder Aufgabe etwas an, auch wenn du raten musst. Das Transkript und die Erklärungen siehst du dir erst an, wenn du fertig bist.",
+     "text": "Jetzt arbeitest du wie in der Prüfung: ein Interview in voller Länge, zehn Aufgaben, keine Hilfen, kein zweites Hören.\n\nSorge dafür, dass du etwa fünfzehn Minuten ungestört bist. Lege Stift und Papier bereit, falls du dir Zahlen notieren möchtest. Lies die Aufgaben genau drei Minuten lang, starte dann die Aufnahme und halte sie nicht an. Kreuze bei jeder Aufgabe etwas an, auch wenn du raten musst. Das Transkript und die Erklärungen siehst du dir erst an, wenn du fertig bist.",
      "rules": [
       {
        "rule": "Drei Minuten lesen: erst alle zehn Fragen, dann die Unterschiede in den Antworten.",

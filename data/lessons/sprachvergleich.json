@@ -267,7 +267,7 @@
       "game": "blitz",
       "title": "Trennbar oder untrennbar?",
       "minutes": 3,
-      "lead": "Kurz durchatmen. Die Satzklammer braucht trennbare Verben: Entscheide schnell, welches Verb sich teilt.",
+      "lead": "Kurz durchatmen. Auch trennbare Verben bilden eine Satzklammer: Entscheide schnell, welches Verb sich teilt.",
       "prompt": "Trennbar oder untrennbar?",
       "items": [
         {
@@ -989,7 +989,7 @@
             "solange"
           ],
           "answer": 3,
-          "explanation": "solange = während der ganzen Zeit, in der etwas (noch nicht) gilt. „sobald“ und „damit“ ergeben hier keinen Sinn, und „bevor“ steht nicht mit einer Verneinung."
+          "explanation": "solange = während der ganzen Zeit, in der etwas (noch nicht) gilt. „sobald“, „damit“ und „bevor“ ergeben hier keinen Sinn."
         }
       ],
       "uses": [
@@ -1150,6 +1150,18 @@
             "jedes Mal",
             "lachen."
           ],
+          "also": [
+            [
+              "Wenn",
+              "Anjali",
+              "Tamil",
+              "spricht,",
+              "muss",
+              "Jonas",
+              "jedes Mal",
+              "lachen."
+            ]
+          ],
           "explanation": "Der Nebensatz steht im Vorfeld, deshalb beginnt der Hauptsatz mit dem Verb (muss). Der Infinitiv steht am Satzende."
         },
         {
@@ -1160,6 +1172,16 @@
             "wegen der Prüfung",
             "konzentriert",
             "in der Küche."
+          ],
+          "also": [
+            [
+              "Meena",
+              "übt",
+              "wegen der Prüfung",
+              "jeden Abend",
+              "konzentriert",
+              "in der Küche."
+            ]
           ],
           "explanation": "Die übliche Reihenfolge der Angaben: temporal (jeden Abend) – kausal (wegen der Prüfung) – modal (konzentriert) – lokal (in der Küche)."
         },

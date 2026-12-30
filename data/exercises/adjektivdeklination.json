@@ -81,7 +81,7 @@
     {"id": "adj-073", "category": "begleiter", "text": "Die Firma, deren jung{es} Team den Preis gewann, will weiter wachsen.", "explanation": "„deren“ + Nominativ neutrum, stark: -es."},
     {"id": "adj-074", "category": "begleiter", "text": "Wir sprachen mit der Ärztin und deren freundlich{em} Kollegen.", "explanation": "„deren“ + Dativ maskulin, stark: -em."},
     {"id": "adj-075", "category": "begleiter", "text": "Der Betrieb informierte sämtlich{e} neu{en|e} Mitarbeiter über die Regeln.", "explanation": "„sämtliche“ wirkt wie „alle“: selbst -e, das folgende Adjektiv meist -en (seltener auch -e)."},
-    {"id": "adj-076", "category": "begleiter", "text": "Bitte beachten Sie folgend{e} wichtig{e} Hinweise.", "explanation": "Nach „folgende“ im Plural in der Regel parallel (stark): -e, -e."},
+    {"id": "adj-076", "category": "begleiter", "text": "Bitte beachten Sie folgend{e} wichtig{e|en} Hinweise.", "explanation": "Nach „folgende“ im Plural in der Regel parallel (stark): -e, -e (seltener auch schwach: -en)."},
     {"id": "adj-077", "category": "begleiter", "text": "Mit solch{en} unerwartet{en} Schwierigkeiten hatte niemand gerechnet.", "explanation": "Dativ Plural: immer -en."},
     {"id": "adj-078", "category": "begleiter", "text": "Wir servieren den Fisch mit gut{em} französisch{em} Wein.", "explanation": "Zwei Adjektive werden parallel dekliniert: Dativ maskulin ohne Artikel -em, -em."},
     {"id": "adj-079", "category": "begleiter", "text": "Nach lang{er} schwer{er} Krankheit kehrte sie an ihren Arbeitsplatz zurück.", "explanation": "Parallel dekliniert: Dativ feminin ohne Artikel -er, -er."},
