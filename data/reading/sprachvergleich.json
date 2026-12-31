@@ -37,7 +37,7 @@
         "Der deutsche Nebensatz hat das Verb am Ende, wie die Sätze im Tamil und Malayalam."
       ],
       "answer": 2,
-      "explanation": "Im deutschen Nebensatz steht das Verb „ebenfalls ans Ende“, das entspricht der Wortstellung im Tamil."
+      "explanation": "Das Deutsche stellt das Verb im Nebensatz „ebenfalls ans Ende“; das entspricht der Wortstellung im Tamil."
     },
     {
       "id": "sprachvergleich-l4",
@@ -65,7 +65,7 @@
   "grammar": [
     {
       "id": "sprachvergleich-g1",
-      "text": "Ich bleibe zu Hause, weil ich heute Reis {koche}. Deshalb {bleibe} ich zu Hause.",
+      "text": "Ich bleibe zu Hause, weil ich heute Reis {koche}. Deshalb {bleibe} ich zu Hause. (kochen / bleiben)",
       "explanation": "Im Nebensatz mit „weil“ steht das Verb am Ende; nach „deshalb“ im Hauptsatz steht es an zweiter Stelle."
     },
     {
@@ -76,7 +76,7 @@
     {
       "id": "sprachvergleich-g3",
       "source": "Wenn man die beiden Sprachen mit dem Deutschen vergleicht, fällt der Satzbau auf.",
-      "text": "{Beim|Bei dem} {Vergleich} der beiden Sprachen mit dem Deutschen fällt der Satzbau auf.",
+      "text": "{Beim|Bei dem|Im|Bei einem} {Vergleich} der beiden Sprachen mit dem Deutschen fällt der Satzbau auf.",
       "explanation": "Der Nebensatz wird nominal: bei + Dativ, vergleichen → der Vergleich. Die Sprachen stehen dann im Genitiv."
     },
     {

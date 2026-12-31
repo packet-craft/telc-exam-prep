@@ -2,7 +2,7 @@
  "id": "lesen-2",
  "title": "Leseverstehen 2: Selektives Lesen",
  "part": "Leseverstehen, Teil 2",
- "description": "Sechs Aussagen fünf Textabschnitten zuordnen: Du lernst, zuerst die Aussagen zu lesen, Kernideen statt Schlüsselwörter zu suchen, Umschreibungen zu erkennen und schnell zu entscheiden – von drei Abschnitten mit Hinweisen bis zur vollen Aufgabe mit Zeitlimit.",
+ "description": "Sechs Aussagen fünf Textabschnitten zuordnen: Du lernst, zuerst die Aussagen zu lesen, Kernideen statt Schlüsselwörter zu suchen, Umschreibungen zu erkennen und schnell zu entscheiden – von drei Abschnitten mit Hilfen bis zur vollen Aufgabe mit Zeitlimit.",
  "color": "mint",
  "exam": "Ein Text von 650 bis 850 Wörtern in fünf Abschnitten (a bis e) und sechs Aussagen der Form „In welchem Abschnitt …?“. Ein Abschnitt kann mehrmals oder gar nicht passen. 2 Punkte pro Aussage, zusammen 12 Punkte. Leseverstehen und Sprachbausteine dauern gemeinsam 90 Minuten; für diesen Teil solltest du etwa 20 Minuten einplanen.",
  "stages": [
@@ -438,7 +438,7 @@
      "kind": "lv2",
      "title": "Vier Abschnitte, fünf Aussagen",
      "minutes": 11,
-     "intro": "Der Text ist etwa halb so lang wie in der Prüfung. Weil es mehr Aussagen als Abschnitte gibt, passt ein Abschnitt zweimal. Lies zuerst die Aussagen, überfliege dann die Abschnitte und notiere zu jedem ein Stichwort.",
+     "intro": "Der Text ist etwa ein Drittel so lang wie in der Prüfung. Weil es mehr Aussagen als Abschnitte gibt, passt ein Abschnitt zweimal. Lies zuerst die Aussagen, überfliege dann die Abschnitte und notiere zu jedem ein Stichwort.",
      "hints": [
       "Aussage 1: Gesucht sind zwei Dinge – ein Vorwurf und eine Antwort darauf. Achte auf Verben wie „vorwerfen“ und „entgegnen“.",
       "Aussage 2: Wer ist hier das Publikum, und warum ist es schwer, ihm etwas zu erklären?",
@@ -579,7 +579,7 @@
   {
    "id": "st4",
    "title": "Fast allein",
-   "goal": "Ich kann fünf Abschnitte ohne Hinweise bearbeiten und mich bei jeder Aussage in höchstens zwei Minuten entscheiden.",
+   "goal": "Ich kann fünf Abschnitte ohne Hilfen bearbeiten und mich bei jeder Aussage in höchstens zwei Minuten entscheiden.",
    "help": "wenig",
    "steps": [
     {
@@ -588,7 +588,7 @@
      "kind": "lv2",
      "title": "Fünf Abschnitte, fünf Aussagen",
      "minutes": 15,
-     "intro": "Jetzt sind es fünf Abschnitte wie in der Prüfung, nur etwas kürzer. Es gibt keine Hinweise mehr. Nimm dir etwa 14 Minuten.",
+     "intro": "Jetzt sind es fünf Abschnitte wie in der Prüfung, der Text ist aber nur etwa halb so lang. Es gibt keine Hilfen mehr. Nimm dir etwa 14 Minuten.",
      "tip": "Aussagen zuerst, Kernidee notieren, Abschnitte überfliegen, dann gezielt suchen. Ein Abschnitt kann zweimal passen, ein anderer gar nicht. Belege jede Lösung mit einem Satz.",
      "data": {
       "title": "Ein Zimmer zum Semesterstart: fünf Antworten auf die Wohnungsnot",
@@ -692,7 +692,7 @@
      "type": "info",
      "title": "Zeit und Reihenfolge",
      "minutes": 4,
-     "text": "Für Teil 2 solltest du etwa 20 Minuten einplanen: 2 Minuten für die Aussagen, 4 Minuten zum Überfliegen der fünf Abschnitte, gut 2 Minuten pro Aussage für das gezielte Suchen.\n\nBeginne mit den Aussagen, bei denen du nach dem Überfliegen schon einen Verdacht hast. Die schwierigen Aussagen werden leichter, wenn du die Abschnitte durch das Suchen besser kennst.\n\nVorsicht vor einem Denkfehler: „Abschnitt d habe ich noch nicht verwendet, also muss er hier passen.“ Das stimmt nicht – ein Abschnitt kann ganz ohne Aussage bleiben.",
+     "text": "Für Teil 2 solltest du etwa 20 Minuten einplanen: 2 Minuten für die Aussagen, 3 Minuten zum Überfliegen der fünf Abschnitte, gut 2 Minuten pro Aussage für das gezielte Suchen.\n\nBeginne mit den Aussagen, bei denen du nach dem Überfliegen schon einen Verdacht hast. Die schwierigen Aussagen werden leichter, wenn du die Abschnitte durch das Suchen besser kennst.\n\nVorsicht vor einem Denkfehler: „Abschnitt d habe ich noch nicht verwendet, also muss er hier passen.“ Das stimmt nicht – ein Abschnitt kann ganz ohne Aussage bleiben.",
      "rules": [
       {
        "rule": "Keine Aussage ohne Belegstelle.",
@@ -743,7 +743,7 @@
      "type": "info",
      "title": "Vor dem Start",
      "minutes": 2,
-     "text": "Jetzt arbeitest du unter Prüfungsbedingungen: fünf Abschnitte in Prüfungslänge, sechs Aussagen, 20 Minuten. Es gibt keine Hinweise und keinen Tipp.\n\nArbeite ohne Wörterbuch und ohne Unterbrechung. Alle fünf Abschnitte behandeln dasselbe Thema, und mehrere berühren dieselben Aspekte – genau wie in der Prüfung. Entscheide dich bei jeder Aussage für einen Abschnitt, auch wenn du unsicher bist.\n\nLies nach der Auswertung alle Erklärungen und vergleiche sie mit deinen Belegstellen: Hast du dich auf denselben Satz gestützt?"
+     "text": "Jetzt arbeitest du unter Prüfungsbedingungen: fünf Abschnitte in Prüfungslänge, sechs Aussagen, 20 Minuten. Es gibt keine Hilfen und keinen Tipp.\n\nArbeite ohne Wörterbuch und ohne Unterbrechung. Alle fünf Abschnitte behandeln dasselbe Thema, und mehrere berühren dieselben Aspekte – genau wie in der Prüfung. Entscheide dich bei jeder Aussage für einen Abschnitt, auch wenn du unsicher bist.\n\nLies nach der Auswertung alle Erklärungen und vergleiche sie mit deinen Belegstellen: Hast du dich auf denselben Satz gestützt?"
     },
     {
      "id": "s16",
@@ -800,7 +800,7 @@
      "type": "info",
      "title": "Auswertung: Wie geht es weiter?",
      "minutes": 4,
-     "text": "Zähle deine richtigen Zuordnungen und rechne mit 2 Punkten pro Aussage.\n\n10 bis 12 Punkte (5 oder 6 richtig): Du beherrschst diesen Prüfungsteil. Versuche beim nächsten Mal, mit 17 oder 18 Minuten auszukommen – die gewonnene Zeit hilft dir in Teil 3.\n\n8 Punkte (4 richtig): Das reicht zum Bestehen (60 Prozent), lässt aber wenig Spielraum. Sieh dir die falschen Aussagen an: Hast du dich von einem Schlüsselwort leiten lassen, oder hast du zwei Abschnitte mit demselben Aspekt verwechselt?\n\n6 Punkte oder weniger: Wiederhole in Stufe 2 „Dieselbe Idee, andere Worte“ und „Was leistet der Abschnitt?“, in Stufe 3 „Zwei Abschnitte, ein Thema“. Bearbeite danach den Text aus Stufe 4 noch einmal und unterstreiche zu jeder Aussage die Belegstelle.\n\nWar die Zeit zu knapp, dann hast du vermutlich zu gründlich gelesen. Übe mit dem Text aus Stufe 3 noch einmal das Überfliegen: ein Stichwort pro Abschnitt in 30 Sekunden.\n\nDer nächste Schritt sind die Modelltests auf der Seite „Prüfung“. Dort bearbeitest du Teil 2 zusammen mit den anderen Leseteilen und den Sprachbausteinen in 90 Minuten.",
+     "text": "Zähle deine richtigen Zuordnungen und rechne mit 2 Punkten pro Aussage.\n\n10 bis 12 Punkte (5 oder 6 richtig): Du beherrschst diesen Prüfungsteil. Versuche beim nächsten Mal, mit 17 oder 18 Minuten auszukommen – die gewonnene Zeit hilft dir in Teil 3.\n\n8 Punkte (4 richtig): Das sind zwei Drittel der Punkte und damit etwas mehr als die 60 Prozent, die du im Durchschnitt der gesamten schriftlichen Prüfung brauchst. Eine eigene Bestehensgrenze für diesen Teil gibt es nicht; viel Spielraum lässt das Ergebnis aber nicht. Sieh dir die falschen Aussagen an: Hast du dich von einem Schlüsselwort leiten lassen, oder hast du zwei Abschnitte mit demselben Aspekt verwechselt?\n\n6 Punkte oder weniger: Wiederhole in Stufe 2 „Dieselbe Idee, andere Worte“ und „Was leistet der Abschnitt?“, in Stufe 3 „Zwei Abschnitte, ein Thema“. Bearbeite danach den Text aus Stufe 4 noch einmal und unterstreiche zu jeder Aussage die Belegstelle.\n\nWar die Zeit zu knapp, dann hast du vermutlich zu gründlich gelesen. Übe mit dem Text aus Stufe 3 noch einmal das Überfliegen: ein Stichwort pro Abschnitt in 30 Sekunden.\n\nDer nächste Schritt sind die Modelltests auf der Seite „Prüfung“. Dort bearbeitest du Teil 2 zusammen mit den anderen Leseteilen und den Sprachbausteinen in 90 Minuten.",
      "rules": [
       {
        "rule": "Fehler durch ein Schlüsselwort?",

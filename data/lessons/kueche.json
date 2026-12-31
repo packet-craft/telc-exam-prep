@@ -65,11 +65,11 @@
         { "rule": "Perfekt: sein + Partizip II + worden", "example": "Das Rezept ist nie aufgeschrieben worden." },
         { "rule": "Mit Modalverb: Modalverb + Partizip II + werden", "example": "Die Linsen müssen vorher eingeweicht werden." },
         { "rule": "Zustandspassiv: sein + Partizip II (Was ist das Ergebnis?)", "example": "Der Tisch ist gedeckt. Die Kartoffeln sind schon geschält." },
-        { "rule": "Wer oder was? von + Dativ (Person), durch + Akkusativ (Mittel, Ursache)", "example": "Der Salat wurde von Oma Gerda zubereitet. · Der Teig wird durch die Gärung locker." },
+        { "rule": "Wer oder was? von + Dativ (Person), durch + Akkusativ (Mittel, Ursache)", "example": "Der Salat wurde von Oma Gerda zubereitet. · Der Teig wird durch die Gärung gelockert." },
         { "rule": "Ersatz 1: man + Aktiv", "example": "Man gart das Gemüse nur kurz." },
         { "rule": "Ersatz 2: sich lassen + Infinitiv (= kann … werden)", "example": "Kalte Kartoffeln lassen sich besser schneiden." },
         { "rule": "Ersatz 3: sein + zu + Infinitiv (= muss oder kann … werden)", "example": "Die Senfkörner sind zuerst zu erhitzen." },
-        { "rule": "Ersatz 4: Adjektive auf -bar und -lich (= kann … werden)", "example": "Roggenbrot ist tagelang haltbar. Curryblätter sind im Asialaden erhältlich." }
+        { "rule": "Ersatz 4: Adjektive auf -bar und -lich (= kann … werden)", "example": "Kokosöl ist vielseitig verwendbar. Curryblätter sind im Asialaden erhältlich." }
       ],
       "table": {
         "caption": "Dieselbe Aussage, drei Formen",
@@ -78,7 +78,7 @@
           ["Möglichkeit", "Der Salat kann am Vortag vorbereitet werden.", "Der Salat lässt sich am Vortag vorbereiten."],
           ["Notwendigkeit", "Die Kartoffeln müssen geschält werden.", "Die Kartoffeln sind zu schälen."],
           ["Verbot", "Der Teig darf nicht gekühlt werden.", "Der Teig ist nicht zu kühlen."],
-          ["Eigenschaft", "Das Brot kann lange gelagert werden.", "Das Brot ist lange haltbar."]
+          ["Eigenschaft", "Der Teig kann gut geformt werden.", "Der Teig ist gut formbar."]
         ]
       },
       "tip": "„sein + zu“ klingt nach Vorschrift (Die Hände sind zu waschen), „sich lassen“ klingt nach Möglichkeit (Das lässt sich machen).",
@@ -88,7 +88,7 @@
         { "source": "Die Linsen muss man vorher einweichen.", "text": "Die Linsen {müssen} vorher {eingeweicht} {werden}.", "explanation": "Passiv mit Modalverb: Modalverb + Partizip II + werden. Das Modalverb richtet sich nach dem neuen Subjekt (Plural)." },
         { "source": "Der Salat kann gut am Vortag vorbereitet werden.", "text": "Der Salat {lässt} {sich} gut am Vortag vorbereiten.", "explanation": "sich lassen + Infinitiv ersetzt das Passiv mit „können“." },
         { "source": "Die Senfkörner müssen zuerst erhitzt werden.", "text": "Die Senfkörner {sind} zuerst {zu} erhitzen.", "explanation": "sein + zu + Infinitiv ersetzt das Passiv mit „müssen“." },
-        { "source": "Frische Curryblätter kann man kaum ersetzen.", "text": "Frische Curryblätter sind kaum {ersetzbar}.", "explanation": "Verbstamm + -bar: Etwas kann ersetzt werden." },
+        { "source": "Frische Curryblätter kann man kaum ersetzen.", "text": "Frische Curryblätter sind kaum {ersetzbar|zu ersetzen}.", "explanation": "Verbstamm + -bar: Etwas kann ersetzt werden. Auch richtig: „sind kaum zu ersetzen“ (sein + zu + Infinitiv)." },
         { "source": "Jemand hat den Tisch schon gedeckt.", "text": "Der Tisch {ist} schon {gedeckt}.", "explanation": "Zustandspassiv: sein + Partizip II nennt das Ergebnis einer Handlung." },
         { "source": "Früher servierte man das Sadya nur zu Festen.", "text": "Früher {wurde} das Sadya nur zu Festen {serviert}.", "explanation": "Vorgangspassiv im Präteritum: wurde + Partizip II." },
         { "source": "Man hat das Rezept von Generation zu Generation weitergegeben.", "text": "Das Rezept {ist} von Generation zu Generation weitergegeben {worden}.", "explanation": "Passiv im Perfekt: sein + Partizip II + worden (nicht „geworden“)." },
@@ -119,7 +119,7 @@
       "prompt": "Welche Präposition passt?",
       "items": [
         { "text": "die Sehnsucht …", "options": ["nach", "auf", "zu"], "answer": 0, "card": "c1-np-015" },
-        { "text": "der Vorschlag …", "options": ["an", "für", "über"], "answer": 1, "card": "np-021" },
+        { "text": "der Vorschlag …", "options": ["auf", "für", "über"], "answer": 1, "card": "np-021" },
         { "text": "stolz …", "options": ["über", "an", "auf"], "answer": 2, "card": "ap-032" },
         { "text": "das Bedürfnis …", "options": ["für", "nach", "an"], "answer": 1, "card": "c1-np-028" },
         { "text": "sich einlassen …", "options": ["auf", "in", "an"], "answer": 0, "card": "c1-vp-011" },
@@ -168,7 +168,7 @@
         { "question": "Worum bittet sie Jonas am Ende?", "options": ["Er soll Meena zu ihr mitbringen.", "Er soll ihr das Rezept für Sambar schicken.", "Er soll ihr etwas von dem indischen Essen mitbringen."], "answer": 2, "explanation": "„Und bring mir etwas von dem indischen Essen mit, wenn du das nächste Mal kommst.“" }
       ],
       "uses": ["nv-058", "nv-003", "c1-vp-047", "px-098", "vp-067", "ap-023", "px-085"],
-      "sagmal": "Oma Gerda sagt: „Die werden am besten am Vortag gekocht.“ „Die“ statt „sie“ am Satzanfang ist im Gespräch ganz normal; in der Prüfung schreibst du „sie“."
+      "sagmal": "Oma Gerda sagt: „Die werden am besten schon am Vortag gekocht.“ „Die“ statt „sie“ am Satzanfang ist im Gespräch ganz normal; in der Prüfung schreibst du „sie“."
     },
     {
       "id": "s7",
@@ -179,7 +179,7 @@
       "explanation": "Die Laute ü und ö gibt es weder im Tamil noch im Malayalam. Deshalb klingen sie bei vielen Lernenden wie u und o, oder wie i und e. Im Deutschen entscheidet der Unterschied aber über die Bedeutung: In der Küche steht ein Kuchen, nicht umgekehrt.",
       "tip": "Für ü: Sag ein langes „i“ und forme dabei die Lippen rund wie beim „u“. Die Zunge bleibt, wo sie ist. Für ö: Sag „e“ und runde die Lippen wie beim „o“.",
       "items": [
-        { "text": "die Küche – der Kuchen", "note": "kurzes ü, langes u" },
+        { "text": "die Küche – der Kuchen", "note": "kurzes ü, langes u; dazu ich-Laut in „Küche“, ach-Laut in „Kuchen“" },
         { "text": "das Gemüse – das Mus", "note": "langes ü, langes u" },
         { "text": "die Brötchen – das Brot", "note": "langes ö, langes o" },
         { "text": "die Köchin – der Koch", "note": "kurzes ö, kurzes o" },
@@ -219,7 +219,7 @@
       "type": "story",
       "title": "Mayonnaise oder Brühe?",
       "minutes": 4,
-      "text": "Samstagabend. Der eine große Topf ist seit drei Stunden im Einsatz, und in der Küche riecht es nach Curryblättern, gerösteten Senfkörnern und Gewürzgurken zugleich.\n\nCarla [[misstraut|px-035]] dem Kartoffelsalat schon, bevor sie ihn probiert hat. Dann verzieht sie das Gesicht. „Mit Mayonnaise? Bei uns in Stuttgart wird er mit Brühe gemacht. Alles andere [[kommt|nv-003]] für mich eigentlich nicht in Frage.“\n\nJonas [[weist|ws-v-039]] die Kritik sofort zurück. „Das ist das Rezept meiner Oma. Sie hat mir gesagt, ich soll es genau [[befolgen|px-005]].“\n\n„Bei Sambar ist es ähnlich“, sagt Meena. „Jede Familie [[legt Wert auf|nv-058]] ihre eigene Mischung, und meine [[unterscheidet sich|vp-067]] deutlich von der meiner Tante. [[Es kommt|c1-vp-047]] vor allem auf die Tamarinde an: zu viel, und alles schmeckt sauer.“ Nur bei den Chilis, gibt sie zu, hat sie [[sich verrechnet|px-020]]: vier statt zwei. [[Von der Schärfe am stärksten betroffen|c1-ap-027]] ist Jonas, der nach dem ersten Löffel sichtlich [[in Schwierigkeiten gerät|c1-nv-015]] und zum Wasserglas greift.\n\nAnjali stellt den Thoran auf den Tisch. Sie hat tatsächlich Curryblätter gefunden, in einem kleinen Laden hinter dem Hauptbahnhof.\n\nEine Stunde später [[gehört|vp-044]] der Kartoffelsalat zu den ersten Dingen, die leer sind. Carla nimmt sich den letzten Löffel und [[sieht ein|px-060]], dass ein bisschen Mayonnaise keinen [[Schaden anrichtet|c1-nv-080]]. „Na gut“, sagt sie. „Aber nur, weil ein Apfel drin ist.“",
+      "text": "Samstagabend. Der eine große Topf ist seit drei Stunden im Einsatz, und in der Küche riecht es nach Curryblättern, gerösteten Senfkörnern und Gewürzgurken zugleich.\n\nCarla [[misstraut|px-035]] dem Kartoffelsalat schon, bevor sie ihn probiert hat. Dann verzieht sie das Gesicht. „Mit Mayonnaise? Bei uns in Stuttgart wird er mit Brühe gemacht. Alles andere [[kommt|nv-003]] für mich eigentlich nicht in Frage.“\n\nJonas [[weist|ws-v-039]] die Kritik sofort zurück. „Das ist das Rezept meiner Oma. Sie hat mir gesagt, ich soll es genau [[befolgen|px-005]].“\n\n„Bei Sambar ist es ähnlich“, sagt Meena. „Jede Familie [[legt Wert auf|nv-058]] ihre eigene Mischung, und meine [[unterscheidet sich|vp-067]] deutlich von der meiner Tante. [[Es kommt|c1-vp-047]] vor allem auf die Tamarinde an: zu viel, und alles schmeckt sauer.“ Nur bei den Chilis, gibt sie zu, hat sie [[sich verrechnet|px-020]]: vier statt zwei. [[Von der Schärfe am stärksten betroffen|c1-ap-027]] ist Jonas, der nach dem ersten Löffel sichtlich [[in Schwierigkeiten gerät|c1-nv-015]] und zum Wasserglas greift.\n\nAnjali stellt den Thoran auf den Tisch. Sie hat tatsächlich Curryblätter gefunden, in einem kleinen Laden hinter dem Hauptbahnhof.\n\nEine Stunde später [[gehört|vp-044]] die Schüssel mit dem Kartoffelsalat zu den ersten, die leer sind. Carla nimmt sich den letzten Löffel und [[sieht ein|px-060]], dass ein bisschen Mayonnaise keinen [[Schaden anrichtet|c1-nv-080]]. „Na gut“, sagt sie. „Aber nur, weil ein Apfel drin ist.“",
       "prompt": "Über welches Gericht wird in deiner Familie gestritten, und worum geht es dabei?"
     },
     {
@@ -292,7 +292,7 @@
         { "options": ["Im Gegensatz zu", "Im Gegenteil", "Dagegen", "Hingegen"], "answer": 0, "explanation": "Nur „im Gegensatz zu“ kann vor einer Nominalgruppe im Dativ stehen. Die anderen drei sind Adverbien und leiten keinen Dativ ein." },
         { "options": ["dafür", "dabei", "davon", "damit"], "answer": 0, "explanation": "dafür = als Ausgleich: mittags wenig, dafür abends warm." },
         { "options": ["Dennoch", "Folglich", "Sonst", "Demnach"], "answer": 0, "explanation": "Gegensatz zum vorherigen Satz: Die Gewohnheiten ändern sich, dennoch bleibt das Abendbrot beliebt." },
-        { "options": ["zubereitet", "zubereiten", "zuzubereiten", "zubereitend"], "answer": 0, "explanation": "Zustandspassiv: sein + Partizip II. „Es ist schnell zubereitet.“" },
+        { "options": ["zubereitet", "zubereiten", "zubereite", "zubereitend"], "answer": 0, "explanation": "Zustandspassiv: sein + Partizip II. „Es ist schnell zubereitet.“" },
         { "options": ["worauf", "wozu", "woran", "wofür"], "answer": 0, "explanation": "Lust haben auf + Akk., als Relativwort: worauf." }
       ],
       "uses": ["c1-vp-013", "c1-vp-031", "ws-n-024", "ws-a-026", "vp-044", "c1-nv-053"],
@@ -307,9 +307,9 @@
       "lead": "Such zu jeder förmlichen Wendung die einfache Umschreibung.",
       "pairs": [
         ["in Anspruch nehmen", "nutzen"],
-        ["in Betracht ziehen", "erwägen"],
+        ["in Betracht ziehen", "über eine Möglichkeit nachdenken"],
         ["eine Stelle antreten", "im neuen Job anfangen"],
-        ["Vorkehrungen treffen", "sich absichern"],
+        ["Vorkehrungen treffen", "vorsorgen"],
         ["in Schwierigkeiten geraten", "Probleme bekommen"],
         ["Anklage erheben", "vor Gericht bringen"],
         ["Anlass geben zu", "ein Grund sein für"],
@@ -408,7 +408,7 @@
       ],
       "cards": ["c1-vp-037", "px-077", "c1-vp-047", "nv-003", "ws-a-021", "ws-k-014", "px-005"],
       "words": 120,
-      "model": "Liebe Frau Brandt,\n\nvielen Dank noch einmal für Ihr Rezept. Ihr Kartoffelsalat war am Samstag als Erstes leer, sogar Carla hat sich nachgenommen. Wie versprochen schicke ich Ihnen ein Rezept für Thoran, ein Gemüsegericht aus Kerala.\n\nDas Gericht setzt sich aus wenigen Zutaten zusammen: fein geschnittenem Weißkohl, Kokosraspeln, Senfkörnern, einer Zwiebel und etwas Kurkuma. Zuerst wird Kokosöl in einer Pfanne erhitzt. Dann gibt man die Senfkörner hinein und wartet, bis sie aufspringen. Anschließend werden die Zwiebel und der Kohl hinzugefügt und nur wenige Minuten gegart. Dabei kommt es auf die Garzeit an: Das Gemüse soll bissfest bleiben. Zum Schluss wird die Kokosnuss untergemischt. Wenn Sie diese Schritte befolgen, kann nichts schiefgehen.\n\nFrische Curryblätter sind für den Geschmack eigentlich unerlässlich; sie sind in jedem Asialaden erhältlich. Sofern Sie keine frische Kokosnuss bekommen, kommen auch ungesüßte Kokosraspel in Frage.\n\nIch würde mich freuen, wenn Sie das Rezept ausprobieren.\n\nHerzliche Grüße\nMeena",
+      "model": "Liebe Frau Brandt,\n\nvielen Dank noch einmal für Ihr Rezept. Ihr Kartoffelsalat war am Samstag als Erstes aufgegessen, sogar Carla hat sich nachgenommen. Wie versprochen schicke ich Ihnen ein Rezept für Thoran, ein Gemüsegericht aus Kerala.\n\nDas Gericht setzt sich aus wenigen Zutaten zusammen: fein geschnittenem Weißkohl, Kokosraspeln, Senfkörnern, einer Zwiebel und etwas Kurkuma. Zuerst wird Kokosöl in einer Pfanne erhitzt. Dann gibt man die Senfkörner hinein und wartet, bis sie aufspringen; danach kommen einige Curryblätter dazu. Anschließend werden die Zwiebel und der Kohl hinzugefügt und nur wenige Minuten gegart. Dabei kommt es auf die Garzeit an: Das Gemüse soll bissfest bleiben. Zum Schluss wird die Kokosnuss untergemischt. Wenn Sie diese Schritte befolgen, kann nichts schiefgehen.\n\nFrische Curryblätter sind für den Geschmack eigentlich unerlässlich; sie sind in gut sortierten Asialäden erhältlich. Sofern Sie keine frische Kokosnuss bekommen, kommen auch ungesüßte Kokosraspel in Frage.\n\nIch würde mich freuen, wenn Sie das Rezept ausprobieren.\n\nHerzliche Grüße\nMeena",
       "sagmal": "In der Mail steht: „Anschließend werden die Zwiebel und der Kohl hinzugefügt.“ Am Herd sagt Meena einfach: „Dann kommen Zwiebel und Kohl dazu.“"
     },
     {
@@ -424,9 +424,9 @@
       "type": "alltag",
       "title": "Passiv im Supermarkt",
       "minutes": 5,
-      "text": "Auf fast jeder Verpackung steht Passiv oder eine Ersatzform. Nimm beim nächsten Einkauf drei Produkte in die Hand und lies die Hinweise zur Zubereitung und Lagerung.",
+      "text": "Auf fast jeder Verpackung stehen Hinweise, hinter denen ein Passiv steckt. Nimm beim nächsten Einkauf drei Produkte in die Hand und lies die Hinweise zur Zubereitung und Lagerung.",
       "points": [
-        "Such nach Sätzen wie „Kühl und trocken lagern“, „Nach dem Öffnen im Kühlschrank aufzubewahren“ oder „Kann Spuren von Nüssen enthalten“.",
+        "Such nach Hinweisen wie „Kühl und trocken lagern“, „Vor Gebrauch schütteln“ oder „Nach dem Öffnen gekühlt aufbewahren“. Hinter solchen Infinitiven steckt ein Passiv: Etwas soll gelagert, geschüttelt, aufbewahrt werden.",
         "Forme zwei davon im Kopf um: „Das Produkt ist kühl zu lagern“ → „Das Produkt muss kühl gelagert werden.“",
         "Wenn du heute kochst: Sag bei drei Handgriffen laut, was gerade geschieht. „Die Zwiebel wird geschnitten.“"
       ]

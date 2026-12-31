@@ -19,7 +19,7 @@
       "type": "story",
       "title": "Kein Reis am Sonntag",
       "minutes": 3,
-      "text": "Zweiter Advent, Sonntagmorgen. Meena will Dosa-Teig ansetzen und stellt fest, dass der Reis alle ist. Kein Problem, denkt sie, nimmt ihren Beutel und läuft zum Supermarkt an der Karl-Liebknecht-Straße. Die Türen bleiben zu. Auch der Laden gegenüber ist dunkel.\n\n„Das kann doch nicht sein“, murmelt sie. „Die müssen alle gleichzeitig Urlaub haben.“\n\nZurück in der WG [[wundert sich|vp-074]] Jonas nur über ihr Gesicht. „Heute ist Sonntag“, sagt er. „Da hat alles zu. [[Darauf kannst du dich verlassen|vp-013]].“\n\n„In Madurai würde sich die halbe Stadt [[beim Bürgermeister beschweren|vp-005]]“, sagt Meena.\n\nCarla kommt mit dem Putzplan aus dem Flur. „Wenn du [[ohnehin|ws-k-019]] nichts einkaufen kannst: Du bist diese Woche [[für das Altglas zuständig|ap-001]]. Aber bitte nicht heute. Sonntags darf man nichts in den Container werfen, sonst [[regt sich|c1-vp-004]] die Nachbarin wieder über uns auf.“\n\nMeena schaut auf die Kiste neben der Tür. „Und die Flaschen hier?“\n\n„Das sind Pfandflaschen“, sagt Jonas. „Die bringst du morgen zum Automaten. Acht Cent für die Bierflasche, fünfundzwanzig für die aus Plastik.“\n\nMeena [[entschuldigt sich|vp-008]] in Gedanken bei ihrem Dosa-Teig. Heute gibt es Nudeln. Schon wieder.",
+      "text": "Zweiter Advent, Sonntagmorgen. Meena will Dosa-Teig ansetzen und stellt fest, dass der Reis alle ist. Kein Problem, denkt sie, nimmt ihren Beutel und läuft zum Supermarkt an der Karl-Liebknecht-Straße. Die Türen bleiben zu. Auch der Laden gegenüber ist dunkel.\n\n„Das kann doch nicht sein“, murmelt sie. „Der Supermarkt muss pleite sein.“\n\nZurück in der WG [[wundert sich|vp-074]] Jonas nur über ihr Gesicht. „Heute ist Sonntag“, sagt er. „Da hat alles zu. [[Darauf kannst du dich verlassen|vp-013]].“\n\n„In Madurai würde sich die halbe Stadt [[beim Bürgermeister beschweren|vp-005]]“, sagt Meena.\n\nCarla kommt mit dem Putzplan aus dem Flur. „Wenn du [[ohnehin|ws-k-019]] nichts einkaufen kannst: Du bist diese Woche [[für das Altglas zuständig|ap-001]]. Aber bitte nicht heute. Sonntags darf man nichts in den Container werfen, sonst [[regt sich|c1-vp-004]] die Nachbarin wieder über uns auf.“\n\nMeena schaut auf die Kiste neben der Tür. „Und die Flaschen hier?“\n\n„Das sind Pfandflaschen“, sagt Jonas. „Die bringst du morgen zum Automaten. Acht Cent für die Bierflasche, fünfundzwanzig für die aus Plastik.“\n\nMeena [[entschuldigt sich|vp-008]] in Gedanken bei ihrem Dosa-Teig. Heute gibt es Nudeln. Schon wieder.",
       "prompt": "Was hat dich im deutschen Alltag am meisten überrascht? Sag es dir in zwei Sätzen laut auf Deutsch.",
       "sagmal": "Carla sagt hier „ohnehin“. Im Gespräch hörst du dafür noch öfter „sowieso“ oder ganz kurz „eh“: „Wenn du eh nichts einkaufen kannst …“ Das „eh“ gehört aber nur ins Gespräch und in den Chat."
     },
@@ -416,7 +416,7 @@
       "transcript": [
         {
           "speaker": "R",
-          "text": "Hallo zusammen, hier ist das Uniradio, heute direkt vom Leipziger Weihnachtsmarkt. In dieser Woche berichten wir über eine einzige Frage: Typisch deutsch, was soll das eigentlich sein? Neben mir steht Carla, sie studiert Soziologie. Carla, die Deutschen sollen ja pünktlich, ordentlich und ein bisschen steif sein. Stimmt das?"
+          "text": "Hallo zusammen, hier ist das Uniradio, heute direkt vom Leipziger Weihnachtsmarkt. In dieser Woche berichten wir über ein einziges Thema: Typisch deutsch, was soll das eigentlich sein? Neben mir steht Carla, sie studiert Soziologie. Carla, die Deutschen sollen ja pünktlich, ordentlich und ein bisschen steif sein. Stimmt das?"
         },
         {
           "speaker": "C",
@@ -476,7 +476,7 @@
             "Um das Soziologiestudium in Leipzig."
           ],
           "answer": 0,
-          "explanation": "„In dieser Woche berichten wir über eine einzige Frage: Typisch deutsch, was soll das eigentlich sein?“"
+          "explanation": "„In dieser Woche berichten wir über ein einziges Thema: Typisch deutsch, was soll das eigentlich sein?“"
         },
         {
           "question": "Carla räumt ein, dass an dem Klischee etwas Wahres ist.",
@@ -536,7 +536,7 @@
         "c1-vp-004",
         "vp-019"
       ],
-      "sagmal": "Hör auf die kleinen Wörter: „Na ja“, „eben“, „das hat schon was“, „keiner was“ statt „niemand etwas“. So klingt entspanntes gesprochenes Deutsch. In einem Prüfungstext schreibst du „niemand“ und „etwas“ aus."
+      "sagmal": "Hör auf die kleinen Wörter: „Na ja“, „das hat schon was“, „keiner was“ statt „niemand etwas“. So klingt entspanntes gesprochenes Deutsch. In einem Prüfungstext schreibst du „niemand“ und „etwas“ aus."
     },
     {
       "id": "s21",
@@ -1376,7 +1376,7 @@
         "nv-002"
       ],
       "words": 120,
-      "model": "Typisch deutsch? Meine ersten drei Monate\n\nBevor ich nach Leipzig kam, war ich ziemlich voreingenommen gegenüber dem deutschen Alltag. Die Deutschen sollen ja pünktlich, ernst und ein wenig kühl sein. Mit dieser Gewissheit bin ich jedenfalls ins Flugzeug gestiegen.\n\nAm meisten habe ich mich über den Sonntag gewundert. An meinem ersten Wochenende stand ich vor einem dunklen Supermarkt und dachte: Der Laden muss umgezogen sein. Inzwischen genieße ich die Ruhe sogar ein bisschen.\n\nIn meiner WG gibt es einen Putzplan, und alle halten sich daran. Das fand ich zuerst übertrieben, aber es erspart uns viel Streit. Schwerer fällt mir die Mülltrennung: Wohin gehört ein Teebeutel?\n\nDas Klischee von der Kühle trifft auf meine Mitbewohner jedenfalls nicht zu. Sie sind direkt, aber herzlich. In drei Monaten habe ich viele Erfahrungen gesammelt und bin zu der Überzeugung gelangt, dass es „die Deutschen“ gar nicht gibt. Es gibt Jonas, Carla und unsere Nachbarin, und alle drei sind sehr verschieden.\n\nMeena",
+      "model": "Typisch deutsch? Meine ersten drei Monate\n\nBevor ich nach Leipzig kam, war ich ziemlich voreingenommen gegenüber dem deutschen Alltag. Die Deutschen sollen ja pünktlich, ernst und ein wenig kühl sein. Mit dieser Gewissheit bin ich jedenfalls ins Flugzeug gestiegen.\n\nAm meisten habe ich mich über den Sonntag gewundert. Vor ein paar Wochen stand ich an einem Sonntag vor einem dunklen Supermarkt und dachte: Der Laden muss pleite sein. Inzwischen genieße ich die Ruhe sogar ein bisschen.\n\nIn meiner WG gibt es einen Putzplan, und alle halten sich daran. Das fand ich zuerst übertrieben, aber es erspart uns viel Streit. Schwerer fällt mir die Mülltrennung: Wohin gehört ein Teebeutel?\n\nDas Klischee von der Kühle trifft auf meine Mitbewohner jedenfalls nicht zu. Sie sind direkt, aber herzlich. In drei Monaten habe ich viele Erfahrungen gesammelt und bin zu der Überzeugung gelangt, dass es „die Deutschen“ gar nicht gibt. Es gibt Jonas, Carla und unsere Nachbarin, und alle drei sind sehr verschieden.\n\nMeena",
       "sagmal": "„Ich bin zu der Überzeugung gelangt“ passt gut in einen geschriebenen Beitrag. Im Gespräch würde Meena sagen: „Inzwischen glaub ich, dass es ‚die Deutschen‘ gar nicht gibt.“"
     },
     {

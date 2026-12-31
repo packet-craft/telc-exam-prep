@@ -66,14 +66,14 @@
        "explanation": "Viermal ein Partizip II, grammatisch passen alle. Es geht um die feste Verbindung „eine Entscheidung treffen“."
       },
       {
-       "question": "„Beim … der Arbeit hilft ein Zeitplan.“ – Schreiben / schreiben / Schreibens / schreibend",
+       "question": "„Beim … der Arbeit hilft ein Zeitplan.“ – Schreiben / schreiben / Schraiben / schraiben",
        "options": [
         "Grammatik",
         "Wortschatz",
         "Rechtschreibung"
        ],
        "answer": 2,
-       "explanation": "Nach „beim“ (bei dem) steht ein nominalisiertes Verb, und das schreibt man groß: beim Schreiben. Der Kern der Aufgabe ist die Groß- und Kleinschreibung."
+       "explanation": "Die vier Möglichkeiten unterscheiden sich nur in der Schreibung. Nach „beim“ (bei dem) steht ein nominalisiertes Verb, und das schreibt man groß: beim Schreiben."
       },
       {
        "question": "„Die Autorin, … Buch gerade erschienen ist, lehrt in Graz.“ – deren / dessen / denen / die",
@@ -170,7 +170,7 @@
      "kind": "sb",
      "title": "Erster Versuch: sechs Lücken",
      "minutes": 8,
-     "intro": "Ein kurzer Text mit sechs Lücken. Nimm dir Zeit und geh bei jeder Lücke die vier Schritte durch. Wenn du nicht weiterkommst, sieh dir die Hinweise an.",
+     "intro": "Ein kurzer Text mit sechs Lücken. Nimm dir Zeit und geh bei jeder Lücke die vier Schritte durch. Wenn du nicht weiterkommst, sieh dir die Hilfen an.",
      "hints": [
       "Lücke 1: Das Verb „gedacht war“ steht am Ende. Welches der vier Wörter leitet einen Nebensatz ein?",
       "Lücke 2: Welche Präposition gehört fest zum Nomen „Nachfrage“?",
@@ -607,7 +607,7 @@
        "example": "Die Forscher sagten, sie hätten (nicht: haben) die Daten geprüft. / … die Artikel würden häufiger gelesen."
       },
       {
-       "rule": "Passiv: werden + Partizip II. Mit Modalverb: Partizip II + werden + Modalverb.",
+       "rule": "Passiv: werden + Partizip II. Mit Modalverb: Modalverb + Partizip II + werden (im Nebensatz: … ausgewertet werden müssen).",
        "example": "Die Daten werden ausgewertet. / Die Daten müssen ausgewertet werden."
       },
       {
@@ -659,14 +659,14 @@
        "explanation": "Passiv mit Modalverb: müssen + Partizip II + werden."
       },
       {
-       "text": "Dieser Widerspruch {lässt} sich nicht ohne Weiteres auflösen.",
+       "text": "Dieser Widerspruch {lässt} sich nicht ohne Weiteres beseitigen.",
        "choices": [
         "kann",
         "lässt",
         "ist",
         "wird"
        ],
-       "explanation": "„sich“ und der Infinitiv zeigen den Passiversatz: lässt sich auflösen (= kann aufgelöst werden)."
+       "explanation": "„sich“ und der Infinitiv zeigen den Passiversatz: lässt sich beseitigen (= kann beseitigt werden)."
       },
       {
        "text": "Die Anmeldung {ist} bis zum 15. Januar einzureichen.",
@@ -944,7 +944,7 @@
        "example": "Die Arbeit leistet einen Beitrag zur Debatte und wirft neue Fragen auf."
       },
       {
-       "rule": "kommen und bringen: zur Sprache, zum Ausdruck, zu einem Ergebnis, zum Abschluss",
+       "rule": "kommen und bringen: zur Sprache, zum Ausdruck, zum Abschluss; nur kommen: zu einem Ergebnis",
        "example": "Die Studie kommt zu dem Ergebnis, dass … / Das Thema kam zur Sprache."
       },
       {
@@ -970,12 +970,12 @@
       {
        "text": "Die Ergebnisse stellen die bisherige Theorie in {Frage}.",
        "choices": [
-        "Zweifel",
+        "Bedenken",
         "Kritik",
         "Frage",
         "Diskussion"
        ],
-       "explanation": "etwas in Frage stellen (auch: infrage). „in Zweifel“ verbindet sich mit „ziehen“."
+       "explanation": "etwas in Frage stellen (auch: infrage). Die anderen Nomen bilden mit „in … stellen“ keine feste Verbindung; es heißt „zur Diskussion stellen“."
       },
       {
        "text": "Die Untersuchung {leistet} einen wichtigen Beitrag zur aktuellen Debatte.",
@@ -1098,7 +1098,7 @@
         "wieder",
         "wider"
        ],
-       "explanation": "widerspiegeln: Das Bild wird „gegen“ den Spiegel geworfen – ohne e."
+       "explanation": "widerspiegeln: „wider“ ohne e bedeutet „gegen, zurück“ – wie in Widerhall und Widerschein."
       },
       {
        "text": "Die Lösung war nur {scheinbar} einfach; in Wirklichkeit brauchte das Team dafür Wochen.",
@@ -1301,7 +1301,7 @@
        "choices": [
         "weil",
         "wegen",
-        "da",
+        "zumal",
         "deshalb"
        ],
        "explanation": "Hauptsatz mit dem Verb an zweiter Stelle: Adverb deshalb."
@@ -1362,9 +1362,9 @@
      "id": "sb-4-2",
      "type": "teil",
      "kind": "sb",
-     "title": "Zwölf Lücken mit Hinweisen",
+     "title": "Zwölf Lücken mit Hilfen",
      "minutes": 14,
-     "intro": "Ein Text von knapp 200 Wörtern mit zwölf Lücken. Versuche es zuerst ohne Hilfe und öffne die Hinweise nur für die Lücken, bei denen du unsicher bist. Richtwert: zehn Minuten.",
+     "intro": "Ein Text von knapp 200 Wörtern mit zwölf Lücken. Versuche es zuerst ohne Hilfe und öffne die Hilfen nur für die Lücken, bei denen du unsicher bist. Richtwert: zehn Minuten.",
      "hints": [
       "Lücke 1: Bezugswort im Plural (Schiffstagebücher), gesucht ist der Genitiv.",
       "Lücke 2: Passiv mit Modalverb – was steht vor „werden können“?",
@@ -1421,7 +1421,7 @@
          "zwar"
         ],
         "answer": 0,
-        "explanation": "Grammatik: Im Mittelfeld eines Hauptsatzes kann nur ein Adverb stehen, das eine Einschränkung ausdrückt. „zwar“ würde ein folgendes „aber“ verlangen, der Satz endet jedoch."
+        "explanation": "Grammatik: Im Mittelfeld des Hauptsatzes kann von den vier Möglichkeiten nur das Adverb „allerdings“ stehen. „zwar“ würde ein folgendes „aber“ verlangen, der Satz endet jedoch."
        },
        {
         "options": [
@@ -1654,13 +1654,13 @@
      "id": "sb-5-2",
      "type": "teil",
      "kind": "sb",
-     "title": "Siebzehn Lücken ohne Hinweise",
+     "title": "Siebzehn Lücken ohne Hilfen",
      "minutes": 16,
      "intro": "Ein Text von rund 250 Wörtern mit siebzehn Lücken. Stell dir eine Uhr auf zwölf Minuten.",
      "tip": "Zwei Durchgänge: erst alles lösen, was du sofort weißt, dann die markierten Lücken. Lies jeden Satz bis zum Punkt und lass keine Lücke leer.",
      "data": {
       "title": "Wissen für alle?",
-      "text": "Wer eine wissenschaftliche Zeitschrift lesen möchte, stößt häufig auf eine Bezahlschranke. Dabei wird ein Großteil der Forschung, {1} Ergebnisse dort erscheinen, aus Steuermitteln finanziert. Die Öffentlichkeit zahlt also doppelt: zunächst für die Forschung selbst und anschließend für den Zugang {2} ihren Ergebnissen. Vor diesem Hintergrund {3} die Forderung nach freiem Zugang, dem sogenannten Open Access, seit Jahren an Gewicht.\n\nDie Befürworter argumentieren, frei verfügbare Aufsätze {4} häufiger gelesen und zitiert als kostenpflichtige. {5} profitierten Forschende in ärmeren Ländern, deren Bibliotheken sich teure Abonnements nicht leisten können. Eine Untersuchung der Hochschule Tannrode kommt zu dem {6}, dass frei zugängliche Artikel im Durchschnitt um ein Drittel häufiger heruntergeladen werden. Auch Lehrkräfte, Ärztinnen oder Journalisten, die keiner Hochschule angehören, erhalten auf diese Weise Zugang zum aktuellen Stand der Forschung.\n\n{7} überzeugend diese Argumente klingen, so wenig ist die Frage der Finanzierung geklärt. Verlage verlangen von den Autorinnen und Autoren inzwischen Gebühren, {8} sich bei renommierten Zeitschriften auf mehrere Tausend Euro belaufen. Für Nachwuchsforschende ohne eigenes Budget stellt dies ein {9} Hindernis dar. Hinzu kommt, {10} sogenannte Raubverlage das Modell ausnutzen: Sie veröffentlichen gegen Bezahlung nahezu jeden Text, {11} ihn fachlich prüfen zu lassen. Für Laien ist kaum zu erkennen, ob eine Zeitschrift seriös arbeitet.\n\nEinige Universitäten haben {12} eigene Publikationsfonds eingerichtet, aus denen die Gebühren beglichen werden. Ob diese Mittel {13} Dauer ausreichen, ist fraglich, {14} die Zahl der Veröffentlichungen stetig wächst. Langfristig {15} sich das Problem wohl nur lösen, wenn Hochschulen und Förderorganisationen die Verhandlungen mit den Verlagen gemeinsam führen. Bis dahin bleibt Forschenden nichts anderes {16}, als bei jeder Veröffentlichung abzuwägen, welcher Weg den eigenen Zielen am {17} entspricht.",
+      "text": "Wer eine wissenschaftliche Zeitschrift lesen möchte, stößt häufig auf eine Bezahlschranke. Dabei wird ein Großteil der Forschung, {1} Ergebnisse dort erscheinen, aus Steuermitteln finanziert. Die Öffentlichkeit zahlt also doppelt: zunächst für die Forschung selbst und anschließend für den Zugang {2} ihren Ergebnissen. Vor diesem Hintergrund {3} die Forderung nach freiem Zugang, dem sogenannten Open Access, seit Jahren an Gewicht.\n\nDie Befürworter argumentieren, frei verfügbare Aufsätze {4} häufiger gelesen und zitiert als kostenpflichtige. {5} profitierten Forschende in ärmeren Ländern, deren Bibliotheken sich teure Abonnements nicht leisten können. Eine Untersuchung der Hochschule Tannrode kommt zu dem {6}, dass frei zugängliche Artikel im Durchschnitt um ein Drittel häufiger heruntergeladen werden. Auch Lehrkräfte, Ärztinnen oder Journalisten, die keiner Hochschule angehören, erhalten auf diese Weise Zugang zum aktuellen Stand der Forschung.\n\n{7} überzeugend diese Argumente klingen, so wenig ist die Frage der Finanzierung geklärt. Verlage verlangen von den Autorinnen und Autoren inzwischen Gebühren, {8} sich bei renommierten Zeitschriften auf mehrere Tausend Euro belaufen. Für Nachwuchsforschende ohne eigenes Budget stellt dies ein {9} Hindernis dar. Hinzu kommt, {10} sogenannte Raubverlage das Modell ausnutzen: Sie veröffentlichen gegen Bezahlung nahezu jeden Text, {11} ihn fachlich prüfen zu lassen. Für Laien ist kaum zu erkennen, ob eine Zeitschrift seriös arbeitet.\n\nEinige Universitäten haben {12} eigene Publikationsfonds eingerichtet, aus denen die Gebühren beglichen werden. Ob diese Mittel {13} Dauer ausreichen, ist fraglich, {14} die Zahl der Veröffentlichungen stetig wächst. Langfristig {15} sich das Problem wohl nur bewältigen, wenn Hochschulen und Förderorganisationen die Verhandlungen mit den Verlagen gemeinsam führen. Bis dahin bleibt Forschenden nichts anderes {16}, als bei jeder Veröffentlichung abzuwägen, welcher Weg den eigenen Zielen am {17} entspricht.",
       "gaps": [
        {
         "options": [
@@ -1670,7 +1670,7 @@
          "denen"
         ],
         "answer": 2,
-        "explanation": "Grammatik: Relativpronomen im Genitiv, Bezugswort „die Forschung“ (feminin) – deren Ergebnisse. „derer“ steht nur als vorausweisendes Demonstrativpronomen (die Zahl derer, die …)."
+        "explanation": "Grammatik: Relativpronomen im Genitiv, Bezugswort „die Forschung“ (feminin) – deren Ergebnisse. Vor einem Nomen steht als Relativpronomen immer „deren“, nie „derer“. „derer“ kennst du vor allem als vorausweisendes Demonstrativpronomen (die Zahl derer, die …)."
        },
        {
         "options": [
@@ -1810,7 +1810,7 @@
          "wird"
         ],
         "answer": 1,
-        "explanation": "Grammatik: „sich“ + Infinitiv „lösen“ – Passiversatz mit lassen: lässt sich lösen (= kann gelöst werden)."
+        "explanation": "Grammatik: „sich“ + Infinitiv „bewältigen“ – Passiversatz mit lassen: lässt sich bewältigen (= kann bewältigt werden)."
        },
        {
         "options": [
@@ -1873,7 +1873,7 @@
      "type": "info",
      "title": "Vor dem Start",
      "minutes": 2,
-     "text": "Jetzt arbeitest du wie in der Prüfung: ein Text von gut 320 Wörtern, 22 Lücken, 15 Minuten, keine Hinweise. Leg das Handy weg, schließ andere Fenster und nimm dir vor, nichts nachzuschlagen.\n\nDie Uhr läuft, sobald du die Aufgabe öffnest. Wenn die Zeit abgelaufen ist, zählt, was angekreuzt ist – genau wie auf dem Antwortbogen.",
+     "text": "Jetzt arbeitest du wie in der Prüfung: ein Text von rund 350 Wörtern, 22 Lücken, 15 Minuten, keine Hilfen. Leg das Handy weg, schließ andere Fenster und nimm dir vor, nichts nachzuschlagen.\n\nDie Uhr läuft, sobald du die Aufgabe öffnest. Wenn die Zeit abgelaufen ist, zählt, was angekreuzt ist – genau wie auf dem Antwortbogen.",
      "rules": [
       {
        "rule": "Ganzen Satz lesen, Lückentyp bestimmen, ausschließen, innerlich sprechen.",
@@ -1894,7 +1894,7 @@
      "seconds": 900,
      "data": {
       "title": "Wenn sich Ergebnisse nicht wiederholen lassen",
-      "text": "Wissenschaftliche Erkenntnisse gelten erst dann als gesichert, wenn sie von anderen Forschenden unter vergleichbaren Bedingungen bestätigt worden {1}. Genau daran mangelt es jedoch häufiger, {2} lange angenommen wurde. Als ein Team der Universität Hallstedt vor einigen Jahren hundert viel zitierte Studien wiederholte, ließ sich nicht einmal die Hälfte der ursprünglichen Befunde {3}. Seither ist in der Fachwelt von einer Vertrauenskrise die {4}. Betroffen sind keineswegs nur einzelne Fächer; ähnliche Befunde liegen inzwischen aus der Medizin, den Wirtschaftswissenschaften und der Bildungsforschung vor.\n\nDie Ursachen sind vielfältig. Zum einen stehen Forschende {5} erheblichem Druck, möglichst viel zu veröffentlichen, {6} ihre Karriere maßgeblich von der Zahl ihrer Aufsätze abhängt. Zum anderen bevorzugen Fachzeitschriften überraschende Ergebnisse, {7} unspektakuläre Bestätigungen kaum Aussicht auf Veröffentlichung haben. Wer eine bereits {8} Untersuchung lediglich wiederholt, kann damit selten Ansehen gewinnen. Hinzu kommen statistische Verfahren, {9} Schwächen seit Langem bekannt sind: Wird ein Datensatz nur oft genug ausgewertet, findet sich fast immer ein Zusammenhang, der {10} bedeutsam ist, tatsächlich aber auf Zufall beruht.\n\n{11} dieser Befunde haben zahlreiche Einrichtungen Konsequenzen {12}. So verlangen immer mehr Zeitschriften, dass Hypothesen und Auswertungspläne vor Beginn der Datenerhebung öffentlich hinterlegt werden. Auf diese Weise soll verhindert werden, dass Forschende ihre Fragestellung nachträglich an die Ergebnisse {13}. Darüber hinaus werden Rohdaten zunehmend frei zugänglich gemacht, {14} andere sie überprüfen können. Einige Förderorganisationen stellen inzwischen sogar eigene Mittel bereit, mit denen ausschließlich Wiederholungsstudien finanziert werden.\n\nManche Fachleute warnen {15} davor, die Lage zu dramatisieren. Dass sich ein Befund nicht bestätigen lässt, {16} nicht zwangsläufig, dass die ursprüngliche Studie fehlerhaft war; mitunter unterscheiden sich schlicht die untersuchten Gruppen. Die Soziologin Professor Irene Vasold gibt außerdem zu {17}, dass strengere Regeln vor allem kleine Arbeitsgruppen belasten, {18} es an Personal und Geld fehlt. Ein Labor mit drei Beschäftigten könne den zusätzlichen Aufwand kaum bewältigen.\n\nEinig ist man sich immerhin {19}, dass Wiederholungsstudien stärker gewürdigt werden müssen. Solange das {20} bekannter Ergebnisse als zweitklassige Arbeit gilt, wird sich an den Anreizen wenig ändern. Erst wenn Sorgfalt ebenso belohnt wird {21} Originalität, dürfte das Vertrauen {22} die Forschung wieder wachsen. Bis dahin bleibt jede einzelne Studie, was sie immer war: ein vorläufiger Beitrag, kein endgültiger Beweis.",
+      "text": "Wissenschaftliche Erkenntnisse gelten erst dann als gesichert, wenn sie von anderen Forschenden unter vergleichbaren Bedingungen bestätigt worden {1}. Genau daran mangelt es jedoch häufiger, {2} lange angenommen wurde. Als ein Team der Universität Hallstedt vor einigen Jahren hundert viel zitierte Studien wiederholte, ließ sich nicht einmal die Hälfte der ursprünglichen Befunde {3}. Seither ist in der Fachwelt von einer Vertrauenskrise die {4}. Betroffen sind keineswegs nur einzelne Fächer; ähnliche Befunde liegen inzwischen aus der Medizin, den Wirtschaftswissenschaften und der Bildungsforschung vor.\n\nDie Ursachen sind vielfältig. Zum einen stehen Forschende {5} erheblichem Druck, möglichst viel zu veröffentlichen, {6} ihre Karriere maßgeblich von der Zahl ihrer Aufsätze abhängt. Zum anderen bevorzugen Fachzeitschriften überraschende Ergebnisse, {7} unspektakuläre Bestätigungen kaum Aussicht auf Veröffentlichung haben. Wer eine bereits {8} Untersuchung lediglich wiederholt, kann damit selten Ansehen gewinnen. Hinzu kommen statistische Verfahren, {9} Schwächen seit Langem bekannt sind: Wird ein Datensatz nur oft genug ausgewertet, findet sich fast immer ein Zusammenhang, der {10} bedeutsam ist, tatsächlich aber auf Zufall beruht.\n\n{11} dieser Befunde haben zahlreiche Einrichtungen Konsequenzen {12}. So verlangen immer mehr Zeitschriften, dass Hypothesen und Auswertungspläne vor Beginn der Datenerhebung öffentlich hinterlegt werden. Auf diese Weise soll verhindert werden, dass Forschende ihre Fragestellung nachträglich an die Ergebnisse {13}. Darüber hinaus werden Rohdaten zunehmend frei zugänglich gemacht, {14} andere sie überprüfen können. Einige Förderorganisationen stellen inzwischen sogar eigene Mittel bereit, mit denen ausschließlich Wiederholungsstudien finanziert werden.\n\nManche Fachleute warnen {15} davor, die Lage zu dramatisieren. Dass sich ein Befund nicht bestätigen lässt, {16} nicht zwangsläufig, dass die ursprüngliche Studie fehlerhaft war; mitunter unterscheiden sich schlicht die untersuchten Gruppen. Die Soziologin Professorin Irene Vasold gibt außerdem zu {17}, dass strengere Regeln vor allem kleine Arbeitsgruppen belasten, {18} es an Personal und Geld fehlt. Ein Labor mit drei Beschäftigten könne den zusätzlichen Aufwand kaum bewältigen.\n\nEinig ist man sich immerhin {19}, dass Wiederholungsstudien stärker gewürdigt werden müssen. Solange das {20} bekannter Ergebnisse als zweitklassige Arbeit gilt, wird sich an den Anreizen wenig ändern. Erst wenn Sorgfalt ebenso belohnt wird {21} Originalität, dürfte das Vertrauen {22} die Forschung wieder wachsen. Bis dahin bleibt jede einzelne Studie, was sie immer war: ein vorläufiger Beitrag, kein endgültiger Beweis.",
       "gaps": [
        {
         "options": [
@@ -2004,7 +2004,7 @@
          "Angesichts"
         ],
         "answer": 3,
-        "explanation": "Grammatik und Bedeutung: Die Befunde sind der Anlass für die Konsequenzen – angesichts + Genitiv. „Entgegen“ verlangt den Dativ und einen Gegensatz, „zugunsten“ und „mittels“ passen inhaltlich nicht."
+        "explanation": "Grammatik und Bedeutung: Die Befunde sind der Anlass für die Konsequenzen – angesichts + Genitiv. „Entgegen“ verlangt den Dativ und drückt einen Gegensatz aus, „zugunsten“ und „mittels“ passen inhaltlich nicht."
        },
        {
         "options": [
@@ -2109,7 +2109,7 @@
        {
         "options": [
          "an",
-         "auf",
+         "über",
          "in",
          "für"
         ],

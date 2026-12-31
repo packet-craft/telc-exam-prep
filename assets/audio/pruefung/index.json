@@ -5,7 +5,7 @@
  },
  "mt-01/hv1/1": {
   "file": "assets/audio/pruefung/mt-01/hv1/1.mp3",
-  "hash": "705b548d5ac3"
+  "hash": "b94fa0dbc3a9"
  },
  "mt-01/hv1/2": {
   "file": "assets/audio/pruefung/mt-01/hv1/2.mp3",
@@ -65,7 +65,7 @@
  },
  "mt-02/hv1/6": {
   "file": "assets/audio/pruefung/mt-02/hv1/6.mp3",
-  "hash": "eec549aa3781"
+  "hash": "70d2d6b1f344"
  },
  "mt-02/hv1/7": {
   "file": "assets/audio/pruefung/mt-02/hv1/7.mp3",
@@ -85,7 +85,7 @@
  },
  "mt-03/hv1/1": {
   "file": "assets/audio/pruefung/mt-03/hv1/1.mp3",
-  "hash": "98356be4aef1"
+  "hash": "82ba6d582aae"
  },
  "mt-03/hv1/2": {
   "file": "assets/audio/pruefung/mt-03/hv1/2.mp3",
@@ -117,7 +117,7 @@
  },
  "mt-03/hv3": {
   "file": "assets/audio/pruefung/mt-03/hv3.mp3",
-  "hash": "98769f0ac3f1"
+  "hash": "72100d4e0ee0"
  },
  "mt-04/hv1/0": {
   "file": "assets/audio/pruefung/mt-04/hv1/0.mp3",
@@ -157,7 +157,7 @@
  },
  "mt-04/hv3": {
   "file": "assets/audio/pruefung/mt-04/hv3.mp3",
-  "hash": "697f81dd5763"
+  "hash": "d7985480ffe9"
  },
  "mt-05/hv1/0": {
   "file": "assets/audio/pruefung/mt-05/hv1/0.mp3",
@@ -193,11 +193,11 @@
  },
  "mt-05/hv2": {
   "file": "assets/audio/pruefung/mt-05/hv2.mp3",
-  "hash": "4b5cb45a85ff"
+  "hash": "f2836bc329a8"
  },
  "mt-05/hv3": {
   "file": "assets/audio/pruefung/mt-05/hv3.mp3",
-  "hash": "0a7de025207a"
+  "hash": "4983a7f76dab"
  },
  "mt-06/hv1/0": {
   "file": "assets/audio/pruefung/mt-06/hv1/0.mp3",
@@ -233,11 +233,11 @@
  },
  "mt-06/hv2": {
   "file": "assets/audio/pruefung/mt-06/hv2.mp3",
-  "hash": "ebbe957d1b42"
+  "hash": "d19b5647056e"
  },
  "mt-06/hv3": {
   "file": "assets/audio/pruefung/mt-06/hv3.mp3",
-  "hash": "aa5de483cff5"
+  "hash": "fcb44d5dce18"
  },
  "mt-07/hv1/0": {
   "file": "assets/audio/pruefung/mt-07/hv1/0.mp3",
@@ -305,7 +305,7 @@
  },
  "mt-08/hv1/6": {
   "file": "assets/audio/pruefung/mt-08/hv1/6.mp3",
-  "hash": "febe88119def"
+  "hash": "ee70e453b041"
  },
  "mt-08/hv1/7": {
   "file": "assets/audio/pruefung/mt-08/hv1/7.mp3",
@@ -313,7 +313,7 @@
  },
  "mt-08/hv2": {
   "file": "assets/audio/pruefung/mt-08/hv2.mp3",
-  "hash": "e9c93b779734"
+  "hash": "96fc3b4331a3"
  },
  "mt-08/hv3": {
   "file": "assets/audio/pruefung/mt-08/hv3.mp3",
@@ -501,7 +501,7 @@
  },
  "training/hoeren-2/h2-3": {
   "file": "assets/audio/pruefung/training/hoeren-2/h2-3.mp3",
-  "hash": "3170dc7be30c"
+  "hash": "aa042d5f479d"
  },
  "training/hoeren-3/h3-11": {
   "file": "assets/audio/pruefung/training/hoeren-3/h3-11.mp3",
@@ -513,7 +513,7 @@
  },
  "training/hoeren-3/h3-18": {
   "file": "assets/audio/pruefung/training/hoeren-3/h3-18.mp3",
-  "hash": "7f9220304eec"
+  "hash": "2b483c0ce869"
  },
  "training/hoeren-3/h3-3": {
   "file": "assets/audio/pruefung/training/hoeren-3/h3-3.mp3",

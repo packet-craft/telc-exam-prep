@@ -362,13 +362,13 @@
    },
    {
     "options": [
-     "ausschließlig",
-     "auschließlich",
-     "ausschlieslich",
+     "ausgeschlossen",
+     "ausschließend",
+     "einschließlich",
      "ausschließlich"
     ],
     "answer": 3,
-    "explanation": "Rechtschreibung: aus + schließlich. An der Wortfuge treffen zwei s zusammen (aus-schließlich), nach dem langen „ie“ steht „ß“, und die Endung lautet „-lich“."
+    "explanation": "Gebraucht wird ein Adverb mit der Bedeutung „nur, allein“: nicht ausschließlich unter wirtschaftlichen Gesichtspunkten. „Ausgeschlossen“ und „ausschließend“ sind Partizipien von „ausschließen“ und ergeben hier keinen Sinn; „einschließlich“ ist eine Präposition mit Genitiv (einschließlich der Kosten)."
    }
   ]
  },
@@ -665,7 +665,7 @@
  },
  "hv3": {
   "title": "Mikroplastik in Flüssen und Seen",
-  "intro": "Sie hören einen Vortrag aus der Ringvorlesung „Umwelt im Wandel“. Der Gewässerökologe Henning Oberländer spricht über Mikroplastik in Flüssen und Seen.",
+  "intro": "Sie hören einen Vortrag aus der Ringvorlesung „Umwelt im Wandel“. Der Gewässerökologe Henning Oberländer spricht über Mikroplastik in Flüssen und Seen. Ergänzen Sie beim Hören die Notizen auf den Folien.",
   "speakers": {
    "A": {
     "name": "Miriam Stolze (Moderatorin)",
@@ -703,7 +703,7 @@
    },
    {
     "speaker": "B",
-    "text": "Dass wir so vieles nicht wissen, hat mit meinem fünften Punkt zu tun, dem Messen. Klassischerweise zieht man ein feines Netz durchs Wasser und zählt, was hängen bleibt. Die üblichen Netze haben eine Maschenweite von dreihundert Mikrometern, das ist knapp ein Drittel eines Millimeters. Alles, was kleiner ist, rutscht durch, und gerade die kleinsten Teilchen sind vermutlich die häufigsten und die biologisch wirksamsten. Wir unterschätzen die Belastung also systematisch. Hinzu kommt die Gefahr der Verunreinigung: Schon der Pullover der Laborantin kann eine Probe verfälschen. Noch gravierender ist etwas anderes: Es fehlt ein einheitliches Messverfahren. Die eine Arbeitsgruppe zählt Partikel pro Liter, die andere wiegt Milligramm pro Kubikmeter, die dritte nimmt Proben vom Grund statt von der Oberfläche. Wenn Sie dann in der Zeitung lesen, der eine Fluss sei zehnmal stärker belastet als der andere, dann kann das stimmen. Es kann aber genauso gut an der Methode liegen. Vergleichen lässt sich im Moment herzlich wenig."
+    "text": "Dass wir so vieles nicht wissen, hat mit meinem fünften Punkt zu tun, dem Messen. Klassischerweise zieht man ein feines Netz durchs Wasser und zählt, was hängen bleibt. Die üblichen Netze haben eine Maschenweite von dreihundert Mikrometern, das ist knapp ein Drittel eines Millimeters. Alles, was kleiner ist, rutscht durch, und gerade die kleinsten Teilchen sind vermutlich die häufigsten und die biologisch wirksamsten. Wir unterschätzen die Belastung also systematisch. Hinzu kommt die Gefahr der Verunreinigung: Schon der Pullover der Laborantin kann eine Probe verfälschen. Noch gravierender ist etwas anderes: Es fehlt ein einheitliches Messverfahren. Die eine Arbeitsgruppe zählt Partikel pro Liter, die andere misst in Milligramm pro Kubikmeter, die dritte nimmt Proben vom Grund statt von der Oberfläche. Wenn Sie dann in der Zeitung lesen, der eine Fluss sei zehnmal stärker belastet als der andere, dann kann das stimmen. Es kann aber genauso gut an der Methode liegen. Vergleichen lässt sich im Moment herzlich wenig."
    },
    {
     "speaker": "B",

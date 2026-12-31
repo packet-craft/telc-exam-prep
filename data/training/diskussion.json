@@ -4,7 +4,7 @@
  "part": "Mündlicher Ausdruck, Teil 2",
  "description": "Von der einzelnen Wendung bis zur Diskussion über sechs Minuten: Du lernst, eine Aussage zu deuten, Stellung zu nehmen, höflich zu widersprechen und auf die andere Person einzugehen.",
  "color": "lavender",
- "exam": "Teil 2 der mündlichen Paarprüfung: Du diskutierst mit der anderen Person etwa sechs Minuten über ein Zitat. Vier Leitpunkte: die Aussage erklären, zustimmen oder widersprechen, mit Argumenten und Beispielen begründen, auf die Argumente der anderen Person eingehen. Vorbereitet wird in den gemeinsamen 20 Minuten vor der Prüfung. Bewertet werden Aufgabengerechtheit, Flüssigkeit, Repertoire, grammatische Richtigkeit sowie Aussprache und Intonation. Die mündliche Prüfung bringt insgesamt 48 Punkte; bestanden ist sie mit 60 Prozent.",
+ "exam": "Teil 2 der mündlichen Paarprüfung: Du diskutierst mit der anderen Person etwa sechs Minuten über ein Zitat. Vier Leitpunkte: die Aussage erklären, sagen, inwiefern man sie teilt, Gründe und Beispiele angeben, auf die Argumente der anderen Person eingehen. Vorbereiten kannst du diesen Teil nicht: Das Aufgabenblatt mit dem Zitat bekommst du erst im Prüfungsraum. Bewertet werden Aufgabengerechtheit, Flüssigkeit, Repertoire, grammatische Richtigkeit sowie Aussprache und Intonation. Die mündliche Prüfung bringt insgesamt 48 Punkte; bestanden ist sie mit 60 Prozent.",
  "stages": [
   {
    "id": "st1",
@@ -17,7 +17,7 @@
      "type": "info",
      "title": "Sechs Minuten, eine Aussage, vier Leitpunkte",
      "minutes": 6,
-     "text": "Nach den beiden Präsentationen folgt Teil 2, die Diskussion. Ihr bekommt beide dasselbe Aufgabenblatt mit einer kurzen, zugespitzten Aussage – in der Prüfung ist das ein Zitat, in diesem Training eine These. Darüber sprecht ihr etwa sechs Minuten miteinander. Die Prüfenden hören zu und greifen normalerweise nicht ein.\n\nAuf dem Blatt stehen vier Leitpunkte: Erklären Sie, wie Sie die Aussage verstehen. Sagen Sie, ob Sie der Aussage zustimmen oder nicht. Begründen Sie Ihre Meinung mit Argumenten und Beispielen. Gehen Sie auf die Argumente Ihrer Partnerin oder Ihres Partners ein.\n\nDie Aussage kennst du schon aus der Vorbereitungszeit, denn die 20 Minuten gelten für die Präsentation und die Diskussion zusammen. Plane etwa acht Minuten für die Diskussion ein und notiere: deine Deutung in einem Satz, zwei Argumente für die Aussage, zwei dagegen und zu jeder Seite ein Beispiel. Was die andere Person sagen wird, weißt du nicht – deshalb brauchst du Argumente für beide Seiten.",
+     "text": "Nach den beiden Präsentationen folgt Teil 2, die Diskussion. Ihr bekommt beide dasselbe Aufgabenblatt mit einer kurzen, zugespitzten Aussage – in der Prüfung ist das ein Zitat, in diesem Training eine These. Darüber sprecht ihr etwa sechs Minuten miteinander. Die Prüfenden hören zu und greifen nur ein, wenn das Gespräch stockt.\n\nAuf dem Blatt stehen unter dem Zitat vier Leitpunkte: Wie verstehen Sie diese Aussage? Inwiefern teilen Sie diese Ansicht? Geben Sie dazu Gründe und Beispiele an. Gehen Sie auch auf die Argumente Ihrer Partnerin oder Ihres Partners ein. Die Punkte sind eine Hilfe, keine Pflichtliste: Das Gespräch darf sich frei entwickeln.\n\nVorbereiten kannst du die Diskussion nicht. Die 20 Minuten Vorbereitungszeit gehören allein der Präsentation; das Blatt für Teil 2 bekommt ihr erst im Prüfungsraum. Die Prüferin oder der Prüfer liest das Zitat vor, und nach wenigen Sekunden beginnt das Gespräch. Deshalb übst du in diesem Kurs, eine Aussage schnell zu deuten und zu jeder Seite ein Argument mit Beispiel zu finden. Was die andere Person sagen wird, weißt du nicht – deshalb brauchst du Argumente für beide Seiten.",
      "rules": [
       {
        "rule": "Erst deuten, dann bewerten.",
@@ -45,7 +45,7 @@
         "Mit einer Zusammenfassung der beiden Präsentationen."
        ],
        "answer": 1,
-       "explanation": "Der erste Leitpunkt lautet: Erklären Sie, wie Sie die Aussage verstehen. Erst danach kommt die Stellungnahme."
+       "explanation": "Der erste Leitpunkt lautet: Wie verstehen Sie diese Aussage? Erst danach kommt die Stellungnahme."
       },
       {
        "question": "Am Ende der Diskussion müsst ihr euch auf eine gemeinsame Meinung geeinigt haben.",
@@ -57,7 +57,7 @@
        "explanation": "Ihr dürft unterschiedlicher Meinung bleiben. Gut ist es aber, am Ende festzuhalten, worin ihr übereinstimmt und worin nicht."
       },
       {
-       "question": "Warum notierst du in der Vorbereitung Argumente für beide Seiten?",
+       "question": "Warum überlegst du dir Argumente für beide Seiten?",
        "options": [
         "Weil man in der Prüfung nacheinander beide Seiten vortragen muss.",
         "Weil die Prüfenden jeder Person eine Seite zuteilen.",
@@ -115,7 +115,7 @@
         "„Da stimme ich dir teilweise zu. Über Kreativität sagen Noten wenig, aber ob jemand die Grundlagen beherrscht, zeigen sie schon. Hast du da andere Erfahrungen gemacht?“"
        ],
        "answer": 2,
-       "explanation": "Die dritte Reaktion nimmt das Argument auf („Da stimme ich dir teilweise zu“), fügt eine Einschränkung hinzu und gibt das Wort mit einer Frage zurück. Die erste wechselt das Thema, die zweite fügt nichts hinzu."
+       "explanation": "Die Reaktion mit „Da stimme ich dir teilweise zu“ nimmt das Argument auf, fügt eine Einschränkung hinzu und gibt das Wort mit einer Frage zurück. Der Satz über das Heimatland wechselt das Thema, „Ja, genau“ fügt nichts hinzu."
       },
       {
        "question": "Unterbrechen ist immer unhöflich; man wartet, bis die andere Person von selbst aufhört.",
@@ -188,7 +188,7 @@
       {
        "question": "Was leistet Beitrag (5)?",
        "options": [
-        "Lian sichert das Verständnis, indem sie Karims Gedanken in eigenen Worten zurückfragt.",
+        "Lian sichert das Verständnis, indem sie Karims Gedanken in eigenen Worten wiedergibt und nachfragt.",
         "Lian wechselt das Thema.",
         "Lian widerspricht."
        ],
@@ -340,7 +340,7 @@
         "„Ich finde die Aussage sehr gut.“"
        ],
        "answer": 1,
-       "explanation": "Der erste Satz wiederholt die These nur mit denselben Wörtern, der dritte bewertet sie. Der zweite erklärt sie mit eigenen Begriffen („Neugier“, „für selbstverständlich halten“)."
+       "explanation": "„Die Aussage sagt, dass …“ wiederholt die These nur mit denselben Wörtern, „Ich finde die Aussage sehr gut“ bewertet sie. Nur „Ich verstehe die Aussage so, dass …“ erklärt sie mit eigenen Begriffen („Neugier“, „für selbstverständlich halten“)."
       }
      ]
     },
@@ -405,7 +405,7 @@
        "choices": [
         "spricht",
         "sagt",
-        "steht"
+        "redet"
        ],
        "explanation": "„Dafür spricht, dass …“ und „Dagegen spricht, dass …“ leiten Argumente ein."
       },
@@ -426,7 +426,7 @@
         "„Ich erlaube mir, Ihrer geschätzten Auffassung in aller Entschiedenheit zu widersprechen.“"
        ],
        "answer": 1,
-       "explanation": "Die zweite Antwort erkennt den Gedanken an und nennt dann ein Gegenargument. Die erste greift die Person an und begründet nichts, die dritte klingt in einem Gespräch unter Studierenden steif und fast ironisch."
+       "explanation": "„Ich verstehe, was du meinst, aber …“ erkennt den Gedanken an und nennt dann ein Gegenargument. „Das ist doch Unsinn!“ greift die Person an und begründet nichts, „Ich erlaube mir …“ klingt in einem Gespräch unter Studierenden steif und fast ironisch."
       }
      ]
     },
@@ -453,7 +453,8 @@
         "Darf ich da kurz einhaken?",
         "Entschuldige, wenn ich dich unterbreche, aber …",
         "Dazu würde ich gern etwas sagen.",
-        "Lass mich das bitte kurz zu Ende führen."
+        "Lass mich das bitte kurz zu Ende führen.",
+        "Lass mich bitte kurz ausreden."
        ]
       },
       {
@@ -606,7 +607,7 @@
         "„Das mit den Kosten stimmt sicher. Dein Argument lässt aber außer Acht, dass viele einen Online-Kurs nie abschließen – und dann war er am Ende teuer.“"
        ],
        "answer": 2,
-       "explanation": "Nur die dritte Antwort bleibt beim Argument „Kosten“, erkennt es an und zeigt seine Grenze. Die erste setzt bloß eine Meinung dagegen, die zweite wechselt das Thema."
+       "explanation": "Nur die Antwort mit „Das mit den Kosten stimmt sicher“ bleibt beim Argument, erkennt es an und zeigt seine Grenze. „Ich finde Online-Kurse langweilig“ setzt bloß eine Meinung dagegen, der Satz über die Bibliothek wechselt das Thema."
       }
      ]
     },
@@ -703,7 +704,7 @@
       "Ich habe meine eigene Meinung noch zurückgehalten.",
       "Ich habe das Wort mit einer Frage weitergegeben."
      ],
-     "model": "Ich verstehe die Aussage so, dass Scheitern kein Zeichen von Schwäche ist, sondern eine normale Folge davon, dass man etwas wagt. Das Wort scheitern verstehe ich hier im Sinne von Misserfolgen, aus denen man lernen kann, zum Beispiel eine nicht bestandene Prüfung oder ein Experiment, das nicht funktioniert. Mit anderen Worten: Wer immer nur das tut, was er schon sicher kann, macht zwar keine Fehler, entwickelt sich aber auch nicht weiter. Verstehst du die Aussage auch so?"
+     "model": "Ich verstehe die Aussage so, dass Scheitern kein Zeichen von Schwäche ist, sondern eine normale Folge davon, dass man etwas wagt. Das Wort „scheitern“ verstehe ich hier im Sinne von Misserfolgen, aus denen man lernen kann, zum Beispiel eine nicht bestandene Prüfung oder ein Experiment, das nicht funktioniert. Mit anderen Worten: Wer immer nur das tut, was er schon sicher kann, macht zwar keine Fehler, entwickelt sich aber auch nicht weiter. Verstehst du die Aussage auch so?"
     },
     {
      "id": "d3-einschraenken",
@@ -732,7 +733,7 @@
       "Ich habe ein konkretes Gegenbeispiel genannt.",
       "Ich habe am Ende eine Frage gestellt."
      ],
-     "model": "Da stimme ich dir teilweise zu. Grundsätzlich hast du recht, dass ein Seminar von der Diskussion lebt, und die funktioniert natürlich nur, wenn genug Leute da sind. Allerdings sollte man bedenken, dass Anwesenheit allein noch nichts über das Lernen sagt. In einem meiner Seminare saßen manche jede Woche im Raum und haben die ganze Zeit auf ihr Handy geschaut. Eine Freundin von mir musste dagegen arbeiten, hat oft gefehlt und trotzdem die beste Hausarbeit geschrieben. Wie siehst du das: Sollte man nicht eher die Mitarbeit bewerten als die bloße Anwesenheit?"
+     "model": "Da stimme ich dir teilweise zu. Grundsätzlich hast du recht, dass ein Seminar von der Diskussion lebt, und die funktioniert natürlich nur, wenn genug Leute da sind. Allerdings sollte man bedenken, dass Anwesenheit allein noch nichts über das Lernen aussagt. In einem meiner Seminare saßen manche jede Woche im Raum und haben die ganze Zeit auf ihr Handy geschaut. Eine Freundin von mir musste dagegen arbeiten, hat oft gefehlt und trotzdem die beste Hausarbeit geschrieben. Wie siehst du das: Sollte man nicht eher die Mitarbeit bewerten als die bloße Anwesenheit?"
     },
     {
      "id": "d3-widersprechen",
@@ -861,10 +862,10 @@
      "type": "sprechen",
      "title": "Simulierte Diskussion: Forschung und Verständlichkeit",
      "minutes": 15,
-     "intro": "Deine Partnerin Sofia äußert sich viermal. Lies jeweils nur eine Äußerung – am besten deckst du die folgenden ab – und antworte sofort laut, etwa 40 bis 60 Sekunden lang. Dann liest du die nächste. Du hast drei Minuten, um dir vorher Stichworte zur These zu machen. Nimm dich auf.",
-     "task": "These: „Forschung, die niemand außerhalb der Universität versteht, ist ihr Geld nicht wert.“\n\nSofia (1): „Fangen wir an? Ich verstehe die Aussage so, dass Wissenschaft sich verständlich ausdrücken muss, weil sie ja von der Allgemeinheit bezahlt wird. Wie verstehst du sie?“\n\nSofia (2): „Ich stimme der Aussage eigentlich zu. Wenn ich Steuern zahle, möchte ich auch verstehen, wofür das Geld ausgegeben wird. Viele Fachartikel sind doch absichtlich kompliziert geschrieben.“\n\nSofia (3): „Aber nimm die Medizin: Wenn Forscherinnen und Forscher verständlicher erklärt hätten, wie Impfstoffe wirken, gäbe es heute viel weniger Misstrauen. Zeigt das nicht, dass Verständlichkeit entscheidend ist?“\n\nSofia (4): „Hm, das ist ein Punkt. Wir haben nicht mehr viel Zeit. Wie könnten wir unser Gespräch zusammenfassen?“",
+     "intro": "Deine Partnerin Sofia äußert sich viermal. Lies jeweils nur eine Äußerung – am besten deckst du die folgenden ab – und antworte sofort laut, etwa 40 bis 60 Sekunden lang. Dann liest du die nächste. Du hast eine Minute, um dir vorher Stichworte zur These zu machen – in der Prüfung sind es nur wenige Sekunden. Nimm dich auf.",
+     "task": "These: „Forschung, die niemand außerhalb der Universität versteht, ist ihr Geld nicht wert.“\n\nSofia (1): „Fangen wir an? Ich verstehe die Aussage so, dass Wissenschaft sich verständlich ausdrücken muss, weil sie ja von der Allgemeinheit bezahlt wird. Wie verstehst du sie?“\n\nSofia (2): „Ich stimme der Aussage eigentlich zu. Wenn ich Steuern zahle, möchte ich auch verstehen, wofür das Geld ausgegeben wird. Viele Fachartikel sind doch absichtlich kompliziert geschrieben.“\n\nSofia (3): „Aber nimm die Medizin: Wenn Forscherinnen und Forscher verständlicher erklärt hätten, wie Impfstoffe wirken, gäbe es heute viel weniger Misstrauen. Zeigt das nicht, dass Verständlichkeit entscheidend ist?“\n\nSofia (4): „Hm, da ist etwas dran. Wir haben nicht mehr viel Zeit. Wie könnten wir unser Gespräch zusammenfassen?“",
      "tip": "Jede Antwort hat drei Teile: aufnehmen, was Sofia gesagt hat – etwas Eigenes hinzufügen – das Wort zurückgeben.",
-     "prep": 180,
+     "prep": 60,
      "seconds": 240,
      "checklist": [
       "Ich habe die These zuerst in eigenen Worten gedeutet.",
@@ -873,7 +874,7 @@
       "Ich habe mindestens einmal eingeschränkt oder höflich widersprochen.",
       "Ich habe am Ende festgehalten, worin wir uns einig sind und worin nicht."
      ],
-     "model": "Erste Antwort. Ich verstehe die Aussage ähnlich wie du, würde aber noch einen Schritt weitergehen. Meiner Meinung nach will die Aussage zum Ausdruck bringen, dass der Wert von Forschung davon abhängt, ob Laien sie verstehen. Das Wort verstehen ist hier allerdings nicht eindeutig: Gemeint sein kann der Fachartikel selbst oder nur das Ergebnis in einfachen Worten. Wie siehst du das?\n\nZweite Antwort. Da stimme ich dir teilweise zu. Grundsätzlich hast du recht, dass die Öffentlichkeit erfahren sollte, wofür ihr Geld verwendet wird. Allerdings sollte man bedenken, dass Fachsprache nicht aus Bosheit kompliziert ist, sondern weil sie genau sein muss. Ein Artikel über Quantenphysik lässt sich nicht so schreiben, dass ihn jeder versteht, und trotzdem beruht jedes Handy auf dieser Forschung. Meinst du wirklich, dass solche Forschung ihr Geld nicht wert ist?\n\nDritte Antwort. Das ist ein gutes Argument, und dein Beispiel zeigt meiner Meinung nach, wie wichtig gute Erklärungen sind. Es lässt aber außer Acht, dass Forschen und Erklären zwei verschiedene Aufgaben sind. Die Impfstoffe waren ja wirksam, auch wenn viele die Fachartikel nicht verstanden haben. Was gefehlt hat, war die Vermittlung. Deshalb würde ich sagen: Nicht jede Forscherin muss verständlich schreiben, aber die Wissenschaft insgesamt braucht Menschen, die übersetzen.\n\nVierte Antwort. Gern. Halten wir also fest: Wir sind uns einig, dass die Wissenschaft ihre Ergebnisse der Öffentlichkeit erklären muss, weil sie von ihr bezahlt wird. In einem Punkt sind wir unterschiedlicher Meinung: Du findest, dass schon die Forschung selbst verständlich sein muss, während ich meine, dass es genügt, wenn die Ergebnisse gut vermittelt werden. Vielleicht können wir uns darauf einigen, dass die Aussage zu streng formuliert ist, aber auf ein echtes Problem hinweist."
+     "model": "Erste Antwort. Ich verstehe die Aussage ähnlich wie du, würde aber noch einen Schritt weitergehen. Meiner Meinung nach will die Aussage zum Ausdruck bringen, dass der Wert von Forschung davon abhängt, ob Laien sie verstehen. Das Wort „verstehen“ ist hier allerdings nicht eindeutig: Gemeint sein kann der Fachartikel selbst oder nur das Ergebnis in einfachen Worten. Wie siehst du das?\n\nZweite Antwort. Da stimme ich dir teilweise zu. Grundsätzlich hast du recht, dass die Öffentlichkeit erfahren sollte, wofür ihr Geld verwendet wird. Allerdings sollte man bedenken, dass Fachsprache nicht aus Bosheit kompliziert ist, sondern weil sie genau sein muss. Ein Artikel über Quantenphysik lässt sich nicht so schreiben, dass ihn jeder versteht, und trotzdem beruht jedes Handy auf dieser Forschung. Meinst du wirklich, dass solche Forschung ihr Geld nicht wert ist?\n\nDritte Antwort. Das ist ein gutes Argument, und dein Beispiel zeigt meiner Meinung nach, wie wichtig gute Erklärungen sind. Es lässt aber außer Acht, dass Forschen und Erklären zwei verschiedene Aufgaben sind. Die Impfstoffe waren ja wirksam, auch wenn viele die Fachartikel nicht verstanden haben. Was gefehlt hat, war die Vermittlung. Deshalb würde ich sagen: Nicht jede Forscherin muss verständlich schreiben, aber die Wissenschaft insgesamt braucht Menschen, die übersetzen.\n\nVierte Antwort. Gern. Halten wir also fest: Wir sind uns einig, dass die Wissenschaft ihre Ergebnisse der Öffentlichkeit erklären muss, weil sie von ihr bezahlt wird. In einem Punkt sind wir unterschiedlicher Meinung: Du findest, dass schon die Forschung selbst verständlich sein muss, während ich meine, dass es genügt, wenn die Ergebnisse gut vermittelt werden. Vielleicht können wir uns darauf einigen, dass die Aussage zu streng formuliert ist, aber auf ein echtes Problem hinweist."
     },
     {
      "id": "d4-simulation-2",
@@ -883,7 +884,7 @@
      "intro": "Dein Partner Viktor studiert Maschinenbau. Zuerst redet er ohne Pause, später sagt er fast nichts mehr. Beides kommt in der Prüfung vor. Lies wieder jeweils nur eine Äußerung und antworte sofort laut, etwa 40 bis 60 Sekunden lang.",
      "task": "These: „Ein Studium soll Menschen bilden, nicht für einen Beruf ausbilden.“\n\nViktor (1): „Also, ich fange einfach mal an. Die Aussage bedeutet, dass die Universität kein Ausbildungsbetrieb ist. Man soll dort denken lernen, nicht einen Beruf. Das finde ich völlig richtig, und zwar aus drei Gründen. Erstens …“ – Viktor redet seit einer Minute, und du bist noch nicht zu Wort gekommen.\n\nViktor (2): „Aber die Berufe ändern sich doch ständig! Was man heute für einen Beruf lernt, ist in zehn Jahren veraltet. Denken zu können veraltet nie.“\n\nViktor (3): „Hm. Ja, vielleicht.“\n\nViktor (4): „In meinem Heimatland ist das Studium sehr praktisch. Das hat irgendwie Vor- und Nachteile.“ – Es bleibt noch eine halbe Minute.",
      "tip": "Viel redender Partner: höflich einhaken. Schweigsamer Partner: offene Fragen stellen. Unklare Äußerung: nachfragen. Am Ende: Ergebnis festhalten.",
-     "prep": 180,
+     "prep": 60,
      "seconds": 240,
      "checklist": [
       "Ich habe Viktor höflich unterbrochen und meine eigene Deutung genannt.",
@@ -892,7 +893,7 @@
       "Ich habe bei seiner unklaren Äußerung nachgefragt.",
       "Ich habe das Gespräch mit einem Ergebnis abgeschlossen."
      ],
-     "model": "Erste Antwort. Entschuldige, wenn ich dich unterbreche, aber darf ich da kurz einhaken? Bevor wir zu den Gründen kommen, würde ich gern etwas zur Deutung sagen. Ich verstehe die Aussage ähnlich wie du: Ein Studium soll in erster Linie das selbstständige Denken fördern. Das Wort bilden verstehe ich hier im Sinne von Persönlichkeit und Urteilskraft. Ich bin mir allerdings nicht sicher, ob Bildung und Ausbildung wirklich ein Gegensatz sind.\n\nZweite Antwort. Da stimme ich dir teilweise zu. Das mag für viele Berufe stimmen, aber nicht für alle. Eine Ärztin oder ein Bauingenieur braucht ganz konkretes Wissen, und ich möchte nicht über eine Brücke fahren, deren Planer nur denken gelernt hat. Außerdem studieren viele Menschen, weil sie später von ihrem Beruf leben wollen. Das gilt besonders für diejenigen, deren Eltern sie nicht unterstützen können.\n\nDritte Antwort. Mich würde interessieren, wie du das selbst erlebt hast. Du studierst ja Maschinenbau. Hast du das Gefühl, dass du dort eher ausgebildet oder eher gebildet wirst? Und wie ist das eigentlich in deinem Heimatland?\n\nVierte Antwort. Wie meinst du das genau? Meinst du damit, dass man schneller eine Stelle findet, aber weniger Zeit für eigene Interessen hat? Wenn ich dich richtig verstehe, geht es uns beiden eigentlich um das richtige Verhältnis. Vielleicht können wir uns darauf einigen, dass ein gutes Studium beides leistet: Es bereitet auf einen Beruf vor und lehrt gleichzeitig, über diesen Beruf hinauszudenken."
+     "model": "Erste Antwort. Entschuldige, wenn ich dich unterbreche, aber darf ich da kurz einhaken? Bevor wir zu den Gründen kommen, würde ich gern etwas zur Deutung sagen. Ich verstehe die Aussage ähnlich wie du: Ein Studium soll in erster Linie das selbstständige Denken fördern. Das Wort „bilden“ verstehe ich hier so, dass ein Studium die Persönlichkeit und die Urteilskraft entwickeln soll. Ich bin mir allerdings nicht sicher, ob Bildung und Ausbildung wirklich ein Gegensatz sind.\n\nZweite Antwort. Da stimme ich dir teilweise zu. Das mag für viele Berufe stimmen, aber nicht für alle. Eine Ärztin oder ein Bauingenieur braucht ganz konkretes Wissen, und ich möchte nicht über eine Brücke fahren, deren Planer nur denken gelernt hat. Außerdem studieren viele Menschen, weil sie später von ihrem Beruf leben wollen. Das gilt besonders für diejenigen, deren Eltern sie nicht unterstützen können.\n\nDritte Antwort. Mich würde interessieren, wie du das selbst erlebt hast. Du studierst ja Maschinenbau. Hast du das Gefühl, dass du dort eher ausgebildet oder eher gebildet wirst? Und wie ist das eigentlich in deinem Heimatland?\n\nVierte Antwort. Wie meinst du das genau? Meinst du damit, dass man schneller eine Stelle findet, aber weniger Zeit für eigene Interessen hat? Wenn ich dich richtig verstehe, geht es uns beiden eigentlich um das richtige Verhältnis. Vielleicht können wir uns darauf einigen, dass ein gutes Studium beides leistet: Es bereitet auf einen Beruf vor und lehrt gleichzeitig, über diesen Beruf hinauszudenken."
     },
     {
      "id": "d4-abschluss",
@@ -924,9 +925,9 @@
      "type": "sprechen",
      "title": "Prüfungssimulation Teil 2: Diskussion",
      "minutes": 20,
-     "intro": "Jetzt gilt alles wie in der Prüfung: eine Aussage, vier Leitpunkte, sechs Minuten, keine Redemittelliste. Für die Vorbereitung hast du acht Minuten – das ist der Anteil der 20 Minuten, der nach der Planung der Präsentation übrig bleibt. Am besten übst du mit einer Partnerin oder einem Partner. Wenn du allein bist, nimm beide Rollen auf: Sprich als Person A, wechsle den Platz und antworte als Person B mit der Gegenposition. Das klingt ungewohnt, zwingt dich aber, auf Argumente wirklich einzugehen.",
-     "task": "Mündlicher Ausdruck, Teil 2: Diskussion\n\nDiskutieren Sie mit Ihrer Partnerin oder Ihrem Partner über die folgende Aussage:\n\n„Technik löst keine Probleme – sie tauscht nur alte Probleme gegen neue.“\n\nErklären Sie, wie Sie die Aussage verstehen.\n\nSagen Sie, ob Sie der Aussage zustimmen oder nicht.\n\nBegründen Sie Ihre Meinung mit Argumenten und Beispielen.\n\nGehen Sie auf die Argumente Ihrer Partnerin oder Ihres Partners ein.",
-     "prep": 480,
+     "intro": "Jetzt gilt alles wie in der Prüfung: eine Aussage, vier Leitpunkte, sechs Minuten, keine Redemittelliste. Eine Vorbereitungszeit gibt es für diesen Teil nicht: Du siehst die Aussage erst im Prüfungsraum. Gib dir deshalb höchstens eine Minute, um sie zu lesen und dir zwei, drei Stichworte zu notieren. Am besten übst du mit einer Partnerin oder einem Partner. Wenn du allein bist, nimm beide Rollen auf: Sprich als Person A, wechsle den Platz und antworte als Person B mit der Gegenposition. Das klingt ungewohnt, zwingt dich aber, auf Argumente wirklich einzugehen.",
+     "task": "Mündlicher Ausdruck, Teil 2: Diskussion\n\nDiskutieren Sie mit Ihrer Partnerin oder Ihrem Partner über die folgende Aussage:\n\n„Technik löst keine Probleme – sie tauscht nur alte Probleme gegen neue.“\n\nWie verstehen Sie diese Aussage?\n\nInwiefern teilen Sie diese Ansicht?\n\nGeben Sie dazu Gründe und Beispiele an.\n\nGehen Sie auch auf die Argumente Ihrer Partnerin oder Ihres Partners ein.",
+     "prep": 60,
      "seconds": 360,
      "checklist": [
       "Aufgabengerechtheit: Wir haben die Aussage zuerst gedeutet und erst dann bewertet.",
@@ -937,16 +938,16 @@
       "Grammatische Richtigkeit: In Nebensätzen stand das Verb am Ende; die festen Wendungen waren korrekt.",
       "Aussprache und Intonation: In der Aufnahme verstehe ich alles; Fragen klingen wie Fragen."
      ],
-     "model": "Zur Deutung. Ich verstehe die Aussage so, dass technische Lösungen immer Nebenwirkungen haben. Mit anderen Worten: Jede Erfindung beseitigt ein Problem und schafft gleichzeitig ein neues, an das vorher niemand gedacht hat. Das Wort tauschen ist dabei entscheidend, denn es behauptet, dass wir am Ende nichts gewinnen. Verstehst du das auch so?\n\nZur eigenen Meinung. Ich stimme der Aussage nur teilweise zu. Grundsätzlich ist es richtig, dass neue Technik neue Schwierigkeiten mit sich bringt. Das Auto hat uns beweglich gemacht und gleichzeitig Staus, Lärm und Abgase gebracht. Allerdings halte ich es für übertrieben, von einem bloßen Tausch zu sprechen. Die neuen Probleme sind oft kleiner als die alten. Seit es Kühlschränke gibt, verderben viel weniger Lebensmittel, und dafür nehmen wir den Stromverbrauch in Kauf.\n\nZum Argument der anderen Person. Du hast vorhin gesagt, dass das Handy uns Zeit sparen sollte und uns stattdessen Zeit raubt. Das ist ein gutes Beispiel, aber es lässt meiner Meinung nach außer Acht, dass hier nicht die Technik das Problem ist, sondern unser Umgang damit. Wenn man deinen Gedanken weiterdenkt, müsste man eher sagen: Technik löst Probleme, aber sie verlangt von uns, neue Regeln zu lernen. Wie siehst du das?\n\nZum Schluss. Halten wir also fest: Wir sind uns einig, dass keine technische Lösung ohne Folgen bleibt. In einem Punkt sind wir unterschiedlicher Meinung, nämlich in der Frage, ob die neuen Probleme genauso schwer wiegen wie die alten. Vielleicht können wir uns darauf einigen, dass die Aussage als Warnung berechtigt ist, als Bilanz aber zu pessimistisch."
+     "model": "Zur Deutung. Ich verstehe die Aussage so, dass technische Lösungen immer Nebenwirkungen haben. Mit anderen Worten: Jede Erfindung beseitigt ein Problem und schafft gleichzeitig ein neues, an das vorher niemand gedacht hat. Das Wort „tauschen“ ist dabei entscheidend, denn es behauptet, dass wir am Ende nichts gewinnen. Verstehst du das auch so?\n\nZur eigenen Meinung. Ich stimme der Aussage nur teilweise zu. Grundsätzlich ist es richtig, dass neue Technik neue Schwierigkeiten mit sich bringt. Das Auto hat uns beweglich gemacht und gleichzeitig Staus, Lärm und Abgase gebracht. Allerdings halte ich es für übertrieben, von einem bloßen Tausch zu sprechen. Die neuen Probleme sind oft kleiner als die alten. Seit es Kühlschränke gibt, verderben viel weniger Lebensmittel, und dafür nehmen wir den Stromverbrauch in Kauf.\n\nZum Argument der anderen Person. Du hast vorhin gesagt, dass das Handy uns Zeit sparen sollte und uns stattdessen Zeit raubt. Das ist ein gutes Beispiel, aber es lässt meiner Meinung nach außer Acht, dass hier nicht die Technik das Problem ist, sondern unser Umgang damit. Wenn man deinen Gedanken weiterdenkt, müsste man eher sagen: Technik löst Probleme, aber sie verlangt von uns, neue Regeln zu lernen. Wie siehst du das?\n\nZum Schluss. Halten wir also fest: Wir sind uns einig, dass keine technische Lösung ohne Folgen bleibt. In einem Punkt sind wir unterschiedlicher Meinung, nämlich in der Frage, ob die neuen Probleme genauso schwer wiegen wie die alten. Vielleicht können wir uns darauf einigen, dass die Aussage als Warnung berechtigt ist, als Bilanz aber zu pessimistisch."
     },
     {
      "id": "d5-gegenposition",
      "type": "sprechen",
      "title": "Zweiter Durchgang: die Gegenposition vertreten",
      "minutes": 15,
-     "intro": "In der Prüfung weißt du nicht, welche Meinung die andere Person vertritt. Wenn sie deiner Meinung ist, wird das Gespräch schnell langweilig – dann musst du selbst Einwände einbringen. Übe das: Vertritt in diesem Durchgang bewusst die Position, die du eigentlich nicht teilst. Bedingungen wie zuvor: acht Minuten Vorbereitung, sechs Minuten Gespräch, mit Partnerin oder Partner oder mit beiden Rollen in der Aufnahme.",
-     "task": "Mündlicher Ausdruck, Teil 2: Diskussion\n\nDiskutieren Sie mit Ihrer Partnerin oder Ihrem Partner über die folgende Aussage:\n\n„Wer viel weiß, zweifelt mehr: Wissen macht nicht sicherer, sondern unsicherer.“\n\nErklären Sie, wie Sie die Aussage verstehen.\n\nSagen Sie, ob Sie der Aussage zustimmen oder nicht.\n\nBegründen Sie Ihre Meinung mit Argumenten und Beispielen.\n\nGehen Sie auf die Argumente Ihrer Partnerin oder Ihres Partners ein.",
-     "prep": 480,
+     "intro": "In der Prüfung weißt du nicht, welche Meinung die andere Person vertritt. Wenn sie deiner Meinung ist, wird das Gespräch schnell langweilig – dann musst du selbst Einwände einbringen. Übe das: Vertritt in diesem Durchgang bewusst die Position, die du eigentlich nicht teilst. Bedingungen wie zuvor: höchstens eine Minute zum Lesen und Notieren, sechs Minuten Gespräch, mit Partnerin oder Partner oder mit beiden Rollen in der Aufnahme.",
+     "task": "Mündlicher Ausdruck, Teil 2: Diskussion\n\nDiskutieren Sie mit Ihrer Partnerin oder Ihrem Partner über die folgende Aussage:\n\n„Wer viel weiß, zweifelt mehr: Wissen macht nicht sicherer, sondern unsicherer.“\n\nWie verstehen Sie diese Aussage?\n\nInwiefern teilen Sie diese Ansicht?\n\nGeben Sie dazu Gründe und Beispiele an.\n\nGehen Sie auch auf die Argumente Ihrer Partnerin oder Ihres Partners ein.",
+     "prep": 60,
      "seconds": 360,
      "checklist": [
       "Aufgabengerechtheit: Ich habe die Aussage gedeutet, Stellung genommen, begründet und bin auf die andere Position eingegangen.",
@@ -956,14 +957,14 @@
       "Grammatische Richtigkeit: Die Wendungen für Zustimmung und Widerspruch waren korrekt.",
       "Aussprache und Intonation: Ich spreche auch im Widerspruch ruhig und deutlich."
      ],
-     "model": "Zur Deutung. Meiner Meinung nach will die Aussage zum Ausdruck bringen, dass Wissen nicht zu festen Antworten führt, sondern zu neuen Fragen. Gemeint ist wohl: Je mehr man über ein Thema weiß, desto deutlicher sieht man, wie viel noch ungeklärt ist. Wie verstehst du das?\n\nZur eigenen Meinung. Das sehe ich etwas anders als die Aussage. Ich verstehe den Gedanken, aber dagegen spricht meiner Ansicht nach, dass Wissen im Alltag sehr wohl Sicherheit gibt. Eine erfahrene Ärztin zweifelt vielleicht an einer Theorie, aber sie weiß genau, was sie bei einem Notfall tun muss. Unsicher ist doch eher derjenige, der wenig weiß und es nicht merkt.\n\nZum Argument der anderen Person. Du hast gesagt, dass du seit deinem Studium bei vielen Themen vorsichtiger urteilst. Das ist ein wichtiger Punkt. Ich bin mir aber nicht sicher, ob das wirklich Unsicherheit ist. Wenn man deinen Gedanken weiterdenkt, könnte man auch sagen: Du bist nicht unsicherer geworden, sondern genauer. Meinst du nicht, dass das ein Unterschied ist?\n\nZum Schluss. Zusammenfassend könnte man sagen, dass Wissen zwei Wirkungen hat. Wir sind uns einig, dass es bescheidener macht, weil man die Grenzen des eigenen Wissens erkennt. Vielleicht können wir uns darauf einigen, dass genau dieser Zweifel eine Form von Sicherheit ist, nämlich die Sicherheit, sich nicht so leicht täuschen zu lassen."
+     "model": "Zur Deutung. Meiner Meinung nach will die Aussage zum Ausdruck bringen, dass Wissen nicht zu festen Antworten führt, sondern zu neuen Fragen. Gemeint ist wohl: Je mehr man über ein Thema weiß, desto deutlicher sieht man, wie viel noch ungeklärt ist. Wie verstehst du das?\n\nZur eigenen Meinung. Der Aussage würde ich so nicht zustimmen. Ich verstehe den Gedanken, aber dagegen spricht meiner Ansicht nach, dass Wissen im Alltag sehr wohl Sicherheit gibt. Eine erfahrene Ärztin zweifelt vielleicht an einer Theorie, aber sie weiß genau, was sie bei einem Notfall tun muss. Unsicher ist doch eher derjenige, der wenig weiß und es nicht merkt.\n\nZum Argument der anderen Person. Du hast gesagt, dass du seit deinem Studium bei vielen Themen vorsichtiger urteilst. Das ist ein wichtiger Punkt. Ich bin mir aber nicht sicher, ob das wirklich Unsicherheit ist. Wenn man deinen Gedanken weiterdenkt, könnte man auch sagen: Du bist nicht unsicherer geworden, sondern genauer. Meinst du nicht, dass das ein Unterschied ist?\n\nZum Schluss. Zusammenfassend könnte man sagen, dass Wissen zwei Wirkungen hat. Wir sind uns einig, dass es bescheidener macht, weil man die Grenzen des eigenen Wissens erkennt. Vielleicht können wir uns darauf einigen, dass genau dieser Zweifel eine Form von Sicherheit ist, nämlich die Sicherheit, sich nicht so leicht täuschen zu lassen."
     },
     {
      "id": "d5-abschluss",
      "type": "info",
      "title": "Auswerten und weiterüben",
      "minutes": 8,
-     "text": "Höre dir die Aufnahme deiner Diskussion an und zähle zuerst nur: Wie oft hast du gesprochen, und wie lang war dein längster Beitrag? Sechs bis zehn Beiträge von jeweils 20 bis 40 Sekunden sind ein gutes Zeichen. Ein einzelner Beitrag von mehr als einer Minute ist ein Monolog.\n\nBeim zweiten Hören gehst du die vier Leitpunkte durch: Wurde die Aussage gedeutet? Hast du Stellung genommen? Gab es Begründungen und Beispiele? Und vor allem: An wie vielen Stellen hast du ausdrücklich an das angeknüpft, was die andere Person gesagt hat? Markiere diese Stellen. Sind es weniger als drei, dann ist das dein nächstes Übungsziel.\n\nAllein üben: Nimm beide Rollen auf, wie in der Simulation. Oder nimm zu einer These nur die Beiträge der Gegenseite auf, lass zwischen den Beiträgen jeweils 40 Sekunden Pause und antworte beim Abspielen spontan in die Pausen hinein. Thesen findest du überall: Nimm eine Überschrift aus der Zeitung und spitze sie zu.\n\nÜben zu zweit: Stellt eine Uhr auf sechs Minuten. Danach sagt jede Person der anderen, an welcher Stelle sie sich besonders gut verstanden gefühlt hat – und an welcher sie gern etwas gesagt hätte, aber nicht zu Wort gekommen ist. Wechselt beim nächsten Mal die Positionen.\n\nWenn du auch das Training „Mündlich 1“ abgeschlossen hast, spiele die ganze mündliche Prüfung am Stück durch: 20 Minuten Vorbereitung für Präsentation und Diskussion, dann etwa 16 Minuten Prüfung. Das Material dazu findest du in den Modelltests auf der Seite „Prüfung“: Jeder Test enthält zwei Präsentationsthemen und eine These mit Argumenten für beide Seiten.",
+     "text": "Höre dir die Aufnahme deiner Diskussion an und zähle zuerst nur: Wie oft hast du gesprochen, und wie lang war dein längster Beitrag? Sechs bis zehn Beiträge von jeweils 20 bis 40 Sekunden sind ein gutes Zeichen. Ein einzelner Beitrag von mehr als einer Minute ist ein Monolog.\n\nBeim zweiten Hören gehst du die vier Leitpunkte durch: Wurde die Aussage gedeutet? Hast du Stellung genommen? Gab es Begründungen und Beispiele? Und vor allem: An wie vielen Stellen hast du ausdrücklich an das angeknüpft, was die andere Person gesagt hat? Markiere diese Stellen. Sind es weniger als drei, dann ist das dein nächstes Übungsziel.\n\nAllein üben: Nimm beide Rollen auf, wie in der Simulation. Oder nimm zu einer These nur die Beiträge der Gegenseite auf, lass zwischen den Beiträgen jeweils 40 Sekunden Pause und antworte beim Abspielen spontan in die Pausen hinein. Thesen findest du überall: Nimm eine Überschrift aus der Zeitung und spitze sie zu.\n\nÜben zu zweit: Stellt eine Uhr auf sechs Minuten. Danach sagt jede Person der anderen, an welcher Stelle sie sich besonders gut verstanden gefühlt hat – und an welcher sie gern etwas gesagt hätte, aber nicht zu Wort gekommen ist. Wechselt beim nächsten Mal die Positionen.\n\nWenn du auch das Training „Mündlich 1“ abgeschlossen hast, spiele die ganze mündliche Prüfung am Stück durch: 20 Minuten Vorbereitung für die Präsentation, dann etwa 16 Minuten Prüfung. Die These für die Diskussion deckst du erst auf, wenn Teil 2 beginnt. Das Material dazu findest du in den Modelltests auf der Seite „Prüfung“: Jeder Test enthält zwei Präsentationsthemen und eine These mit Argumenten für beide Seiten.",
      "rules": [
       {
        "rule": "Du hast die Deutung übersprungen?",
@@ -979,7 +980,7 @@
       },
       {
        "rule": "Dir sind keine Beispiele eingefallen?",
-       "example": "Notiere in der Vorbereitung zu jeder Seite ein Beispiel aus drei Bereichen: eigenes Studium, Heimatland, eine Person, die du kennst."
+       "example": "Lege dir vor der Prüfung einen Vorrat an Beispielen aus drei Bereichen an: eigenes Studium, Heimatland, eine Person, die du kennst. Eines davon passt zu fast jeder Aussage."
       }
      ]
     }

@@ -93,7 +93,7 @@
         { "text": "Der vor wenigen Jahren {eingestürzte} Turm wird jetzt wieder aufgebaut.", "choices": ["eingestürzte", "einstürzende", "einzustürzende"], "explanation": "„einstürzen“ bildet das Perfekt mit „sein“. Das Partizip II nennt hier einen abgeschlossenen Vorgang: der Turm, der eingestürzt ist." },
         { "source": "Die Tortürme, die das Heiligtum weit übertreffen, prägen das Bild der Stadt.", "text": "Die das Heiligtum weit {übertreffenden} Tortürme prägen das Bild der Stadt.", "card": "ws-v-023", "explanation": "Aktiv und gleichzeitig: Partizip I (übertreffen + d). Nach „die“ im Plural: -en." },
         { "source": "Die Generalprobe, die auf den Abend verschoben wurde, dauert fast eine Stunde.", "text": "Die auf den Abend {verschobene} Generalprobe dauert fast eine Stunde.", "card": "px-022", "explanation": "Passiv und abgeschlossen: Partizip II von „verschieben“ (untrennbar, ohne ge-). Nach „die“ im Nominativ feminin: -e." },
-        { "source": "Die Bahnhöfe, die von der Kolonialzeit hinterlassen wurden, sind bis heute in Betrieb.", "text": "Die von der Kolonialzeit {hinterlassenen} Bahnhöfe sind bis heute in Betrieb.", "card": "px-036", "explanation": "Partizip II von „hinterlassen“ (untrennbar, ohne ge-). Nach „die“ im Plural: -en." },
+        { "source": "Die Bahnhöfe, die von der Kolonialmacht hinterlassen wurden, sind bis heute in Betrieb.", "text": "Die von der Kolonialmacht {hinterlassenen} Bahnhöfe sind bis heute in Betrieb.", "card": "px-036", "explanation": "Partizip II von „hinterlassen“ (untrennbar, ohne ge-). Nach „die“ im Plural: -en." },
         { "source": "Die Stuckdecke, die Anjali lange übersehen hat, ist über hundert Jahre alt.", "text": "Die von Anjali lange {übersehene} Stuckdecke ist über hundert Jahre alt.", "card": "px-108", "explanation": "Das Aktiv des Relativsatzes wird im Attribut zum Passiv: Partizip II von „übersehen“ (untrennbar), und aus dem Subjekt „Anjali“ wird „von Anjali“. Nach „die“ im Nominativ feminin: -e." }
       ],
       "spoken": {
@@ -422,7 +422,7 @@
       "minutes": 5,
       "text": "Schilder, Bautafeln und Anzeigen sind voller Partizipien, weil sie wenig Platz haben. Achte auf deinem nächsten Weg durch die Stadt darauf, und sieh dir dabei die Häuser einmal genauer an.",
       "points": [
-        "Such nach drei Partizipien auf Schildern oder Plakaten, zum Beispiel „Frisch gestrichen“, „Spielende Kinder“, „Durchgehend geöffnet“ oder „Zu vermietende Gewerbefläche“. Löse eines davon im Kopf in einen Relativsatz auf.",
+        "Such nach drei Partizipien auf Schildern oder Plakaten, zum Beispiel „Frisch gestrichen“, „Spielende Kinder“ oder „Durchgehend geöffnet“. Löse eines davon im Kopf in einen Relativsatz auf.",
         "Beschreib drei Gebäude auf deinem Weg mit einem Partizipialattribut: „das frisch gestrichene Eckhaus“, „die mit Efeu bewachsene Mauer“, „der gerade entstehende Neubau“.",
         "Wenn du an einem alten Gebäude eine Tafel findest: Lies sie und merk dir, wann und für wen das Haus gebaut wurde. Erzähl es am Abend jemandem in zwei Sätzen."
       ]

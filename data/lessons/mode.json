@@ -138,7 +138,7 @@
           ["Genitiv", "-en · -en · -en", "-en · -en · -en", "-en · -en · -er", "-en · -en · -er"]
         ]
       },
-      "tip": "Probe für Adjektive ohne Artikel: Setz in Gedanken den bestimmten Artikel ein und nimm seinen letzten Buchstaben. „mit dem schmalen Rand“ → „mit schmalem Rand“; „aus der feinen Seide“ → „aus feiner Seide“.",
+      "tip": "Probe für Adjektive ohne Artikel: Setz in Gedanken den bestimmten Artikel ein und nimm seinen letzten Buchstaben (Ausnahme: Genitiv maskulin und neutrum, dort -en: „reinen Goldes“). „mit dem schmalen Rand“ → „mit schmalem Rand“; „aus der feinen Seide“ → „aus feiner Seide“.",
       "lead": "Ergänze die Endungen. Achte darauf, was vor dem Adjektiv steht.",
       "items": [
         { "text": "Kavya trägt einen rot{en} Sari mit breit{en} golden{en} Borten.", "explanation": "Nach „einen“ im Akkusativ maskulin: -en. mit + Dativ Plural ohne Artikel: -en, und beide Adjektive haben dieselbe Endung." },
@@ -368,7 +368,7 @@
         { "parts": ["Carla", "besitzt", "kein einziges buntes Kleid,", "sondern", "nur", "schwarze Pullover."], "explanation": "Nach einer Verneinung leitet „sondern“ die Korrektur ein. Nach „kein“ im Akkusativ neutrum haben beide Adjektive -es." },
         { "parts": ["Obwohl", "Kavyas Schmuck", "sehr schwer", "ist,", "trägt", "sie", "ihn", "den ganzen Tag."], "explanation": "Im Nebensatz steht das Verb am Ende. Der Hauptsatz beginnt danach mit dem Verb. Bei zwei Pronomen steht der Nominativ vor dem Akkusativ: sie ihn." },
         { "parts": ["Für die Hochzeit", "hat", "Meena", "etwas Besonderes", "aus dem Koffer", "geholt."], "also": [["Für die Hochzeit", "hat", "Meena", "aus dem Koffer", "etwas Besonderes", "geholt."]], "explanation": "Perfekt: „hat“ an Position 2, das Partizip am Satzende. Die Richtungsangabe „aus dem Koffer“ steht meist direkt vor dem Partizip." },
-        { "parts": ["Am Samstag", "ist", "Kavyas größter Wunsch", "endlich", "in Erfüllung", "gegangen."], "explanation": "Perfekt mit „sein“: „ist“ an Position 2, das Partizip am Ende. Der Nomen-Teil der festen Verbindung „in Erfüllung gehen“ steht direkt vor dem Partizip." },
+        { "parts": ["Am Samstag", "ist", "Kavyas größter Wunsch", "endlich", "in Erfüllung", "gegangen."], "also": [["Am Samstag", "ist", "endlich", "Kavyas größter Wunsch", "in Erfüllung", "gegangen."]], "explanation": "Perfekt mit „sein“: „ist“ an Position 2, das Partizip am Ende. Der Nomen-Teil der festen Verbindung „in Erfüllung gehen“ steht direkt vor dem Partizip." },
         { "parts": ["Aus Rücksicht auf die Nachbarn", "dreht", "Meena", "den Ton", "etwas leiser."], "explanation": "Die Angabe „aus Rücksicht auf + Akk.“ füllt Position 1, deshalb folgt das Subjekt erst nach dem Verb." }
       ],
       "uses": ["c1-nv-013", "c1-np-014"]
@@ -414,7 +414,7 @@
       ],
       "cards": ["c1-ap-007", "c1-nv-005", "vp-038", "c1-ap-012", "c1-nv-016", "nv-049", "vp-036a", "c1-nv-002"],
       "words": 120,
-      "model": "Hallo zusammen,\n\nCarlas Frage beschäftigt mich seit der Hochzeit meiner Cousine. Charakteristisch für eine tamilische Hochzeit ist die Fülle: schwere Seidensaris in leuchtenden Farben, breite goldene Borten, Ketten in mehreren Lagen. Darin kommt Freude zum Ausdruck, aber auch der Wunsch zu zeigen, dass es der Familie gut geht.\n\nIn Deutschland erlebe ich das Gegenteil. Viele verzichten im Alltag bewusst auf Farbe und Schmuck, und selbst auf Festen bleibt die Kleidung zurückhaltend. Das wirkt manchmal kühl, hat aber einen Vorteil: Niemand muss viel Geld ausgeben, um dazuzugehören.\n\nFrei von Schattenseiten ist unsere Pracht nämlich nicht. Große Feiern setzen viele Familien unter Druck: Manche nehmen hohe Schulden in Kauf und leiden noch jahrelang unter den Raten. Diesen Zwang sollte man in Frage stellen, nicht die Freude an schönen Stoffen. Mein eigener Stil liegt inzwischen dazwischen: schwarzer Mantel, aber goldene Ohrringe.\n\nViele Grüße\nMeena",
+      "model": "Hallo zusammen,\n\nCarlas Frage beschäftigt mich seit der Hochzeit meiner Cousine. Charakteristisch für eine tamilische Hochzeit ist die Fülle: schwere Seidensaris in leuchtenden Farben, breite goldene Borten, Ketten in mehreren Lagen. Darin kommt Freude zum Ausdruck, aber auch der Wunsch zu zeigen, dass es der Familie gut geht.\n\nIn Deutschland erlebe ich das Gegenteil. Viele verzichten im Alltag bewusst auf Farbe und Schmuck, und selbst auf Festen bleibt die Kleidung zurückhaltend. Das wirkt manchmal kühl, hat aber einen Vorteil: Niemand muss viel Geld ausgeben, um dazuzugehören.\n\nFrei von Schattenseiten ist unsere Pracht nämlich nicht. Große Feiern setzen viele Familien unter Druck: Manche nehmen hohe Schulden in Kauf und leiden noch jahrelang unter den Raten. Diesen Zwang sollte man in Frage stellen, nicht die Freude an schönen Stoffen. Mein eigener Stil liegt heute irgendwo dazwischen: schwarzer Mantel, aber goldene Ohrringe.\n\nViele Grüße\nMeena",
       "sagmal": "Im Forum schreibt Meena „in Kauf nehmen“ und „in Frage stellen“. Am Küchentisch würde sie dasselbe so sagen: „Manche machen dafür sogar Schulden“ und „Den Zwang find ich falsch.“"
     },
     {
