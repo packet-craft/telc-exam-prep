@@ -116,8 +116,7 @@ Add objects to `cards` in a file under `data/decks/`:
 | `back` | yes | The answer, shown large. |
 | `example` | no | Example sentence in German. |
 | `note` | no | Small extra line (forms, synonyms, register). |
-| `en` | yes | English equivalents, one to three. |
-| `ta` | yes | Tamil equivalents in Tamil script, one or two. Verbs in the verbal-noun form (`-தல்`); where the German expression has a fixed preposition, the Tamil case suffix or postposition with a leading hyphen (`-க்காகக் காத்திருத்தல்` for `warten auf`). |
+| `en` | yes | English equivalents, one to three. Cards carry no Tamil equivalent: two translations side by side distract; Tamil lives in the Sprachbrücke of the card's type. |
 | `register` | yes | How the expression lives in spoken German: `gesprochen` (normal in everyday talk), `neutral` (usual spoken and written), `geschrieben` (mostly written or formal). |
 | `usage` | yes | One short German sentence saying where you hear or read it. |
 | `alt` | yes | List of what people say instead in everyday conversation; at least one entry for `geschrieben`, may be empty otherwise. |

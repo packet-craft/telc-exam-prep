@@ -47,7 +47,7 @@ LEVELS = {"B1", "B2", "C1"}
 CARD_REQUIRED = ("id", "type", "level", "front", "back", "lesson")
 CARD_OPTIONAL = ("hint", "example", "note")
 # Spoken-language information: English meaning, register, one sentence on where it is used, everyday alternatives.
-CARD_SPOKEN = ("en", "ta", "register", "usage", "alt")
+CARD_SPOKEN = ("en", "register", "usage", "alt")
 # Step types that explain something and therefore must say what English and Tamil do in the same place.
 BRIDGE_REQUIRED = ("grammatik", "muendlich", "aussprache")
 REGISTERS = ("gesprochen", "neutral", "geschrieben")
@@ -168,8 +168,6 @@ def check_decks(errors):
             for field in ("en", "usage"):
                 if not text_ok(card.get(field)):
                     errors.append(f"{where}: '{field}' must be a non-empty string")
-            if not validate_exam.tamil_ok(card.get("ta")):
-                errors.append(f"{where}: 'ta' must be the Tamil equivalent, written in Tamil")
             if len(str(card.get("usage", ""))) > 160:
                 errors.append(f"{where}: 'usage' is longer than 160 characters")
             if card.get("register") not in REGISTERS:

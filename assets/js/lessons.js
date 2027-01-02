@@ -79,6 +79,8 @@
     var st = stateOf(lesson.id), done = doneSteps(lesson, st), total = lesson.steps.length;
     var started = cards.filter(function (c) { return prog[c.id] && prog[c.id].st; }).length;
     var finished = total > 0 && done === total;
+    // Minutes of the steps that are still open, so the time stays visible after the first step.
+    var left = lesson.steps.reduce(function (sum, s) { return sum + (st.steps[s.id] && st.steps[s.id].done ? 0 : (s.minutes || 0)); }, 0);
     return el("li", { class: "stop c-" + lesson.color + (finished ? " finished" : done ? " begun" : "") },
       el("div", { class: "stop-no", "aria-hidden": "true" }, finished ? App.icon("check") : String(lesson.number)),
       el("a", { class: "stop-card", href: href(lesson, done && !finished ? st.current : "") },
@@ -88,7 +90,9 @@
         el("div", { class: "chips" },
           el("span", { class: "chip tinted" }, lesson.grammar),
           el("span", { class: "chip tinted" }, started + " von " + cards.length + " Karten begonnen")),
-        App.meter(done, total, finished ? "Abgeschlossen" : done ? done + " von " + total + " Schritten" : total + " Schritte · ca. " + lesson.minutes + " Min.")));
+        App.meter(done, total, finished ? "Abgeschlossen · ca. " + lesson.minutes + " Min."
+          : done ? done + " von " + total + " Schritten · noch ca. " + left + " Min."
+            : total + " Schritte · ca. " + lesson.minutes + " Min.")));
   }
 
   window.Lessons = {
