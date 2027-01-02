@@ -53,6 +53,11 @@
       "type": "zuordnen",
       "title": "Kleine Wörter, große Wirkung",
       "minutes": 3,
+      "bruecke": {
+        "en": { "transfer": "aehnlich", "text": "English builds such nouns the same way, main word last, but usually writes them apart: quiet hours, yellow bin. Feierabend, Kehrwoche and Brückentag have no English word at all; you need a phrase (the free time after work). The last part also decides the gender: der Tag, so der Brückentag.", "example": "quiet hours, yellow bin ≙ die Ruhezeit, die Gelbe Tonne" },
+        "ta": { "transfer": "aehnlich", "text": "தமிழ்க் கூட்டுச்சொற்களிலும் முக்கியச் சொல் கடைசியில்தான் வரும்: ஓய்வு நேரம் ≙ Ruhezeit. அதனால் நீளமான ஜெர்மன் சொல்லைக் கடைசிப் பகுதியிலிருந்து புரிந்துகொள்ளலாம். Feierabend, Kehrwoche, Brückentag போன்றவற்றுக்குத் தமிழில் தனிச்சொல் இல்லை; ஒரு தொடராக விளக்க வேண்டும்.", "example": "ஓய்வு நேரம் ≙ die Ruhezeit" },
+        "merke": "Lies lange Wörter von hinten: Ein Brückentag ist ein Tag, die Ruhezeit eine Zeit. Der letzte Teil bestimmt auch den Artikel."
+      },
       "lead": "Sieben Wörter, die in keinem Reiseführer fehlen dürften. Was gehört zusammen?",
       "pairs": [
         [
@@ -90,6 +95,11 @@
       "type": "grammatik",
       "title": "Vermuten und weitersagen",
       "minutes": 15,
+      "bruecke": {
+        "en": { "transfer": "aehnlich", "text": "English modals do the same job: must be closed, could be in the library, can’t be true, and must have forgotten for the past. For hearsay English needs other words: sollen = is said to, wollen = claims to. Never translate this sollen with should.", "example": "He must have forgotten it. ≙ Er muss es vergessen haben." },
+        "ta": { "transfer": "aehnlich", "text": "தமிழிலும் இதே வினைகள் ஊகத்தைக் காட்டும்: இருக்க வேண்டும் (muss), இருக்கலாம் (könnte), இருக்க முடியாது (kann nicht). பிறர் சொன்னதைச் சொல்ல இறுதியில் -ஆம் சேர்க்கிறோம்; அதுதான் sollen. wollen என்பதற்கு நேரான வடிவம் இல்லை; „என்று அவனே சொல்கிறான்“ என்று நினைத்துக்கொள்ளலாம்.", "example": "ஜெர்மானியர்கள் எப்போதும் நேரம் தவறாதவர்களாம். ≙ Die Deutschen sollen immer pünktlich sein." },
+        "merke": "Wo du auf Tamil „-ஆம்“ anhängst, nimmst du auf Deutsch „sollen“. Die Vermutungen mit muss, könnte und kann nicht funktionieren wie im Englischen und im Tamil."
+      },
       "explanation": "Modalverben haben zwei Gesichter. In ihrer gewohnten, objektiven Bedeutung drücken sie Pflicht, Erlaubnis oder Fähigkeit aus: „Meena muss die Flaschen wegbringen.“ In subjektiver Bedeutung zeigt der Sprecher dagegen, wie sicher er sich ist: „Der Laden muss geschlossen sein“ heißt dann „Ich bin sicher, dass er geschlossen ist“.\n\nMit „sollen“ und „wollen“ gibt man außerdem wieder, was andere behaupten, ohne zu sagen, ob es stimmt. Genau das braucht man, wenn man über Klischees spricht: „Die Deutschen sollen immer pünktlich sein.“",
       "rules": [
         {
@@ -266,6 +276,11 @@
       "type": "aussprache",
       "title": "Ich lache, also bin ich",
       "minutes": 6,
+      "bruecke": {
+        "en": { "transfer": "fehlt", "text": "Standard English has neither sound. For the ich-Laut, start from the h in huge or human: many speakers already make this hiss there. For the ach-Laut, think of Scottish loch. Do not fall back on k or sh, or Kirche turns into Kirsche.", "example": "huge (first sound) ≙ ich, Licht" },
+        "ta": { "transfer": "fehlt", "text": "இரண்டு ஒலிகளும் தமிழில் தனி ஒலிகளாக இல்லை. ach-ஒலிக்கு ஒரு தொடக்கம்: மகன், பகல் போன்ற சொற்களில் நடுவில் வரும் க-வைப் பலர் மென்மையான உரசொலியாக உச்சரிக்கிறார்கள்; அதை அழுத்தமாக்கினால் போதும். ich-ஒலிக்கு ய சொல்லும் நிலையில் நாக்கை வைத்து, குரல் இல்லாமல் காற்றை மட்டும் வெளியிட வேண்டும்.", "example": "பகல் (நடுவில் வரும் க) ≙ lachen, Buch" },
+        "merke": "Für den ich-Laut hilft dir das englische „huge“ oder ein geflüstertes ய. Für den ach-Laut nimm das weiche க aus „பகல்“ und lass mehr Luft reiben."
+      },
       "focus": "ich-Laut, ach-Laut und die Endung -ig",
       "explanation": "Hinter den Buchstaben „ch“ stecken zwei verschiedene Laute. Nach a, o, u und au spricht man den ach-Laut, weit hinten im Mund: lachen, doch, Buch, auch. Nach allen anderen Vokalen, nach l, n und r sowie in der Endung -chen spricht man den ich-Laut, weit vorn am Gaumen: ich, Licht, Bücher, Milch, durch, Plätzchen.\n\nWeder im Tamil noch im Malayalam gibt es diese beiden Laute als eigene Laute. Viele Lernende ersetzen sie deshalb durch k, sch oder h. Dann wird aus „nicht“ schnell „nischt“ oder „nikt“, und aus der Kirche wird eine Kirsche.\n\nDie Endung -ig klingt in der Standardaussprache am Wortende wie „-ich“: wichtig, ruhig, zwanzig. Folgt ein Vokal, spricht man ein g: wichtige, ruhige. In Süddeutschland hört man am Wortende oft auch „-ik“.",
       "tip": "Für den ich-Laut: Sprich ein langes „j“ wie in „ja“ (wie ய im Tamil oder യ im Malayalam) und lass dann die Stimme weg, sodass nur noch Luft zu hören ist. Die Lippen sind breit wie beim Lächeln. Für den ach-Laut: Heb die Zunge hinten wie für ein „k“, aber verschließ den Weg nicht ganz. Die Luft reibt hinten am Gaumen.",
@@ -315,6 +330,11 @@
       "type": "wortschatz",
       "title": "Woran, worüber, worum?",
       "minutes": 6,
+      "bruecke": {
+        "en": { "transfer": "anders", "text": "English nouns and verbs also demand a fixed preposition, but often a different one: interest in is Interesse an, dependence on is Abhängigkeit von. Word-by-word transfer is the classic trap. For questions German fuses what + preposition into one word: What … about? becomes Worüber?", "example": "interest in, dependence on ≠ das Interesse an, die Abhängigkeit von" },
+        "ta": { "transfer": "aehnlich", "text": "தமிழிலும் ஒவ்வொரு சொல்லும் ஒரு குறிப்பிட்ட வேற்றுமை உருபையோ சொல்லுருபையோ கேட்கிறது: -இல் ஆர்வம், -ஐச் சார்ந்திருத்தல், -ஐப் பற்றி. ஜெர்மன் மொழியில் அந்த வேலையை Präposition செய்கிறது. worüber என்பது எதைப் பற்றி என்பதேதான்: வினாச்சொல்லும் über என்பதும் ஒன்றாக இணைந்திருக்கின்றன.", "example": "எதைப் பற்றி? கிறிஸ்துமஸ் சந்தையைப் பற்றி. ≙ Worüber? Über den Weihnachtsmarkt." },
+        "merke": "Lerne jede Präposition zusammen mit ihrem Wort, so fest wie eine tamilische Kasusendung. Übersetze sie nie einfach aus dem Englischen."
+      },
       "lead": "Zehn Ausdrücke, die ohne ihre Präposition nicht funktionieren. Ergänze oder wähle aus.",
       "items": [
         {
@@ -543,6 +563,11 @@
       "type": "muendlich",
       "title": "Wohl, bestimmt, glaub ich",
       "minutes": 6,
+      "bruecke": {
+        "en": { "transfer": "gleich", "text": "Spoken English does exactly this: it keeps the plain verb and adds probably, definitely or a trailing I think or I guess. Is supposedly matches soll angeblich. So speak German here the way you speak English, and save dürfte for writing, like a formal is likely to.", "example": "Carla’s still in the library, I think. ≙ Carla ist noch in der Bib, glaub ich." },
+        "ta": { "transfer": "gleich", "text": "பேச்சுத் தமிழிலும் இப்படித்தான்: வாக்கியத்தை இயல்பாகச் சொல்லிவிட்டு இறுதியில் „என்று நினைக்கிறேன்“ சேர்க்கிறோம்; அது glaub ich. „போலிருக்கிறது“ என்பது wohl, „நிச்சயமாக“ என்பது bestimmt. dürfte போன்ற வடிவங்கள் எழுத்து நடைக்கு மட்டும்.", "example": "கார்லா இன்னும் நூலகத்தில்தான் இருக்கிறாள் என்று நினைக்கிறேன். ≙ Carla ist noch in der Bib, glaub ich." },
+        "merke": "Sprich Vermutungen so, wie du es auf Tamil und Englisch tust: normaler Satz plus „glaub ich“ am Ende. „Dürfte“ hebst du dir für die Prüfung auf."
+      },
       "intro": "Im Lehrbuch vermutet man mit „dürfte“, „mag“ und „will … haben“. Am Glühweinstand klingt das wie vorgelesen. Wer im Gespräch etwas vermutet, nimmt meistens ein kleines Wort wie „wohl“, „bestimmt“ oder „wahrscheinlich“ und hängt gern ein „glaub ich“ an. Drei subjektive Modalverben hörst du trotzdem ständig: muss, kann (könnte) und soll.",
       "tips": [
         {
@@ -630,6 +655,11 @@
       "type": "luecken",
       "title": "Heißer Punsch, leere Flaschen",
       "minutes": 6,
+      "bruecke": {
+        "en": { "transfer": "aehnlich", "text": "English has the same two-slot pattern: complain to someone about something, apologise to someone for something. The trap is the person slot: English to is German bei, not zu. And the German verbs are reflexive (sich beschweren, sich entschuldigen), which English does not show.", "example": "She apologises to the neighbour for the noise. ≙ Sie entschuldigt sich bei der Nachbarin für den Lärm." },
+        "ta": { "transfer": "aehnlich", "text": "தமிழிலும் இந்த வினைகளுக்கு இரண்டு இடங்கள் உண்டு: யாரிடம், எதற்காக. ஆளுக்கு -இடம் வருகிறது, அது bei; காரணத்துக்கு -க்காக, அது für; புகார் என்றால் -ஐப் பற்றி, அது über. sich என்பது மட்டும் இந்த வினைகளில் தமிழில் இல்லாத கூடுதல் சொல்.", "example": "அண்டை வீட்டாரிடம் சத்தத்துக்காக மன்னிப்புக் கேட்கிறாள். ≙ Sie entschuldigt sich bei der Nachbarin für den Lärm." },
+        "merke": "Frag auf Tamil: யாரிடம்? Das ist „bei + Dativ“. எதற்காக oder எதைப் பற்றி? Das ist „für“ oder „über + Akkusativ“."
+      },
       "lead": "In vier Sätzen fehlen Adjektivendungen, in vier Sätzen Präpositionen. Achte bei den Endungen darauf, ob ein Artikel davorsteht und welcher Kasus gefragt ist.",
       "items": [
         {
@@ -812,6 +842,11 @@
       "type": "sprachbausteine",
       "title": "Warum sonntags alles zu ist",
       "minutes": 8,
+      "bruecke": {
+        "en": { "transfer": "gleich", "text": "English makes the same split: as … as for equality (not as strict as it seems) and than after a comparative (stricter than). German wie is the second as, German als is than. Keep them apart exactly as you do in English.", "example": "not as strict as it seems ≙ nicht so streng, wie es scheint" },
+        "ta": { "transfer": "aehnlich", "text": "தமிழிலும் இரண்டு வெவ்வேறு வழிகள்: சமநிலைக்கு அளவுக்கு அல்லது போல (so … wie), ஒப்பீட்டுக்கு -ஐ விட (als). ஆனால் தமிழில் பெயரடை மாறுவதில்லை; ஜெர்மன் மொழியில் als வரும்போது பெயரடைக்கு -er சேர வேண்டும்: strenger als.", "example": "தோன்றும் அளவுக்குக் கடுமையானது அல்ல ≙ nicht so streng, wie es scheint" },
+        "merke": "„So … wie“ ist „as … as“ und „அளவுக்கு“. „Als“ ist „than“ und „-ஐ விட“, und davor steht immer der Komparativ."
+      },
       "lead": "Jonas hat Meena einen kurzen Text über die Sonntagsruhe herausgesucht. Wähle für jede Lücke das passende Wort.",
       "text": "Dass die Geschäfte in Deutschland sonntags geschlossen bleiben, hat eine lange Geschichte. Schon die Weimarer Verfassung von 1919 stellte den Sonntag {1} Schutz: Er sollte ein Tag der Arbeitsruhe sein. Diese Regelung wurde 1949 ins Grundgesetz übernommen und gilt {2} heute.\n\nGanz so streng, {3} es scheint, ist die Sonntagsruhe allerdings nicht. Bäckereien dürfen einige Stunden öffnen, und an Tankstellen und in großen Bahnhöfen {4} sich fast immer etwas einkaufen. Seit 2006 sind die Bundesländer {5} die Ladenöffnung zuständig; {6} unterscheiden sich die Regeln von Land zu Land. Vielerorts gibt es zudem einige verkaufsoffene Sonntage im Jahr.\n\n{7} den Sinn der Sonntagsruhe wird immer wieder diskutiert. Händler weisen {8} hin, dass im Internet rund um die Uhr eingekauft wird; das Verbot begünstige nur den Onlinehandel. Gewerkschaften und Kirchen {9} beharren auf dem freien Tag: Die Beschäftigten bräuchten Zeit, {10} sich von der Arbeitswoche zu erholen. Die Sonntagsruhe steht damit in einem Spannungsfeld zwischen wirtschaftlichen Interessen und dem Schutz der Beschäftigten.",
       "gaps": [
@@ -932,6 +967,11 @@
       "type": "wortschatz",
       "title": "Nomen sucht Verb",
       "minutes": 6,
+      "bruecke": {
+        "en": { "transfer": "aehnlich", "text": "Some verbs match English exactly: Schlüsse ziehen is draw conclusions, Zugeständnisse machen is make concessions. Others do not: you gain experience, but Germans collect it (Erfahrungen sammeln), and make available is zur Verfügung stellen. Check the verb each time.", "example": "to draw a conclusion from something ≙ einen Schluss aus etwas ziehen" },
+        "ta": { "transfer": "aehnlich", "text": "இந்தத் தொடர்களில் வினை தன் சொந்தப் பொருளை இழந்துவிடுகிறது; தமிழிலும் அப்படித்தான்: முடிவுக்கு வருதல் என்பதில் யாரும் நடந்து வருவதில்லை. சில இடங்களில் படிமம் ஒன்றே (zu der Überzeugung gelangen), சில இடங்களில் வேறு: நாம் அனுபவம் பெறுகிறோம், ஜெர்மன் மொழியில் அதைச் „சேகரிக்கிறார்கள்“ (sammeln).", "example": "உறுதியான முடிவுக்கு வருதல் ≙ zu der Überzeugung gelangen" },
+        "merke": "Manche Verben stimmen mit dem Englischen überein (draw a conclusion), andere nicht. Prüf darum immer das Verb und lerne es mit dem Nomen zusammen."
+      },
       "lead": "In festen Verbindungen passt zu jedem Nomen nur ein bestimmtes Verb. Welches ist es?",
       "items": [
         {
@@ -1093,6 +1133,11 @@
       "type": "satzbau",
       "title": "Wer soll das gewesen sein?",
       "minutes": 5,
+      "bruecke": {
+        "en": { "transfer": "aehnlich", "text": "The pieces are the same as in must have heard, but the order is not. English keeps them together; German puts the modal in second position and sends the rest to the end in mirror order: gehört haben, not haben gehört.", "example": "The neighbour must have heard the noise. ≙ Die Nachbarin muss den Lärm gehört haben." },
+        "ta": { "transfer": "aehnlich", "text": "கேட்டிருக்க வேண்டும் என்பதைப் பிரித்துப் பார்க்கலாம்: கேட்டு (gehört) + இருக்க (haben) + வேண்டும் (muss). ஜெர்மன் வாக்கியத்தின் இறுதியில் வரும் gehört haben தமிழ் வரிசையிலேயே இருக்கிறது. muss மட்டும் அங்கிருந்து இரண்டாம் இடத்துக்குத் தாவுகிறது.", "example": "அண்டை வீட்டார் சத்தத்தைக் கேட்டிருக்க வேண்டும். ≙ Die Nachbarin muss den Lärm gehört haben." },
+        "merke": "Bau das Satzende wie auf Tamil: erst das Partizip, dann „haben“ oder „sein“. Nur das Modalverb holst du nach vorn auf Position 2."
+      },
       "lead": "Bei einer Vermutung über die Vergangenheit steht das Modalverb auf Position 2, am Satzende folgen Partizip II und „haben“ oder „sein“. Bau die Sätze zusammen.",
       "items": [
         {
@@ -1189,6 +1234,11 @@
       "type": "sprechen",
       "title": "Das Mikrofon gehört dir",
       "minutes": 6,
+      "bruecke": {
+        "en": { "transfer": "anders", "text": "English reports what people say with a normal verb (People say Germans are strict) and only shifts the tense after a past verb (they said Germans were …). German marks the distance with a special form, Konjunktiv I: die Deutschen seien. Do not copy the English tense shift.", "example": "Back home people often say Germans are strict. ≙ Bei uns heißt es oft, die Deutschen seien streng." },
+        "ta": { "transfer": "anders", "text": "தமிழில் பிறர் கூற்றைச் சொல்ல வினை வடிவம் மாறுவதில்லை; கூற்றின் இறுதியில் என்று வைத்து „சொல்கிறார்கள்“ என்கிறோம். ஜெர்மன் மொழியில் என்று செய்யும் வேலையை வினையே செய்கிறது: sind என்பதற்குப் பதில் seien. இது என் கருத்து அல்ல, பிறர் சொல்வது என்பதை அந்த வடிவம் காட்டுகிறது.", "example": "ஜெர்மானியர்கள் கண்டிப்பானவர்கள் என்று எங்கள் ஊரில் சொல்வார்கள். ≙ Bei uns heißt es oft, die Deutschen seien streng." },
+        "merke": "Denk bei „seien“ an dein tamilisches „என்று“: Beides zeigt, dass du nur wiedergibst, was andere sagen. Lerne „Bei uns heißt es, … seien …“ als festen Satzanfang."
+      },
       "task": "Der Reporter vom Uniradio hält jetzt dir das Mikrofon hin: „Und du? Was erzählt man sich bei dir zu Hause über die Deutschen, und was davon stimmt?“ Antworte in etwa 90 Sekunden.",
       "points": [
         "Nenne zwei Klischees und verwende dabei „sollen“: „Die Deutschen sollen …“",
@@ -1230,6 +1280,11 @@
       "type": "wortschatz",
       "title": "Das treffende Wort",
       "minutes": 6,
+      "bruecke": {
+        "en": { "transfer": "aehnlich", "text": "English prefixes help you decode these verbs: ent- often works like de- or un- (entschärfen is defuse), and inseparable über- is like over- in overlook: übergehen means pass over someone. Watch the look-alikes, though: anregen (suggest) is not aufregen (upset).", "example": "to defuse a situation ≙ die Lage entschärfen" },
+        "ta": { "transfer": "fehlt", "text": "ent-, ver-, über- போன்ற முன்னொட்டுகளுக்கு இணையானவை தமிழில் இல்லை; தமிழில் இவை முற்றிலும் வேறு வினைகள்: பதற்றத்தைத் தணித்தல், புறக்கணித்தல். அதனால் இங்கே ஆங்கில முன்னொட்டுகளே நல்ல துணை. ஒத்த தோற்றமுள்ள சொற்களை (versagen, verzeichnen) தனித்தனிச் சொற்களாகவே மனப்பாடம் செய்ய வேண்டும்.", "example": "பதற்றத்தைத் தணித்தல் ≙ die Lage entschärfen" },
+        "merke": "Nutz hier dein Englisch: ent- ≈ de-, über- ≈ over-. Ähnlich aussehende Verben wie anregen und aufregen lernst du am besten jeweils mit einem Beispielsatz."
+      },
       "lead": "Noch einmal die Wörter aus dem WG-Rat und ein paar neue. Nur eines passt in den Satz.",
       "items": [
         {
@@ -1339,6 +1394,11 @@
       "type": "diktat",
       "title": "Vier Sätze vom Stehtisch",
       "minutes": 5,
+      "bruecke": {
+        "en": { "transfer": "aehnlich", "text": "The two endings are old relatives of English ones: -ig is the -y of hungry and windy (hungrig, windig), and -lich is the -ly of friendly and daily (freundlich, täglich). In English you hear the difference; in German both sound alike at the end of a word, so you must know which is which.", "example": "hungry, friendly ≙ hungrig, freundlich" },
+        "ta": { "transfer": "aehnlich", "text": "தமிழிலும் ஒரே எழுத்து இடத்தைப் பொறுத்து வேறு விதமாக ஒலிக்கும்: காகம் என்ற சொல்லில் முதல் க-வும் இரண்டாவது க-வும் ஒரே மாதிரி ஒலிப்பதில்லை. அதுபோல -ig என்பதில் உள்ள g சொல்லின் இறுதியில் ch போலவும், உயிரொலி தொடர்ந்தால் g ஆகவும் ஒலிக்கும்: ruhig, ruhige.", "example": "காகம் (ஒரே எழுத்து, இரண்டு ஒலி) ≙ ruhig – ruhige" },
+        "merke": "Verlängere das Wort im Kopf: ruhig → ruhige, pünktlich → pünktliche. Hörst du ein g, schreibst du -ig."
+      },
       "lead": "Achte beim Schreiben auf -ig und -lich: Am Wortende klingen beide gleich.",
       "sentences": [
         "Die Deutschen sollen pünktlich sein, aber der Zug dürfte wieder Verspätung haben.",
@@ -1359,6 +1419,11 @@
       "type": "schreiben",
       "title": "Typisch deutsch? Ein Beitrag fürs Uniradio",
       "minutes": 25,
+      "bruecke": {
+        "en": { "transfer": "anders", "text": "In English the two past forms differ in meaning, and a time like a few weeks ago forces the simple past. In German they differ mainly in style: the Perfekt is fine with a finished time (Am meisten habe ich mich … gewundert), while war, kam, stand give a text its written feel.", "example": "A few weeks ago I stood in front of a dark supermarket. ≙ Vor ein paar Wochen stand ich vor einem dunklen Supermarkt." },
+        "ta": { "transfer": "fehlt", "text": "தமிழில் இறந்தகாலத்துக்கு ஒரே அடிப்படை வடிவம்தான்: நின்றேன் என்பது stand, habe gestanden இரண்டுக்கும் பொருந்தும். ஜெர்மன் மொழியில் இந்த இரண்டுக்கும் இடையே பொருள் வேறுபாடு இல்லை, நடை வேறுபாடுதான்: எழுத்தில் war, kam, stand; பேச்சில் பெரும்பாலும் Perfekt.", "example": "சில வாரங்களுக்கு முன் ஒரு கடையின் முன் நின்றேன். ≙ Vor ein paar Wochen stand ich vor einem Supermarkt." },
+        "merke": "Wähle die Vergangenheitsform nach dem Stil, nicht nach englischen Regeln. In deinem Beitrag passen „war“, „kam“ und „stand“ gut, daneben darfst du das Perfekt benutzen."
+      },
       "kind": "Persönlicher Beitrag für eine Website",
       "task": "Das Uniradio sammelt auf seiner Website Texte von internationalen Studierenden unter der Überschrift „Typisch deutsch? Meine ersten Monate“. Schreib einen Beitrag.",
       "points": [

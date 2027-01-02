@@ -689,6 +689,25 @@ select, input[type="number"], input[type="text"], textarea { border: 2px solid v
 .sagmal { position: relative; display: grid; gap: 0.2rem; max-width: 36rem; margin: 2rem 0 0 1rem; padding: 0.9rem 1.2rem; border: 2px solid var(--edge); border-radius: 20px 20px 20px 4px; background: var(--lime); color: var(--lime-ink); transform: rotate(-1deg); box-shadow: var(--shadow); }
 .sagmal b { display: inline-flex; align-items: center; gap: 0.4rem; font: 700 0.78rem/1.4 var(--mono); text-transform: uppercase; }
 
+/* Sprachbrücke: the same idea in English and Tamil */
+.bridge { margin-top: 1rem; background: var(--surface-2); }
+.step > .bridge { margin-bottom: 1rem; }
+.bridge > summary { display: flex; align-items: center; gap: 0.5rem; }
+.bridge > summary .icon { flex: none; }
+.bridge-sides { display: grid; grid-template-columns: 1fr 1fr; gap: 0.7rem; }
+.bridge-side { display: grid; gap: 0.45rem; align-content: start; padding: 0.8rem 0.95rem; border: 2px solid var(--edge); border-radius: var(--radius-s); background: var(--tint); color: var(--tint-ink); }
+.bridge-side p { margin: 0; }
+.bridge-lang { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.3rem 0.6rem; }
+.bridge-lang b { font-size: 1.05rem; }
+.bridge-ex { padding-top: 0.45rem; border-top: 2px dashed color-mix(in srgb, var(--tint-ink) 35%, transparent); font-weight: 700; }
+.bridge-merke { margin: 0.8rem 0 0; }
+[lang="ta"] { line-height: 1.75; }
+.small-bridge { margin-top: 0.3rem; padding: 0.7rem 0.85rem; text-align: left; font-size: 0.9rem; box-shadow: none; }
+.small-bridge .bridge-sides { grid-template-columns: 1fr; }
+.card-extra .ta b, .card-extra .en b { margin-right: 0.15rem; }
+.flip-back .ta { font-style: normal; }
+@media (max-width: 40rem) { .bridge-sides { grid-template-columns: 1fr; } }
+
 .spoken { background: var(--tint); color: var(--tint-ink); }
 .spoken-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.5rem 1rem; margin-bottom: 0.7rem; }
 .spoken-head h3 { display: inline-flex; align-items: center; gap: 0.45rem; margin: 0; font-size: 1.25rem; }

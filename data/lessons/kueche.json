@@ -43,6 +43,11 @@
       "type": "zuordnen",
       "title": "Was kommt auf den Tisch?",
       "minutes": 3,
+      "bruecke": {
+        "en": { "transfer": "aehnlich", "text": "A single participle sits before the noun just as in English: grated coconut, rolled slices of beef. But once you add an adverb, English tends to move the participle behind the noun (vegetables cooked briefly), while German keeps everything in front: kurz gegartes Gemüse.", "example": "steamed cakes, grated coconut ≙ gedämpfte Küchlein, geraspelte Kokosnuss" },
+        "ta": { "transfer": "gleich", "text": "இது தமிழின் பெயரெச்சம்தான்: வினையிலிருந்து வரும் சொல் பெயர்ச்சொல்லுக்கு முன்னால் நிற்கிறது, கூடுதல் விவரமும் அதற்கு முன்பே வருகிறது. ஒரே வேறுபாடு: ஜெர்மன் மொழியில் அந்தச் சொல்லுக்குப் பெயரடை போல விகுதி சேரும் (gegartes, geraspelter).", "example": "சிறிது நேரம் வேகவைத்த காய்கறி, துருவிய தேங்காய் ≙ kurz gegartes Gemüse, geraspelte Kokosnuss" },
+        "merke": "Denk bei „kurz gegartes Gemüse“ an die tamilische Reihenfolge: erst die Angabe, dann das Partizip, dann das Nomen. Vergiss nur die Adjektivendung nicht."
+      },
       "lead": "Sieben Gerichte, sieben Beschreibungen. Was gehört zusammen?",
       "pairs": [
         ["Idli", "gedämpfte Küchlein aus einem Teig aus Reis und Urdbohnen"],
@@ -59,6 +64,11 @@
       "type": "grammatik",
       "title": "Passiv und seine Ersatzformen",
       "minutes": 15,
+      "bruecke": {
+        "en": { "transfer": "aehnlich", "text": "English builds the passive the same way, with be + past participle, and names the doer with by. But English uses be for both action and result, where German separates werden (wird gedeckt) from sein (ist gedeckt). Two substitutes have cousins: -bar is -able, and sein + zu resembles is to be heated.", "example": "The lentils must be soaked beforehand. ≙ Die Linsen müssen vorher eingeweicht werden." },
+        "ta": { "transfer": "aehnlich", "text": "தமிழிலும் செயப்பாட்டு வினை உண்டு: வினையோடு படு சேர்கிறது, அது werden போன்றது; செய்தவர் -ஆல் உருபுடன் வருவார் (பாட்டியால் ≙ von Oma Gerda). ஆனால் பேச்சில் நாம் இதைத் தவிர்த்து, எழுவாய் இல்லாத செய்வினை வாக்கியத்தைச் சொல்கிறோம்; ஜெர்மன் மொழியில் அதற்கு man இருக்கிறது.", "example": "பருப்பு முன்கூட்டியே ஊறவைக்கப்பட வேண்டும். ≙ Die Linsen müssen vorher eingeweicht werden." },
+        "merke": "Das Passiv kennst du aus beiden Sprachen. Neu ist nur die Trennung: „wird gedeckt“ ist der Vorgang, „ist gedeckt“ das Ergebnis."
+      },
       "explanation": "In Rezepten, Anleitungen und Berichten ist nicht wichtig, wer etwas tut, sondern was geschieht. Dafür gibt es das Passiv und mehrere Formen, die es ersetzen können.\n\nAuf C1-Niveau solltest du zwischen diesen Formen wechseln können. Ein Text, in dem jeder Satz mit „wird … gemacht“ gebaut ist, klingt schnell eintönig.",
       "rules": [
         { "rule": "Vorgangspassiv: werden + Partizip II (Was geschieht?)", "example": "Das Gemüse wird nur kurz gegart. · Der Teig wurde über Nacht stehen gelassen." },
@@ -175,6 +185,11 @@
       "type": "aussprache",
       "title": "Küche oder Kuchen?",
       "minutes": 7,
+      "bruecke": {
+        "en": { "transfer": "fehlt", "text": "English has neither ü nor ö, and English spelling habits pull you towards oo and o. Build ü from the ee in see and ö from the e in bed: keep the tongue exactly where it is and round your lips.", "example": "see, said with rounded lips ≙ the ü in Gemüse" },
+        "ta": { "transfer": "fehlt", "text": "ü, ö இரண்டும் தமிழில் இல்லை. ஆனால் குறில், நெடில் வேறுபாடு நமக்குப் பழக்கமானது; அது இங்கே அப்படியே பயன்படும். ü ஒலிக்கு இ அல்லது ஈ சொல்லிக்கொண்டே உதடுகளை உ போலக் குவிக்க வேண்டும்; ö ஒலிக்கு எ அல்லது ஏ சொல்லிக்கொண்டே உதடுகளை ஒ போலக் குவிக்க வேண்டும்.", "example": "கொடு – கோடு (குறில், நெடில்) ≙ Köchin – Brötchen (kurzes ö, langes ö)" },
+        "merke": "Ob ein Vokal kurz oder lang ist, hörst du dank Tamil schon. Neu ist nur die Lippenrundung: Sag „i“ und runde die Lippen, dann hast du „ü“."
+      },
       "focus": "ü und u, ö und o",
       "explanation": "Die Laute ü und ö gibt es weder im Tamil noch im Malayalam. Deshalb klingen sie bei vielen Lernenden wie u und o, oder wie i und e. Im Deutschen entscheidet der Unterschied aber über die Bedeutung: In der Küche steht ein Kuchen, nicht umgekehrt.",
       "tip": "Für ü: Sag ein langes „i“ und forme dabei die Lippen rund wie beim „u“. Die Zunge bleibt, wo sie ist. Für ö: Sag „e“ und runde die Lippen wie beim „o“.",
@@ -200,6 +215,11 @@
       "type": "wortschatz",
       "title": "Kleine Küchenpannen",
       "minutes": 6,
+      "bruecke": {
+        "en": { "transfer": "aehnlich", "text": "In this step the inseparable prefixes ver- and miss- match English mis-: sich verrechnen is to miscalculate, misstrauen is to mistrust (but German needs the dative: dem Currypulver). Separable verbs such as einsehen behave like phrasal verbs: the particle goes to the end, as in give it up.", "example": "to miscalculate, to mistrust ≙ sich verrechnen, misstrauen" },
+        "ta": { "transfer": "fehlt", "text": "வினைக்கு முன்னொட்டு சேர்த்துப் பொருளை மாற்றும் வழக்கம் தமிழில் இல்லை. அதே பொருளைத் தனிச் சொல் சேர்த்துச் சொல்கிறோம்: தவறாகக் கணக்கிடுதல், நம்பாமல் இருத்தல். எனவே இங்கே ஆங்கிலத்தின் mis- தான் நல்ல பிடிமானம்.", "example": "தவறாகக் கணக்கிட்டாள் ≙ sie hat sich verrechnet" },
+        "merke": "Lerne Präfixverben wie englische Verben mit mis- oder wie phrasal verbs. Bei ver-, miss- und bei „wiederholen“ hat das Partizip kein ge-."
+      },
       "lead": "Beim Kochen läuft nicht alles nach Plan. Ergänze die Sätze; einige dieser Wörter begegnen dir gleich in der Geschichte wieder.",
       "items": [
         { "text": "Meena hat sich bei der Menge {verrechnet}: Der Reis reicht für zehn Personen.", "choices": ["verrechnet", "verhört", "verlaufen"], "card": "px-020", "explanation": "sich verrechnen: beim Rechnen einen Fehler machen. Untrennbar, Partizip ohne ge-." },
@@ -227,6 +247,11 @@
       "type": "luecken",
       "title": "Zutaten und Endungen",
       "minutes": 6,
+      "bruecke": {
+        "en": { "transfer": "fehlt", "text": "English adjectives never change, so nothing can be transferred here: fresh stays fresh. In German the adjective must carry the case and gender signal whenever there is no article to do it: mit frischem Schnittlauch has the -em of dem.", "example": "lukewarm water, with lukewarm water ≠ lauwarmes Wasser, mit lauwarmem Wasser" },
+        "ta": { "transfer": "fehlt", "text": "தமிழில் பெயரடை ஒருபோதும் மாறாது; வேற்றுமை உருபு பெயர்ச்சொல்லின் இறுதியில் மட்டுமே சேரும். ஜெர்மன் மொழியில் Artikel இல்லாதபோது அந்த வேற்றுமை அடையாளம் பெயரடையின் இறுதிக்கு வந்துவிடுகிறது. வேற்றுமை என்ற கருத்து நமக்குத் தெரிந்ததே; அது சேரும் இடம்தான் புதிது.", "example": "வெதுவெதுப்பான நீர், வெதுவெதுப்பான நீரில் ≠ lauwarmes Wasser, in lauwarmem Wasser" },
+        "merke": "Ohne Artikel trägt das Adjektiv dessen Endung: dem → frischem, der → großer. Stell dir vor, die tamilische Kasusendung wandert vom Nomen nach vorn zum Adjektiv."
+      },
       "lead": "In Zutatenlisten stehen Adjektive oft ohne Artikel. Dann trägt das Adjektiv die Endung des Artikels. In den anderen Sätzen fehlt eine Präposition.",
       "items": [
         { "text": "Für den Teig braucht man gemahlen{en} Reis, weiß{e} Linsen und etwas lauwarm{es} Wasser.", "explanation": "Ohne Artikel im Akkusativ: maskulin -en (den Reis), Plural -e (die Linsen), neutrum -es (das Wasser)." },
@@ -245,6 +270,11 @@
       "type": "satzbau",
       "title": "Rezeptsätze bauen",
       "minutes": 6,
+      "bruecke": {
+        "en": { "transfer": "anders", "text": "English keeps the verb group together and the subject in front of it: Finally the coconut is mixed in. German splits the group into a bracket, with wird in second position and the participle at the very end, and the subject moves behind the verb when something else comes first.", "example": "The lentils must be soaked overnight. ≙ Die Linsen müssen über Nacht eingeweicht werden." },
+        "ta": { "transfer": "aehnlich", "text": "தமிழில் வினை வாக்கியத்தின் இறுதியில் வரும்; அதனால் gekocht, eingeweicht werden போன்றவை கடைசியில் நிற்பது நமக்கு இயல்பாகவே தோன்றும். „Als die Gäste kamen“ போன்ற துணை வாக்கியமும் தமிழ் வரிசைதான். புதியது ஒன்றே: முதன்மை வாக்கியத்தில் வினைமுற்று (wird, müssen) இரண்டாம் இடத்துக்கு வர வேண்டும்.", "example": "விருந்தினர்கள் வந்தபோது ≙ Als die Gäste kamen" },
+        "merke": "Das Satzende fühlt sich für dich wie Tamil an: Das Partizip steht hinten. Achte nur darauf, dass das konjugierte Verb im Hauptsatz auf Position 2 steht."
+      },
       "lead": "Im Deutschen steht das konjugierte Verb an Position 2, der Rest des Prädikats ganz am Ende. Bau die Sätze zusammen.",
       "items": [
         { "parts": ["Die Kartoffeln", "werden", "am Vortag", "in der Schale", "gekocht."], "explanation": "werden an Position 2, das Partizip am Satzende. Die Zeitangabe steht vor der Angabe der Art und Weise." },
@@ -262,6 +292,11 @@
       "type": "wortschatz",
       "title": "Feste Wendungen rund um die WG",
       "minutes": 6,
+      "bruecke": {
+        "en": { "transfer": "aehnlich", "text": "English has the same kind of fixed noun-verb phrase: take into consideration, take precautions, do damage, take one’s leave. The noun usually matches, the verb often does not: German says Vorkehrungen treffen, not nehmen, and Schaden anrichten, not machen.", "example": "to take something into consideration ≙ etwas in Betracht ziehen" },
+        "ta": { "transfer": "aehnlich", "text": "பெயர்ச்சொல்லும் வினையும் சேர்ந்த இத்தகைய தொடர்கள் தமிழில் நிறைய உண்டு: கருத்தில் கொள்ளுதல், விடை பெறுதல், நடவடிக்கை எடுத்தல். இங்கும் பொருளைத் தருவது பெயர்ச்சொல்; வினையை மாற்ற முடியாது. ஜெர்மன் மொழியில் இவை பெரும்பாலும் எழுத்து நடைக்கு உரியவை.", "example": "கருத்தில் கொள்ளுதல், விடை பெறுதல் ≙ in Betracht ziehen, Abschied nehmen" },
+        "merke": "Lerne Nomen und Verb als Paar, so wie du „முடிவு எடு“ oder „make a decision“ als Paar kennst. Das Verb darfst du nicht frei übersetzen."
+      },
       "lead": "Viele dieser Verbindungen aus Nomen und Verb klingen förmlich. Entscheidend ist, dass du das richtige Verb kennst.",
       "items": [
         { "text": "Für ihre Maultaschen will Carla die Hilfe ihrer Mutter in Anspruch {nehmen}.", "card": "nv-028", "explanation": "etwas in Anspruch nehmen: etwas nutzen, das angeboten wird." },
@@ -281,6 +316,11 @@
       "type": "sprachbausteine",
       "title": "Abendbrot",
       "minutes": 8,
+      "bruecke": {
+        "en": { "transfer": "aehnlich", "text": "English has all four tools, but its word order never changes: because (weil), for (denn), therefore (deshalb), because of (wegen + noun). In German each has its own grammar: weil sends the verb to the end, denn leaves it in second place, deshalb fills position one, wegen needs a noun.", "example": "because people did heavy physical work ≙ weil körperlich schwer gearbeitet wurde" },
+        "ta": { "transfer": "aehnlich", "text": "தமிழிலும் காரணம் சொல்ல நான்கு வழிகள் உண்டு, ஒவ்வொன்றுக்கும் தனி இலக்கணம்: வினையோடு சேரும் -ததால் என்பது weil (வினை இறுதியில்), ஏனென்றால் என்பது denn, அதனால் என்பது deshalb, பெயர்ச்சொல்லோடு வரும் காரணமாக என்பது wegen.", "example": "உடல் உழைப்பு கடுமையாக இருந்ததால் ≙ weil körperlich schwer gearbeitet wurde" },
+        "merke": "Frag dich bei jeder Lücke, wo das Verb steht. Steht es am Ende wie im tamilischen Satz mit „-ததால்“, brauchst du „weil“."
+      },
       "lead": "Jonas hat für Meena und Anjali einen kurzen Text über das deutsche Abendbrot herausgesucht. Wähle für jede Lücke das passende Wort.",
       "text": "Wer zum ersten Mal bei einer deutschen Familie zu Abend isst, ist oft überrascht: Statt einer warmen Mahlzeit {1} Brot, Butter, Käse und Wurst auf dem Tisch. Das „Abendbrot“ hat eine lange Tradition, {2} bis ins 19. Jahrhundert zurückreicht. Sie resultiert aus dem Arbeitsalltag jener Zeit: Man aß mittags warm, {3} körperlich schwer gearbeitet wurde, und abends genügte etwas Kaltes.\n\nBrot spielt bei den Mahlzeiten in Deutschland {4} eine besondere Rolle: Bäcker verweisen gern auf das Deutsche Brotregister, in dem mehr als 3000 Sorten verzeichnet sind, und die deutsche Brotkultur gehört seit 2014 {5} immateriellen Kulturerbe des Landes. {6} weichem Weißbrot ist ein Roggenbrot mit Sauerteig tagelang haltbar.\n\nInzwischen befinden sich die Essgewohnheiten im Umbruch, und die Veränderungen sind weitreichend: Viele Berufstätige essen mittags nur eine Kleinigkeit und kochen {7} abends warm. {8} bleibt das Abendbrot beliebt, nicht zuletzt, weil es schnell {9} ist und sich jeder nehmen kann, {10} er Lust hat.",
       "gaps": [
@@ -322,6 +362,11 @@
       "type": "sprechen",
       "title": "Mein Gericht in 90 Sekunden",
       "minutes": 6,
+      "bruecke": {
+        "en": { "transfer": "aehnlich", "text": "English recipes give orders (Chop the onions), and in speech you would say you chop or people eat it at festivals. German prefers to hide the doer: Zuerst wird … geschnitten, or man schneidet. Putting the participle first, as in Gegessen wird es …, has no English counterpart.", "example": "It is mainly eaten at festivals. ≙ Gegessen wird es vor allem zu Festen." },
+        "ta": { "transfer": "aehnlich", "text": "தமிழ்ச் சமையல் குறிப்புகளில் „நறுக்கவும்“, „நறுக்க வேண்டும்“ என்று எழுவாய் இல்லாமல் எழுதுகிறோம்; வழக்கத்தைச் சொல்லும்போது „பண்டிகை நாட்களில் சாப்பிடுவார்கள்“ என்கிறோம். யார் என்று சொல்லாத இந்த -வார்கள் வடிவம்தான் ஜெர்மன் man; அதையே Passiv ஆகவும் சொல்லலாம்.", "example": "இதைப் பெரும்பாலும் பண்டிகை நாட்களில் சாப்பிடுவார்கள். ≙ Gegessen wird es vor allem zu Festen." },
+        "merke": "Wo du auf Tamil „சாப்பிடுவார்கள்“ sagst, passt auf Deutsch „man isst“ oder „… wird gegessen“. Vermeide den Imperativ aus englischen Rezepten, wenn du ein Gericht vorstellst."
+      },
       "task": "Du sitzt mit am Tisch, und Carla fragt dich: „Und was kocht man bei dir zu Hause?“ Stell in etwa 90 Sekunden ein Gericht vor, das du gut kennst.",
       "points": [
         "Woraus besteht das Gericht, und woher kommt es?",
@@ -346,6 +391,11 @@
       "type": "muendlich",
       "title": "Gib mal das Salz!",
       "minutes": 6,
+      "bruecke": {
+        "en": { "transfer": "aehnlich", "text": "English softens requests in the same spirit: a question instead of an order (Could you …?), plus little words like just and for a second. So mal is roughly just, and kurz is for a sec. The inviting doch has no single English word; the do in Do sit down comes closest.", "example": "Can you just hold the pot for a second? ≙ Hältst du mal kurz den Topf fest?" },
+        "ta": { "transfer": "aehnlich", "text": "தமிழிலும் வெறும் ஏவல் கட்டளை போலவே ஒலிக்கும்; அதனால் „கொஞ்சம்“ சேர்க்கிறோம், அதுதான் mal. உபசரிக்கும்போது வினையோடு -ஏன் சேர்த்து „உட்காரேன்“, „சாப்பிடேன்“ என்கிறோம்; அது doch போன்றது. பெரியவர்களிடம் நீங்கள் வடிவம், ஜெர்மன் மொழியில் Sie.", "example": "உப்பைக் கொஞ்சம் கொடு. ≙ Gib mal das Salz." },
+        "merke": "Übersetz dein „கொஞ்சம்“ mit „mal“ und dein „உட்காரேன்“ mit „Setz dich doch“. Dann klingst du in der WG-Küche sofort freundlich."
+      },
       "intro": "Beim Kochen bittet man ständig um etwas: das Salz, einen Löffel, Hilfe beim Schneiden. Der reine Imperativ aus dem Lehrbuch („Gib mir das Salz!“) klingt unter Freunden schnell wie ein Befehl, und ein Passivsatz („Die Zwiebeln müssen geschnitten werden“) klingt wie eine Durchsage. Kleine Wörter wie „mal“, „kurz“, „eben“ und „doch“ machen aus der Anweisung eine freundliche Bitte. Sie gehören ins Gespräch und in den Chat, nicht in die Prüfung und nicht in eine förmliche Mail.",
       "tips": [
         { "tip": "„mal“ nimmt dem Imperativ die Schärfe", "text": "Mit „mal“ klingt die Bitte nach einer Kleinigkeit und nicht nach einem Befehl. In der WG-Küche steckt es in fast jeder Aufforderung, oft zusammen mit „bitte“.", "steif": "Gib mir das Salz!", "locker": "Gib mal bitte das Salz." },
@@ -367,6 +417,11 @@
       "type": "wortschatz",
       "title": "Zeitungsdeutsch am Küchentisch",
       "minutes": 6,
+      "bruecke": {
+        "en": { "transfer": "aehnlich", "text": "English has the same split between Latin-based written words and plain everyday ones: result from versus come from. One formal German verb here, resultieren aus, is the very word you know from English, so you can recognise it at once; just keep it for writing.", "example": "to result from (written), to come from (spoken) ≙ resultieren aus, kommen von" },
+        "ta": { "transfer": "aehnlich", "text": "எழுத்துத் தமிழுக்கும் பேச்சுத் தமிழுக்கும் உள்ள இடைவெளி நமக்கு நன்றாகத் தெரியும்: செய்தித்தாள் நடையில் வீட்டில் யாரும் பேசுவதில்லை. ஜெர்மன் மொழியிலும் அப்படித்தான், இடைவெளி சற்றுக் குறைவு. resultieren aus, Einbußen hinnehmen போன்றவை செய்தித்தாள் நடை; சமையலறையில் எளிய சொற்களே வரும்.", "example": "எழுத்தில் „இதன் விளைவாக“, பேச்சில் „அதனால“ ≙ Zeitung: „resultiert aus“, Küchentisch: „kommt daher“" },
+        "merke": "Du kennst aus dem Tamil zwei Stile, einen zum Schreiben und einen zum Sprechen. Ordne diese Wörter dem Schreibstil zu: gut für die Prüfung, zu steif für die WG-Küche."
+      },
       "lead": "Diese Ausdrücke liest du eher in der Zeitung, als dass du sie in der WG-Küche hörst. Hier übst du sie trotzdem mit Meena, Jonas und Carla.",
       "items": [
         { "text": "In der Zeitung steht: Die höheren Brotpreise resultieren {aus} gestiegenen Kosten für Energie.", "card": "c1-vp-013", "explanation": "resultieren aus + Dat.: die Folge von etwas sein." },
@@ -386,6 +441,11 @@
       "type": "diktat",
       "title": "Vier Sätze aus dem Kochbuch",
       "minutes": 6,
+      "bruecke": {
+        "en": { "transfer": "anders", "text": "English capitalises only names and sentence beginnings and writes most compounds as separate words: potato salad. German capitalises every noun and joins compounds into one word: Kartoffelsalat. It also puts a comma before every subordinate clause (…, damit es bissfest bleibt), where English usually has none.", "example": "potato salad, curry leaves ≙ Kartoffelsalat, Curryblätter" },
+        "ta": { "transfer": "fehlt", "text": "தமிழ் எழுத்தில் பெரிய எழுத்து, சிறிய எழுத்து என்ற வேறுபாடே இல்லை. பிடித்துக்கொள்ள ஒரு வழி: பள்ளியில் படித்த பெயர்ச்சொல் என்ற வகை; ஜெர்மன் மொழியில் ஒவ்வொரு பெயர்ச்சொல்லும் பெரிய எழுத்தில் தொடங்கும். கூட்டுச்சொற்களை, தமிழில் கறிவேப்பிலை என்று எழுதுவது போல, ஒரே சொல்லாக எழுத வேண்டும்.", "example": "கறிவேப்பிலை (ஒரே சொல்) ≙ Curryblätter (ein Wort)" },
+        "merke": "Frag dich bei jedem Wort: Ist das ein Nomen (பெயர்ச்சொல்)? Dann schreib es groß, und zusammengesetzte Wörter schreibst du in einem Stück."
+      },
       "sentences": [
         "Für den Kartoffelsalat werden festkochende Kartoffeln verwendet.",
         "Das Gemüse soll nur wenige Minuten gegart werden, damit es bissfest bleibt.",
@@ -399,6 +459,11 @@
       "type": "schreiben",
       "title": "Ein Rezept für Oma Gerda",
       "minutes": 25,
+      "bruecke": {
+        "en": { "transfer": "aehnlich", "text": "The frame is that of an English letter: Dear Mrs Brandt is Liebe Frau Brandt, followed by a friendly closing. Two differences: after the greeting German continues in lower case (vielen Dank …), and English you hides the choice German forces on you: Sie, Ihnen, Ihr, all capitalised.", "example": "Dear Mrs Brandt, thank you again for your recipe. ≙ Liebe Frau Brandt, vielen Dank noch einmal für Ihr Rezept." },
+        "ta": { "transfer": "aehnlich", "text": "„அன்புள்ள …“ என்று தொடங்கி „அன்புடன்“ என்று முடிக்கும் தமிழ்க் கடித அமைப்பேதான்: Liebe Frau Brandt, Herzliche Grüße. நண்பனின் பாட்டியிடம் அன்பாகப் பேசினாலும் நீங்கள் என்றுதான் சொல்வோம்; அதுவே Sie. ஜெர்மன் மொழியில் Sie, Ihnen, Ihr ஆகியவற்றைப் பெரிய எழுத்தில் எழுத வேண்டும்.", "example": "உங்கள் செய்முறைக் குறிப்புக்கு மிக்க நன்றி. ≙ Vielen Dank für Ihr Rezept." },
+        "merke": "Herzlich und trotzdem „Sie“: Das kennst du vom tamilischen „நீங்கள்“ gegenüber Älteren. Schreib Sie, Ihnen und Ihr groß und beginne nach der Anrede klein."
+      },
       "kind": "Persönliche E-Mail in der Sie-Form",
       "task": "Jonas hat seiner Großmutter vom Kochabend erzählt. Jetzt möchte Frau Brandt selbst etwas Indisches ausprobieren und bittet um ein Rezept. Schreib ihr eine E-Mail.",
       "points": [

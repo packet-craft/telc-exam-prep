@@ -43,6 +43,11 @@
       "type": "zuordnen",
       "title": "Welcher Brauch ist das?",
       "minutes": 3,
+      "bruecke": {
+        "en": { "transfer": "gleich", "text": "German builds nouns the way English does: the main word comes last and the part before it describes it. English usually writes two words, German always one. The last part also decides the article: „das Blatt“, so „das Bananenblatt“.", "example": "banana leaf, rice flour ≙ Bananenblatt, Reismehl" },
+        "ta": { "transfer": "gleich", "text": "தமிழிலும் கூட்டுச்சொல்லில் முக்கியச் சொல் கடைசியில் வரும்; முன்னால் வரும் சொல் அதை விளக்கும். வாழைப்பழம் என்பதில் ப் சேர்வது போல German-இல் சில சொற்களின் நடுவில் -s- சேரும்: Neujahr-s-fest.", "example": "வாழையிலை, அரிசிமாவு ≙ Bananenblatt, Reismehl" },
+        "merke": "Lies lange Wörter von hinten: Das letzte Wort sagt, was es ist, und bestimmt den Artikel. Das kennst du aus dem Tamil und aus dem Englischen."
+      },
       "lead": "Acht Feste und Bräuche aus Südindien und Deutschland, acht Beschreibungen. Was gehört zusammen?",
       "pairs": [
         ["Pongal", "tamilisches Erntedankfest Mitte Januar, bei dem süßer Reis überkochen soll"],
@@ -60,6 +65,11 @@
       "type": "grammatik",
       "title": "Wann genau? Temporale Nebensätze und Präpositionen",
       "minutes": 15,
+      "bruecke": {
+        "en": { "transfer": "aehnlich", "text": "English has the same connectors at the start of the clause (while, before, after, as soon as, since, until), but its verb does not move to the end. The trap is „when“: German needs „als“ for one time in the past and „wenn“ for anything repeated, present or future.", "example": "When Meena was little … / Every time the rice boiled over … ≙ Als Meena klein war … / Jedes Mal, wenn der Reis überkochte …" },
+        "ta": { "transfer": "aehnlich", "text": "தமிழில் காலத் தொடர்பை வினையின் இறுதியில் சேர்க்கிறோம்: பொங்கியவுடன் (sobald), வருவதற்கு முன் (bevor), சாப்பிட்ட பிறகு (nachdem), பொங்கும் வரை (bis). German Nebensatz-இலும் வினை கடைசியில்தான்; இணைப்புச்சொல் மட்டும் தொடக்கத்தில் வரும். „als“, „wenn“ இரண்டுக்கும் தமிழில் „போது“ ஒன்றுதான்; அந்த வேறுபாட்டைத் தனியாகக் கற்க வேண்டும்.", "example": "பால் பொங்கியவுடன் எல்லோரும் கூவுகிறார்கள். ≙ Sobald die Milch überkocht, rufen alle." },
+        "merke": "Bau den Nebensatz wie im Tamil mit dem Verb am Ende und stell den Konnektor nach vorn wie im Englischen. Bei „when“ und போது musst du dich entscheiden: einmal früher = als, sonst wenn."
+      },
       "explanation": "Wer von einem Fest erzählt, ordnet Ereignisse in der Zeit: Was geschieht zuerst, was gleichzeitig, was danach? Im Deutschen leisten das temporale Konnektoren wie „als“, „während“, „nachdem“ oder „sobald“. Sie leiten Nebensätze ein, das konjugierte Verb steht also am Ende.\n\nIn geschriebenen Texten wird dieselbe Information oft kürzer mit einer Präposition und einem Nomen ausgedrückt: Aus „Nachdem die Ernte eingebracht worden ist“ wird „Nach der Ernte“. Auf C1-Niveau solltest du beide Formen verstehen und zwischen ihnen wechseln können.",
       "rules": [
         { "rule": "als: einmaliges Ereignis oder ein Zeitabschnitt in der Vergangenheit · wenn: Gegenwart, Zukunft und alles Wiederholte (jedes Mal, wenn …)", "example": "Als Meena klein war, feierte sie Pongal bei ihrer Großmutter. · Jedes Mal, wenn der Reis überkochte, jubelten die Kinder." },
@@ -131,6 +141,11 @@
       "type": "wortschatz",
       "title": "Feste im Wandel",
       "minutes": 6,
+      "bruecke": {
+        "en": { "transfer": "aehnlich", "text": "Many of these words contain a picture you already know from English. „durchschauen“ is to „see through“ someone, „eindämmen“ contains „Damm“ (dam), and „unumgänglich“ is built like „un-avoid-able“: un + umgehen + lich.", "example": "Meena sees through him at once. ≙ Meena durchschaut ihn sofort." },
+        "ta": { "transfer": "anders", "text": "தமிழில் முன்னொட்டுகளைச் சேர்த்துப் புதுச் சொல் உருவாக்குவதில்லை; அதே பொருளை இரண்டு மூன்று சொற்களால் சொல்கிறோம்: „unumgänglich“ = தவிர்க்க முடியாத. „eindämmen“-இல் உள்ள படம் மட்டும் தமிழிலும் அப்படியே இருக்கிறது: அணை போடுதல்.", "example": "தவிர்க்க முடியாதது ≙ unumgänglich (un + umgehen + lich)" },
+        "merke": "Zerleg lange Wörter in ihre Teile und such das Bild darin. Oft kennst du es schon aus dem Englischen."
+      },
       "lead": "Nach dem Lesen reden die vier darüber, wie sich Feste verändern. Wähle das Wort, das in die Lücke passt.",
       "items": [
         { "text": "Früher kochte das ganze Dorf gemeinsam, heute feiert jede Familie für sich: Diesen {Wandel} beobachtet Meenas Großmutter mit gemischten Gefühlen.", "choices": ["Wandel", "Stellenwert", "Zusammenhalt", "Auftrag"], "card": "ws-n-029", "explanation": "der Wandel = eine allmähliche Veränderung. Oft in der Verbindung „im Wandel sein“ oder „einem Wandel unterworfen sein“." },
@@ -187,6 +202,11 @@
       "type": "muendlich",
       "title": "So klingt’s natürlich: lebendig erzählen",
       "minutes": 6,
+      "bruecke": {
+        "en": { "transfer": "anders", "text": "Spoken German tells past events in the Perfekt („haben gerufen“). It looks like the English present perfect but is used like the simple past, so do not carry over the English rule. Jumping into the present at the climax and quoting people directly works just as in English storytelling.", "example": "So I open the door and she just asks: … ≙ Ich mach also die Tür auf, und sie fragt nur: …" },
+        "ta": { "transfer": "aehnlich", "text": "பேச்சுத் தமிழும் எழுத்துத் தமிழும் வேறுபடுவது போல, German-இல் பேசும்போது Perfekt, எழுதும்போது Präteritum. கதை சொல்லும்போது நாம் நடந்த வரிசையிலேயே அடுக்கிச் சொல்வோம், பிறர் சொன்னதை அப்படியே திரும்பச் சொல்வோம்; German பேச்சிலும் „erst … und dann“, நேர்கூற்று ஆகியவையே இயல்பு.", "example": "முதல்ல சாப்பிட்டோம், அப்புறம் எல்லாரும் படகுப் போட்டிக்குப் போனோம். ≙ Wir haben gegessen, und dann sind wir alle zum Bootsrennen gefahren." },
+        "merke": "Beim Erzählen am Tisch: Perfekt, der Reihe nach, wörtliche Rede. Das englische Present Perfect ist dabei kein Vorbild, und das Präteritum hebst du dir fürs Schreiben auf."
+      },
       "intro": "Anjali erzählt am Küchentisch ganz anders, als sie in einem Aufsatz schreiben würde: im Perfekt, der Reihe nach, mit „und dann“, „da“ und „auf einmal“. Wer im Gespräch Präteritum und „nachdem“ mit Plusquamperfekt aneinanderreiht, klingt, als würde er aus einem Buch vorlesen. Hier siehst du, wie dieselbe Geschichte gesprochen klingt. Alles in der Spalte „locker“ ist für Gespräche und Chats gedacht, nicht für die Prüfung oder formelle Mails.",
       "tips": [
         { "tip": "Erzähl im Perfekt, nicht im Präteritum.", "text": "Im Gespräch steht Vergangenes fast immer im Perfekt. Im Präteritum bleiben vor allem „sein“, „haben“, die Modalverben und ein paar Formen wie „es gab“, „ich wusste“ oder „ich fand“. Dazu kommen Kurzformen wie „hab“ statt „habe“.", "steif": "Als die Milch überkochte, riefen wir alle, und Jonas wischte schon den Herd.", "locker": "Als die Milch übergekocht ist, haben wir alle gerufen, und Jonas hat schon den Herd gewischt." },
@@ -208,6 +228,11 @@
       "type": "aussprache",
       "title": "Tag oder Tage?",
       "minutes": 6,
+      "bruecke": {
+        "en": { "transfer": "anders", "text": "English keeps b, d and g soft at the end of a word: „dog“ and „bed“ end voiced. German does the opposite: „Tag“ ends like k, „Lied“ and „Kind“ like t, „gelb“ like p. Here the English habit has to be switched off.", "example": "dog, bed (soft ending) ≠ Tag, Lied (hard ending: Tak, Liet)" },
+        "ta": { "transfer": "fehlt", "text": "தமிழ்ச் சொற்கள் க், த், ப் போன்ற வல்லின மெய்யில் முடிவதில்லை; அதனால்தான் ரோடு, பஸ்ஸு என்று உ சேர்க்கிறோம். பிடித்துக்கொள்ள ஒரு வழி: பக்கம், பத்து, அப்பா ஆகியவற்றின் நடுவில் வரும் அழுத்தமான க், த், ப் ஒலியிலேயே சொல்லை நிறுத்திவிடு; அடுத்த உயிரைச் சொல்லாதே.", "example": "பத்து என்பதை „பத்“ என்று நிறுத்து ≙ Lied, Kind, Abend (am Ende t)" },
+        "merke": "Hör am Wortende bei einem harten k, t oder p auf, wie mitten in பக்கம் oder பத்து, und häng kein „u“ an. Englische Wörter wie „dog“ sind hier kein Vorbild."
+      },
       "focus": "Auslautverhärtung: b, d, g am Wortende klingen wie p, t, k",
       "explanation": "Im Deutschen werden b, d und g am Ende eines Wortes oder einer Silbe hart und stimmlos gesprochen: „Tag“ klingt wie „Tak“, „Lied“ wie „Liet“, „gelb“ wie „gelp“. Sobald eine Endung mit Vokal folgt, wird der Laut wieder weich: Tage, Lieder, gelbe.\n\nIm Tamil und im Malayalam enden Wörter selten auf einen solchen Konsonanten; meist folgt noch ein kurzer Vokal. Viele Lernende hängen deshalb unbewusst ein kleines „u“ oder „e“ an („Tagu“) oder sprechen das g weich weiter. Beides fällt deutschen Ohren sofort auf.",
       "tip": "Leg zwei Finger an den Kehlkopf. Bei „Tage“ spürst du beim g ein Vibrieren, bei „Tag“ darf am Ende nichts vibrieren. Schließ das Wort mit einem kurzen, harten Laut ab und häng keinen Vokal an.",
@@ -237,6 +262,11 @@
       "type": "wortschatz",
       "title": "Hausordnung, Paragraf 7",
       "minutes": 6,
+      "bruecke": {
+        "en": { "transfer": "aehnlich", "text": "Official English also prefers noun plus verb to a simple verb: „raise an objection“, „offer resistance“, „make use of“. German works the same way, but the verb is fixed and often a different one: „Einspruch erheben“, „Widerstand leisten“, „einen Auftrag erteilen“.", "example": "make use of the drying room ≙ vom Trockenraum Gebrauch machen" },
+        "ta": { "transfer": "aehnlich", "text": "அலுவலகத் தமிழிலும் பெயர்ச்சொல்லோடு ஒரு வினையைச் சேர்த்துச் சொல்வது வழக்கம்: எதிர்ப்புத் தெரிவித்தல், நடவடிக்கை எடுத்தல். German-இலும் அப்படியே; ஆனால் எந்தப் பெயர்ச்சொல்லுக்கு எந்த வினை என்பது மாறாது. அதனால் இரண்டையும் ஜோடியாகவே மனப்பாடம் செய்ய வேண்டும்.", "example": "எதிர்ப்புத் தெரிவித்தல் ≙ Einspruch erheben" },
+        "merke": "Lern diese Ausdrücke als Paar aus Nomen und Verb, so wie முடிவு எடு oder „make use of“. Das Verb darfst du nicht frei übersetzen."
+      },
       "lead": "Jonas hat die Hausordnung dann doch gelesen. So klingt das Deutsch von Vermietern, Verträgen und Aushängen. Wähle, was in die Lücke gehört.",
       "items": [
         { "text": "Wer nachts im Treppenhaus Musik hört, setzt sich {über} die Hausordnung hinweg.", "choices": ["über", "gegen", "von"], "card": "c1-vp-016", "explanation": "sich hinwegsetzen über + Akk.: eine Regel kennen und sie absichtlich nicht beachten." },
@@ -256,6 +286,11 @@
       "type": "luecken",
       "title": "Bunte Blüten, kalte Tage",
       "minutes": 6,
+      "bruecke": {
+        "en": { "transfer": "fehlt", "text": "English adjectives never change, so there is nothing to transfer. The closest anchor: English shows case only on pronouns (he, him, his). German wants that signal once in front of the noun; if no article carries it, the adjective does: „aus weißem Reismehl“ has the -m of „dem“.", "example": "from white rice flour, with colourful garlands ≙ aus weißem Reismehl, mit bunten Blumenketten" },
+        "ta": { "transfer": "fehlt", "text": "தமிழில் பெயரடை ஒருபோதும் மாறாது: வெள்ளை மாவு, வெள்ளை மாவால். வேற்றுமை உருபு பெயர்ச்சொல்லின் இறுதியில் ஒரே ஒரு முறை வரும். German-இல் அந்த அடையாளம் பெயர்ச்சொல்லுக்கு முன்னால் ஒரு முறை தெரிய வேண்டும்: Artikel-இல் இல்லையென்றால் பெயரடையின் இறுதியில்.", "example": "வெள்ளை அரிசிமாவால் ≙ aus weißem Reismehl (-em zeigt den Dativ)" },
+        "merke": "Frag bei jedem Adjektiv: Zeigt der Artikel schon den Kasus? Wenn nicht, übernimmt das Adjektiv die Endung des Artikels (dem → weißem), sonst reicht meist -e oder -en."
+      },
       "lead": "Ergänze zuerst die Adjektivendungen: Achte darauf, ob ein Artikel davorsteht und welchen Kasus die Präposition verlangt. In den letzten sechs Sätzen fehlen Präpositionen.",
       "items": [
         { "text": "Vor der Tür entsteht ein kunstvoll{es} Muster aus weiß{em} Reismehl.", "explanation": "Nach „ein“ im Nominativ neutrum: -es (das Muster). aus + Dativ ohne Artikel, neutrum: -em (dem Reismehl)." },
@@ -276,6 +311,11 @@
       "type": "sprachbausteine",
       "title": "Und was feiert ihr?",
       "minutes": 8,
+      "bruecke": {
+        "en": { "transfer": "anders", "text": "English uses two words where German has one: „during“ before a noun and „while“ before a clause. German „während“ does both jobs. With a noun group it takes the genitive; as a connector it sends the verb to the end.", "example": "during Advent / while the rice is cooking ≙ während der Adventszeit / während der Reis kocht" },
+        "ta": { "transfer": "aehnlich", "text": "„போது“ பெயர்ச்சொல்லோடும் வினையோடும் சேர்ந்து வரும்; „während“-உம் அப்படியே இரண்டு இடத்திலும் பயன்படும். பெயர்ச்சொல்லோடு வந்தால் அது Genitiv-இல் இருக்கும்; வாக்கியத்தோடு வந்தால் வினை கடைசியில் நிற்கும்.", "example": "விழாவின்போது / அரிசி வேகும்போது ≙ während des Festes / während der Reis kocht" },
+        "merke": "„Während“ kannst du wie போது mit einem Nomen und mit einem ganzen Satz verwenden. Schau, was folgt: ein Nomen im Genitiv oder ein Satz mit dem Verb am Ende."
+      },
       "lead": "Jonas hat für Meena und Anjali aufgeschrieben, wie in Deutschland im Herbst und im Winter gefeiert wird. Wähle für jede Lücke das passende Wort.",
       "text": "Auch in Deutschland wird für die Ernte gedankt. Das Erntedankfest findet meist am ersten Sonntag im Oktober statt, {1} die Ernte eingebracht worden ist. In vielen Kirchen wird der Altar {2} Früchten, Gemüse und Getreide geschmückt, und auf dem Land ziehen mancherorts festlich geschmückte Wagen durch die Dörfer. Im Vergleich zu Pongal hat das Fest heute allerdings einen eher geringen {3}: In den Städten ist es weitgehend in Vergessenheit {4}. Dieser Wandel hängt damit zusammen, dass immer weniger Menschen in der Landwirtschaft arbeiten.\n\nGanz anders sieht es im Dezember aus. {5} der Adventszeit werden Plätzchen gebacken und Weihnachtsmärkte besucht, und am Heiligabend kommt die Familie zusammen. An diesen Bräuchen {6} die meisten fest, unabhängig {7}, ob sie religiös sind oder nicht. Eine Woche später folgt Silvester: {8} die Uhr Mitternacht schlägt, stoßen alle miteinander an. Umstritten ist {9} das private Feuerwerk, an dem jedes Jahr Kritik {10} wird, weil es Menschen, Tiere und Umwelt belastet. Manche Städte richten deshalb Verbotszonen ein, um die Knallerei einzudämmen, und nicht wenige halten strengere Regeln für unumgänglich.",
       "gaps": [
@@ -317,6 +357,11 @@
       "type": "satzbau",
       "title": "Erst das eine, dann das andere",
       "minutes": 5,
+      "bruecke": {
+        "en": { "transfer": "anders", "text": "After an opening clause English keeps subject before verb: „As soon as the milk boils over, everyone shouts.“ German counts the whole clause as position 1, so the verb comes next: „rufen alle“. You know this inversion only from rare English sentences like „Never have I seen …“.", "example": "…, everyone shouts. ≙ …, rufen alle. (Verb zuerst)" },
+        "ta": { "transfer": "anders", "text": "தமிழில் துணைவாக்கியம் முதலில் வருவதுதான் இயல்பு; இந்த வரிசை உனக்குப் பழக்கமானது. வேறுபாடு முதன்மை வாக்கியத்தில்: தமிழில் பயனிலை கடைசியில் வரும், German-இல் துணைவாக்கியம் முடிந்த உடனே வினை, அதன் பிறகுதான் எழுவாய்.", "example": "விருந்தினர் வருவதற்கு முன் வீடு முழுவதும் சுத்தம் செய்யப்படுகிறது. ≙ Bevor die Gäste kommen, wird das ganze Haus geputzt." },
+        "merke": "Nach dem Komma kommt sofort das Verb: „…, rufen alle“. Der ganze Nebensatz ist Platz 1, egal wie lang er ist."
+      },
       "lead": "Steht der Nebensatz vorn, beginnt der Hauptsatz direkt mit dem Verb. Bau die Sätze zusammen.",
       "items": [
         { "parts": ["Sobald", "die Milch", "überkocht,", "rufen", "alle", "„Pongalo Pongal!“"], "explanation": "Im Nebensatz steht das Verb am Ende. Der Nebensatz besetzt Position 1, deshalb folgt sofort das Verb des Hauptsatzes: rufen alle." },
@@ -334,6 +379,11 @@
       "type": "sprechen",
       "title": "Mein Fest in 90 Sekunden",
       "minutes": 6,
+      "bruecke": {
+        "en": { "transfer": "aehnlich", "text": "„Ein Fest, bei dem …“ is a relative clause like English „a festival at which …“ or, more naturally, „a festival where …“. German cannot drop the pronoun: the preposition stays in front of it, and the verb goes to the end.", "example": "It is a festival where people give thanks for the harvest. ≙ Es handelt sich um ein Fest, bei dem man für die Ernte dankt." },
+        "ta": { "transfer": "anders", "text": "தமிழில் விளக்கம் பெயரெச்சமாகப் பெயர்ச்சொல்லுக்கு முன்னால் வரும்; „bei dem“ போன்ற இணைப்புச்சொல் தேவையில்லை. German-இல் முதலில் „ein Fest“ என்று சொல்லிவிட்டு, காற்புள்ளிக்குப் பின் விளக்கத்தைச் சேர்க்க வேண்டும்; வினை மட்டும் தமிழ் போலக் கடைசியில்.", "example": "அறுவடைக்கு நன்றி சொல்லும் பண்டிகை ≙ ein Fest, bei dem man für die Ernte dankt" },
+        "merke": "Sag zuerst das Nomen und häng die Erklärung mit „bei dem“ an, nicht davor wie im Tamil. Das Verb am Ende des Relativsatzes fällt dir dafür leicht."
+      },
       "task": "Die Nachbarin ist zum Probieren geblieben und fragt dich: „Und welches Fest ist bei Ihnen zu Hause das wichtigste?“ Stell in etwa 90 Sekunden ein Fest vor, das dir viel bedeutet.",
       "points": [
         "Wann wird das Fest gefeiert, und worum geht es dabei?",
@@ -365,6 +415,11 @@
       "type": "wortschatz",
       "title": "Jonas probt seinen Vortrag",
       "minutes": 6,
+      "bruecke": {
+        "en": { "transfer": "aehnlich", "text": "English has small prefixes doing the same work. „sich versprechen“ and „sich verhören“ match „misspeak“ and „mishear“; „belegen“ and „widerlegen“ pair up like „prove“ and „disprove“. Careful: without „sich“, „versprechen“ means „to promise“.", "example": "Jonas misspoke twice. ≙ Jonas hat sich zweimal versprochen." },
+        "ta": { "transfer": "anders", "text": "தமிழில் இந்தப் பொருளை முன்னொட்டு இல்லாமல் தனிச் சொற்களால் சொல்கிறோம்: வாய் தவறிச் சொல்லுதல், தவறாகக் கேட்டல். German-இல் „sich ver-“ என்பதே அந்தத் „தவறாக“. „belegen“ (நிரூபித்தல்), „widerlegen“ (தவறென்று நிரூபித்தல்) இரண்டும் ஒன்றுக்கொன்று எதிரானவை.", "example": "வாய் தவறிச் சொல்லிவிட்டான். ≙ Er hat sich versprochen." },
+        "merke": "„sich ver-“ + Verb heißt oft: aus Versehen falsch (sich versprechen, sich verschreiben, sich verhören). Denk an „mis-“ im Englischen und an தவறாக im Tamil."
+      },
       "lead": "Vor dem Seminar übt Jonas in der Küche, und die WG hört zu. Wähle das Wort, das in die Lücke passt.",
       "items": [
         { "text": "Im Geografie-Seminar {hält} Jonas nächste Woche einen Vortrag über Erntefeste.", "choices": ["hält", "ergreift", "leistet"], "card": "nv-074", "explanation": "Feste Verbindung: einen Vortrag halten über + Akk." },
@@ -384,6 +439,11 @@
       "type": "diktat",
       "title": "Vier Sätze vom Festtag",
       "minutes": 5,
+      "bruecke": {
+        "en": { "transfer": "anders", "text": "English sets a comma after an opening clause, as German does, but usually none when the clause comes second. German separates every subordinate clause with a comma wherever it stands, and here also the „zu“ group after „Gefahr“.", "example": "Everyone shouts as soon as the milk boils over. ≙ Alle rufen, sobald die Milch überkocht." },
+        "ta": { "transfer": "fehlt", "text": "தமிழில் காற்புள்ளிக்குக் கண்டிப்பான இலக்கண விதி இல்லை; நிறுத்திப் படிக்கும் இடத்தில் போடுகிறோம். German-இல் விதி உறுதியானது: ஒவ்வொரு Nebensatz-உம் காற்புள்ளியால் பிரிக்கப்பட வேண்டும். உதவும் அடையாளம்: Nebensatz-இன் கடைசியில் நிற்கும் வினைக்கு („überkocht“, „lebt“) அடுத்துக் காற்புள்ளி.", "example": "மீனா லைப்சிக்கில் வாழத் தொடங்கியதிலிருந்து, … ≙ Seit Meena in Leipzig lebt, …" },
+        "merke": "Setz das Komma nicht nach Gefühl, sondern nach der Grammatik: direkt hinter das Verb am Ende des Nebensatzes oder vor den Konnektor, wenn der Nebensatz hinten steht."
+      },
       "lead": "Achte beim Schreiben auf die Kommas vor und nach den Nebensätzen.",
       "sentences": [
         "Sobald die Milch überkocht, rufen alle laut durcheinander.",

@@ -72,6 +72,8 @@
       var list = items();
       stage.textContent = "";
       var done = mastered(set, list);
+      var bridges = set.bruecken || {};
+      var shown = (category ? [category] : Object.keys(set.categories)).filter(function (k) { return bridges[k]; });
       stage.appendChild(el("div", { class: "panel c-" + set.color },
         App.meter(done, list.length, done + " von " + list.length + " Sätzen in diesem Thema gemeistert"),
         el("p", { style: "margin-top:1rem" }, set.mode === "ending"
@@ -86,6 +88,10 @@
             if (!confirm("Den Lernstand dieser Übung löschen?")) return;
             App.remove("ex:" + set.id); intro();
           } }, "Übung zurücksetzen"))));
+      // What English and Tamil do in the same place: open for the chosen topic, folded when all topics are mixed.
+      shown.forEach(function (k) {
+        stage.appendChild(App.bridge(bridges[k], { closed: !category, title: "Sprachbrücke: " + set.categories[k] }));
+      });
     }
 
     /** Ten sentences: weakest first (lowest streak), random within the same streak. */

@@ -251,6 +251,11 @@
      "type": "redemittel",
      "title": "Einstieg, Thema und Gliederung",
      "minutes": 8,
+     "bruecke": {
+      "en": { "transfer": "gleich", "text": "An English presentation opens the same way: name the topic, then announce the structure with first, then, finally. The phrases transfer almost one to one. Only the form differs in places: English says „is divided into“, German uses a reflexive verb, gliedert sich in.", "example": "My presentation is divided into three parts. ≙ Meine Präsentation gliedert sich in drei Teile." },
+      "ta": { "transfer": "anders", "text": "தமிழ் மேடைப்பேச்சு பெரும்பாலும் அவையோருக்கு விரிவான வணக்கத்தோடு தொடங்கும்; பேச்சின் அமைப்பை முன்கூட்டியே அறிவிப்பது அவ்வளவு வழக்கமில்லை. இங்கே முதல் இருபது வினாடிகளிலேயே தலைப்பையும் மூன்று பகுதிகளையும் சொல்லிவிட வேண்டும்.", "example": "முதலில் …, அடுத்து …, இறுதியாக … ≙ Zunächst …, anschließend …, zum Schluss …" },
+      "merke": "Bau den Einstieg wie eine englische Präsentation: erst das Thema, dann die Gliederung. Eine lange Begrüßung wie bei einer tamilischen Rede brauchst du nicht."
+     },
      "intro": "Die ersten zwanzig Sekunden entscheiden über den ersten Eindruck. Lerne zwei oder drei dieser Wendungen so gut, dass du sie auch nervös sicher sagen kannst. Lies sie zuerst laut, dann löse die Aufgaben.",
      "groups": [
       {
@@ -337,6 +342,11 @@
      "type": "redemittel",
      "title": "Überleitungen, Beispiele und eigene Erfahrung",
      "minutes": 8,
+     "bruecke": {
+      "en": { "transfer": "aehnlich", "text": "The transitions are close to English: „That brings me to my second point“, „So much for the advantages“. What English lacks in everyday use are the da-words (damit, dafür, daran); older English thereby and thereof are built the same way, but you would now say „with that“, „of this“.", "example": "So much for the advantages. ≙ So viel zu den Vorteilen." },
+      "ta": { "transfer": "aehnlich", "text": "damit, dafür, daran போன்ற சொற்கள் தமிழில் இது என்ற சுட்டுச்சொல்லோடு வேற்றுமை உருபு சேர்வதைப் போன்றவை: இதனால், இதற்கு, இதில். முன்பு சொன்னதைச் சுட்டிக்காட்டி அடுத்த கருத்துக்குப் போகும் வேலையை இரண்டு மொழிகளிலும் இவையே செய்கின்றன.", "example": "இதற்கு ஒரு நல்ல எடுத்துக்காட்டு … ≙ Ein gutes Beispiel dafür ist …" },
+      "merke": "Die Überleitungen kannst du fast Wort für Wort aus dem Englischen nehmen. Wörter wie dafür, damit, daran sind gebaut wie இதற்கு, இதனால், இதில்: ein Zeigewort plus Beziehung."
+     },
      "intro": "Überleitungen sind die Wegweiser deines Vortrags: Sie zeigen der zuhörenden Person, wo du gerade bist – und sie machen ihr das Zusammenfassen leicht. Beispiele und eigene Erfahrungen füllen die drei Minuten mit Inhalt.",
      "groups": [
       {
@@ -430,6 +440,11 @@
      "type": "redemittel",
      "title": "Schluss und Fazit",
      "minutes": 7,
+     "bruecke": {
+      "en": { "transfer": "gleich", "text": "English talks end with the same steps: signal the end, sum up in one sentence, give your view, say thank you. „To sum up“, „All in all“ and „Thank you for your attention“ are direct partners; danken für matches thank for.", "example": "Thank you for your attention. ≙ Vielen Dank für deine Aufmerksamkeit." },
+      "ta": { "transfer": "aehnlich", "text": "பேச்சின் முடிவை அறிவித்து நன்றி சொல்லி நிறைவு செய்வது தமிழ் உரைகளிலும் வழக்கமே. இங்கே அதற்கு முன் இரண்டு விஷயங்கள் கட்டாயம்: ஒரே வாக்கியத்தில் சுருக்கம், பிறகு உன் சொந்தக் கருத்து („Alles in allem bin ich der Meinung, dass …“).", "example": "இத்துடன் என் உரையை நிறைவு செய்கிறேன். ≙ Damit komme ich zum Schluss." },
+      "merke": "Den angekündigten Schluss mit Dank kennst du aus beiden Sprachen. Vergiss davor nicht die zwei Pflichtteile: ein Satz Zusammenfassung und deine Meinung."
+     },
      "intro": "Ein Vortrag ohne erkennbaren Schluss wirkt abgebrochen. Kündige das Ende an, fasse in einem Satz zusammen, sag deine Meinung und bedanke dich. Das dauert zwanzig bis dreißig Sekunden.",
      "groups": [
       {
@@ -522,6 +537,11 @@
      "type": "redemittel",
      "title": "Teil 1B: zusammenfassen und Anschlussfragen stellen",
      "minutes": 9,
+     "bruecke": {
+      "en": { "transfer": "aehnlich", "text": "Two differences in form. English summarises in the simple past (you explained); spoken German uses the Perfekt (Du hast erläutert). And „I would be interested to know“ has „I“ as subject, while German puts the person in the accusative: Mich würde interessieren.", "example": "You first explained that … ≙ Du hast zunächst erläutert, dass …" },
+      "ta": { "transfer": "aehnlich", "text": "எனக்குப் பிடிக்கும், எனக்குத் தெரியும் என்பவற்றில் உணர்பவர் எழுவாயாக இல்லாமல் வேற்றுமை உருபோடு வருகிறார். Mich würde interessieren என்பதிலும் அப்படியே: ich அல்ல, mich. ob என்பது வினாவுக்குப் பின் வரும் -ஆ என்று போன்றது; wie, warum கேள்விகள் திறந்த பதிலைத் தரும்.", "example": "… உண்டா என்று அறிய எனக்கு ஆவல். ≙ Mich würde noch interessieren, ob …" },
+      "merke": "Sag nicht „Ich würde interessieren“: Die Person steht im Akkusativ (mich), ähnlich wie எனக்கு im Tamilischen. Fasse im Perfekt zusammen: „Du hast erläutert“, nicht „Du erläutertest“."
+     },
      "intro": "Nach dem Vortrag der anderen Person bist du dran: zuerst eine kurze Zusammenfassung in eigenen Worten, dann ein bis zwei Fragen – mindestens eine. Eine Zusammenfassung ist keine Bewertung und keine Nacherzählung: Nenne das Thema und die Punkte, die dir besonders bemerkenswert erschienen. Hat die andere Person am Ende selbst ein Fazit gezogen, dann wiederhole es nicht einfach, sondern setze eigene Schwerpunkte. Eine gute Anschlussfrage ist möglichst offen (wie, warum, inwiefern) und fragt nichts, was schon gesagt wurde. Rechne damit, dass auch die Prüfenden dir eine Frage zu deinem Vortrag stellen.",
      "groups": [
       {
@@ -613,6 +633,11 @@
      "type": "redemittel",
      "title": "Auf Fragen antworten, Zeit gewinnen, nachfragen",
      "minutes": 8,
+     "bruecke": {
+      "en": { "transfer": "gleich", "text": "Buying time with a full sentence is the same skill as in English: „That’s an interesting question“, „Let me think for a moment“, „As far as I know“. One form to watch: „It depends on whether“ becomes Das hängt davon ab, ob, with von and the extra davon.", "example": "As far as I know, … ≙ Soweit ich weiß, …" },
+      "ta": { "transfer": "aehnlich", "text": "யோசிக்க நேரம் வேண்டும்போது நாம் வந்து …, இதை எப்படிச் சொல்வது … என்று இடைவெளியை நிரப்புகிறோம். ஜெர்மனிலும் அதே உத்தி, ஆனால் முழு வாக்கியமாக. கேள்வி புரியவில்லை என்றால் மறுபடி கேட்பது இங்கே குறை அல்ல; உரையாடத் தெரிகிறது என்பதற்கான அடையாளம்.", "example": "இதை எப்படிச் சொல்வது … ≙ Wie soll ich das am besten ausdrücken?" },
+      "merke": "Füll Pausen mit ganzen deutschen Sätzen statt mit „ähm“, „you know“ oder வந்து. „Lass mich kurz überlegen“ und „Soweit ich weiß“ entsprechen direkt „Let me think“ und „As far as I know“."
+     },
      "intro": "Die Fragen deiner Partnerin oder deines Partners kannst du nicht vorbereiten. Das musst du auch nicht: Mit ein paar Wendungen gewinnst du Zeit zum Nachdenken, und wenn du eine Frage nicht verstanden hast, fragst du einfach nach. Das ist kein Fehler, sondern zeigt, dass du ein Gespräch führen kannst.",
      "groups": [
       {

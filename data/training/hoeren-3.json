@@ -316,6 +316,11 @@
      "type": "redemittel",
      "title": "Wegweiser im Vortrag",
      "minutes": 8,
+     "bruecke": {
+      "en": { "transfer": "gleich", "text": "These are the signposts of an English lecture: „I now turn to …“, „Let me illustrate this with an example“, „What is remarkable is that …“. The signals for a technical term also match: „This is called …“ and „Experts speak of …“ announce the word you will have to write down.", "example": "Experts speak of … ≙ Fachleute sprechen von …" },
+      "ta": { "transfer": "aehnlich", "text": "ஒரு கலைச்சொல்லை அறிமுகப்படுத்தும்போது தமிழில் எழுவாய் இல்லாமல் இதை … என்று அழைக்கிறார்கள், … என்பார்கள் என்கிறோம். ஜெர்மனில் அந்த இடத்தில் man வருகிறது: Man nennt das …. இதைக் கேட்டவுடன் அடுத்து வருவது கலைச்சொல் என்று தெரிந்துகொள்; பெரும்பாலும் அதுதான் நிரப்ப வேண்டிய இடம்.", "example": "இதை … என்று அழைக்கிறார்கள். ≙ Man nennt das …" },
+      "merke": "Die Wegweiser kennst du aus englischen Vorlesungen: „I now turn to …“ = „Ich komme nun zu …“. Nach „Man nennt das …“ oder „Fachleute sprechen von …“ folgt der Fachbegriff, also oft die Lücke."
+     },
      "intro": "Gute Vortragende sagen, was sie gerade tun. Diese Wendungen sollst du nicht selbst verwenden, sondern beim Hören wiedererkennen: Sie zeigen dir, wann die Folie wechselt, wann eine Lücke kommt und wann du kurz durchatmen kannst.",
      "groups": [
       {
@@ -461,6 +466,11 @@
      "type": "info",
      "title": "Notieren wie ein Profi",
      "minutes": 8,
+     "bruecke": {
+      "en": { "transfer": "aehnlich", "text": "Note style is the same as in English: keywords, no articles, no auxiliaries, arrows. Two German habits cost time: technical terms are written as one word where English writes two, and numbers name the units before the tens, so write digits at once.", "example": "heat island (two words) ≙ Wärmeinsel (ein Wort)" },
+      "ta": { "transfer": "aehnlich", "text": "தமிழில் article இல்லாததால் der, die, das-ஐ விட்டுவிட்டுப் பெயர்ச்சொற்களை மட்டும் குறிப்பெடுப்பது உனக்கு எளிது. கால், அரை, மூன்றில் ஒரு பங்கு போன்ற பின்னங்களும் பழக்கமானவை. கவனிக்க வேண்டியது எண்கள்: தமிழில் இருபத்து நான்கு, ஜெர்மனில் vierundzwanzig (நான்கு முதலில்); கேட்டவுடனே இலக்கமாக எழுது.", "example": "மூன்றில் ஒரு பங்கு ≙ ein Drittel → 1/3" },
+      "merke": "Schreib Nomen ohne Artikel, das fällt dir vom Tamilischen her leicht. Pass bei Zahlen auf: Deutsch nennt die Einer zuerst (vierundzwanzig), schreib also sofort Ziffern."
+     },
      "text": "Eine gute Notiz ist kurz, eindeutig und vollständig. Kurz, weil der Vortrag weiterläuft. Eindeutig, weil eine andere Person sie verstehen muss. Vollständig, weil nur die ganze Information 2 Punkte bringt.\n\nSchreibe Stichwörter, vor allem Substantive. Artikel, Hilfsverben und Füllwörter lässt du weg. Aus „Der Boden ist in der Stadt versiegelt, und deshalb kann das Wasser nicht verdunsten“ wird „Boden versiegelt → keine Verdunstung“.\n\nVerwende Zeichen und Abkürzungen, die jeder versteht: Pfeile für „steigt“, „sinkt“ und „führt zu“, das Prozentzeichen, „Mio.“ und „Mrd.“, „J.“ für Jahre. Eigene Geheimzeichen sind riskant, denn am Ende muss die Notiz lesbar sein.\n\nZahlen schreibst du immer als Ziffern und immer mit Einheit oder Bezug. „55“ allein kann vieles heißen, „55 Dezibel“ ist eine Information. Bei deutschen Zahlen lauert außerdem der Zahlendreher: „vierundfünfzig“ ist 54, nicht 45. Schreibe erst die Einerstelle rechts, dann die Zehnerstelle links davor, oder warte, bis die Zahl zu Ende gesprochen ist.\n\nBei Fachbegriffen schreibst du, was du hörst. Viele Fachwörter sind aus bekannten Teilen zusammengesetzt. Wenn du die Teile erkennst, kannst du das Wort schreiben, auch wenn du es noch nie gesehen hast.",
      "rules": [
       {

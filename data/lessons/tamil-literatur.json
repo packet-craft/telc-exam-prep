@@ -43,6 +43,11 @@
       "type": "zuordnen",
       "title": "Wer oder was ist das?",
       "minutes": 3,
+      "bruecke": {
+        "en": { "transfer": "aehnlich", "text": "The German genitive after a noun corresponds to the English of-phrase: the oldest surviving grammar of Tamil. English needs the word of; German shows the link only through article and ending (des Tamil, einer tamilischen Fassung des Ramayana).", "example": "the oldest surviving grammar of Tamil ≙ älteste erhaltene Grammatik des Tamil" },
+        "ta": { "transfer": "anders", "text": "தமிழில் ஆறாம் வேற்றுமை (-இன், -உடைய) ஏற்ற சொல் முன்னால் வரும்: தமிழின் இலக்கணம். ஜெர்மன் மொழியில் Genitiv பெரும்பாலும் பெயருக்குப் பின்னால் நிற்கிறது: Grammatik des Tamil. வேற்றுமை என்ற யோசனை ஒன்றுதான்; வரிசை மட்டும் தலைகீழ்.", "example": "தமிழின் மிகப் பழமையான இலக்கண நூல் ≙ älteste erhaltene Grammatik des Tamil" },
+        "merke": "Den Genitiv kennst du als sechsten Kasus aus dem Tamil. Stell ihn im Deutschen aber hinter das Nomen, so wie die englische of-Gruppe."
+      },
       "lead": "Sieben Namen aus dem Lesetext, sieben Beschreibungen. Was gehört zusammen?",
       "uses": ["c1-nv-037", "px-061"],
       "pairs": [
@@ -60,6 +65,11 @@
       "type": "grammatik",
       "title": "Konjunktiv I: sagen, was andere gesagt haben",
       "minutes": 17,
+      "bruecke": {
+        "en": { "transfer": "anders", "text": "English has no special verb form for reported speech; after said it shifts the tense back instead (She said the verses were very old). German keeps the time of the original and changes the mood: seien, habe, könne. The nearest English relic is be in so be it.", "example": "She says the verses are very old. ≙ Sie sagt, die Verse seien sehr alt." },
+        "ta": { "transfer": "anders", "text": "தமிழில் பிறர் சொன்னதை என்று சேர்த்துக் காட்டுகிறோம்; வினைவடிவம் மாறுவதில்லை. ஜெர்மன் மொழியில் என்று செய்யும் வேலையை வினையே செய்கிறது: ist என்பது sei ஆகிறது. மேலும் நான், என் போன்றவற்றைச் சொல்பவரின் பார்வைக்கு ஏற்பக் கட்டாயம் மாற்ற வேண்டும் (meine → ihre).", "example": "பாடல்கள் மிகப் பழமையானவை என்று மீனா சொல்கிறாள். ≙ Meena sagt, die Verse seien sehr alt." },
+        "merke": "Denk dir den Konjunktiv I als „என்று“ im Verb: Er markiert fremde Rede. Verschieb die Zeit nicht wie im Englischen, aber pass die Pronomen an."
+      },
       "explanation": "Über sehr alte Literatur weiß man vieles nur aus der Überlieferung. Wer darüber spricht, gibt also ständig wieder, was andere sagen, schreiben oder vermuten. Dafür hat das Deutsche eine eigene Form: den Konjunktiv I. Er zeigt an, dass man eine fremde Aussage wiedergibt, ohne sich dazu zu äußern, ob sie stimmt.\n\nDu findest den Konjunktiv I vor allem in Nachrichten, Zeitungsartikeln, Protokollen und wissenschaftlichen Texten. Im Alltag sagt man meist einfach „Sie sagt, dass sie später kommt“. Auf C1-Niveau solltest du die Formen sicher erkennen und in Berichten und Zusammenfassungen selbst verwenden können.",
       "rules": [
         { "rule": "Bildung: Verbstamm + -e, -est, -e, -en, -et, -en. Wichtig ist vor allem die 3. Person Singular: Sie endet auf -e statt auf -t.", "example": "er habe · sie komme · er könne · sie werde · er wisse" },
@@ -120,6 +130,11 @@
       "type": "aussprache",
       "title": "Haus oder aus?",
       "minutes": 7,
+      "bruecke": {
+        "en": { "transfer": "aehnlich", "text": "English gives you two of the three. The h of house and hand is the German h. The ng of singer, with no g (unlike finger), is the sound in singen and Dichtung. The fresh vowel onset is not regular in English, but you make it in the middle of uh-oh.", "example": "singer (not finger) ≙ singen, Dichtung" },
+        "ta": { "transfer": "anders", "text": "h: ஹோட்டல் போன்ற கடன்சொற்களில் நீ ஒலிக்கும் ஹ-வே சரியான தொடக்கம். ng: தங்கம் என்பதில் ங்-ஐ மட்டும் நீட்டி, க ஒலியை வெளியிடாமல் நிறுத்து. உயிரொலிகளுக்கு இடையே தமிழ் உடம்படுமெய் (ய், வ்) சேர்த்து இணைக்கும்; ஜெர்மன் அதற்கு நேர்மாறாகப் புதிதாகத் தொடங்கும்: be|achten.", "example": "மணி + அடி = மணியடி ≠ be|achten, ein | altes | Epos" },
+        "merke": "Hol dir h und ng aus dem Englischen: „house“ und „singer“. Zwischen zwei Vokalen schiebst du keinen Gleitlaut ein wie im Tamil, sondern setzt neu an."
+      },
       "focus": "Das h, der Knacklaut und ng",
       "uses": ["vp-066", "px-018", "ws-n-021", "px-034"],
       "explanation": "Drei Kleinigkeiten, an denen man einen Akzent schnell hört. Erstens das h: Am Anfang eines Wortes oder Wortstamms wird es deutlich gehaucht, auch nach einer Vorsilbe oder in Zusammensetzungen (Haus, Held, Ge-heimnis, be-halten, wo-her). Im Wortinneren nach einem langen Vokal ist es dagegen stumm: als Dehnungs-h (lehren, Jahr) und auch zwischen Vokal und unbetontem -e, -en oder -er (sehen, gehen, Ruhe). Im Tamil ist h kein eigener Laut der ererbten Wörter; deshalb wird es im Deutschen leicht verschluckt oder an der falschen Stelle gesprochen.\n\nZweitens der Knacklaut: Beginnt ein Wort oder eine betonte Silbe mit einem Vokal, setzt die Stimme im Deutschen neu an. Tamil und Malayalam verbinden Wörter beim Sprechen fließend miteinander. Im Deutschen klingt „ein altes Epos“ aber nicht wie „einaltesepos“, sondern hat drei klare Einsätze.\n\nDrittens ng: In „singen“ oder „Dichtung“ ist ng ein einziger Laut, ohne hörbares g. Wer Malayalam spricht, kennt ihn aus Wörtern mit ങ്ങ. Im Tamil folgt auf ங meist ein g-ähnlicher Laut (ங்க), und genau dieses g rutscht dann ins Deutsche.",
@@ -180,6 +195,11 @@
       "type": "muendlich",
       "title": "Und sie so: … Erzählen, was andere gesagt haben",
       "minutes": 6,
+      "bruecke": {
+        "en": { "transfer": "aehnlich", "text": "Spoken English reports the same way: plain verb forms and no that (He says he’s coming later), and the quoting frame And she was like: … is the twin of Und sie so: …. For hearsay, supposedly or is said to matches angeblich and soll.", "example": "And I was like: Yes, why? ≙ Und ich so: „Ja, wieso?“" },
+        "ta": { "transfer": "aehnlich", "text": "பேச்சுத் தமிழில் கேள்விப்பட்டதைச் சொல்ல வினையோடு -ஆம் சேர்க்கிறோம்; அதுவே sollen + Infinitiv. ஒருவர் சொன்னதை அப்படியே நடித்துக் காட்டுவதும் நம் பழக்கம்தான். ஒரே வேறுபாடு: dass இல்லாமல் சொல்லும்போதும் ஜெர்மன் மொழியில் ich என்பது er அல்லது sie ஆக மாறும்.", "example": "தெற்கே முன்னாடி மூணு சங்கம் இருந்துச்சாம். ≙ Im Süden soll’s früher mal drei Dichterakademien gegeben haben." },
+        "merke": "Für Hörensagen nimmst du „soll“ genau dort, wo du im Tamil „-ஆம்“ ans Verb hängst. „Und sie so: …“ ist wie das englische „she was like“: nur unter Freunden."
+      },
       "uses": ["vp-034", "ws-a-010", "c1-vp-057"],
       "intro": "Im Bericht und in der Prüfung gibst du fremde Aussagen im Konjunktiv I wieder. Am Küchentisch macht das niemand: „Jonas sagt, er komme später“ klingt dort wie vorgelesen. Hier siehst du, wie man im Gespräch weitererzählt, was andere gesagt haben. Die lockeren Fassungen gehören ins Gespräch und in den Chat, nicht in die Prüfung und nicht in eine förmliche Mail.",
       "tips": [
@@ -202,6 +222,11 @@
       "type": "wortschatz",
       "title": "Feste Verbindungen",
       "minutes": 6,
+      "bruecke": {
+        "en": { "transfer": "aehnlich", "text": "English has the same split between everyday verbs and official noun-verb phrases: decide versus pass a resolution, be available versus be at someone’s disposal. Hold someone to account is close to zur Rechenschaft ziehen, but German pulls where English holds.", "example": "hold someone to account ≙ jemanden zur Rechenschaft ziehen" },
+        "ta": { "transfer": "aehnlich", "text": "தமிழிலும் இதே இரு நடைகள் உண்டு: வீட்டில் முடிவு எடுக்கிறோம்; செய்தியில் தீர்மானம் நிறைவேற்றப்படுகிறது. einen Beschluss fassen, Folge leisten, Sorge tragen ஆகியவை அந்த அலுவல் நடை. தமிழில் முடிவு „எடு“ என்பது போல இங்கும் வினை நிலையானது: Beschluss-க்கு fassen மட்டும்.", "example": "தீர்மானம் நிறைவேற்றுதல் ≙ einen Beschluss fassen" },
+        "merke": "Diese Verbindungen sind Amtssprache, so wie „தீர்மானம் நிறைவேற்று“ statt „முடிவு எடு“. Benutz sie im Bericht und lern das Verb fest mit."
+      },
       "lead": "In Nomen-Verb-Verbindungen kann man das Verb nicht frei wählen. Welches gehört dazu? Diese Wendungen stehen vor allem in Berichten und offiziellen Texten.",
       "items": [
         { "text": "Meena ist mit dem Lernen für die Prüfungen in Verzug {geraten}.", "choices": ["geraten", "gefallen", "gegangen"], "card": "nv-060", "explanation": "mit etwas in Verzug geraten (auch: kommen): etwas nicht rechtzeitig schaffen." },
@@ -228,6 +253,11 @@
       "type": "sprachbausteine",
       "title": "Goethe und die Weltliteratur",
       "minutes": 8,
+      "bruecke": {
+        "en": { "transfer": "anders", "text": "English uses one but for both aber and sondern. After a negation that is being corrected, German needs sondern: nicht, dass …, sondern dass …. Think but rather. Obwohl behaves like although; trotzdem and dennoch are adverbs like nevertheless and cannot open a verb-final clause.", "example": "not that all books are the same, but rather that … ≙ nicht, dass alle Bücher gleich seien, sondern dass …" },
+        "ta": { "transfer": "aehnlich", "text": "தமிழ் இந்த வேறுபாட்டைச் செய்கிறது: எதிர்க்கருத்துக்கு ஆனால் (aber); மறுத்துத் திருத்தும்போது „… அல்ல; மாறாக …“ (sondern). obwohl, தமிழின் -ஆலும் போல, ஒரு துணைவாக்கியத்தை உருவாக்குகிறது; trotzdem, dennoch என்பவை „இருந்தாலும்“ என்று தொடங்கும் புதிய வாக்கியம் போன்றவை.", "example": "அது அல்ல; மாறாக … ≙ nicht …, sondern …" },
+        "merke": "Nach einer Verneinung, die du korrigierst, schreibst du „sondern“, nie „aber“. Denk an „அல்ல; மாறாக“, denn das englische „but“ unterscheidet hier nicht."
+      },
       "uses": ["vp-046", "ap-014", "ws-k-011", "c1-ap-026"],
       "sagmal": "„mithin“ schreibt Jonas nur, weil er Lehrer wird. Am Küchentisch sagt auch er: „Der Weg ist also noch lang.“",
       "lead": "Nach dem Abend hat Jonas für Meena aufgeschrieben, was es mit Goethes „Weltliteratur“ auf sich hat. Wähle für jede Lücke das passende Wort.",
@@ -269,6 +299,11 @@
       "type": "luecken",
       "title": "Alte Verse, richtige Endungen",
       "minutes": 7,
+      "bruecke": {
+        "en": { "transfer": "aehnlich", "text": "Da-words like daraus and davon are built like the old English therefrom, thereof, thereby: there plus preposition. Modern English says from this or of it instead, so you can recognise the pattern, but you no longer use it actively.", "example": "From this it follows that … ≙ Daraus ergibt sich, dass …" },
+        "ta": { "transfer": "aehnlich", "text": "da + Präposition என்பது தமிழின் சுட்டுச்சொல் + வேற்றுமை உருபு அமைப்பேதான்: அதிலிருந்து, அதனால், அதற்காக. வேறுபாடு: எந்த Präposition என்பதை வினை தீர்மானிக்கிறது (sich ergeben aus → daraus; liegen an → daran).", "example": "இதிலிருந்து தெரியவருகிறது ≙ Daraus ergibt sich" },
+        "merke": "Bau da-Wörter wie im Tamil: Zeigewort plus Kasuszeichen, also da(r) plus die Präposition des Verbs. Aus „sich ergeben aus“ wird „daraus“."
+      },
       "uses": ["vp-083", "c1-vp-057", "px-061", "vp-065", "ap-014", "c1-ap-006", "c1-vp-051", "vp-066", "px-018", "ap-028", "vp-023", "vp-034", "vp-046"],
       "lead": "In den ersten vier Sätzen fehlen Adjektivendungen, in den anderen Präpositionen. Achte auf Kasus und Genus und darauf, ob ein Artikel vor dem Adjektiv steht.",
       "items": [
@@ -289,6 +324,11 @@
       "type": "satzbau",
       "title": "Wer hat was gesagt?",
       "minutes": 6,
+      "bruecke": {
+        "en": { "transfer": "aehnlich", "text": "English also reports with or without that, and ob is whether or if. The difference is position: English keeps normal order in both cases (says that she has discovered), while German sends the verb to the end after dass or ob and keeps it second without them.", "example": "A listener wants to know whether there are newer translations. ≙ Ein Zuhörer möchte wissen, ob es neuere Übersetzungen gebe." },
+        "ta": { "transfer": "aehnlich", "text": "dass, ob வரும்போது வினை கடைசியில் நிற்பது தமிழ் வரிசையே. ob-க்கு இணை வினையோடு சேரும் -ஆ + என்று; அது வாக்கியத்தின் இறுதியில் வருகிறது, ob தொடக்கத்தில். dass இல்லாத வடிவத்தில் (sie habe … entdeckt) வினை இரண்டாம் இடத்துக்கு வருவது தமிழில் இல்லாதது.", "example": "புதிய மொழிபெயர்ப்புகள் உள்ளனவா என்று ≙ ob es neuere Übersetzungen gebe" },
+        "merke": "Mit „dass“ und „ob“ baust du den Satz wie im Tamil: Verb ans Ende. Ohne „dass“ bleibt das Verb auf Position 2, wie im Englischen."
+      },
       "uses": ["nv-031", "nv-075"],
       "lead": "In der indirekten Rede ohne „dass“ steht das Verb an Position 2, mit „dass“, „ob“ oder Fragewort am Ende. Bau die Sätze zusammen.",
       "items": [
@@ -306,6 +346,11 @@
       "type": "wortschatz",
       "title": "Das treffende Wort",
       "minutes": 6,
+      "bruecke": {
+        "en": { "transfer": "aehnlich", "text": "English also lets stress change a word: REcord is a noun, reCORD a verb. German does this with some prefix verbs. Stress on the prefix means separable (umfahren, knock down: fährt … um); stress on the stem means inseparable (umfahren, drive round: umfährt).", "example": "REcord / reCORD ≙ UMfahren (umgefahren) / umFAHren (umfahren)" },
+        "ta": { "transfer": "fehlt", "text": "தமிழில் அழுத்தத்தை மாற்றிச் சொல்லின் பொருளை மாற்றுவதில்லை; பொருளை வேறுபடுத்துவது குறில், நெடில் (பல், பால்). அதனால் umfahren, durchbrechen போன்றவற்றில் அழுத்தம் எங்கே விழுகிறது என்பதைக் கேட்டுப் பழக வேண்டும். ஆங்கிலத்தின் record (பெயர்) / record (வினை) இணையே இங்கே நல்ல பிடிமானம்." },
+        "merke": "Hör auf die Betonung wie beim englischen „record“: Vorsilbe betont heißt trennbar mit -ge-, Stamm betont heißt untrennbar ohne -ge-."
+      },
       "lead": "Sechs Wörter, die du aus Zeitung und Vorlesung kennst, und vier Verben mit Vorsilbe. Wähle das Wort, das in den Satz passt.",
       "items": [
         { "text": "Über die {Beweggründe} des Dichters kann man heute nur noch spekulieren.", "choices": ["Beweggründe", "Schlussfolgerungen", "Anstiege"], "card": "ws-n-008", "explanation": "der Beweggrund: der innere Grund, aus dem jemand etwas tut; das Motiv." },
@@ -349,6 +394,11 @@
       "type": "diktat",
       "title": "Vier Sätze aus dem Programmheft",
       "minutes": 5,
+      "bruecke": {
+        "en": { "transfer": "fehlt", "text": "English spelling gives no help here: it has no ß, and the endings to listen for (habe, müsse versus hat, muss) have no English counterpart. The closest habit you have is capitalising names; in German extend it to every noun (Dichterakademien, Freiheit, Rechte).", "example": "the freedom and the rights of women ≠ die Freiheit und die Rechte der Frauen" },
+        "ta": { "transfer": "aehnlich", "text": "குறில், நெடில் வேறுபாட்டைக் கேட்டுப் பழகிய காது இங்கே பயன்படும்: குறிலுக்குப் பின் ss (müsse); நெடிலுக்கும் ei போன்ற கூட்டொலிக்கும் பின் ß (heißt). தமிழில் பெரிய எழுத்து இல்லை; ஜெர்மன் மொழியில் ஒவ்வொரு பெயர்ச்சொல்லும் பெரிய எழுத்தில் தொடங்கும்." },
+        "merke": "Dein tamilisches Ohr für kurze und lange Vokale hilft dir bei ss und ß. Schreib außerdem jedes Nomen groß und achte auf das -e in „habe“ und „müsse“."
+      },
       "lead": "Hör genau hin: An der Verbform erkennst du, ob jemand berichtet, was andere sagen.",
       "uses": ["px-061", "c1-vp-057", "vp-046"],
       "sentences": [
@@ -372,6 +422,11 @@
       "type": "wortschatz",
       "title": "Kleine Wörter, große Wirkung",
       "minutes": 6,
+      "bruecke": {
+        "en": { "transfer": "aehnlich", "text": "As in English, a noun usually keeps the preposition of its verb: believe in, belief in; um etwas bitten, die Bitte um. But the preposition rarely translates one to one: request for is Bitte um, aversion to is Abneigung gegen; agree with happens to match übereinstimmen mit.", "example": "an aversion to long talks ≠ eine Abneigung gegen lange Vorträge" },
+        "ta": { "transfer": "anders", "text": "தமிழில் வேற்றுமை உருபு ஏற்ற சொல் இன்னொரு பெயரோடு சேரும்போது பெரும்பாலும் -ஆன சேர்கிறது: நிகழ்வுக்குப் பதிவு செய் → நிகழ்வுக்கான பதிவு. ஜெர்மன் மொழியில் அப்படி எதுவும் சேர்க்க வேண்டாம்; வினையின் Präposition அப்படியே பெயருக்குப் பின்னால் வரும்: bitten um → die Bitte um.", "example": "அடுத்த நிகழ்வுக்கான பதிவு ≙ die Anmeldung für den nächsten Abend" },
+        "merke": "Kennst du die Präposition des Verbs, kennst du meist auch die des Nomens: verzichten auf, der Verzicht auf. Prüf sie trotzdem einzeln, statt aus dem Englischen zu übersetzen."
+      },
       "lead": "Bevor du den Bericht schreibst: zehn Sätze rund um den Abend, in jedem fehlt die Präposition. Sie gehört fest zum Nomen, Adjektiv oder Verb.",
       "items": [
         { "text": "Die Mail des Literaturhauses endet mit der Bitte {um} eine kurze Antwort bis Freitag.", "card": "np-006", "explanation": "die Bitte um + Akk., wie beim Verb: um etwas bitten." },
@@ -391,6 +446,11 @@
       "type": "schreiben",
       "title": "Bericht für den Newsletter",
       "minutes": 25,
+      "bruecke": {
+        "en": { "transfer": "gleich", "text": "An English news report does the same job with reporting verbs: she stressed, she conceded, he claimed. They carry the same attitudes as betonte, räumte ein, behauptete, and claimed signals doubt just as behaupten does. Only the grammar after them differs: Konjunktiv I in German.", "example": "She conceded that only a few were available. ≙ Sie räumte ein, davon stünden bisher nur wenige zur Verfügung." },
+        "ta": { "transfer": "gleich", "text": "தமிழ்ச் செய்தி நடையிலும் என்று-க்குப் பின் வரும் வினைதான் நிலைப்பாட்டைக் காட்டுகிறது: என்று வலியுறுத்தினார் (betonte), என்று ஒப்புக்கொண்டார் (räumte ein). எல்லா இடத்திலும் „கூறினார்“ என்று எழுதாமல் மாற்றி எழுதுவது போலவே இங்கும் செய்.", "example": "… என்று அவர் வலியுறுத்தினார். ≙ …, betonte sie." },
+        "merke": "Wechsle die redeeinleitenden Verben wie in einer tamilischen oder englischen Zeitungsmeldung: betonte, schilderte, räumte ein. Die Aussage selbst steht im Konjunktiv I."
+      },
       "kind": "Veranstaltungsbericht",
       "task": "Das Literaturhaus bittet um einen kurzen Bericht über den Abend „Literaturen der Welt“ für seinen Newsletter. Schreib ihn aus der Sicht einer Person, die im Publikum saß, und gib wieder, was die Referentin gesagt hat.",
       "points": [

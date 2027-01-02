@@ -202,6 +202,11 @@
      "type": "redemittel",
      "title": "Signale der Haltung im gesprochenen Deutsch",
      "minutes": 8,
+     "bruecke": {
+      "en": { "transfer": "gleich", "text": "Spoken English signals attitude with the same understatement. „I don’t think much of it“ is a clear no, like Ich halte wenig davon; „I can’t see anything against it“ is a yes, like Ich wüsste nicht, was dagegen spricht. „The bottom line is“ matches Unterm Strich.", "example": "I can well do without that. ≙ Darauf kann ich gut verzichten." },
+      "ta": { "transfer": "aehnlich", "text": "மறைமுகமாக மறுப்பது தமிழ்ப் பேச்சிலும் உண்டு: அதில் எனக்குப் பெரிய நம்பிக்கை இல்லை என்றால் உண்மையில் வேண்டாம் என்றுதான் பொருள். Ich halte wenig davon என்பதும் அப்படியே ஒரு தெளிவான மறுப்பு. Schön und gut, nur … என்பது அதெல்லாம் சரிதான், ஆனால் … போன்றது; உண்மையான கருத்து அதற்குப் பிறகுதான் வரும்.", "example": "அதெல்லாம் சரிதான், ஆனால் … ≙ Schön und gut, nur …" },
+      "merke": "Hör auf die ganze Wendung, nicht auf einzelne Wörter: „Ich wüsste nicht, was dagegen spricht“ ist Zustimmung, „Ich halte wenig davon“ ist Ablehnung. Nach „nur“, „aber“ und „allerdings“ kommt die eigentliche Meinung."
+     },
      "intro": "Diese Wendungen musst du nicht selbst verwenden, aber beim ersten Hören sofort verstehen. Lies sie laut: Was man selbst ausgesprochen hat, erkennt man leichter wieder.",
      "groups": [
       {

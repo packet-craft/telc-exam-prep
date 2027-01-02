@@ -259,6 +259,11 @@
      "type": "info",
      "title": "Konnektoren und ihre Wortstellung",
      "minutes": 10,
+     "bruecke": {
+      "en": { "transfer": "aehnlich", "text": "English has the same three word classes: although (conjunction + clause), nevertheless (adverb), despite (preposition + noun). But English word order stays the same after all three, so English tells you the meaning and the word class, not where the German verb goes.", "example": "Although the method is costly, it is often used. ≙ Obwohl die Methode aufwendig ist, wird sie häufig eingesetzt." },
+      "ta": { "transfer": "aehnlich", "text": "தமிழில் obwohl போன்ற தனிச் சொல் இல்லை; வினையோடு -ஆலும் சேர்த்துச் சொல்கிறோம் (இருந்தாலும்). அந்த வினை துணைவாக்கியத்தின் கடைசியில் நிற்கிறது; obwohl-வாக்கியத்திலும் வினை கடைசியில்தான். புதிய வாக்கியத்தைத் தொடங்கும் ஆனாலும், இருந்தும் ஆகியவை trotzdem, dennoch என்பவற்றுக்கு இணை.", "example": "இந்த முறை செலவு மிகுந்ததாக இருந்தாலும், அடிக்கடி பயன்படுத்தப்படுகிறது. ≙ Obwohl die Methode aufwendig ist, wird sie häufig eingesetzt." },
+      "merke": "Ordne jedem Konnektor sein englisches Muster zu: although (Nebensatz), nevertheless (Adverb), despite (Präposition). Das Verb am Ende des obwohl-Satzes kennst du schon aus dem Tamilischen."
+     },
      "text": "Keine Lücke kommt so häufig vor wie die Konnektorenlücke. Fast immer stehen unter den vier Möglichkeiten Wörter mit ähnlicher Bedeutung, aber verschiedener Wortart. Deshalb fragst du zuerst: Wo steht das Verb?\n\nSteht das konjugierte Verb am Ende des Teilsatzes, brauchst du eine Subjunktion. Steht es direkt nach der Lücke, brauchst du ein Adverb. Folgt gar kein Verb, sondern nur ein Nomen, brauchst du eine Präposition. Erst danach prüfst du die Bedeutung.",
      "rules": [
       {
@@ -368,6 +373,11 @@
      "type": "info",
      "title": "Präpositionen mit Genitiv",
      "minutes": 9,
+     "bruecke": {
+      "en": { "transfer": "aehnlich", "text": "Formal English uses the same kind of heavy prepositions: due to, as a result of, on the basis of, by means of, with regard to, in favour of. The meanings transfer well. What English does not have is the case decision: its „of“ does the job of the German genitive.", "example": "by means of a questionnaire ≙ mittels eines Fragebogens" },
+      "ta": { "transfer": "aehnlich", "text": "தமிழில் இவை பெயர்ச்சொல்லுக்குப் பின் வரும் சொல்லுருபுகள்: -இன் காரணமாக, -இன் விளைவாக, -ஐக் கொண்டு, -ஐப் பொறுத்தவரை. ஒவ்வொன்றும் ஒரு குறிப்பிட்ட வேற்றுமையைக் கேட்பது போல, aufgrund, infolge, anhand, mittels ஆகியவை Genitiv-ஐக் கேட்கின்றன. வேறுபாடு: ஜெர்மனில் இவை பெயர்ச்சொல்லுக்கு முன் நிற்கின்றன.", "example": "அதிகத் தேவையின் காரணமாக ≙ aufgrund der hohen Nachfrage" },
+      "merke": "Die Bedeutung holst du dir aus dem Englischen (by means of = mittels). Dass ein solches Wort einen festen Kasus verlangt, kennst du aus dem Tamilischen."
+     },
      "text": "In wissenschaftlichen Texten stehen viele Präpositionen, die im Alltag selten sind. Fast alle verlangen den Genitiv. In der Prüfung musst du zweierlei erkennen: welche Präposition zur Bedeutung passt und welcher Kasus auf sie folgt.\n\nEin guter Test: Ersetze die Präposition durch eine einfache Umschreibung. Wenn der Satz dann noch sinnvoll ist, hast du die richtige gefunden.",
      "rules": [
       {
@@ -491,6 +501,11 @@
      "type": "info",
      "title": "Relativpronomen: dessen, deren, was, worüber",
      "minutes": 8,
+     "bruecke": {
+      "en": { "transfer": "aehnlich", "text": "English „whose“ covers both dessen and deren, and it never changes; in German you must check gender and number of the noun before the comma. Formal English „on which“ has the German order (auf die), and „which“ referring to a whole sentence matches was.", "example": "He came late, which annoyed everyone. ≙ Er kam zu spät, was alle ärgerte." },
+      "ta": { "transfer": "fehlt", "text": "தமிழில் Relativpronomen என்ற சொல்வகையே இல்லை; பெயரெச்சத்தைப் பெயர்ச்சொல்லுக்கு முன் வைத்துச் சொல்கிறோம், அதில் பால், எண், வேற்றுமை எதுவும் காட்டப்படுவதில்லை. அதனால் dessen, deren, denen ஆகியவற்றுக்கு ஆங்கிலத்தின் whose, whom, which ஆகியவையே நல்ல பிடிமானம்.", "example": "நமக்குத் தெரிந்த எல்லாம் ≙ alles, was wir wissen" },
+      "merke": "Halte dich hier ans Englische: whose = dessen/deren, on which = auf die. Anders als whose richtet sich dessen/deren aber nach dem Bezugswort vor dem Komma."
+     },
      "text": "Bei Relativpronomen stellst du drei Fragen. Erstens: Worauf bezieht sich das Pronomen, und welches Genus und welchen Numerus hat dieses Wort? Zweitens: Welche Rolle spielt das Pronomen im Relativsatz, also welcher Kasus ist nötig? Drittens: Steht eine Präposition davor?\n\nDie häufigste Falle ist der Genitiv. dessen und deren richten sich nach dem Bezugswort vor dem Komma, nicht nach dem Nomen, das dahinter steht.",
      "rules": [
       {
@@ -596,6 +611,11 @@
      "type": "info",
      "title": "Konjunktiv, Passiv und Passiversatz",
      "minutes": 10,
+     "bruecke": {
+      "en": { "transfer": "aehnlich", "text": "The passive and its substitutes map neatly: can be solved ≙ lässt sich lösen, is to be submitted ≙ ist abzugeben, readable ≙ lesbar. Two traps: the German auxiliary is werden, not „be“, and reported speech uses Konjunktiv I instead of the English tense backshift (said it had …).", "example": "The paper is to be submitted by Friday. ≙ Die Arbeit ist bis Freitag abzugeben." },
+      "ta": { "transfer": "aehnlich", "text": "செயப்பாட்டு வினை தமிழிலும் உண்டு: வினை + படு ≙ Partizip II + werden. Modalverb சேரும்போது தமிழ் வரிசையும் ஜெர்மன் துணைவாக்கிய வரிசையும் ஒன்றே. ஆனால் பிறர் சொன்னதைச் சொல்லத் தமிழில் என்று போதும்; Konjunktiv I போன்ற தனி வினைவடிவம் இல்லை, அதைப் புதிதாகக் கற்க வேண்டும்.", "example": "தரவுகள் ஆராயப்பட வேண்டும் ≙ …, dass die Daten ausgewertet werden müssen" },
+      "merke": "Passiv und Passiversatz kannst du aus dem Englischen übertragen (is to be …, -able = -bar), nur heißt das Hilfsverb werden. Den Konjunktiv I kennt keine deiner Sprachen: Lerne die Formen habe, sei, werde, könne."
+     },
      "text": "Sachtexte geben oft wieder, was andere gesagt haben, und sie beschreiben Vorgänge, ohne die handelnde Person zu nennen. Deshalb sind Konjunktiv und Passiv in den Sprachbausteinen fast immer vertreten.\n\nAchte bei Passivlücken darauf, welches Hilfsverb schon im Satz steht und ob ein Modalverb vorkommt. Bei der indirekten Rede hilft der Blick auf das Subjekt: Singular oder Plural?",
      "rules": [
       {
@@ -705,6 +725,11 @@
      "type": "info",
      "title": "Partizipialattribute und Adjektivendungen",
      "minutes": 9,
+     "bruecke": {
+      "en": { "transfer": "anders", "text": "English puts only a single participle before the noun (rising costs); a participle with its own additions goes after it. German keeps everything in front, between article and noun. And English adjectives and participles never take endings, so the ending is a purely German step.", "example": "the data collected last year at three universities ≙ die im vergangenen Jahr an drei Hochschulen erhobenen Daten" },
+      "ta": { "transfer": "aehnlich", "text": "இது தமிழின் பெயரெச்சத் தொடரேதான்: எச்சமும் அதைச் சார்ந்த எல்லாச் சொற்களும் பெயர்ச்சொல்லுக்கு முன் வருகின்றன. zu + Partizip I என்பதற்கும் இணை உண்டு: சரிபார்க்க வேண்டிய விண்ணப்பங்கள் ≙ die zu prüfenden Anträge. தமிழில் இல்லாதது ஒன்றே: Partizip-க்குச் சேர்க்க வேண்டிய Adjektiv ஈறு.", "example": "கடந்த ஆண்டு மூன்று பல்கலைக்கழகங்களில் சேகரிக்கப்பட்ட தரவுகள் ≙ die im vergangenen Jahr an drei Hochschulen erhobenen Daten" },
+      "merke": "Denk beim Aufbau tamilisch: Alles, was zum Partizip gehört, steht vor dem Nomen. Neu ist nur die Endung, die weder Tamilisch noch Englisch kennt."
+     },
      "text": "Wissenschaftliche Texte packen viel Information vor das Nomen: die im vergangenen Jahr an drei Hochschulen erhobenen Daten. Zwischen Artikel und Nomen steht dann ein Partizip mit seinen Ergänzungen. In der Prüfung musst du entscheiden, welches Partizip passt und welche Endung es trägt.\n\nSo löst du solche Lücken: Verwandle das Attribut in einen Relativsatz. Die Daten, die erhoben wurden → Passiv, abgeschlossen → Partizip II. Die Kosten, die steigen → Aktiv, gleichzeitig → Partizip I. Die Unterlagen, die eingereicht werden müssen → zu + Partizip I.",
      "rules": [
       {
@@ -818,6 +843,11 @@
      "type": "info",
      "title": "Verben, Nomen und Adjektive mit fester Präposition",
      "minutes": 9,
+     "bruecke": {
+      "en": { "transfer": "aehnlich", "text": "English also ties words to fixed prepositions (depend on, access to, responsible for), so the idea is familiar. Some pairs match (access to ≙ Zugang zu), many do not (depend on, but abhängen von; interested in, but interessiert an). And German adds a case that English never asks for.", "example": "depend on ≠ abhängen von" },
+      "ta": { "transfer": "aehnlich", "text": "தமிழில் ஒவ்வொரு வினையும் ஒரு குறிப்பிட்ட வேற்றுமை உருபையோ சொல்லுருபையோ கேட்கிறது: -ஐச் சார்ந்திருத்தல், -இல் ஆர்வம், -க்குப் பொறுப்பு. ஏன் அந்த உருபு என்று நாம் கேட்பதில்லை; சொல்லோடு சேர்த்தே அறிந்திருக்கிறோம். ஜெர்மனில் அந்த இடத்தில் Präposition + Kasus வருகிறது.", "example": "உதவித்தொகையை நம்பியிருத்தல் ≙ auf ein Stipendium angewiesen sein" },
+      "merke": "Lerne Wort, Präposition und Kasus als ein Paket, so wie du im Tamilischen das Verb mit seinem Kasus kennst. Übersetze die Präposition nie aus dem Englischen: depend on, aber abhängen von."
+     },
      "text": "Welche Präposition zu einem Wort gehört, kann man nicht ableiten, man muss es wissen. In der Prüfung erkennst du diese Lücken daran, dass vier Präpositionen zur Wahl stehen und im Satz ein Verb, Nomen oder Adjektiv steht, das eine Ergänzung verlangt.\n\nSuche deshalb zuerst das Wort, zu dem die Präposition gehört. Es steht oft weit entfernt, bei trennbaren Verben sogar erst am Satzende. Lerne solche Wörter immer zusammen mit Präposition und Kasus.",
      "rules": [
       {
@@ -925,6 +955,11 @@
      "type": "info",
      "title": "Nomen-Verb-Verbindungen und akademische Kollokationen",
      "minutes": 9,
+     "bruecke": {
+      "en": { "transfer": "aehnlich", "text": "English has the same pattern: a noun carries the meaning and a fixed light verb goes with it (make a decision, play a role, come into force). Sometimes the verb matches German, as in draw a conclusion; often it does not: a decision is „made“ in English but getroffen in German.", "example": "draw a conclusion ≙ einen Schluss ziehen" },
+      "ta": { "transfer": "aehnlich", "text": "முடிவு எடுத்தல், பங்கு வகித்தல், கேள்வி எழுப்புதல், நடைமுறைக்கு வருதல்: தமிழிலும் பெயர்ச்சொல் பொருளைத் தர, வினை நிலையாக இருக்கிறது; வேறு வினையை வைத்தால் இயல்பாக ஒலிக்காது. ஜெர்மனிலும் அப்படியே; ஆனால் வினை வேறுபடலாம்: நாம் நடவடிக்கை எடுக்கிறோம், ஜெர்மனில் Maßnahmen treffen.", "example": "நடவடிக்கை எடுத்தல் ≙ Maßnahmen treffen" },
+      "merke": "Das Prinzip kennst du aus beiden Sprachen: Das Nomen trägt die Bedeutung, das Verb ist fest. Lerne das deutsche Verb immer mit: Entscheidungen und Maßnahmen „trifft“ man, man „macht“ oder „nimmt“ sie nicht."
+     },
      "text": "In Sachtexten heißt es selten „entscheiden“ oder „kritisieren“, sondern „eine Entscheidung treffen“ und „Kritik üben“. In solchen Verbindungen trägt das Nomen die Bedeutung, und das Verb ist festgelegt: Man kann es nicht durch ein ähnliches ersetzen.\n\nIn der Prüfung fehlt entweder das Verb oder das Nomen. Die vier Möglichkeiten sind dann grammatisch alle denkbar – es zählt allein, welche Verbindung im Deutschen üblich ist.",
      "rules": [
       {
@@ -1044,6 +1079,11 @@
      "type": "info",
      "title": "Verwechselbare Wörter und Rechtschreibung",
      "minutes": 8,
+     "bruecke": {
+      "en": { "transfer": "aehnlich", "text": "English spells both das and dass as „that“, so it cannot tell you which to write. But the which-test works: where English could say „which“, write das; otherwise dass. Pairs like seit/seid are the German version of their/there. Capitalised nouns do not exist in English.", "example": "the result which surprises ≙ das Ergebnis, das überrascht" },
+      "ta": { "transfer": "aehnlich", "text": "பேச்சில் ஒரே மாதிரி ஒலிக்கும் ர/ற, ல/ள/ழ சொற்களை எழுதும்போது பொருளை வைத்துத்தான் முடிவு செய்கிறோம். das/dass, seit/seid, wider/wieder ஆகியவற்றுக்கும் அதே வழிதான். பெரிய எழுத்து தமிழில் இல்லை; பெயர்ச்சொல்லாக வரும் வினையையும் (das Lesen, beim Schreiben) பெரிய எழுத்தில் எழுத வேண்டும் என்பதைத் தனியாக நினைவில் வை.", "example": "அரம் / அறம்: ஒலி ஒன்று, பொருள் வேறு ≙ wider / wieder" },
+      "merke": "Für das/dass hilft die englische Probe: Passt which, schreibst du das. Die Großschreibung kennt keine deiner Sprachen, achte also auf die Signale Artikel, beim, zum, etwas."
+     },
      "text": "Ein bis vier Lücken prüfen die Rechtschreibung. Es sind fast immer dieselben Fälle, und alle lassen sich mit einer kurzen Probe entscheiden. Diese Punkte sind die sichersten der ganzen Prüfung, wenn du die Proben kennst.",
      "rules": [
       {

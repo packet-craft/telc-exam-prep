@@ -185,7 +185,15 @@
           el("h1", { lang: "de" }, step.title),
           el("p", { class: "mood" }, "Stufe " + (track.stages.indexOf(s) + 1) + ": " + s.title + " · " + h.label + " · ca. " + step.minutes + " Min.")));
       if (step.intro) box.appendChild(el("p", { class: "lead", lang: "de" }, step.intro));
-      box.appendChild(RENDER[step.type](step));
+      var body = RENDER[step.type](step);
+      if (step.bruecke && body.firstChild && body.childNodes.length > 1) {
+        // After the explanation or the phrases, before the tasks that follow them.
+        body.insertBefore(App.bridge(step.bruecke), body.lastChild);
+        box.appendChild(body);
+      } else {
+        box.appendChild(body);
+        if (step.bruecke) box.appendChild(App.bridge(step.bruecke));
+      }
       if (step.tip) box.appendChild(el("div", { class: "notice" }, el("b", null, "Tipp: "), el("span", { lang: "de" }, step.tip)));
       return box;
     }

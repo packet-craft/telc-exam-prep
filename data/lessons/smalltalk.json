@@ -44,6 +44,11 @@
       "type": "zuordnen",
       "title": "Was will der Satz?",
       "minutes": 3,
+      "bruecke": {
+        "en": { "transfer": "gleich", "text": "English small talk uses the same moves: a remark about the shared situation opens, ‘Speaking of food …’ changes the topic, and ‘I’ve got to go, but it was nice talking to you’ closes. You can transfer these moves almost phrase by phrase.", "example": "Speaking of food: do you know the snack bar on the corner? ≙ Apropos Essen: Kennst du den Imbiss an der Ecke?" },
+        "ta": { "transfer": "anders", "text": "தமிழில் அறிமுகமில்லாதவரிடம் பேச்சைத் தொடங்க ‘சாப்பிட்டீங்களா?’, ‘எந்த ஊர்?’ என்று நேராக அவரைப் பற்றியே கேட்போம். ஜெர்மனில் முதலில் இருவருக்கும் பொதுவான சூழல்தான்: மழை, பேருந்து, உணவு. சொந்த விஷயம் பற்றிய கேள்விகள் சற்றுப் பழகிய பிறகே.", "example": "என்ன மழை இன்னைக்கு! ≙ Das ist ja ein Wetter heute!" },
+        "merke": "Die Gesprächszüge kennst du aus dem Englischen fast wörtlich. Fang aber nicht wie im Tamil mit einer persönlichen Frage an, sondern mit der gemeinsamen Situation."
+      },
       "lead": "Sieben Sätze aus dem Small Talk, sieben Absichten. Was gehört zusammen?",
       "pairs": [
         ["„Das ist ja ein Wetter heute!“", "über die gemeinsame Situation ins Gespräch kommen"],
@@ -61,6 +66,11 @@
       "type": "grammatik",
       "title": "Modalpartikeln: kleine Wörter, große Wirkung",
       "minutes": 15,
+      "bruecke": {
+        "en": { "transfer": "fehlt", "text": "English has no such word class; it does the job with intonation, tag questions and a few small words. ‘Do sit down’ carries the doch, ‘then’ the denn, ‘just’ the mal. There is no one-to-one match, so learn each particle together with its sentence type.", "example": "What are you studying, then? ≙ Was studierst du denn?" },
+        "ta": { "transfer": "aehnlich", "text": "பேச்சுத் தமிழில் இதே வேலையைச் செய்யும் சிறு ஒட்டுகள் உண்டு: ‘உட்காரேன்’ என்பதில் உள்ள -ஏன், doch போல அன்பாகத் தூண்டும்; ‘தானே’ இருவருக்கும் தெரிந்ததை நினைவூட்டும் (ja, doch); ‘போல’ ஊகத்தைக் காட்டும் (wohl). தகவல் மாறாது, தொனி மட்டும் மாறும்.", "example": "உட்காரேன்! ≙ Setz dich doch!" },
+        "merke": "Das Gefühl für Partikeln hast du aus dem gesprochenen Tamil: „உட்காரேன்“ ist „Setz dich doch“. Aus dem Englischen kannst du hier nur den Ton übernehmen, kein festes Wort."
+      },
       "explanation": "Wörter wie „ja“, „doch“, „mal“ oder „denn“ ändern nichts an der Information eines Satzes. Sie zeigen, wie die Sprecherin etwas meint: überrascht, freundlich, ungeduldig oder vorsichtig. Ohne sie ist gesprochenes Deutsch korrekt, klingt aber schnell kühl oder streng.\n\nModalpartikeln sind in der Regel unbetont (Ausnahme: warnendes „bloß“ und „ja“ in Aufforderungen) und stehen im Mittelfeld, also nach dem konjugierten Verb und meist auch nach den Pronomen. Auf Position 1 können sie nicht stehen. Jede Partikel passt nur zu bestimmten Satzarten: „denn“ gibt es nur in Fragen, „mal“ und „ruhig“ vor allem in Aufforderungen.",
       "rules": [
         { "rule": "ja (Aussage, Ausruf): Das wissen wir beide. Oder: Das überrascht mich.", "example": "Du wohnst ja gleich um die Ecke. · Das ist ja ein Zufall!" },
@@ -210,6 +220,11 @@
       "type": "muendlich",
       "title": "Echt? Ach so! Und du so?",
       "minutes": 6,
+      "bruecke": {
+        "en": { "transfer": "gleich", "text": "These listener signals map almost one to one: Echt? is ‘Really?’, Ach so! is ‘Oh, I see’, Genau is ‘Exactly’, Stimmt is ‘True’, Na ja is a hesitant ‘Well …’, and Und du? is ‘And you?’. Let your voice rise on Echt? as it does on ‘Really?’.", "example": "Oh, really? From Rostock? ≙ Ach, echt? Aus Rostock?" },
+        "ta": { "transfer": "gleich", "text": "தமிழிலும் கேட்பவர் இப்படிச் சிறு சொற்களால்தான் ஆர்வத்தைக் காட்டுகிறார்: ‘அப்படியா?’ என்பது Echt?, ‘ஓ, அப்படியா!’ என்பது Ach so!, ‘சரிதான்’ என்பது Stimmt, ‘நீங்க?’ என்பது Und du?. Na ja என்பது தயங்கிச் சொல்லும் ‘ம்ம், பரவாயில்லை’ போன்றது.", "example": "அப்படியா? ரோஸ்டாக்கிலிருந்தா? ≙ Ach, echt? Aus Rostock?" },
+        "merke": "Du machst das in beiden Sprachen längst: „அப்படியா?“ und „Really?“ sind dein „Echt?“. Vergiss nur die Rückfrage nicht: „Und du?“"
+      },
       "intro": "Im Gespräch am Buffet hast du gehört, was passiert, wenn jemand nichts zurückgibt: Nach „Nee“, „Ja“ und „Geht so“ ist alles vorbei. Wer zuhört, zeigt das im Deutschen mit kleinen Signalen wie „Echt?“, „Ach so!“ oder „Genau“ und gibt danach die Frage zurück. Lehrbuchsätze wie „Das ist sehr interessant“ sind korrekt, klingen aber wie eine Prüfungsantwort. Alles auf dieser Seite gehört ins Gespräch und in den Chat, nicht in die Prüfung und nicht in eine förmliche Mail.",
       "tips": [
         {
@@ -257,6 +272,11 @@
       "type": "aussprache",
       "title": "Frage oder Aussage?",
       "minutes": 6,
+      "bruecke": {
+        "en": { "transfer": "gleich", "text": "English uses the same melodies: the voice falls on statements and wh-questions, rises on yes/no questions, and a statement becomes a question by rising alone (You live here?). The tag ‘…, right?’ rises like oder?.", "example": "You live here? ≙ Du wohnst hier?" },
+        "ta": { "transfer": "anders", "text": "தமிழில் வினாவைக் காட்டுவது சொல்லோடு சேரும் -ஆ (இங்கே இருக்கிறாயா?); அதற்குக் குரல் ஏற்றம் தேவையில்லை. ஜெர்மனில் அப்படி ஒரு விகுதி இல்லாததால் குரலே அந்த வேலையைச் செய்ய வேண்டும். வாக்கிய இறுதியில் வரும் oder? நம் ‘இல்லையா?’ போன்றது.", "example": "என்ன மழை இன்னைக்கு, இல்லையா? ≙ Das ist ja ein Wetter heute, oder?" },
+        "merke": "Die Melodie nimmst du aus dem Englischen: „You live here?“ steigt wie „Du wohnst hier?“. Wo du im Tamil -ஆ anhängst, muss im Deutschen die Stimme nach oben gehen."
+      },
       "focus": "Satzmelodie: Fragen, Rückfragen und freundlicher Ton",
       "explanation": "Im Tamil und im Malayalam erkennt man eine Ja/Nein-Frage an einer Endung am Wort, zum Beispiel -ā im Tamil oder -ō im Malayalam. Im Deutschen gibt es so eine Endung nicht. „Du wohnst hier.“ und „Du wohnst hier?“ unterscheiden sich nur durch die Melodie: Bei der Aussage fällt die Stimme, bei der Frage steigt sie.\n\nAls Grundregel gilt: Aussagen und W-Fragen enden fallend, Ja/Nein-Fragen, Rückfragen und das angehängte „…, oder?“ enden steigend. Betont wird das, was neu und wichtig ist. Modalpartikeln wie „denn“, „ja“ oder „mal“ sind in der Regel nicht betont; man spricht sie leise und schnell. Wer jedes Wort gleich stark betont, klingt im Deutschen leicht ungeduldig oder streng.",
       "tip": "Summ den Satz zuerst ohne Wörter und zeichne die Melodie mit der Hand in die Luft: nach unten für Aussagen und W-Fragen, nach oben für Ja/Nein-Fragen. Sprich danach den Satz und lass die Partikeln fast verschwinden. Ein Lächeln beim Sprechen hebt die Stimme von selbst ein wenig und macht den Ton freundlicher.",
@@ -287,6 +307,11 @@
       "type": "wortschatz",
       "title": "Wörter in Aktion: feste Verbindungen",
       "minutes": 6,
+      "bruecke": {
+        "en": { "transfer": "aehnlich", "text": "English has the same light-verb phrases, and some match closely: come into force is in Kraft treten, come to a decision is zu einem Ergebnis kommen, draw conclusions from is Konsequenzen ziehen aus. The trap is the verb when it differs: English makes an application, German ‘puts’ one (einen Antrag stellen).", "example": "The new house rules come into force on 1 November. ≙ Die neue Hausordnung tritt am ersten November in Kraft." },
+        "ta": { "transfer": "aehnlich", "text": "பெயர்ச்சொல்லும் வினையும் சேர்ந்து ஒரே பொருள் தரும் தொடர்கள் தமிழில் மிக இயல்பானவை: முடிவுக்கு வருதல், நடைமுறைக்கு வருதல், விண்ணப்பம் செய்தல். பொருளைச் சுமப்பது பெயர்ச்சொல்; வினை வெறும் துணை. எந்த வினை சேரும் என்பது மட்டும் மொழிக்கு மொழி மாறும்: Antrag உடன் stellen.", "example": "முடிவுக்கு வருதல் ≙ zu einem Ergebnis kommen" },
+        "merke": "Das Prinzip kennst du doppelt: „come into force“ und „நடைமுறைக்கு வருதல்“ sind „in Kraft treten“. Lern Nomen und Verb immer als Paar, denn das Verb kannst du nicht erraten."
+      },
       "lead": "Frau Lehmann und die Hausverwaltung lieben feste Verbindungen aus Nomen und Verb. Welches Wort gehört dazu?",
       "items": [
         { "text": "Die Chemiestudentin aus Rostock hat ihre Bewerbung für das Praktikum schon vor zwei Wochen {eingereicht}.", "choices": ["eingereicht", "abgestimmt", "behoben"], "card": "nv-001", "explanation": "eine Bewerbung einreichen = die Unterlagen offiziell abgeben oder schicken." },
@@ -306,6 +331,11 @@
       "type": "sprachbausteine",
       "title": "Du oder Sie?",
       "minutes": 8,
+      "bruecke": {
+        "en": { "transfer": "fehlt", "text": "English has only ‘you’, so nothing in the grammar transfers, and there are no verbs like duzen and siezen. The closest thing is the choice between first name and Mr/Ms plus surname: where you would say ‘Ms Lehmann’ in English, say Sie.", "example": "Shall we use first names? ≙ Wollen wir uns nicht duzen?" },
+        "ta": { "transfer": "aehnlich", "text": "நீ, நீங்கள் என்ற வேறுபாடு du, Sie போலவே; வயதும் பதவியும் அதைத் தீர்மானிப்பதும் ஒன்றே. வேறுபாடு: ஜெர்மனில் குடும்பத்துப் பெரியவர்களையும் du என்றே அழைப்பார்கள்; வெளியில் Sie என்பதிலிருந்து du என்பதற்கு மாற, மூத்தவர் வெளிப்படையாகச் சொல்ல வேண்டும் (das Du anbieten).", "example": "நீங்கள் / நீ ≙ Sie / du" },
+        "merke": "Verlass dich hier auf dein Tamil-Gefühl für „நீ“ und „நீங்கள்“, nicht auf das englische „you“. Warte bei Älteren, bis sie dir das Du anbieten."
+      },
       "lead": "Nach dem Gespräch mit Frau Lehmann will Meena es genau wissen. Jonas schickt ihr einen kurzen Text über die Anrede. Wähle für jede Lücke das passende Wort.",
       "text": "Wer Deutsch lernt, steht früher oder später {1} der Frage: du oder Sie? Unter Studierenden ist die Sache einfach, {2} hier duzt man sich vom ersten Tag an. Schwieriger wird es im Treppenhaus oder im Büro. Dort trägt die Anrede dem Alter und der Stellung des Gegenübers Rechnung: Ältere Nachbarn, Lehrende und Mitarbeiter von Behörden {3} in der Regel gesiezt, und zwar so lange, {4} die ältere oder ranghöhere Person das Du anbietet. Dieses Angebot abzulehnen gilt als unhöflich; man sollte es {5} mit einem Lächeln annehmen.\n\nIn vielen jungen Unternehmen hat sich das Du inzwischen durchgesetzt; demzufolge duzen dort schon Praktikanten die Chefin. {6} bleibt die Anrede eine Gratwanderung: Ein zu frühes Du kann respektlos wirken, {7} ein hartnäckiges Sie Distanz schafft. Im Zweifel ist es angemessen, mit „Sie“ zu beginnen und {8} zu achten, wie das Gegenüber reagiert. Wer unsicher ist, kann das Thema auch offen {9}: „Wollen wir uns nicht duzen?“ Auf diese Frage hat bisher kaum jemand {10} Nein geantwortet.",
       "gaps": [
@@ -347,6 +377,11 @@
       "type": "luecken",
       "title": "Kleine Gespräche, kleine Endungen",
       "minutes": 7,
+      "bruecke": {
+        "en": { "transfer": "anders", "text": "English verbs and adjectives also take fixed prepositions, but the pairs rarely match, and translating the English one is the standard mistake: wait for is warten auf, ask for is bitten um, ask about is fragen nach, interested in is interessiert an.", "example": "to wait for a free bathroom ≠ auf ein freies Bad warten" },
+        "ta": { "transfer": "aehnlich", "text": "ஒரு வினை குறிப்பிட்ட வேற்றுமையையோ பின்னுருபையோ கேட்பது தமிழிலும் உண்டு: ‘பேருந்துக்காகக் காத்திரு’, ‘அதைப் பற்றிப் பேசு’. ஜெர்மனில் அது Präposition, அதோடு ஒரு Kasus. எந்த Präposition என்பதைத் தமிழிலிருந்து ஊகிக்க முடியாது; வினையோடு சேர்த்தே மனப்பாடம் செய்ய வேண்டும்.", "example": "ரோஸ்டாக் வாழ்க்கையைப் பற்றிப் பேசுதல் ≙ über das Leben in Rostock sprechen" },
+        "merke": "Übersetz die Präposition nie aus dem Englischen: „wait for“ ist „warten auf“. Lern sie wie im Tamil als festen Teil des Verbs, zusammen mit dem Kasus."
+      },
       "lead": "In den ersten vier Sätzen fehlen Adjektivendungen, in den anderen Präpositionen. Achte auf Artikel, Kasus und Genus.",
       "items": [
         { "text": "Auf der Party steht Meena mit einem voll{en} Glas neben dem alt{en} Kühlschrank.", "explanation": "Nach „einem“ und „dem“ im Dativ haben Adjektive immer die Endung -en." },
@@ -367,6 +402,11 @@
       "type": "satzbau",
       "title": "Wohin mit der Partikel?",
       "minutes": 6,
+      "bruecke": {
+        "en": { "transfer": "aehnlich", "text": "English has no particles, but the slot is familiar from small adverbs such as ‘actually’ or ‘just’, which also sit in the middle of the sentence. Unlike them, a German particle can never open the sentence, and combinations have a fixed order (doch mal).", "example": "Do you actually live in this building too? ≙ Wohnst du eigentlich auch hier im Haus?" },
+        "ta": { "transfer": "anders", "text": "தமிழில் இத்தகைய ஒட்டுகள் தாம் சார்ந்த சொல்லின் இறுதியில் ஒட்டிக்கொள்ளும்; தனி இடம் தேட வேண்டியதில்லை. ஜெர்மனில் Partikel தனிச் சொல்; அதன் இடம் வாக்கியத்தின் நடுவில்: வினைக்கும் du, dich போன்ற பிரதிப்பெயர்களுக்கும் பிறகு, புதிய தகவலுக்கு முன்.", "example": "ஒரு தடவை வீட்டுக்கு வாயேன்! ≙ Komm doch mal bei uns vorbei!" },
+        "merke": "Im Tamil klebt die Partikel am Wortende, im Deutschen steht sie frei in der Satzmitte: Verb, Pronomen, Partikel, dann das Neue. Auf Position 1 steht sie nie."
+      },
       "lead": "Modalpartikeln stehen im Mittelfeld: nach dem konjugierten Verb und nach den Pronomen, aber vor dem neuen, betonten Inhalt. Bau die Sätze zusammen.",
       "items": [
         { "parts": ["Sag mal,", "woher", "kennst", "du", "denn", "die Gastgeber?"], "explanation": "„denn“ steht in der Frage nach dem Verb und dem Pronomen „du“, vor dem betonten Objekt." },
@@ -385,6 +425,11 @@
       "type": "wortschatz",
       "title": "Wörter in Aktion: Vorsilben und Positionen",
       "minutes": 6,
+      "bruecke": {
+        "en": { "transfer": "aehnlich", "text": "English prefixes give you a way in: ent- often reverses like un-, de- or dis-, so belasten and entlasten mirror burden and unburden. Separable verbs such as zulassen behave like phrasal verbs, with the particle at the end. plädieren für is simply ‘plead for’.", "example": "to burden / to unburden ≙ belasten / entlasten" },
+        "ta": { "transfer": "fehlt", "text": "வினைக்கு முன்னொட்டு சேர்த்துப் புதுப்பொருள் உண்டாக்கும் முறை தமிழில் இல்லை; ‘சுமையைக் கூட்டு’, ‘சுமையைக் குறை’ என்று வேறு வினையையே பயன்படுத்துகிறோம். ஆகவே be-, ent-, ver- ஆகியவற்றுக்கு ஆங்கில un-, dis- தான் நல்ல துணை. ஒவ்வொரு வினையையும் தனிச் சொல்லாகக் கற்பதே பாதுகாப்பானது.", "example": "சுமையைக் குறைத்தல் ≙ entlasten" },
+        "merke": "Für Vorsilben ist Englisch dein Anker: „ent-“ ist oft „un-“ oder „dis-“. Prüf die Bedeutung trotzdem bei jedem Verb, denn „entlassen“ ist nicht „entlasten“."
+      },
       "lead": "Verben mit Vorsilbe und Ausdrücke, mit denen man Stellung bezieht. Alle Sätze spielen im Haus in der Südvorstadt.",
       "items": [
         { "text": "Jonas übernimmt das Buffet, um Carla zu {entlasten}.", "choices": ["entlasten", "belasten", "entlassen"], "card": "px-009", "explanation": "entlasten = jemandem Arbeit oder Druck abnehmen. „belasten“ ist das Gegenteil, „entlassen“ heißt kündigen oder gehen lassen." },
@@ -431,6 +476,11 @@
       "type": "diktat",
       "title": "Vier Sätze von der Haltestelle",
       "minutes": 5,
+      "bruecke": {
+        "en": { "transfer": "aehnlich", "text": "English also swallows its small words: ‘and’, ‘to’ and ‘can’ shrink to weak forms in fluent speech, and you still write them in full. Listen to German the same way: ja, mal, doch and wohl are quick and quiet, so expect them after the verb." },
+        "ta": { "transfer": "anders", "text": "எழுத்துத் தமிழை வாசிக்கும்போது ஒவ்வொரு அசையும் தெளிவாகக் கேட்கும்; அதனால் காது எல்லாச் சொற்களுக்கும் ஒரே அழுத்தத்தை எதிர்பார்க்கிறது. ஜெர்மனில் முக்கியச் சொல் மட்டும் உரக்க ஒலிக்கும்; ja, mal, wohl மங்கி விரைவாகக் கடந்துவிடும். வேகமான பேச்சுத் தமிழில் சொற்கள் சுருங்குவதை நினைத்துக்கொள்ளுங்கள்." },
+        "merke": "Rechne mit den kleinen Wörtern, auch wenn du sie kaum hörst: Nach dem Verb kommt oft „ja“, „mal“ oder „doch“. Im Englischen verschluckst du „and“ und „to“ genauso."
+      },
       "lead": "Hör genau hin: Die kleinen unbetonten Wörter überhört man leicht.",
       "sentences": [
         "Sag mal, wohnst du eigentlich auch hier im Haus?",
@@ -453,6 +503,11 @@
       "type": "wortschatz",
       "title": "Wörter in Aktion: die feinen Unterschiede",
       "minutes": 6,
+      "bruecke": {
+        "en": { "transfer": "aehnlich", "text": "English has the same ideas with other pictures: a Gratwanderung (a walk along a mountain ridge) is ‘walking a tightrope’, and zwiespältig (split in two) is being ‘in two minds’ or having mixed feelings. demzufolge is the formal ‘consequently’.", "example": "Humour among strangers is a tightrope walk. ≙ Humor unter Fremden ist eine Gratwanderung." },
+        "ta": { "transfer": "aehnlich", "text": "இச்சொற்களுக்குள் இருக்கும் படம் தமிழிலும் உண்டு: zwiespältig என்பது ‘இரண்டு மனதாக இருப்பது’; Gratwanderung என்பது ‘கத்தி மேல் நடப்பது’ போன்றது. zwie- என்பதில் zwei (இரண்டு) ஒளிந்திருப்பதைக் கவனித்தால் சொல் மறக்காது.", "example": "இரண்டு மனதாக இருத்தல் ≙ zwiespältige Gefühle haben" },
+        "merke": "Such das Bild im Wort: In „zwiespältig“ steckt „zwei“, wie in „இரண்டு மனது“. „Gratwanderung“ merkst du dir über „walking a tightrope“."
+      },
       "lead": "Zum Schluss die Wörter, die du für die E-Mail und für die Prüfung brauchst. Welches passt in den Satz?",
       "items": [
         { "text": "Das Gespräch im Treppenhaus hat das Verhältnis zu Frau Lehmann {nachhaltig} verbessert.", "choices": ["nachhaltig", "zwiespältig", "schädlich"], "card": "ws-a-013", "explanation": "nachhaltig = mit lang anhaltender Wirkung." },
@@ -472,6 +527,11 @@
       "type": "schreiben",
       "title": "Tipps für Kavya",
       "minutes": 25,
+      "bruecke": {
+        "en": { "transfer": "aehnlich", "text": "A friendly English e-mail has the same shape: Dear Kavya, a chatty tone, ‘Best wishes’. Two German details differ: after the greeting and its comma the text continues in lower case (du fragst …), and Liebe changes to Lieber for a man.", "example": "Dear Kavya, … Best wishes ≙ Liebe Kavya, … Liebe Grüße" },
+        "ta": { "transfer": "aehnlich", "text": "நண்பருக்கு எழுதும் கடிதம் தமிழிலும் இதே வடிவம்தான்: ‘அன்புள்ள காவ்யா’ என்பது Liebe Kavya, ‘அன்புடன்’ என்பது Liebe Grüße, கடிதம் முழுவதும் ‘நீ’ என்ற du. ‘அன்புள்ள’ மாறாது; ஜெர்மனில் பெறுபவர் பெண் என்றால் Liebe, ஆண் என்றால் Lieber.", "example": "அன்புள்ள காவ்யா ≙ Liebe Kavya" },
+        "merke": "Schreib wie in einem tamilischen Brief an eine Freundin: „அன்புள்ள“ wird „Liebe“ oder „Lieber“, „அன்புடன்“ wird „Liebe Grüße“. Nach der Anrede geht es klein weiter."
+      },
       "kind": "Persönliche E-Mail in der Du-Form",
       "task": "Meenas Schulfreundin Kavya kommt im nächsten Semester zum Studium nach Deutschland. Sie fragt, wie man dort mit Fremden ins Gespräch kommt. Schreib ihr an Meenas Stelle eine E-Mail mit deinen Tipps.",
       "points": [

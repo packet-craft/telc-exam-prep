@@ -1,6 +1,6 @@
 # Deutsch C1 Trainer
 
-A calm, pastel study site for the road from German B2 to C1, built around **fourteen lessons** that follow one storyline. Each lesson combines a topic, a grammar chapter, a share of the flashcards (scheduled with **FSRS**, the algorithm Anki uses) and many short, varied tasks: reading, listening, pronunciation, speaking, writing and more. Plain HTML, CSS and JavaScript; no build step, no backend, no external dependencies. The whole interface is in German, and the cards explain every word in simple German instead of translating it. Progress is stored in the browser (`localStorage`).
+A calm, pastel study site for the road from German B2 to C1, built around **fourteen lessons** that follow one storyline. Each lesson combines a topic, a grammar chapter, a share of the flashcards (scheduled with **FSRS**, the algorithm Anki uses) and many short, varied tasks: reading, listening, pronunciation, speaking, writing and more. Plain HTML, CSS and JavaScript; no build step, no backend, no external dependencies. The whole interface is in German, and the cards explain every word in simple German instead of translating it. The learner this site is written for speaks Tamil as a first language and English as a third, so explanations come with a **Sprachbrücke**: what English and Tamil do in the same place, whether the skill carries over, and what to hold on to when it does not. Progress is stored in the browser (`localStorage`).
 
 This is an unofficial study aid. All example sentences are original.
 
@@ -32,7 +32,7 @@ pruefung.html            Model tests: overview, one test, one section (?test=mt-
 training.html            Exam training: one track per exam part (?kurs=schreiben)
 anki.html                FSRS explained, Anki export and setup guide
 assets/css/style.css     All styles; colours are custom properties (light and dark)
-assets/js/common.js      Shared helpers: storage, element builder, data loading, download
+assets/js/common.js      Shared helpers: storage, element builder, data loading, download, Sprachbrücke box
 assets/js/fsrs.js        FSRS-5 scheduler
 assets/js/decks.js       Deck loading, progress, settings, counts, Anki export
 assets/js/tasks.js       Shared task building blocks: questions, marked texts, writing match, speech, recorder
@@ -116,12 +116,13 @@ Add objects to `cards` in a file under `data/decks/`:
 | `back` | yes | The answer, shown large. |
 | `example` | no | Example sentence in German. |
 | `note` | no | Small extra line (forms, synonyms, register). |
-| `en` | yes | English equivalents, one to three. The only English on the site. |
+| `en` | yes | English equivalents, one to three. |
+| `ta` | yes | Tamil equivalents in Tamil script, one or two. Verbs in the verbal-noun form (`-தல்`); where the German expression has a fixed preposition, the Tamil case suffix or postposition with a leading hyphen (`-க்காகக் காத்திருத்தல்` for `warten auf`). |
 | `register` | yes | How the expression lives in spoken German: `gesprochen` (normal in everyday talk), `neutral` (usual spoken and written), `geschrieben` (mostly written or formal). |
 | `usage` | yes | One short German sentence saying where you hear or read it. |
 | `alt` | yes | List of what people say instead in everyday conversation; at least one entry for `geschrieben`, may be empty otherwise. |
 
-A deck file also has `id` (equal to the file name), `title`, `description`, `color` (`lavender`, `mint`, `peach`, `sky`, `rose` or `butter`) and `types`. To add a deck, create the file and list it in `data/decks/index.json`.
+A deck file also has `id` (equal to the file name), `title`, `description`, `color` (`lavender`, `mint`, `peach`, `sky`, `rose` or `butter`), `types` and `bruecken`: one Sprachbrücke (see below) per key of `types`, shown folded on the back of every card of that type. To add a deck, create the file and list it in `data/decks/index.json`.
 
 ## Adding exercise sentences
 
@@ -132,7 +133,7 @@ Add objects to `items` in a file under `data/exercises/`:
 ```
 
 - Gaps are written in braces. `{zur|zu}` accepts either answer and shows the first as the solution; `{-}` means the word takes no ending (the learner types a hyphen; an empty gap counts as wrong).
-- `category` is one of the keys of the set's `categories` object.
+- `category` is one of the keys of the set's `categories` object. The set's `bruecken` holds one Sprachbrücke (see below) per category; the page shows it when that topic is chosen.
 - An optional `"choices": ["Trotz", "Dank", "Mittels"]` turns the gaps of that sentence into a drop-down list. Exactly one choice must be correct for each gap.
 - The set's `mode` is `ending` (small gap attached to the word, ending tables shown), `word`, or `transform`. In a `transform` set every item also has a `source`: the full sentence that the gapped `text` rewrites. There the gap usually holds a whole phrase or clause, so list every rewrite you would accept; the learner can also mark an unrecognised answer as correct.
 
@@ -180,9 +181,30 @@ Every step has `id` (unique in the lesson: `s1`, `s2`, …), `type`, `title` and
 
 A `grammatik` step also has `spoken`: `{ "usage": "haeufig" | "teilweise" | "selten", "text", "alternatives": [{ "written", "spoken" }] }`. It says whether the structure is alive in spoken German and what people say instead.
 
-Any step may have `sagmal`, a one- or two-sentence aside on how something from the step sounds in real conversation, and `uses`, the ids of the lesson's cards whose expression occurs in the step's text.
+Any step may have `bruecke`, a Sprachbrücke (see below); `grammatik`, `muendlich` and `aussprache` steps must have one. Any step may have `sagmal`, a one- or two-sentence aside on how something from the step sounds in real conversation, and `uses`, the ids of the lesson's cards whose expression occurs in the step's text.
 
 A task in `items` is either a gap sentence (`text` with `{answer}` or `{answer|alternative}`, `explanation`, optional `source` and `choices`, as in the exercise sets) or a choice question (`question`, `options`, `answer`, `explanation`; two options for Richtig/Falsch, otherwise three).
+
+### Sprachbrücke
+
+A `bruecke` says what English and Tamil do where German does the thing a step, a card type or an exercise topic is about:
+
+```json
+"bruecke": {
+  "en": { "transfer": "aehnlich", "text": "English also builds the passive from a helper verb and the past participle, but with be, not with a verb of becoming.", "example": "The vegetables are cooked briefly. ≙ Das Gemüse wird kurz gegart." },
+  "ta": { "transfer": "aehnlich", "text": "…", "example": "… ≙ …" },
+  "merke": "Ein bis zwei deutsche Sätze: Was nimmst du mit?"
+}
+```
+
+| Field | Meaning |
+| --- | --- |
+| `en.text`, `ta.text` | The explanation, in English and in Tamil (Tamil script). One to three sentences. |
+| `transfer` | For each language on its own: `gleich` (works the same, just transfer it), `aehnlich` (same idea, other form), `anders` (comparable, but transferring it causes mistakes), `fehlt` (the language has nothing like it; the text then names the closest thing to hold on to). |
+| `example` | Optional: the English or Tamil wording, ` ≙ `, the German one (` ≠ ` for a false parallel). |
+| `merke` | The takeaway in simple German: which language to lean on, which trap to avoid. |
+
+A bridge is about the step's own content, not about German in general, and it claims only what is certain: no bridge is better than a wrong parallel. `App.bridge()` in `common.js` renders it; steps that explain show it open, steps that practise show it folded above the task. Training steps (`info`, `redemittel`) may have a `bruecke` too.
 
 ### Cards and lessons
 
@@ -224,7 +246,7 @@ Answers and results are saved under `c1:test:<id>`.
 
 Header: `id`, `title`, `part` (the name of the exam part), `description`, `color`, `exam` (what the task is in the exam: time, points, what is expected), `stages`.
 
-A stage has `id` (`st1`, …), `title`, `goal` (a sentence starting with "Ich kann …"), `help` (`viel`, `mittel`, `wenig` or `keine`; the first stage is `viel`, the last `keine`) and `steps`. Every step has `id` (unique in the track), `type`, `title` and `minutes`; optional `intro`, `lead`, `tip`.
+A stage has `id` (`st1`, …), `title`, `goal` (a sentence starting with "Ich kann …"), `help` (`viel`, `mittel`, `wenig` or `keine`; the first stage is `viel`, the last `keine`) and `steps`. Every step has `id` (unique in the track), `type`, `title` and `minutes`; optional `intro`, `lead`, `tip`, `bruecke` (a Sprachbrücke, as in the lessons).
 
 | `type` | Fields |
 | --- | --- |

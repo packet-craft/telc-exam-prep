@@ -47,7 +47,9 @@ LEVELS = {"B1", "B2", "C1"}
 CARD_REQUIRED = ("id", "type", "level", "front", "back", "lesson")
 CARD_OPTIONAL = ("hint", "example", "note")
 # Spoken-language information: English meaning, register, one sentence on where it is used, everyday alternatives.
-CARD_SPOKEN = ("en", "register", "usage", "alt")
+CARD_SPOKEN = ("en", "ta", "register", "usage", "alt")
+# Step types that explain something and therefore must say what English and Tamil do in the same place.
+BRIDGE_REQUIRED = ("grammatik", "muendlich", "aussprache")
 REGISTERS = ("gesprochen", "neutral", "geschrieben")
 # ASCII stand-ins for umlauts that should never appear in German text.
 ASCII_UMLAUT_RE = re.compile(r"\b(fuer|ueber|koennen|moeglich|waehrend|gegenueber|grosse[nrms]?)\b", re.IGNORECASE)
@@ -166,6 +168,8 @@ def check_decks(errors):
             for field in ("en", "usage"):
                 if not text_ok(card.get(field)):
                     errors.append(f"{where}: '{field}' must be a non-empty string")
+            if not validate_exam.tamil_ok(card.get("ta")):
+                errors.append(f"{where}: 'ta' must be the Tamil equivalent, written in Tamil")
             if len(str(card.get("usage", ""))) > 160:
                 errors.append(f"{where}: 'usage' is longer than 160 characters")
             if card.get("register") not in REGISTERS:
@@ -196,6 +200,7 @@ def check_decks(errors):
         for t in types:
             if t not in used_types:
                 errors.append(f"{path}: type '{t}' has no cards")
+        validate_exam.check_bridges(path, deck.get("bruecken"), types, "type", errors)
         total += len(cards)
     return total
 
@@ -251,6 +256,7 @@ def check_exercises(errors):
         for c in categories:
             if c not in used:
                 errors.append(f"{path}: category '{c}' has no items")
+        validate_exam.check_bridges(path, ex.get("bruecken"), categories, "category", errors)
         total += len(items)
     return total
 
@@ -464,6 +470,10 @@ def check_step(where, step, lesson_id, card_lesson, reading_ids, errors):
 
     if "uses" in step:
         check_cards("uses", 1)
+    if "bruecke" in step:
+        validate_exam.check_bridge(where, step["bruecke"], errors)
+    elif kind in BRIDGE_REQUIRED:
+        errors.append(f"{where}: a '{kind}' step needs a 'bruecke' (the same idea in English and Tamil)")
     if "sagmal" in step and not text_ok(step["sagmal"]):
         errors.append(f"{where}: 'sagmal', when present, must be a non-empty string")
     for i, item in enumerate([x for f in ("items", "words") if isinstance(step.get(f), list) for x in step[f]]):

@@ -43,6 +43,11 @@
       "type": "zuordnen",
       "title": "Was trägt wer?",
       "minutes": 3,
+      "bruecke": {
+        "en": { "transfer": "aehnlich", "text": "As in English, German puts the describing clause after the noun: a necklace that the groom ties. Two things are new: the verb goes to the end of that clause (umbindet), and the relative pronoun shows gender and case (die, dessen).", "example": "a necklace that the groom ties around the bride’s neck at the wedding ≙ Kette, die der Bräutigam der Braut bei der Trauung umbindet" },
+        "ta": { "transfer": "anders", "text": "தமிழில் விளக்கும் பகுதி பெயரெச்சமாகப் பெயருக்கு முன்னால் வரும்; die, dessen போன்ற இணைப்புச் சொல் தேவையில்லை. ஜெர்மன் மொழியில் அது பெயருக்குப் பின்னால், காற்புள்ளிக்குப் பிறகு வருகிறது. ஆனால் அந்தத் துணைவாக்கியத்துக்குள் வினை தமிழைப் போலவே கடைசியில் நிற்கிறது.", "example": "மணமகன் மணமகளுக்குக் கட்டும் தாலி ≙ Kette, die der Bräutigam der Braut … umbindet" },
+        "merke": "Stell den Relativsatz wie im Englischen hinter das Nomen, aber setz das Verb wie im Tamil ans Ende."
+      },
       "lead": "Acht Kleidungs- und Schmuckstücke, acht Beschreibungen. Was gehört zusammen?",
       "pairs": [
         ["Kanjivaram-Sari", "schwerer Seidensari aus Tamil Nadu mit breiten, golddurchwebten Borten"],
@@ -97,6 +102,11 @@
       "type": "wortschatz",
       "title": "Kleine Wörter, große Wirkung",
       "minutes": 6,
+      "bruecke": {
+        "en": { "transfer": "aehnlich", "text": "English also ties a fixed preposition to many nouns, verbs and adjectives, so the habit is familiar. The preposition itself often differs, though: thanks for matches Dank für, but preparation for is Vorbereitung auf and immune to is immun gegen.", "example": "immune to fashion trends ≠ immun gegen Modetrends" },
+        "ta": { "transfer": "anders", "text": "தமிழில் இந்த வேலையை வேற்றுமை உருபுகளும் சொல்லுருபுகளும் செய்கின்றன: உதவிக்கு நன்றி, தேர்வுக்கான தயாரிப்பு. எந்தச் சொல்லுக்கு எந்த உருபு என்பது தமிழில் தானாகத் தெரியும்; ஜெர்மன் மொழியில் ஒவ்வொரு சொல்லோடும் அதன் Präposition-ஐயும் வேற்றுமையையும் சேர்த்தே கற்க வேண்டும்.", "example": "பூக்களுக்கு நன்றி ≙ Dank für die Blumen" },
+        "merke": "Lern jede Präposition zusammen mit ihrem Wort und dem Kasus: der Dank für + Akk. Übersetz sie nicht einfach aus dem Englischen."
+      },
       "lead": "Zehn Sätze rund um Kavyas Hochzeit. Meist fehlt die Präposition, die fest zum Nomen, Verb oder Adjektiv gehört.",
       "items": [
         { "text": "Kavya schickt eine Sprachnachricht: „Herzlichen Dank {für} die Blumen aus Leipzig!“", "card": "np-007", "explanation": "der Dank für + Akk.: Dank für die Blumen, für die Hilfe, für alles." },
@@ -116,6 +126,11 @@
       "type": "grammatik",
       "title": "Adjektivendungen im Detail",
       "minutes": 17,
+      "bruecke": {
+        "en": { "transfer": "fehlt", "text": "English adjectives never change: a red sari, with a red sari. Nothing in English corresponds to these endings. One small anchor: the m in him and whom is the same old dative m that you hear in dem and in mit schmalem Rand.", "example": "a red sari, with a red sari ≠ ein roter Sari, mit einem roten Sari" },
+        "ta": { "transfer": "fehlt", "text": "தமிழில் பெயரடை ஒருபோதும் மாறாது: சிவப்புப் புடவை, சிவப்புப் புடவையோடு. ஆனால் அடிப்படை யோசனை உனக்குத் தெரிந்ததுதான்: வேற்றுமை உருபு பெயர்த்தொடரில் ஒரே ஒரு முறை வரும். ஜெர்மன் மொழியிலும் வேற்றுமை ஒரு முறை தெளிவாகத் தெரிய வேண்டும்; Artikel காட்டாவிட்டால் Adjektiv காட்டும்.", "example": "மெல்லிய பருத்தியால் ≙ aus feiner Baumwolle" },
+        "merke": "Bei den Endungen selbst hilft dir keine der beiden Sprachen. Halt dich an das Prinzip: Der Kasus muss einmal deutlich zu sehen sein, am Artikel oder am Adjektiv."
+      },
       "explanation": "Wer Kleidung beschreibt, braucht viele Adjektive, und jedes steht vor dem Nomen mit einer Endung. Welche Endung richtig ist, hängt von drei Dingen ab: vom Genus des Nomens, vom Kasus und davon, was vor dem Adjektiv steht.\n\nDas Prinzip dahinter ist einfach: Der Kasus muss in der Nominalgruppe einmal deutlich zu sehen sein. Zeigt ihn schon der Artikel (dem, der, des), bekommt das Adjektiv nur -e oder -en. Fehlt der Artikel oder hat er keine Endung (ein, mein, kein), übernimmt das Adjektiv diese Aufgabe.",
       "rules": [
         { "rule": "Nach bestimmtem Artikel (auch dieser, jeder, welcher): -e im Nominativ Singular und im Akkusativ Singular feminin und neutrum, sonst immer -en", "example": "der rote Sari, die goldene Borte, das schwere Tuch · mit dem roten Sari, die goldenen Borten" },
@@ -195,6 +210,11 @@
       "type": "aussprache",
       "title": "Goldener, goldenen, goldenem",
       "minutes": 6,
+      "bruecke": {
+        "en": { "transfer": "aehnlich", "text": "English has this weak vowel: the a in sofa and about is the sound of -e in Seide. The -en of golden and button, spoken with almost no vowel, matches German golden. In British pronunciation the -er of teacher is close to the -er of Schneider.", "example": "sofa, golden, teacher ≙ Seide, golden, Schneider" },
+        "ta": { "transfer": "aehnlich", "text": "சொல்லின் இறுதியில் வரும் குற்றியலுகரம் (நாடு, பத்து, காது) குறுகி, உதடு குவியாமல் தளர்வாக ஒலிக்கிறது; -e-க்கு அதிலிருந்து தொடங்கலாம். பேச்சுத் தமிழில் இறுதி ம் பெரும்பாலும் மூக்கொலியாகக் கரைந்துவிடும்; -em-இல் அப்படிச் செய்யாமல் உதடுகளை மூடி m-ஐத் தெளிவாக ஒலிக்க வேண்டும்.", "example": "நாடு, பத்து (இறுதி உ) ≙ Seide, Borte (-e)" },
+        "merke": "Nimm für -e das kurze, entspannte u am Ende von „நாடு“ als Startpunkt und für -en das englische „golden“. Beim -em schließt du die Lippen ganz."
+      },
       "focus": "Unbetonte Endungen: -e, -en, -er, -em",
       "explanation": "Im Tamil und im Malayalam werden Vokale auch am Wortende meist klar und voll gesprochen. Im Deutschen sind die Endungen -e, -en, -er und -em dagegen unbetont und stark abgeschwächt. Wer sie zu voll spricht („Sei-dee“, „gol-denn“), klingt fremd. Wer sie ganz verschluckt, verliert etwas Wichtiges, denn die Endung zeigt den Kasus: ein goldener Ring, einen goldenen Ring, mit goldenem Rand.\n\nDas Ziel ist also: kurz und ohne Druck, aber deutlich hörbar. Einen ähnlich kurzen, entspannten Laut kennst du aus deiner Muttersprache: das verkürzte u am Wortende im Tamil und den Halbvokal am Wortende im Malayalam.",
       "tip": "-e: Der Mund ist fast geschlossen und ganz entspannt, der Laut ist kurz und dumpf, kein „ee“. -en: Nach d und t geht die Zunge direkt zum n, das e fällt fast weg („gold-n“). -er: kein r, sondern ein kurzes, schwaches a („Schneida“). -em: Am Ende schließen sich die Lippen, das m muss man hören.",
@@ -224,6 +244,11 @@
       "type": "wortschatz",
       "title": "Vorsilben am Küchentisch",
       "minutes": 6,
+      "bruecke": {
+        "en": { "transfer": "aehnlich", "text": "Separable verbs work like English phrasal verbs: the particle leaves the verb and goes to the end, as in break prejudices down. Inseparable prefixes behave like mis- or be- in misjudge and become: unstressed and never split off.", "example": "It breaks prejudices down. ≙ Es baut Vorurteile ab." },
+        "ta": { "transfer": "fehlt", "text": "தமிழில் வினைக்கு முன்னொட்டு சேர்வதில்லை; பிரிந்து வாக்கிய இறுதிக்குப் போகும் பகுதியும் இல்லை. கூடுதல் பொருளைத் தமிழ் வினைக்குப் பின்னால் துணைவினையாகச் சேர்க்கிறது (அணைந்துபோ, உடைந்துபோ). இங்கே ஆங்கிலத்தின் go under, break down போன்ற வினைகளே நல்ல பிடிமானம்.", "example": "விளக்கு அணைந்துபோனது. ≙ Die Lampe ist erloschen." },
+        "merke": "Denk bei trennbaren Verben an englische phrasal verbs: Der betonte Teil wandert ans Satzende. Unbetonte Vorsilben wie be-, er-, miss- bleiben am Verb, und das Partizip hat kein -ge-."
+      },
       "lead": "Trennbar oder untrennbar? Davon hängt ab, wo die Vorsilbe steht und ob das Partizip ein -ge- bekommt.",
       "items": [
         { "text": "Anjali {widerspricht} Carla sofort: Ruhig will auf einer Hochzeit niemand aussehen.", "choices": ["widerspricht", "wiederspricht", "spricht wider"], "card": "px-002", "explanation": "wider- (= gegen) schreibt man mit einfachem i, und es ist meist untrennbar: sie widerspricht, hat widersprochen." },
@@ -243,6 +268,11 @@
       "type": "sprachbausteine",
       "title": "Flüstern und Singen",
       "minutes": 8,
+      "bruecke": {
+        "en": { "transfer": "gleich", "text": "Two tools transfer directly. Contrastive während is English while or whereas, only with the verb sent to the end. And alles andere als is exactly anything but. Dennoch is nevertheless and, like it, opens a main clause.", "example": "anything but plain ≙ alles andere als schlicht" },
+        "ta": { "transfer": "anders", "text": "während-க்கு இணையான ஒரே சொல் தமிழில் இல்லை. நேரத்தைக் குறிக்க -போது என்கிறோம்; முரணைக் காட்ட ஆனால் அல்லது -ஓ சேர்க்கிறோம். alles andere als என்பதை „கொஞ்சம்கூட … இல்லை“ என்று புரிந்துகொள்ளலாம்.", "example": "லைப்சிக்கில் உடை கிசுகிசுக்கிறது; மதுரையிலோ பாடுகிறது. ≙ In Leipzig flüstert sie meist, während sie in Madurai singt." },
+        "merke": "Hier hilft dir Englisch am meisten: „while“ für den Gegensatz mit „während“, „anything but“ für „alles andere als“."
+      },
       "lead": "Nach der Hochzeit schreibt Carla für ihr Soziologie-Seminar ein paar Gedanken über Kleidung in Deutschland auf. Wähle für jede Lücke das passende Wort.",
       "text": "Wer aus Indien nach Deutschland kommt, wundert sich oft über die Farben auf der Straße: viel Schwarz, Grau und Dunkelblau. Im Alltag {1} man hier vor allem Wert auf praktische Kleidung, und wer sich sehr auffällig anzieht, {2} schnell Aufsehen. In dieser Zurückhaltung kommt ein Grundsatz {3} Ausdruck, der auch das deutsche Design geprägt hat: Die Form soll dem Zweck dienen.\n\n{4} wäre es falsch, die Deutschen für immun {5} Pracht zu halten. Ein Dirndl mit bestickter Schürze oder eine Trachtenjacke mit silbernen Knöpfen ist alles andere {6} schlicht. Solche Trachten, {7} lange als altmodisch galten und an Bedeutung verloren hatten, finden seit einigen Jahren auch bei jungen Leuten wieder Anklang, vor allem auf Volksfesten. Früher ließ sich {8} der Tracht sogar erkennen, aus welcher Gegend jemand stammte und ob eine Frau verheiratet war.\n\nKleidung sagt also überall etwas über Anlass und Status aus. Der Unterschied besteht {9}, wie laut sie es sagt: In Leipzig flüstert sie meist, {10} sie in Madurai singt.",
       "gaps": [
@@ -284,6 +314,11 @@
       "type": "diktat",
       "title": "Vier Sätze aus dem Kleiderschrank",
       "minutes": 6,
+      "bruecke": {
+        "en": { "transfer": "anders", "text": "English writes colour compounds as two words (dark green, cream white) and never capitalises an adjective used as a noun (something special). German joins the colour words into one and writes the noun-like adjective with a capital letter.", "example": "dark green, something very special ≠ dunkelgrün, etwas ganz Besonderes" },
+        "ta": { "transfer": "aehnlich", "text": "கரும்பச்சை, இளஞ்சிவப்பு என்று தமிழிலும் நிறச்சொற்களைச் சேர்த்து ஒரே சொல்லாக எழுதுகிறோம்; dunkelgrün, cremeweiß அதே மாதிரிதான். பெரிய எழுத்து, சிறிய எழுத்து என்ற வேறுபாடு மட்டும் தமிழில் இல்லை; etwas ganz Besonderes போன்ற இடங்களில் அதைத் தனியாகக் கவனிக்க வேண்டும்.", "example": "கரும்பச்சைப் புடவை ≙ dunkelgrüner Sari" },
+        "merke": "Schreib Farbwörter wie im Tamil zusammen: dunkelgrün, cremeweiß. Aber „leuchtend rot“ bleibt getrennt, und nach „etwas“ schreibst du das Adjektiv groß."
+      },
       "lead": "Hör genau auf die Endungen der Adjektive: -e, -en, -er oder -em?",
       "sentences": [
         "Zu ihrem dunkelgrünen Sari trägt Meena goldene Ohrringe und silberne Armreifen.",
@@ -298,6 +333,11 @@
       "type": "luecken",
       "title": "Rund um die Hochzeit",
       "minutes": 6,
+      "bruecke": {
+        "en": { "transfer": "anders", "text": "Several verbs here need sich where English uses no reflexive at all: decide, get used to, stand out, amount to. English does have reflexive pronouns (myself, herself), but not with these verbs, so translating from English makes you drop the sich.", "example": "She decided on the red sari. ≠ Sie hat sich für den roten Sari entschieden." },
+        "ta": { "transfer": "aehnlich", "text": "இந்த sich-க்கு நெருக்கமானது தமிழின் துணைவினை கொள்: பழகிக்கொள், முடிவு செய்துகொள் என்பவற்றில் செயல் செய்பவரையே சென்று சேர்கிறது. எல்லா இடத்திலும் பொருந்தாது (sich belaufen auf), ஆனால் sich gewöhnen, sich entscheiden போன்றவற்றை நினைவில் வைக்க உதவும்.", "example": "சீக்கிரம் எழுந்திருக்கப் பழகிக்கொள்கிறாள். ≙ Sie gewöhnt sich an das frühe Aufstehen." },
+        "merke": "Lern diese Verben immer mit „sich“ und Präposition: sich gewöhnen an, sich entscheiden für. Das tamilische „கொள்“ ist eine gute Eselsbrücke, das Englische nicht."
+      },
       "lead": "Hier fehlen vor allem Präpositionen und Wörter aus deinen Karten, an einigen Stellen auch eine Adjektivendung.",
       "items": [
         { "text": "Meena ist gespannt {auf} die Hochzeit, obwohl sie {auf} die Reise nach Madurai verzichten muss.", "explanation": "gespannt auf + Akk.; verzichten auf + Akk." },
@@ -316,6 +356,11 @@
       "type": "muendlich",
       "title": "Steht dir! Komplimente und Geschmack",
       "minutes": 6,
+      "bruecke": {
+        "en": { "transfer": "aehnlich", "text": "Spoken English does the same: short compliments (Suits you!), a dropped first word (Looks great.) and softened dislike (not really my thing). For schon …, aber think of it is nice, but. Halt and eben have no single English word; just comes closest.", "example": "Suits you! / Not really my thing. ≙ Steht dir! / Ist nicht so meins." },
+        "ta": { "transfer": "aehnlich", "text": "பேச்சுத் தமிழிலும் எழுவாயை விட்டுவிடுவது இயல்பு: „நல்லா இருக்கு!“ „உனக்கு நல்லா இருக்கு“ என்பதில் நான்காம் வேற்றுமை வருவது போல Steht dir என்பதிலும் Dativ. halt, eben-க்கு -தான் நெருக்கம் (அது அப்படித்தான்); schon …, aber என்பது „-தான் …, ஆனா“ போன்றது.", "example": "நீலப் புடவை நல்லாத்தான் இருக்கு, ஆனா … ≙ Der blaue ist schon schön, aber …" },
+        "merke": "Mach es wie im gesprochenen Tamil: Lass „das“ oder „ich“ weg und denk bei „schon …, aber“ an „-தான் …, ஆனா“. In der Prüfung schreibst du trotzdem ganze Sätze."
+      },
       "intro": "Wenn Kavya ihre Saris in die Kamera hält, will sie kein Gutachten hören, sondern eine spontane Reaktion. Lehrbuchsätze wie „Dieser Sari gefällt mir sehr gut“ sind richtig, klingen am Küchentisch aber wie eine Produktbewertung. Im Gespräch sind Komplimente kurz, das erste Wort fällt oft weg, und kleine Wörter wie „halt“, „eben“ und „schon“ machen Kritik weich. Das alles gilt fürs Sprechen und für Chats, nicht für die Prüfung und nicht für förmliche Mails.",
       "tips": [
         { "tip": "Komplimente sind kurz: „Steht dir!“", "text": "Für Kleidung an einer Person nimmt man „stehen“ + Dativ. „Passen“ ohne „zu“ meint nur die Größe. Ein Wort wie „echt“, „total“ oder „richtig“ macht das Kompliment warm.", "steif": "Ich finde, dass dieser dunkelgrüne Sari sehr gut an dir aussieht, Meena.", "locker": "Der Sari steht dir echt gut, Meena! – Oder ganz kurz: Steht dir!" },
@@ -338,6 +383,11 @@
       "type": "sprechen",
       "title": "Ein Outfit in 90 Sekunden",
       "minutes": 6,
+      "bruecke": {
+        "en": { "transfer": "gleich", "text": "Wear covers clothes, jewellery and shoes just as tragen does, and have on is anhaben, with the particle at the end. Stacked adjectives also come in the English order: size, colour, then the noun. Only the endings are new.", "example": "I had a long, dark red sari on. ≙ Ich hatte einen langen, dunkelroten Sari an." },
+        "ta": { "transfer": "anders", "text": "தமிழில் பொருளுக்கு ஏற்ப வினை மாறும்: புடவை கட்டுகிறோம், நகை அணிகிறோம், செருப்பு போடுகிறோம். ஜெர்மன் மொழியில் எல்லாவற்றுக்கும் tragen போதும்; anhaben உடைகளுக்கு மட்டும். பெயரடைகளைப் பெயருக்கு முன் அடுக்குவது தமிழ் போலவே.", "example": "நீளமான அடர்சிவப்புப் புடவை ≙ ein langer, dunkelroter Sari" },
+        "merke": "Ein Verb genügt: „tragen“ für Kleidung, Schmuck und Schuhe. „Anhaben“ benutzt du wie das englische „have on“, aber nur für Kleidung."
+      },
       "task": "Nach der Übertragung fragt Carla dich: „Und was hast du auf der letzten großen Feier getragen?“ Beschreib in etwa 90 Sekunden ein festliches Outfit so genau, dass man es zeichnen könnte.",
       "points": [
         "Was hast du getragen? Nenne Kleidungsstück, Stoff, Farbe und Muster, mit mindestens zwei Adjektiven vor jedem Nomen.",
@@ -361,6 +411,11 @@
       "type": "satzbau",
       "title": "Sätze anziehen",
       "minutes": 6,
+      "bruecke": {
+        "en": { "transfer": "anders", "text": "English keeps the subject before the verb even after an opening phrase: For festivals, people wear. German must put the verb second, so the subject follows it: Zu Festen trägt man. English also never sends the verb to the end after although.", "example": "For festivals, people wear … ≠ Zu Festen trägt man …" },
+        "ta": { "transfer": "aehnlich", "text": "துணைவாக்கியத்தில் வினை கடைசியில் நிற்பது தமிழ் வாக்கிய அமைப்பேதான்: obwohl … ist. Perfekt-இலும் Partizip தமிழ்ப் பயனிலை போல வாக்கிய இறுதிக்குப் போகிறது (hat … geholt). முதன்மை வாக்கியத்தில் வினை இரண்டாம் இடத்தில் நிற்பது மட்டும் தமிழில் இல்லாதது.", "example": "காவ்யாவின் நகை மிகக் கனமாக இருந்தாலும் ≙ Obwohl Kavyas Schmuck sehr schwer ist" },
+        "merke": "Für das Satzende hilft dir Tamil: Nebensatzverb und Partizip stehen hinten. Position 2 im Hauptsatz musst du eigens üben, denn dort führt dich Englisch in die Irre."
+      },
       "lead": "Das Verb steht an Position 2, und die Angabe mit „mit“ oder „aus“ folgt dem Nomen, das sie beschreibt. In den letzten beiden Sätzen stecken Wendungen aus deinen Karten. Bau die Sätze zusammen.",
       "items": [
         { "parts": ["Die Braut", "trägt", "einen roten Seidensari", "mit breiten goldenen Borten."], "explanation": "Subjekt, Verb an Position 2, dann das Akkusativobjekt. Die Angabe „mit … Borten“ gehört zum Sari und steht direkt dahinter." },
@@ -386,6 +441,11 @@
       "type": "wortschatz",
       "title": "Starke Wörter für die Diskussion",
       "minutes": 6,
+      "bruecke": {
+        "en": { "transfer": "aehnlich", "text": "English builds the same noun-plus-verb phrases: put someone under pressure, lay claim to, lose importance. Often the verb matches, but not always: in English a wish comes true, while in German it goes (in Erfüllung gehen).", "example": "put someone under pressure ≙ jemanden unter Druck setzen" },
+        "ta": { "transfer": "aehnlich", "text": "பெயர் + வினை சேர்ந்த தொடர்கள் தமிழில் மிக இயல்பு: உரிமை கோரு, முக்கியத்துவம் இழ, அழுத்தம் கொடு. இங்கும் வினையை விருப்பம்போல் மாற்ற முடியாது. ஆனால் ஜெர்மன் வேறு வினையைத் தேர்ந்தெடுக்கலாம்: தமிழில் அழுத்தம் „கொடுக்கிறோம்“, அங்கே unter Druck setzen.", "example": "முக்கியத்துவம் இழக்கிறது ≙ verliert an Bedeutung" },
+        "merke": "Das Muster kennst du aus beiden Sprachen. Lern aber immer das ganze Paar, denn das Verb ist oft ein anderes: Ein Wunsch „geht“ in Erfüllung."
+      },
       "lead": "Bevor du deinen Forumsbeitrag schreibst: zehn Ausdrücke, mit denen man über Feste, Geld und Erwartungen diskutiert.",
       "items": [
         { "text": "Jeder entfernte Onkel {erhebt} Anspruch auf einen Platz in der ersten Reihe.", "choices": ["erhebt", "erregt", "erhält"], "card": "c1-nv-031", "explanation": "Anspruch erheben auf + Akk.: sagen, dass einem etwas zusteht. „erregen“ passt zu Aufsehen." },
@@ -405,6 +465,11 @@
       "type": "schreiben",
       "title": "Was sagt Kleidung über uns?",
       "minutes": 25,
+      "bruecke": {
+        "en": { "transfer": "gleich", "text": "A forum post with your own opinion works like an English one: greet the group, describe, compare, then take a clear stand and sign off with your name. The tone is personal but tidy: full sentences, no chat abbreviations.", "example": "Hi everyone, … Best wishes ≙ Hallo zusammen, … Viele Grüße" },
+        "ta": { "transfer": "aehnlich", "text": "பள்ளியில் கற்ற கட்டுரை அமைப்பு இங்கே உதவும்: முன்னுரை, பொருளுரை, முடிவுரை என்பது போல விவரிப்பு, ஒப்பீடு, சொந்தக் கருத்து. வேறுபாடு: இது „நான்“ என்று தனிப்பட்ட குரலில் எழுதப்படும் சிறு பதிவு; தொடக்கத்தில் விளி, இறுதியில் வாழ்த்தும் பெயரும் வரும்.", "example": "அனைவருக்கும் வணக்கம் ≙ Hallo zusammen" },
+        "merke": "Bau den Beitrag wie einen kurzen Aufsatz in drei Schritten, aber schreib in der Ich-Form und rahme ihn mit „Hallo zusammen“ und „Viele Grüße“."
+      },
       "kind": "Forumsbeitrag mit eigener Stellungnahme",
       "task": "Carla hat im Forum ihres Soziologie-Seminars eine Frage gestellt: „Mehr ist mehr oder weniger ist mehr: Was sagt Kleidung über uns?“ Sie bittet dich um einen Beitrag aus deiner Sicht. Schreib 120 bis 150 Wörter.",
       "points": [

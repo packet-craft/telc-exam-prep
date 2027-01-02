@@ -42,6 +42,11 @@
       "type": "zuordnen",
       "title": "Was wächst und kriecht hier?",
       "minutes": 3,
+      "bruecke": {
+        "en": { "transfer": "aehnlich", "text": "„Pflanze, deren Blätter nach Knoblauch riechen“ works like English „a plant whose leaves smell of garlic“. But „whose“ never changes, while German chooses by the owner: „deren“ for feminine and plural owners, „dessen“ for masculine and neuter ones.", "example": "a plant whose leaves smell of garlic ≙ eine Pflanze, deren Blätter nach Knoblauch riechen" },
+        "ta": { "transfer": "anders", "text": "தமிழில் „whose“ போன்ற சொல்லே தேவையில்லை; பெயரெச்சம் எல்லாவற்றையும் பெயர்ச்சொல்லுக்கு முன்பே சொல்லிவிடும். German-இல் விளக்கம் பின்னால் வரும்; உடைமையைக் காட்ட „deren“ அல்லது „dessen“ வேண்டும். எது என்பது முன்னால் உள்ள பெயர்ச்சொல்லின் பாலையும் எண்ணையும் பொறுத்தது.", "example": "இலைகளில் பூண்டு மணம் வீசும் செடி ≙ eine Pflanze, deren Blätter nach Knoblauch riechen" },
+        "merke": "Für „whose“ brauchst du zwei Formen: „deren“ (die Pflanze, die Bäume) und „dessen“ (der Baum, das Tier). Schau dabei auf das Wort davor, nicht auf das danach."
+      },
       "lead": "Sieben Wörter, die man im deutschen Wald braucht. Welche Beschreibung passt?",
       "pairs": [
         ["die Buche", "Laubbaum mit glatter, grauer Rinde und hellgrünem Laub im Frühling"],
@@ -58,6 +63,11 @@
       "type": "grammatik",
       "title": "Zweiteilige Konnektoren",
       "minutes": 16,
+      "bruecke": {
+        "en": { "transfer": "aehnlich", "text": "Almost every pair has an English twin: both … and, not only … but also, neither … nor, either … or, on the one hand … on the other. As in English, „weder … noch“ takes no extra „not“. Only „zwar … aber“ has no fixed partner; think of „it is true that …, but“.", "example": "Meena has neither gloves nor a hat with her. ≙ Meena hat weder Handschuhe noch eine Mütze dabei." },
+        "ta": { "transfer": "aehnlich", "text": "தமிழில் இதே வேலையை ஒட்டுகள் செய்கின்றன: -உம் … -உம் (sowohl … als auch), மட்டுமல்ல … -உம் (nicht nur … sondern auch), ஒன்று … அல்லது (entweder … oder). „weder … noch“-க்கு நாம் -உம் … -உம் உடன் „இல்லை“ சேர்க்கிறோம்; German-இல் மறுப்பு அந்தச் சொற்களிலேயே அடங்கியிருக்கிறது. „zwar … aber“ நம்முடைய „-தான், ஆனால்“ போன்றது.", "example": "ஏற்றம் செங்குத்துதான், ஆனால் மேலிருந்து தெரியும் காட்சி அருமை. ≙ Der Aufstieg ist zwar steil, aber die Aussicht entschädigt für alles." },
+        "merke": "Die Paare kennst du aus beiden Sprachen, du musst nur immer beide Teile setzen. Bei „weder … noch“ kommt kein „nicht“ oder „kein“ dazu."
+      },
       "explanation": "Zweiteilige Konnektoren bestehen aus zwei Wörtern, die zusammengehören und an verschiedenen Stellen im Satz stehen. Sie verbinden Satzteile oder ganze Sätze und zeigen genau, in welchem Verhältnis zwei Aussagen stehen: Aufzählung, Alternative, Verneinung, Einschränkung oder Verhältnis.\n\nWer sie verwendet, klingt sofort strukturierter. Statt „Es regnet und es ist kalt“ sagst du: „Es ist nicht nur nass, sondern auch kalt.“ Besonders wichtig ist „je … desto“, weil hier die Wortstellung in beiden Teilen verschieden ist.",
       "rules": [
         { "rule": "sowohl … als auch: beides gilt (Aufzählung, etwas formeller als „und“)", "example": "Im Nationalpark wachsen sowohl Buchen als auch Kiefern." },
@@ -112,6 +122,11 @@
       "type": "aussprache",
       "title": "Regen, Rucksack, Wetter",
       "minutes": 6,
+      "bruecke": {
+        "en": { "transfer": "aehnlich", "text": "English has no throat R either, so that sound is new. What you can transfer is the vanishing r of British English: „water“ and „here“ end in a weak vowel, just like „Wetter“ and „hier“. And as in „hearing“, the r comes back before a vowel: „Tiere“.", "example": "water, here (British English) ≙ Wetter, hier" },
+        "ta": { "transfer": "fehlt", "text": "தமிழின் ர, ற இரண்டும் நாக்கு நுனியால் உச்சரிக்கப்படுபவை; தொண்டையில் பிறக்கும் German R தமிழில் இல்லை. தொடங்க ஒரு வழி: „மகன்“, „பகல்“ என்று வேகமாகச் சொல்லும்போது க மென்மையாக உரசி ஒலிக்கும். அதே ஒலியை இன்னும் கொஞ்சம் பின்னால், தொண்டைப் பக்கம் கொண்டுபோ; நாக்கு நுனி அசையக்கூடாது.", "example": "மகன், பகல் (மென்மையான க) ≙ Startpunkt für das R in Regen, grün" },
+        "merke": "Für das R am Anfang: Zungenspitze unten lassen und hinten reiben, wie beim weichen க in மகன், nur etwas tiefer. Die Endung -er sprichst du wie das Ende von britisch „water“."
+      },
       "focus": "Das deutsche R: gesprochen und vokalisiert",
       "explanation": "Im Tamil und im Malayalam wird das R mit der Zungenspitze gebildet: Sie schlägt oder rollt vorn am Gaumen. Das deutsche Standard-R entsteht dagegen ganz hinten im Rachen, die Zungenspitze bleibt dabei unten liegen. Ein gerolltes Zungenspitzen-R ist kein Fehler (in Bayern, Österreich und der Schweiz ist es üblich), in Leipzig hörst du aber fast nur das Rachen-R.\n\nNoch wichtiger ist die zweite Regel: Am Silbenende wird das R meist gar nicht als Konsonant gesprochen. Nach einem langen Vokal (Uhr, hier, Natur) und in der Endung -er (Wetter, Wasser, wandern) wird es zu einem schwachen, kurzen „a“. „Wetter“ klingt also fast wie „Wetta“. Folgt aber ein Vokal, kehrt das R zurück: Wanderung, Tiere, hören.",
       "tip": "Sag „ach“ und halte das „ch“ fest. Jetzt gib an derselben Stelle Stimme dazu, ganz ohne Druck: Das ist das deutsche R. Es fühlt sich an wie leises Gurgeln ohne Wasser. Die Zungenspitze liegt die ganze Zeit hinter den unteren Zähnen. Für die Endung -er: einfach ein kurzes, unbetontes „a“ sprechen und die Zunge ruhen lassen.",
@@ -168,6 +183,11 @@
       "type": "muendlich",
       "title": "Irgendwie, ziemlich, oder so",
       "minutes": 6,
+      "bruecke": {
+        "en": { "transfer": "gleich", "text": "Spoken English softens in exactly the same way: „a bit“, „pretty“ or „quite“, „somehow“ or „kind of“, „something like“, „or so“, and „actually“ for „eigentlich“. Transfer the habit one to one, and keep it out of formal writing, as you would in English.", "example": "The tour was a bit long, to be honest. ≙ Die Tour war ein bisschen lang, ehrlich gesagt." },
+        "ta": { "transfer": "aehnlich", "text": "பேச்சுத் தமிழிலும் இதே பழக்கம் உண்டு: குறை சொல்லும்போது „கொஞ்சம்“, சரியாகச் சொல்லத் தெரியாதபோது „ஏதோ“, ஒப்பிட „மாதிரி“, தோராயமாகச் சொல்ல „-ஓ என்னமோ“. German-இல் இவை தனிச் சொற்களாக வாக்கியத்தின் நடுவிலோ கடைசியிலோ வரும்.", "example": "நாலு மணி நேரமோ என்னமோ நடந்தோம். ≙ Wir waren vier Stunden unterwegs oder so." },
+        "merke": "Wo du im Tamil கொஞ்சம், ஏதோ oder மாதிரி sagen würdest, passen „ein bisschen“, „irgendwie“ und „so was wie“. Das gilt nur im Gespräch, nicht in der Prüfung."
+      },
       "intro": "Im Lehrbuch ist alles eindeutig: sehr kalt, genau vier Stunden, weder Sonne noch Regen. Im Gespräch klingt so viel Genauigkeit schnell hart oder nach Vortrag. Wer locker spricht, schwächt ab, bleibt ein bisschen ungefähr und ersetzt förmliche Konnektoren durch einfache Wörter. Das alles gehört ins Gespräch und in den Chat, aber nicht in die Prüfung oder in eine formelle Mail.",
       "tips": [
         { "tip": "Dosieren mit „ein bisschen“, „ziemlich“ und „ganz schön“", "text": "Mit „ein bisschen“ machst du eine Aussage kleiner, oft aus Höflichkeit. „Ziemlich“ und „ganz schön“ machen sie stärker, klingen aber weniger absolut als „sehr“.", "steif": "Der Abstieg war sehr anstrengend, und ich bin müde.", "locker": "Der Abstieg war ganz schön anstrengend, ich bin ein bisschen kaputt." },
@@ -189,6 +209,11 @@
       "type": "satzbau",
       "title": "Sätze mit zwei Hälften",
       "minutes": 6,
+      "bruecke": {
+        "en": { "transfer": "anders", "text": "English „the …, the …“ looks the same but keeps subject before verb in both halves: „the colder the wind gets“. German differs in each half: after „je“ the verb goes to the end, after „desto“ + comparative it comes at once. „Entweder“ in position 1 also pulls the verb forward: „Entweder nehmen wir …“.", "example": "The longer we walk, the more beautiful the view becomes. ≙ Je länger wir wandern, desto schöner wird die Aussicht." },
+        "ta": { "transfer": "aehnlich", "text": "„எவ்வளவு …-ஓ, அவ்வளவு …“ என்ற அமைப்பு „je … desto“-க்கு நேரானது. முதல் பாதியில் தமிழ் போலவே வினை கடைசியில் („wandern“). இரண்டாம் பாதியில் மட்டும் கவனம்: „desto schöner“-க்கு உடனே அடுத்து வினை („wird“) வர வேண்டும், கடைசியில் அல்ல.", "example": "எவ்வளவு நேரம் நடக்கிறோமோ, காட்சி அவ்வளவு அழகாகிறது. ≙ Je länger wir wandern, desto schöner wird die Aussicht." },
+        "merke": "Erste Hälfte wie im Tamil: Verb ans Ende. Zweite Hälfte: „desto“ + Komparativ, dann sofort das Verb und erst danach das Subjekt."
+      },
       "lead": "Bau die Sätze zusammen. Achte darauf, wo das Verb nach dem zweiten Teil des Konnektors steht.",
       "items": [
         { "parts": ["Je länger", "wir", "wandern,", "desto schöner", "wird", "die Aussicht."], "explanation": "Im je-Teil steht das Verb am Ende, im desto-Teil direkt nach dem Komparativ." },
@@ -214,6 +239,11 @@
       "type": "luecken",
       "title": "Unter hohen Buchen",
       "minutes": 7,
+      "bruecke": {
+        "en": { "transfer": "anders", "text": "The verbs look familiar, but the prepositions rarely match. „sich freuen auf“ is „look forward to“, „denken an“ is „think of“, „abhängig von“ is „dependent on“, and „antworten auf“ needs a preposition where English „answer“ has none. Only „teilnehmen an“ is as fixed as „take part in“.", "example": "dependent on the tourists ≠ abhängig von den Touristen" },
+        "ta": { "transfer": "aehnlich", "text": "தமிழில் ஒவ்வொரு வினையும் ஒரு குறிப்பிட்ட வேற்றுமையைக் கேட்கிறது: கேள்விக்குப் பதில் சொல்லுதல், பயணிகளைச் சார்ந்திருத்தல், நடைப்பயணத்தில் பங்கேற்றல். German-இல் அந்த இடத்தில் முன்னிடைச்சொல்லும் வேற்றுமையும் சேர்ந்து வரும்: „auf“ + Akk., „von“ + Dat., „an“ + Dat.", "example": "ஒவ்வொரு கேள்விக்கும் பதில் சொல்கிறார். ≙ Er antwortet auf jede Frage." },
+        "merke": "Übersetz die Präposition nie aus dem Englischen. Lern sie fest mit Verb und Kasus, so wie im Tamil die Endung zum Verb gehört: antworten auf + Akk. wie -க்குப் பதில் சொல்."
+      },
       "lead": "In den ersten vier Sätzen fehlen Adjektivendungen. Achte besonders auf Adjektive ohne Artikel. In den anderen Sätzen fehlt jeweils die Präposition.",
       "items": [
         { "text": "Unter den hoh{en} Buchen wächst frisch{er} Bärlauch mit breit{en} Blättern.", "explanation": "Dativ Plural nach „den“: -en. Nominativ maskulin ohne Artikel: -er (der Bärlauch). mit + Dativ Plural ohne Artikel: -en." },
@@ -234,6 +264,11 @@
       "type": "sprachbausteine",
       "title": "Aus dem Wanderführer",
       "minutes": 8,
+      "bruecke": {
+        "en": { "transfer": "gleich", "text": "„sofern“ and „falls“ map directly onto „provided (that)“ and „in case“ or „if“. Both are a written-style upgrade of plain „wenn“, just as „provided“ is of „if“. Remember that they open a subordinate clause, so the verb goes to the end.", "example": "Visitors are welcome provided they observe the rules. ≙ Besucher sind willkommen, sofern sie die Regeln einhalten." },
+        "ta": { "transfer": "aehnlich", "text": "தமிழில் நிபந்தனையை வினையோடு சேரும் -ஆல் காட்டுகிறது: இருந்தால், பின்பற்றினால். „falls“ அதற்கு நேரானது; „sofern“ என்பது „-ஆல் மட்டும்“ என்ற கண்டிப்பான பொருள் தரும். German-இல் இச்சொற்கள் வாக்கியத்தின் தொடக்கத்தில் வரும்; வினை தமிழ் போலக் கடைசியில்.", "example": "ஒரே ஒரு நாள்தான் நேரம் இருந்தால், … ≙ Falls man nur einen Tag Zeit hat, …" },
+        "merke": "„falls“ und „sofern“ sind das gehobene „wenn“ für Texte. Denk an -ஆல்: Die Bedingung steht im Nebensatz, das Verb am Ende."
+      },
       "lead": "Im Zug zurück nach Leipzig blättert Meena in Oma Gerdas altem Wanderführer. Wähle für jede Lücke das passende Wort.",
       "text": "Die Sächsische Schweiz liegt südöstlich von Dresden, nicht weit {1} der tschechischen Grenze. Ihren Namen verdankt sie zwei Schweizer Künstlern, die sich im 18. Jahrhundert hier {2} ihre Heimat erinnert fühlten. Berühmt ist die Landschaft {3} ihrer bizarren Sandsteinfelsen, die vor vielen Millionen Jahren auf dem Grund eines Meeres entstanden sind.\n\nSeit 1990 ist ein Teil des Gebiets Nationalpark. Hier gilt der Grundsatz, die Natur möglichst sich selbst zu {4}. Besucher sind willkommen, {5} sie die Regeln einhalten: In der Kernzone dürfen die markierten Wege nicht verlassen {6}, und Feuer ist streng verboten. Wer mehr erfahren möchte, kann an einer der Führungen teilnehmen, die Ranger des Nationalparks durchführen.\n\nDer bekannteste Wanderweg ist der Malerweg, {7} Name an Künstler wie Caspar David Friedrich erinnert. Er führt in acht Etappen über mehr als hundert Kilometer. {8} man nur einen Tag Zeit hat, sollte man sich auf die Etappe zur Bastei konzentrieren. {9} weiter man sich von dort entfernt, desto stiller wird es. Im April ist allerdings {10} Sonne und Regen zugleich zu rechnen. Auch Beeinträchtigungen durch gesperrte Wege sind möglich; an den Zugängen stehen Tafeln mit einem Hinweis auf die aktuelle Lage. Am besten schützt man die Landschaft, indem man nichts mitnimmt und nichts zurücklässt.",
       "gaps": [
@@ -278,6 +313,11 @@
       "type": "sprechen",
       "title": "Und bei dir zu Hause?",
       "minutes": 6,
+      "bruecke": {
+        "en": { "transfer": "anders", "text": "„Bei uns“ has no word-for-word English match; „by us“ would be wrong. English says „back home“, „where I come from“ or „in our country“. So build the phrase from German, not from English: „bei“ + dative means at someone’s place.", "example": "Back home there are both … and … ≙ Bei uns gibt es sowohl … als auch …" },
+        "ta": { "transfer": "aehnlich", "text": "„Bei uns“ என்பது நாம் இயல்பாகச் சொல்லும் „எங்கள் ஊரில்“, „எங்கள் பக்கம்“ என்பதற்கு நேரானது. Oma Gerda அந்த ஊரைச் சேர்ந்தவர் அல்ல என்பதால் தமிழில் „எங்கள்“ என்போம்; German „uns“ இந்த வேறுபாட்டைக் காட்டாது, சூழல்தான் காட்டும்.", "example": "எங்கள் ஊரில் பல விஷயங்கள் மழையைச் சார்ந்திருக்கின்றன. ≙ Bei uns ist vieles abhängig vom Regen." },
+        "merke": "Fang Sätze über deine Heimat mit „Bei uns …“ an, genau wie mit எங்கள் ஊரில். Danach kommt gleich das Verb."
+      },
       "task": "Bei der Pause auf der Bastei fragt Oma Gerda: „Und wie sieht die Natur bei dir zu Hause aus?“ Erzähl ihr in etwa 90 Sekunden von einer Landschaft, die du gut kennst.",
       "points": [
         "Wo liegt die Landschaft, und was sieht, hört und riecht man dort?",
@@ -301,6 +341,11 @@
       "type": "wortschatz",
       "title": "Feste Verbindungen für unterwegs",
       "minutes": 6,
+      "bruecke": {
+        "en": { "transfer": "aehnlich", "text": "In such phrases English often uses a plain verb or an all-purpose one: „give first aid“, „turn someone down“. German picks a special verb for each noun: „Erste Hilfe leisten“, „eine Absage erteilen“, „Abstand nehmen von“. Translating „give“ or „make“ literally is the typical mistake.", "example": "give first aid ≠ Erste Hilfe geben (richtig: Erste Hilfe leisten)" },
+        "ta": { "transfer": "aehnlich", "text": "தமிழில் இப்படிப்பட்ட தொடர்களில் செய், கொடு, எடு போன்ற பொது வினைகளே போதும்: முதலுதவி செய்தல். German-இல் ஒவ்வொரு பெயர்ச்சொல்லுக்கும் தனி வினை: „leisten“, „erteilen“, „nehmen“. அதனால் „செய்“ என்பதை „machen“ என்று நேரடியாக மொழிபெயர்க்கக் கூடாது.", "example": "முதலுதவி செய்தல் ≙ Erste Hilfe leisten (nicht: machen)" },
+        "merke": "Das Nomen kannst du übersetzen, das Verb nicht. Lern es gleich mit: Erste Hilfe leisten, eine Absage erteilen, Abstand nehmen."
+      },
       "lead": "Zehn Ausdrücke aus dieser Lektion, jeder in einem neuen Satz. Ergänze die Präposition oder wähle das passende Verb.",
       "items": [
         { "text": "Eine überzeugende Antwort {auf} die Frage, woher Oma Gerda ihre Energie nimmt, hat auch Jonas nicht.", "card": "np-005", "explanation": "die Antwort auf + Akk." },
@@ -328,6 +373,11 @@
       "type": "diktat",
       "title": "Vier Sätze vom Wegesrand",
       "minutes": 6,
+      "bruecke": {
+        "en": { "transfer": "aehnlich", "text": "English spelling uses the same trick as German: a double consonant signals a short vowel („dinner“ versus „diner“). So „Sommer“ has a short o, while h („Gefahr“) or ß („größer“) follows a long vowel. The umlaut in the comparative („größer“) has no English counterpart.", "example": "dinner (short i, double n) ≙ Sommer (short o, double m)" },
+        "ta": { "transfer": "aehnlich", "text": "குறில் நெடில் வேறுபாடு தமிழில் இருப்பதால் உன் காது அதை எளிதில் பிடித்துவிடும். தமிழ் அதை உயிரெழுத்திலேயே எழுதுகிறது (கொ, கோ); German பெரும்பாலும் அடுத்து வரும் எழுத்தில் காட்டுகிறது: குறிலுக்குப் பின் இரட்டை மெய் („Sommer“), நெடிலுக்குப் பின் h அல்லது ß („Gefahr“, „größer“).", "example": "பல், பால் (குறில், நெடில்) ≙ Sommer (kurz), Gefahr (lang)" },
+        "merke": "Hör zuerst, ob der Vokal kurz oder lang ist, das kannst du aus dem Tamil. Kurz: Doppelkonsonant oder ck danach, lang: einfacher Konsonant, h oder ß."
+      },
       "lead": "Hör genau hin: In jedem Satz steckt ein zweiteiliger Konnektor.",
       "sentences": [
         "Im Frühling riecht der Wald sowohl nach feuchter Erde als auch nach Bärlauch.",
@@ -342,6 +392,11 @@
       "type": "wortschatz",
       "title": "Zehn Wörter mit Gewicht",
       "minutes": 6,
+      "bruecke": {
+        "en": { "transfer": "aehnlich", "text": "Several of these words are English (Latin) words rebuilt part by part: „Wider-spruch“ = „contra-diction“, „ab-leiten“ = „de-rive“, „zu-weisen“ = „as-sign“. Others share the image: „abwägen“ is „to weigh up“, „Maßstäbe setzen“ is „to set standards“, „durchführen“ is „to carry out“.", "example": "weigh up the pros and cons ≙ Vor- und Nachteile abwägen" },
+        "ta": { "transfer": "aehnlich", "text": "„abwägen“-இல் உள்ள தராசுப் படம் தமிழிலும் உண்டு: சீர்தூக்கிப் பார்த்தல். மற்றபடி இவை அறிக்கை நடைச் சொற்கள்; பேச்சில் „நடத்துறாங்க“ என்பதை எழுத்தில் „நடத்தப்படுகிறது“ என்று மாற்றுவது போல, German-இல் „machen“ என்பதற்குப் பதில் „durchführen“ என்று எழுதுகிறோம்.", "example": "சாதக பாதகங்களைச் சீர்தூக்கிப் பார்த்தல் ≙ Vor- und Nachteile abwägen" },
+        "merke": "Such im gehobenen Wort das Bild (wägen wie wiegen) oder das englische Gegenstück (Widerspruch = contradiction). Solche Wörter gehören in Berichte und Mails, so wie im Tamil die Schriftsprache."
+      },
       "lead": "Diese Wörter klingen nach C1 und passen gut in Berichte und Mails. Welches gehört in die Lücke?",
       "items": [
         { "text": "Wegen Bauarbeiten kommt es auf der Bahnstrecke nach Pirna zu {Beeinträchtigungen}.", "choices": ["Beeinträchtigungen", "Einflüssen", "Maßstäben"], "card": "ws-n-006", "explanation": "die Beeinträchtigung = Störung, negative Auswirkung." },
@@ -361,6 +416,11 @@
       "type": "schreiben",
       "title": "Ein Ausflugstipp für den Newsletter",
       "minutes": 25,
+      "bruecke": {
+        "en": { "transfer": "anders", "text": "For general advice English says „you should“ or, stiffly, „one should“. German uses „man“ for this, not „du“: „Man sollte sich vorher informieren.“ The verb is third person singular, and „man“ cannot be left out.", "example": "You should wear sturdy shoes. ≙ Man sollte feste Schuhe anziehen." },
+        "ta": { "transfer": "fehlt", "text": "தமிழில் பொதுவான அறிவுரைக்கு எழுவாயே தேவையில்லை: „முன்கூட்டியே தெரிந்துகொள்ள வேண்டும்“, „நெருப்பு மூட்டக்கூடாது“. German வாக்கியத்தில் எழுவாயின் இடம் காலியாக இருக்க முடியாது; அங்கே „man“ வர வேண்டும். வேண்டும், கூடாது என்று நினைக்கும் இடத்தில் „man sollte“, „man darf nicht“ என்று தொடங்கு.", "example": "குறிக்கப்பட்ட பாதையை விட்டு விலகக்கூடாது. ≙ Man darf die markierten Wege nicht verlassen." },
+        "merke": "Für Regeln und Tipps im Bericht: „man“ + Verb in der 3. Person Singular. Wo im Tamil kein Subjekt steht, setzt du „man“ ein."
+      },
       "kind": "Erfahrungsbericht für einen Newsletter",
       "task": "Das Akademische Auslandsamt sammelt für seinen Newsletter Ausflugstipps von internationalen Studierenden. Schreib einen kurzen Bericht über eine Wanderung oder einen Tag in der Natur. Du kannst Meenas Ausflug nehmen oder einen eigenen.",
       "points": [
