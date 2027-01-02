@@ -51,6 +51,11 @@
       "type": "zuordnen",
       "title": "Begriffe für die Diskussion",
       "minutes": 3,
+      "bruecke": {
+        "en": { "transfer": "aehnlich", "text": "English forms the same compounds but usually writes them as two words: pay gap, care work, inheritance law, self-help group. German glues them into one word, and the last part decides meaning and gender: die Lücke, so die Lohnlücke. „Matrilineal“ is a near twin of matrilinear.", "example": "pay gap ≙ die Lohnlücke" },
+        "ta": { "transfer": "gleich", "text": "தமிழும் பெயர்ச்சொற்களை இணைத்து ஒரே சொல்லாக்குகிறது; முக்கியப் பொருள் கடைசிப் பகுதியில் இருக்கிறது: வாக்குரிமை, வாரிசுரிமை. Wahlrecht என்பதும் அப்படியே: Wahl + Recht. Mitgift என்பதற்கு வரதட்சணை என்ற சொல் உனக்கு ஏற்கெனவே தெரியும்.", "example": "வாக்கு + உரிமை = வாக்குரிமை ≙ Wahl + Recht = das Wahlrecht" },
+        "merke": "Lange deutsche Wörter liest du wie im Tamil von hinten: Das letzte Teil sagt, was es ist, und bestimmt den Artikel. Die Lohnlücke ist eine Lücke, das Wahlrecht ein Recht."
+      },
       "lead": "Acht Begriffe, die auf dem Podium fallen werden. Welche Erklärung gehört dazu?",
       "pairs": [
         [
@@ -92,6 +97,11 @@
       "type": "grammatik",
       "title": "Ein Gedanke, drei Bauweisen",
       "minutes": 16,
+      "bruecke": {
+        "en": { "transfer": "gleich", "text": "English has exactly the same three building styles: although (clause), nevertheless (adverb), despite (preposition + noun); likewise because, therefore, because of. You already know when to pick which. Only the word order is new: verb at the end after obwohl, verb in second place right after trotzdem.", "example": "Despite the ban on dowry … ≙ Trotz des Verbots der Mitgift …" },
+        "ta": { "transfer": "aehnlich", "text": "தமிழில் முதல் இரண்டு வழிகள் தெளிவாக உண்டு: வினையுடன் -ஆலும் சேர்த்துத் துணை வாக்கியம் அமைப்பது, அல்லது புதிய வாக்கியத்தை ஆனாலும், இருப்பினும் என்று தொடங்குவது. மூன்றாவது வழியான trotz + பெயர்ச்சொல் தமிழில் அரிது (தடையையும் மீறி); எழுத்து ஜெர்மனில் அது மிகவும் வழக்கம்.", "example": "வரதட்சணை தடை செய்யப்பட்டிருந்தாலும், … ≙ Obwohl die Mitgift verboten ist, …" },
+        "merke": "Die drei Bauweisen kennst du aus dem Englischen: although, nevertheless, despite. Üb besonders die dritte (trotz, wegen, infolge + Genitiv), denn sie ist im Tamil selten und im geschriebenen Deutsch häufig."
+      },
       "explanation": "Wer argumentiert, verbindet Aussagen: Er nennt einen Grund, räumt einen Gegengrund ein, zieht eine Folge oder stellt zwei Dinge gegenüber. Im Deutschen lässt sich fast jede dieser Beziehungen auf drei Arten bauen: mit einem Nebensatz (obwohl), mit einem Adverb im Hauptsatz (trotzdem) oder mit einer Präposition und einem Nomen (trotz).\n\nDie Bedeutung bleibt gleich, aber die Wortstellung ändert sich jedes Mal. Der Nebensatz klingt erzählend, das Adverb setzt einen deutlichen Punkt zwischen zwei Aussagen, und die Präposition mit Nomen ist typisch für geschriebene, sachliche Texte. Auf C1-Niveau solltest du zwischen allen drei Bauweisen wechseln können.",
       "rules": [
         {
@@ -494,6 +504,11 @@
       "type": "muendlich",
       "title": "Widersprechen, ohne unhöflich zu sein",
       "minutes": 6,
+      "bruecke": {
+        "en": { "transfer": "aehnlich", "text": "English cushions disagreement in the same way: „Well, yes, but …“, „Sorry, can I just …?“. One trap in the last tip: spoken German tells past events in the Perfekt (ich hab voll gearbeitet), where English uses the simple past, not „I have worked“.", "example": "Hm, I’m not so sure about that. ≙ Hm, da bin ich mir nicht so sicher." },
+        "ta": { "transfer": "gleich", "text": "தமிழ்ப் பேச்சிலும் நேரடியாக „தவறு“ என்று சொல்வதில்லை; முதலில் ஒப்புக்கொண்டு பிறகு ஆனா என்று தொடர்கிறோம். „Na ja, schon, aber …“ அதே உத்தி. இருப்பினும், எனினும் போன்ற எழுத்துச் சொற்கள் பேச்சில் வராதது போல dennoch, hingegen என்பவையும் சமையலறைப் பேச்சில் வராது.", "example": "சரிதான், ஆனா நான் அப்படிப் பார்க்கலை. ≙ Na ja, schon, aber ich seh das anders." },
+        "merke": "Widersprich wie zu Hause: erst ein kleines Ja, dann das Aber. Im Gespräch reichen trotzdem, deshalb und aber; erzähl dabei im Perfekt, nicht wie im Englischen in der einfachen Vergangenheit."
+      },
       "intro": "Auf dem Podium und in der WG-Küche wird ständig widersprochen, aber fast nie mit Sätzen wie „Ich bin anderer Meinung, denn …“. Im Gespräch federt man den Widerspruch ab: erst ein kleines Zugeständnis, dann das „aber“. Auch die Konnektoren aus dem Grammatikteil („dennoch“, „infolgedessen“, „hingegen“) klingen am Küchentisch wie vorgelesen. Alles, was hier unter „locker“ steht, gehört ins Gespräch und in den Chat, nicht in die Prüfung und nicht in eine formelle Mail.",
       "tips": [
         {
@@ -588,6 +603,11 @@
       "type": "aussprache",
       "title": "Nicht die Gesetze, sondern die Praxis",
       "minutes": 6,
+      "bruecke": {
+        "en": { "transfer": "gleich", "text": "English marks a contrast in exactly this way, with the voice. Pitch, loudness and length pick out the key word, the rest runs along quickly, and the voice falls at the end of a statement. You can carry your English sentence melody straight over.", "example": "not the LAWS, but the PRACTICE ≙ nicht die GeSETze, sondern die PRAxis" },
+        "ta": { "transfer": "anders", "text": "தமிழில் முக்கியமான சொல்லை -தான், -ஏ போன்ற இடைச்சொற்களால் அல்லது சொல் வரிசையால் காட்டுகிறோம். ஜெர்மனில் அப்படிச் சொல்லுடன் ஒட்டும் இடைச்சொல் இல்லை; அந்த வேலையைக் குரல் செய்கிறது. -தான் சேர்க்க நினைக்கும் சொல்லின் அழுத்த அசையை உயர்த்தி, சற்று நீட்டிச் சொல்.", "example": "சட்டங்கள் அல்ல, நடைமுறைதான் மாறியிருக்கிறது. ≙ Nicht die GeSETze haben sich geändert, sondern die PRAxis." },
+        "merke": "Wo du im Tamil -தான் anhängen würdest, hebst du im Deutschen die Stimme. Die Satzmelodie dafür kannst du aus dem Englischen übernehmen."
+      },
       "focus": "Satzakzent und Pausen beim Argumentieren",
       "explanation": "Im Tamil und im Malayalam hebt man ein Wort oft durch eine angehängte Partikel oder durch die Satzstellung hervor (im Tamil etwa -tāṉ, im Malayalam -tanne); die Silben selbst werden recht gleichmäßig gesprochen. Das Deutsche hängt keine solchen Partikeln an das Wort an. Es kennt zwar Wörter wie „gerade“, „eben“ oder „genau“, aber die Hauptarbeit leistet die Stimme: Die betonte Silbe des wichtigsten Wortes wird höher, lauter und etwas länger gesprochen, alles andere läuft schneller und leiser mit.\n\nBeim Argumentieren ist das entscheidend. Bei einem Gegensatz bekommen beide Seiten einen Akzent: „Nicht die GeSETze haben sich geändert, sondern die PRAxis.“ Vor „aber“, „sondern“ und „dennoch“ steht eine kurze Pause. Am Ende einer These geht die Stimme deutlich nach unten. Bleibt sie oben, klingt die Aussage wie eine Frage.",
       "tip": "Unterstreiche in jedem Satz genau ein Wort (bei einem Gegensatz zwei). Klopf bei der betonten Silbe leicht auf den Tisch und halte sie einen Moment länger. Atme an jeder Pause (|) kurz ein, und lass die Stimme beim letzten Wort fallen, als würdest du einen Punkt sprechen.",
@@ -644,6 +664,11 @@
       "type": "luecken",
       "title": "Endungen und Präpositionen",
       "minutes": 6,
+      "bruecke": {
+        "en": { "transfer": "anders", "text": "English verbs take fixed prepositions too, but often a different one, and no case follows. „Depend on“ is abhängen von, and „envy someone something“ needs um in German. After auf you must also choose the case: beruhen auf + dative, Auswirkungen auf + accusative.", "example": "to depend on ≠ abhängen auf (richtig: abhängen von)" },
+        "ta": { "transfer": "aehnlich", "text": "தமிழிலும் ஒவ்வொரு வினையும் தனக்குரிய வேற்றுமையைக் கேட்கிறது: -ஐச் சார்ந்திருத்தல், -ஐ நம்பியிருத்தல். ஜெர்மனில் வினை ஒரு Präposition-ஐத் தேர்ந்தெடுக்கிறது, அந்த Präposition ஒரு வேற்றுமையைக் கேட்கிறது. இரண்டையும் வினையோடு சேர்த்து மனப்பாடம் செய்.", "example": "ஓய்வூதியம் செலுத்திய தொகையைச் சார்ந்திருக்கிறது. ≙ Die Rente hängt von den eingezahlten Beiträgen ab." },
+        "merke": "Dass ein Verb seinen Kasus verlangt, kennst du aus dem Tamil. Die Präposition aber darfst du nicht aus dem Englischen raten: abhängen von, beruhen auf, beneiden um."
+      },
       "lead": "Ergänze die Adjektivendungen und die Präpositionen. Überleg bei den Endungen zuerst: Welcher Kasus, welches Genus, steht ein Artikel davor?",
       "items": [
         {
@@ -696,6 +721,11 @@
       "type": "satzbau",
       "title": "Wohin mit dem Verb?",
       "minutes": 6,
+      "bruecke": {
+        "en": { "transfer": "anders", "text": "In English the connector never moves the verb: subject, then verb, whatever comes first. German counts positions. Trotz des Verbots or Trotzdem fills position 1, so the verb must come next and the subject moves behind it. Only denn behaves like English „for“.", "example": "Nevertheless, a change is emerging. ≙ Trotzdem zeichnet sich ein Wandel ab." },
+        "ta": { "transfer": "aehnlich", "text": "தமிழில் வினை எப்போதும் இறுதியில் நிற்கும்; அதனால் obwohl, sodass வாக்கியங்களின் வரிசை (… gestiegen sind, … ausfällt) உனக்கு இயல்பாக வரும். கடினமானது முதன்மை வாக்கியம்: அங்கே வினை இரண்டாம் இடத்தில் நிற்க வேண்டும்; இதற்குத் தமிழிலும் ஆங்கிலத்திலும் இணை இல்லை.", "example": "ஊதியம் உயர்ந்திருந்தாலும், … ≙ Obwohl die Löhne gestiegen sind, …" },
+        "merke": "Den Nebensatz baust du wie einen Tamil-Satz: Verb ans Ende. Im Hauptsatz zählst du: Was auch immer vorn steht, das Verb kommt an die zweite Stelle."
+      },
       "lead": "Präposition, Subjunktion, Adverb oder Konjunktion: Jedes Verbindungswort schickt das Verb an eine andere Stelle. Bau die Sätze zusammen.",
       "items": [
         {
@@ -800,6 +830,11 @@
       "type": "sprachbausteine",
       "title": "Ost und West",
       "minutes": 8,
+      "bruecke": {
+        "en": { "transfer": "gleich", "text": "English makes the same choice: „so that“ when the purpose clause has its own subject, „(in order) to“ when the subject stays the same. That is exactly damit versus um … zu. Zwecks + noun corresponds to the formal „for the purpose of“.", "example": "… so that mothers could return to work quickly. ≙ …, damit Mütter rasch in den Betrieb zurückkehren konnten." },
+        "ta": { "transfer": "anders", "text": "தமிழில் நோக்கத்தைச் சொல்ல -வதற்காக என்பதே போதும்; எழுவாய் அதே ஆளா வேறு ஆளா என்பது வடிவத்தை மாற்றுவதில்லை. ஜெர்மனில் அதுதான் தீர்மானிக்கிறது: எழுவாய் வேறு என்றால் damit, அதே என்றால் um … zu.", "example": "தாய்மார்கள் விரைவில் வேலைக்குத் திரும்புவதற்காக ≙ damit Mütter rasch in den Betrieb zurückkehren konnten" },
+        "merke": "Frag dich bei jedem Zweck: Hat der Nebensatz ein eigenes Subjekt? Dann damit (so that), sonst um … zu (in order to)."
+      },
       "lead": "Nach der Diskussion schreibt Carla für die Fachschaftszeitung einen kurzen Text über das, was Frau Brandt erzählt hat. Wähle für jede Lücke das passende Wort.",
       "text": "Als Gerda Brandt ins Berufsleben eintrat, war es in der DDR selbstverständlich, dass Frauen einen Beruf {1}. Der Staat war {2} ihre Arbeitskraft angewiesen und baute Krippen und Kindergärten, {3} Mütter rasch in den Betrieb zurückkehren konnten. In der Bundesrepublik {4} galt lange das Leitbild der Hausfrau: Die Berufstätigkeit einer Ehefrau war gesetzlich an ihre Pflichten in der Familie gebunden, und erst 1977 wurde diese Vorschrift außer Kraft gesetzt.\n\nGleichberechtigt waren die Frauen im Osten {5} nicht. {6} ihrer vollen Stelle blieb der Haushalt meist an ihnen hängen, und in den höchsten Ämtern des Staates waren sie kaum {7}.\n\nMehr als dreißig Jahre nach der Wiedervereinigung treten die Unterschiede noch immer deutlich in Erscheinung: Im Osten arbeiten Mütter häufiger in Vollzeit, {8} sie im Westen öfter eine Teilzeitstelle haben, und die Lohnlücke {9} in den östlichen Bundesländern deutlich kleiner aus. {10} lässt sich ablesen, wie lange politische Entscheidungen nachwirken und welche Auswirkungen sie auf den Alltag ganzer Generationen haben.",
       "gaps": [
@@ -1039,6 +1074,11 @@
       "type": "wortschatz",
       "title": "Wörter in Aktion: von, für, gegen",
       "minutes": 6,
+      "bruecke": {
+        "en": { "transfer": "anders", "text": "English often drops the reflexive that German insists on: people „exchange views“, but sie tauschen sich aus. The prepositions after adjectives and nouns shift too: disappointed with is enttäuscht von, resistant to is resistent gegen, relationship with is Verhältnis zu.", "example": "resistant to facts ≙ resistent gegen Fakten" },
+        "ta": { "transfer": "aehnlich", "text": "sich என்பதற்குத் தமிழில் நெருக்கமானது துணை வினை கொள்: பகிர்ந்துகொள்ளுதல் (sich austauschen), நிறுத்திக்கொள்ளுதல் (sich beschränken). செயல் செய்பவரையே சேர்கிறது என்ற உணர்வு இரண்டிலும் உண்டு. ஆனால் எந்த ஜெர்மன் வினை sich கேட்கிறது என்பதைத் தனித்தனியாகக் கற்க வேண்டும்.", "example": "Meena-வும் Anjali-யும் தங்கள் குடும்பங்களைப் பற்றிப் பகிர்ந்துகொள்கிறார்கள். ≙ Meena und Anjali tauschen sich über ihre Familien aus." },
+        "merke": "Wo du im Tamil கொள் an das Verb hängst, lohnt sich im Deutschen die Frage nach „sich“. Die Präposition lernst du gleich mit: sich austauschen über, sich beschränken auf, sich begnügen mit."
+      },
       "lead": "Nach dem Podium geht das Leben in der WG weiter. Wähle das Wort, das die feste Verbindung vollständig macht.",
       "items": [
         {
@@ -1148,6 +1188,11 @@
       "type": "sprechen",
       "title": "Stellung nehmen in zwei Minuten",
       "minutes": 6,
+      "bruecke": {
+        "en": { "transfer": "gleich", "text": "A short opinion statement works as in an English debate or exam answer: position first, two reasons, one example, a conceded counterpoint, a closing line. „One could object that … Nevertheless …“ is the same move as „Man könnte einwenden, dass … Dennoch …“.", "example": "That’s true, but it is only half the truth. ≙ Das stimmt zwar, aber es ist nur die halbe Wahrheit." },
+        "ta": { "transfer": "aehnlich", "text": "பட்டிமன்றத்தில் பேசுபவர் தன் நிலையை முதலிலேயே சொல்லி, காரணம் காட்டி, எதிர்க் கருத்தை எடுத்து மறுப்பார்; இங்கேயும் அதே படிகள். வேறுபாடு நடையில்: ஜெர்மன் Stellungnahme சுருக்கமாகவும் அலங்காரம் இல்லாமலும் இருக்கும்; ஒவ்வொரு படியும் ஓர் இணைப்புச் சொல்லால் (denn, dennoch, trotz) காட்டப்படும்.", "example": "அது உண்மைதான், ஆனால் அது பாதி உண்மை மட்டுமே. ≙ Das stimmt zwar, aber es ist nur die halbe Wahrheit." },
+        "merke": "Den Ablauf kennst du aus der பட்டிமன்றம் und aus englischen Debatten: Position, Gründe, Einwand, Schluss. Im Deutschen zeigst du jeden Schritt mit einem Konnektor und bleibst kurz und sachlich."
+      },
       "task": "Zum Schluss bittet Carla das Publikum um kurze Stellungnahmen zu einer These: „Gleichberechtigung entscheidet sich nicht im Gesetzbuch, sondern im Alltag.“ Du meldest dich. Nimm in etwa zwei Minuten Stellung.",
       "points": [
         "Sag zuerst klar, ob du der These zustimmst, teilweise zustimmst oder widersprichst.",
@@ -1180,6 +1225,11 @@
       "type": "diktat",
       "title": "Fünf Sätze vom Podium",
       "minutes": 6,
+      "bruecke": {
+        "en": { "transfer": "anders", "text": "English capitalises only names and sentence beginnings, so your hand will want to write „verbot“ or „wandel“. German capitalises every noun, including adjectives used as nouns: beim Alten.", "example": "Everything stayed the same. ≙ Alles blieb beim Alten." },
+        "ta": { "transfer": "fehlt", "text": "தமிழ் எழுத்தில் பெரிய எழுத்து, சிறிய எழுத்து என்ற வேறுபாடே இல்லை. இங்கே ஆங்கிலப் பழக்கத்திலிருந்து தொடங்கி ஒரு விதியைச் சேர்த்துக்கொள்: ஜெர்மனில் ஒவ்வொரு பெயர்ச்சொல்லும் பெரிய எழுத்தில் தொடங்கும் (Verbot, Mitgift, Wandel)." },
+        "merke": "Schreib jedes Nomen groß, nicht nur Namen wie im Englischen. Prüf nach dem Diktat jedes Wort, vor dem ein Artikel stehen könnte: das Verbot, der Wandel, beim Alten."
+      },
       "lead": "Hör genau hin, wo die Sprecherin eine Pause macht. Dort steht meistens ein Komma.",
       "sentences": [
         "Trotz des Verbots wird die Mitgift vielerorts noch immer erwartet.",
@@ -1200,6 +1250,11 @@
       "type": "wortschatz",
       "title": "Wörter in Aktion: feste Verbindungen",
       "minutes": 6,
+      "bruecke": {
+        "en": { "transfer": "anders", "text": "The nouns translate, the verbs often do not. English makes an effort, German „gives“ it: sich Mühe geben. Interest is aroused in English and „woken“ in German: Interesse wecken. The closest matches here are provide proof (den Beweis liefern) and be under suspicion (unter Verdacht stehen).", "example": "to make an effort ≠ Mühe machen (richtig: sich Mühe geben)" },
+        "ta": { "transfer": "anders", "text": "தமிழில் முயற்சியை „எடுக்கிறோம்“, ஜெர்மனில் „கொடுக்கிறோம்“ (sich Mühe geben); ஆர்வத்தைத் „தூண்டுகிறோம்“, ஜெர்மனில் „எழுப்புகிறோம்“ (Interesse wecken). பெயர்ச்சொல் ஒன்றுதான், வினை மொழிக்கு மொழி மாறுகிறது. அதனால் தமிழ் வினையை அப்படியே மொழிபெயர்க்காதே.", "example": "முயற்சி எடுத்தல் ≙ sich Mühe geben" },
+        "merke": "Übersetz bei festen Verbindungen nie das Verb aus dem Englischen oder Tamil. Merk dir das deutsche Bild: Mühe gibt man sich, Interesse weckt man, unter Verdacht steht man."
+      },
       "lead": "Nomen-Verb-Verbindungen und Verben mit Präfix aus dieser Lektion, diesmal im WG-Alltag.",
       "items": [
         {
@@ -1303,6 +1358,11 @@
       "type": "schreiben",
       "title": "Gesetzbuch oder Küchentisch?",
       "minutes": 25,
+      "bruecke": {
+        "en": { "transfer": "gleich", "text": "This is the argumentative essay you know from English: introduction with thesis, arguments for, limits and counter-arguments, clear conclusion. Linking words do the same job (zunächst, gleichwohl, deshalb). New is the German taste for nouns with prepositions: wegen dieser ungleichen Verteilung.", "example": "In my view, they are not enough. ≙ Meiner Ansicht nach tun sie das nicht." },
+        "ta": { "transfer": "aehnlich", "text": "பள்ளியில் எழுதிய கட்டுரையின் அமைப்பு இங்கே அப்படியே பயன்படும்: முன்னுரை, பொருளுரை, முடிவுரை. வேறுபாடு: ஜெர்மன் Stellungnahme-இல் உன் கருத்தை முன்னுரையிலேயே நேரடியாகச் சொல்ல வேண்டும் (Meiner Ansicht nach …); அலங்கார நடை தேவையில்லை, இரு பக்கத்தையும் எடைபோடுவதே முக்கியம்." },
+        "merke": "Der Aufbau ist dir vertraut: முன்னுரை, பொருளுரை, முடிவுரை wie im Schulaufsatz. Sag deine These gleich am Anfang und verbinde die Argumente mit Konnektoren aus allen drei Gruppen."
+      },
       "kind": "Stellungnahme (Erörterung) für die Fachschaftszeitung",
       "task": "Die Fachschaftszeitung sammelt nach der Podiumsdiskussion kurze Beiträge zu der Frage: „Reichen gleiche Rechte auf dem Papier aus?“ Schreib eine Stellungnahme.",
       "points": [

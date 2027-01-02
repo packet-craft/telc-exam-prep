@@ -59,6 +59,11 @@
       "type": "grammatik",
       "title": "Partizipien als Attribute",
       "minutes": 18,
+      "bruecke": {
+        "en": { "transfer": "anders", "text": "English puts only a bare participle before the noun (the waiting visitors, a used bike). As soon as it has additions, the whole group moves behind the noun: the temple built in the 11th century, the façade to be restored. German keeps everything in front.", "example": "the temple built in the 11th century ≙ der im 11. Jahrhundert errichtete Tempel" },
+        "ta": { "transfer": "aehnlich", "text": "இது தமிழின் பெயரெச்சத் தொடரேதான்: விவரங்கள் எல்லாம் பெயருக்கு முன்னால். காத்திருக்கும் ≙ wartend, கட்டப்பட்ட ≙ errichtet, புதுப்பிக்கப்பட வேண்டிய ≙ zu restaurierend. வேறுபாடு இரண்டு: ஜெர்மன் Partizip பெயரடை போல விகுதி ஏற்கும்; Partizip II செயப்பாட்டுப் பொருள் தருவதால் „அஞ்சலி கவனிக்காத“ என்பது von Anjali übersehen ஆகிறது.", "example": "11-ஆம் நூற்றாண்டில் கட்டப்பட்ட கோயில் ≙ der im 11. Jahrhundert errichtete Tempel" },
+        "merke": "Denk hier tamilisch, nicht englisch: Alles steht vor dem Nomen, wie bei கட்டப்பட்ட கோயில். Vergiss nur die Adjektivendung am Partizip nicht."
+      },
       "explanation": "In Sachtexten über Kunst, Geschichte und Architektur wird viel Information vor das Nomen gepackt: „der im 11. Jahrhundert errichtete Tempel“. Das Partizip steht dabei wie ein Adjektiv vor dem Nomen und bekommt auch dessen Endung. Man nennt das ein Partizipialattribut.\n\nJedes Partizipialattribut lässt sich in einen Relativsatz auflösen. Beim Lesen hilft dir das, lange Nominalgruppen zu verstehen. Beim Schreiben machst du deinen Text dichter und sachlicher, wenn du umgekehrt einen Relativsatz in ein Partizipialattribut verwandelst.",
       "rules": [
         { "rule": "Partizip I (Infinitiv + d) + Adjektivendung: aktiv, die Handlung läuft gleichzeitig", "example": "die wartenden Besucher (= die Besucher, die warten) · ein alles überragender Turm" },
@@ -112,6 +117,11 @@
       "type": "wortschatz",
       "title": "Wörter in Aktion: WG-Leben",
       "minutes": 6,
+      "bruecke": {
+        "en": { "transfer": "aehnlich", "text": "Here English often guesses right: profit from ≙ profitieren von, invite to ≙ einladen zu, useful for ≙ nützlich für. It fails with the rest: doubts about is Zweifel an, consideration for is Rücksicht auf, and shrink from is zurückschrecken vor, the vor that goes with fear and protection.", "example": "to profit from the rehearsal ≙ von der Generalprobe profitieren" },
+        "ta": { "transfer": "anders", "text": "தமிழில் „பிறந்தநாளுக்கு அழை“, „நடைப்பயணத்துக்குப் பயனுள்ளது“ இரண்டிலும் அதே -க்கு; ஜெர்மன் அதை zu, für என்று பிரிக்கிறது. ஆகவே தமிழ் வேற்றுமையை வைத்து Präposition-ஐ ஊகிக்க முடியாது. ஒரு உதவி: அச்சம், தயக்கம், பாதுகாப்பு தொடர்பான சொற்களுடன் பெரும்பாலும் vor வரும் (zurückschrecken vor).", "example": "பிறந்தநாளுக்கு அழைத்தல் ≙ zum Geburtstag einladen (zu + Dat.)" },
+        "merke": "Bei „von“, „zu“ und „für“ darfst du hier dem Englischen trauen, bei „an“, „auf“ und „vor“ nicht. Merk dir: Angst, Schutz und Zurückschrecken stehen mit „vor“ + Dativ."
+      },
       "lead": "Zehn Sätze aus dem Alltag in der Südvorstadt. Meistens fehlt die Präposition, manchmal das Verb.",
       "items": [
         { "text": "Wer nachts noch lernt, sollte Rücksicht {auf} die Mitbewohner nehmen.", "card": "nv-053", "explanation": "Rücksicht nehmen auf + Akk. = an andere denken und sie nicht stören." },
@@ -191,6 +201,11 @@
       "type": "aussprache",
       "title": "Stein auf Stein",
       "minutes": 6,
+      "bruecke": {
+        "en": { "transfer": "aehnlich", "text": "English starts words with st, sp and str all the time (stone, speech, street), so the cluster without a helper vowel is a skill you own. Two changes: German begins it with the sh of ship, and pf is new. Build pf from cupful said fast, with no gap between p and f.", "example": "stone, speech ≙ Stein, Sprache (am Anfang mit sch gesprochen)" },
+        "ta": { "transfer": "fehlt", "text": "தமிழ்ச் சொற்கள் மெய்க்கூட்டத்தில் தொடங்குவதில்லை; அதனால்தான் „இஸ்கூல்“ போல முன்னால் ஓர் உயிர் ஒட்டிக்கொள்கிறது. ஆனால் சொல்லின் நடுவில் இந்த ஒலிக்கூட்டம் உனக்குத் தெரியும்: கஷ்டம், புஷ்பம். அவற்றின் ஷ்ட, ஷ்ப பகுதியை மட்டும் தனியே சொல்லிப் பழகு. pf-க்கு ப் என்று உதடு மூடி, திறக்கும்போதே ஃப.", "example": "கஷ்டம் என்பதில் உள்ள ஷ்ட ≙ St in Stein, Stufe" },
+        "merke": "Den Anfang von „Stein“ hast du schon im Mund: Es ist das ஷ்ட aus கஷ்டம், nur ohne Vokal davor. Englisch hilft dir bei der Gruppe (stone), aber denk an das sch."
+      },
       "focus": "Konsonantenhäufungen und pf, sp, st",
       "explanation": "Die Sprache der Architektur ist voller Konsonanten: Stein, Skulptur, Strebepfeiler, Schnitzwerk. Im Tamil beginnen einheimische Wörter nicht mit mehreren Konsonanten, deshalb schiebt man leicht einen kleinen Vokal ein: „Is-tein“ oder „Sa-tein“ statt „Stein“. Im Malayalam sind Konsonantengruppen zwar geläufig, aber st und sp werden dort mit einem s gesprochen.\n\nIm Deutschen gilt: Am Anfang eines Wortes oder Wortstamms spricht man st als „scht“ und sp als „schp“ (Stein, Sprache, Baustein). Im Wortinneren und am Wortende bleibt es bei „s-t“ (Fenster, Kunst). Der Laut pf existiert in beiden Sprachen nicht: Er ist ein einziger Laut, kein p mit einem f danach.",
       "tip": "Für „scht“: Halte ein langes „sch“ und lass die Zungenspitze dann ohne Pause an den Zahndamm springen. Dazwischen darf kein Vokal zu hören sein, und auch davor nicht. Für pf: Schließ die Lippen wie beim p und öffne sie nicht ganz, sondern lass die Luft sofort zwischen Unterlippe und oberen Schneidezähnen entweichen.",
@@ -220,6 +235,11 @@
       "type": "luecken",
       "title": "Marmor, Holz und Endungen",
       "minutes": 7,
+      "bruecke": {
+        "en": { "transfer": "aehnlich", "text": "English adjectives take no endings, so the endings themselves are new. What you can transfer is the missing article: English also says of white marble and high ceilings with no article. Exactly there the German adjective must show the case: aus weißem Marmor, hohe Decken.", "example": "built of white marble ≙ aus weißem Marmor errichtet" },
+        "ta": { "transfer": "fehlt", "text": "தமிழில் Artikel இல்லை, பெயரடையும் மாறாது; எனவே நேரடி ஒப்புமை கிடையாது. பிடித்துக்கொள்ள ஒன்று: „பளிங்கால்“ என்பதில் உருபு பெயரின் இறுதியில் வருகிறது; ஜெர்மனில் Artikel இல்லாதபோது அந்த அடையாளம் (dem-இன் -em) பெயரடையில் வருகிறது. Artikel வேண்டுமா என்பதற்கு ஆங்கிலத்தைக் கேள்.", "example": "வெள்ளைப் பளிங்கால் கட்டப்பட்டது ≙ aus weißem Marmor errichtet" },
+        "merke": "Wo im Englischen kein Artikel steht (Material, unbestimmter Plural), fehlt er meist auch im Deutschen. Dann hängst du die Artikelendung ans Adjektiv: dem → weißem."
+      },
       "lead": "Wer Bauwerke beschreibt, braucht viele Adjektive, oft ohne Artikel. Dann trägt das Adjektiv die Endung des Artikels. In den anderen Sätzen fehlt eine Präposition.",
       "items": [
         { "text": "Der Meenakshi-Tempel besitzt vierzehn hoh{e} Tortürme mit unzählig{en} bunt{en} Figuren.", "explanation": "Akkusativ Plural ohne Artikel: -e. mit + Dativ Plural ohne Artikel: -en, -en." },
@@ -240,6 +260,11 @@
       "type": "sprachbausteine",
       "title": "Gerettete Fassaden",
       "minutes": 8,
+      "bruecke": {
+        "en": { "transfer": "anders", "text": "English has one when for three German words. Use als for a single period in the past (gap 2), wenn for whenever or if, and wann only in questions. English gives no signal, so test with whenever: if it does not fit and the time is past, choose als.", "example": "when the city grew rapidly ≙ als die Stadt rasant wuchs (nicht: wenn, wann)" },
+        "ta": { "transfer": "aehnlich", "text": "ஆங்கிலத்தின் when போல அல்லாமல், தமிழ் இங்கே ஜெர்மனைப் போலவே பிரிக்கிறது: கேள்விக்கு „எப்போது“ (wann), கடந்த காலத்தில் ஒருமுறை நடந்ததற்கு „வளர்ந்தபோது“ (als), திரும்பத் திரும்ப நடப்பதற்கும் நிபந்தனைக்கும் „வளரும்போதெல்லாம்“, „வளர்ந்தால்“ (wenn).", "example": "நகரம் வேகமாக வளர்ந்தபோது ≙ als die Stadt rasant wuchs" },
+        "merke": "Für „when“ brauchst du drei deutsche Wörter. Frag dich auf Tamil: எப்போது? ist „wann“, einmal in der Vergangenheit (-போது) ist „als“, jedes Mal oder falls ist „wenn“."
+      },
       "lead": "Jonas hat für Anjali einen kurzen Text über die Leipziger Gründerzeithäuser herausgesucht. Wähle für jede Lücke das passende Wort.",
       "text": "Wer durch die Leipziger Südvorstadt oder das Waldstraßenviertel spaziert, dem fallen sofort die hohen, reich verzierten Fassaden {1}. Sie stammen aus der Gründerzeit, also aus den Jahrzehnten nach 1871, {2} die Stadt durch Handel, Messe und Industrie rasant wuchs. Dieser Wohlstand war die Voraussetzung für einen regelrechten Bauboom: Innerhalb kurzer Zeit entstanden ganze Viertel, {3} Häuser sich durch Stuck, Erker und hohe Decken auszeichnen.\n\nNach dem Zweiten Weltkrieg blieben viele dieser Gebäude zwar stehen, wurden {4} jahrzehntelang kaum gepflegt. Ende der 1980er-Jahre war ein beträchtlicher Teil der Altbauten {5} Verfall bedroht. Manche Straßenzüge sollten sogar abgerissen {6}.\n\nErst nach 1990 wuchs das Bewusstsein für den Wert der alten Häuser, und man begann, sie nach und nach zu sanieren, obwohl die Stadt zunächst einen deutlichen Rückgang der Einwohnerzahl verzeichnete. Heute {7} Leipzig als eine der Städte mit den meisten erhaltenen Gründerzeithäusern in Deutschland. Die sanierten Wohnungen sind so begehrt, {8} die Mieten deutlich gestiegen sind. {9} profitieren nicht alle von dieser Entwicklung: Wer wenig verdient, ist oft gezwungen, in ein anderes Viertel {10}.",
       "gaps": [
@@ -262,6 +287,11 @@
       "type": "wortschatz",
       "title": "Wörter in Aktion: Starke Wörter",
       "minutes": 6,
+      "bruecke": {
+        "en": { "transfer": "gleich", "text": "These are written-register words, and English has a matching tier: keineswegs ≙ by no means, vielmehr ≙ rather, obgleich ≙ a formal although. Save them for essays, as you would in English. Mind the syntax: obgleich sends the verb to the end, vielmehr in first position is followed directly by the verb.", "example": "The old building is by no means dilapidated. ≙ Der Altbau ist keineswegs baufällig." },
+        "ta": { "transfer": "aehnlich", "text": "இவை எழுத்து நடைச் சொற்கள். தமிழில் „இருந்தாலும்“ என்று பேசி „இருந்தபோதிலும்“ என்று எழுதுவது போல, obwohl பேச்சுக்கு, obgleich எழுத்துக்கு. keineswegs ≙ எவ்விதத்திலும் இல்லை, vielmehr ≙ மாறாக. -போதிலும் வாக்கிய இறுதியில் வருவது போல obgleich-வாக்கியத்திலும் வினை கடைசியில்.", "example": "நினைவுச்சின்னம் மிகப் பெரியதாக இருந்தபோதிலும் ≙ Obgleich das Denkmal riesig ist" },
+        "merke": "Behandle „obgleich“, „keineswegs“ und „vielmehr“ wie „by no means“ im Englischen oder wie Schrifttamil: gut im Aufsatz, fremd am Küchentisch."
+      },
       "lead": "Diese Wörter machen Sachtexte genauer. Welches passt in den Satz?",
       "items": [
         { "text": "Nach 1990 verzeichnete Leipzig zunächst einen deutlichen {Rückgang} der Einwohnerzahl.", "choices": ["Rückgang", "Rückweg", "Rücktritt"], "card": "ws-n-019", "explanation": "der Rückgang = die Abnahme. Typisch: einen Rückgang verzeichnen." },
@@ -281,6 +311,11 @@
       "type": "muendlich",
       "title": "So klingt’s natürlich: Erst zeigen, dann erklären",
       "minutes": 6,
+      "bruecke": {
+        "en": { "transfer": "gleich", "text": "Spoken English works the same way: name the thing first, then add facts in short sentences, and point with that and up there. German der, die, das at the start of a sentence does the job of English that or that one, and like that one it sounds rude for a person standing next to you.", "example": "See the tower in the photo? That’s from 1010. ≙ Siehst du den Turm auf dem Foto? Der ist von 1010." },
+        "ta": { "transfer": "anders", "text": "தமிழில் பேசும்போதும் நீண்ட பெயரெச்சத் தொடர் இயல்புதான்; ஜெர்மன் பேச்சில் அது புத்தக நடை, எனவே அதைப் பிரித்துச் சொல். மற்றவை பேச்சுத் தமிழ் போலவே: „அது 1010-ல கட்டினது“, „அங்க மேல பாரு“. பக்கத்தில் நிற்பவரை „அவ“ என்றால் மரியாதைக் குறைவு; die என்பதும் அப்படியே.", "example": "அந்தக் கோபுரம் பாத்தியா? அது 1010-ல கட்டினது. ≙ Siehst du den Turm? Der ist von 1010." },
+        "merke": "Beim Schreiben darfst du tamilisch bauen (alles vor das Nomen), beim Sprechen machst du es wie im Englischen: erst die Sache nennen, dann „Der ist …“, „Die sind …“."
+      },
       "intro": "In Anjalis Handout stehen Gruppen wie „der um 1010 unter Rajaraja I. vollendete Tempel“. Gedruckt ist das elegant, gesprochen kommt kaum jemand mit: Die Zuhörer müssen bis zum Nomen warten und wissen so lange nicht, wovon die Rede ist. Wer frei spricht, nennt deshalb zuerst die Sache und liefert die Informationen in kleinen Portionen nach. Das gilt schon im Vortrag und erst recht in der WG-Küche.",
       "tips": [
         { "tip": "Erst das Nomen, dann die Information", "text": "Lös lange Partizipialattribute beim Sprechen auf, entweder in einen Relativsatz oder gleich in zwei Hauptsätze. Im Handout und im Prüfungstext bleibt das Attribut dagegen die bessere Wahl.", "steif": "Die mit Tausenden bunten Figuren bedeckten Tortürme sieht man schon von Weitem.", "locker": "Die Tortürme sieht man schon von Weitem. Die sind mit Tausenden bunten Figuren bedeckt." },
@@ -303,6 +338,11 @@
       "type": "satzbau",
       "title": "Lange Nominalgruppen bauen",
       "minutes": 6,
+      "bruecke": {
+        "en": { "transfer": "anders", "text": "English gives the noun first, then the participle, then its additions: the criticism levelled at the design. German runs the same pieces in reverse, inside a bracket that opens with the article and closes with the noun. Read a German group backwards from the noun and you get the English order.", "example": "the criticism levelled at the design ≙ die an dem Entwurf geübte Kritik" },
+        "ta": { "transfer": "aehnlich", "text": "சொல் வரிசை தமிழில் அப்படியே உள்ளது. வேறுபாடு சட்டகத்தில்: ஜெர்மன் தொடரை Präposition + Artikel திறந்து வைக்கிறது (Auf die …), பெயர் அதை மூடுகிறது; தமிழில் வேற்றுமை உருபு கடைசியில், பெயருக்குப் பின்தான் வரும். எனவே முதலில் Artikel-ஐ வைத்துவிட்டு, பிறகு தமிழ் வரிசையில் நிரப்பு.", "example": "வடிவமைப்பின் மீது வைக்கப்பட்ட விமர்சனம் ≙ die an dem Entwurf geübte Kritik" },
+        "merke": "Setz zuerst den Artikel, füll dann die Gruppe in tamilischer Reihenfolge und schließ mit Partizip und Nomen. Zur Kontrolle lies sie vom Nomen rückwärts: So erhältst du die englische Reihenfolge."
+      },
       "lead": "Im Partizipialattribut steht alles, was zum Partizip gehört, zwischen Artikel und Partizip. Erst danach kommt das Nomen. Bau die Sätze zusammen.",
       "items": [
         { "parts": ["Der um 1010", "vollendete Tempel", "gehört", "seit 1987", "zum Welterbe."], "explanation": "Artikel + Zeitangabe + Partizip II + Nomen bilden zusammen Position 1, dann folgt das Verb." },
@@ -351,6 +391,11 @@
       "type": "wortschatz",
       "title": "Wörter in Aktion: Sitzungsdeutsch",
       "minutes": 6,
+      "bruecke": {
+        "en": { "transfer": "aehnlich", "text": "English office style uses the same trick of swapping a plain verb for noun plus verb: with reference to your talk, take into consideration, reach an agreement, keep the minutes. The register transfers, the verbs do not: minutes are kept, but ein Protokoll is led (führen).", "example": "to keep the minutes ≠ ein Protokoll halten (richtig: ein Protokoll führen)" },
+        "ta": { "transfer": "aehnlich", "text": "தமிழ் அலுவலகக் கடித நடையும் இப்படித்தான்: „சொல்கிறேன்“ என்பதற்குப் பதில் „தெரிவித்துக்கொள்கிறேன்“, „பார்ப்போம்“ என்பதற்குப் பதில் „கவனத்தில் கொள்ளப்படும்“. in Kenntnis setzen, Berücksichtigung finden அதே அலுவல் தொனி. நண்பர்களிடம் இப்படிப் பேசினால் தமிழில் போலவே சிரிப்புதான் வரும்.", "example": "குடியிருப்போரின் விருப்பங்கள் பெரிதாகக் கவனத்தில் கொள்ளப்படவில்லை. ≙ Die Wünsche der Anwohner fanden kaum Berücksichtigung." },
+        "merke": "Diese Wendungen sind Amtsdeutsch, so wie தெரிவித்துக்கொள்கிறேன் Amtstamil ist. Benutze sie in förmlichen Mails und sag im Gespräch einfach „informieren“ oder „berücksichtigen“."
+      },
       "lead": "So klingt es in Protokollen, Rundmails und Seminarsitzungen. Ergänze das fehlende Wort.",
       "items": [
         { "text": "In der Seminarsitzung {führt} heute Anjali das Protokoll.", "choices": ["führt", "treibt", "leistet"], "card": "nv-008", "explanation": "ein Protokoll führen = mitschreiben, was besprochen und beschlossen wird." },
@@ -384,6 +429,11 @@
       "type": "schreiben",
       "title": "Ein Bauwerk, das mich beeindruckt",
       "minutes": 25,
+      "bruecke": {
+        "en": { "transfer": "aehnlich", "text": "When a ruler commissions a building, English says had it built or had the complex extended. German uses lassen with an infinitive at the end: ließen die Anlage erweitern. Same idea, but an infinitive where English has a participle, and the verb is never haben.", "example": "The Nayak rulers had the complex extended. ≙ Die Nayak-Herrscher ließen die Anlage erweitern." },
+        "ta": { "transfer": "aehnlich", "text": "கோயில் வரலாற்றில் தமிழ் „மன்னன் கட்டினான்“ என்பதையும் „கட்டுவித்தான்“ என்பதையும் பிரித்துச் சொல்லும் (பிறவினை). ஜெர்மனில் அதே பொருளுக்கு lassen + Infinitiv: ließen … erweitern. மன்னர் தாமே கல் சுமக்கவில்லை என்பதைக் காட்ட உன் கட்டுரையில் இதைப் பயன்படுத்து.", "example": "நாயக்க மன்னர்கள் கோயில் வளாகத்தை விரிவுபடுத்தச் செய்தனர். ≙ Die Nayak-Herrscher ließen die Anlage erweitern." },
+        "merke": "Wer bauen lässt, baut nicht selbst: Für கட்டுவித்தார் schreibst du „ließ … errichten“, mit dem Infinitiv am Satzende."
+      },
       "kind": "Kurzer Sachtext für eine Seminarbroschüre",
       "task": "Anjalis Seminar stellt eine kleine Broschüre zusammen: „Bauwerke, die uns geprägt haben“. Auch Gäste dürfen einen Text beisteuern. Stell ein Bauwerk vor, das dich beeindruckt.",
       "points": [

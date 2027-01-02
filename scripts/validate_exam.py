@@ -27,6 +27,57 @@ def text_ok(value):
     return isinstance(value, str) and value.strip() == value and value != ""
 
 
+TRANSFER = ("gleich", "aehnlich", "anders", "fehlt")
+TAMIL_RE = re.compile(r"[\u0b80-\u0bff]")
+
+
+def tamil_ok(value):
+    """A non-empty string that is really written in Tamil script."""
+    return text_ok(value) and len(TAMIL_RE.findall(value)) >= 2
+
+
+def check_bridge(where, bridge, errors):
+    """A 'bruecke': the same idea in English and in Tamil, whether it carries over, and a German takeaway."""
+    if not isinstance(bridge, dict):
+        errors.append(f"{where}: 'bruecke' must be an object with 'en', 'ta' and 'merke'")
+        return
+    for lang in ("en", "ta"):
+        side = bridge.get(lang)
+        if not isinstance(side, dict) or side.get("transfer") not in TRANSFER or not text_ok(side.get("text")):
+            errors.append(f"{where}: 'bruecke.{lang}' needs 'transfer' {TRANSFER} and 'text'")
+            continue
+        if "example" in side and not text_ok(side["example"]):
+            errors.append(f"{where}: 'bruecke.{lang}.example', when present, must be a non-empty string")
+        for field in side:
+            if field not in ("transfer", "text", "example"):
+                errors.append(f"{where}: 'bruecke.{lang}' has an unknown field '{field}'")
+        if len(side["text"]) > 600:
+            errors.append(f"{where}: 'bruecke.{lang}.text' is longer than 600 characters")
+        if lang == "ta" and not tamil_ok(side["text"]):
+            errors.append(f"{where}: 'bruecke.ta.text' must be written in Tamil")
+        if lang == "en" and TAMIL_RE.search(side["text"]):
+            errors.append(f"{where}: 'bruecke.en.text' must be written in English")
+    if not text_ok(bridge.get("merke")):
+        errors.append(f"{where}: 'bruecke.merke' must be a non-empty German sentence")
+    for field in bridge:
+        if field not in ("en", "ta", "merke"):
+            errors.append(f"{where}: 'bruecke' has an unknown field '{field}'")
+
+
+def check_bridges(where, bridges, keys, what, errors):
+    """'bruecken' of a deck or an exercise set: one bridge for each of its types or categories."""
+    if not isinstance(bridges, dict):
+        errors.append(f"{where}: 'bruecken' must be an object with one bridge per {what}")
+        return
+    for key in keys:
+        if key not in bridges:
+            errors.append(f"{where}: 'bruecken' has no bridge for the {what} '{key}'")
+    for key, bridge in bridges.items():
+        if key not in keys:
+            errors.append(f"{where}: 'bruecken' names '{key}', which is not a {what}")
+        check_bridge(f"{where}: bruecken.{key}", bridge, errors)
+
+
 def text_list(value, least=1):
     return isinstance(value, list) and len(value) >= least and all(text_ok(v) for v in value)
 
@@ -368,6 +419,8 @@ def check_items(where, items, errors, least=1):
 def check_training_step(where, step, errors):
     kind = step.get("type")
     n = 0
+    if "bruecke" in step:
+        check_bridge(where, step["bruecke"], errors)
     if kind == "info":
         need(where, step, ("text",), errors)
         if "rules" in step and not (isinstance(step["rules"], list) and step["rules"] and all(

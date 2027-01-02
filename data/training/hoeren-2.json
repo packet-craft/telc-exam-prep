@@ -305,6 +305,11 @@
      "type": "redemittel",
      "title": "Die Fragen der Moderation als Wegweiser",
      "minutes": 7,
+     "bruecke": {
+      "en": { "transfer": "gleich", "text": "English radio and podcast hosts steer an interview with the same moves: „Let’s turn to …“, „What does that mean in practice?“, „Critics argue that …“, „Finally, …“. One false friend: konkret means specifically or in practice, not „concrete“.", "example": "Critics argue that … ≙ Kritiker wenden ein, dass …" },
+      "ta": { "transfer": "gleich", "text": "தமிழ் நேர்காணல்களிலும் தொகுப்பாளர் இப்படித்தான் வழிநடத்துகிறார்: அடுத்த தலைப்புக்கு மாறுகிறார், விளக்கம் கேட்கிறார், … என்று சிலர் சொல்கிறார்களே என்று பிறர் கருத்தை முன்வைக்கிறார், இறுதிக் கேள்வி கேட்கிறார். அப்படி முன்வைக்கப்படும் கருத்து விருந்தினரின் கருத்து அல்ல என்பது இரண்டு மொழிகளிலும் ஒன்றே.", "example": "… என்று சிலர் சொல்கிறார்களே? ≙ Man hört oft, …" },
+      "merke": "Die Moderation führt wie in englischen und tamilischen Interviews: neues Thema, Nachfrage, Einwand, Schlussfrage. Ein Einwand mit „Kritiker wenden ein“ ist eine fremde Stimme, nicht die Meinung des Gastes."
+     },
      "intro": "Diese Wendungen sprichst du nicht selbst, du sollst sie wiedererkennen. Mit ihnen führt die Moderation durch das Gespräch. Jede zeigt dir, wo du in den Aufgaben bist.",
      "groups": [
       {
@@ -514,6 +519,11 @@
      "type": "redemittel",
      "title": "Korrekturen und Zugeständnisse heraushören",
      "minutes": 8,
+     "bruecke": {
+      "en": { "transfer": "gleich", "text": "English experts correct in the same two steps, and the grammar gives the same warning: „One might think …“ (Man könnte meinen, …) and „I had long assumed …“ (Ich hatte lange angenommen, …) both present a view that is about to be dropped. The answer comes after „In fact, however“.", "example": "One might think … In fact, however, … ≙ Man könnte meinen, … Tatsächlich aber …" },
+      "ta": { "transfer": "aehnlich", "text": "தமிழிலும் முதலில் பிறர் எண்ணத்தைச் சொல்லி, பிறகு ஆனால் உண்மையில் … என்று திருத்துகிறோம். நினைத்திருந்தேன் என்ற வடிவம் இப்போது அப்படி நினைக்கவில்லை என்பதை உணர்த்துவது போல, Ich hatte angenommen என்பதும் கைவிட்ட கருத்தைக் குறிக்கிறது. könnte போன்ற Konjunktiv வடிவம் மட்டும் தமிழில் இல்லை.", "example": "நீண்ட காலம் … என்று நினைத்திருந்தேன். ≙ Ich hatte lange angenommen, …" },
+      "merke": "Wie bei „One might think …, but in fact …“ steht die Antwort erst nach der Wende. Konjunktiv („könnte“) und Plusquamperfekt („hatte angenommen“) sagen dir: Das gilt nicht mehr."
+     },
      "intro": "Fachleute sagen selten einfach „ja“ oder „nein“. Sie geben erst eine fremde oder frühere Ansicht wieder und korrigieren sie dann, oder sie räumen etwas ein und widersprechen danach. Die Antwort auf die Aufgabe steckt fast immer im zweiten Teil.",
      "groups": [
       {

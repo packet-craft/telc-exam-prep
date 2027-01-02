@@ -225,6 +225,8 @@
             el("span", { class: "page-no" }, "Seite " + n + " / " + steps.length)),
           el("h1", { lang: "de" }, step.title),
           el("p", { class: "mood" }, t.mood + (step.minutes ? " · ca. " + step.minutes + " Min." : ""))));
+      // Explaining steps place their bridge themselves, next to the explanation; elsewhere it comes folded before the task.
+      if (step.bruecke && !OWN_BRIDGE[step.type]) box.appendChild(App.bridge(step.bruecke, { closed: true }));
       box.appendChild(RENDER[step.type](step));
       if (step.sagmal) box.appendChild(el("aside", { class: "sagmal" },
         el("b", null, App.icon("chat"), "Sag’s locker"), el("span", { lang: "de" }, step.sagmal)));
@@ -237,7 +239,7 @@
       return function (right, total) { complete(step, { right: right, total: total }); };
     }
 
-    var RENDER = {};
+    var RENDER = {}, OWN_BRIDGE = { grammatik: 1, muendlich: 1, aussprache: 1 };
 
     // A scene of the story. Expressions from the cards can be tapped.
     RENDER.story = function (step) {
@@ -258,6 +260,7 @@
           var back = el("span", { class: "flip-back", hidden: true },
             el("b", { lang: "de" }, card.back), card.example ? el("small", { lang: "de" }, card.example) : null,
             card.en ? el("small", { class: "en", lang: "en" }, card.en) : null,
+            card.ta ? el("small", { class: "ta", lang: "ta" }, card.ta) : null,
             card.register ? el("small", { class: "reg" }, Decks.REGISTERS[card.register].label +
               (card.alt && card.alt.length ? ". Im Gespräch eher: " + card.alt.join(" · ") : "")) : null);
           var b = el("button", { class: "flip", type: "button", "aria-expanded": "false" },
@@ -307,6 +310,7 @@
             })))) : null,
           step.tip ? el("div", { class: "notice" }, el("b", null, "Merkhilfe: "), el("span", { lang: "de" }, step.tip)) : null),
         step.spoken ? spokenBox(step.spoken) : null,
+        App.bridge(step.bruecke),
         Tasks.block({ title: "Jetzt du", lead: step.lead || "Ergänze die Lücken.", items: step.items, onDone: scoreDone(step) }));
     };
 
@@ -346,6 +350,7 @@
       return el("div", null,
         el("div", { class: "panel" }, texts(step.intro),
           el("p", { class: "muted small" }, "Alles hier gilt fürs Sprechen und für Chats. In der Prüfung und in formellen Mails schreibst du die linke Fassung.")),
+        App.bridge(step.bruecke),
         el("ol", { class: "tips" }, step.tips.map(function (t) {
           return el("li", { class: "panel" },
             el("h3", { lang: "de" }, t.tip),
@@ -629,6 +634,7 @@
           el("div", { class: "chips" }, el("span", { class: "chip tinted" }, "Schwerpunkt: " + step.focus)),
           el("div", { style: "margin-top:0.7rem" }, texts(step.explanation)),
           step.tip ? el("div", { class: "notice" }, el("b", null, "So geht’s: "), el("span", { lang: "de" }, step.tip)) : null),
+        App.bridge(step.bruecke),
         el("p", { class: "muted small" }, canRecord
           ? "Hör zu, sprich nach und nimm dich auf. Die Aufnahme bleibt auf deinem Gerät und wird nicht gespeichert."
           : "Hör zu und sprich laut nach. Dein Browser kann hier keine Aufnahme machen."),

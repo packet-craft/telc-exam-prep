@@ -43,6 +43,11 @@
       "type": "zuordnen",
       "title": "Uni-Deutsch",
       "minutes": 3,
+      "bruecke": {
+        "en": { "transfer": "aehnlich", "text": "Much campus vocabulary is shared Latin: Immatrikulation is ‘matriculation’, Semester and Seminar are the same words. But c. t. and s. t. have no English counterpart, and Hausarbeit here is a term paper, not housework.", "example": "fellow student ≙ die Kommilitonin" },
+        "ta": { "transfer": "aehnlich", "text": "நீளமான ஜெர்மன் கூட்டுச்சொற்களில் முக்கியச் சொல் கடைசியில் வரும்; தமிழிலும் அப்படித்தான். Vorlesungsverzeichnis என்பதை ‘விரிவுரைப் பட்டியல்’ என்று பின்னாலிருந்து புரிந்துகொள்ளலாம். c. t. போன்ற வழக்கம் நம் கல்லூரிகளில் இல்லை.", "example": "பல்கலைக்கழக நூலகம் ≙ die Universitätsbibliothek" },
+        "merke": "Lies lange Uni-Wörter von hinten, wie im Tamil: Das letzte Wort sagt, was es ist. Die lateinischen Wörter kennst du oft schon aus dem Englischen."
+      },
       "lead": "Acht Wörter, die du in der ersten Woche hörst. Was gehört zusammen?",
       "pairs": [
         ["die Immatrikulation", "die offizielle Einschreibung an einer Hochschule"],
@@ -60,6 +65,11 @@
       "type": "grammatik",
       "title": "Nominalstil und Verbalstil",
       "minutes": 15,
+      "bruecke": {
+        "en": { "transfer": "aehnlich", "text": "Academic and official English compresses in the same way: a clause becomes a noun with a preposition (because she is ill → due to illness; after she enrolled → after enrolment). German additionally marks a case after the preposition and an ending on the adjective.", "example": "Due to illness, office hours are cancelled. ≙ Wegen einer Erkrankung fällt die Sprechstunde aus." },
+        "ta": { "transfer": "aehnlich", "text": "தமிழில் weil, nachdem போன்ற இணைப்புச்சொற்களுக்குப் பதில் வினையோடு விகுதி சேர்க்கிறோம் (வந்ததால், வந்த பிறகு). அலுவலகத் தமிழில் பெயர்ச்சொல்லும் பின்னுருபும் வரும்: ‘உடல்நலக்குறைவு காரணமாக’. Nominalstil இதே போன்றது; ஆனால் Präposition முன்னால் வரும், அதோடு Genitiv அல்லது Dativ.", "example": "உடல்நலக்குறைவு காரணமாக ≙ wegen einer Erkrankung" },
+        "merke": "Denk an englische Amtssprache („due to illness“) und an „காரணமாக“ im Tamil: Nomen statt Nebensatz. Neu ist für dich nur der Kasus nach der Präposition."
+      },
       "explanation": "An der Uni begegnen dir zwei Stile. Im Gespräch und in persönlichen Texten herrscht der Verbalstil: viele Verben, viele Nebensätze. In wissenschaftlichen Texten, Prüfungsordnungen und Behördenbriefen herrscht der Nominalstil: Aus Verben und Adjektiven werden Nomen, aus Nebensätzen werden Präpositionalgruppen. Das macht Texte kürzer und dichter, aber auch schwerer zu lesen.\n\nAuf C1-Niveau brauchst du beide Richtungen. Du musst Nominalstil verstehen und im Kopf wieder „auflösen“ können, und du solltest eigene Sätze verdichten können, wenn du eine Hausarbeit oder eine formelle E-Mail schreibst.",
       "rules": [
         { "rule": "Verb → Nomen: oft auf -ung, als Infinitiv mit „das“ oder aus dem Verbstamm", "example": "anmelden → die Anmeldung · schreiben → das Schreiben · beginnen → der Beginn" },
@@ -175,6 +185,11 @@
       "type": "aussprache",
       "title": "UniversiTÄT, nicht UNIversität",
       "minutes": 6,
+      "bruecke": {
+        "en": { "transfer": "anders", "text": "English also makes one syllable much stronger and the others weak, so the skill itself is yours. The trap is the position: the shared Latin words are stressed on a different syllable, and your English stress will sound wrong in German.", "example": "uniVERsity, psyCHOlogy, STUdent ≠ UniversiTÄT, PsycholoGIE, StuDENT" },
+        "ta": { "transfer": "fehlt", "text": "தமிழில் சொல்லின் ஒரு அசையை மட்டும் அழுத்திச் சொல்லும் வழக்கம் இல்லை; குறில் நெடில் வேறுபாடுதான் முக்கியம். அதனால் இங்கே ஆங்கிலப் பழக்கமே நல்ல பிடிமானம். அழுத்தம் பெறும் அசையைச் சற்று உரக்கவும் உயர்த்தியும் சொல்லிப் பழகுங்கள்: UniversiTÄT." },
+        "merke": "Die Idee der betonten Silbe kennst du aus dem Englischen, aber die Stelle ist oft eine andere. Lern bei -tät, -tion und -ie den Akzent am Wortende gleich mit."
+      },
       "focus": "Wortakzent in zusammengesetzten Wörtern und Fremdwörtern",
       "explanation": "Im Tamil und im Malayalam haben die Silben eines Wortes ungefähr gleich viel Gewicht; wichtiger ist dort, ob ein Vokal kurz oder lang ist. Im Deutschen ist dagegen eine Silbe deutlich lauter, länger und höher als die anderen, und die unbetonten Silben werden kurz und schwach gesprochen. Liegt der Akzent auf der falschen Silbe, ist ein Wort schwer zu verstehen, selbst wenn jeder Laut stimmt.\n\nZwei Faustregeln helfen an der Uni. Zusammengesetzte Wörter tragen den Hauptakzent auf dem ersten Teil: VORlesungsverzeichnis. Fremdwörter auf -tät, -ion und -ie betonst du am Ende: UniversiTÄT, ImmatrikulaTION, PsycholoGIE. Bei -ik gibt es beides, da musst du den Akzent mitlernen.",
       "tip": "Klopf bei der betonten Silbe leicht auf den Tisch und zieh sie in die Länge: U-ni-ver-si-TÄÄT. Sprich die übrigen Silben schnell und leise. Markier dir bei neuen Wörtern im Vokabelheft immer die betonte Silbe.",
@@ -205,6 +220,11 @@
       "type": "muendlich",
       "title": "So klingt’s natürlich: Erzählen am Küchentisch",
       "minutes": 6,
+      "bruecke": {
+        "en": { "transfer": "anders", "text": "Spoken English tells a story in the simple past (I sat, nobody came) and does not allow the present perfect with a finished time. Spoken German does the opposite and uses the Perfekt. The shortening habit is familiar, though: I’ve, it’s, there’s work like hab, is’, gibt’s.", "example": "I sat in the lecture hall and nobody came. ≙ Ich hab im Hörsaal gesessen, und keiner ist gekommen." },
+        "ta": { "transfer": "aehnlich", "text": "பேச்சுத் தமிழுக்கும் எழுத்துத் தமிழுக்கும் உள்ள வேறுபாடு போன்றதே இது: எழுதும்போது ‘இருக்கிறது’, பேசும்போது ‘இருக்கு’; அதே போல ich habe பேச்சில் ich hab ஆகிறது. தமிழில் இறந்தகாலம் ஒன்றுதான்; ஜெர்மனில் கதை சொல்ல எழுத்தில் Präteritum, பேச்சில் Perfekt என்பது புதிது.", "example": "இருக்கிறது → இருக்கு ≙ ich habe → ich hab" },
+        "merke": "Wie im Tamil gibt es eine Form zum Schreiben und eine zum Sprechen: „ich hab“ ist dein „இருக்கு“. Beim Erzählen nimmst du das Perfekt, auch wenn das Englische hier „I sat“ sagt."
+      },
       "intro": "Am Abend erzählt Meena in der WG von ihrer halben Stunde allein im Hörsaal. Im Lehrbuch stünde diese Geschichte im Präteritum: „Ich saß im Hörsaal, niemand kam.“ So schreibt man Romane und Zeitungsberichte, aber so erzählt niemand am Küchentisch. Mündlich nimmt man das Perfekt, und kleine Wörter werden kürzer. Wichtig: Die Kurzformen gehören ins Gespräch und in den Chat, nicht in die Prüfung und nicht in die E-Mail an Frau Prof. Albrecht.",
       "tips": [
         { "tip": "Erzähl im Perfekt, nicht im Präteritum.", "text": "Was passiert ist, erzählt man im Gespräch fast immer im Perfekt. Im Süden hört man fast nur das Perfekt; im Norden und Osten, auch in Leipzig, sagen viele daneben „ich kam“, „er ging“ oder „sie stand“. Mit dem Perfekt liegst du aber überall richtig.", "steif": "Ich saß um Viertel vor neun im Hörsaal, und niemand kam.", "locker": "Ich habe um Viertel vor neun im Hörsaal gesessen, und keiner ist gekommen." },
@@ -227,6 +247,11 @@
       "type": "wortschatz",
       "title": "Verben mit Tücken",
       "minutes": 6,
+      "bruecke": {
+        "en": { "transfer": "aehnlich", "text": "English has the same kind of pair: set up vs. upset, take over vs. overtake. Where the particle is separate and stressed, German has the separable verb (UMstellen, stellt um); where it is fused and unstressed, the inseparable one (umSTELLen, umstellt). The meanings still have to be learned one by one.", "example": "to set up / to upset ≙ UMstellen (stellt um) / umSTELLen (umstellt)" },
+        "ta": { "transfer": "fehlt", "text": "முன்னொட்டு சேர்த்து வினையின் பொருளை மாற்றும் முறை தமிழில் இல்லை; அதற்கு ஆங்கிலமே துணை. ஆனால் entgehen + Dativ தமிழருக்கு எளிது: கவனிக்காதவர் நான்காம் வேற்றுமையில் வருவது ‘எனக்குத் தெரியவில்லை’ போன்ற வாக்கியங்களில் பழக்கமானதே.", "example": "அவளுக்குப் புதிய அறை எண் தெரியாமல் போய்விட்டது. ≙ Ihr ist die neue Raumnummer entgangen." },
+        "merke": "Trennbar oder nicht: Vergleich es mit „set up“ und „upset“ und achte auf die betonte Silbe. Bei „entgehen“ hilft dir das Tamil: Die Person steht im Dativ, wie bei „எனக்கு“."
+      },
       "lead": "Zehn Verben aus dieser Lektion, die im Lesetext und in der Rundmail zu kurz kommen. Welches Wort passt?",
       "items": [
         { "text": "Meena hat den Aushang dreimal gelesen, trotzdem ist {ihr} die neue Raumnummer entgangen.", "choices": ["ihr", "sie", "ihrer"], "card": "px-008", "explanation": "entgehen + Dat.: Etwas entgeht jemandem = Jemand bemerkt es nicht. Subjekt ist „die neue Raumnummer“." },
@@ -246,6 +271,11 @@
       "type": "sprachbausteine",
       "title": "Post vom Studienbüro",
       "minutes": 8,
+      "bruecke": {
+        "en": { "transfer": "aehnlich", "text": "Formal English has the same construction: ‘is to be done’ states a duty without naming who must act. Only the form differs: English needs the passive infinitive (to be completed), German the plain infinitive with zu (ist vorzunehmen, ist abzulegen).", "example": "Registration is to be completed online by 20 October. ≙ Die Anmeldung ist bis zum 20. Oktober online vorzunehmen." },
+        "ta": { "transfer": "aehnlich", "text": "அலுவலகத் தமிழில் இதற்குச் செயப்பாட்டு வினையுடன் ‘வேண்டும்’ சேர்க்கிறோம்: ‘செய்யப்பட வேண்டும்’. யார் செய்ய வேண்டும் என்று சொல்லாமல் கடமையை மட்டும் சொல்வது இரண்டிலும் ஒன்றே. ஜெர்மனில் müssen, werden இரண்டும் இல்லாமலே sein + zu அந்தப் பொருளைத் தருகிறது.", "example": "பதிவு அக்டோபர் 20-க்குள் செய்யப்பட வேண்டும். ≙ Die Anmeldung ist bis zum 20. Oktober vorzunehmen." },
+        "merke": "„ist vorzunehmen“ liest du hier wie „is to be done“ oder „செய்யப்பட வேண்டும்“: Es ist eine Pflicht. Das Passiv steckt schon in der Form, du brauchst kein „werden“."
+      },
       "lead": "Am Freitag bekommt Meena eine Rundmail vom Studienbüro, geschrieben im reinsten Verwaltungsdeutsch. Wähle für jede Lücke das passende Wort.",
       "text": "Liebe Erstsemester,\n\nherzlich willkommen an unserem Institut! Damit Ihr Start gelingt, möchten wir Sie {1} einige wichtige Regelungen hinweisen. Die Anmeldung zu den Seminaren {2} bis zum 20. Oktober online vorzunehmen. Änderungen sind danach nur noch {3} Rücksprache mit dem Studienbüro möglich. Mit der Anmeldung gehen Sie die Verpflichtung ein, regelmäßig teilzunehmen: Wer in der ersten Sitzung ohne Entschuldigung fehlt, {4} Platz verfällt.\n\nIn jedem Modul ist am Ende des Semesters eine Prüfung {5}. Welche Prüfungsform dabei in Betracht {6}, erfahren Sie in der ersten Sitzung. {7} einer Erkrankung reichen Sie bitte innerhalb von drei Tagen ein Attest ein; {8} gilt die Prüfung als nicht bestanden. Diese Regelung {9} auch bei Hausarbeiten Anwendung. Die Regeln für die Abgabefristen wurden zu diesem Semester verschärft; wir appellieren daher an Sie, alle Termine ernst zu nehmen.\n\nBitte denken Sie außerdem daran, den Semesterbeitrag rechtzeitig zu überweisen. Bei verspäteter Zahlung fällt eine zusätzliche Gebühr {10}.\n\nBei der Zusammenstellung Ihres Stundenplans sind wir Ihnen gern behilflich.\n\nIhr Studienbüro",
       "gaps": [
@@ -287,6 +317,11 @@
       "type": "luecken",
       "title": "Erste Woche, richtige Endung",
       "minutes": 8,
+      "bruecke": {
+        "en": { "transfer": "fehlt", "text": "English adjectives never change (a small seminar, with fresh salad), so there is nothing to transfer for the endings. What English does give you is the slot: the adjective sits between article and noun, and German puts its ending exactly there.", "example": "with fresh salad ≙ mit frischem Salat" },
+        "ta": { "transfer": "fehlt", "text": "தமிழில் பெயரடை மாறுவதே இல்லை (சிறிய வகுப்பு, சிறிய வகுப்பில்); வேற்றுமை உருபு பெயர்ச்சொல்லின் இறுதியில் மட்டும் சேரும். ஜெர்மனில் அந்த வேற்றுமைக் குறி பெயர்ச்சொல்லுக்கு முன்னால் தெரிய வேண்டும்: Artikel இல்லாவிட்டால் பெயரடையே அதைச் சுமக்கிறது (mit frischem Salat).", "example": "சிறிய வகுப்பில் ≙ in einem kleinen Seminar" },
+        "merke": "Weder Englisch noch Tamil helfen bei der Endung selbst. Halte dich an die Kasus-Idee aus dem Tamil: Das Signal muss vor dem Nomen sichtbar sein, am Artikel oder am Adjektiv."
+      },
       "lead": "In den ersten vier Sätzen fehlen Adjektivendungen: Achte auf Artikel, Kasus und Genus. In den anderen Sätzen fehlt die Präposition, die fest zum Verb, Adjektiv oder Nomen gehört.",
       "items": [
         { "text": "Im erst{en} Semester besucht Meena eine einführend{e} Vorlesung und ein klein{es} Seminar.", "explanation": "Nach „im“ (in dem) im Dativ: -en. Nach „eine“ im Akkusativ feminin: -e. Nach „ein“ im Akkusativ neutrum: -es." },
@@ -316,6 +351,11 @@
       "type": "satzbau",
       "title": "Aushänge am Schwarzen Brett",
       "minutes": 6,
+      "bruecke": {
+        "en": { "transfer": "anders", "text": "Inside the noun group English matches German: the of-phrase follows its noun (the assessment of the term papers). The clause does not match: after an opening phrase English keeps the subject before the verb, while German puts the verb second.", "example": "Despite the short deadline, Meena has submitted her outline. ≠ Trotz der kurzen Frist hat Meena ihre Gliederung eingereicht." },
+        "ta": { "transfer": "anders", "text": "தமிழில் பயனிலை கடைசியில் வரும்; அதற்கு முன் உள்ள தொடர்களை விரும்பியபடி அடுக்கலாம். ஜெர்மன் முதன்மை வாக்கியத்தில் முதல் தொடர் எவ்வளவு நீளமானாலும் அடுத்தது வினைதான். மேலும் தமிழில் ஆறாம் வேற்றுமை முன்னால் வரும் (காலக்கெடுவின் முடிவு); ஜெர்மனில் பின்னால்: Ablauf der Frist.", "example": "காலக்கெடுவின் முடிவுக்குப் பிறகு ≙ nach Ablauf der Frist" },
+        "merke": "Zähl die ganze Gruppe als einen Block und setz das Verb sofort dahinter, nicht das Subjekt wie im Englischen. Das Genitivattribut steht hinter dem Nomen, also umgekehrt wie im Tamil."
+      },
       "lead": "Sieben Mitteilungen vom Schwarzen Brett. Eine nominale Gruppe auf Position 1 zählt als ein Satzglied, direkt danach folgt das Verb.",
       "items": [
         { "parts": ["Wegen des großen Bedarfs an Seminarplätzen", "wird", "die Veranstaltung", "auch im Sommersemester", "angeboten."], "explanation": "Die ganze Präpositionalgruppe steht auf Position 1, dann folgt „wird“. Das Partizip steht am Satzende." },
@@ -362,6 +402,11 @@
       "type": "wortschatz",
       "title": "Seminar-Deutsch in der WG",
       "minutes": 6,
+      "bruecke": {
+        "en": { "transfer": "aehnlich", "text": "Several of these expressions are built like their English partners: Engpass is a ‘narrow pass’, the same picture as bottleneck; einen Ansatz verfolgen is to pursue an approach; insofern …, als is ‘insofar as’. The prepositions do not carry over: neigen zu, bedacht auf.", "example": "insofar as ≙ insofern …, als" },
+        "ta": { "transfer": "aehnlich", "text": "பெயர்ச்சொல்லோடு குறிப்பிட்ட ஒரு வினை சேர்ந்து வரும் இணைகள் தமிழிலும் உண்டு: einen Ansatz verfolgen என்பது ‘அணுகுமுறையைப் பின்பற்றுதல்’. Vorhaben, vorhaben இரண்டும் ‘திட்டம்’, ‘திட்டமிடுதல்’ போல ஒரே வேரிலிருந்து வந்த பெயரும் வினையும்.", "example": "அணுகுமுறையைப் பின்பற்றுதல் ≙ einen Ansatz verfolgen" },
+        "merke": "Such das Bild im Wort: „Engpass“ ist dein „bottleneck“, „insofern …, als“ dein „insofar as“. Die Präposition (neigen zu, bedacht auf) musst du trotzdem extra lernen."
+      },
       "lead": "Noch einmal zehn Ausdrücke aus dieser Lektion, diesmal Nomen, Adjektive und Präpositionen.",
       "items": [
         { "text": "Jonas hält das Semesterticket für eine große {Errungenschaft}: einmal zahlen, ein halbes Jahr fahren.", "choices": ["Errungenschaft", "Erfahrung", "Verpflichtung"], "card": "ws-n-010", "explanation": "die Errungenschaft = etwas Wertvolles, das mit Mühe erreicht (errungen) wurde." },
@@ -381,6 +426,11 @@
       "type": "diktat",
       "title": "Drei Sätze aus der Rundmail",
       "minutes": 5,
+      "bruecke": {
+        "en": { "transfer": "anders", "text": "English capitalises only names and sentence beginnings; German capitalises every noun, including nouns made from verbs. In a dictation you must decide this yourself: Anmeldung, Erkrankung, Kontakt and Fragen take a capital, the verb forms vorzunehmen and fällt … aus do not.", "example": "the registration for the seminar ≙ die Anmeldung zum Seminar" },
+        "ta": { "transfer": "fehlt", "text": "தமிழ் எழுத்தில் பெரிய எழுத்து, சிறிய எழுத்து என்ற வேறுபாடே இல்லை. ஆகவே எழுதும்போது ஒவ்வொரு சொல்லும் பெயர்ச்சொல்லா என்று கேட்டுக்கொள்ளுங்கள்; பெயர்ச்சொல் என்றால் பெரிய எழுத்து. -ung என்று முடியும் சொற்கள் (Anmeldung, Erkrankung) எப்போதும் பெயர்ச்சொற்களே." },
+        "merke": "Frag dich bei jedem Wort: Ist das ein Nomen? Wörter auf -ung schreibst du immer groß, auch wenn sie aus einem Verb kommen."
+      },
       "lead": "Hör genau hin: Wo liegt in den langen Wörtern der Akzent?",
       "sentences": [
         "Die Anmeldung zum Seminar ist bis Freitag vorzunehmen.",
@@ -394,6 +444,11 @@
       "type": "schreiben",
       "title": "E-Mail an Frau Prof. Albrecht",
       "minutes": 25,
+      "bruecke": {
+        "en": { "transfer": "aehnlich", "text": "The politeness tools transfer directly: Könnten Sie …? is ‘Could you …?’ and ich würde gern is ‘I would like to’. The frame differs: title plus surname, never ‘Respected Madam’ or ‘Dear Ma’am’; the first line after the greeting starts in lower case.", "example": "Could you let me know whether …? ≙ Könnten Sie mir Bescheid geben, ob …?" },
+        "ta": { "transfer": "aehnlich", "text": "மரியாதைக் கடிதத்தின் அமைப்பு நமக்குப் பழக்கமானது: ‘மதிப்பிற்குரிய’ என்பதற்கு Sehr geehrte, ‘நீங்கள்’ என்பதற்கு Sie, ‘இப்படிக்கு’ என்பதற்கு Mit freundlichen Grüßen. வேறுபாடு: ஜெர்மனில் மரியாதை என்பது நீண்ட புகழ்ச்சி அல்ல; பட்டம், குடும்பப்பெயர், பிறகு நேராக விஷயம்.", "example": "மதிப்பிற்குரிய பேராசிரியர் அவர்களுக்கு ≙ Sehr geehrte Frau Professor Albrecht" },
+        "merke": "Höflich wirst du im Deutschen durch „würde“ und „könnten“, genau wie mit „would“ und „could“. Schreib kurz und sachlich: Anrede mit Titel und Nachname, dann gleich dein Anliegen."
+      },
       "kind": "Formelle E-Mail an eine Lehrende",
       "task": "Am Montag kommt die gute Nachricht: Du hast einen Platz im Seminar bekommen. Schreib Frau Prof. Albrecht eine formelle E-Mail und melde dich für ein Referatsthema an.",
       "points": [

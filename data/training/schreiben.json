@@ -310,6 +310,11 @@
      "type": "redemittel",
      "title": "Redemittel für die Einleitung",
      "minutes": 6,
+     "bruecke": {
+      "en": { "transfer": "aehnlich", "text": "An English essay introduction makes the same moves: background, the controversy, then the question. The difference: English essays usually state the writer’s thesis right away, while the German dialectical Erörterung keeps your opinion back until the end and announces the plan impersonally.", "example": "This essay will discuss whether … ≙ Im Folgenden soll erörtert werden, ob …" },
+      "ta": { "transfer": "aehnlich", "text": "பள்ளியில் கற்ற முன்னுரை, பொருளுரை, முடிவுரை என்ற கட்டுரை அமைப்பே இங்கும். ஆனால் தமிழ்க் கட்டுரையின் முன்னுரை பெரும்பாலும் பொதுவான கருத்தோடு அல்லது மேற்கோளோடு தொடங்கும்; ஜெர்மன் Einleitung மூன்று நான்கு வாக்கியங்களில் நேராக விவாதத்துக்குரிய கேள்விக்கு வந்துவிட வேண்டும்.", "example": "… என்பது குறித்து இங்கு ஆராயப்படும். ≙ Im Folgenden soll erörtert werden, ob …" },
+      "merke": "Den Aufbau kennst du als முன்னுரை, பொருளுரை, முடிவுரை. Anders als im englischen Essay bleibt deine Meinung in der Einleitung noch offen."
+     },
      "intro": "Die Einleitung hat drei Aufgaben: zum Thema hinführen, die strittigen Positionen andeuten, die Fragestellung nennen. Drei bis vier Sätze genügen. Deine eigene Meinung verrätst du beim dialektischen Aufbau hier noch nicht. Grammatik: „angesichts“ verlangt den Genitiv („angesichts steigender Kosten“).",
      "groups": [
       {
@@ -409,6 +414,11 @@
      "type": "redemittel",
      "title": "Argumente einführen, gewichten und belegen",
      "minutes": 9,
+     "bruecke": {
+      "en": { "transfer": "aehnlich", "text": "English essays use the same signposts: One argument for … is that, Moreover, Above all, This can be seen in, According to studies. Watch the form: „according to“ stands before the noun, zufolge stands after it and takes the dative.", "example": "According to studies, … ≙ Studien zufolge …" },
+      "ta": { "transfer": "aehnlich", "text": "zufolge பெயர்ச்சொல்லுக்குப் பின் வருவது தமிழ் -இன்படி போலவே: ஆய்வுகளின்படி ≙ Studien zufolge. வாதங்களை அடுக்க நாம் மேலும், அதுமட்டுமல்லாமல், எடுத்துக்காட்டாக என்று சொல்வது போல ஜெர்மனில் Hinzu kommt, dass …, Darüber hinaus …, Dies zeigt sich beispielsweise an ….", "example": "ஆய்வுகளின்படி … ≙ Studien zufolge …" },
+      "merke": "„zufolge“ steht wie das tamilische -இன்படி hinter dem Nomen: Studien zufolge. Die übrigen Wendungen entsprechen englischen Signalen wie moreover und above all."
+     },
      "intro": "Im Hauptteil führst du Argumente ein, zeigst, welches dir wichtiger ist, und stützt jedes mit einem Beispiel oder Beleg. In der Prüfung brauchst du keine genauen Zahlen: Allgemein Bekanntes und eigene Erfahrungen – auch aus deinem Heimatland – sind gute Belege. Grammatik: „sich zeigen an“ steht mit Dativ („an den Erstsemestern“), „denken an“ mit Akkusativ („an die Erstsemester“), „zufolge“ steht hinter dem Nomen im Dativ („Studien zufolge“).",
      "groups": [
       {
@@ -523,6 +533,11 @@
      "type": "redemittel",
      "title": "Gegenargumente nennen, einräumen, entkräften",
      "minutes": 8,
+     "bruecke": {
+      "en": { "transfer": "aehnlich", "text": "Conceding first and then refuting is standard in English argument too: „It is true that …, but …“ or „Admittedly, …“. English has no single word like zwar; think of it as the „it is true that“ which promises a „but“. After Zwar the verb comes immediately.", "example": "It is true that …, but … ≙ Es trifft zwar zu, dass …, doch …" },
+      "ta": { "transfer": "aehnlich", "text": "தமிழில் ஒன்றை ஒப்புக்கொண்டுவிட்டு மறுக்கும்போது -தான் சேர்த்து, பிறகு ஆனால் என்கிறோம். -தான் கேட்டவுடனே ஆனால் வரப்போகிறது என்று தெரிந்துவிடும்; zwar செய்வதும் அதே வேலைதான். wenngleich, auch wenn ஆகியவற்றில் வினை கடைசியில் வருவது -ஆலும் வாக்கியத்தைப் போன்றது.", "example": "செலவு அதிகம்தான்; ஆனால் பயனும் அதிகம். ≙ Zwar sind die Kosten hoch, aber der Nutzen ist ebenfalls groß." },
+      "merke": "„zwar“ wirkt wie das tamilische -தான் vor ஆனால்: Es kündigt das „aber“ schon an. Nach „Zwar“ folgt sofort das Verb."
+     },
      "intro": "Hier entscheidet sich, ob dein Text C1 ist: Du zeigst, dass du die Gegenseite kennst, gibst ihr teilweise recht und erklärst, warum sie dich trotzdem nicht überzeugt. Achte auf die Wortstellung: „Zwar“ steht auf Position 1, das Verb folgt direkt („Zwar ist …“); „aber“ verändert die Wortstellung nicht; „doch“ kann wie „aber“ gebraucht werden oder – gehobener – selbst Position 1 besetzen („…, doch fehlt ihnen der Austausch“). „Wenngleich“ und „auch wenn“ leiten Nebensätze ein: Das Verb steht am Ende.",
      "groups": [
       {
@@ -630,6 +645,11 @@
      "type": "redemittel",
      "title": "Eigene Position, Fazit und Ausblick",
      "minutes": 6,
+     "bruecke": {
+      "en": { "transfer": "aehnlich", "text": "The closing formulas have near word-for-word partners: In conclusion, it can be said that; It remains to be seen whether; In my view. The trap is punctuation and word order: English writes „In my view, this rule …“, German has no comma and puts the verb next.", "example": "It remains to be seen whether … ≙ Es bleibt abzuwarten, ob …" },
+      "ta": { "transfer": "aehnlich", "text": "முடிவுரையில் புதிய கருத்து சேர்க்காமல் சுருக்கிச் சொல்லி, தன் நிலைப்பாட்டைத் தெரிவிப்பது தமிழ்க் கட்டுரையிலும் வழக்கம். Meines Erachtens, Aus meiner Sicht என்பவை என் கருத்துப்படி, என்னைப் பொறுத்தவரை என்பவற்றுக்கு இணை. … வேண்டும் என்று முடிக்கும் வேண்டுகோள் இங்கே Künftig sollte … என்று வருகிறது.", "example": "என்னைப் பொறுத்தவரை இந்த விதிமுறை பயனுள்ளது. ≙ Meines Erachtens ist diese Regelung sinnvoll." },
+      "merke": "Übernimm die englischen Schlussformeln, aber nicht das Komma: „Meines Erachtens ist …“, nie „Meines Erachtens, diese Regelung ist …“."
+     },
      "intro": "Im letzten Teil wägst du ab, sagst klar, wofür du bist, fasst zusammen und blickst nach vorn. Neue Argumente gehören nicht mehr hierher. Nach „Meines Erachtens“ und „Aus meiner Sicht“ steht kein Komma, das Verb folgt direkt: „Meines Erachtens ist diese Regelung sinnvoll.“ Statt immer „meiner Meinung nach“ kannst du auf C1 abwechseln.",
      "groups": [
       {
@@ -736,6 +756,11 @@
      "type": "info",
      "title": "Konnektoren: der rote Faden",
      "minutes": 9,
+     "bruecke": {
+      "en": { "transfer": "anders", "text": "English has the same three groups (but / because / therefore), but none of them moves the verb, so English cannot tell you the German word order: learn the group with each word. A second trap: English „but“ covers both aber and sondern. Think „but rather“ for sondern.", "example": "not compulsory but rather an offer ≙ nicht Pflicht, sondern ein Angebot" },
+      "ta": { "transfer": "aehnlich", "text": "தமிழில் காரணத்தை வினையோடு சேரும் -ஆல் போன்ற ஈறுகளால் காட்டுகிறோம் (சுமை ஏற்றுவதால்); அப்போது வினை துணைவாக்கியத்தின் கடைசியில் நிற்கிறது, da, weil வாக்கியத்தைப் போல. ஆகவே, எனவே, இருப்பினும் என்பவை புதிய வாக்கியத்தைத் தொடங்குகின்றன, daher, dennoch போல. aber-க்கு ஆனால்; sondern-க்கு மாறாக.", "example": "பயிற்சி வகுப்பு கட்டாயம் அல்ல; மாறாக, அது ஒரு வாய்ப்பு. ≙ Das Tutorium ist nicht Pflicht, sondern ein Angebot." },
+      "merke": "Lerne zu jedem Konnektor die Gruppe mit, denn das Englische verrät dir die Verbstellung nicht. Für „sondern“ denk an „but rather“ oder மாறாக, für „aber“ an ஆனால்."
+     },
      "text": "Konnektoren zeigen, wie zwei Aussagen zusammenhängen: als Grund, Folge, Gegensatz, Bedingung oder Ergänzung. Sie sind das wichtigste Mittel für das Kriterium „Kommunikative Gestaltung“. Entscheidend ist, dass du weißt, zu welcher der drei Gruppen ein Konnektor gehört – davon hängt die Stellung des Verbs ab.\n\nFür den Text gilt: Verknüpfe nicht jeden Satz, aber jeden Absatz. Der erste Satz eines Absatzes sollte zeigen, wie er zum vorigen steht („Darüber hinaus …“, „Dem steht jedoch gegenüber …“).",
      "rules": [
       {
@@ -826,6 +851,11 @@
      "type": "info",
      "title": "Nominalstil und Register: von der Alltagssprache zur Wissenschaftssprache",
      "minutes": 12,
+     "bruecke": {
+      "en": { "transfer": "aehnlich", "text": "Academic English makes the same shifts: a clause becomes preposition + noun, get becomes obtain, „I think“ becomes „In my view“, and the passive hides the person. German simply goes further with nouns, and each of these prepositions brings a case with it.", "example": "Because costs are rising, … → Due to rising costs, … ≙ Weil die Kosten steigen, … → Aufgrund steigender Kosten …" },
+      "ta": { "transfer": "aehnlich", "text": "பேச்சுத் தமிழில் பேசுவது போல யாரும் கட்டுரை எழுதுவதில்லை; எழுதும்போது தானாகவே எழுத்துத் தமிழுக்கு மாறுகிறோம். ஜெர்மனிலும் அதே மாற்றம் தேவை: kriegen அல்ல erhalten; Ich finde அல்ல Meines Erachtens. வினையைப் பெயராக்கி எழுதும் நடையும் எழுத்துத் தமிழில் பழக்கமானதே.", "example": "செலவு உயர்வதால் → செலவு உயர்வின் காரணமாக ≙ Weil die Kosten steigen → Aufgrund steigender Kosten" },
+      "merke": "Schalte beim Schreiben um wie vom gesprochenen zum geschriebenen Tamil. Die Muster kennst du aus dem akademischen Englisch: due to statt because, obtain statt get."
+     },
      "text": "Eine Erörterung für die Hochschule klingt anders als eine Nachricht an Freunde: sachlich, genau, unpersönlich. Prüfende achten darauf beim Kriterium „Repertoire“. Vier Werkzeuge helfen dir, den Ton zu treffen.\n\nÜbertreib es aber nicht: Ein Satz mit drei Nominalisierungen ist schwer zu lesen und fehleranfällig. Eine Nominalgruppe pro Satz genügt, und zwischen Nominalstil und klaren Nebensätzen darfst du wechseln.",
      "rules": [
       {

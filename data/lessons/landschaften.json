@@ -60,6 +60,11 @@
       "type": "grammatik",
       "title": "Höher, am höchsten, der höchste Gipfel",
       "minutes": 15,
+      "bruecke": {
+        "en": { "transfer": "aehnlich", "text": "English builds the same three patterns: higher than, as high as, the higher … the cooler. Two differences: German always adds -er and -st, never more or most plus adjective, and before a noun the form takes an adjective ending on top (der höchste Gipfel, ein höherer Berg).", "example": "The higher you climb, the cooler it gets. ≙ Je höher man steigt, desto kühler wird es." },
+        "ta": { "transfer": "anders", "text": "தமிழில் பெயரடை மாறுவதில்லை; ஒப்பிடப்படும் பெயருடன் „-ஐ விட“ சேர்த்தால் போதும். ஜெர்மனில் பெயரடையே மாறுகிறது (hoch, höher, am höchsten). ஆனால் wo/wohin வேறுபாடு உனக்குத் தெரிந்ததுதான்: மலையில் ≙ in den Bergen, மலைக்கு ≙ in die Berge.", "example": "கேரளா ராஜஸ்தானை விடப் பசுமையானது. ≙ Kerala ist grüner als Rajasthan." },
+        "merke": "Die Vergleichsmuster nimmst du aus dem Englischen, aber steigere immer mit -er und nie mit „mehr“. Bei wo und wohin denk an மலையில் (wo, Dativ) und மலைக்கு (wohin, Akkusativ)."
+      },
       "explanation": "Wer Landschaften beschreibt, vergleicht ständig: Ein Berg ist höher als ein anderer, ein Ort gilt als der regenreichste, eine Region ist so groß wie ein ganzes Land. Dafür brauchst du Komparativ und Superlativ, und zwar nicht nur hinter dem Verb, sondern auch vor dem Nomen. Dort bekommen beide zusätzlich eine Adjektivendung.\n\nGenauso wichtig ist die Frage, wo etwas liegt. Neben den Wechselpräpositionen (wo? mit Dativ, wohin? mit Akkusativ) gibt es feste Ortsangaben wie „an der Küste“ oder „im Gebirge“ und einige Präpositionen mit Genitiv, die vor allem in geschriebenen Texten vorkommen.",
       "rules": [
         { "rule": "Komparativ: Adjektiv + -er, Vergleich mit „als“. Gleichheit: so / genauso + Grundform + „wie“", "example": "Kerala ist grüner als Rajasthan. · Der Anamudi ist fast so hoch wie die Zugspitze." },
@@ -117,6 +122,11 @@
       "type": "aussprache",
       "title": "Wald, Vogel, Vase",
       "minutes": 7,
+      "bruecke": {
+        "en": { "transfer": "aehnlich", "text": "Both sounds exist in English, but under other letters. German w is the English v of very, with teeth on the lower lip, and never the rounded w of water. German f, and v in native words, is the English f: Vater starts like father.", "example": "v in very, f in father ≙ w in Wald, v in Vater" },
+        "ta": { "transfer": "aehnlich", "text": "தமிழின் „வ“ ஜெர்மன் w-க்கு நெருக்கமானது, ஆனால் மென்மையானது: மேல் பற்களைக் கீழ் உதட்டில் சற்று அழுத்தி, காற்று உரசும்படி „வ“ சொன்னால் w கிடைக்கும். f தமிழ்ச் சொற்களில் இல்லை; ஃபோன், காஃபி போன்ற கடன் சொற்களில் நீ சொல்லும் ஃப தான் அது.", "example": "ஃபோன் என்பதில் உள்ள ஃப ≙ f in Felder, v in Vogel" },
+        "merke": "Sprich das deutsche w wie das englische v in „very“, nie wie das w in „water“. Siehst du ein v in einem deutschen Wort, denk an „father“: Vater beginnt mit f."
+      },
       "focus": "w, v und f",
       "explanation": "Das deutsche w ist kein englisches „w“: Die Lippen werden nicht rund, sondern die oberen Zähne berühren die Unterlippe, und die Stimme klingt mit. Tamil und Malayalam haben an dieser Stelle nur einen einzigen, weicheren Laut, der zwischen beiden liegt. Deshalb klingt „Wald“ bei vielen Lernenden wie mit englischem „w“ gesprochen. Ein f kommt in beiden Sprachen nur in Lehnwörtern vor.\n\nDer Buchstabe v ist im Deutschen kein eigener Laut. In deutschen Wörtern spricht man ihn wie f (Vogel, viel, vor, Vater), in Fremdwörtern meist wie w (Vase, Vulkan, Variante, Niveau). „Wälder“ und „Felder“, „Wein“ und „fein“ unterscheiden sich also nur durch die Stimme.",
       "tip": "Für w: Leg die oberen Schneidezähne locker auf die Unterlippe und summe, bis die Lippe leicht kitzelt: wwww. Für f bleibt alles gleich, nur ohne Stimme: Es strömt bloß Luft. Zur Kontrolle legst du zwei Finger an den Kehlkopf. Bei w spürst du ein Vibrieren, bei f nicht.",
@@ -180,6 +190,11 @@
       "type": "muendlich",
       "title": "Wahnsinn, diese Berge!",
       "minutes": 6,
+      "bruecke": {
+        "en": { "transfer": "gleich", "text": "Spoken English does exactly this. You say really or totally instead of extremely, way too hot for viel zu heiß, you start with Wow or Amazing, and you point with up there and down at the coast. Only als stays strict: English than has no casual rival like wie.", "example": "Up in the mountains it’s much cooler than down at the coast. ≙ Oben in den Bergen ist es viel kühler als da unten an der Küste." },
+        "ta": { "transfer": "gleich", "text": "பேச்சுத் தமிழிலும் இதே பழக்கம்தான்: எழுத்தில் „மிகவும்“, பேசும்போது „ரொம்ப“, „செம“. முதலில் வியப்பு („அடேங்கப்பா!“), பிறகு அரை வாக்கியம்; இடத்தைக் காட்ட „அங்க மேல“, „நம்ம ஊர்ல“. ஜெர்மனின் total, echt, da oben, bei uns அதே வேலையைச் செய்கின்றன.", "example": "நம்ம ஊர்ல ≙ bei uns im Süden" },
+        "merke": "Du kennst den Abstand zwischen geschriebenem und gesprochenem Tamil: Genau so verhalten sich „sehr“ und „total“. In der Prüfung bleibst du auf der geschriebenen Seite."
+      },
       "intro": "Wer von einer Landschaft schwärmt, sagt im Gespräch selten „außerordentlich schön“ oder „in den höheren Lagen“. Begeisterung klingt im gesprochenen Deutsch kurz, mit kleinen Verstärkern und Ausrufen, und Orte zeigt man mit „da oben“ und „da unten“. Hier siehst du, wie Meena, Anjali und Jonas am Küchentisch wirklich reden und was davon nur ins Gespräch oder in den Chat gehört, nicht in die Prüfung.",
       "tips": [
         { "tip": "Statt „sehr“: total, echt, richtig", "text": "„Sehr“ ist nie falsch, klingt aber schnell brav, und „außerordentlich“ sagt am Küchentisch niemand. Unter Studierenden hörst du „total“, „echt“ und „richtig“. In der Prüfung und in formellen Mails bleibst du bei „sehr“ oder „besonders“.", "steif": "Ich bin von den Teeplantagen bei Munnar außerordentlich begeistert.", "locker": "Ich bin total begeistert von den Teeplantagen bei Munnar. Die sind echt richtig schön." },
@@ -202,6 +217,11 @@
       "type": "luecken",
       "title": "Wo liegt was?",
       "minutes": 6,
+      "bruecke": {
+        "en": { "transfer": "fehlt", "text": "English adjectives never change: steep slopes, excellent tea, with excellent tea. So English gives you nothing to transfer here. The thing to hold on to is the article: its ending (der, dem, des) must show up once, and if no article is there, the adjective wears it.", "example": "excellent tea, with excellent tea ≙ hervorragender Tee, mit hervorragendem Tee" },
+        "ta": { "transfer": "fehlt", "text": "தமிழில் பெயரடை ஒருபோதும் மாறாது; வேற்றுமை உருபு பெயர்ச்சொல்லின் இறுதியில் ஒரே முறை வரும். ஜெர்மனில் அந்த வேற்றுமை அடையாளம் பெயருக்கு முன்னால், Artikel-இல் தெரிய வேண்டும்; Artikel இல்லையென்றால் பெயரடையே அதைச் சுமக்கிறது (hervorragender Tee, trotz großer Hitze).", "example": "செங்குத்தான சரிவுகளில் ≙ an den steilen Hängen" },
+        "merke": "Adjektivendungen bringst du aus keiner deiner Sprachen mit. Frag dich bei jeder Lücke: Zeigt schon der Artikel den Kasus? Wenn nicht, muss es das Adjektiv tun."
+      },
       "lead": "Ergänze in den ersten Sätzen die Adjektivendungen. Achte auf Kasus, Genus und darauf, ob ein Artikel davorsteht. In den anderen Sätzen fehlt eine Präposition.",
       "items": [
         { "text": "Im Norden grenzt Indien an ein gewaltig{es} Hochgebirge mit schneebedeckt{en} Gipfeln.", "explanation": "grenzen an + Akkusativ, neutrum nach „ein“: -es. mit + Dativ Plural ohne Artikel: -en." },
@@ -228,6 +248,11 @@
       "type": "wortschatz",
       "title": "Wer ärgert sich worüber?",
       "minutes": 6,
+      "bruecke": {
+        "en": { "transfer": "anders", "text": "English also ties nouns, adjectives and verbs to fixed prepositions: a lack of, a right to, an effect on. The habit transfers, the choice does not: Mangel takes an, Anspruch takes auf. German also fixes a case with each preposition, which English never asks for.", "example": "a lack of water ≠ ein Mangel von Wasser (richtig: ein Mangel an Wasser)" },
+        "ta": { "transfer": "aehnlich", "text": "தமிழிலும் ஒவ்வொரு சொல்லும் தனக்குரிய வேற்றுமை உருபையோ பின்னுருபையோ கேட்கிறது: -ஐ நம்பு, -க்கு உரிமை, -மேல் கோபம். ஜெர்மனில் அதே வேலையை Präposition செய்கிறது; ஆனால் எது வரும் என்பதை ஊகிக்க முடியாது, சொல்லோடு சேர்த்தே மனப்பாடம் செய்ய வேண்டும்.", "example": "தண்ணீருக்குத் தட்டுப்பாடு ≙ Mangel an Wasser" },
+        "merke": "Lern jedes dieser Wörter mit Präposition und Kasus als ein Stück, so wie im Tamil ein Wort sein வேற்றுமை mitbringt. Übersetze die Präposition nie aus dem Englischen."
+      },
       "lead": "Zehn Sätze aus der WG, zehn feste Verbindungen mit Präposition. Ergänze, was fehlt.",
       "items": [
         { "text": "Der Bleistift hinter Anjalis Ohr dient {zum} Zeichnen der Route.", "choices": ["zum", "beim", "am"], "card": "c1-vp-010a", "explanation": "dienen zu + Dat.: für einen Zweck da sein. zu + dem = zum." },
@@ -247,6 +272,11 @@
       "type": "sprachbausteine",
       "title": "Mit der Zahnradbahn in die Blauen Berge",
       "minutes": 8,
+      "bruecke": {
+        "en": { "transfer": "aehnlich", "text": "English says about it, preposition first. German fuses the two the other way round: da + über = darüber (gap 10). English keeps this build only in formal relics such as thereby and thereafter. Gap 1 is easier: jedoch sits in mid-sentence just like however.", "example": "You shouldn’t get too annoyed about it. ≙ Man sollte sich darüber nicht allzu sehr ärgern." },
+        "ta": { "transfer": "aehnlich", "text": "அதைப் பற்றி, அதற்காக, அதனால்: தமிழில் சுட்டுச்சொல் முதலில், பின்னுருபு பிறகு. ஜெர்மன் da-சொற்களும் இதே வரிசைதான்: da + über = darüber. பின்பகுதி எது என்பதை வினை தீர்மானிக்கிறது (sich ärgern über, எனவே darüber).", "example": "அதைப் பற்றி ≙ darüber (da + über)" },
+        "merke": "Bau da-Wörter wie im Tamil: erst „da“ (அது), dann die Präposition. Welche es ist, sagt dir das Verb: sich ärgern über, also darüber."
+      },
       "lead": "Meena schickt Jonas einen kurzen Text über die Nilgiri-Bergbahn, damit er weiß, was er in Tamil Nadu auf keinen Fall verpassen darf. Wähle für jede Lücke das passende Wort.",
       "text": "Wer von der heißen Ebene Tamil Nadus in die Nilgiri-Berge möchte, kann den Bus nehmen. Viel schöner ist {1} die Fahrt mit der Nilgiri-Bergbahn, die seit 2005 {2} Welterbe der UNESCO zählt. Die Strecke wurde 1908 fertiggestellt und {3} sich über 46 Kilometer von Mettupalayam bis nach Udhagamandalam, das meist kurz Ooty {4} wird. Auf dem steilsten Abschnitt ist der Zug {5} eine Zahnstange angewiesen, {6} er die Steigung nicht bewältigen könnte. Sie gewährleistet außerdem, dass er bergab sicher bremsen kann.\n\nFür die Fahrt bergauf braucht er fast fünf Stunden, {7} er bergab deutlich schneller ist. {8} höher der Zug klettert, desto kühler wird die Luft, und an die Stelle von Palmen treten Teeplantagen und Eukalyptuswälder.\n\nDie Bahn ist so beliebt, dass die Plätze oft schon Wochen {9} Voraus ausgebucht sind. Wer keine Fahrkarte mehr bekommt, sollte sich {10} nicht allzu sehr ärgern: Auch die Straße bietet großartige Ausblicke.",
       "gaps": [
@@ -306,6 +336,11 @@
       "type": "satzbau",
       "title": "Sätze wie Landkarten",
       "minutes": 6,
+      "bruecke": {
+        "en": { "transfer": "anders", "text": "English keeps subject before verb whatever comes first: On the west coast it rains. German fixes the verb in second place instead, so the subject moves behind it (An der Westküste regnet es), and after a fronted clause the verb follows at once. Verb-final clauses have no English counterpart.", "example": "Because the route is too long, Meena splits it. ≠ Weil die Route zu lang ist, Meena zerlegt sie. (richtig: …, zerlegt Meena sie.)" },
+        "ta": { "transfer": "aehnlich", "text": "தமிழில் வினை எப்போதும் வாக்கிய இறுதியில்தான்; அதனால் je-, weil-, Relativ-வாக்கியங்களில் வினை கடைசியில் வருவது உனக்கு இயல்பாகத் தோன்றும். புதியது முதன்மை வாக்கியம்: அங்கே வினை இரண்டாம் இடத்தில் நிற்க வேண்டும்; துணை வாக்கியம் முன்னால் வந்தால் உடனே வினை (…, zerlegt Meena sie).", "example": "பாதை மிக நீளமாக இருப்பதால் ≙ weil die Route zu lang ist" },
+        "merke": "Im Nebensatz darfst du wie im Tamil denken: Verb ans Ende. Im Hauptsatz zählst du: Position 1, dann sofort das Verb, erst danach das Subjekt."
+      },
       "lead": "Bau die Sätze zusammen. Achte darauf, wo das Verb steht und wo der Vergleich hingehört.",
       "items": [
         { "parts": ["Der Kangchendzönga", "ist", "mit 8586 Metern", "der höchste Berg", "Indiens."], "explanation": "Das Verb steht an Position 2. Das Genitivattribut „Indiens“ folgt direkt auf sein Nomen." },
@@ -324,6 +359,11 @@
       "type": "wortschatz",
       "title": "Welches Verb gehört dazu?",
       "minutes": 6,
+      "bruecke": {
+        "en": { "transfer": "aehnlich", "text": "English builds the same kind of phrase from a noun and a light verb: place an order, be under pressure, take note of, reach a compromise. The pattern is yours already, but each language fixes its own verb: English pays attention, German gives it as a present (schenken).", "example": "to pay attention to something ≠ Beachtung zahlen (richtig: einer Sache Beachtung schenken)" },
+        "ta": { "transfer": "aehnlich", "text": "பெயர் + வினை சேர்ந்து ஒரே பொருள் தரும் தொடர்கள் தமிழில் மிக இயல்பு: கவனம் செலுத்து, முடிவு எடு, சமரசம் காண். ஜெர்மன் தொடர்களும் அதே அமைப்பு; ஆனால் எந்த வினை சேரும் என்பது மொழிக்கு மொழி வேறு (Beachtung schenken, சொல்லுக்குச் சொல்: கவனத்தைப் பரிசளி).", "example": "சமரசம் காணுதல் ≙ einen Kompromiss finden" },
+        "merke": "Das Muster kennst du aus beiden Sprachen, das Verb aber nicht. Lern Nomen und Verb immer zusammen: Beachtung schenken, Nachforschungen anstellen, unter Druck stehen."
+      },
       "lead": "In festen Verbindungen aus Nomen und Verb kann man kein Wort frei austauschen. Ergänze das Verb oder das Nomen, das fehlt.",
       "items": [
         { "text": "Jonas hat online eine Bestellung {aufgegeben}: zwei Reiseführer und ein Moskitonetz.", "choices": ["aufgegeben", "ausgegeben", "angegeben"], "card": "nv-066", "explanation": "eine Bestellung aufgeben = etwas bestellen. Geld gibt man aus, eine Adresse gibt man an." },
@@ -365,6 +405,11 @@
       "type": "diktat",
       "title": "Drei Sätze aus dem Reiseführer",
       "minutes": 5,
+      "bruecke": {
+        "en": { "transfer": "aehnlich", "text": "English spelling knows the same signal: a doubled consonant marks a short vowel (dinner against diner). German uses it reliably: dünner and Flüssen are short, while the h in kühler marks a long vowel. The ü sound itself does not exist in English.", "example": "dinner (short i, double n) ≙ dünner (kurzes ü, Doppel-n)" },
+        "ta": { "transfer": "aehnlich", "text": "குறில், நெடில் வேறுபாடு (கல், கால்) தமிழ்க் காதுக்குப் பழக்கமானது; அதையே இங்கே கேள். எழுத்தில் ஜெர்மன் அதை உயிருக்குப் பின்னால் காட்டுகிறது: இரட்டை மெய் என்றால் குறில் (dünner, Flüssen), h என்றால் நெடில் (kühler). ü தமிழில் இல்லை: „இ“ சொல்லிக்கொண்டே உதடுகளைக் குவி.", "example": "கல் / கால் ≙ dünner (kurz) / kühler (lang)" },
+        "merke": "Hör beim Diktat wie im Tamil auf kurz und lang: Nach kurzem Vokal schreibst du zwei Konsonanten (dünner), ein h macht den Vokal lang (kühler). Für ü sprichst du இ und rundest die Lippen."
+      },
       "lead": "Hör genau hin: Wo klingt ein stimmhaftes w, wo ein f? Schreib die Sätze auf.",
       "sentences": [
         "Die Westghats erstrecken sich über viele hundert Kilometer entlang der Westküste.",
@@ -386,6 +431,11 @@
       "type": "wortschatz",
       "title": "Zerlegt, umgefahren, umschrieben",
       "minutes": 6,
+      "bruecke": {
+        "en": { "transfer": "aehnlich", "text": "Separable verbs behave like English phrasal verbs: the small word leaves the verb (knock the bike over ≙ fährt das Fahrrad um). Inseparable ones resemble English one-piece verbs such as bypass or paraphrase. New for you: one spelling, umfahren, can be both, and only the stress tells which.", "example": "knock something over / bypass something ≙ etwas umfahren (trennbar) / etwas umfahren (untrennbar)" },
+        "ta": { "transfer": "fehlt", "text": "தமிழ் வினைகளுக்கு முன்னொட்டு கிடையாது; பொருளை மாற்ற வினைக்குப் பின்னால் இன்னொரு வினையைச் சேர்க்கிறோம் (இடித்துத் தள்ளு, சுற்றிச் செல்). சொல்லழுத்தத்தால் பொருள் மாறுவதும் தமிழில் இல்லை. எனவே இங்கே ஆங்கிலமே நல்ல பிடிமானம்; umfahren போன்ற இரட்டைகளை அழுத்தத்தோடு சேர்த்துக் கேட்டுப் பழகு.", "example": "இடித்துத் தள்ளுதல் / சுற்றிச் செல்லுதல் ≙ umfahren (trennbar) / umfahren (untrennbar)" },
+        "merke": "Denk bei trennbaren Verben an englische Verben wie „knock over“: Das kleine Wort wandert ans Satzende. Ist die Vorsilbe betont, trennst du; ist der Stamm betont, bleibt alles zusammen."
+      },
       "lead": "Jetzt geht es um einzelne Wörter: Verben mit Vorsilbe und Wörter, die du vor allem aus Texten kennst.",
       "items": [
         { "text": "In drei Sitzungen hat die Seminargruppe ein ganz neues Konzept für die Exkursion {erarbeitet}.", "choices": ["erarbeitet", "erwartet", "verarbeitet"], "card": "px-013", "explanation": "erarbeiten (untrennbar): durch gründliche Arbeit etwas Neues entwickeln. Verarbeiten kann man Rohstoffe oder Erlebnisse." },
@@ -424,6 +474,11 @@
       "type": "schreiben",
       "title": "Eine Reiseempfehlung für Carla",
       "minutes": 25,
+      "bruecke": {
+        "en": { "transfer": "aehnlich", "text": "The frame is the one you know from English: Dear Carla, a warm first line, advice with If I were you, I would …, then Best wishes. Two differences: after the greeting German continues in lower case, and you must choose du, a choice that English you hides.", "example": "Dear Carla, How lovely that … ≙ Liebe Carla, wie schön, dass …" },
+        "ta": { "transfer": "aehnlich", "text": "தோழிக்கு எழுதும்போது „அன்புள்ள …“ என்று தொடங்கி „அன்புடன்“ என்று முடிப்பது போலவே இங்கே Liebe Carla, … Liebe Grüße. நீ/நீங்கள் தேர்வு du/Sie தேர்வுக்குச் சமம்; கார்லாவுக்கு du. „உன் இடத்தில் நான் இருந்தால்“ என்பதும் அப்படியே உள்ளது: an deiner Stelle würde ich …", "example": "உன் இடத்தில் நான் இருந்தால் தெற்கையே தேர்ந்தெடுப்பேன். ≙ An deiner Stelle würde ich mich für den Süden entscheiden." },
+        "merke": "Bau die Mail wie eine englische Mail an eine Freundin, aber schreib nach der Anrede klein weiter. Für den Rat nimmst du „An deiner Stelle würde ich …“, das kennst du fast wörtlich aus dem Tamil."
+      },
       "kind": "Persönliche E-Mail mit einer Empfehlung",
       "task": "Carla hat Feuer gefangen: Sie möchte im nächsten Jahr selbst nach Indien reisen, hat aber nur zwei Wochen Zeit. Sie bittet dich um Rat. Schreib ihr eine E-Mail und empfiehl ihr eine Region.",
       "points": [

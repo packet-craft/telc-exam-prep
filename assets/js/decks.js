@@ -123,6 +123,7 @@
         if (card.example) back += "<br><br><i>" + esc(card.example) + "</i>";
         if (card.note) back += "<br><small>" + esc(card.note) + "</small>";
         if (card.en) back += "<br><small>EN: " + esc(card.en) + "</small>";
+        if (card.ta) back += "<br><small>TA: " + esc(card.ta) + "</small>";
         if (card.register) back += "<br><small>" + esc(REGISTERS[card.register].label + ". " + (card.usage || "")) +
           (card.alt && card.alt.length ? " Im Gespräch eher: " + esc(card.alt.join(" · ")) : "") + "</small>";
         var tags = ["deutsch-c1", deck.id, card.type, card.level].concat(card.lesson ? ["lektion-" + card.lesson] : []).join(" ");
@@ -159,16 +160,20 @@
     geschrieben: { label: "Eher geschrieben und formell", color: "rose" }
   };
 
-  /** The part of a card's back that says whether people say this, what they say instead, and the English meaning. */
+  /** The part of a card's back that says whether people say this, what they say instead, the English and Tamil meaning, and the bridge of its type. */
   function spokenInfo(card) {
     var el = App.el, r = REGISTERS[card.register];
-    if (!r && !card.en) return null;
+    var typeBridge = card.deck && card.deck.bruecken && card.deck.bruecken[card.type];
+    if (!r && !card.en && !card.ta) return null;
     return el("div", { class: "card-extra" },
       r ? el("p", { class: "register c-" + r.color },
         el("span", { class: "chip hot" }, App.icon("chat"), r.label),
         card.usage ? el("span", { lang: "de" }, card.usage) : null) : null,
       card.alt && card.alt.length ? el("p", { class: "alt", lang: "de" }, el("b", null, "Im Gespräch eher: "), card.alt.join(" · ")) : null,
-      card.en ? el("p", { class: "en", lang: "en" }, el("b", { lang: "de" }, "Englisch: "), card.en) : null);
+      card.en ? el("p", { class: "en", lang: "en" }, el("b", { lang: "de" }, "Englisch: "), card.en) : null,
+      card.ta ? el("p", { class: "ta", lang: "ta" }, el("b", { lang: "de" }, "Tamil: "), card.ta) : null,
+      typeBridge ? App.bridge(typeBridge, { closed: true, small: true,
+        title: "Sprachbrücke: " + (card.deck.types[card.type] || "diese Art von Ausdruck") }) : null);
   }
 
   window.Decks = {

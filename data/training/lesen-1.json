@@ -202,6 +202,11 @@
      "type": "info",
      "title": "Pronomen und ihre Bezugswörter",
      "minutes": 8,
+     "bruecke": {
+      "en": { "transfer": "anders", "text": "English uses „it“ for every thing and he/she only for people, so gender never helps you find the noun. In German sie can be die Studie and er can be der Bericht. „The latter“ ≙ Letztere and „this development“ ≙ diese Entwicklung work as in English.", "example": "the study → it ≠ die Studie → sie" },
+      "ta": { "transfer": "anders", "text": "தமிழில் பொருள்களுக்கு அது, அவை மட்டுமே; ஜெர்மனில் er, sie என்பவை பொருள்களையும் குறிக்கும் (die Studie → sie). எனவே sie என்றதும் ஒரு பெண் என்று எண்ணாமல், பாலும் எண்ணும் பொருந்தும் பெயர்ச்சொல்லைத் தேடு. dessen என்பது தன் அல்ல; அவருடைய என்பதைப் போல எழுவாய் அல்லாத மற்றவரைக் குறிக்கிறது.", "example": "பேராசிரியை ஆய்வு மாணவரிடம் அவருடைய வரைவைப் பற்றிப் பேசினார். ≙ Die Professorin sprach mit dem Doktoranden über dessen Entwurf." },
+      "merke": "„sie“ und „er“ stehen im Deutschen auch für Dinge: Such das Bezugswort nach Genus und Numerus, nicht nach der Bedeutung. „dessen“ meint wie அவருடைய die andere, zuletzt genannte Person, nicht das Subjekt."
+     },
      "text": "Pronomen sind die sichersten Wegweiser in Teil 1. Ein Pronomen im Satz nach der Lücke oder am Anfang eines angebotenen Satzes braucht ein Bezugswort – und dieses muss in Genus und Numerus passen.\n\nFrage dich bei jedem „sie“, „dieser“, „das“ oder „Letztere“: Wer oder was ist gemeint? Findest du im Satz davor kein passendes Wort, gehört der Satz nicht an diese Stelle.",
      "rules": [
       {

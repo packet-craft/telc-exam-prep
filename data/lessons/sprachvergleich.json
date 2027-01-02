@@ -52,6 +52,11 @@
       "type": "zuordnen",
       "title": "Fachwörter am Küchentisch",
       "minutes": 3,
+      "bruecke": {
+        "en": { "transfer": "aehnlich", "text": "Most of these terms are Latin and nearly identical in English: case, gender, compound, postposition, agglutinative. Only Vorfeld and Satzklammer have no everyday English counterpart, because English sentences are not built around a verb bracket.", "example": "case, gender, compound ≙ der Kasus, das Genus, das Kompositum" },
+        "ta": { "transfer": "aehnlich", "text": "பள்ளி இலக்கணத்தில் படித்த சொற்களே இங்கும் உதவும்: Kasus என்பது வேற்றுமை, Genus என்பது பால், Postposition என்பது சொல்லுருபு, Kompositum என்பது கூட்டுச்சொல். Vorfeld, Satzklammer ஆகிய இரண்டுக்கும் தமிழில் நிகரான கருத்து இல்லை; அவை ஜெர்மன் வாக்கிய அமைப்புக்கே உரியவை.", "example": "வேற்றுமை, பால், சொல்லுருபு ≙ der Kasus, das Genus, die Postposition" },
+        "merke": "Kasus, Genus und Postposition kennst du schon als வேற்றுமை, பால் und சொல்லுருபு. Wirklich neu sind nur das Vorfeld und die Satzklammer."
+      },
       "lead": "Jonas wirft mit Fachwörtern um sich. Welche Erklärung gehört zu welchem Begriff?",
       "pairs": [
         [
@@ -89,6 +94,11 @@
       "type": "grammatik",
       "title": "Wortstellung: Wo steht was?",
       "minutes": 15,
+      "bruecke": {
+        "en": { "transfer": "anders", "text": "English keeps the subject before the verb whatever comes first, so the German verb-second rule is the trap: after Seit Oktober the verb must follow at once. One thing does transfer: with two pronoun objects English also names the thing first, then the person (explained it to him, erklärt sie ihm).", "example": "Since October Jonas has been learning Tamil. ≠ Seit Oktober lernt Jonas Tamil." },
+        "ta": { "transfer": "aehnlich", "text": "வேற்றுமை உருபுகள் இருப்பதால் தமிழில் எந்தச் சொல்லையும் அழுத்தத்துக்காக முன்னே கொண்டுவரலாம்; ஜெர்மன் Vorfeld செய்வதும் அதுவே. இயல்பான வரிசையும் ஒன்றுதான்: யாருக்கு என்பது முதலில், எதை என்பது பிறகு (ihrem Mitbewohner die Regel). வினைச்சொல் இரண்டாம் இடத்துக்கு வருவது மட்டுமே புதிது.", "example": "அந்த அகராதியை அவன் அவளுக்கு நேற்று பரிசளித்தான். ≙ Das Wörterbuch hat er ihr gestern geschenkt." },
+        "merke": "Denk den Satz wie im Tamil und stell nur das konjugierte Verb auf Position 2. Verlass dich hier nicht auf das Englische: Nach „Seit Oktober“ kommt sofort das Verb."
+      },
       "explanation": "Im deutschen Satz hat das Verb einen festen Platz, und seine Position ist maßgeblich für den ganzen Satzbau. Im Hauptsatz steht das konjugierte Verb an zweiter Stelle, im Nebensatz am Ende. Besteht das Prädikat aus zwei Teilen, bilden sie eine Klammer um den Rest des Satzes: die Satzklammer.\n\nTamil und Malayalam stellen das Verb grundsätzlich ans Satzende. Deshalb fühlt sich der deutsche Nebensatz für dich vermutlich vertraut an. Mehr Aufmerksamkeit brauchen der Hauptsatz und das Mittelfeld, also alles, was zwischen den beiden Verbteilen steht. Dort gilt eine übliche Reihenfolge, von der man nur abweicht, wenn man etwas betonen möchte. Die Tabelle unten verdeutlicht das an einem einzigen Satz.",
       "rules": [
         {
@@ -544,6 +554,11 @@
       "type": "muendlich",
       "title": "Wortstellung im Gespräch",
       "minutes": 6,
+      "bruecke": {
+        "en": { "transfer": "aehnlich", "text": "Spoken English takes the same shortcuts: it drops the subject in quick replies and names the topic first, then picks it up with a pronoun. The German versions keep the verb-second skeleton with an empty first slot: Mach ich, Kenn ich.", "example": "Will do. Depends. ≙ Mach ich. Kommt drauf an." },
+        "ta": { "transfer": "aehnlich", "text": "பேச்சுத் தமிழிலும் இதே பழக்கங்கள் உண்டு: எழுவாயை விட்டுவிடுகிறோம், வினைச்சொல்லை மட்டும் சொல்லிப் பதில் தருகிறோம், வாக்கியம் முடிந்த பிறகு நேரத்தையோ இடத்தையோ சேர்த்துச் சொல்கிறோம் (பார்த்தேன் நேத்து, லைப்ரரில). எழுத்தில் இவற்றைத் தவிர்ப்பதும் இரு மொழிகளிலும் ஒன்றே.", "example": "„புரிஞ்சுதா?“ – „ம், புரிஞ்சுது.“ ≙ „Hast du den Satz verstanden?“ – „Ja, hab ich.“" },
+        "merke": "Kurz antworten, das Subjekt weglassen, etwas nachtragen: Das machst du im gesprochenen Tamil jeden Tag. Im Deutschen gilt dasselbe wie im Tamil: gesprochen ja, geschrieben nein."
+      },
       "intro": "In der Grammatik hast du gelernt, wohin das Verb und sein zweiter Teil gehören. Im Gespräch halten sich alle an dieselben Regeln, lockern sie aber an ein paar Stellen: Sie hängen etwas hinter die Satzklammer, stellen das Thema vorweg oder antworten ohne ganzen Satz. Wer immer den vollständigen Lehrbuchsatz bildet, spricht korrekt, klingt aber ein wenig wie ein Vortrag. Wichtig: Fast alles hier gehört nur ins Gespräch und in den Chat, nicht in die Prüfung.",
       "tips": [
         {
@@ -633,6 +648,11 @@
       "type": "satzbau",
       "title": "Hauptsätze bauen",
       "minutes": 6,
+      "bruecke": {
+        "en": { "transfer": "aehnlich", "text": "English phrasal verbs build a small bracket too: the particle can sit after the object, as in get the notebook back. German does this always and pushes the particle to the very end. With modal verbs English keeps both verbs together, German splits them: kann … aussprechen.", "example": "Jonas gets his notebook back at once. ≙ Jonas holt sich sein Heft sofort wieder." },
+        "ta": { "transfer": "fehlt", "text": "தமிழ் வினைச்சொற்களுக்கு முன்னொட்டுகள் இல்லை; எனவே பிரியும் வினைக்கு (mischt … ein) நிகரானது எதுவும் இல்லை. திரும்ப எடு போன்ற கூட்டுவினைகளில் இரு பகுதிகளும் வாக்கிய இறுதியில் சேர்ந்தே நிற்கும். இங்கே ஆங்கிலத்தின் get … back போன்ற அமைப்புகளை நினைவில் கொள்வதே நல்ல உதவி.", "example": "அவன் தன் நோட்டைத் திரும்ப எடுத்துக்கொள்கிறான். ≙ Er holt sich sein Heft wieder." },
+        "merke": "Für trennbare Verben hilft dir das Englische mehr als das Tamil: get … back, holt … wieder. Im Deutschen steht die Vorsilbe aber immer ganz am Satzende."
+      },
       "lead": "Das konjugierte Verb gehört auf Position 2, der zweite Verbteil ans Satzende. Dazwischen stehen Pronomen vor Nomen. Bau die Sätze zusammen.",
       "items": [
         {
@@ -752,6 +772,11 @@
       "type": "aussprache",
       "title": "Staat oder Stadt?",
       "minutes": 6,
+      "bruecke": {
+        "en": { "transfer": "aehnlich", "text": "English pairs like sheep and ship or pool and pull work the same way: the short vowel is also more open and relaxed, just as in Miete and Mitte. English has no ü or ö, though; for ü, say ee and round your lips.", "example": "sheep – ship ≙ Miete – Mitte" },
+        "ta": { "transfer": "aehnlich", "text": "குறில், நெடில் வேறுபாடு உனக்குப் பழக்கமானது. ஆனால் தமிழில் இரட்டை மெய்யை அழுத்தி நீட்டி உச்சரிக்கிறோம் (பட்டம்); ஜெர்மனில் Mitte, Bett போன்ற சொற்களில் இரட்டை மெய் நீளாது, முன்னுள்ள உயிர் குறில் என்பதை மட்டுமே காட்டுகிறது. ü, ö தமிழில் இல்லை: ஈ, ஏ என்று சொல்லியபடியே உதடுகளைக் குவித்தால் கிடைக்கும்.", "example": "படம் – பட்டம் ≠ Miete – Mitte" },
+        "merke": "Lang und kurz hörst du dank Tamil sofort. Sprich aber „tt“ und „ll“ nicht doppelt lang: In „Mitte“ ist nur das i kurz."
+      },
       "focus": "Lange und kurze Vokale",
       "explanation": "Im Deutschen entscheidet die Länge eines Vokals oft über die Bedeutung: Leipzig ist eine Stadt, Sachsen ist ein Freistaat. Die gute Nachricht: Tamil und Malayalam unterscheiden ebenfalls kurze und lange Vokale. Im Tamil ist „kal“ ein Stein und „kaal“ ein Bein, „pal“ ein Zahn und „paal“ die Milch. Dein Ohr kennt den Unterschied also schon.\n\nNeu ist zweierlei. Erstens klingt der kurze Vokal im Deutschen zugleich offener und lockerer als der lange: Hör genau auf „Miete“ und „Mitte“. Zweitens verrät die Schreibung die Länge. Lang sind Vokale mit Doppelvokal (Staat, Beet), mit h (fühlen, Höhle) und das ie (Miete). Kurz ist der Vokal vor einem doppelten Konsonanten (Mitte, Hölle, Bett).",
       "tip": "Langer Vokal: Lippen und Zunge sind gespannt, du hältst den Laut einen Moment aus. Kurzer Vokal: Der Mund ist locker, und du springst sofort auf den nächsten Konsonanten. Zieh beim Üben die Hände bei langen Vokalen auseinander und klatsch bei kurzen einmal kurz.",
@@ -809,6 +834,11 @@
       "type": "wortschatz",
       "title": "Wörter in Aktion: Die Präposition gehört dazu",
       "minutes": 6,
+      "bruecke": {
+        "en": { "transfer": "aehnlich", "text": "English also ties nouns, adjectives and verbs to fixed prepositions, and some match word for word: consist in, consist of, insist on mirror bestehen in, bestehen aus, bestehen auf. Others differ (an overview of, striving for), so learn the German preposition with the word.", "example": "consist in / consist of / insist on ≙ bestehen in / bestehen aus / bestehen auf" },
+        "ta": { "transfer": "aehnlich", "text": "தமிழிலும் ஒவ்வொரு சொல்லும் தனக்குரிய வேற்றுமை உருபையோ சொல்லுருபையோ கேட்கிறது: ஒருவர் மீது கோபம், ஒருவருக்கு எதிராக, ஒன்றைப் பற்றிய பார்வை. ஜெர்மனில் அந்த வேலையை Präposition செய்கிறது; அதோடு Akkusativ அல்லது Dativ என்பதையும் சேர்த்து நினைவில் வைக்க வேண்டும்.", "example": "அவன் மீது கோபம் ≙ der Ärger über ihn" },
+        "merke": "Lern jedes dieser Wörter zusammen mit Präposition und Kasus, so wie du im Tamil die passende Endung mitlernst. Englische Präpositionen passen nur manchmal, also prüf sie nach."
+      },
       "lead": "Diese Ausdrücke gibt es nur zusammen mit ihrer Präposition. Ergänze sie.",
       "items": [
         {
@@ -888,6 +918,11 @@
       "type": "sprachbausteine",
       "title": "Du oder Sie?",
       "minutes": 8,
+      "bruecke": {
+        "en": { "transfer": "fehlt", "text": "Modern English has only you, so there is nothing to transfer. The nearest signal is how you address someone: first name usually goes with du, title plus surname (Professor Albrecht) with Sie. English also has no verbs like duzen and siezen.", "example": "Could you help me? ≙ Kannst du mir helfen? / Können Sie mir helfen?" },
+        "ta": { "transfer": "aehnlich", "text": "நீ, நீங்கள் என்ற வேறுபாடு du, Sie போன்றதே. ஆனால் தமிழில் நீங்கள் என்பது வயதுக்கும் உறவுக்கும் தரும் மரியாதை; ஜெர்மனில் Sie என்பது நெருக்கமின்மையைக் காட்டுகிறது. அதனால் பாட்டி, தாத்தா உட்படக் குடும்பத்துப் பெரியவர்கள் எல்லோருக்கும் du தான்; அறிமுகமில்லாத பெரியவர்களுக்கு Sie.", "example": "பாட்டி, நீங்கள் சாப்பிட்டீர்களா? ≙ Oma, hast du schon gegessen?" },
+        "merke": "Das Sie zeigt Abstand, nicht Respekt vor dem Alter: Oma Gerda duzt du, Frau Prof. Albrecht siezt du. Im Zweifel bleibst du beim Sie, bis dir jemand das Du anbietet."
+      },
       "lead": "Jonas hat für das Tandem einen kurzen Text über die Anrede geschrieben. Wähle für jede Lücke das passende Wort.",
       "text": "Kaum eine Frage beschäftigt Deutschlernende so sehr {1} die nach der richtigen Anrede: du oder Sie? Die Wahl der Anrede {2} sich nach dem Alter, der Situation und der Beziehung zwischen den Gesprächspartnern. Unter Studierenden ist das Du üblich, {3} man Lehrende in der Regel siezt.\n\nFür Meena und Anjali ist diese Unterscheidung nichts Neues, {4} auch Tamil und Malayalam verfügen {5} eine vertraute und eine höfliche Form der Anrede. In beiden Sprachen dient die höfliche Form zugleich als Mehrzahl. {6} gibt es einen Unterschied: Im Deutschen wird das Du irgendwann ausdrücklich {7}, meist von der älteren Person. Daran mussten sich die beiden erst gewöhnen.\n\nSchwierig bleibt die Frage, {8} man wechseln darf. Um Missverständnissen vorzubeugen, rät Jonas: {9} Zweifel lieber einmal zu oft siezen. Wer beim Sie bleibt, {10} ihm niemand das Du angeboten hat, macht nach Jonas’ Einschätzung nichts falsch.",
       "gaps": [
@@ -1060,6 +1095,11 @@
       "type": "luecken",
       "title": "Endungen und Präpositionen",
       "minutes": 6,
+      "bruecke": {
+        "en": { "transfer": "fehlt", "text": "English adjectives never change, so there is no habit to transfer. Hold on to the logic instead: the case signal must appear once before the noun. If the article shows it (einer eigenen Schrift), the adjective relaxes to -e or -en; without an article the adjective carries it (wegen fehlender Artikel).", "example": "a very old language with its own script ≙ eine sehr alte Sprache mit einer eigenen Schrift" },
+        "ta": { "transfer": "fehlt", "text": "தமிழில் பெயரடை ஒருபோதும் மாறாது; வேற்றுமை உருபு பெயர்ச்சொல்லின் இறுதியில் ஒரே ஒரு முறை வரும். ஜெர்மனில் அந்த அடையாளம் பெயர்ச்சொல்லுக்கு முன்னால் வர வேண்டும்: Artikel அதைக் காட்டினால் பெயரடைக்கு -e அல்லது -en போதும்; Artikel இல்லையென்றால் பெயரடையே அதைச் சுமக்கிறது (wegen fehlender Artikel).", "example": "பழைய மொழி, பழைய மொழியில் ≙ eine alte Sprache, in einer alten Sprache" },
+        "merke": "Was im Tamil die Endung am Nomen zeigt, muss im Deutschen einmal vor dem Nomen stehen: am Artikel oder, wenn er fehlt, am Adjektiv. Frag dich bei jeder Lücke zuerst: Steht ein Artikel davor?"
+      },
       "lead": "Was Tamil und Malayalam mit Endungen am Nomen lösen, erledigen im Deutschen Artikel, Adjektivendungen und Präpositionen. Ergänze die Endung oder die Präposition.",
       "items": [
         {
@@ -1112,6 +1152,11 @@
       "type": "satzbau",
       "title": "Nebensätze und Mittelfeld",
       "minutes": 6,
+      "bruecke": {
+        "en": { "transfer": "anders", "text": "English puts place before time and keeps the subject before the verb after an opening clause. German does both the other way round: time comes before place, and after a wenn- or weil-clause the main clause starts with its verb.", "example": "Meena practises in the kitchen every evening. ≠ Meena übt jeden Abend in der Küche." },
+        "ta": { "transfer": "aehnlich", "text": "தமிழிலும் சார்பு வாக்கியம் (Nebensatz) முதலில் வரும், நேரம் இடத்துக்கு முன் வரும், துணைவினை கடைசியில் நிற்கும் (verstanden hat என்பது புரிந்து + கொண்டான் போல). வேறுபாடு: தமிழில் இணைப்பு வினையின் இறுதியில் ஒட்டிக்கொள்கிறது (பேசினால்); ஜெர்மனில் wenn, weil வாக்கியத் தொடக்கத்திலும் வினை இறுதியிலும் நிற்கின்றன.", "example": "யோனாஸ் தமிழ் பேசினால் அஞ்சலி சிரிக்கிறாள். ≙ Wenn Jonas Tamil spricht, lacht Anjali." },
+        "merke": "Nebensatz zuerst, Zeit vor Ort, Hilfsverb ganz am Ende: Das ist deine tamilische Reihenfolge. Neu ist nur, dass „wenn“ oder „weil“ den Nebensatz eröffnet und der Hauptsatz danach mit dem Verb beginnt."
+      },
       "lead": "Jetzt wird es länger. Im Nebensatz wandert das konjugierte Verb ans Ende, und im Mittelfeld gilt: wann, warum, wie, wo.",
       "items": [
         {
@@ -1260,6 +1305,11 @@
       "type": "sprechen",
       "title": "Meine Sprache und Deutsch",
       "minutes": 6,
+      "bruecke": {
+        "en": { "transfer": "aehnlich", "text": "The comparison phrases map almost word for word: whereas is wohingegen, in contrast to is im Gegensatz zu, the biggest difference is that is der größte Unterschied besteht darin, dass. Only the verb moves: after wohingegen and dass it goes to the end.", "example": "In my mother tongue the verb comes last, whereas in German it comes second. ≙ In meiner Muttersprache steht das Verb am Ende, wohingegen es im Deutschen an zweiter Stelle steht." },
+        "ta": { "transfer": "anders", "text": "தமிழில் ஒப்பீட்டைப் பெரும்பாலும் இரண்டு தனி வாக்கியங்களாக, ஆனால் என்ற சொல்லாலோ -ஓ என்ற இடைச்சொல்லாலோ காட்டுகிறோம்; wohingegen-க்கு நேரான இணைப்புச்சொல் இல்லை. அதனால் முதலில் இரண்டு Hauptsatz ஆகச் சொல்லிப் பழகு; பிறகு wohingegen சேர்த்து வினையை இறுதிக்கு நகர்த்து.", "example": "தமிழில் வினைச்சொல் இறுதியில் வரும்; ஜெர்மனிலோ இரண்டாம் இடத்தில் வரும். ≙ Im Tamil steht das Verb am Ende, wohingegen es im Deutschen an zweiter Stelle steht." },
+        "merke": "Für den Vergleich kannst du die englischen Muster fast wörtlich übernehmen: whereas wird „wohingegen“. Denk nur daran, dass danach das Verb am Ende steht."
+      },
       "task": "Jonas fragt dich in der Tandemstunde: „Und wie ist das bei dir? Was ist in deiner Muttersprache ganz anders als im Deutschen, und was ist ähnlich?“ Antworte ihm in etwa 90 Sekunden.",
       "points": [
         "Nenne einen Unterschied, zum Beispiel bei der Wortstellung, den Artikeln oder der Schrift.",
@@ -1292,6 +1342,11 @@
       "type": "wortschatz",
       "title": "Wörter in Aktion: Feste Verbindungen",
       "minutes": 6,
+      "bruecke": {
+        "en": { "transfer": "aehnlich", "text": "English has the same noun-plus-verb partnerships, but the verb is often a different one: you make a demand, German says stellen; you place an ad, German says aufgeben. Never translate the verb on its own; learn the pair.", "example": "place an ad, tip the balance ≙ eine Anzeige aufgeben, den Ausschlag geben" },
+        "ta": { "transfer": "aehnlich", "text": "பெயர்ச்சொல்லும் வினைச்சொல்லும் சேர்ந்த இத்தகைய தொடர்கள் தமிழில் மிக இயல்பானவை: கோரிக்கை வை, விளம்பரம் கொடு, முடிவு எடு. சில இடங்களில் வினை கூட ஒத்துப்போகிறது (வை என்பது stellen, கொடு என்பது geben). ஆனாலும் எந்த வினை என்பதை ஊகிக்க முடியாது; தொடரை முழுதாகக் கற்க வேண்டும்.", "example": "கோரிக்கை வைத்தல் ≙ eine Forderung stellen" },
+        "merke": "Feste Verbindungen aus Nomen und Verb kennst du aus dem Tamil und aus dem Englischen. Lern sie als Paar, denn das Verb lässt sich nicht erraten: Eine Forderung stellt man, man macht sie nicht."
+      },
       "lead": "Hier zählt das genaue Wort. Welches gehört in die Lücke?",
       "items": [
         {
@@ -1396,6 +1451,11 @@
       "type": "diktat",
       "title": "Drei Sätze mit langen und kurzen Vokalen",
       "minutes": 5,
+      "bruecke": {
+        "en": { "transfer": "aehnlich", "text": "English spelling uses the same trick: a doubled consonant marks a short vowel before it (dinner and diner, hopping and hoping). German does this far more regularly, and adds ie, h and double vowels as signs of length.", "example": "dinner – diner ≙ Mitte – Miete" },
+        "ta": { "transfer": "anders", "text": "தமிழில் நெடிலுக்குத் தனி எழுத்து உண்டு (இ, ஈ); கேட்டதை அப்படியே எழுதலாம். ஜெர்மனில் ஒரே எழுத்துதான்; நீளத்தைச் சுற்றியுள்ள எழுத்துகள் காட்டுகின்றன: ie, h, இரட்டை உயிர் இருந்தால் நெடில், இரட்டை மெய் இருந்தால் குறில். கேட்கும்போது முதலில் நெடிலா குறிலா என்று தீர்மானி.", "example": "இ – ஈ ≙ i + tt (Mitte) – ie (Miete)" },
+        "merke": "Hör zuerst, ob der Vokal lang oder kurz ist, so wie du es aus dem Tamil kannst. Dann wähl die Schreibung: lang mit ie, h oder Doppelvokal, kurz mit doppeltem Konsonanten."
+      },
       "lead": "Achte beim Schreiben auf die Vokallänge: Doppelvokal, h und ie nach langen Vokalen, doppelter Konsonant nach kurzen.",
       "sentences": [
         "Im Hauptsatz steht das konjugierte Verb an zweiter Stelle.",

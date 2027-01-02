@@ -190,9 +190,41 @@
     setTimeout(function () { node.remove(); }, 3600);
   }
 
+  // ---- Sprachbrücke: the same idea in English and in Tamil ---------------------------------
+
+  /** How far what the learner knows from another language carries over: the values of `transfer`. */
+  var TRANSFER = {
+    gleich: { label: "Kannst du schon", color: "mint" },
+    aehnlich: { label: "Ähnlich", color: "sky" },
+    anders: { label: "Vorsicht, anders", color: "butter" },
+    fehlt: { label: "Gibt es dort nicht", color: "rose" }
+  };
+
+  /**
+   * The bridge box of a step, a card type or an exercise topic: what English and Tamil do in the same
+   * place, whether the skill carries over, and what to hold on to. opts.closed folds it, opts.title names it.
+   */
+  function bridge(data, opts) {
+    if (!data || !data.en || !data.ta) return null;
+    opts = opts || {};
+    function side(name, lang, part) {
+      var t = TRANSFER[part.transfer] || TRANSFER.aehnlich;
+      return el("div", { class: "bridge-side c-" + t.color },
+        el("div", { class: "bridge-lang" }, el("b", { lang: lang }, name), el("span", { class: "chip hot" }, t.label)),
+        el("p", { lang: lang }, part.text),
+        part.example ? el("p", { class: "bridge-ex", lang: lang }, part.example) : null);
+    }
+    var box = el("details", { class: "panel bridge" + (opts.small ? " small-bridge" : "") },
+      el("summary", null, icon("link"), el("span", null, opts.title || "Sprachbrücke: Englisch und Tamil")),
+      el("div", { class: "bridge-sides" }, side("English", "en", data.en), side("தமிழ்", "ta", data.ta)),
+      data.merke ? el("p", { class: "bridge-merke", lang: "de" }, el("b", null, "Das nimmst du mit: "), data.merke) : null);
+    box.open = !opts.closed;
+    return box;
+  }
+
   window.App = {
     load: load, save: save, remove: remove,
-    el: el, paragraphs: paragraphs,
+    el: el, paragraphs: paragraphs, bridge: bridge,
     loadJSON: loadJSON, showError: showError, download: download,
     icon: icon,
     meter: meter, exerciseTile: exerciseTile, writingTile: writingTile, readingTile: readingTile, ring: ring, toast: toast

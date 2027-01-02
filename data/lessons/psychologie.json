@@ -96,6 +96,11 @@
       "type": "wortschatz",
       "title": "Welches Verb gehört dazu?",
       "minutes": 6,
+      "bruecke": {
+        "en": { "transfer": "aehnlich", "text": "English has the same kind of fixed pairs (light-verb phrases), and several here match word for word: set a deadline, draw a comparison, leave a message. Others use a different verb: you ask a question, you do not „put“ it, and you work overtime rather than „make“ it.", "example": "to draw a comparison ≙ einen Vergleich ziehen" },
+        "ta": { "transfer": "aehnlich", "text": "தமிழிலும் பெயர்ச்சொல்லுடன் ஒரு குறிப்பிட்ட வினை சேர்ந்து வரும் தொடர்கள் உண்டு: முடிவு எடு, கேள்வி கேள், கெடு விதி. எந்த வினை சேரும் என்பதை மொழிதான் தீர்மானிக்கிறது; அதனால் ஜெர்மனிலும் பெயரையும் வினையையும் ஒரே அலகாகக் கற்க வேண்டும்.", "example": "கேள்வி கேட்டல் ≙ eine Frage stellen" },
+        "merke": "Das Prinzip kennst du aus beiden Sprachen, nur das Verb ist oft ein anderes. Lern deshalb immer Nomen und Verb zusammen: eine Frage stellen, eine Frist setzen."
+      },
       "lead": "Feste Verbindungen aus Nomen und Verb: Das Nomen kennst du, aber nur ein Verb passt dazu. Wähle es aus.",
       "items": [
         { "text": "In der Prüfungsphase {macht} Meena jede Nacht Überstunden am Schreibtisch.", "choices": ["macht", "tut", "nimmt"], "card": "nv-023", "explanation": "Überstunden machen = länger arbeiten als normal." },
@@ -115,6 +120,11 @@
       "type": "grammatik",
       "title": "Konjunktiv II: Was wäre, wenn …?",
       "minutes": 15,
+      "bruecke": {
+        "en": { "transfer": "aehnlich", "text": "English marks the unreal in the same way, with a shifted verb form: If I had more time, I would … The trap: English puts „would“ only in the main clause, while German uses Konjunktiv II in both halves (hätte … würde, hätte … wäre). „Had I known“ even matches „Hätte ich das gewusst“.", "example": "If I had started earlier, I would have gone to bed at eleven. ≙ Wenn ich früher angefangen hätte, wäre ich um elf ins Bett gegangen." },
+        "ta": { "transfer": "anders", "text": "தமிழில் Konjunktiv போன்ற தனி வினை வடிவம் இல்லை. நடக்காமல் போனதைச் சொல்ல -இருந்தால் … -இருப்பேன் என்ற அமைப்பு உதவுகிறது. ஆனால் நிகழ்காலத்தில் „நேரம் இருந்தால் செய்வேன்“ என்பது அது நடக்கக்கூடியதா இல்லையா என்று காட்டுவதில்லை; ஜெர்மனில் அந்த வேறுபாட்டை வினை வடிவமே (habe / hätte) காட்டுகிறது.", "example": "முன்பே தொடங்கியிருந்தால், பதினொரு மணிக்கே படுக்கப் போயிருப்பேன். ≙ Wenn ich früher angefangen hätte, wäre ich um elf ins Bett gegangen." },
+        "merke": "Für die Vergangenheit hilft dir Tamil (-இருந்தால் … -இருப்பேன்), für die Gegenwart Englisch (If I had …, I would …). Denk daran: Im Deutschen steht der Konjunktiv II in beiden Satzteilen."
+      },
       "explanation": "Mit dem Konjunktiv II sprichst du über das, was nicht wirklich ist: über Bedingungen, die nicht erfüllt sind, über Wünsche, über verpasste Gelegenheiten und über Vergleiche, die nicht stimmen. Frau Lindner sagt im Podcast: „Hätte ich damals gewusst, was ich heute weiß, hätte ich mir einiges erspart.“ Sie hat es damals eben nicht gewusst.\n\nWichtig ist der Unterschied zwischen Gegenwart und Vergangenheit. Für die Gegenwart nimmst du meist würde + Infinitiv, bei haben, sein, den Modalverben und einigen häufigen Verben die eigene Form (hätte, wäre, könnte, müsste, wüsste, käme, ginge). Für die Vergangenheit gibt es nur eine einzige Form: hätte oder wäre + Partizip II.",
       "rules": [
         { "rule": "Irreale Bedingung in der Gegenwart: wenn + Konjunktiv II, im Hauptsatz ebenfalls Konjunktiv II", "example": "Wenn ich mehr Zeit hätte, würde ich jeden Tag zwanzig Karten wiederholen." },
@@ -187,6 +197,11 @@
       "type": "aussprache",
       "title": "ÜBERsetzen oder überSETzen?",
       "minutes": 7,
+      "bruecke": {
+        "en": { "transfer": "aehnlich", "text": "English also lets stress decide meaning: a REcord, but to reCORD. Phrasal verbs stress the particle (give UP), just as separable verbs stress the prefix (AUFschieben). Careful with the international words: English says motiVAtion and psyCHOlogy with a silent p, German MotivaTION and PsycholoGIE with p and s both spoken.", "example": "REcord / reCORD ≙ ÜBERsetzen / überSETzen" },
+        "ta": { "transfer": "fehlt", "text": "தமிழில் அழுத்தம் மாறுவதால் சொல்லின் பொருள் மாறுவதில்லை; எனவே இங்கே ஆங்கிலமே சிறந்த துணை. தமிழில் இதற்கு நெருக்கமானது குறில் நெடில் வேறுபாடு: பல், பால் என ஒரு சிறிய ஒலி மாற்றமே பொருளை மாற்றுகிறது. ÜBERsetzen, überSETzen வேறுபாட்டையும் அதே கவனத்துடன் கேள்." },
+        "merke": "Nimm den Wortakzent so ernst wie im Tamil die Vokallänge: Er kann die Bedeutung ändern. Bei Wörtern auf -tion und -logie vergiss die englische Betonung und betone die letzte Silbe."
+      },
       "uses": ["px-088", "px-042", "px-023", "px-007", "px-069"],
       "focus": "Wortakzent bei trennbaren und untrennbaren Verben und bei Fremdwörtern",
       "explanation": "Im Tamil und im Malayalam ist der Wortakzent schwach und liegt meist am Wortanfang; die Bedeutung eines Wortes hängt nie von ihm ab. Im Deutschen ist das anders: Die betonte Silbe ist deutlich lauter, länger und höher, und manchmal entscheidet sie über die Bedeutung. Wer mit der Fähre ÜBERsetzt, fährt ans andere Ufer. Wer einen Text überSETZT, überträgt ihn in eine andere Sprache.\n\nDie Regel ist einfach: Bei trennbaren Verben ist das Präfix betont (ANfangen, AUFschieben), bei untrennbaren der Verbstamm (verGESsen, beHALten). Fremdwörter wie Psychologie, Motivation oder Experiment tragen den Akzent weit hinten. Und anders als im Englischen wird das p in „Ps-“ gesprochen: p und s direkt hintereinander.",
@@ -212,6 +227,11 @@
       "type": "sprachbausteine",
       "title": "Warum wir aufschieben",
       "minutes": 8,
+      "bruecke": {
+        "en": { "transfer": "aehnlich", "text": "English builds this with „the … the“. German needs two different words, je and desto, and two word orders: the verb goes to the end after je, and it follows directly after the desto group.", "example": "The closer the exam gets, the more tempting cleaning the fridge seems. ≙ Je näher die Prüfung rückt, desto verlockender wirkt das Putzen des Kühlschranks." },
+        "ta": { "transfer": "aehnlich", "text": "தமிழில் இதே கருத்தை வினையை இருமுறை அடுக்கிச் சொல்கிறோம்: நெருங்க நெருங்க. ஒப்பீட்டு வடிவம் தமிழில் தேவையில்லை; ஜெர்மனில் je, desto இரண்டுக்கும் பின்னால் Komparativ (näher, verlockender) கட்டாயம்.", "example": "தேர்வு நெருங்க நெருங்க, குளிர்சாதனப் பெட்டியைத் துடைப்பது கூட கவர்ச்சியாகத் தெரிகிறது. ≙ Je näher die Prüfung rückt, desto verlockender wirkt sogar das Putzen des Kühlschranks." },
+        "merke": "Die Idee kennst du aus beiden Sprachen. Neu ist nur der Bau: je + Komparativ mit Verb am Ende, desto + Komparativ mit Verb direkt danach."
+      },
       "uses": ["px-055", "vp-064", "nv-036", "px-088", "c1-ap-025", "ws-k-021"],
       "sagmal": "„Fachleute gehen davon aus, dass …“ klingt nach Zeitung. Im Gespräch hörst du dieselbe Wendung kürzer: „Ich geh mal davon aus, dass …“ oder einfach „Ich denk mal, …“.",
       "lead": "Meena hat für den Fachschaftsblog einen kurzen Text über das Aufschieben geschrieben. Wähle für jede Lücke das passende Wort.",
@@ -257,6 +277,11 @@
       "type": "satzbau",
       "title": "Was wäre, wenn?",
       "minutes": 5,
+      "bruecke": {
+        "en": { "transfer": "anders", "text": "English wishes keep „if only“: If only I had tested myself! German can drop wenn and start with the verb: Hätte ich mich bloß selbst abgefragt! The verbs at the end also run in mirror order: should have gone becomes „hätte … gehen sollen“.", "example": "Jonas should have gone to bed earlier. ≙ Jonas hätte früher ins Bett gehen sollen." },
+        "ta": { "transfer": "aehnlich", "text": "தமிழில் முதன்மை வினை முதலிலும் துணை வினைகள் அதன் பின்னும் வாக்கிய இறுதியில் அடுக்கப்படுகின்றன: போயிருக்க வேண்டும். „gehen sollen“ என்ற இறுதி வரிசை அதே மாதிரிதான். வேறுபாடு: hätte மட்டும் அந்தக் கூட்டத்திலிருந்து பிரிந்து முன்னால் வந்துவிடுகிறது.", "example": "Jonas நேற்று சீக்கிரம் படுக்கப் போயிருக்க வேண்டும். ≙ Jonas hätte gestern früher ins Bett gehen sollen." },
+        "merke": "Das Satzende baust du wie im Tamil: erst das Vollverb, dann das Modalverb. Nur „hätte“ rückt nach vorn."
+      },
       "lead": "Bau die Sätze zusammen. Achte darauf, wo „hätte“, „wäre“ und „würde“ stehen.",
       "items": [
         { "parts": ["Wenn Meena", "früher", "angefangen hätte,", "müsste", "sie", "jetzt", "nicht nachts", "lernen."], "explanation": "Im wenn-Satz steht das Verb am Ende (angefangen hätte). Der Hauptsatz beginnt mit dem Verb: müsste sie …" },
@@ -272,6 +297,11 @@
       "type": "wortschatz",
       "title": "Verben mit Gewicht",
       "minutes": 6,
+      "bruecke": {
+        "en": { "transfer": "aehnlich", "text": "English does this mainly in its Latin vocabulary, where one stem takes many prefixes: receive, deceive, conceive. German does it with everyday verbs: entfallen, verfallen and zerfallen share „fallen“ but mean be cancelled, expire, crumble. Phrasal verbs such as fall apart are the other English cousin.", "example": "to fall apart ≙ zerfallen" },
+        "ta": { "transfer": "fehlt", "text": "தமிழில் வினைக்கு முன்னொட்டு சேர்த்துப் புதிய பொருள் உண்டாக்கும் வழக்கம் இல்லை. நெருக்கமான ஒன்று: வினையெச்சத்துடன் துணை வினை சேர்வது (சிதைந்துபோ, விழுந்துவிடு). தமிழில் அந்தச் சேர்க்கை வினைக்குப் பின்னால் வருகிறது; ஜெர்மனில் முன்னால் (ent-, ver-, zer-, an-, vor-), பொருளும் பெரிதாக மாறுகிறது.", "example": "சிதைந்துபோதல் ≙ zerfallen" },
+        "merke": "Lern Präfixverben als eigene Wörter, nicht als „fallen“ mit Zusatz. Englische Verben wie fall apart zeigen dir, wie stark ein kleines Teil die Bedeutung ändert."
+      },
       "lead": "Diese Verben liest du in Uni-Mails, Zeitungen und Bescheiden. Hier stehen sie in Sätzen aus der WG. Wähle das passende Wort oder ergänze die Präposition.",
       "items": [
         { "text": "Wegen der Hitze {entfällt} die Vorlesung am Freitagnachmittag.", "choices": ["entfällt", "verfällt", "zerfällt"], "card": "px-007", "explanation": "entfallen (untrennbar) = nicht stattfinden. „verfallen“ sagt man von Gutscheinen, „zerfallen“ von alten Mauern." },
@@ -291,6 +321,11 @@
       "type": "muendlich",
       "title": "So klingt’s natürlich: Konjunktiv II in der WG-Küche",
       "minutes": 6,
+      "bruecke": {
+        "en": { "transfer": "gleich", "text": "Spoken English softens in the same way: „Could you …?“, „If I were you, I’d just …“. The contraction I’d does what „würd“ does. Only the particles doch and mal have no single English word; „just“, „quickly“ or a friendly tone carry them.", "example": "Could you quickly test me tonight? ≙ Könntest du mich heute Abend mal kurz abfragen?" },
+        "ta": { "transfer": "aehnlich", "text": "பேச்சுத் தமிழிலும் அறிவுரையையும் வேண்டுகோளையும் மென்மையாக்கச் சிறு சொற்களும் விகுதிகளும் உண்டு: கொஞ்சம், பாரேன். mal, doch, einfach அதே வேலையைச் செய்கின்றன. தவறவிட்டதைப் பற்றிய வருத்தத்துக்கு -இருக்கலாம் (முன்னாடியே ஆரம்பிச்சிருக்கலாம்) என்பது „Hätte ich mal …“ என்பதற்கு மிக நெருக்கம்.", "example": "ஒரு தடவை முயற்சி பண்ணிப் பாரேன்! ≙ Probier’s doch mal!" },
+        "merke": "Bitten und Ratschläge machst du wie im Englischen mit könnte und würde weich. Die kleinen Wörter mal, doch und einfach setzt du so ein wie கொஞ்சம் und பாரேன் im gesprochenen Tamil."
+      },
       "intro": "Den Konjunktiv II hörst du im Alltag ständig: bei Ratschlägen, Bitten und immer dann, wenn sich jemand über Verpasstes ärgert. Nur klingt er dort anders als in der Grammatiktabelle. Formen wie „käme“ oder „ginge“ sind richtig, wirken am Küchentisch aber wie aus einem Vortrag. Hier siehst du, was Meena, Carla und Jonas wirklich sagen, und was davon nur ins Gespräch oder in den Chat gehört.",
       "tips": [
         { "tip": "Vollverben: lieber „würde“ + Infinitiv", "text": "Im Gespräch bildest du den Konjunktiv II von fast allen Vollverben mit würde + Infinitiv. „käme“, „ginge“ oder „schliefe“ sind korrekt und in der Prüfung willkommen, klingen unter Freunden aber nach Vorlesung.", "steif": "Wenn Carla früher schliefe, käme sie morgens leichter aus dem Bett.", "locker": "Wenn Carla früher schlafen würde, würde sie morgens leichter aus dem Bett kommen." },
@@ -312,6 +347,11 @@
       "type": "sprechen",
       "title": "Und wie lernst du eigentlich?",
       "minutes": 6,
+      "bruecke": {
+        "en": { "transfer": "aehnlich", "text": "English has the same register pair: „I must concede that …“ in a seminar, „I have to admit …“ or „okay, fair enough“ at the kitchen table. German draws that line between einräumen and zugeben.", "example": "I have to admit … ≙ Ich muss zugeben, …" },
+        "ta": { "transfer": "gleich", "text": "எழுத்துத் தமிழுக்கும் பேச்சுத் தமிழுக்கும் உள்ள இடைவெளி உனக்குப் பழக்கமானது: மேடையில் „ஒப்புக்கொள்கிறேன்“, வீட்டில் „சரி, ஒத்துக்கிறேன்“. ஜெர்மனிலும் இடத்துக்கு ஏற்பச் சொல் மாறும்: கருத்தரங்கில் einräumen, சமையலறையில் zugeben அல்லது „Okay, stimmt schon“.", "example": "சரி, ஒத்துக்கிறேன் … ≙ Okay, stimmt schon, …" },
+        "merke": "Das Umschalten zwischen Schriftsprache und Sprechsprache kennst du aus dem Tamil sehr gut. Frag dich bei jeder Wendung: Seminar oder Küchentisch?"
+      },
       "task": "Carla dreht den Spieß um und fragt dich: „Und wie lernst du eigentlich Deutsch?“ Erzähl in etwa 90 Sekunden, wie du lernst, was du im Rückblick anders gemacht hättest und was du ändern würdest.",
       "points": [
         "Wie lernst du im Moment: wann, wo, womit?",
@@ -335,6 +375,11 @@
       "type": "luecken",
       "title": "Kurze Pausen, fester Plan",
       "minutes": 6,
+      "bruecke": {
+        "en": { "transfer": "fehlt", "text": "English adjectives never change, so there is nothing to transfer here. The only anchor is the preposition: it fixes the case (nach and mit + dative, ohne + accusative, trotz + genitive), and the adjective ending has to show that case.", "example": "with a fixed plan ≙ mit festem Plan" },
+        "ta": { "transfer": "fehlt", "text": "தமிழில் பெயரடை ஒருபோதும் மாறுவதில்லை. ஆனால் வேற்றுமை என்ற கருத்து உனக்குத் தெரியும்: தமிழ் அதைப் பெயர்ச்சொல்லின் இறுதியில் உருபாகக் காட்டுகிறது. ஜெர்மன் அதை Artikel-இல் காட்டுகிறது; Artikel இல்லாவிட்டால் பெயரடையின் விகுதியே அந்த வேலையைச் செய்கிறது.", "example": "உறுதியான திட்டத்துடன் ≙ mit festem Plan" },
+        "merke": "Frag wie im Tamil zuerst nach dem Kasus. Steht kein Artikel davor, trägt meist das Adjektiv die Endung des Artikels: dem Plan → festem Plan, der Müdigkeit → großer Müdigkeit."
+      },
       "uses": ["vp-045", "vp-004", "ap-011", "vp-015a", "c1-vp-028", "c1-np-023", "vp-022", "vp-009b"],
       "lead": "In den ersten vier Sätzen fehlen Adjektivendungen, in den anderen Präpositionen. Achte bei den Endungen darauf, ob ein Artikelwort davorsteht.",
       "items": [
@@ -353,6 +398,11 @@
       "type": "diktat",
       "title": "Drei Sätze vom Kühlschrank",
       "minutes": 5,
+      "bruecke": {
+        "en": { "transfer": "anders", "text": "English commas follow pauses and meaning, and none stands before „as if“ or a defining „who“ clause. German commas follow grammar: every subordinate clause is fenced off, whether you hear a pause or not. So „tut so, als ob …“ and „jemand, der ihn nur markiert“ need commas English would leave out.", "example": "Carla acts as if she had slept enough. ≙ Carla tut so, als ob sie ausgeschlafen wäre." },
+        "ta": { "transfer": "anders", "text": "தமிழில் காற்புள்ளி பெரும்பாலும் வாசிக்கும்போது நிறுத்தும் இடத்தைக் காட்டுகிறது; கண்டிப்பான விதி இல்லை. ஜெர்மனில் அது இலக்கண விதி: ஒவ்வொரு துணை வாக்கியமும் (Nebensatz) காற்புள்ளியால் பிரிக்கப்பட வேண்டும். வினை இறுதியில் நிற்கும் பகுதியைக் கண்டுபிடித்தால் காற்புள்ளியின் இடம் தெரிந்துவிடும்." },
+        "merke": "Setz das Komma nicht nach Gefühl, sondern nach Grammatik: Jeder Nebensatz wird durch Kommas abgetrennt. Such das Verb am Ende, dann weißt du, wo der Nebensatz aufhört."
+      },
       "lead": "Unter Meenas Lernplan stehen drei Sätze. Hör zu und schreib sie auf.",
       "sentences": [
         "Hätte ich früher angefangen, müsste ich jetzt nicht die ganze Nacht lernen.",
@@ -365,6 +415,11 @@
       "type": "wortschatz",
       "title": "Vom Schreibtisch aufs Amt",
       "minutes": 6,
+      "bruecke": {
+        "en": { "transfer": "aehnlich", "text": "English nouns and adjectives also keep a fixed preposition: application for, information about, protection from, suitable for. The idea transfers, the word often does not: it is Bewerbung um, not „für“, and Schutz vor, not „von“.", "example": "protection from exhaustion ≙ Schutz vor Erschöpfung" },
+        "ta": { "transfer": "aehnlich", "text": "தமிழிலும் பெயர்ச்சொல் தனக்குரிய வேற்றுமை உருபையோ சொல்லுருபையோ கேட்கிறது: வேலைக்கான விண்ணப்பம், சோர்விலிருந்து பாதுகாப்பு. ஜெர்மனில் அந்த இடத்தில் ஒரு குறிப்பிட்ட Präposition நிற்கிறது; அது எந்த வேற்றுமையைக் கேட்கிறது என்பதையும் சேர்த்துக் கற்க வேண்டும்.", "example": "மதிப்பெண்கள் பற்றிய தகவல் ≙ Auskunft über Noten" },
+        "merke": "Ein Nomen bringt seine Präposition mit, so wie ein Tamil-Nomen seinen Kasus verlangt. Lern sie als Paket: die Bewerbung um, der Schutz vor, geeignet für."
+      },
       "lead": "Nomen und Adjektive, die du für Bewerbungen, Mietverträge und Hausarbeiten brauchst. Wähle das passende Wort.",
       "items": [
         { "text": "Meena schreibt ihre Bewerbung {um} die Stelle als Tutorin.", "choices": ["um", "an", "nach"], "card": "np-002", "explanation": "die Bewerbung um + Akk. (die Stelle) bei + Dat. (dem Arbeitgeber)." },
@@ -384,6 +439,11 @@
       "type": "schreiben",
       "title": "Lerntipps für Erstsemester",
       "minutes": 25,
+      "bruecke": {
+        "en": { "transfer": "anders", "text": "English has one „you“ for everything. German makes you choose: the blog post speaks to fellow students as a group, so it uses ihr, euch, eurer, not Sie. And unlike an English letter, the first line after „Liebe Erstsemester,“ starts with a small letter: hätte mir …", "example": "If I were you, I would try something else. ≙ An eurer Stelle würde ich etwas anderes ausprobieren." },
+        "ta": { "transfer": "anders", "text": "தமிழில் நீங்கள் என்பது பலரையும் குறிக்கும், மரியாதையையும் காட்டும். ஜெர்மன் இவற்றைப் பிரிக்கிறது: நெருக்கமான பலருக்கு ihr, மரியாதைக்கு Sie. சக மாணவர்களுக்கான வலைப்பதிவில் ihr சரியானது; அதற்கு வினை வடிவமும் தனி (verteilt, fragt).", "example": "நீங்களே உங்களைக் கேட்டுப் பாருங்கள். ≙ Fragt euch selbst ab." },
+        "merke": "Für நீங்கள் hat das Deutsche zwei Wörter: ihr für mehrere Leute, die du duzt, und Sie für die Höflichkeit. Im Blog für Studierende schreibst du ihr."
+      },
       "kind": "Blogbeitrag für Studierende",
       "task": "Frau Prof. Albrecht hat von Meenas WG-Lernplan gehört und bittet sie um einen kurzen Beitrag für den Fachschaftsblog: Lerntipps für die neuen Erstsemester. Schreib diesen Beitrag.",
       "points": [

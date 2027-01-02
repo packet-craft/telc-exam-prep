@@ -83,6 +83,11 @@
      "type": "info",
      "title": "Was die Prüfenden hören wollen: ein Gespräch, keine zwei Monologe",
      "minutes": 7,
+     "bruecke": {
+      "en": { "transfer": "gleich", "text": "This is the turn-taking you know from English seminars and meetings: pick up the other person’s point, add your own, hand the floor back. Polite interrupting works the same way too, with a short permission question instead of simply talking over someone.", "example": "Can I just come in here? ≙ Darf ich da kurz einhaken?" },
+      "ta": { "transfer": "anders", "text": "மரியாதை கருதி, மற்றவர் பேசி முடிக்கும்வரை காத்திருப்பதும், ஆமாம், சரிதான் என்று மட்டும் சொல்வதும் நமக்குப் பழக்கமாக இருக்கலாம். இந்தத் தேர்வில் அது போதாது: „Ja, genau“ என்பதோடு நிறுத்தாமல் ஒரு கருத்தைச் சேர்த்து, கேள்வியோடு திருப்பிக் கொடுக்க வேண்டும். பணிவாகக் குறுக்கிடுவது இங்கே மரியாதைக் குறைவு அல்ல.", "example": "ஒரு நிமிடம், இதில் ஒன்று சொல்லலாமா? ≙ Darf ich da kurz einhaken?" },
+      "merke": "Führe das Gespräch wie eine englische Seminardiskussion: aufnehmen, hinzufügen, zurückgeben. Höflich einzuhaken ist im Deutschen erlaubt und bringt Punkte."
+     },
      "text": "Die fünf Kriterien sind dieselben wie in Teil 1: Aufgabengerechtheit, Flüssigkeit, Repertoire, grammatische Richtigkeit, Aussprache und Intonation. Aufgabengerecht ist deine Leistung in Teil 2 aber nur, wenn du wirklich diskutierst. Der vierte Leitpunkt – auf die Partnerin oder den Partner eingehen – ist derjenige, bei dem die meisten Punkte verloren gehen.\n\nDer typische Fehler sieht so aus: Person A hält einen Monolog von zwei Minuten, Person B sagt „Ja, interessant“ und hält dann ihren eigenen Monolog. Das sind zwei kleine Vorträge, aber kein Gespräch.\n\nEin guter Beitrag hat drei Teile. Er nimmt auf, was die andere Person gesagt hat. Er fügt etwas Eigenes hinzu: ein Argument, ein Beispiel, eine Einschränkung. Und er gibt das Wort zurück, oft mit einer Frage.",
      "rules": [
       {
@@ -263,6 +268,11 @@
      "type": "redemittel",
      "title": "Eine Aussage deuten und zustimmen",
      "minutes": 8,
+     "bruecke": {
+      "en": { "transfer": "aehnlich", "text": "Most phrases have direct partners: In other words ≙ Mit anderen Worten, I see it exactly the same way ≙ Das sehe ich genauso. Two form traps: English says „you are right“ and „agree with you“; German says Du hast recht (haben) and Ich stimme dir zu (dative, no mit).", "example": "You are right there. ≙ Da hast du recht." },
+      "ta": { "transfer": "aehnlich", "text": "ஒரு கூற்றை விளக்கும்போது நாம் அதாவது என்று தொடங்குவது போல ஜெர்மனில் Mit anderen Worten. உடன்பாட்டைச் சொல்லும் வாக்கியங்களும் நேரடியாகப் பொருந்துகின்றன. ஒரு வேறுபாடு: அறிமுகமில்லாதவரிடம் தமிழில் நீங்கள் என்போம்; இந்த வாக்கியங்களில் தேர்வுத் துணைவரிடம் du (dir, dich) வருகிறது.", "example": "நீ சொல்வது சரிதான். ≙ Da hast du recht." },
+      "merke": "Die Wendungen kannst du fast wörtlich aus dem Englischen holen, mit zwei Fallen: „Du hast recht“ (nicht „bist“) und „Ich stimme dir zu“ (Dativ, ohne „mit“)."
+     },
      "intro": "Deuten heißt: die Aussage in eigenen Worten erklären, nicht wiederholen. Oft hilft es, ein einzelnes Wort herauszugreifen („Das Wort … verstehe ich hier im Sinne von …“). Lies die Wendungen laut, dann löse die Aufgaben.",
      "groups": [
       {
@@ -349,6 +359,11 @@
      "type": "redemittel",
      "title": "Einschränken und höflich widersprechen",
      "minutes": 8,
+     "bruecke": {
+      "en": { "transfer": "gleich", "text": "The softening is the one you use in English: first acknowledge, then limit. „I see what you mean, but …“, „I’m not sure that is really the case“ and „I see that slightly differently“ match the German phrases almost word for word, including the small softener etwas.", "example": "I see that slightly differently. ≙ Das sehe ich etwas anders." },
+      "ta": { "transfer": "aehnlich", "text": "நேரடியாக இல்லை, தவறு என்று சொல்லாமல், முதலில் ஒப்புக்கொண்டு பிறகு ஆனால் என்று தொடர்வது தமிழிலும் நாகரிகம். ஜெர்மனிலும் அதே வழி. ஆனால் மரியாதைக்காக மாற்றுக்கருத்தையே சொல்லாமல் விடக்கூடாது: இங்கே கருத்தை மறுப்பது ஆளை மறுப்பதாகக் கொள்ளப்படாது.", "example": "நீ சொல்வது புரிகிறது, ஆனால் … ≙ Ich verstehe, was du meinst, aber …" },
+      "merke": "Widersprich dem Argument, nicht der Person, wie im Englischen mit „I see your point, but …“. Ein klares „Das sehe ich etwas anders“ ist im Deutschen höflich, nicht respektlos."
+     },
      "intro": "In einer guten Diskussion sagt man selten nur „ja“ oder „nein“. Am überzeugendsten ist die teilweise Zustimmung: Du erkennst an, was am Argument der anderen Person richtig ist, und zeigst dann seine Grenze. Wenn du widersprichst, dann sachlich: Du widersprichst dem Argument, nicht der Person.",
      "groups": [
       {
@@ -435,6 +450,11 @@
      "type": "redemittel",
      "title": "Nachfragen, das Wort ergreifen, einbeziehen",
      "minutes": 8,
+     "bruecke": {
+      "en": { "transfer": "gleich", "text": "Politeness works through the same grammar: English could/would, German Konjunktiv II (Könntest du …?, Dazu würde ich gern etwas sagen). The checking phrases also match: „If I understand you correctly, …“, „Sorry to interrupt, but …“, „Let me just finish“.", "example": "Could you explain that with an example? ≙ Könntest du das an einem Beispiel erläutern?" },
+      "ta": { "transfer": "aehnlich", "text": "தமிழில் Konjunktiv போன்ற வினைவடிவம் இல்லை; பணிவை முடியுமா என்ற கேள்வியாலும் கொஞ்சம் என்ற சொல்லாலும் காட்டுகிறோம். ஜெர்மனில் Könntest du …? என்பது அந்த முடியுமா; „Darf ich da kurz einhaken?“, „Lass mich bitte kurz ausreden“ என்பவற்றில் வரும் kurz நம் கொஞ்சம் போன்றது.", "example": "இதை ஒரு எடுத்துக்காட்டோடு கொஞ்சம் விளக்க முடியுமா? ≙ Könntest du das an einem Beispiel erläutern?" },
+      "merke": "„Könntest du …?“ funktioniert wie „Could you …?“. Das kleine „kurz“ macht deine Bitte weich, so wie கொஞ்சம் im Tamilischen."
+     },
      "intro": "Mit diesen Wendungen steuerst du das Gespräch: Du klärst, was die andere Person meint, du kommst zu Wort, wenn sie lange redet, und du holst sie ins Gespräch, wenn sie wenig sagt. Genau das meinen die Prüfenden mit Interaktion.",
      "groups": [
       {
@@ -530,6 +550,11 @@
      "type": "redemittel",
      "title": "Auf Argumente eingehen und zu einem Ergebnis kommen",
      "minutes": 8,
+     "bruecke": {
+      "en": { "transfer": "aehnlich", "text": "Referring back works as in English: „To come back to your point“, „You said earlier that …“. For the joint conclusion English uses „Let’s …“; German puts the verb first with wir: Halten wir fest. And „we agree“ is not a verb but sein + einig: Wir sind uns einig.", "example": "So let’s note: … ≙ Halten wir also fest: …" },
+      "ta": { "transfer": "aehnlich", "text": "மற்றவர் சொன்னதை நீ முன்பு … என்று சொன்னாய் என எடுத்துச் சொல்லித் தொடர்வது தமிழ் உரையாடலிலும் இயல்பு; என்று செய்யும் வேலையை இங்கே dass செய்கிறது. முடிவில் வரும் Halten wir fest என்பது ஒப்புக்கொள்வோம் என்பதில் உள்ள -வோம் வடிவத்தைப் போன்றது; இந்த wir நாம் என்ற பொருளில் வருகிறது.", "example": "நீ முன்பு … என்று சொன்னாய். ≙ Du hast vorhin gesagt, dass …" },
+      "merke": "„Halten wir fest“ ist das deutsche „Let’s …“: Verb zuerst, dann wir. Knüpfe mit „Du hast vorhin gesagt, dass …“ an, so wie du es im Tamilischen mit என்று tust."
+     },
      "intro": "Wer ausdrücklich an frühere Beiträge anknüpft („Du hast vorhin gesagt …“), zeigt, dass er zuhört und den Überblick behält. Und wenn ihr in der letzten Minute festhaltet, worin ihr euch einig seid und worin nicht, hat das Gespräch einen runden Schluss.",
      "groups": [
       {
