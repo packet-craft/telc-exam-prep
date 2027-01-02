@@ -689,6 +689,21 @@ select, input[type="number"], input[type="text"], textarea { border: 2px solid v
 .sagmal { position: relative; display: grid; gap: 0.2rem; max-width: 36rem; margin: 2rem 0 0 1rem; padding: 0.9rem 1.2rem; border: 2px solid var(--edge); border-radius: 20px 20px 20px 4px; background: var(--lime); color: var(--lime-ink); transform: rotate(-1deg); box-shadow: var(--shadow); }
 .sagmal b { display: inline-flex; align-items: center; gap: 0.4rem; font: 700 0.78rem/1.4 var(--mono); text-transform: uppercase; }
 
+/* The contents of a lesson, one tap away on every page */
+.lesson-head { align-items: center; }
+.toc-open { display: inline-flex; align-items: center; gap: 0.35rem; margin-left: auto; padding: 0.25rem 0.75rem; border: 2px solid var(--edge); border-radius: 999px; background: var(--lime); color: var(--lime-ink); font: 700 0.8rem/1.5 var(--mono); cursor: pointer; box-shadow: 2px 2px 0 var(--edge); transform: rotate(1.5deg); }
+.toc-open:hover { transform: rotate(-1.5deg); }
+.toc-open .icon { width: 1rem; height: 1rem; }
+.toc { width: min(46rem, calc(100vw - 1.5rem)); max-height: min(44rem, calc(100vh - 2rem)); padding: 1.2rem 1.3rem 1.4rem; border: 2px solid var(--edge); border-radius: var(--radius); background: var(--bg); color: var(--ink); box-shadow: var(--shadow-lift); }
+.toc::backdrop { background: rgba(19, 14, 27, 0.55); }
+.toc-head { position: sticky; top: -1.2rem; z-index: 1; display: flex; align-items: start; justify-content: space-between; gap: 1rem; margin: -1.2rem -1.3rem 0; padding: 1.2rem 1.3rem 0.6rem; background: var(--bg); border-bottom: 2px dashed var(--line); }
+.toc-head h2 { margin: 0; }
+.toc-head p { margin: 0.1rem 0 0; }
+.toc-ends { margin: 0.9rem 0; }
+.plan .here button { background: var(--tint); color: var(--tint-ink); box-shadow: 3px 3px 0 var(--edge); }
+.plan .here small { color: inherit; }
+.step-nav .btn + .btn:not(:last-child) { margin-right: auto; }
+
 /* Sprachbrücke: the same idea in English and Tamil */
 .bridge { margin-top: 1rem; background: var(--surface-2); }
 .step > .bridge { margin-bottom: 1rem; }
@@ -704,8 +719,6 @@ select, input[type="number"], input[type="text"], textarea { border: 2px solid v
 [lang="ta"] { line-height: 1.75; }
 .small-bridge { margin-top: 0.3rem; padding: 0.7rem 0.85rem; text-align: left; font-size: 0.9rem; box-shadow: none; }
 .small-bridge .bridge-sides { grid-template-columns: 1fr; }
-.card-extra .ta b, .card-extra .en b { margin-right: 0.15rem; }
-.flip-back .ta { font-style: normal; }
 @media (max-width: 40rem) { .bridge-sides { grid-template-columns: 1fr; } }
 
 .spoken { background: var(--tint); color: var(--tint-ink); }
@@ -858,3 +871,19 @@ details.panel[open] > summary { margin-bottom: 0.8rem; }
 .tiles > .panel { display: flex; flex-direction: column; gap: 0.5rem; }
 .tiles > .panel h2, .tiles > .panel h3 { margin: 0.3rem 0 0; }
 .tiles > .panel .btn-row { margin-top: auto; padding-top: 0.5rem; }
+
+/* ---------- A little whimsy: sparkles, sprigs and a badge, drawn in the zine's own ink ---------- */
+h2::before { content: "✦"; transform: rotate(-8deg); }
+.site-footer::before { content: ""; display: block; width: 10rem; height: 1.5rem; margin: 0 auto 0.7rem; background: currentColor; opacity: 0.75;
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 160 24'%3E%3Cpath d='M80 2c1.200 6.500 3.500 8.800 10 10-6.500 1.200-8.800 3.500-10 10-1.200-6.500-3.500-8.800-10-10 6.500-1.200 8.800-3.500 10-10z'/%3E%3Cg%3E%3Cpath d='M94 12c10-5 22 5 34 0s18-4 24-1' fill='none' stroke='black' stroke-width='1.6' stroke-linecap='round'/%3E%3Cpath d='M0 0c2.500-4.500 8-5 12-1-4 4-9.500 4-12 1z' transform='translate%28100 10%29 rotate%28-50%29 scale%28.62%29'/%3E%3Cpath d='M0 0c2.500-4.500 8-5 12-1-4 4-9.500 4-12 1z' transform='translate%28108 13%29 rotate%2840%29 scale%28.62%29'/%3E%3Cpath d='M0 0c2.500-4.500 8-5 12-1-4 4-9.500 4-12 1z' transform='translate%28118 13%29 rotate%28-45%29 scale%28.62%29'/%3E%3Cpath d='M0 0c2.500-4.500 8-5 12-1-4 4-9.500 4-12 1z' transform='translate%28127 11%29 rotate%2845%29 scale%28.62%29'/%3E%3Cpath d='M0 0c2.500-4.500 8-5 12-1-4 4-9.500 4-12 1z' transform='translate%28137 9%29 rotate%28-40%29 scale%28.62%29'/%3E%3Cpath d='M0 0c2.500-4.500 8-5 12-1-4 4-9.500 4-12 1z' transform='translate%28145 10%29 rotate%2840%29 scale%28.62%29'/%3E%3Ccircle cx='156' cy='11' r='1.800'/%3E%3C/g%3E%3Cg transform='translate%28160 0%29 scale%28-1 1%29'%3E%3Cpath d='M94 12c10-5 22 5 34 0s18-4 24-1' fill='none' stroke='black' stroke-width='1.6' stroke-linecap='round'/%3E%3Cpath d='M0 0c2.500-4.500 8-5 12-1-4 4-9.500 4-12 1z' transform='translate%28100 10%29 rotate%28-50%29 scale%28.62%29'/%3E%3Cpath d='M0 0c2.500-4.500 8-5 12-1-4 4-9.500 4-12 1z' transform='translate%28108 13%29 rotate%2840%29 scale%28.62%29'/%3E%3Cpath d='M0 0c2.500-4.500 8-5 12-1-4 4-9.500 4-12 1z' transform='translate%28118 13%29 rotate%28-45%29 scale%28.62%29'/%3E%3Cpath d='M0 0c2.500-4.500 8-5 12-1-4 4-9.500 4-12 1z' transform='translate%28127 11%29 rotate%2845%29 scale%28.62%29'/%3E%3Cpath d='M0 0c2.500-4.500 8-5 12-1-4 4-9.500 4-12 1z' transform='translate%28137 9%29 rotate%28-40%29 scale%28.62%29'/%3E%3Cpath d='M0 0c2.500-4.500 8-5 12-1-4 4-9.500 4-12 1z' transform='translate%28145 10%29 rotate%2840%29 scale%28.62%29'/%3E%3Ccircle cx='156' cy='11' r='1.800'/%3E%3C/g%3E%3C/svg%3E") center / contain no-repeat; mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 160 24'%3E%3Cpath d='M80 2c1.200 6.500 3.500 8.800 10 10-6.500 1.200-8.800 3.500-10 10-1.200-6.500-3.500-8.800-10-10 6.500-1.200 8.800-3.500 10-10z'/%3E%3Cg%3E%3Cpath d='M94 12c10-5 22 5 34 0s18-4 24-1' fill='none' stroke='black' stroke-width='1.6' stroke-linecap='round'/%3E%3Cpath d='M0 0c2.500-4.500 8-5 12-1-4 4-9.500 4-12 1z' transform='translate%28100 10%29 rotate%28-50%29 scale%28.62%29'/%3E%3Cpath d='M0 0c2.500-4.500 8-5 12-1-4 4-9.500 4-12 1z' transform='translate%28108 13%29 rotate%2840%29 scale%28.62%29'/%3E%3Cpath d='M0 0c2.500-4.500 8-5 12-1-4 4-9.500 4-12 1z' transform='translate%28118 13%29 rotate%28-45%29 scale%28.62%29'/%3E%3Cpath d='M0 0c2.500-4.500 8-5 12-1-4 4-9.500 4-12 1z' transform='translate%28127 11%29 rotate%2845%29 scale%28.62%29'/%3E%3Cpath d='M0 0c2.500-4.500 8-5 12-1-4 4-9.500 4-12 1z' transform='translate%28137 9%29 rotate%28-40%29 scale%28.62%29'/%3E%3Cpath d='M0 0c2.500-4.500 8-5 12-1-4 4-9.500 4-12 1z' transform='translate%28145 10%29 rotate%2840%29 scale%28.62%29'/%3E%3Ccircle cx='156' cy='11' r='1.800'/%3E%3C/g%3E%3Cg transform='translate%28160 0%29 scale%28-1 1%29'%3E%3Cpath d='M94 12c10-5 22 5 34 0s18-4 24-1' fill='none' stroke='black' stroke-width='1.6' stroke-linecap='round'/%3E%3Cpath d='M0 0c2.500-4.500 8-5 12-1-4 4-9.500 4-12 1z' transform='translate%28100 10%29 rotate%28-50%29 scale%28.62%29'/%3E%3Cpath d='M0 0c2.500-4.500 8-5 12-1-4 4-9.500 4-12 1z' transform='translate%28108 13%29 rotate%2840%29 scale%28.62%29'/%3E%3Cpath d='M0 0c2.500-4.500 8-5 12-1-4 4-9.500 4-12 1z' transform='translate%28118 13%29 rotate%28-45%29 scale%28.62%29'/%3E%3Cpath d='M0 0c2.500-4.500 8-5 12-1-4 4-9.500 4-12 1z' transform='translate%28127 11%29 rotate%2845%29 scale%28.62%29'/%3E%3Cpath d='M0 0c2.500-4.500 8-5 12-1-4 4-9.500 4-12 1z' transform='translate%28137 9%29 rotate%28-40%29 scale%28.62%29'/%3E%3Cpath d='M0 0c2.500-4.500 8-5 12-1-4 4-9.500 4-12 1z' transform='translate%28145 10%29 rotate%2840%29 scale%28.62%29'/%3E%3Ccircle cx='156' cy='11' r='1.800'/%3E%3C/g%3E%3C/svg%3E") center / contain no-repeat; }
+.hero-badge { flex: none; width: clamp(7.5rem, 22vw, 12.5rem); margin: -0.6rem -0.2rem -0.6rem 0; transform: rotate(7deg); color: #f4efe4; }
+.hero-badge svg { display: block; width: 100%; height: auto; overflow: visible; }
+.hero-badge text { font: 700 12.5px var(--mono); letter-spacing: 0.08em; text-transform: uppercase; fill: currentColor; }
+.hero-badge .ring { transform-origin: 100px 100px; animation: badge-turn 60s linear infinite; }
+.hero-badge .twinkle { transform-box: fill-box; transform-origin: center; animation: twinkle 3.2s ease-in-out infinite; }
+.hero-badge .twinkle.late { animation-delay: 1.6s; }
+@keyframes badge-turn { to { transform: rotate(360deg); } }
+@keyframes twinkle { 0%, 100% { transform: scale(1); opacity: 1; } 50% { transform: scale(0.55) rotate(20deg); opacity: 0.6; } }
+.brand:hover img { transform: rotate(8deg) translateY(-2px) scale(1.1); }
+@media (max-width: 34rem) { .hero-badge { display: none; } }
+@media (prefers-reduced-motion: reduce) { .hero-badge .ring, .hero-badge .twinkle { animation: none; } }

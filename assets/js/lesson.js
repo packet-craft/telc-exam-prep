@@ -36,12 +36,16 @@
     var rail = el("nav", { class: "rail", "aria-label": "Schritte der Lektion" });
     var stage = el("div", { class: "stage" });
     var nav = el("div", { class: "step-nav" });
+    var toc = el("dialog", { class: "toc", "aria-label": "Inhalt der Lektion" });
+    toc.addEventListener("click", function (e) { if (e.target === toc) toc.close(); }); // a click on the backdrop
 
     app.textContent = "";
     app.className = "lesson c-" + lesson.color;
     app.appendChild(el("div", { class: "lesson-head" },
       el("a", { class: "small", href: "index.html" }, "← Lernpfad"),
-      el("span", { class: "muted small" }, "Lektion " + lesson.number + " · " + lesson.title)));
+      el("span", { class: "muted small" }, "Lektion " + lesson.number + " · " + lesson.title),
+      el("button", { class: "toc-open", type: "button", "aria-haspopup": "dialog", onclick: openToc }, App.icon("order"), "Inhalt")));
+    app.appendChild(toc);
     app.appendChild(rail);
     app.appendChild(stage);
     app.appendChild(nav);
@@ -97,6 +101,35 @@
       window.scrollTo(0, 0);
     }
 
+    /** The list of all pages of the lesson; `after` runs after a jump (it closes the contents dialog). */
+    function plan(after) {
+      return el("ol", { class: "plan" }, steps.map(function (step) {
+        var t = Lessons.TYPES[step.type], here = view === step.id;
+        return el("li", { class: (isDone(step) ? "done" : "") + (here ? " here" : "") },
+          el("button", { type: "button", "aria-current": here ? "step" : null, onclick: function () { if (after) after(); go(step.id, true); } },
+            el("span", { class: "plan-icon" }, App.icon(isDone(step) ? "check" : t.icon)),
+            el("span", null, el("b", { lang: "de" }, step.title), el("small", null, t.name + (step.minutes ? " · ca. " + step.minutes + " Min." : "")))));
+      }));
+    }
+
+    /** The contents, reachable from every page: jump anywhere without going back to the overview. */
+    function openToc() {
+      function close() { toc.close(); }
+      var done = Lessons.doneSteps(lesson, st);
+      toc.textContent = "";
+      toc.appendChild(el("div", { class: "toc-head" },
+        el("div", null, el("h2", null, "Inhalt"),
+          el("p", { class: "muted small" }, done + " von " + steps.length + " Seiten erledigt · ca. " + lesson.minutes + " Min. insgesamt")),
+        el("button", { class: "btn quiet", type: "button", onclick: close }, "Schließen")));
+      toc.appendChild(el("div", { class: "btn-row toc-ends" },
+        el("button", { class: "btn", type: "button", onclick: function () { close(); go("start", true); } }, App.icon("map"), "Überblick"),
+        el("button", { class: "btn", type: "button", onclick: function () { close(); go("ende", true); } }, App.icon("flag"), "Abschluss")));
+      toc.appendChild(plan(close));
+      if (toc.showModal) toc.showModal(); else toc.setAttribute("open", "");
+      var here = toc.querySelector(".here");
+      if (here) { here.scrollIntoView({ block: "center" }); here.querySelector("button").focus(); }
+    }
+
     function order() { return ["start"].concat(steps.map(function (s) { return s.id; }), ["ende"]); }
 
     function drawRail() {
@@ -124,6 +157,8 @@
       var step = stepById(view);
       if (i > 0) nav.appendChild(el("button", { class: "btn quiet", type: "button", onclick: function () { go(ids[i - 1], true); } },
         App.icon("back"), "Zurück"));
+      if (view !== "start") nav.appendChild(el("button", { class: "btn quiet", type: "button", "aria-haspopup": "dialog", onclick: openToc },
+        App.icon("order"), "Inhalt"));
       if (i < ids.length - 1) {
         var open = step && !PASSIVE[step.type] && !isDone(step);
         // From the overview, go on where the learner left off.
@@ -166,13 +201,7 @@
         el("div", { class: "panel" },
           el("h2", { style: "margin-top:0" }, "Inhalt"),
           el("p", { class: "muted small" }, "Die Reihenfolge ist ein Vorschlag. Du kannst jederzeit springen, Pausen machen und später weitermachen."),
-          el("ol", { class: "plan" }, steps.map(function (step) {
-            var t = Lessons.TYPES[step.type];
-            return el("li", { class: isDone(step) ? "done" : "" },
-              el("button", { type: "button", onclick: function () { go(step.id, true); } },
-                el("span", { class: "plan-icon" }, App.icon(isDone(step) ? "check" : t.icon)),
-                el("span", null, el("b", { lang: "de" }, step.title), el("small", null, t.name + (step.minutes ? " · ca. " + step.minutes + " Min." : "")))));
-          }))));
+          plan()));
     }
 
     function ending() {
@@ -260,7 +289,6 @@
           var back = el("span", { class: "flip-back", hidden: true },
             el("b", { lang: "de" }, card.back), card.example ? el("small", { lang: "de" }, card.example) : null,
             card.en ? el("small", { class: "en", lang: "en" }, card.en) : null,
-            card.ta ? el("small", { class: "ta", lang: "ta" }, card.ta) : null,
             card.register ? el("small", { class: "reg" }, Decks.REGISTERS[card.register].label +
               (card.alt && card.alt.length ? ". Im Gespräch eher: " + card.alt.join(" · ") : "")) : null);
           var b = el("button", { class: "flip", type: "button", "aria-expanded": "false" },
